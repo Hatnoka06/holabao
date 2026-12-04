@@ -30,3 +30,11 @@ test('tuần bắt đầu từ thứ Hai', () => {
   expect(weekOf('2026-12-05')).toEqual(['2026-11-30', '2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04', '2026-12-05', '2026-12-06'])
   expect(weekOf('2026-12-06')[6]).toBe('2026-12-06')
 })
+
+test('mỗi kỹ năng của Unit là một mục, xong thì tự đánh dấu', () => {
+  const plan = buildPlan({ ...base, doneSkills: new Set(['grammar']) , skills: ['grammar', 'reading'] })
+  expect(plan.slice(1).map((p) => [p.id, p.done, p.to])).toEqual([
+    ['grammar', true, '/unit/zh.hsk1.u01/grammar'],
+    ['reading', false, '/unit/zh.hsk1.u01/reading'],
+  ])
+})

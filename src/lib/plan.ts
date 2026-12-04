@@ -1,6 +1,9 @@
 import { addDays } from './progress'
 
-export type PlanItem = { id: 'review' | 'new'; icon: string; to: string; count: number; minutes: number; done: boolean }
+export type PlanSkill = 'grammar' | 'reading' | 'writing' | 'listening'
+const SKILL_MINUTES: Record<PlanSkill, number> = { grammar: 5, reading: 5, writing: 5, listening: 3 }
+
+export type PlanItem = { id: 'review' | 'new' | PlanSkill; icon: string; to: string; count: number; minutes: number; done: boolean }
 
 type Input = {
   lang: 'es' | 'zh'
@@ -11,6 +14,8 @@ type Input = {
   unitId: string
   unitTotal: number
   unitLearned: number
+  skills?: PlanSkill[]
+  doneSkills?: Set<string>
 }
 
 /** Kế hoạch một ngày. Trạng thái suy ra từ tiến độ thật, người dùng không tự tick */
@@ -21,6 +26,8 @@ export function buildPlan(input: Input): PlanItem[] {
 
   const left = Math.max(0, Math.min(input.limit - input.newToday, input.unitTotal - input.unitLearned))
   plan.push({ id: 'new', icon: 'vocabulary', to: `/lesson/${input.unitId}`, count: left, minutes: left, done: left === 0 })
+  for (const skill of input.skills ?? [])
+    plan.push({ id: skill, icon: skill, to: `/unit/${input.unitId}/${skill}`, count: 0, minutes: SKILL_MINUTES[skill], done: !!input.doneSkills?.has(skill) })
   return plan
 }
 

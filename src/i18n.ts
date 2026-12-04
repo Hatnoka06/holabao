@@ -2,6 +2,25 @@ export type Lang = 'vi' | 'en'
 
 const vi = {
   updateReload: 'Có bản mới, tải lại',
+  allLanguages: 'Mọi thứ tiếng',
+  allTypes: 'Mọi loại từ',
+  allStatus: 'Mọi trạng thái',
+  filterLearned: 'Đã học',
+  filterNew: 'Chưa học',
+  filterFavorite: 'Yêu thích',
+  addFavorite: 'Thêm yêu thích',
+  removeFavorite: 'Bỏ yêu thích',
+  results: 'kết quả',
+  pos_noun: 'Danh từ',
+  pos_verb: 'Động từ',
+  pos_adjective: 'Tính từ',
+  pos_adverb: 'Trạng từ',
+  pos_pronoun: 'Đại từ',
+  pos_phrase: 'Cụm từ',
+  pos_particle: 'Trợ từ',
+  pos_number: 'Số từ',
+  pos_measure: 'Lượng từ',
+  pos_other: 'Khác',
   yourSentence: 'Câu của bạn',
   wordBank: 'Ô chữ',
   orderSentence: 'Xếp thành câu',
@@ -116,13 +135,31 @@ const vi = {
   reading: 'Đọc',
   writing: 'Viết',
   listening: 'Nghe',
-  soon: 'Chưa có',
 }
 
 export type Key = keyof typeof vi
 
 const en: Record<Key, string> = {
   updateReload: 'New version, reload',
+  allLanguages: 'All languages',
+  allTypes: 'All word types',
+  allStatus: 'Any status',
+  filterLearned: 'Learned',
+  filterNew: 'Not learned',
+  filterFavorite: 'Favourites',
+  addFavorite: 'Add to favourites',
+  removeFavorite: 'Remove favourite',
+  results: 'results',
+  pos_noun: 'Noun',
+  pos_verb: 'Verb',
+  pos_adjective: 'Adjective',
+  pos_adverb: 'Adverb',
+  pos_pronoun: 'Pronoun',
+  pos_phrase: 'Phrase',
+  pos_particle: 'Particle',
+  pos_number: 'Number',
+  pos_measure: 'Measure word',
+  pos_other: 'Other',
   yourSentence: 'Your sentence',
   wordBank: 'Word tiles',
   orderSentence: 'Put in order',
@@ -237,7 +274,6 @@ const en: Record<Key, string> = {
   reading: 'Reading',
   writing: 'Writing',
   listening: 'Listening',
-  soon: 'Not yet',
 }
 
 export const dictionaries: Record<Lang, Record<Key, string>> = { vi, en }

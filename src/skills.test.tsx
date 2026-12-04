@@ -58,3 +58,23 @@ test('đường dẫn kỹ năng sai thì về Lộ trình', () => {
   open('/unit/es.a1.u01/khong-co')
   expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('Lộ trình')
 })
+
+test('từ điển lọc theo thứ tiếng, yêu thích được lưu lại', async () => {
+  open('/dictionary')
+  fireEvent.change(screen.getByRole('combobox', { name: 'Mọi thứ tiếng' }), { target: { value: 'es' } })
+  expect(screen.queryByText('你好')).toBeNull()
+  fireEvent.click(screen.getAllByRole('button', { name: 'Thêm yêu thích', hidden: true })[0])
+  expect(await screen.findByRole('button', { name: 'Bỏ yêu thích', hidden: true })).toBeTruthy()
+  fireEvent.change(screen.getByRole('combobox', { name: 'Mọi trạng thái' }), { target: { value: 'favorite' } })
+  expect(await screen.findByText('1 kết quả')).toBeTruthy()
+})
+
+test('lộ trình: năm kỹ năng của Unit đều bấm được; Hôm nay có đủ mục luyện', async () => {
+  open('/path')
+  const hrefs = screen.getAllByRole('link').map((a) => a.getAttribute('href'))
+  for (const skill of ['grammar', 'reading', 'writing', 'listening']) expect(hrefs).toContain(`/unit/zh.hsk1.u01/${skill}`)
+  cleanup()
+  open('/')
+  await screen.findByText('Kế hoạch hôm nay')
+  expect(screen.getAllByRole('link').map((a) => a.getAttribute('href'))).toContain('/unit/zh.hsk1.u01/grammar')
+})

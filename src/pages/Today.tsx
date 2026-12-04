@@ -25,6 +25,7 @@ export default function Today() {
       logs: await db.dailyLog.toArray(),
       states: await db.reviewStates.toArray(),
       reviewedToday: await db.attempts.where('at').aboveOrEqual(start).filter((a) => a.review).count(),
+      finished: await db.attempts.where('at').aboveOrEqual(start).filter((a) => a.kind.startsWith('done:')).toArray(),
     }
   })
   if (!data) return <Loading />
@@ -50,6 +51,8 @@ export default function Today() {
     unitId: unit.id,
     unitTotal: wordsOf(unit.id).length,
     unitLearned: wordsOf(unit.id).filter((e) => learned.has(e.id)).length,
+    skills: ['grammar', 'reading', 'writing', 'listening'],
+    doneSkills: new Set(data.finished.filter((a) => a.wordId === unit.id).map((a) => a.kind.slice(5))),
   })
   const next = plan.find((item) => !item.done) ?? plan[plan.length - 1]
 
@@ -113,9 +116,9 @@ export default function Today() {
                   <Link to={item.to} className={`flex min-h-16 items-center gap-3 rounded-tile border-2 p-3 ${item === next && !item.done ? 'border-accent' : 'border-line'}`}>
                     <Icon name={item.icon} size={52} />
                     <span className="min-w-0 flex-1">
-                      <span className="block font-extrabold">{t(item.id === 'review' ? 'planReview' : 'planNew')}</span>
+                      <span className="block font-extrabold">{t(item.id === 'review' ? 'planReview' : item.id === 'new' ? 'planNew' : item.id)}</span>
                       <span className="block text-sm text-text-muted">
-                        {item.done ? '' : `${item.count} ${t(item.id === 'review' ? 'cards' : 'words')} · ~${item.minutes} ${t('minutes')}`}
+                        {item.done ? '' : `${item.count ? `${item.count} ${t(item.id === 'review' ? 'cards' : 'words')} · ` : ''}~${item.minutes} ${t('minutes')}`}
                       </span>
                     </span>
                     <span className={`rounded-button px-3 py-1 text-sm font-bold whitespace-nowrap ${item.done ? 'pop bg-correct/25' : 'bg-line'}`}>
