@@ -1,6 +1,7 @@
 export type Lang = 'vi' | 'en'
 
 const vi = {
+  updateReload: 'Có bản mới, tải lại',
   today: 'Hôm nay',
   path: 'Lộ trình',
   review: 'Ôn tập',
@@ -103,6 +104,7 @@ const vi = {
 export type Key = keyof typeof vi
 
 const en: Record<Key, string> = {
+  updateReload: 'New version, reload',
   today: 'Today',
   path: 'Path',
   review: 'Review',

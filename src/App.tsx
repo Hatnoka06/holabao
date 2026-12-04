@@ -1,5 +1,6 @@
 import { Navigate, Route, Routes } from 'react-router'
 import Layout from './components/Layout'
+import UpdatePrompt from './components/UpdatePrompt'
 import Dictionary from './pages/Dictionary'
 import Lesson from './pages/Lesson'
 import Path from './pages/Path'
@@ -24,6 +25,7 @@ export default function App() {
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>
+      <UpdatePrompt />
     </SettingsProvider>
   )
 }

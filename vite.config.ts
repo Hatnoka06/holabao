@@ -10,7 +10,8 @@ export default defineConfig({
     react(),
     tailwindcss(),
     VitePWA({
-      registerType: 'autoUpdate',
+      // Có bản mới thì hỏi người dùng (components/UpdatePrompt.tsx), không tự tải lại giữa bài học
+      registerType: 'prompt',
       manifest: {
         name: 'Holabao',
         short_name: 'Holabao',
@@ -28,6 +29,7 @@ export default defineConfig({
         ],
       },
       workbox: {
+        cleanupOutdatedCaches: true,
         // Lưu sẵn vỏ app; font chữ Hán nhiều mảnh nên chỉ lưu khi dùng tới
         globIgnores: ['brand/{icons,mascots,scenes}/**'],
         globPatterns: ['**/*.{js,css,html,svg,png}', '**/nunito-{latin,latin-ext,vietnamese}-*.woff2', '**/fredoka-latin*.woff2'],

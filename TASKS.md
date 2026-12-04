@@ -14,6 +14,7 @@
 - [x] i18n giao diện VI/EN, trang Cài đặt cơ bản
 - [x] Linh vật Bao và Churro, logo (đã thay bằng brand kit)
 - [x] PWA: manifest, icon, service worker, hướng dẫn thêm vào màn hình chính
+- [x] Có bản mới thì hiện "Có bản mới, tải lại", dọn cache bản cũ
 - [ ] Màn hình chờ riêng cho iPhone (apple-touch-startup-image)
 - [x] Schema Zod: từ ZH, từ ES, concept
 - [ ] Schema Zod: ngữ pháp, bài đọc, Unit, bài tập

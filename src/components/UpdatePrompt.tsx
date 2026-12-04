@@ -1,0 +1,29 @@
+import { useRegisterSW } from 'virtual:pwa-register/react'
+import { useSettings } from '../settings'
+import { primary } from './button'
+
+/** App mở lâu (cài trên điện thoại) vẫn tự hỏi bản mới: mỗi giờ và mỗi khi quay lại app */
+function watch(_url: string, registration?: ServiceWorkerRegistration) {
+  if (!registration) return
+  const check = () => {
+    if (navigator.onLine) registration.update().catch(() => {})
+  }
+  setInterval(check, 60 * 60 * 1000)
+  document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && check())
+}
+
+export default function UpdatePrompt() {
+  const { t } = useSettings()
+  const {
+    needRefresh: [needRefresh],
+    updateServiceWorker,
+  } = useRegisterSW({ onRegisteredSW: watch })
+  if (!needRefresh) return null
+  return (
+    <div role="status" className="rise fixed inset-x-0 bottom-20 z-20 flex justify-center px-4 md:bottom-6">
+      <button type="button" className={`${primary} shadow-lg`} onClick={() => updateServiceWorker(true)}>
+        {t('updateReload')}
+      </button>
+    </div>
+  )
+}
