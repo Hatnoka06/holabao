@@ -1,0 +1,889 @@
+{
+  "id": "zh.hsk1.u05",
+  "lang": "zh",
+  "level": 1,
+  "unit": 5,
+  "title": {
+    "vi": "Nhà và thành phố",
+    "en": "Home and city"
+  },
+  "words": [
+    {
+      "id": "zh.hsk1.zhe",
+      "conceptId": "this",
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "hanViet": "giá",
+      "vi": "này, đây",
+      "en": "this",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是我家。",
+          "pinyin": "Zhè shì wǒ jiā.",
+          "vi": "Đây là nhà tôi.",
+          "en": "This is my home."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.na-that",
+      "conceptId": "that",
+      "hanzi": "那",
+      "pinyin": "nà",
+      "hanViet": "na",
+      "vi": "kia, đó",
+      "en": "that",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "那是我们学校。",
+          "pinyin": "Nà shì wǒmen xuéxiào.",
+          "vi": "Kia là trường chúng tôi.",
+          "en": "That's our school."
+        }
+      ],
+      "bridge": {
+        "vi": "那 (nà, thanh 4) là \"kia\"; 哪 (nǎ, thanh 3) là \"nào\". Chữ khác, thanh khác.",
+        "en": "那 nà vs 哪 nǎ."
+      }
+    },
+    {
+      "id": "zh.hsk1.zher",
+      "conceptId": "here",
+      "hanzi": "这儿",
+      "pinyin": "zhèr",
+      "hanViet": "giá nhi",
+      "vi": "ở đây",
+      "en": "here",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我住在这儿。",
+          "pinyin": "Wǒ zhù zài zhèr.",
+          "vi": "Tôi sống ở đây.",
+          "en": "I live here."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.nar-there",
+      "conceptId": "there",
+      "hanzi": "那儿",
+      "pinyin": "nàr",
+      "hanViet": "na nhi",
+      "vi": "ở đó, đằng kia",
+      "en": "there",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "医院在那儿。",
+          "pinyin": "Yīyuàn zài nàr.",
+          "vi": "Bệnh viện ở đằng kia.",
+          "en": "The hospital is over there."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.fangjian",
+      "conceptId": "room",
+      "hanzi": "房间",
+      "pinyin": "fángjiān",
+      "hanViet": "phòng gian",
+      "vi": "phòng",
+      "en": "room",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的房间很小。",
+          "pinyin": "Wǒ de fángjiān hěn xiǎo.",
+          "vi": "Phòng tôi nhỏ.",
+          "en": "My room is small."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"phòng\" giống tiếng Việt.",
+        "en": "Like Vietnamese \"phòng\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.xuexiao",
+      "conceptId": "school",
+      "hanzi": "学校",
+      "pinyin": "xuéxiào",
+      "hanViet": "học hiệu",
+      "vi": "trường học",
+      "en": "school",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们学校很大。",
+          "pinyin": "Wǒmen xuéxiào hěn dà.",
+          "vi": "Trường chúng tôi rất to.",
+          "en": "Our school is big."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"học hiệu\" như hiệu trưởng.",
+        "en": "Like \"hiệu trưởng\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.yiyuan",
+      "conceptId": "hospital",
+      "hanzi": "医院",
+      "pinyin": "yīyuàn",
+      "hanViet": "y viện",
+      "vi": "bệnh viện",
+      "en": "hospital",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我妈妈在医院工作。",
+          "pinyin": "Wǒ māma zài yīyuàn gōngzuò.",
+          "vi": "Mẹ tôi làm ở bệnh viện.",
+          "en": "My mum works at the hospital."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"y viện\". 医 như 医生.",
+        "en": "Same 医 as 医生."
+      }
+    },
+    {
+      "id": "zh.hsk1.shangdian",
+      "conceptId": "shop",
+      "hanzi": "商店",
+      "pinyin": "shāngdiàn",
+      "hanViet": "thương điếm",
+      "vi": "cửa hàng",
+      "en": "shop",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "那儿有一个商店。",
+          "pinyin": "Nàr yǒu yí gè shāngdiàn.",
+          "vi": "Đằng kia có một cửa hàng.",
+          "en": "There's a shop over there."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"thương điếm\": thương như thương mại.",
+        "en": "Like \"thương mại\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.fandian",
+      "conceptId": "restaurant",
+      "hanzi": "饭店",
+      "pinyin": "fàndiàn",
+      "hanViet": "phạn điếm",
+      "vi": "nhà hàng; khách sạn",
+      "en": "restaurant; hotel",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个饭店很好。",
+          "pinyin": "Zhège fàndiàn hěn hǎo.",
+          "vi": "Nhà hàng này rất ngon.",
+          "en": "This restaurant is good."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.yinhang",
+      "conceptId": "bank",
+      "hanzi": "银行",
+      "pinyin": "yínháng",
+      "hanViet": "ngân hàng",
+      "vi": "ngân hàng",
+      "en": "bank",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "银行在医院旁边。",
+          "pinyin": "Yínháng zài yīyuàn pángbiān.",
+          "vi": "Ngân hàng ở cạnh bệnh viện.",
+          "en": "The bank is next to the hospital."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt: \"ngân hàng\". 行 ở đây đọc háng.",
+        "en": "Identical to Vietnamese \"ngân hàng\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.gongyuan",
+      "conceptId": "park",
+      "hanzi": "公园",
+      "pinyin": "gōngyuán",
+      "hanViet": "công viên",
+      "vi": "công viên",
+      "en": "park",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我家后面有一个公园。",
+          "pinyin": "Wǒ jiā hòumiàn yǒu yí gè gōngyuán.",
+          "vi": "Sau nhà tôi có công viên.",
+          "en": "There's a park behind my home."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt: \"công viên\".",
+        "en": "Identical to \"công viên\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.li",
+      "conceptId": "inside",
+      "hanzi": "里",
+      "pinyin": "lǐ",
+      "hanViet": "lí",
+      "vi": "trong",
+      "en": "inside",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "房间里有一个猫。",
+          "pinyin": "Fángjiān lǐ yǒu yí gè māo.",
+          "vi": "Trong phòng có một con mèo.",
+          "en": "There's a cat in the room."
+        }
+      ],
+      "bridge": {
+        "vi": "Đứng SAU nơi chốn: 房间里 = trong phòng.",
+        "en": "Goes after the place."
+      }
+    },
+    {
+      "id": "zh.hsk1.qianmian",
+      "conceptId": "front",
+      "hanzi": "前面",
+      "pinyin": "qiánmiàn",
+      "hanViet": "tiền diện",
+      "vi": "phía trước",
+      "en": "in front",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学校前面有一个银行。",
+          "pinyin": "Xuéxiào qiánmiàn yǒu yí gè yínháng.",
+          "vi": "Trước trường có một ngân hàng.",
+          "en": "There's a bank in front of the school."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"tiền\" như tiền sảnh.",
+        "en": "Like \"tiền sảnh\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.houmian",
+      "conceptId": "behind",
+      "hanzi": "后面",
+      "pinyin": "hòumiàn",
+      "hanViet": "hậu diện",
+      "vi": "phía sau",
+      "en": "behind",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公园在饭店后面。",
+          "pinyin": "Gōngyuán zài fàndiàn hòumiàn.",
+          "vi": "Công viên ở sau nhà hàng.",
+          "en": "The park is behind the restaurant."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"hậu\" như hậu trường.",
+        "en": "Like \"hậu trường\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.pangbian",
+      "conceptId": "next-to",
+      "hanzi": "旁边",
+      "pinyin": "pángbiān",
+      "hanViet": "bàng biên",
+      "vi": "bên cạnh",
+      "en": "next to",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "商店在我家旁边。",
+          "pinyin": "Shāngdiàn zài wǒ jiā pángbiān.",
+          "vi": "Cửa hàng ở cạnh nhà tôi.",
+          "en": "The shop is next to my home."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.yuan",
+      "conceptId": "far",
+      "hanzi": "远",
+      "pinyin": "yuǎn",
+      "hanViet": "viễn",
+      "vi": "xa",
+      "en": "far",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学校很远。",
+          "pinyin": "Xuéxiào hěn yuǎn.",
+          "vi": "Trường rất xa.",
+          "en": "The school is far."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"viễn\" như viễn thông.",
+        "en": "Like \"viễn thông\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.jin",
+      "conceptId": "near",
+      "hanzi": "近",
+      "pinyin": "jìn",
+      "hanViet": "cận",
+      "vi": "gần",
+      "en": "near",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "医院很近。",
+          "pinyin": "Yīyuàn hěn jìn.",
+          "vi": "Bệnh viện rất gần.",
+          "en": "The hospital is near."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"cận\" như cận thị.",
+        "en": "Like \"cận thị\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.li-from",
+      "conceptId": "distance-from",
+      "hanzi": "离",
+      "pinyin": "lí",
+      "hanViet": "ly",
+      "vi": "cách",
+      "en": "distance from",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我家离学校很近。",
+          "pinyin": "Wǒ jiā lí xuéxiào hěn jìn.",
+          "vi": "Nhà tôi cách trường rất gần.",
+          "en": "My home is close to school."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"ly\" như khoảng cách, ly biệt.",
+        "en": "Like \"cự ly\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.qu",
+      "conceptId": "go",
+      "hanzi": "去",
+      "pinyin": "qù",
+      "hanViet": "khứ",
+      "vi": "đi",
+      "en": "to go",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你去哪儿？",
+          "pinyin": "Nǐ qù nǎr?",
+          "vi": "Bạn đi đâu?",
+          "en": "Where are you going?"
+        }
+      ],
+      "bridge": {
+        "vi": "Nơi đến đứng ngay sau 去, không cần giới từ: 去学校 = đi đến trường.",
+        "en": "Place goes straight after 去."
+      }
+    },
+    {
+      "id": "zh.hsk1.beijing",
+      "conceptId": "beijing",
+      "hanzi": "北京",
+      "pinyin": "Běijīng",
+      "hanViet": "Bắc Kinh",
+      "vi": "Bắc Kinh",
+      "en": "Beijing",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我朋友住在北京。",
+          "pinyin": "Wǒ péngyou zhù zài Běijīng.",
+          "vi": "Bạn tôi sống ở Bắc Kinh.",
+          "en": "My friend lives in Beijing."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.wen",
+      "conceptId": "ask",
+      "hanzi": "问",
+      "pinyin": "wèn",
+      "hanViet": "vấn",
+      "vi": "hỏi",
+      "en": "to ask",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请问，你是老师吗？",
+          "pinyin": "Qǐngwèn, nǐ shì lǎoshī ma?",
+          "vi": "Xin hỏi, bạn là giáo viên phải không?",
+          "en": "Excuse me, are you a teacher?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"vấn\" như vấn đề. 请问 = xin hỏi, câu mở đầu lịch sự.",
+        "en": "请问 = excuse me (to ask)."
+      }
+    },
+    {
+      "id": "zh.hsk1.keqi",
+      "conceptId": "polite",
+      "hanzi": "客气",
+      "pinyin": "kèqi",
+      "hanViet": "khách khí",
+      "vi": "khách sáo",
+      "en": "polite",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "不客气。",
+          "pinyin": "Bú kèqi.",
+          "vi": "Không có gì.",
+          "en": "You're welcome."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"khách khí\". 不客气 = đừng khách sáo, đáp lại lời cảm ơn.",
+        "en": "不客气 answers 谢谢."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk1.g.zai-verb",
+      "title": {
+        "vi": "在 làm động từ: cái gì ở đâu",
+        "en": "在 as a verb: where things are"
+      },
+      "pattern": "Người / vật + 在 + nơi chốn (+ 前面 / 后面 / 旁边 / 里)",
+      "explain": {
+        "vi": "Ở bài 2, 在 đứng trước động từ. Ở đây 在 chính là động từ \"ở\": 银行在那儿 = ngân hàng ở đằng kia. Từ chỉ vị trí đứng SAU nơi chốn, ngược tiếng Việt: 学校旁边 = bên cạnh trường.",
+        "en": "在 means \"to be located\". Position words follow the place: 学校旁边."
+      },
+      "examples": [
+        {
+          "text": "你家在哪儿？",
+          "pinyin": "Nǐ jiā zài nǎr?",
+          "vi": "Nhà bạn ở đâu?",
+          "en": "Where is your home?"
+        },
+        {
+          "text": "我家在公园旁边。",
+          "pinyin": "Wǒ jiā zài gōngyuán pángbiān.",
+          "vi": "Nhà tôi ở cạnh công viên.",
+          "en": "My home is next to the park."
+        },
+        {
+          "text": "老师在房间里。",
+          "pinyin": "Lǎoshī zài fángjiān lǐ.",
+          "vi": "Thầy giáo ở trong phòng.",
+          "en": "The teacher is in the room."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "银行",
+          "after": "医院后面。",
+          "answer": "在",
+          "options": [
+            "在",
+            "是",
+            "有"
+          ],
+          "vi": "Ngân hàng ở sau bệnh viện.",
+          "en": "The bank is behind the hospital."
+        },
+        {
+          "type": "cloze",
+          "before": "商店在学校",
+          "after": "。",
+          "answer": "旁边",
+          "options": [
+            "旁边",
+            "这儿",
+            "远"
+          ],
+          "vi": "Cửa hàng ở cạnh trường.",
+          "en": "The shop is next to the school."
+        },
+        {
+          "type": "order",
+          "text": "我的猫在房间里。",
+          "vi": "Con mèo của tôi ở trong phòng.",
+          "en": "My cat is in the room."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.zhe-na",
+      "title": {
+        "vi": "Này, kia: 这 / 那 (+ 个)",
+        "en": "This and that: 这 / 那 (+ 个)"
+      },
+      "pattern": "这 / 那 + 是 + danh từ · 这个 / 那个 + danh từ",
+      "explain": {
+        "vi": "这 là \"này, đây\", 那 là \"kia, đó\". Đứng một mình làm chủ ngữ: 这是我家. Đi kèm danh từ thì thêm lượng từ: 这个学校 = trường này (tiếng Việt cũng nói \"cái trường này\").",
+        "en": "这/那 alone or with a measure word before a noun."
+      },
+      "examples": [
+        {
+          "text": "这是我的房间。",
+          "pinyin": "Zhè shì wǒ de fángjiān.",
+          "vi": "Đây là phòng tôi.",
+          "en": "This is my room."
+        },
+        {
+          "text": "那个饭店很好。",
+          "pinyin": "Nàge fàndiàn hěn hǎo.",
+          "vi": "Nhà hàng kia rất ngon.",
+          "en": "That restaurant is good."
+        },
+        {
+          "text": "这儿有银行吗？",
+          "pinyin": "Zhèr yǒu yínháng ma?",
+          "vi": "Ở đây có ngân hàng không?",
+          "en": "Is there a bank here?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "是我们学校。",
+          "answer": "这",
+          "options": [
+            "这",
+            "哪",
+            "谁"
+          ],
+          "vi": "Đây là trường chúng tôi.",
+          "en": "This is our school."
+        },
+        {
+          "type": "cloze",
+          "before": "那",
+          "after": "商店很大。",
+          "answer": "个",
+          "options": [
+            "个",
+            "口",
+            "在"
+          ],
+          "vi": "Cửa hàng kia rất to.",
+          "en": "That shop is big."
+        },
+        {
+          "type": "order",
+          "text": "这个公园很漂亮。",
+          "vi": "Công viên này rất đẹp.",
+          "en": "This park is beautiful."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.li-qu",
+      "title": {
+        "vi": "Xa gần: 离 ... 远 / 近 · đi đâu: 去",
+        "en": "Distance with 离, going with 去"
+      },
+      "pattern": "A 离 B 很远 / 很近 · 去 + nơi chốn",
+      "explain": {
+        "vi": "离 nghĩa là \"cách\": 我家离学校很近 = nhà tôi cách trường rất gần. 去 + nơi chốn = đi đến đó, không cần thêm giới từ nào.",
+        "en": "A 离 B + near/far. 去 + place, no preposition."
+      },
+      "examples": [
+        {
+          "text": "医院离这儿很远。",
+          "pinyin": "Yīyuàn lí zhèr hěn yuǎn.",
+          "vi": "Bệnh viện cách đây rất xa.",
+          "en": "The hospital is far from here."
+        },
+        {
+          "text": "我去银行。",
+          "pinyin": "Wǒ qù yínháng.",
+          "vi": "Tôi đi ngân hàng.",
+          "en": "I'm going to the bank."
+        },
+        {
+          "text": "你去不去公园？",
+          "pinyin": "Nǐ qù bu qù gōngyuán?",
+          "vi": "Bạn có đi công viên không?",
+          "en": "Are you going to the park?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我家",
+          "after": "公园很近。",
+          "answer": "离",
+          "options": [
+            "离",
+            "在",
+            "去"
+          ],
+          "vi": "Nhà tôi gần công viên.",
+          "en": "My home is near the park."
+        },
+        {
+          "type": "cloze",
+          "before": "你",
+          "after": "哪儿？",
+          "answer": "去",
+          "options": [
+            "去",
+            "离",
+            "是"
+          ],
+          "vi": "Bạn đi đâu?",
+          "en": "Where are you going?"
+        },
+        {
+          "type": "order",
+          "text": "学校离我家不远。",
+          "vi": "Trường cách nhà tôi không xa.",
+          "en": "School isn't far from my home."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk1.r.wen-lu",
+      "title": {
+        "vi": "Hội thoại: Ngân hàng ở đâu?",
+        "en": "Dialogue: Where is the bank?"
+      },
+      "lines": [
+        {
+          "text": "请问，这儿有银行吗？",
+          "pinyin": "Qǐngwèn, zhèr yǒu yínháng ma?",
+          "vi": "Xin hỏi, ở đây có ngân hàng không?",
+          "en": "Excuse me, is there a bank here?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "有。银行在医院旁边。",
+          "pinyin": "Yǒu. Yínháng zài yīyuàn pángbiān.",
+          "vi": "Có. Ngân hàng ở cạnh bệnh viện.",
+          "en": "Yes. It's next to the hospital.",
+          "speaker": "Minh"
+        },
+        {
+          "text": "医院在哪儿？远吗？",
+          "pinyin": "Yīyuàn zài nǎr? Yuǎn ma?",
+          "vi": "Bệnh viện ở đâu? Có xa không?",
+          "en": "Where is the hospital? Is it far?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "不远，很近。在那个公园后面。",
+          "pinyin": "Bù yuǎn, hěn jìn. Zài nàge gōngyuán hòumiàn.",
+          "vi": "Không xa, gần lắm. Ở sau công viên kia.",
+          "en": "Not far, very close. Behind that park.",
+          "speaker": "Minh"
+        },
+        {
+          "text": "谢谢你！",
+          "pinyin": "Xièxie nǐ!",
+          "vi": "Cảm ơn bạn!",
+          "en": "Thank you!",
+          "speaker": "Lan"
+        },
+        {
+          "text": "不客气。",
+          "pinyin": "Bú kèqi.",
+          "vi": "Không có gì.",
+          "en": "You're welcome.",
+          "speaker": "Minh"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Ngân hàng ở đâu?",
+            "en": "Where is the bank?"
+          },
+          "options": [
+            {
+              "vi": "Cạnh bệnh viện",
+              "en": "Next to the hospital"
+            },
+            {
+              "vi": "Trong công viên",
+              "en": "In the park"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Bệnh viện có xa không?",
+            "en": "Is the hospital far?"
+          },
+          "options": [
+            {
+              "vi": "Xa",
+              "en": "Far"
+            },
+            {
+              "vi": "Gần",
+              "en": "Near"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.r.wo-jia-zai",
+      "title": {
+        "vi": "Nhà tôi ở đâu",
+        "en": "Where I live"
+      },
+      "lines": [
+        {
+          "text": "我住在北京。",
+          "pinyin": "Wǒ zhù zài Běijīng.",
+          "vi": "Tôi sống ở Bắc Kinh.",
+          "en": "I live in Beijing."
+        },
+        {
+          "text": "我家不大，有三个房间。",
+          "pinyin": "Wǒ jiā bú dà, yǒu sān gè fángjiān.",
+          "vi": "Nhà tôi không to, có ba phòng.",
+          "en": "My home is not big, it has three rooms."
+        },
+        {
+          "text": "我家前面有一个商店，后面有一个公园。",
+          "pinyin": "Wǒ jiā qiánmiàn yǒu yí gè shāngdiàn, hòumiàn yǒu yí gè gōngyuán.",
+          "vi": "Trước nhà có một cửa hàng, sau nhà có một công viên.",
+          "en": "There's a shop in front and a park behind."
+        },
+        {
+          "text": "我家离学校很近，离医院很远。",
+          "pinyin": "Wǒ jiā lí xuéxiào hěn jìn, lí yīyuàn hěn yuǎn.",
+          "vi": "Nhà tôi gần trường, xa bệnh viện.",
+          "en": "My home is near the school and far from the hospital."
+        },
+        {
+          "text": "我很爱这儿。",
+          "pinyin": "Wǒ hěn ài zhèr.",
+          "vi": "Tôi rất yêu nơi này.",
+          "en": "I love it here."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Nhà có mấy phòng?",
+            "en": "How many rooms?"
+          },
+          "options": [
+            {
+              "vi": "Hai",
+              "en": "Two"
+            },
+            {
+              "vi": "Ba",
+              "en": "Three"
+            },
+            {
+              "vi": "Bốn",
+              "en": "Four"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Cái gì ở sau nhà?",
+            "en": "What is behind the home?"
+          },
+          "options": [
+            {
+              "vi": "Cửa hàng",
+              "en": "A shop"
+            },
+            {
+              "vi": "Công viên",
+              "en": "A park"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

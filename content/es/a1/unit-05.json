@@ -1,0 +1,830 @@
+{
+  "id": "es.a1.u05",
+  "lang": "es",
+  "level": "A1",
+  "unit": 5,
+  "title": {
+    "vi": "Nhà và thành phố",
+    "en": "Home and city"
+  },
+  "words": [
+    {
+      "id": "es.a1.casa",
+      "conceptId": "house",
+      "word": "casa",
+      "vi": "nhà",
+      "en": "house, home",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi casa es pequeña.",
+          "vi": "Nhà tôi nhỏ.",
+          "en": "My house is small."
+        }
+      ],
+      "article": "la",
+      "bridge": {
+        "vi": "en casa = ở nhà (không cần mạo từ).",
+        "en": "en casa = at home."
+      }
+    },
+    {
+      "id": "es.a1.apartamento",
+      "conceptId": "apartment",
+      "word": "apartamento",
+      "vi": "căn hộ",
+      "en": "apartment",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Vivo en un apartamento.",
+          "vi": "Tôi sống trong một căn hộ.",
+          "en": "I live in an apartment."
+        }
+      ],
+      "article": "el",
+      "bridge": {
+        "vi": "Ở Tây Ban Nha hay nói el piso.",
+        "en": "In Spain also el piso."
+      }
+    },
+    {
+      "id": "es.a1.habitacion",
+      "conceptId": "room",
+      "word": "habitación",
+      "vi": "phòng",
+      "en": "room, bedroom",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi habitación es grande.",
+          "vi": "Phòng tôi rộng.",
+          "en": "My room is big."
+        }
+      ],
+      "article": "la",
+      "gender": "f",
+      "bridge": {
+        "vi": "Từ đuôi -ción luôn là giống cái.",
+        "en": "-ción words are feminine."
+      }
+    },
+    {
+      "id": "es.a1.cocina",
+      "conceptId": "kitchen",
+      "word": "cocina",
+      "vi": "bếp",
+      "en": "kitchen",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "La cocina está al lado del baño.",
+          "vi": "Bếp ở cạnh phòng tắm.",
+          "en": "The kitchen is next to the bathroom."
+        }
+      ],
+      "article": "la"
+    },
+    {
+      "id": "es.a1.bano",
+      "conceptId": "bathroom",
+      "word": "baño",
+      "vi": "phòng tắm, nhà vệ sinh",
+      "en": "bathroom",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿Dónde está el baño?",
+          "vi": "Nhà vệ sinh ở đâu?",
+          "en": "Where is the bathroom?"
+        }
+      ],
+      "article": "el"
+    },
+    {
+      "id": "es.a1.calle",
+      "conceptId": "street",
+      "word": "calle",
+      "vi": "đường phố",
+      "en": "street",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Vivo en la calle Mayor.",
+          "vi": "Tôi sống ở phố Mayor.",
+          "en": "I live on Mayor Street."
+        }
+      ],
+      "article": "la",
+      "gender": "f",
+      "bridge": {
+        "vi": "ll đọc gần như \"d\" nhẹ hoặc \"gi\": calle ≈ \"ca-dê\".",
+        "en": "ll ≈ y."
+      }
+    },
+    {
+      "id": "es.a1.ciudad",
+      "conceptId": "city",
+      "word": "ciudad",
+      "vi": "thành phố",
+      "en": "city",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Hanói es una ciudad grande.",
+          "vi": "Hà Nội là thành phố lớn.",
+          "en": "Hanoi is a big city."
+        }
+      ],
+      "article": "la",
+      "gender": "f",
+      "bridge": {
+        "vi": "Từ đuôi -dad luôn là giống cái.",
+        "en": "-dad words are feminine."
+      }
+    },
+    {
+      "id": "es.a1.barrio",
+      "conceptId": "neighbourhood",
+      "word": "barrio",
+      "vi": "khu phố",
+      "en": "neighbourhood",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi barrio es tranquilo.",
+          "vi": "Khu tôi ở yên tĩnh.",
+          "en": "My neighbourhood is quiet."
+        }
+      ],
+      "article": "el"
+    },
+    {
+      "id": "es.a1.tienda",
+      "conceptId": "shop",
+      "word": "tienda",
+      "vi": "cửa hàng",
+      "en": "shop",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Hay una tienda cerca de mi casa.",
+          "vi": "Gần nhà tôi có một cửa hàng.",
+          "en": "There's a shop near my house."
+        }
+      ],
+      "article": "la"
+    },
+    {
+      "id": "es.a1.hospital",
+      "conceptId": "hospital",
+      "word": "hospital",
+      "vi": "bệnh viện",
+      "en": "hospital",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi madre trabaja en el hospital.",
+          "vi": "Mẹ tôi làm ở bệnh viện.",
+          "en": "My mother works at the hospital."
+        }
+      ],
+      "article": "el",
+      "gender": "m",
+      "bridge": {
+        "vi": "h không đọc: \"ốt-pi-tal\".",
+        "en": "Silent h."
+      }
+    },
+    {
+      "id": "es.a1.escuela",
+      "conceptId": "school",
+      "word": "escuela",
+      "vi": "trường học",
+      "en": "school",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "La escuela está lejos.",
+          "vi": "Trường ở xa.",
+          "en": "The school is far."
+        }
+      ],
+      "article": "la"
+    },
+    {
+      "id": "es.a1.parque",
+      "conceptId": "park",
+      "word": "parque",
+      "vi": "công viên",
+      "en": "park",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Hay un parque al lado de mi casa.",
+          "vi": "Cạnh nhà tôi có công viên.",
+          "en": "There's a park next to my house."
+        }
+      ],
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.restaurante",
+      "conceptId": "restaurant",
+      "word": "restaurante",
+      "vi": "nhà hàng",
+      "en": "restaurant",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "El restaurante está en la calle Sol.",
+          "vi": "Nhà hàng ở phố Sol.",
+          "en": "The restaurant is on Sol Street."
+        }
+      ],
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.banco",
+      "conceptId": "bank",
+      "word": "banco",
+      "vi": "ngân hàng",
+      "en": "bank",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿Hay un banco por aquí?",
+          "vi": "Quanh đây có ngân hàng không?",
+          "en": "Is there a bank around here?"
+        }
+      ],
+      "article": "el"
+    },
+    {
+      "id": "es.a1.cerca",
+      "conceptId": "near",
+      "word": "cerca",
+      "vi": "gần",
+      "en": "near",
+      "pos": "adverb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Vivo cerca de la universidad.",
+          "vi": "Tôi sống gần trường đại học.",
+          "en": "I live near the university."
+        }
+      ],
+      "bridge": {
+        "vi": "cerca de + nơi chốn. de + el viết gộp thành del.",
+        "en": "cerca de; de + el = del."
+      }
+    },
+    {
+      "id": "es.a1.lejos",
+      "conceptId": "far",
+      "word": "lejos",
+      "vi": "xa",
+      "en": "far",
+      "pos": "adverb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "El hospital está lejos de aquí.",
+          "vi": "Bệnh viện ở xa đây.",
+          "en": "The hospital is far from here."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.aqui",
+      "conceptId": "here",
+      "word": "aquí",
+      "vi": "ở đây",
+      "en": "here",
+      "pos": "adverb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Vivo aquí.",
+          "vi": "Tôi sống ở đây.",
+          "en": "I live here."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.alli",
+      "conceptId": "there",
+      "word": "allí",
+      "vi": "ở đó",
+      "en": "there",
+      "pos": "adverb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "La tienda está allí.",
+          "vi": "Cửa hàng ở đằng kia.",
+          "en": "The shop is over there."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.ir",
+      "conceptId": "go",
+      "word": "ir",
+      "vi": "đi",
+      "en": "to go",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Voy a la escuela.",
+          "vi": "Tôi đi đến trường.",
+          "en": "I'm going to school."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "voy",
+          "vas",
+          "va",
+          "vamos",
+          "vais",
+          "van"
+        ]
+      },
+      "bridge": {
+        "vi": "Bất quy tắc hoàn toàn. ir a + nơi chốn: a + el viết gộp thành al.",
+        "en": "Irregular. a + el = al."
+      }
+    },
+    {
+      "id": "es.a1.al-lado",
+      "conceptId": "next-to",
+      "word": "al lado de",
+      "vi": "bên cạnh",
+      "en": "next to",
+      "pos": "phrase",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "El banco está al lado del parque.",
+          "vi": "Ngân hàng ở cạnh công viên.",
+          "en": "The bank is next to the park."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.enfrente",
+      "conceptId": "front",
+      "word": "enfrente de",
+      "vi": "đối diện",
+      "en": "opposite",
+      "pos": "phrase",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "La tienda está enfrente del hospital.",
+          "vi": "Cửa hàng ở đối diện bệnh viện.",
+          "en": "The shop is opposite the hospital."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.detras",
+      "conceptId": "behind",
+      "word": "detrás de",
+      "vi": "phía sau",
+      "en": "behind",
+      "pos": "phrase",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "El parque está detrás de la escuela.",
+          "vi": "Công viên ở sau trường.",
+          "en": "The park is behind the school."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.a1.g.hay-esta",
+      "title": {
+        "vi": "hay hay está?",
+        "en": "hay or está?"
+      },
+      "pattern": "hay + un / una / số + danh từ (có cái gì) · el / la + danh từ + está (cái đó ở đâu)",
+      "explain": {
+        "vi": "Hỏi CÓ hay không có, dùng hay với un, una hoặc số: hay un banco. Hỏi một nơi CỤ THỂ đang ở đâu, dùng estar với el, la: el banco está cerca. Số nhiều: los bancos están...",
+        "en": "hay + un/una for existence; el/la + estar for the location of something specific."
+      },
+      "examples": [
+        {
+          "text": "Hay un parque cerca de mi casa.",
+          "vi": "Gần nhà tôi có một công viên.",
+          "en": "There's a park near my house."
+        },
+        {
+          "text": "El parque está al lado de la escuela.",
+          "vi": "Công viên ở cạnh trường.",
+          "en": "The park is next to the school."
+        },
+        {
+          "text": "¿Dónde están los baños?",
+          "vi": "Nhà vệ sinh ở đâu?",
+          "en": "Where are the toilets?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": " una tienda en mi calle.",
+          "answer": "Hay",
+          "options": [
+            "Hay",
+            "Está"
+          ],
+          "vi": "Phố tôi có một cửa hàng.",
+          "en": "There's a shop on my street."
+        },
+        {
+          "type": "cloze",
+          "before": "La tienda ",
+          "after": " cerca.",
+          "answer": "está",
+          "options": [
+            "está",
+            "hay",
+            "es"
+          ],
+          "vi": "Cửa hàng ở gần.",
+          "en": "The shop is near."
+        },
+        {
+          "type": "cloze",
+          "before": "¿Dónde ",
+          "after": " mis padres?",
+          "answer": "están",
+          "options": [
+            "están",
+            "está",
+            "hay"
+          ],
+          "vi": "Bố mẹ tôi đâu rồi?",
+          "en": "Where are my parents?"
+        },
+        {
+          "type": "order",
+          "text": "El banco está al lado del hospital.",
+          "vi": "Ngân hàng ở cạnh bệnh viện.",
+          "en": "The bank is next to the hospital."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.ir-a",
+      "title": {
+        "vi": "ir a + nơi chốn: al và del",
+        "en": "ir a + place: al and del"
+      },
+      "pattern": "voy / vas / va + a + nơi · a + el = al · de + el = del",
+      "explain": {
+        "vi": "Đi đâu thì nói ir a + nơi chốn. Khi a hoặc de đứng trước el, bắt buộc viết gộp: a el thành al, de el thành del. Với la thì giữ nguyên: a la escuela.",
+        "en": "a + el = al, de + el = del. a la / de la stay separate."
+      },
+      "examples": [
+        {
+          "text": "Voy al parque.",
+          "vi": "Tôi đi công viên.",
+          "en": "I'm going to the park."
+        },
+        {
+          "text": "Mi hermana va a la escuela.",
+          "vi": "Em gái tôi đi học.",
+          "en": "My sister goes to school."
+        },
+        {
+          "text": "Vivo cerca del hospital.",
+          "vi": "Tôi sống gần bệnh viện.",
+          "en": "I live near the hospital."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Vamos ",
+          "after": " restaurante.",
+          "answer": "al",
+          "options": [
+            "al",
+            "a el",
+            "a la"
+          ],
+          "vi": "Chúng ta đi nhà hàng.",
+          "en": "Let's go to the restaurant."
+        },
+        {
+          "type": "cloze",
+          "before": "Pablo ",
+          "after": " a la tienda.",
+          "answer": "va",
+          "options": [
+            "va",
+            "voy",
+            "van"
+          ],
+          "vi": "Pablo đi cửa hàng.",
+          "en": "Pablo goes to the shop."
+        },
+        {
+          "type": "cloze",
+          "before": "La escuela está cerca ",
+          "after": " parque.",
+          "answer": "del",
+          "options": [
+            "del",
+            "de el",
+            "de la"
+          ],
+          "vi": "Trường ở gần công viên.",
+          "en": "The school is near the park."
+        },
+        {
+          "type": "order",
+          "text": "Voy a la universidad.",
+          "vi": "Tôi đi đến trường đại học.",
+          "en": "I'm going to the university."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.lugar",
+      "title": {
+        "vi": "Giới từ chỉ vị trí",
+        "en": "Prepositions of place"
+      },
+      "pattern": "cerca de · lejos de · al lado de · enfrente de · detrás de + nơi chốn",
+      "explain": {
+        "vi": "Các cụm chỉ vị trí đều kết thúc bằng de, rồi mới đến nơi chốn. Nhớ quy tắc de + el = del. Dùng với estar: está cerca de...",
+        "en": "All end in de. Remember de + el = del. Used with estar."
+      },
+      "examples": [
+        {
+          "text": "Mi casa está lejos de la ciudad.",
+          "vi": "Nhà tôi ở xa thành phố.",
+          "en": "My house is far from the city."
+        },
+        {
+          "text": "El restaurante está enfrente del banco.",
+          "vi": "Nhà hàng đối diện ngân hàng.",
+          "en": "The restaurant is opposite the bank."
+        },
+        {
+          "text": "El baño está detrás de la cocina.",
+          "vi": "Phòng tắm ở phía sau bếp.",
+          "en": "The bathroom is behind the kitchen."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "El hospital está ",
+          "after": " de aquí.",
+          "answer": "lejos",
+          "options": [
+            "lejos",
+            "allí"
+          ],
+          "vi": "Bệnh viện ở xa đây.",
+          "en": "The hospital is far from here."
+        },
+        {
+          "type": "cloze",
+          "before": "El banco está al ",
+          "after": " de la tienda.",
+          "answer": "lado",
+          "options": [
+            "lado",
+            "cerca"
+          ],
+          "vi": "Ngân hàng ở cạnh cửa hàng.",
+          "en": "The bank is next to the shop."
+        },
+        {
+          "type": "order",
+          "text": "Vivo cerca de la escuela.",
+          "vi": "Tôi sống gần trường.",
+          "en": "I live near the school."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.a1.r.donde-esta",
+      "title": {
+        "vi": "Hội thoại: Hỏi đường",
+        "en": "Dialogue: Asking the way"
+      },
+      "lines": [
+        {
+          "text": "Perdón, ¿hay un banco por aquí?",
+          "vi": "Xin lỗi, quanh đây có ngân hàng không ạ?",
+          "en": "Excuse me, is there a bank around here?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "Sí, hay un banco en la calle Sol.",
+          "vi": "Có, có một ngân hàng ở phố Sol.",
+          "en": "Yes, there's a bank on Sol Street.",
+          "speaker": "Señor"
+        },
+        {
+          "text": "¿Está lejos?",
+          "vi": "Có xa không ạ?",
+          "en": "Is it far?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "No, está muy cerca. Al lado del parque.",
+          "vi": "Không, gần lắm. Ở cạnh công viên.",
+          "en": "No, it's very close. Next to the park.",
+          "speaker": "Señor"
+        },
+        {
+          "text": "¿Y el hospital?",
+          "vi": "Còn bệnh viện thì sao ạ?",
+          "en": "And the hospital?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "El hospital está lejos, enfrente de la universidad.",
+          "vi": "Bệnh viện thì xa, đối diện trường đại học.",
+          "en": "The hospital is far, opposite the university.",
+          "speaker": "Señor"
+        },
+        {
+          "text": "Muchas gracias.",
+          "vi": "Cảm ơn ông nhiều.",
+          "en": "Thank you very much.",
+          "speaker": "Lan"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Ngân hàng ở đâu?",
+            "en": "Where is the bank?"
+          },
+          "options": [
+            {
+              "vi": "Cạnh công viên",
+              "en": "Next to the park"
+            },
+            {
+              "vi": "Đối diện trường đại học",
+              "en": "Opposite the university"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Bệnh viện có gần không?",
+            "en": "Is the hospital near?"
+          },
+          "options": [
+            {
+              "vi": "Gần",
+              "en": "Near"
+            },
+            {
+              "vi": "Xa",
+              "en": "Far"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.r.mi-barrio",
+      "title": {
+        "vi": "Khu phố của tôi",
+        "en": "My neighbourhood"
+      },
+      "lines": [
+        {
+          "text": "Vivo en un apartamento pequeño en Madrid.",
+          "vi": "Tôi sống trong một căn hộ nhỏ ở Madrid.",
+          "en": "I live in a small apartment in Madrid."
+        },
+        {
+          "text": "Tiene dos habitaciones, una cocina y un baño.",
+          "vi": "Căn hộ có hai phòng ngủ, một bếp và một phòng tắm.",
+          "en": "It has two bedrooms, a kitchen and a bathroom."
+        },
+        {
+          "text": "En mi barrio hay muchas tiendas y restaurantes.",
+          "vi": "Khu tôi có nhiều cửa hàng và nhà hàng.",
+          "en": "My neighbourhood has lots of shops and restaurants."
+        },
+        {
+          "text": "El parque está al lado de mi casa.",
+          "vi": "Công viên ở ngay cạnh nhà tôi.",
+          "en": "The park is next to my house."
+        },
+        {
+          "text": "Mi trabajo está lejos, pero voy en metro.",
+          "vi": "Chỗ làm của tôi xa, nhưng tôi đi tàu điện ngầm.",
+          "en": "My work is far, but I go by metro."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Căn hộ có mấy phòng ngủ?",
+            "en": "How many bedrooms?"
+          },
+          "options": [
+            {
+              "vi": "Một",
+              "en": "One"
+            },
+            {
+              "vi": "Hai",
+              "en": "Two"
+            },
+            {
+              "vi": "Ba",
+              "en": "Three"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Cái gì ở cạnh nhà?",
+            "en": "What is next to the house?"
+          },
+          "options": [
+            {
+              "vi": "Công viên",
+              "en": "The park"
+            },
+            {
+              "vi": "Bệnh viện",
+              "en": "The hospital"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
