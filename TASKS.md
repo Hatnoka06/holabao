@@ -1,0 +1,89 @@
+# TASKS (mỗi dòng làm xong trong một phiên; [x] = xong và đã kiểm tra)
+
+## Giai đoạn 0: khởi tạo
+- [x] Tài liệu quản lý (CLAUDE, TASKS, OPEN_QUESTIONS, DECISIONS, CONTENT_STATUS, SOURCES)
+- [x] Vite + React + TS + Tailwind, .gitignore
+- [x] Trang chủ tạm, chế độ sáng/tối/hệ thống
+- [ ] Tạo repo GitHub private, đẩy code (chủ dự án)
+- [ ] Kết nối Vercel, deploy (chủ dự án)
+
+## Giai đoạn 1: vỏ ứng dụng và schema
+- [ ] React Router, 5 mục (Hôm nay/Lộ trình/Ôn tập/Từ điển/Hồ sơ), thanh dưới + thanh trái
+- [ ] Bảng màu, font Nunito / Noto Sans SC / LXGW WenKai, màu thanh điệu đạt WCAG AA
+- [ ] i18n giao diện VI/EN, trang Cài đặt cơ bản
+- [ ] Linh vật Bao và Churro (SVG, 5 trạng thái), logo
+- [ ] PWA: manifest, icon, service worker, hướng dẫn thêm vào màn hình chính
+- [ ] Schema Zod: từ ZH, từ ES, concept
+- [ ] Schema Zod: ngữ pháp, bài đọc, Unit, bài tập
+- [ ] `validate:content`: trường bắt buộc, ID trùng, conceptId, mạo từ ES
+- [ ] `validate:content`: pinyin-pro, dấu thanh, từ vượt cấp trong câu ví dụ
+
+## Giai đoạn 2: tài khoản, đồng bộ, SRS
+- [ ] Tạo Supabase project (chủ dự án), `.env.local`, biến môi trường Vercel
+- [ ] SQL các bảng + Row Level Security + kiểm tra RLS
+- [ ] Đăng nhập email (link + mã số), tùy chọn Google; kiểm tra giới hạn gửi email
+- [ ] Dexie: lưu cục bộ trước
+- [ ] Đồng bộ hai chiều (updated_at mới hơn thắng), thông báo khi không đồng bộ được
+- [ ] Lõi SRS ts-fsrs, 4 mức, các hướng thẻ, giới hạn từ mới (SPEC 10.7)
+- [ ] Onboarding (ngôn ngữ, mục tiêu, tỷ lệ học, đăng nhập)
+- [ ] Hôm nay: check-in tự động, chuỗi ngày, ngày nghỉ phép, vòng tiến độ, gói bài hôm nay
+- [ ] Thống kê: heatmap, retention, từ đã thuộc, phút học
+- [ ] Huy hiệu, XP, đếm ngược mục tiêu
+- [ ] Xuất dữ liệu JSON, đăng xuất
+- [ ] Playwright: luồng check-in và ôn SRS
+
+## Giai đoạn 3: bài tập, kiểm tra, giọng đọc, tra cứu
+- [ ] Khung màn hình bài học (tiến độ, phản hồi, Mẹo cầu nối, phím tắt)
+- [ ] Cài đặt "Ngôn ngữ hiển thị" (học mới / ôn tập)
+- [ ] Giọng đọc: xếp hạng giọng, tốc độ, trang kiểm tra giọng, hướng dẫn cài
+- [ ] Dạng 1, 2, 3, 7 (thẻ lật, trắc nghiệm, nghe chọn, ghép cặp)
+- [ ] Dạng 4, 5 (thanh điệu, gõ pinyin)
+- [ ] Dạng 6 (viết chữ Hán, Hanzi Writer)
+- [ ] Dạng 8, 9, 14, 15 (sắp xếp câu, điền trống, dịch, chính tả)
+- [ ] Dạng 10, 11, 12 (chia động từ, el/la, lượng từ)
+- [ ] Dạng 13, 13b, 13c (cầu nối, bộ thủ, thành phần âm)
+- [ ] Dạng 16, 17, 19 (đọc hiểu, bắt lỗi, viết tự do)
+- [ ] Dạng 18 (vòng 60 giây), Ôn nhanh 5 phút, Sổ lỗi sai
+- [ ] Kiểm tra Unit, kiểm tra vượt cấp, mở khóa
+- [ ] Kiểm tra tùy chỉnh, khung thi thử HSK/DELE
+- [ ] Khung bài xếp lớp
+- [ ] Từ điển tam ngữ: tìm kiếm, bộ lọc, 214 bộ thủ, yêu thích, thêm SRS
+- [ ] Đọc: popup từ, bật tắt pinyin/bản dịch
+- [ ] Bài giảng ngữ pháp (khối công thức), So sánh cấu trúc, Sổ ngữ pháp
+- [ ] Báo lỗi và trang "Lỗi đã báo"
+- [ ] Lộ trình dạng con đường
+- [ ] Playwright: luồng làm bài
+
+## Giai đoạn 4: nội dung đầu tiên (chốt số Unit trước khi làm)
+- [ ] Kiểm tra nguồn HSK bản mới nhất, ghi SOURCES.md
+- [ ] Script trích xuất PDF sang reference/extracted/
+- [ ] Cách học (ES + ZH)
+- [ ] Pinyin nhập môn + bài kiểm tra (đạt 80%)
+- [ ] Hán tự: nét, quy tắc, 4 cách tạo chữ
+- [ ] Hán tự: ~50 bộ thủ, thành phần, bài kiểm tra
+- [ ] HSK1 Unit (mỗi Unit một task, thêm dòng sau khi chốt danh sách)
+- [ ] Spanish A1 Unit 1
+- [ ] A1 Unit 2
+- [ ] A1 Unit 3
+- [ ] A1 Unit 4
+- [ ] A1 Unit 5
+- [ ] A1 Unit 6
+- [ ] A1 Unit 7
+- [ ] A1 Unit 8
+- [ ] A1 Unit 9
+- [ ] A1 Unit 10
+- [ ] A1 Unit 11
+- [ ] A1 Unit 12
+- [ ] Liên kết concept ES–ZH–EN–VI cho A1/HSK1
+- [ ] Thi thử A1 và HSK1, câu hỏi xếp lớp
+- [ ] Gói offline theo cấp
+- [ ] Chủ dự án dùng thử, góp ý (DỪNG)
+
+## Giai đoạn 5 trở đi (mỗi cấp một nhánh/PR; chia Unit khi bắt đầu cấp)
+- [ ] A2 + HSK2
+- [ ] B1 + HSK3
+- [ ] B2 + HSK4
+- [ ] HSK5
+- [ ] HSK6
+- [ ] Spanish C1
+- [ ] Spanish C2

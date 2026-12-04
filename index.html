@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="Holabao: học tiếng Tây Ban Nha và tiếng Trung" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Holabao</title>
+    <script>
+      // Đặt theme trước khi vẽ để không bị nháy trắng
+      try {
+        var m = localStorage.getItem('holabao.theme')
+        if (m === 'dark' || (m !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches))
+          document.documentElement.classList.add('dark')
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

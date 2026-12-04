@@ -1,0 +1,41 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Bảng màu SPEC mục 6 */
+:root {
+  --bg: #fff9f2;
+  --card: #ffffff;
+  --text: #2b2a33;
+  --line: #e9dfd4;
+  color-scheme: light;
+}
+:root.dark {
+  --bg: #1c1b22;
+  --card: #26252e;
+  --text: #f2efea;
+  --line: #3d3b47;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: 'Nunito Variable', system-ui, sans-serif;
+  --color-bg: var(--bg);
+  --color-card: var(--card);
+  --color-text: var(--text);
+  --color-line: var(--line);
+  --color-primary: #ff8a65;
+  --color-es: #ffb547;
+  --color-zh: #e85d75;
+  --color-en: #5b8def;
+  --color-correct: #4cb782;
+  --color-wrong: #e5534b;
+  --color-ink-on-color: #1c1b22;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+}
