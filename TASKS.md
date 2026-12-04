@@ -53,6 +53,7 @@
 - [x] Kiểm tra cuối Unit 12 câu, đạt 80% mở Unit sau; Unit khóa có màn hướng dẫn
 - [x] Nhập môn: Cách học (cả hai), Pinyin + Hán tự (tiếng Trung), Phát âm (tiếng Tây Ban Nha); có luyện nghe, bỏ qua được
 - [x] Người mới hoàn toàn: Hôm nay dẫn qua phần nhập môn trước Unit 1
+- [x] Chế độ tăng tốc: mục tiêu 60 phút (20/16 từ mới) và 90 phút (25/20), có lời nhắc chia buổi (SPEC 10.9)
 - [ ] Đủ 12 Unit A1 và 12 Unit HSK 1, mỗi Unit có hội thoại và bài đọc (xong 2/12 mỗi thứ tiếng; trang Đọc chọn được nhiều bài, hiện tên người nói)
 - [ ] Luyện nói kiểu nhại theo (ghi âm, nghe lại)
 - [ ] Ngày dự kiến đạt từng cấp trên lộ trình

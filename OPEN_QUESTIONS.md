@@ -27,3 +27,4 @@
     d. Luyện nói: nghe câu mẫu, ghi âm giọng mình, nghe lại so sánh (shadowing).
     e. Hán Việt làm cầu nối mạnh nhất cho tiếng Trung; từ giống tiếng Anh cho tiếng Tây Ban Nha.
     f. Đủ 12 Unit A1 và 12 Unit HSK 1 trước, rồi mới lên cấp sau.
+18. (Đã chốt 05/12/2026) Chế độ tăng tốc: thêm mục tiêu 60 phút (20/16 từ mới) và 90 phút (25/20), ghi vào SPEC 10.9. Số từ do mình đề xuất; bạn muốn đổi thì báo.

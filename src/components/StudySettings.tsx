@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { GOALS } from '../lib/progress'
+import { BOOST, GOALS, newWordLimits } from '../lib/progress'
 import { RATES, setVoice, speak, voiceKey, voicesFor, pickVoice, type VoiceLang } from '../lib/tts'
 import { useSettings, type Show } from '../settings'
 import { read, write } from '../storage'
@@ -55,6 +55,8 @@ export default function StudySettings() {
     <>
       <Card>
         <Choice legend={`${t('dailyGoal')} (${t('minutes')})`} name="goal" value={String(goal)} onChange={(v) => setGoal(Number(v))} options={GOALS.map((g) => ({ value: String(g), label: String(g) }))} />
+        <p className="mt-2 text-sm text-text-muted">{t('goalWords').replace('{es}', String(newWordLimits(goal).es)).replace('{zh}', String(newWordLimits(goal).zh))}</p>
+        {goal >= BOOST && <p role="note" className="mt-2 rounded-2xl bg-tint-peach p-3 text-sm text-[var(--c-text-light)] dark:bg-tint-peach/15 dark:text-text">{t('boostNote')}</p>}
       </Card>
       <Card>
         <h2 className="mb-2 text-xl font-extrabold">{t('display')}</h2>

@@ -29,3 +29,8 @@
 - Điện thoại giữ 5 mục cho dễ bấm; "Ôn tập" gộp vào mục mới "Luyện tập". Máy tính có chỗ nên mỗi tính năng một mục.
 - Kiểm tra nhanh dùng từ đã học (ít hơn 4 thì lấy từ Unit đang học); câu sai vào Sổ lỗi sai như bài học từ.
 - Thẻ pastel dùng màu tint của brand kit; chế độ tối chỉ phủ 16% để không chói.
+
+## 05/12/2026: chế độ tăng tốc
+- Chủ dự án hỏi có học dồn được không và chọn thêm mức tăng tốc.
+- Thêm 60 và 90 phút thay vì bỏ hẳn giới hạn: số thẻ ôn mỗi ngày tăng theo số từ mới, không có trần thì vài tuần sau sẽ ngập thẻ ôn.
+- Cài đặt hiện số từ mới tương ứng mỗi mức và lời nhắc chia 2 buổi khi chọn mức tăng tốc.

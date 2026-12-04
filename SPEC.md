@@ -25,7 +25,7 @@ Nhiều trang (SPA có router). Thanh điều hướng dưới cùng trên đi�
 Menu điều hướng: điện thoại 5 mục chính: Hôm nay / Lộ trình / Luyện tập / Từ điển / Hồ sơ (Luyện tập gồm Ôn tập, Kiểm tra nhanh, Luyện lại lỗi sai và các kỹ năng). Máy tính: thanh bên đủ từng tính năng (Từ vựng, Ngữ pháp, Đọc & dịch, Viết, Nghe, Luyện tập, Kiểm tra nhanh, Ôn tập, Lỗi sai, Từ điển, Lộ trình, Hồ sơ, Cài đặt), trang Hôm nay toàn màn hình. (Chủ dự án yêu cầu 05/12/2026.)
 
 Các phần theo thứ tự:
-- Phần 1 Onboarding: chọn ngôn ngữ giao diện (VI/EN), chọn mục tiêu mỗi ngày (10/20/30/45 phút), chọn tỷ lệ học (ES/ZH xen kẽ theo ngày, hoặc cả hai mỗi ngày), bài kiểm tra xếp lớp tùy chọn, đăng nhập.
+- Phần 1 Onboarding: chọn ngôn ngữ giao diện (VI/EN), chọn mục tiêu mỗi ngày (10/20/30/45 phút, thêm 60/90 phút tăng tốc theo 10.9), chọn tỷ lệ học (ES/ZH xen kẽ theo ngày, hoặc cả hai mỗi ngày), bài kiểm tra xếp lớp tùy chọn, đăng nhập.
 - Phần 2 Hôm nay (trang chủ): nút check-in, chuỗi ngày, vòng tiến độ mục tiêu ngày, "Bài học hôm nay" (gói trộn: thẻ đến hạn ôn + từ mới + lỗi sai gần đây), linh vật chào theo giờ.
 - Phần 3 Lộ trình: hai bản đồ cấp độ dạng con đường (ES: Cách học + A1 → A2 → B1 → B2; ZH: Cách học → Pinyin nhập môn → Hán tự nhập môn → HSK1 → ... → HSK6). Mỗi cấp chia thành Unit, mỗi Unit có: Bài giảng ngữ pháp, Từ vựng, Chữ Hán của Unit (chỉ ZH), Đọc, Viết, Nghe, Bài kiểm tra Unit.
 - Phần 4 Màn hình bài học: chuỗi bài tập đa dạng (xem mục 5), thanh tiến độ, phản hồi đúng/sai tức thì kèm giải thích và "Mẹo cầu nối".
@@ -279,6 +279,8 @@ Mục này được ưu tiên nếu khác với các mục phía trên.
 10.5 Xếp giai đoạn: GĐ1 thêm linh vật, logo. GĐ2 thêm onboarding, huy hiệu, đếm ngược. GĐ3 thêm Từ điển, Đọc, Sổ ngữ pháp, khung bài xếp lớp. GĐ4 thêm gói offline, câu hỏi xếp lớp.
 10.6 Đăng nhập: ngoài link email, thêm mã số gửi qua email để gõ trong app đã cài ra màn hình chính.
 10.7 Từ mới mỗi ngày (ES/ZH khi học cả hai): 10 phút 4/3; 20 phút 7/5; 30 phút 10/8; 45 phút 15/12. Ngày chỉ học một tiếng thì dùng số của tiếng đó.
+
+10.9 Chế độ tăng tốc (chủ dự án duyệt 05/12/2026): thêm mục tiêu 60 phút (20/16 từ mới) và 90 phút (25/20). Khi chọn, cài đặt nhắc chia 2 buổi và giữ phần Ôn tập.
 10.8 Cách học nhanh hai thứ tiếng (duyệt 05/12/2026), làm theo thứ tự:
   (1) Kiểm tra cuối Unit 12 câu (từ vựng, nghe, ngữ pháp, xếp câu); đạt 80% mới mở Unit sau cùng thứ tiếng; thi thử cuối cấp sau.
   (2) Tiếng Trung bắt đầu bằng Pinyin + thanh điệu + Hán tự nhập môn; tiếng Tây Ban Nha vào Unit 1 ngay.
