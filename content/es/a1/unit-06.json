@@ -1,0 +1,867 @@
+{
+  "id": "es.a1.u06",
+  "lang": "es",
+  "level": "A1",
+  "unit": 6,
+  "title": {
+    "vi": "Thói quen hằng ngày",
+    "en": "Daily routine"
+  },
+  "words": [
+    {
+      "id": "es.a1.levantarse",
+      "conceptId": "get-up",
+      "word": "levantarse",
+      "vi": "thức dậy",
+      "en": "to get up",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Me levanto a las siete.",
+          "vi": "Tôi dậy lúc bảy giờ.",
+          "en": "I get up at seven."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "me levanto",
+          "te levantas",
+          "se levanta",
+          "nos levantamos",
+          "os levantáis",
+          "se levantan"
+        ]
+      },
+      "bridge": {
+        "vi": "Động từ phản thân có đuôi -se: chia động từ và đặt me, te, se... lên trước.",
+        "en": "Reflexive: me, te, se before the verb."
+      }
+    },
+    {
+      "id": "es.a1.ducharse",
+      "conceptId": "shower",
+      "word": "ducharse",
+      "vi": "tắm (vòi sen)",
+      "en": "to shower",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Me ducho por la mañana.",
+          "vi": "Tôi tắm vào buổi sáng.",
+          "en": "I shower in the morning."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "me ducho",
+          "te duchas",
+          "se ducha",
+          "nos duchamos",
+          "os ducháis",
+          "se duchan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.desayunar",
+      "conceptId": "breakfast",
+      "word": "desayunar",
+      "vi": "ăn sáng",
+      "en": "to have breakfast",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Desayuno en casa.",
+          "vi": "Tôi ăn sáng ở nhà.",
+          "en": "I have breakfast at home."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "desayuno",
+          "desayunas",
+          "desayuna",
+          "desayunamos",
+          "desayunáis",
+          "desayunan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.comer",
+      "conceptId": "eat",
+      "word": "comer",
+      "vi": "ăn; ăn trưa",
+      "en": "to eat; to have lunch",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Como con mis compañeros.",
+          "vi": "Tôi ăn trưa với đồng nghiệp.",
+          "en": "I have lunch with my colleagues."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "como",
+          "comes",
+          "come",
+          "comemos",
+          "coméis",
+          "comen"
+        ]
+      },
+      "bridge": {
+        "vi": "Ở Tây Ban Nha, comer còn có nghĩa là bữa trưa (khoảng 14 giờ).",
+        "en": "Also means lunch in Spain."
+      }
+    },
+    {
+      "id": "es.a1.cenar",
+      "conceptId": "dinner",
+      "word": "cenar",
+      "vi": "ăn tối",
+      "en": "to have dinner",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Cenamos a las nueve.",
+          "vi": "Chúng tôi ăn tối lúc chín giờ.",
+          "en": "We have dinner at nine."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "ceno",
+          "cenas",
+          "cena",
+          "cenamos",
+          "cenáis",
+          "cenan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.estudiar",
+      "conceptId": "study",
+      "word": "estudiar",
+      "vi": "học",
+      "en": "to study",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Estudio español por la tarde.",
+          "vi": "Tôi học tiếng Tây Ban Nha vào buổi chiều.",
+          "en": "I study Spanish in the afternoon."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "estudio",
+          "estudias",
+          "estudia",
+          "estudiamos",
+          "estudiáis",
+          "estudian"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.volver",
+      "conceptId": "return",
+      "word": "volver",
+      "vi": "trở về",
+      "en": "to go back",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Vuelvo a casa a las seis.",
+          "vi": "Tôi về nhà lúc sáu giờ.",
+          "en": "I go home at six."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "vuelvo",
+          "vuelves",
+          "vuelve",
+          "volvemos",
+          "volvéis",
+          "vuelven"
+        ]
+      },
+      "bridge": {
+        "vi": "o đổi thành ue, trừ nosotros và vosotros.",
+        "en": "o → ue except nosotros/vosotros."
+      }
+    },
+    {
+      "id": "es.a1.dormir",
+      "conceptId": "sleep",
+      "word": "dormir",
+      "vi": "ngủ",
+      "en": "to sleep",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Duermo ocho horas.",
+          "vi": "Tôi ngủ tám tiếng.",
+          "en": "I sleep eight hours."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "duermo",
+          "duermes",
+          "duerme",
+          "dormimos",
+          "dormís",
+          "duermen"
+        ]
+      },
+      "bridge": {
+        "vi": "Giống volver: o đổi thành ue.",
+        "en": "o → ue like volver."
+      }
+    },
+    {
+      "id": "es.a1.manana",
+      "conceptId": "morning",
+      "word": "mañana",
+      "vi": "buổi sáng",
+      "en": "morning",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Por la mañana estudio.",
+          "vi": "Buổi sáng tôi học.",
+          "en": "In the morning I study."
+        }
+      ],
+      "article": "la",
+      "bridge": {
+        "vi": "por la mañana = vào buổi sáng. Không có mạo từ, mañana còn nghĩa là ngày mai.",
+        "en": "Also \"tomorrow\"."
+      }
+    },
+    {
+      "id": "es.a1.tarde",
+      "conceptId": "afternoon",
+      "word": "tarde",
+      "vi": "buổi chiều",
+      "en": "afternoon",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Trabajo por la tarde.",
+          "vi": "Tôi làm việc buổi chiều.",
+          "en": "I work in the afternoon."
+        }
+      ],
+      "article": "la",
+      "gender": "f",
+      "bridge": {
+        "vi": "Làm trạng từ, tarde còn nghĩa là \"muộn\".",
+        "en": "Also means \"late\"."
+      }
+    },
+    {
+      "id": "es.a1.noche",
+      "conceptId": "evening",
+      "word": "noche",
+      "vi": "buổi tối, đêm",
+      "en": "night",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Por la noche veo la tele.",
+          "vi": "Buổi tối tôi xem ti vi.",
+          "en": "At night I watch TV."
+        }
+      ],
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a1.dia",
+      "conceptId": "day",
+      "word": "día",
+      "vi": "ngày",
+      "en": "day",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Es un día normal.",
+          "vi": "Một ngày bình thường.",
+          "en": "It's a normal day."
+        }
+      ],
+      "article": "el",
+      "gender": "m",
+      "bridge": {
+        "vi": "Tận cùng -a nhưng là giống ĐỰC: el día. Buenos días = chào buổi sáng.",
+        "en": "Masculine despite -a."
+      }
+    },
+    {
+      "id": "es.a1.semana",
+      "conceptId": "week",
+      "word": "semana",
+      "vi": "tuần",
+      "en": "week",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Trabajo cinco días a la semana.",
+          "vi": "Tôi làm năm ngày một tuần.",
+          "en": "I work five days a week."
+        }
+      ],
+      "article": "la"
+    },
+    {
+      "id": "es.a1.siempre",
+      "conceptId": "always",
+      "word": "siempre",
+      "vi": "luôn luôn",
+      "en": "always",
+      "pos": "adverb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Siempre desayuno café.",
+          "vi": "Tôi luôn uống cà phê buổi sáng.",
+          "en": "I always have coffee for breakfast."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.a-veces",
+      "conceptId": "sometimes",
+      "word": "a veces",
+      "vi": "thỉnh thoảng",
+      "en": "sometimes",
+      "pos": "phrase",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "A veces ceno en un restaurante.",
+          "vi": "Thỉnh thoảng tôi ăn tối ở nhà hàng.",
+          "en": "Sometimes I have dinner at a restaurant."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.nunca",
+      "conceptId": "never",
+      "word": "nunca",
+      "vi": "không bao giờ",
+      "en": "never",
+      "pos": "adverb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Nunca me levanto tarde.",
+          "vi": "Tôi không bao giờ dậy muộn.",
+          "en": "I never get up late."
+        }
+      ],
+      "bridge": {
+        "vi": "Đứng trước động từ thì không cần no.",
+        "en": "Before the verb, no \"no\" needed."
+      }
+    },
+    {
+      "id": "es.a1.despues",
+      "conceptId": "after",
+      "word": "después",
+      "vi": "sau đó",
+      "en": "after, then",
+      "pos": "adverb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Después voy a trabajar.",
+          "vi": "Sau đó tôi đi làm.",
+          "en": "Then I go to work."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.primero",
+      "conceptId": "first",
+      "word": "primero",
+      "vi": "trước tiên",
+      "en": "first",
+      "pos": "adverb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Primero me ducho.",
+          "vi": "Đầu tiên tôi tắm.",
+          "en": "First I shower."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.temprano",
+      "conceptId": "early",
+      "word": "temprano",
+      "vi": "sớm",
+      "en": "early",
+      "pos": "adverb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi padre se levanta temprano.",
+          "vi": "Bố tôi dậy sớm.",
+          "en": "My father gets up early."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.todos-los-dias",
+      "conceptId": "every-day",
+      "word": "todos los días",
+      "vi": "mỗi ngày",
+      "en": "every day",
+      "pos": "phrase",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Estudio español todos los días.",
+          "vi": "Ngày nào tôi cũng học tiếng Tây Ban Nha.",
+          "en": "I study Spanish every day."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.ver",
+      "conceptId": "watch",
+      "word": "ver",
+      "vi": "xem, nhìn",
+      "en": "to see, watch",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Veo la tele con mi familia.",
+          "vi": "Tôi xem ti vi với gia đình.",
+          "en": "I watch TV with my family."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "veo",
+          "ves",
+          "ve",
+          "vemos",
+          "veis",
+          "ven"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.libro",
+      "conceptId": "book",
+      "word": "libro",
+      "vi": "sách",
+      "en": "book",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Leo un libro por la noche.",
+          "vi": "Buổi tối tôi đọc sách.",
+          "en": "I read a book at night."
+        }
+      ],
+      "article": "el"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.a1.g.reflexivos",
+      "title": {
+        "vi": "Động từ phản thân: me levanto",
+        "en": "Reflexive verbs: me levanto"
+      },
+      "pattern": "me / te / se / nos / os / se + động từ đã chia",
+      "explain": {
+        "vi": "Động từ có đuôi -se (levantarse, ducharse, llamarse) là việc mình làm cho chính mình. Chia động từ như bình thường rồi đặt me, te, se, nos, os, se lên trước. Bạn đã gặp: me llamo.",
+        "en": "Reflexive pronoun before the conjugated verb, like me llamo."
+      },
+      "examples": [
+        {
+          "text": "Me levanto a las siete.",
+          "vi": "Tôi dậy lúc bảy giờ.",
+          "en": "I get up at seven."
+        },
+        {
+          "text": "¿A qué hora te duchas?",
+          "vi": "Bạn tắm lúc mấy giờ?",
+          "en": "What time do you shower?"
+        },
+        {
+          "text": "Mis padres se levantan temprano.",
+          "vi": "Bố mẹ tôi dậy sớm.",
+          "en": "My parents get up early."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Yo ",
+          "after": " levanto temprano.",
+          "answer": "me",
+          "options": [
+            "me",
+            "te",
+            "se"
+          ],
+          "vi": "Tôi dậy sớm.",
+          "en": "I get up early."
+        },
+        {
+          "type": "cloze",
+          "before": "Ana ",
+          "after": " ducha por la noche.",
+          "answer": "se",
+          "options": [
+            "se",
+            "me",
+            "te"
+          ],
+          "vi": "Ana tắm buổi tối.",
+          "en": "Ana showers at night."
+        },
+        {
+          "type": "order",
+          "text": "Nosotros nos levantamos tarde.",
+          "vi": "Chúng tôi dậy muộn.",
+          "en": "We get up late."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.o-ue",
+      "title": {
+        "vi": "Động từ đổi gốc o → ue",
+        "en": "Stem change o → ue"
+      },
+      "pattern": "volver → vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven",
+      "explain": {
+        "vi": "Một số động từ đổi o thành ue ở phần gốc khi được nhấn âm: volver, dormir, (sau này) poder, costar. nosotros và vosotros không đổi vì trọng âm rơi vào đuôi.",
+        "en": "o becomes ue in stressed stems; nosotros and vosotros keep o."
+      },
+      "examples": [
+        {
+          "text": "Vuelvo a casa a las cinco.",
+          "vi": "Tôi về nhà lúc năm giờ.",
+          "en": "I get home at five."
+        },
+        {
+          "text": "Mi hijo duerme mucho.",
+          "vi": "Con trai tôi ngủ nhiều.",
+          "en": "My son sleeps a lot."
+        },
+        {
+          "text": "Volvemos tarde.",
+          "vi": "Chúng tôi về muộn.",
+          "en": "We come back late."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Yo ",
+          "after": " siete horas.",
+          "answer": "duermo",
+          "options": [
+            "duermo",
+            "dormo"
+          ],
+          "vi": "Tôi ngủ bảy tiếng.",
+          "en": "I sleep seven hours."
+        },
+        {
+          "type": "cloze",
+          "before": "Nosotros ",
+          "after": " a las seis.",
+          "answer": "volvemos",
+          "options": [
+            "volvemos",
+            "vuelvemos"
+          ],
+          "vi": "Chúng tôi về lúc sáu giờ.",
+          "en": "We come back at six."
+        },
+        {
+          "type": "order",
+          "text": "Mi padre vuelve tarde.",
+          "vi": "Bố tôi về muộn.",
+          "en": "My father comes back late."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.frecuencia",
+      "title": {
+        "vi": "Bao lâu một lần, thứ tự việc làm",
+        "en": "Frequency and sequence"
+      },
+      "pattern": "siempre · todos los días · a veces · nunca · primero ..., después ...",
+      "explain": {
+        "vi": "Trạng từ tần suất thường đứng đầu hoặc ngay trước động từ. nunca đứng trước động từ thì không cần no. Kể thói quen theo thứ tự: primero (trước tiên), después (sau đó).",
+        "en": "Frequency adverbs before the verb; nunca needs no \"no\" there. Sequence with primero, después."
+      },
+      "examples": [
+        {
+          "text": "Siempre me levanto temprano.",
+          "vi": "Tôi luôn dậy sớm.",
+          "en": "I always get up early."
+        },
+        {
+          "text": "Nunca ceno tarde.",
+          "vi": "Tôi không bao giờ ăn tối muộn.",
+          "en": "I never have dinner late."
+        },
+        {
+          "text": "Primero desayuno y después estudio.",
+          "vi": "Tôi ăn sáng trước rồi học.",
+          "en": "First I have breakfast and then I study."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": " veo la tele.",
+          "answer": "Nunca",
+          "options": [
+            "Nunca",
+            "Siempre no"
+          ],
+          "vi": "Tôi không bao giờ xem ti vi.",
+          "en": "I never watch TV."
+        },
+        {
+          "type": "cloze",
+          "before": "Primero me ducho y ",
+          "after": " desayuno.",
+          "answer": "después",
+          "options": [
+            "después",
+            "primero"
+          ],
+          "vi": "Tôi tắm trước rồi ăn sáng.",
+          "en": "I shower and then have breakfast."
+        },
+        {
+          "type": "order",
+          "text": "A veces como en casa.",
+          "vi": "Thỉnh thoảng tôi ăn trưa ở nhà.",
+          "en": "Sometimes I have lunch at home."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.a1.r.rutina-dialogo",
+      "title": {
+        "vi": "Hội thoại: Một ngày của bạn",
+        "en": "Dialogue: Your day"
+      },
+      "lines": [
+        {
+          "text": "¿A qué hora te levantas?",
+          "vi": "Bạn dậy lúc mấy giờ?",
+          "en": "What time do you get up?",
+          "speaker": "Pablo"
+        },
+        {
+          "text": "Me levanto a las seis. Siempre estudio por la mañana.",
+          "vi": "Mình dậy lúc sáu giờ. Buổi sáng mình luôn học bài.",
+          "en": "At six. I always study in the morning.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "¡Qué temprano! Yo me levanto a las nueve.",
+          "vi": "Sớm thế! Mình dậy lúc chín giờ.",
+          "en": "So early! I get up at nine.",
+          "speaker": "Pablo"
+        },
+        {
+          "text": "¿Y trabajas por la tarde?",
+          "vi": "Thế bạn làm việc buổi chiều à?",
+          "en": "And do you work in the afternoon?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "Sí, trabajo en un restaurante. Vuelvo a casa muy tarde.",
+          "vi": "Ừ, mình làm ở nhà hàng. Về nhà rất muộn.",
+          "en": "Yes, at a restaurant. I get home very late.",
+          "speaker": "Pablo"
+        },
+        {
+          "text": "Entonces duermes poco.",
+          "vi": "Vậy là bạn ngủ ít nhỉ.",
+          "en": "So you sleep little.",
+          "speaker": "Lan"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Lan dậy lúc mấy giờ?",
+            "en": "When does Lan get up?"
+          },
+          "options": [
+            {
+              "vi": "6 giờ",
+              "en": "Six"
+            },
+            {
+              "vi": "9 giờ",
+              "en": "Nine"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Pablo làm việc ở đâu?",
+            "en": "Where does Pablo work?"
+          },
+          "options": [
+            {
+              "vi": "Bệnh viện",
+              "en": "Hospital"
+            },
+            {
+              "vi": "Nhà hàng",
+              "en": "Restaurant"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.r.un-dia",
+      "title": {
+        "vi": "Một ngày của Carmen",
+        "en": "Carmen's day"
+      },
+      "lines": [
+        {
+          "text": "Carmen es médica y vive en Sevilla.",
+          "vi": "Carmen là bác sĩ, sống ở Sevilla.",
+          "en": "Carmen is a doctor and lives in Seville."
+        },
+        {
+          "text": "Todos los días se levanta a las siete.",
+          "vi": "Ngày nào cô cũng dậy lúc bảy giờ.",
+          "en": "Every day she gets up at seven."
+        },
+        {
+          "text": "Primero se ducha y después desayuna café con pan.",
+          "vi": "Đầu tiên cô tắm, sau đó ăn sáng cà phê với bánh mì.",
+          "en": "First she showers and then has coffee and bread."
+        },
+        {
+          "text": "Trabaja en el hospital y come a las dos.",
+          "vi": "Cô làm ở bệnh viện và ăn trưa lúc hai giờ.",
+          "en": "She works at the hospital and has lunch at two."
+        },
+        {
+          "text": "Por la noche cena con su familia y lee un libro.",
+          "vi": "Buổi tối cô ăn tối với gia đình và đọc sách.",
+          "en": "In the evening she has dinner with her family and reads."
+        },
+        {
+          "text": "Nunca ve la tele.",
+          "vi": "Cô không bao giờ xem ti vi.",
+          "en": "She never watches TV."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Carmen làm gì đầu tiên sau khi dậy?",
+            "en": "What does Carmen do first?"
+          },
+          "options": [
+            {
+              "vi": "Ăn sáng",
+              "en": "Have breakfast"
+            },
+            {
+              "vi": "Tắm",
+              "en": "Shower"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Buổi tối Carmen làm gì?",
+            "en": "What does she do in the evening?"
+          },
+          "options": [
+            {
+              "vi": "Xem ti vi",
+              "en": "Watch TV"
+            },
+            {
+              "vi": "Đọc sách",
+              "en": "Read a book"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

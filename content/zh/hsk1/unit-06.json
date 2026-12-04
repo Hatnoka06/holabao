@@ -1,0 +1,933 @@
+{
+  "id": "zh.hsk1.u06",
+  "lang": "zh",
+  "level": 1,
+  "unit": 6,
+  "title": {
+    "vi": "Thói quen hằng ngày",
+    "en": "Daily routine"
+  },
+  "words": [
+    {
+      "id": "zh.hsk1.qichuang",
+      "conceptId": "get-up",
+      "hanzi": "起床",
+      "pinyin": "qǐchuáng",
+      "hanViet": "khởi sàng",
+      "vi": "thức dậy",
+      "en": "to get up",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我每天很早起床。",
+          "pinyin": "Wǒ měitiān hěn zǎo qǐchuáng.",
+          "vi": "Ngày nào tôi cũng dậy sớm.",
+          "en": "I get up early every day."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"khởi sàng\": rời giường.",
+        "en": "Literally \"rise from bed\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.chi",
+      "conceptId": "eat",
+      "hanzi": "吃",
+      "pinyin": "chī",
+      "hanViet": "ngật",
+      "vi": "ăn",
+      "en": "to eat",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你吃饭了吗？",
+          "pinyin": "Nǐ chī fàn le ma?",
+          "vi": "Bạn ăn cơm chưa?",
+          "en": "Have you eaten?"
+        }
+      ],
+      "bridge": {
+        "vi": "\"Ăn cơm chưa?\" cũng là câu chào thân mật, giống tiếng Việt.",
+        "en": "Also a friendly greeting."
+      }
+    },
+    {
+      "id": "zh.hsk1.fan",
+      "conceptId": "meal",
+      "hanzi": "饭",
+      "pinyin": "fàn",
+      "hanViet": "phạn",
+      "vi": "cơm, bữa ăn",
+      "en": "meal, rice",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们一起吃饭吧。",
+          "pinyin": "Wǒmen yìqǐ chī fàn ba.",
+          "vi": "Chúng mình cùng ăn cơm đi.",
+          "en": "Let's eat together."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"phạn\". 吃饭 = ăn cơm, ăn bữa nói chung.",
+        "en": "吃饭 = to have a meal."
+      }
+    },
+    {
+      "id": "zh.hsk1.zaoshang",
+      "conceptId": "morning",
+      "hanzi": "早上",
+      "pinyin": "zǎoshang",
+      "hanViet": "tảo thượng",
+      "vi": "buổi sáng",
+      "en": "morning",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "早上我学习汉语。",
+          "pinyin": "Zǎoshang wǒ xuéxí Hànyǔ.",
+          "vi": "Buổi sáng tôi học tiếng Trung.",
+          "en": "In the morning I study Chinese."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.zhongwu",
+      "conceptId": "noon",
+      "hanzi": "中午",
+      "pinyin": "zhōngwǔ",
+      "hanViet": "trung ngọ",
+      "vi": "buổi trưa",
+      "en": "noon",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "中午我在学校吃饭。",
+          "pinyin": "Zhōngwǔ wǒ zài xuéxiào chī fàn.",
+          "vi": "Buổi trưa tôi ăn ở trường.",
+          "en": "At noon I eat at school."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"trung ngọ\": giờ ngọ là buổi trưa.",
+        "en": "\"Ngọ\" is noon."
+      }
+    },
+    {
+      "id": "zh.hsk1.xiawu",
+      "conceptId": "afternoon",
+      "hanzi": "下午",
+      "pinyin": "xiàwǔ",
+      "hanViet": "hạ ngọ",
+      "vi": "buổi chiều",
+      "en": "afternoon",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "下午我去工作。",
+          "pinyin": "Xiàwǔ wǒ qù gōngzuò.",
+          "vi": "Buổi chiều tôi đi làm.",
+          "en": "In the afternoon I go to work."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.wanshang",
+      "conceptId": "evening",
+      "hanzi": "晚上",
+      "pinyin": "wǎnshang",
+      "hanViet": "vãn thượng",
+      "vi": "buổi tối",
+      "en": "evening",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "晚上我看电视。",
+          "pinyin": "Wǎnshang wǒ kàn diànshì.",
+          "vi": "Buổi tối tôi xem ti vi.",
+          "en": "In the evening I watch TV."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.shuijiao",
+      "conceptId": "sleep",
+      "hanzi": "睡觉",
+      "pinyin": "shuìjiào",
+      "hanViet": "thụy giác",
+      "vi": "ngủ",
+      "en": "to sleep",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我很累，我去睡觉了。",
+          "pinyin": "Wǒ hěn lèi, wǒ qù shuìjiào le.",
+          "vi": "Tôi mệt rồi, tôi đi ngủ đây.",
+          "en": "I'm tired, I'm going to bed."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.xuexi",
+      "conceptId": "study",
+      "hanzi": "学习",
+      "pinyin": "xuéxí",
+      "hanViet": "học tập",
+      "vi": "học",
+      "en": "to study",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我每天学习汉语。",
+          "pinyin": "Wǒ měitiān xuéxí Hànyǔ.",
+          "vi": "Ngày nào tôi cũng học tiếng Trung.",
+          "en": "I study Chinese every day."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt: \"học tập\".",
+        "en": "Identical to \"học tập\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.hui-return",
+      "conceptId": "return",
+      "hanzi": "回",
+      "pinyin": "huí",
+      "hanViet": "hồi",
+      "vi": "về",
+      "en": "to return",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我下午五点回家。",
+          "pinyin": "Wǒ xiàwǔ wǔ diǎn huí jiā.",
+          "vi": "Tôi về nhà lúc năm giờ chiều.",
+          "en": "I go home at five pm."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"hồi\" như hồi hương. 回家 = về nhà.",
+        "en": "回家 = go home."
+      }
+    },
+    {
+      "id": "zh.hsk1.meitian",
+      "conceptId": "every-day",
+      "hanzi": "每天",
+      "pinyin": "měitiān",
+      "hanViet": "mỗi thiên",
+      "vi": "mỗi ngày",
+      "en": "every day",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他每天都很忙。",
+          "pinyin": "Tā měitiān dōu hěn máng.",
+          "vi": "Ngày nào anh ấy cũng bận.",
+          "en": "He is busy every day."
+        }
+      ],
+      "bridge": {
+        "vi": "Thường đi với 都: 每天都 ...",
+        "en": "Often with 都."
+      }
+    },
+    {
+      "id": "zh.hsk1.xian",
+      "conceptId": "first",
+      "hanzi": "先",
+      "pinyin": "xiān",
+      "hanViet": "tiên",
+      "vi": "trước",
+      "en": "first",
+      "pos": "adverb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我先吃饭。",
+          "pinyin": "Wǒ xiān chī fàn.",
+          "vi": "Tôi ăn cơm trước.",
+          "en": "I'll eat first."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"tiên\" như tiên phong.",
+        "en": "Like \"tiên phong\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.ranhou",
+      "conceptId": "after",
+      "hanzi": "然后",
+      "pinyin": "ránhòu",
+      "hanViet": "nhiên hậu",
+      "vi": "sau đó",
+      "en": "then",
+      "pos": "adverb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我先起床，然后吃饭。",
+          "pinyin": "Wǒ xiān qǐchuáng, ránhòu chī fàn.",
+          "vi": "Tôi dậy trước, rồi ăn cơm.",
+          "en": "I get up first, then eat."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.shangban",
+      "conceptId": "go-to-work",
+      "hanzi": "上班",
+      "pinyin": "shàngbān",
+      "hanViet": "thượng ban",
+      "vi": "đi làm",
+      "en": "to go to work",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "爸爸早上去上班。",
+          "pinyin": "Bàba zǎoshang qù shàngbān.",
+          "vi": "Bố đi làm vào buổi sáng.",
+          "en": "Dad goes to work in the morning."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.xiaban",
+      "conceptId": "finish-work",
+      "hanzi": "下班",
+      "pinyin": "xiàbān",
+      "hanViet": "hạ ban",
+      "vi": "tan làm",
+      "en": "to finish work",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "妈妈下班很晚。",
+          "pinyin": "Māma xiàbān hěn wǎn.",
+          "vi": "Mẹ tan làm rất muộn.",
+          "en": "Mum finishes work late."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.kan",
+      "conceptId": "watch",
+      "hanzi": "看",
+      "pinyin": "kàn",
+      "hanViet": "khán",
+      "vi": "xem, nhìn, đọc",
+      "en": "to look, watch, read",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我常常看书。",
+          "pinyin": "Wǒ chángcháng kàn shū.",
+          "vi": "Tôi thường đọc sách.",
+          "en": "I often read."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"khán\" như khán giả. 看书 = đọc sách.",
+        "en": "看书 = to read."
+      }
+    },
+    {
+      "id": "zh.hsk1.shu",
+      "conceptId": "book",
+      "hanzi": "书",
+      "pinyin": "shū",
+      "hanViet": "thư",
+      "vi": "sách",
+      "en": "book",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是我的书。",
+          "pinyin": "Zhè shì wǒ de shū.",
+          "vi": "Đây là sách của tôi.",
+          "en": "This is my book."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"thư\" như thư viện.",
+        "en": "Like \"thư viện\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.dianshi",
+      "conceptId": "tv",
+      "hanzi": "电视",
+      "pinyin": "diànshì",
+      "hanViet": "điện thị",
+      "vi": "ti vi",
+      "en": "television",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "晚上我们一起看电视。",
+          "pinyin": "Wǎnshang wǒmen yìqǐ kàn diànshì.",
+          "vi": "Buổi tối chúng tôi cùng xem ti vi.",
+          "en": "In the evening we watch TV together."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"điện thị\" (điện + nhìn).",
+        "en": "\"Electric\" + \"view\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.changchang",
+      "conceptId": "often",
+      "hanzi": "常常",
+      "pinyin": "chángcháng",
+      "hanViet": "thường thường",
+      "vi": "thường",
+      "en": "often",
+      "pos": "adverb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我常常去公园。",
+          "pinyin": "Wǒ chángcháng qù gōngyuán.",
+          "vi": "Tôi thường đi công viên.",
+          "en": "I often go to the park."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"thường thường\". Đứng trước động từ.",
+        "en": "Before the verb."
+      }
+    },
+    {
+      "id": "zh.hsk1.zao",
+      "conceptId": "early",
+      "hanzi": "早",
+      "pinyin": "zǎo",
+      "hanViet": "tảo",
+      "vi": "sớm",
+      "en": "early",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你起床很早。",
+          "pinyin": "Nǐ qǐchuáng hěn zǎo.",
+          "vi": "Bạn dậy sớm thật.",
+          "en": "You get up early."
+        }
+      ],
+      "bridge": {
+        "vi": "早 một mình cũng là câu chào buổi sáng.",
+        "en": "Also \"good morning\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.wan",
+      "conceptId": "late",
+      "hanzi": "晚",
+      "pinyin": "wǎn",
+      "hanViet": "vãn",
+      "vi": "muộn",
+      "en": "late",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "太晚了，我们回家吧。",
+          "pinyin": "Tài wǎn le, wǒmen huí jiā ba.",
+          "vi": "Muộn quá rồi, mình về nhà thôi.",
+          "en": "It's too late, let's go home."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.yiqi",
+      "conceptId": "together",
+      "hanzi": "一起",
+      "pinyin": "yìqǐ",
+      "hanViet": "nhất khởi",
+      "vi": "cùng nhau",
+      "en": "together",
+      "pos": "adverb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们一起学习吧。",
+          "pinyin": "Wǒmen yìqǐ xuéxí ba.",
+          "vi": "Chúng mình cùng học nhé.",
+          "en": "Let's study together."
+        }
+      ],
+      "bridge": {
+        "vi": "Đứng trước động từ: 一起吃饭 = cùng ăn.",
+        "en": "Before the verb."
+      }
+    },
+    {
+      "id": "zh.hsk1.ba-particle",
+      "conceptId": "suggest",
+      "hanzi": "吧",
+      "pinyin": "ba",
+      "hanViet": "ba",
+      "vi": "(nhé, đi: rủ rê)",
+      "en": "suggestion particle",
+      "pos": "particle",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们去公园吧。",
+          "pinyin": "Wǒmen qù gōngyuán ba.",
+          "vi": "Mình đi công viên đi.",
+          "en": "Let's go to the park."
+        }
+      ],
+      "bridge": {
+        "vi": "Cuối câu để rủ rê hoặc đề nghị, giống \"nhé\", \"đi\".",
+        "en": "Like \"let's\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.dian",
+      "conceptId": "oclock",
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "hanViet": "điểm",
+      "vi": "giờ (đồng hồ)",
+      "en": "o'clock",
+      "pos": "measure",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我七点起床。",
+          "pinyin": "Wǒ qī diǎn qǐchuáng.",
+          "vi": "Tôi dậy lúc bảy giờ.",
+          "en": "I get up at seven."
+        }
+      ],
+      "bridge": {
+        "vi": "Số + 点 = mấy giờ. Giờ đứng TRƯỚC động từ: 七点起床.",
+        "en": "Time goes before the verb."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk1.g.time-first",
+      "title": {
+        "vi": "Thời gian đứng trước động từ",
+        "en": "Time comes before the verb"
+      },
+      "pattern": "Chủ ngữ + thời gian + (在 nơi chốn) + động từ · Thời gian + chủ ngữ + động từ",
+      "explain": {
+        "vi": "Tiếng Việt hay nói \"tôi dậy lúc bảy giờ\", tiếng Trung đưa thời gian lên TRƯỚC động từ: 我七点起床. Thời gian cũng có thể đứng đầu câu. Thứ tự đầy đủ: ai + khi nào + ở đâu + làm gì.",
+        "en": "Order: who + when + where + what. Time can also open the sentence."
+      },
+      "examples": [
+        {
+          "text": "我七点起床。",
+          "pinyin": "Wǒ qī diǎn qǐchuáng.",
+          "vi": "Tôi dậy lúc bảy giờ.",
+          "en": "I get up at seven."
+        },
+        {
+          "text": "中午我在学校吃饭。",
+          "pinyin": "Zhōngwǔ wǒ zài xuéxiào chī fàn.",
+          "vi": "Buổi trưa tôi ăn ở trường.",
+          "en": "At noon I eat at school."
+        },
+        {
+          "text": "他晚上十点睡觉。",
+          "pinyin": "Tā wǎnshang shí diǎn shuìjiào.",
+          "vi": "Anh ấy ngủ lúc mười giờ tối.",
+          "en": "He goes to bed at ten at night."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我",
+          "after": "学习汉语。",
+          "answer": "早上",
+          "options": [
+            "早上",
+            "很",
+            "都"
+          ],
+          "vi": "Buổi sáng tôi học tiếng Trung.",
+          "en": "I study Chinese in the morning."
+        },
+        {
+          "type": "order",
+          "text": "我晚上看电视。",
+          "vi": "Buổi tối tôi xem ti vi.",
+          "en": "I watch TV in the evening."
+        },
+        {
+          "type": "order",
+          "text": "妈妈六点起床。",
+          "vi": "Mẹ dậy lúc sáu giờ.",
+          "en": "Mum gets up at six."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.xian-ranhou",
+      "title": {
+        "vi": "Trước ... rồi ...: 先 ... 然后 ...",
+        "en": "First ... then ...: 先 ... 然后 ..."
+      },
+      "pattern": "先 + việc 1，然后 + việc 2",
+      "explain": {
+        "vi": "Kể thứ tự việc làm: 先 (trước) đứng trước động từ thứ nhất, 然后 (sau đó) mở đầu vế sau.",
+        "en": "先 before the first verb, 然后 starts the second part."
+      },
+      "examples": [
+        {
+          "text": "我先起床，然后吃饭。",
+          "pinyin": "Wǒ xiān qǐchuáng, ránhòu chī fàn.",
+          "vi": "Tôi dậy trước rồi ăn cơm.",
+          "en": "I get up, then eat."
+        },
+        {
+          "text": "他先回家，然后去公园。",
+          "pinyin": "Tā xiān huí jiā, ránhòu qù gōngyuán.",
+          "vi": "Anh ấy về nhà trước rồi đi công viên.",
+          "en": "He goes home first, then to the park."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我",
+          "after": "学习，然后看电视。",
+          "answer": "先",
+          "options": [
+            "先",
+            "然后",
+            "都"
+          ],
+          "vi": "Tôi học trước rồi xem ti vi.",
+          "en": "I study first, then watch TV."
+        },
+        {
+          "type": "cloze",
+          "before": "我先吃饭，",
+          "after": "睡觉。",
+          "answer": "然后",
+          "options": [
+            "然后",
+            "先",
+            "也"
+          ],
+          "vi": "Tôi ăn cơm rồi đi ngủ.",
+          "en": "I eat, then sleep."
+        },
+        {
+          "type": "order",
+          "text": "我们先吃饭吧。",
+          "vi": "Mình ăn cơm trước đi.",
+          "en": "Let's eat first."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.meitian",
+      "title": {
+        "vi": "Thói quen: 每天 ... 都, 常常, 吧",
+        "en": "Habits: 每天 ... 都, 常常, and 吧"
+      },
+      "pattern": "每天 + (chủ ngữ) + 都 + động từ · 常常 + động từ · ... 吧 (rủ rê)",
+      "explain": {
+        "vi": "每天 (mỗi ngày) thường đi với 都 trước động từ. 常常 (thường) đứng ngay trước động từ. Thêm 吧 cuối câu để rủ: 一起吃饭吧 = cùng ăn đi.",
+        "en": "每天 pairs with 都; 常常 before the verb; 吧 at the end suggests."
+      },
+      "examples": [
+        {
+          "text": "我每天都学习汉语。",
+          "pinyin": "Wǒ měitiān dōu xuéxí Hànyǔ.",
+          "vi": "Ngày nào tôi cũng học tiếng Trung.",
+          "en": "I study Chinese every day."
+        },
+        {
+          "text": "他常常很晚回家。",
+          "pinyin": "Tā chángcháng hěn wǎn huí jiā.",
+          "vi": "Anh ấy thường về nhà muộn.",
+          "en": "He often comes home late."
+        },
+        {
+          "text": "我们一起去吧。",
+          "pinyin": "Wǒmen yìqǐ qù ba.",
+          "vi": "Chúng mình cùng đi nhé.",
+          "en": "Let's go together."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我每天",
+          "after": "六点起床。",
+          "answer": "都",
+          "options": [
+            "都",
+            "也",
+            "很"
+          ],
+          "vi": "Ngày nào tôi cũng dậy lúc sáu giờ.",
+          "en": "I get up at six every day."
+        },
+        {
+          "type": "cloze",
+          "before": "我们一起看书",
+          "after": "。",
+          "answer": "吧",
+          "options": [
+            "吧",
+            "吗",
+            "呢"
+          ],
+          "vi": "Mình cùng đọc sách nhé.",
+          "en": "Let's read together."
+        },
+        {
+          "type": "order",
+          "text": "我常常去银行。",
+          "vi": "Tôi thường đi ngân hàng.",
+          "en": "I often go to the bank."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk1.r.ji-dian",
+      "title": {
+        "vi": "Hội thoại: Bạn dậy lúc mấy giờ?",
+        "en": "Dialogue: When do you get up?"
+      },
+      "lines": [
+        {
+          "text": "你每天几点起床？",
+          "pinyin": "Nǐ měitiān jǐ diǎn qǐchuáng?",
+          "vi": "Hằng ngày bạn dậy lúc mấy giờ?",
+          "en": "What time do you get up every day?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "我六点起床。你呢？",
+          "pinyin": "Wǒ liù diǎn qǐchuáng. Nǐ ne?",
+          "vi": "Mình dậy lúc sáu giờ. Còn bạn?",
+          "en": "At six. And you?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "我九点起床。我晚上工作，睡觉很晚。",
+          "pinyin": "Wǒ jiǔ diǎn qǐchuáng. Wǒ wǎnshang gōngzuò, shuìjiào hěn wǎn.",
+          "vi": "Mình dậy lúc chín giờ. Mình làm buổi tối nên ngủ muộn.",
+          "en": "At nine. I work in the evening, so I sleep late.",
+          "speaker": "Minh"
+        },
+        {
+          "text": "你早上做什么？",
+          "pinyin": "Nǐ zǎoshang zuò shénme?",
+          "vi": "Buổi sáng bạn làm gì?",
+          "en": "What do you do in the morning?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "我先吃饭，然后看书。",
+          "pinyin": "Wǒ xiān chī fàn, ránhòu kàn shū.",
+          "vi": "Mình ăn trước, rồi đọc sách.",
+          "en": "I eat first, then read.",
+          "speaker": "Minh"
+        },
+        {
+          "text": "中午我们一起吃饭吧！",
+          "pinyin": "Zhōngwǔ wǒmen yìqǐ chī fàn ba!",
+          "vi": "Trưa nay mình ăn cùng nhau nhé!",
+          "en": "Let's have lunch together!",
+          "speaker": "Lan"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Minh dậy lúc mấy giờ?",
+            "en": "When does Minh get up?"
+          },
+          "options": [
+            {
+              "vi": "6 giờ",
+              "en": "Six"
+            },
+            {
+              "vi": "9 giờ",
+              "en": "Nine"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Vì sao Minh ngủ muộn?",
+            "en": "Why does Minh sleep late?"
+          },
+          "options": [
+            {
+              "vi": "Làm việc buổi tối",
+              "en": "He works evenings"
+            },
+            {
+              "vi": "Xem ti vi",
+              "en": "He watches TV"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Lan rủ Minh làm gì?",
+            "en": "What does Lan suggest?"
+          },
+          "options": [
+            {
+              "vi": "Cùng ăn trưa",
+              "en": "Lunch together"
+            },
+            {
+              "vi": "Cùng đi công viên",
+              "en": "The park"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.r.yi-tian",
+      "title": {
+        "vi": "Một ngày của bố",
+        "en": "Dad's day"
+      },
+      "lines": [
+        {
+          "text": "我爸爸是老师。",
+          "pinyin": "Wǒ bàba shì lǎoshī.",
+          "vi": "Bố tôi là giáo viên.",
+          "en": "My dad is a teacher."
+        },
+        {
+          "text": "他每天早上六点起床。",
+          "pinyin": "Tā měitiān zǎoshang liù diǎn qǐchuáng.",
+          "vi": "Sáng nào bố cũng dậy lúc sáu giờ.",
+          "en": "He gets up at six every morning."
+        },
+        {
+          "text": "他先吃饭，然后七点去上班。",
+          "pinyin": "Tā xiān chī fàn, ránhòu qī diǎn qù shàngbān.",
+          "vi": "Bố ăn sáng rồi bảy giờ đi làm.",
+          "en": "He eats, then goes to work at seven."
+        },
+        {
+          "text": "中午他在学校吃饭，下午五点下班。",
+          "pinyin": "Zhōngwǔ tā zài xuéxiào chī fàn, xiàwǔ wǔ diǎn xiàbān.",
+          "vi": "Trưa bố ăn ở trường, năm giờ chiều tan làm.",
+          "en": "He has lunch at school and finishes at five."
+        },
+        {
+          "text": "晚上他常常看书，十点睡觉。",
+          "pinyin": "Wǎnshang tā chángcháng kàn shū, shí diǎn shuìjiào.",
+          "vi": "Buổi tối bố thường đọc sách, mười giờ đi ngủ.",
+          "en": "In the evening he often reads and sleeps at ten."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Bố đi làm lúc mấy giờ?",
+            "en": "When does dad go to work?"
+          },
+          "options": [
+            {
+              "vi": "6 giờ",
+              "en": "Six"
+            },
+            {
+              "vi": "7 giờ",
+              "en": "Seven"
+            },
+            {
+              "vi": "5 giờ",
+              "en": "Five"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Buổi tối bố thường làm gì?",
+            "en": "What does dad often do in the evening?"
+          },
+          "options": [
+            {
+              "vi": "Xem ti vi",
+              "en": "Watch TV"
+            },
+            {
+              "vi": "Đọc sách",
+              "en": "Read"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
