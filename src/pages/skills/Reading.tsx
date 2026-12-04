@@ -5,11 +5,12 @@ import Pinyin from '../../components/Pinyin'
 import { ChoiceQuestion, OrderQuestion } from '../../components/Question'
 import { usePick } from '../../components/Sentence'
 import Series from '../../components/Series'
-import Speak from '../../components/Speak'
+import Speak, { voiceLang } from '../../components/Speak'
 import { htmlLang, useMeaning } from '../../components/WordCard'
 import { entries, zhWords, type Entry } from '../../content'
 import type { Unit } from '../../content/schema'
 import { recordPractice } from '../../lib/db'
+import { speak } from '../../lib/tts'
 import { tokens } from '../../lib/sentences'
 import { fold } from '../../lib/text'
 import { useSettings } from '../../settings'
@@ -105,7 +106,10 @@ export default function Reading({ unit }: { unit: Unit }) {
                     <span key={i} className={space}>
                       {before}
                       {entry ? (
-                        <button type="button" onClick={() => setWord(entry)} className={`word -mx-0.5 min-h-11 rounded-md px-0.5 underline decoration-accent decoration-dotted underline-offset-4 ${word?.id === entry.id ? 'bg-accent/20' : ''}`}>
+                        <button type="button" onClick={() => {
+                          setWord(entry)
+                          speak(core, voiceLang(unit.lang))
+                        }} className={`word -mx-0.5 min-h-11 rounded-md px-0.5 underline decoration-accent decoration-dotted underline-offset-4 ${word?.id === entry.id ? 'bg-accent/20' : ''}`}>
                           {core}
                         </button>
                       ) : (

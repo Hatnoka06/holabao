@@ -201,6 +201,21 @@ button:active:not(:disabled) {
   animation: shake 0.28s ease-in-out;
 }
 
+/* Từ / nút đang được đọc: viền và nền nổi bật (tắt khi đọc xong) */
+@keyframes speaking {
+  50% {
+    box-shadow: 0 0 0 7px color-mix(in srgb, var(--c-primary) 22%, transparent);
+  }
+}
+[data-speaking] {
+  border-color: var(--c-primary) !important;
+  outline: 3px solid var(--c-primary);
+  outline-offset: 2px;
+  background-color: color-mix(in srgb, var(--c-primary) 14%, transparent);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--c-primary) 18%, transparent);
+  animation: speaking 0.9s ease-in-out infinite;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
