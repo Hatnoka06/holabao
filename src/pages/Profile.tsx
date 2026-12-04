@@ -48,7 +48,7 @@ export default function Profile() {
       <dl className="grid grid-cols-2 gap-3">
         {stats.map(([label, value, icon]) => (
           <Card key={label}>
-            <Icon name={String(icon)} size={40} className="chip rounded-xl" />
+            <Icon name={String(icon)} size={48} />
             <dt>{label}</dt>
             <dd className="num text-3xl font-bold">{value}</dd>
           </Card>
@@ -66,7 +66,7 @@ export default function Profile() {
       </Card>
       <p>{t('localOnly')}</p>
       <button type="button" className={outline} onClick={() => void download()}>{t('exportData')}</button>
-      <Link to="/settings" className={primary}><Icon name="settings" size={32} className="chip mr-2 rounded-lg" />{t('settings')}</Link>
+      <Link to="/settings" className={primary}><Icon name="settings" size={36} className="mr-2" />{t('settings')}</Link>
     </Page>
   )
 }

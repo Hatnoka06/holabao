@@ -33,7 +33,7 @@ export default function Layout() {
                 end={to === '/'}
                 className="navlink flex min-h-14 flex-col items-center justify-center gap-0.5 rounded-2xl text-xs font-bold md:min-h-12 md:flex-row md:justify-start md:gap-3 md:px-3 md:text-base"
               >
-                <Icon name={icon} size={30} className="chip rounded-lg" />
+                <Icon name={icon} size={36} />
                 {t(key)}
               </NavLink>
             </li>

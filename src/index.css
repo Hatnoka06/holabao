@@ -62,8 +62,15 @@ h3,
 }
 
 /* Icon brand viền nâu: trên nền tối đặt lên ô sáng cho rõ */
+.chip {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 30%;
+}
 .dark .chip {
-  background: var(--c-bg-light);
+  background: var(--c-bao);
 }
 
 .selected .text-tone-1 {

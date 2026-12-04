@@ -68,7 +68,7 @@ export default function Today() {
         <div className="flex flex-col gap-4">
           <Card>
             <div className="flex items-center gap-3">
-              <Icon name="streak" size={44} className="chip rounded-xl" />
+              <Icon name="streak" size={52} />
               <p>
                 <span className="num text-3xl font-bold">{days}</span> <span className="font-bold">{t('streak').toLowerCase()}</span>
                 <span className="block text-sm text-text-muted">{t(checkedIn ? 'checkedIn' : 'notCheckedIn')}</span>
@@ -90,7 +90,7 @@ export default function Today() {
               ))}
             </ol>
             <div className="mt-4 flex items-center gap-3">
-              <Icon name="daily-goal" size={36} className="chip rounded-xl" />
+              <Icon name="daily-goal" size={44} />
               <div className="h-3 flex-1 overflow-hidden rounded-full bg-line" role="progressbar" aria-label={t('dailyGoal')} aria-valuemin={0} aria-valuemax={goal} aria-valuenow={Math.min(goal, Math.floor((log?.seconds ?? 0) / 60))}>
                 <div className="h-full rounded-full bg-accent" style={{ width: `${Math.min(100, ((log?.seconds ?? 0) / 60 / goal) * 100)}%` }} />
               </div>
@@ -111,7 +111,7 @@ export default function Today() {
               {plan.map((item) => (
                 <li key={item.id}>
                   <Link to={item.to} className={`flex min-h-16 items-center gap-3 rounded-tile border-2 p-3 ${item === next && !item.done ? 'border-accent' : 'border-line'}`}>
-                    <Icon name={item.icon} size={44} className="chip rounded-xl" />
+                    <Icon name={item.icon} size={52} />
                     <span className="min-w-0 flex-1">
                       <span className="block font-extrabold">{t(item.id === 'review' ? 'planReview' : 'planNew')}</span>
                       <span className="block text-sm text-text-muted">

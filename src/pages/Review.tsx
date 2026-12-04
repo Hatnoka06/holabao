@@ -38,7 +38,7 @@ export default function Review() {
       )}
       {mistakes.length > 0 && (
         <Card>
-          <h2 className="mb-2 flex items-center gap-2 text-xl font-semibold"><Icon name="mistakes" size={40} className="chip rounded-xl" />{t('mistakeBook')}</h2>
+          <h2 className="mb-2 flex items-center gap-2 text-xl font-semibold"><Icon name="mistakes" size={48} />{t('mistakeBook')}</h2>
           <ul className="flex flex-col gap-2">
             {mistakes.map((m) => {
               const entry = byId.get(m.wordId)

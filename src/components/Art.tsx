@@ -25,8 +25,11 @@ export default function Art({ name, size, className = '' }: { name: string; size
   )
 }
 
-export const Icon = ({ name, size = 32, className }: { name: string; size?: number; className?: string }) => (
-  <Art name={`icons/${name}`} size={size} className={className} />
+/** `size` là cạnh của ô; icon chiếm 75%. Nền ô chỉ hiện ở chế độ tối (xem .chip trong index.css) */
+export const Icon = ({ name, size = 40, className = '' }: { name: string; size?: number; className?: string }) => (
+  <span className={`chip ${className}`} style={{ width: size, height: size }}>
+    <Art name={`icons/${name}`} size={size * 0.75} />
+  </span>
 )
 
 /** Tiếng Trung dùng Bao, tiếng Tây Ban Nha dùng Churro */

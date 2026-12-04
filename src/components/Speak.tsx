@@ -17,7 +17,7 @@ export default function Speak({ text, lang, big }: { text: string; lang: 'es' | 
         onClick={() => setMissing(!speak(text, voiceLang(lang)))}
         className={`flex items-center justify-center rounded-full border-2 border-line ${big ? 'size-20' : 'size-11'}`}
       >
-        <Icon name="listening" size={big ? 52 : 30} className="chip rounded-full" />
+        <Icon name="listening" size={big ? 64 : 40} />
       </button>
       {missing && <span role="alert" className="text-sm">{t('noVoice')}</span>}
     </span>
