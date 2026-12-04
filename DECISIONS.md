@@ -18,3 +18,4 @@
 - Icon cài app dùng `app-icon.svg`; web chưa đổi được icon đã cài theo sáng/tối nên `app-icon-dark.svg` chỉ dùng làm favicon khi app ở chế độ tối.
 - 05/12/2026, chủ dự án chốt: thay `color.tone` trong tokens.json bằng bộ sáng/tối riêng (khác file zip brand kit gốc trong `Claude outputs/`).
 - Cập nhật PWA kiểu hỏi trước (`registerType: prompt`). Cache vỏ app của bản cũ được xóa khi bản mới kích hoạt; cache font giữ lại (tên file theo nội dung, cần để học chữ Hán khi mất mạng).
+- Fredoka không có chữ tiếng Việt: tiêu đề giao diện tiếng Việt dùng Nunito đậm; Fredoka chỉ cho số, tiếng Anh, tiếng Tây Ban Nha (khác BRAND.md vì không khả thi).

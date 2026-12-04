@@ -45,6 +45,13 @@ h3,
 .num {
   font-family: var(--font-display);
 }
+/* Fredoka thiếu dấu tiếng Việt (U+1EA0-1EF1): để nguyên thì một từ bị hai kiểu chữ */
+h1:lang(vi),
+h2:lang(vi),
+h3:lang(vi) {
+  font-family: var(--font-sans);
+  font-weight: 800;
+}
 
 :lang(zh-CN) {
   font-family: 'Noto Sans SC Variable', sans-serif;
