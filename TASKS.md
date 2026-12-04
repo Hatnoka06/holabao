@@ -46,6 +46,8 @@
 - [x] Bài đọc: bỏ khoảng hở quanh từ ngắn; nút bật/tắt pinyin và bản dịch gọn lại
 - [x] Bôi đen chữ, viền khi dùng bàn phím, con trỏ nhập, thanh cuộn theo màu thương hiệu
 - [x] Các màn ngoài Hôm nay tải khi mở (file chính giảm từ 612 kB xuống 536 kB)
+- [x] Trang Luyện tập: Ôn tập, Kiểm tra nhanh (10 câu trộn nhìn/nhớ/nghe), Luyện lại lỗi sai (đúng thì gỡ khỏi sổ), kỹ năng từng Unit
+- [x] Máy tính toàn màn hình: thanh bên đủ tính năng, thẻ chuỗi ngày/XP; Hôm nay có đầu trang, 8 thẻ màu "Hôm nay học gì?", kế hoạch và lộ trình cạnh nhau
 
 ## Giai đoạn 2: tài khoản, đồng bộ, SRS
 - [ ] Tạo Supabase project (chủ dự án), `.env.local`, biến môi trường Vercel

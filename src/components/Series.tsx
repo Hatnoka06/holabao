@@ -11,12 +11,14 @@ type Props<T> = {
   lang: 'es' | 'zh'
   skill: string
   items: T[]
+  /** Nút Đóng về đâu */
+  exit?: string
   /** answer(đúng?) báo kết quả; next() sang câu sau */
   children: (item: T, answer: (correct: boolean) => void, next: () => void) => ReactNode
 }
 
 /** Chuỗi câu luyện: thanh tiến độ, tính giờ học, màn kết quả */
-export default function Series<T>({ unitId, lang, skill, items, children }: Props<T>) {
+export default function Series<T>({ unitId, lang, skill, items, exit = '/path', children }: Props<T>) {
   const { t, goal } = useSettings()
   const [index, setIndex] = useState(0)
   const [score, setScore] = useState({ right: 0, total: 0 })
@@ -56,7 +58,7 @@ export default function Series<T>({ unitId, lang, skill, items, children }: Prop
         <div role="progressbar" aria-valuenow={index} aria-valuemin={0} aria-valuemax={items.length} className="h-3 flex-1 overflow-hidden rounded-full bg-line">
           <div className="h-full bg-accent transition-[width] duration-300" style={{ width: `${(100 * index) / items.length}%` }} />
         </div>
-        <Link to="/path" className={outline}>{t('close')}</Link>
+        <Link to={exit} className={outline}>{t('close')}</Link>
       </div>
       <Card key={index}>{children(items[index], answer, next)}</Card>
     </>

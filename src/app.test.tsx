@@ -3,6 +3,7 @@ import { cleanup, fireEvent, render, screen, within } from '@testing-library/rea
 import { MemoryRouter } from 'react-router'
 import { afterEach, beforeEach, expect, test, vi } from 'vitest'
 import App from './App'
+import { db } from './lib/db'
 
 beforeEach(() => {
   localStorage.clear()
@@ -22,12 +23,41 @@ const open = async (path = '/') => {
   return view
 }
 
-test('có đủ 5 mục điều hướng theo SPEC', async () => {
+test('điện thoại 5 mục; máy tính có đủ từng tính năng và Cài đặt', async () => {
   await open()
   const nav = screen.getByRole('navigation')
-  expect(within(nav).getAllByRole('link').map((a) => a.textContent)).toEqual([
-    'Hôm nay', 'Lộ trình', 'Ôn tập', 'Từ điển', 'Hồ sơ',
+  const [phone, ...desk] = within(nav).getAllByRole('list')
+  expect(within(phone).getAllByRole('link').map((a) => a.textContent)).toEqual([
+    'Hôm nay', 'Lộ trình', 'Luyện tập', 'Từ điển', 'Hồ sơ',
   ])
+  for (const name of ['Từ vựng', 'Ngữ pháp', 'Đọc & dịch', 'Viết', 'Nghe', 'Kiểm tra nhanh', 'Ôn tập', 'Luyện lại lỗi sai', 'Từ điển', 'Lộ trình', 'Hồ sơ'])
+    expect(desk.some((list) => within(list).queryByRole('link', { name }))).toBe(true)
+  expect(within(nav).getByRole('link', { name: 'Cài đặt' })).toBeTruthy()
+})
+
+test('Luyện tập gom ôn thẻ, kiểm tra nhanh, lỗi sai và kỹ năng; mục Luyện tập sáng khi đang ôn', async () => {
+  await open('/practice')
+  for (const name of [/Ôn tập/, /Kiểm tra nhanh/, /Luyện lại lỗi sai/, /Ngữ pháp/, /Viết/]) expect(screen.getAllByRole('link', { name }).length).toBeGreaterThan(0)
+  cleanup()
+  await open('/review')
+  const [main] = within(screen.getByRole('navigation')).getAllByRole('list')
+  expect(within(main).getByRole('link', { name: 'Luyện tập' }).getAttribute('aria-current')).toBe('page')
+})
+
+test('chưa sai câu nào thì luyện lỗi sai báo trống', async () => {
+  await db.mistakes.clear()
+  await open('/practice/quiz?mode=mistakes')
+  expect(await screen.findByText('Chưa có lỗi sai nào. Giỏi lắm!')).toBeTruthy()
+})
+
+test('kiểm tra nhanh: trả lời đủ 10 câu thì ra màn kết quả', async () => {
+  await open('/practice/quiz')
+  for (let i = 0; i < 10; i++) {
+    const options = await screen.findAllByRole('button', { name: /.+/ })
+    fireEvent.click(options.find((b) => b.dataset.key === '1')!)
+    fireEvent.click(await screen.findByRole('button', { name: /Tiếp|Next/ }))
+  }
+  expect(await screen.findByText(/\d+\/10/)).toBeTruthy()
 })
 
 test('đổi sang tiếng Anh thì giao diện đổi và được ghi nhớ', async () => {

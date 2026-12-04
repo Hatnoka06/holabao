@@ -22,7 +22,7 @@ Mức quen công nghệ: trung bình. Giao diện phải tự giải thích, kh�
 === 3. CẤU TRÚC ===
 Nhiều trang (SPA có router). Thanh điều hướng dưới cùng trên điện thoại, thanh bên trái trên máy tính.
 
-Menu điều hướng: có, 5 mục chính: Hôm nay / Lộ trình / Ôn tập / Từ điển / Hồ sơ.
+Menu điều hướng: điện thoại 5 mục chính: Hôm nay / Lộ trình / Luyện tập / Từ điển / Hồ sơ (Luyện tập gồm Ôn tập, Kiểm tra nhanh, Luyện lại lỗi sai và các kỹ năng). Máy tính: thanh bên đủ từng tính năng (Từ vựng, Ngữ pháp, Đọc & dịch, Viết, Nghe, Luyện tập, Kiểm tra nhanh, Ôn tập, Lỗi sai, Từ điển, Lộ trình, Hồ sơ, Cài đặt), trang Hôm nay toàn màn hình. (Chủ dự án yêu cầu 05/12/2026.)
 
 Các phần theo thứ tự:
 - Phần 1 Onboarding: chọn ngôn ngữ giao diện (VI/EN), chọn mục tiêu mỗi ngày (10/20/30/45 phút), chọn tỷ lệ học (ES/ZH xen kẽ theo ngày, hoặc cả hai mỗi ngày), bài kiểm tra xếp lớp tùy chọn, đăng nhập.

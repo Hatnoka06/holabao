@@ -91,7 +91,7 @@ function Progress({ done, total }: { done: number; total: number }) {
 }
 
 /** Từ vựng, ngữ pháp, đọc, viết, nghe nằm trong từng Unit */
-function Skills({ unitId }: { unitId: string }) {
+export function Skills({ unitId }: { unitId: string }) {
   const { t } = useSettings()
   const skills = ['vocabulary', 'grammar', 'reading', 'writing', 'listening'] as const
   // Kỹ năng đã làm xong ít nhất một lần

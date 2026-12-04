@@ -6,6 +6,8 @@ import Today from './pages/Today'
 // Hôm nay tải ngay; các màn khác tải khi mở để app mở nhanh hơn
 const Dictionary = lazy(() => import('./pages/Dictionary'))
 const Lesson = lazy(() => import('./pages/Lesson'))
+const Practice = lazy(() => import('./pages/Practice'))
+const Quiz = lazy(() => import('./pages/Quiz'))
 const Path = lazy(() => import('./pages/Path'))
 const Profile = lazy(() => import('./pages/Profile'))
 const Review = lazy(() => import('./pages/Review'))
@@ -22,6 +24,8 @@ export default function App() {
           <Route path="path" element={<Path />} />
           <Route path="lesson/:unitId" element={<Lesson />} />
           <Route path="unit/:unitId/:skill" element={<Skill />} />
+          <Route path="practice" element={<Practice />} />
+          <Route path="practice/quiz" element={<Quiz />} />
           <Route path="review" element={<Review />} />
           <Route path="dictionary" element={<Dictionary />} />
           <Route path="profile" element={<Profile />} />

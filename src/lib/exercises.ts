@@ -36,3 +36,13 @@ export function buildSteps(words: Entry[], pool: Entry[]): Step[] {
   const match: Step[] = pairs.length > 1 ? [{ kind: 'match', entries: pairs }] : []
   return [...intro, ...choose, ...match, ...listen, ...typing]
 }
+
+export type QuizItem = { kind: 'meaning' | 'term' | 'listen'; entry: Entry; options: Entry[] }
+
+/** Kiểm tra nhanh: tối đa `count` câu, xoay vòng ba kiểu (nhìn từ, nhớ từ, nghe) */
+export function quizItems(words: Entry[], pool: Entry[], count = 10): QuizItem[] {
+  const kinds = ['meaning', 'term', 'listen'] as const
+  return shuffle(words)
+    .slice(0, count)
+    .map((entry, i) => ({ kind: kinds[i % 3], entry, options: optionsFor(entry, pool) }))
+}

@@ -56,35 +56,47 @@ export default function Today() {
   })
   const next = plan.find((item) => !item.done) ?? plan[plan.length - 1]
 
-  return (
-    <div data-study={study} className="flex flex-col gap-4">
-      <header className="flex items-start justify-between gap-3">
-        <div className="flex min-w-0 flex-col gap-3">
-          <h1 className="text-2xl font-semibold md:text-3xl">{t(greeting(now.getHours()))}</h1>
-          <StudySwitch />
-          {mood === 'worried' && <p role="status" className="font-bold">{t('keepStreak')}</p>}
-        </div>
-        <Mascot lang={study} mood={mood} size={96} />
-      </header>
+  const minutes = Math.floor((log?.seconds ?? 0) / 60)
+  const week = weekOf(today)
+  const ownWords = entries.filter((e) => e.lang === study)
+  const percent = ownWords.length ? Math.round((100 * ownWords.filter((e) => learned.has(e.id)).length) / ownWords.length) : 0
+  const ownUnits = units.filter((u) => u.lang === study)
+  const unitPath = (skill: string) => (skill === 'vocabulary' ? `/lesson/${unit.id}` : `/unit/${unit.id}/${skill}`)
+  const features: Feature[] = [
+    { to: unitPath('vocabulary'), icon: 'vocabulary', title: t('vocabulary'), note: t('noteVocabulary'), count: `${ownWords.length} ${t('words')}`, tint: 'sky' },
+    { to: unitPath('grammar'), icon: 'grammar', title: t('grammar'), note: t('noteGrammar'), count: `${ownUnits.reduce((n, u) => n + u.grammar.length, 0)} ${t('points')}`, tint: 'peach' },
+    { to: unitPath('reading'), icon: 'reading', title: t('readTranslate'), note: t('noteReading'), count: `${ownUnits.reduce((n, u) => n + u.readings.length, 0)} ${t('lessons')}`, tint: 'mint' },
+    { to: unitPath('writing'), icon: study === 'zh' ? 'hanzi' : 'writing', title: t('writing'), note: t(study === 'zh' ? 'noteWritingZh' : 'noteWritingEs'), tint: 'pink' },
+    { to: unitPath('listening'), icon: 'listening', title: t('listening'), note: t('noteListening'), tint: 'lilac' },
+    { to: '/practice/quiz', icon: 'quiz', title: t('quickQuiz'), note: t('noteQuiz'), tint: 'butter' },
+    { to: '/dictionary', icon: 'dictionary', title: t('dictionary'), note: t('noteDictionary'), count: `${entries.length} ${t('words')}`, tint: 'peach' },
+    { to: '/path', icon: 'path', title: t('path'), note: t('notePath'), count: study === 'zh' ? 'HSK 1–6' : 'A1–C2', tint: 'sky' },
+  ]
 
-      <div className="grid items-start gap-4 lg:grid-cols-[minmax(0,1fr)_380px]">
-        <div className="flex flex-col gap-4">
-          <Card>
-            <div className="flex items-center gap-3">
-              <Icon name="streak" size={52} />
-              <p>
-                <span className="num text-3xl font-bold">{days}</span> <span className="font-bold">{t('streak').toLowerCase()}</span>
-                <span className="block text-sm text-text-muted">{t(checkedIn ? 'checkedIn' : 'notCheckedIn')} · <span className="whitespace-nowrap"><span className="num">{log?.xp ?? 0}</span> XP</span></span>
-              </p>
-              {!checkedIn && <span className="ml-auto"><Mascot lang={study} mood="sleep" size={64} /></span>}
-            </div>
-            <ol className="mt-3 grid grid-cols-7 gap-1 text-center">
-              {weekOf(today).map((day, i) => (
-                <li key={day} aria-current={day === today ? 'date' : undefined} className="flex flex-col items-center gap-1">
-                  <span className={`text-xs whitespace-nowrap ${day === today ? 'font-extrabold' : 'text-text-muted'}`}>
+  return (
+    <div data-study={study} className="flex flex-col gap-6">
+      <header className="rise relative flex flex-col gap-4 overflow-hidden rounded-card border border-line bg-card p-5 lg:flex-row lg:items-center lg:gap-6">
+        <div className="flex min-w-0 flex-1 flex-col gap-3">
+          <div className="flex items-start justify-between gap-3">
+            <h1 className="text-2xl font-semibold md:text-3xl">{t(greeting(now.getHours()))}</h1>
+            <span className="lg:hidden"><Mascot lang={study} mood={checkedIn ? mood : 'sleep'} size={72} /></span>
+          </div>
+          {mood === 'worried' && <p role="status" className="font-bold">{t('keepStreak')}</p>}
+          <div className="flex flex-wrap items-center gap-3">
+            <span className="flex items-center gap-2 rounded-2xl bg-tint-peach px-3 py-1.5 text-[var(--c-text-light)] dark:bg-tint-peach/15 dark:text-text">
+              <Icon name="streak" size={32} />
+              <span className="leading-tight">
+                <span className="num text-xl font-bold">{days}</span> <span className="text-sm font-bold">{t('streak').toLowerCase()}</span>
+                <span className="block text-xs">{t(checkedIn ? 'checkedIn' : 'notCheckedIn')} · <span className="num">{log?.xp ?? 0}</span> XP</span>
+              </span>
+            </span>
+            <ol className="flex gap-1.5 text-center" aria-label={t('thisWeek')}>
+              {week.map((day, i) => (
+                <li key={day} aria-current={day === today ? 'date' : undefined} className="flex w-10 flex-col items-center gap-0.5">
+                  <span className={`text-[0.7rem] whitespace-nowrap ${day === today ? 'font-extrabold' : 'text-text-muted'}`}>
                     {day === today ? t('todayLabel') : WEEKDAYS[lang][i]}
                   </span>
-                  <span className={`num flex size-9 items-center justify-center rounded-full border-2 font-semibold sm:size-11 ${
+                  <span className={`num flex size-8 items-center justify-center rounded-full border-2 text-sm font-semibold ${
                     checked.has(day) ? 'border-accent bg-accent text-on-accent' : day === today ? 'border-accent' : 'border-line'
                   }`}>
                     {Number(day.slice(8))}
@@ -92,29 +104,52 @@ export default function Today() {
                 </li>
               ))}
             </ol>
-            <div className="mt-4 flex items-center gap-3">
-              <Icon name="daily-goal" size={44} />
-              <div className="h-3 flex-1 overflow-hidden rounded-full bg-line" role="progressbar" aria-label={t('dailyGoal')} aria-valuemin={0} aria-valuemax={goal} aria-valuenow={Math.min(goal, Math.floor((log?.seconds ?? 0) / 60))}>
-                <div className="h-full rounded-full bg-accent" style={{ width: `${Math.min(100, ((log?.seconds ?? 0) / 60 / goal) * 100)}%` }} />
-              </div>
-              <span className="num font-semibold">{Math.floor((log?.seconds ?? 0) / 60)}/{goal} {t('minutes')}</span>
-            </div>
-          </Card>
+            <span className="text-sm text-text-muted">
+              {t('thisWeek')} <b className="num text-text">{week.filter((d) => checked.has(d)).length}/7</b>
+            </span>
+          </div>
+        </div>
+        <div className="flex flex-wrap items-center gap-3 lg:flex-col lg:items-end">
+          <StudySwitch />
+          <Link to={next.to} className={`${primary} w-full lg:w-auto`}>{t('continueLearning')}</Link>
+        </div>
+        <span className="hidden lg:block"><Mascot lang={study} mood={checkedIn ? mood : 'sleep'} size={96} /></span>
+      </header>
 
-          {checkedIn && MILESTONES.includes(days) && (
-            <Card className="flex flex-col items-center gap-2 text-center">
-              <Scene name="high-five" />
-              <p className="font-extrabold">{t('milestone')}</p>
-            </Card>
-          )}
+      {checkedIn && MILESTONES.includes(days) && (
+        <Card className="flex flex-col items-center gap-2 text-center">
+          <Scene name="high-five" />
+          <p className="font-extrabold">{t('milestone')}</p>
+        </Card>
+      )}
 
-          <Card>
-            <div className="mb-3 flex items-baseline justify-between gap-3">
-              <h2 className="text-xl font-semibold">{t('todayPlan')}</h2>
-              <span className="text-sm font-bold text-text-muted">
-                <span className="num">{plan.filter((i) => i.done).length}/{plan.length}</span> {t('planProgress')}
+      <section>
+        <div className="mb-3 flex flex-wrap items-baseline gap-x-3">
+          <h2 className="text-xl font-semibold">{t('whatToday')}</h2>
+          <p className="text-sm text-text-muted">{t('whatTodayHelp')}</p>
+        </div>
+        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-8">
+          {features.map((f) => (
+            <li key={f.title}>
+              <FeatureCard {...f} />
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_400px]">
+        <Card>
+          <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
+            <h2 className="text-xl font-semibold">{t('todayPlan')}</h2>
+            <span className="flex items-center gap-2 text-sm font-bold">
+              <Icon name="daily-goal" size={32} />
+              <span className="h-2 w-24 overflow-hidden rounded-full bg-line" role="progressbar" aria-label={t('dailyGoal')} aria-valuemin={0} aria-valuemax={goal} aria-valuenow={Math.min(goal, minutes)}>
+                <span className="block h-full rounded-full bg-accent" style={{ width: `${Math.min(100, (minutes / goal) * 100)}%` }} />
               </span>
-            </div>
+              <span className="num">{minutes}/{goal} {t('minutes')}</span>
+              <span className="text-text-muted">· <span className="num">{plan.filter((i) => i.done).length}/{plan.length}</span> {t('planProgress')}</span>
+            </span>
+          </div>
             <ul className="flex flex-col gap-2">
               {plan.map((item) => {
                 const current = item === next && !item.done
@@ -147,16 +182,42 @@ export default function Today() {
                 )
               })}
             </ul>
-            <Link to={next.to} className={`${primary} mt-4 w-full text-lg`}>{t('continueLearning')}</Link>
           </Card>
-        </div>
 
         <Card>
-          <h2 className="mb-2 text-xl font-semibold">{t('path')}</h2>
+          <div className="mb-2 flex items-center justify-between gap-3">
+            <h2 className="text-xl font-semibold">{t('path')}</h2>
+            <Link to="/path" className="flex min-h-11 items-center px-2 text-sm font-bold text-text-muted">{t('open')} →</Link>
+          </div>
+          <p className="mb-1"><span className="num text-4xl font-bold">{percent}%</span> <span className="text-sm text-text-muted">{t('ofPath')}</span></p>
           <Roadmap />
         </Card>
       </div>
     </div>
+  )
+}
+
+type Feature = { to: string; icon: string; title: string; note: string; count?: string; tint: 'sky' | 'peach' | 'mint' | 'pink' | 'lilac' | 'butter' }
+
+// Lớp viết đủ để Tailwind nhận ra
+const TINTS = {
+  sky: 'bg-tint-sky dark:bg-tint-sky/[0.16] dark:!border-tint-sky/50',
+  peach: 'bg-tint-peach dark:bg-tint-peach/[0.16] dark:!border-tint-peach/50',
+  mint: 'bg-tint-mint dark:bg-tint-mint/[0.16] dark:!border-tint-mint/50',
+  pink: 'bg-tint-pink dark:bg-tint-pink/[0.16] dark:!border-tint-pink/50',
+  lilac: 'bg-tint-lilac dark:bg-tint-lilac/[0.16] dark:!border-tint-lilac/50',
+  butter: 'bg-tint-butter dark:bg-tint-butter/[0.16] dark:!border-tint-butter/50',
+}
+
+/** Thẻ tính năng nền pastel: tên, mô tả ngắn, số lượng, hình lớn ở góc */
+function FeatureCard({ to, icon, title, note, count, tint }: Feature) {
+  return (
+    <Link to={to} className={`rise feature relative flex h-full min-h-36 flex-col sm:min-h-44 gap-1 overflow-hidden rounded-card border border-line p-4 text-[var(--c-text-light)] dark:text-text ${TINTS[tint]}`}>
+      <span className={`num mb-1 min-h-5 w-fit rounded-full px-2 py-0.5 text-xs font-bold ${count ? 'bg-[var(--c-surface-light)]/80 dark:bg-card' : ''}`}>{count}</span>
+      <span className="text-lg leading-tight font-extrabold">{title}</span>
+      <span className="text-sm leading-snug opacity-80 sm:pr-10">{note}</span>
+      <span className="mt-auto self-end"><Icon name={icon} size={64} /></span>
+    </Link>
   )
 }
 

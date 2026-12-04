@@ -70,6 +70,7 @@ h3:lang(vi) {
 
 /* Icon brand viền nâu: trên nền tối đặt lên ô sáng cho rõ */
 .chip {
+  transition: transform 0.2s ease-out;
   display: inline-flex;
   flex-shrink: 0;
   align-items: center;
@@ -155,8 +156,15 @@ h3:lang(vi) {
 /* Máy tính: ô bấm được nhấc nhẹ khi rê chuột */
 @media (hover: hover) {
   a.rounded-tile:hover,
-  .chip-lift:hover {
+  .chip-lift:hover,
+  .feature:hover {
     transform: translateY(-2px);
+  }
+  .feature:hover {
+    box-shadow: 0 10px 24px -14px color-mix(in srgb, var(--c-outline) 45%, transparent);
+  }
+  .feature:hover .chip {
+    transform: rotate(-6deg) scale(1.06);
   }
 }
 /* Linh vật nảy một cái khi xuất hiện */
@@ -168,6 +176,7 @@ a,
 button {
   transition:
     transform 0.15s,
+    box-shadow 0.2s,
     background-color 0.15s,
     border-color 0.15s;
 }
