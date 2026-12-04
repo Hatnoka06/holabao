@@ -198,7 +198,7 @@ Màu, font, bo góc:
 - `brand/tokens.json` là nguồn màu DUY NHẤT. Không viết mã màu ở nơi khác; CSS được sinh từ file này.
 - Màu theo ngôn ngữ đang chọn: `chinese` (Bao), `spanish` (Churro). Màn chung dùng `primary`.
 - Mục menu đang chọn: nền `tint.pink`, chữ đậm.
-- Màu thanh điệu pinyin lấy theo `color.tone`, bật tắt được. Kiểm tra độ tương phản đạt WCAG AA ở cả chế độ sáng và tối (xem câu hỏi 8 trong `OPEN_QUESTIONS.md`).
+- Màu thanh điệu pinyin lấy theo `color.tone`, bật tắt được. Kiểm tra độ tương phản đạt WCAG AA ở cả chế độ sáng và tối.
 - Font: Fredoka cho tiêu đề và số, Nunito cho chữ thường, ZCOOL KuaiLe chỉ trang trí chữ Hán lớn; chữ Hán để học dùng LXGW WenKai hoặc Noto Sans SC. Chữ Hán trên thẻ tối thiểu 48px trên điện thoại.
 
 Website tham khảo:

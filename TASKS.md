@@ -10,7 +10,7 @@
 ## Giai đoạn 1: vỏ ứng dụng và schema
 - [x] React Router, 5 mục (Hôm nay/Lộ trình/Ôn tập/Từ điển/Hồ sơ), thanh dưới + thanh trái
 - [x] Bảng màu, font Nunito / Noto Sans SC / LXGW WenKai
-- [ ] Màu thanh điệu đạt WCAG AA (màu brand mới chưa đạt, chờ câu hỏi 8)
+- [x] Màu thanh điệu đạt WCAG AA (bộ sáng/tối riêng, có test)
 - [x] i18n giao diện VI/EN, trang Cài đặt cơ bản
 - [x] Linh vật Bao và Churro, logo (đã thay bằng brand kit)
 - [x] PWA: manifest, icon, service worker, hướng dẫn thêm vào màn hình chính

@@ -10,18 +10,25 @@ export function tokensCss(): string {
   const dark: string[] = []
   const names: string[] = []
   const kebab = (s: string) => s.replace(/[A-Z]/g, (c) => `-${c.toLowerCase()}`)
+  const themed = (name: string, lightValue: string, darkValue: string) => {
+    names.push(name)
+    light.push(`  --c-${name}: ${lightValue};`)
+    // Bản cố định, không đổi theo sáng/tối
+    light.push(`  --c-${name}-light: ${lightValue};`, `  --c-${name}-dark: ${darkValue};`)
+    dark.push(`  --c-${name}: ${darkValue};`)
+  }
   const walk = (node: Tree, path: string[]) => {
     for (const [key, value] of Object.entries(node)) {
       const name = [...path, kebab(key)].join('-')
       if (typeof value === 'string') {
         names.push(name)
         light.push(`  --c-${name}: ${value};`)
-      } else if ('light' in value) {
-        names.push(name)
-        light.push(`  --c-${name}: ${value.light};`)
-        // Bản cố định, không đổi theo sáng/tối
-        light.push(`  --c-${name}-light: ${value.light};`, `  --c-${name}-dark: ${value.dark};`)
-        dark.push(`  --c-${name}: ${value.dark};`)
+      } else if (typeof value.light === 'string') {
+        themed(name, value.light, value.dark as string)
+      } else if (value.light) {
+        // {light: {1,2..}, dark: {1,2..}}
+        for (const [sub, color] of Object.entries(value.light as Tree))
+          themed(`${name}-${sub}`, color as string, (value.dark as Tree)[sub] as string)
       } else walk(value, [...path, kebab(key)])
     }
   }

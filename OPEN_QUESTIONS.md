@@ -7,7 +7,7 @@
 5. C1 và C2: số Unit và mục tiêu từ vựng? Sách trong `reference/` chưa thấy cấp này. (trước khi làm C1)
 6. Unit nháp HSK1 đang mở tự do, chưa khóa sau Pinyin/Hán tự nhập môn (chưa có hai phần đó). Khóa ngay khi làm xong (GĐ4). Đồng ý không?
 7. Link holabao.vercel.app là công khai. Nội dung hiện tại tự viết nên không vướng bản quyền sách.
-8. Màu thanh điệu trong `tokens.json` chưa đạt WCAG AA (4,5:1) mà SPEC mục 6 yêu cầu: trên thẻ sáng thanh 2 khoảng 2,4:1, thanh 1/3/5 khoảng 3,4 đến 3,7:1; trên thẻ tối thanh 4 khoảng 2,7:1. App đang dùng đúng màu brand. Bạn muốn giữ màu brand, hay thêm vào tokens.json bộ màu thanh điệu đậm hơn (sáng) và nhạt hơn (tối)?
+8. (Đã chốt 05/12/2026) Màu thanh điệu có bộ sáng/tối riêng trong `tokens.json`, đạt WCAG AA.
 
 ## Brand kit còn thiếu / chưa rõ (không tự vẽ)
 9. Chưa có hình/trạng thái cho "hôm nay không còn thẻ đến hạn" vào ban ngày: đang dùng linh vật `hello`.

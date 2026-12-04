@@ -29,17 +29,32 @@
   --c-tint-peach: #FFE6DC;
   --c-correct: #4CB782;
   --c-wrong: #E5534B;
-  --c-tone-1: #E5534B;
-  --c-tone-2: #E8962E;
-  --c-tone-3: #3E9B6A;
-  --c-tone-4: #3F62C4;
-  --c-tone-5: #8C8C8C;
+  --c-tone-1: #C7362F;
+  --c-tone-1-light: #C7362F;
+  --c-tone-1-dark: #FF8C82;
+  --c-tone-2: #A85400;
+  --c-tone-2-light: #A85400;
+  --c-tone-2-dark: #FFB35C;
+  --c-tone-3: #25784A;
+  --c-tone-3-light: #25784A;
+  --c-tone-3-dark: #6CD49B;
+  --c-tone-4: #2D52B5;
+  --c-tone-4-light: #2D52B5;
+  --c-tone-4-dark: #93B2FF;
+  --c-tone-5: #6B6570;
+  --c-tone-5-light: #6B6570;
+  --c-tone-5-dark: #B8B0BC;
 }
 :root.dark {
   --c-bg: #1F1B24;
   --c-surface: #2A2430;
   --c-text: #F2EFEA;
   --c-text-muted: #BDB2AC;
+  --c-tone-1: #FF8C82;
+  --c-tone-2: #FFB35C;
+  --c-tone-3: #6CD49B;
+  --c-tone-4: #93B2FF;
+  --c-tone-5: #B8B0BC;
 }
 @theme inline {
   --color-bg: var(--c-bg);

@@ -66,6 +66,21 @@ h3,
   background: var(--c-bg-light);
 }
 
+.selected .text-tone-1 {
+  color: var(--c-tone-1-light);
+}
+.selected .text-tone-2 {
+  color: var(--c-tone-2-light);
+}
+.selected .text-tone-3 {
+  color: var(--c-tone-3-light);
+}
+.selected .text-tone-4 {
+  color: var(--c-tone-4-light);
+}
+.selected .text-tone-5 {
+  color: var(--c-tone-5-light);
+}
 :root.no-tone-colors .tone {
   color: var(--c-text);
 }
