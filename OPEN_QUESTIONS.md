@@ -18,7 +18,7 @@
 14. Màn Luyện viết đã làm; cần bạn thử bằng Apple Pencil trên iPad thật (mình mới thử bằng chuột và cảm ứng giả lập).
 15. (Đã chốt 05/12/2026) Bạn duyệt layout, đã đưa lên web.
 
-## Đề xuất giáo trình học nhanh hai thứ tiếng (05/12/2026, chờ duyệt)
+## Đề xuất giáo trình học nhanh hai thứ tiếng (đã duyệt 05/12/2026, ghi vào SPEC 10.8)
 16. Mục tiêu thực tế theo số giờ học: giao tiếp cơ bản (A2 + HSK 2) khoảng 4 đến 6 tháng, giao tiếp tốt (B1 + HSK 3 đến 4) khoảng 12 đến 18 tháng, nếu học 60 phút/ngày cho cả hai. Đề xuất app tính ngày dự kiến theo số phút bạn chọn.
 17. Thứ tự đề xuất, cần duyệt để ghi vào SPEC:
     a. Kiểm tra cuối Unit và mở khóa bài sau (đạt 80%); thi thử cuối cấp.

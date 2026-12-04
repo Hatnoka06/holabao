@@ -279,3 +279,10 @@ Mục này được ưu tiên nếu khác với các mục phía trên.
 10.5 Xếp giai đoạn: GĐ1 thêm linh vật, logo. GĐ2 thêm onboarding, huy hiệu, đếm ngược. GĐ3 thêm Từ điển, Đọc, Sổ ngữ pháp, khung bài xếp lớp. GĐ4 thêm gói offline, câu hỏi xếp lớp.
 10.6 Đăng nhập: ngoài link email, thêm mã số gửi qua email để gõ trong app đã cài ra màn hình chính.
 10.7 Từ mới mỗi ngày (ES/ZH khi học cả hai): 10 phút 4/3; 20 phút 7/5; 30 phút 10/8; 45 phút 15/12. Ngày chỉ học một tiếng thì dùng số của tiếng đó.
+10.8 Cách học nhanh hai thứ tiếng (duyệt 05/12/2026), làm theo thứ tự:
+  (1) Kiểm tra cuối Unit 12 câu (từ vựng, nghe, ngữ pháp, xếp câu); đạt 80% mới mở Unit sau cùng thứ tiếng; thi thử cuối cấp sau.
+  (2) Tiếng Trung bắt đầu bằng Pinyin + thanh điệu + Hán tự nhập môn; tiếng Tây Ban Nha vào Unit 1 ngay.
+  (3) Unit hai thứ tiếng ghép cặp cùng chủ đề; mỗi Unit có hội thoại và bài đọc ngắn; đủ 12 Unit A1 và 12 Unit HSK 1 trước khi lên cấp.
+  (4) Luyện nói kiểu nhại theo: nghe mẫu, ghi âm, nghe lại so sánh.
+  (5) Lộ trình hiện ngày dự kiến đạt từng cấp theo số phút mỗi ngày.
+  Mục tiêu tham khảo khi học 60 phút/ngày cho cả hai: A2 + HSK 2 sau 4 đến 6 tháng; B1 + HSK 3–4 sau 12 đến 18 tháng.
