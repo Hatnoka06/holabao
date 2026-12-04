@@ -32,7 +32,7 @@ export default defineConfig({
         cleanupOutdatedCaches: true,
         // Lưu sẵn vỏ app; font chữ Hán nhiều mảnh nên chỉ lưu khi dùng tới
         globIgnores: ['brand/{icons,mascots,scenes}/**'],
-        globPatterns: ['**/*.{js,css,html,svg,png}', '**/nunito-{latin,latin-ext,vietnamese}-*.woff2', '**/fredoka-latin*.woff2'],
+        globPatterns: ['**/*.{js,css,html,svg,png}', 'hanzi/*.json', '**/nunito-{latin,latin-ext,vietnamese}-*.woff2', '**/fredoka-latin*.woff2'],
         runtimeCaching: [
           {
             urlPattern: ({ request }) => request.destination === 'font',

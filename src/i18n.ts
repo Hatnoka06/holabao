@@ -2,6 +2,15 @@ export type Lang = 'vi' | 'en'
 
 const vi = {
   updateReload: 'Có bản mới, tải lại',
+  redo: 'Làm lại',
+  strokeMissing: 'Không tải được nét của chữ này.',
+  padWatch: 'Xem nét',
+  padTrace: 'Tô theo mẫu',
+  padRecall: 'Tự viết',
+  writePerfect: 'Viết đúng hết các nét!',
+  writeMistakes: 'Số nét viết sai',
+  nextChar: 'Chữ tiếp theo',
+  dictation: 'Nghe và chép lại',
   today: 'Hôm nay',
   path: 'Lộ trình',
   review: 'Ôn tập',
@@ -105,6 +114,15 @@ export type Key = keyof typeof vi
 
 const en: Record<Key, string> = {
   updateReload: 'New version, reload',
+  redo: 'Try again',
+  strokeMissing: 'Could not load strokes for this character.',
+  padWatch: 'Watch',
+  padTrace: 'Trace',
+  padRecall: 'From memory',
+  writePerfect: 'Every stroke right!',
+  writeMistakes: 'Stroke mistakes',
+  nextChar: 'Next character',
+  dictation: 'Listen and type',
   today: 'Today',
   path: 'Path',
   review: 'Review',

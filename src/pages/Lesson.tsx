@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { outline, primary } from '../components/button'
 import { Mascot, Scene } from '../components/Art'
+import EsInput from '../components/EsInput'
 import Loading from '../components/Loading'
 import { Card, Page } from '../components/Page'
 import Pinyin from '../components/Pinyin'
@@ -194,7 +195,6 @@ function Typing({ entry, onAnswer, onNext, reaction }: Answering & { entry: Entr
   const meaning = useMeaning()
   const [value, setValue] = useState('')
   const [result, setResult] = useState<boolean>()
-  const input = useRef<HTMLInputElement>(null)
   const zh = 'pinyin' in entry.word
   const answer = 'pinyin' in entry.word ? entry.word.pinyin : entry.word.word
   return (
@@ -211,33 +211,23 @@ function Typing({ entry, onAnswer, onNext, reaction }: Answering & { entry: Entr
       <label htmlFor="typed" className="text-lg font-bold">{t(zh ? 'typePinyin' : 'typeWord')}</label>
       {zh && <Term entry={entry} />}
       <p className="text-xl">{meaning(entry)}</p>
-      <input
-        id="typed"
-        ref={input}
-        autoFocus
-        autoComplete="off"
-        autoCapitalize="off"
-        spellCheck={false}
-        lang={htmlLang(entry.lang)}
-        value={value}
-        readOnly={result !== undefined}
-        onChange={(e) => setValue(e.target.value)}
-        className="min-h-12 rounded-2xl border-2 border-line bg-bg px-4 text-center text-xl"
-      />
       {zh ? (
-        <p aria-live="polite" className="min-h-6">{numberedToMarks(value)}</p>
+        <>
+          <input
+            id="typed"
+            autoFocus
+            autoComplete="off"
+            autoCapitalize="off"
+            spellCheck={false}
+            value={value}
+            readOnly={result !== undefined}
+            onChange={(e) => setValue(e.target.value)}
+            className="min-h-12 rounded-2xl border-2 border-line bg-bg px-4 text-center text-xl"
+          />
+          <p aria-live="polite" className="min-h-6">{numberedToMarks(value)}</p>
+        </>
       ) : (
-        <div className="flex flex-wrap justify-center gap-1">
-          {[...'áéíóúñü¿¡'].map((char) => (
-            <button key={char} type="button" className={`${outline} min-w-11 px-2`} onClick={() => {
-              if (result !== undefined) return
-              setValue((v) => v + char)
-              input.current?.focus()
-            }}>
-              {char}
-            </button>
-          ))}
-        </div>
+        <EsInput id="typed" value={value} onChange={setValue} locked={result !== undefined} />
       )}
       {result === undefined ? (
         <button type="submit" className={primary} disabled={!value.trim()}>{t('check')}</button>

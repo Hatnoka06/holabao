@@ -10,7 +10,10 @@ export type DailyLog = { date: string; seconds: number; xp: number; newEs: numbe
 export type Mistake = { wordId: string; count: number; dueAt: number; updated_at: number }
 
 // Lưu trên máy trước; phần đồng bộ Supabase (Giai đoạn 2) sẽ đọc updated_at
+export type Favorite = { wordId: string; updated_at: number }
+
 export const db = new Dexie('holabao') as Dexie & {
+  favorites: EntityTable<Favorite, 'wordId'>
   reviewStates: EntityTable<ReviewState, 'id'>
   attempts: EntityTable<Attempt, 'id'>
   dailyLog: EntityTable<DailyLog, 'date'>
@@ -22,6 +25,8 @@ db.version(1).stores({
   dailyLog: 'date',
   mistakes: 'wordId, dueAt',
 })
+
+db.version(2).stores({ favorites: 'wordId' })
 
 const DAY = 86_400_000
 
@@ -49,6 +54,33 @@ export async function recordAttempt(wordId: string, kind: string, correct: boole
   await db.mistakes.put({ wordId, count, dueAt: now.getTime() + Math.max(1, 4 - count) * DAY, updated_at: now.getTime() })
 }
 
+/** Bài luyện ngữ pháp, đọc, viết, nghe: tính XP, không đụng Sổ lỗi sai của từ vựng */
+export async function recordPractice(kind: string, itemId: string, correct: boolean, goalMinutes: number, now = new Date()) {
+  await db.attempts.add({ wordId: itemId, kind, correct, review: false, at: now.getTime() })
+  await updateDay((log) => void (log.xp += correct ? 10 : 2), goalMinutes, now)
+}
+
+/** Đánh dấu xong một kỹ năng của Unit trong ngày (để Hôm nay và Lộ trình tự đánh dấu) */
+export async function finishSkill(unitId: string, skill: string, now = new Date()) {
+  const kind = `done:${skill}`
+  await db.transaction('rw', db.attempts, async () => {
+    const same = await db.attempts.where('wordId').equals(unitId).filter((a) => a.kind === kind && dayKey(new Date(a.at)) === dayKey(now)).count()
+    if (!same) await db.attempts.add({ wordId: unitId, kind, correct: true, review: false, at: now.getTime() })
+  })
+}
+
+/** Trả về true nếu vừa thêm vào Yêu thích */
+export async function toggleFavorite(wordId: string, now = new Date()) {
+  return db.transaction('rw', db.favorites, async () => {
+    if (await db.favorites.get(wordId)) {
+      await db.favorites.delete(wordId)
+      return false
+    }
+    await db.favorites.put({ wordId, updated_at: now.getTime() })
+    return true
+  })
+}
+
 export async function learnWord(wordId: string, lang: 'es' | 'zh', goalMinutes: number, now = new Date()) {
   const added = await db.transaction('rw', db.reviewStates, async () => {
     if (await db.reviewStates.get(`${wordId}:recognize`)) return false
@@ -71,8 +103,8 @@ export async function reviewCard(state: ReviewState, answer: Answer, goalMinutes
 }
 
 export async function exportData() {
-  const [reviewStates, attempts, dailyLog, mistakes] = await Promise.all([
-    db.reviewStates.toArray(), db.attempts.toArray(), db.dailyLog.toArray(), db.mistakes.toArray(),
+  const [reviewStates, attempts, dailyLog, mistakes, favorites] = await Promise.all([
+    db.reviewStates.toArray(), db.attempts.toArray(), db.dailyLog.toArray(), db.mistakes.toArray(), db.favorites.toArray(),
   ])
-  return { exportedAt: new Date().toISOString(), reviewStates, attempts, dailyLog, mistakes }
+  return { exportedAt: new Date().toISOString(), reviewStates, attempts, dailyLog, mistakes, favorites }
 }

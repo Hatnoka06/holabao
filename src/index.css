@@ -99,6 +99,23 @@ h3:lang(vi) {
   color: var(--c-text);
 }
 
+/* Ô viết chữ Hán: lưới chữ điền (米字格), vẽ không cuộn trang, không bôi đen chữ khi tì tay */
+.hanzi-pad {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  background-image: linear-gradient(var(--line), var(--line)), linear-gradient(var(--line), var(--line));
+  background-size: 100% 1px, 1px 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.hanzi-pad svg {
+  touch-action: none;
+  display: block;
+  margin: auto;
+}
+
 /* Animation ngắn dưới 300ms */
 @keyframes rise {
   from {
@@ -127,6 +144,18 @@ button {
 a:active,
 button:active:not(:disabled) {
   transform: scale(0.97);
+}
+
+@keyframes shake {
+  25% {
+    transform: translateX(-6px);
+  }
+  75% {
+    transform: translateX(6px);
+  }
+}
+.shake {
+  animation: shake 0.28s ease-in-out;
 }
 
 @media (prefers-reduced-motion: reduce) {
