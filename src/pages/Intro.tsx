@@ -64,7 +64,6 @@ function Finish({ id, done, check }: { id: string; done: boolean; check?: () => 
     <div className="sticky bottom-20 flex flex-col gap-2 sm:flex-row md:bottom-4">
       {check && <button type="button" className={`${primary} flex-1`} onClick={check}>{t('introCheck')}</button>}
       {!check && !done && <button type="button" className={`${primary} flex-1`} onClick={() => void finishSkill(id, 'intro')}>{t('understood')}</button>}
-      {check && !done && <button type="button" className={`${outline} flex-1 bg-card`} onClick={() => void finishSkill(id, 'intro')}>{t('skipIntro')}</button>}
       {done && <Link to="/path" className={`${outline} flex-1 bg-card`}>{t('path')}</Link>}
     </div>
   )
@@ -165,7 +164,7 @@ function PinyinCheck({ id }: { id: string }) {
     ...shuffle(INITIAL_PAIRS.flatMap((pair) => pair.map((target) => ({ target, options: pair.map((o) => o.pinyin), kind: 'sound' as const })))).slice(0, 6),
   ])
   return (
-    <Series unitId={id} lang="zh" skill="intro" items={items} pass={0.7} exit="/intro/pinyin">
+    <Series unitId={id} lang="zh" skill="intro" items={items} pass={0.8} exit="/intro/pinyin">
       {(item, answer, next) => (
         <ChoiceQuestion lang="zh" options={item.options} correct={item.target.pinyin} answer={answer} next={next}
           prompt={<><h2 className="text-lg font-bold">{t(item.kind === 'tone' ? 'whichTone' : 'whichSound')}</h2><Speak text={item.target.hanzi} lang="zh" big /></>}>
@@ -253,7 +252,7 @@ function RadicalCheck({ id }: { id: string }) {
     options: [r, ...shuffle(RADICALS.filter((o) => o !== r)).slice(0, 3)].map((o) => o.meaning[lang]),
   })))
   return (
-    <Series unitId={id} lang="zh" skill="intro" items={items} pass={0.7} exit="/intro/hanzi">
+    <Series unitId={id} lang="zh" skill="intro" items={items} pass={0.8} exit="/intro/hanzi">
       {({ r, options }, answer, next) => (
         <ChoiceQuestion lang="zh" options={options} correct={r.meaning[lang]} answer={answer} next={next}
           prompt={
@@ -323,7 +322,7 @@ function SoundsCheck({ id }: { id: string }) {
   const { t } = useSettings()
   const [items] = useState(() => shuffle(ES_PAIRS).map((pair) => ({ pair, target: pair[Math.floor(Math.random() * 2)] })))
   return (
-    <Series unitId={id} lang="es" skill="intro" items={items} pass={0.7} exit="/intro/sounds">
+    <Series unitId={id} lang="es" skill="intro" items={items} pass={0.8} exit="/intro/sounds">
       {({ pair, target }, answer, next) => (
         <ChoiceQuestion lang="es" options={[...pair]} correct={target} optionLang="es" answer={answer} next={next}
           prompt={<><h2 className="text-lg font-bold">{t('whichWordHeard')}</h2><Speak text={target} lang="es" big /></>}>

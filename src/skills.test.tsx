@@ -103,19 +103,19 @@ test('kiểm tra cuối Unit: có lời dặn 80%, bấm bắt đầu thì hiệ
   expect(screen.getByRole('progressbar').getAttribute('aria-valuemax')).toBe('12')
 })
 
-test('HSK 1 khóa đến khi xong hoặc bỏ qua Pinyin và Hán tự nhập môn', async () => {
+test('HSK 1 khóa đến khi đạt Pinyin và Hán tự nhập môn', async () => {
   await db.attempts.clear()
   await open('/unit/zh.hsk1.u01/grammar')
   expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('Đang khóa')
   cleanup()
   await open('/intro/pinyin')
   for (const name of ['Thanh điệu', 'Phụ âm đầu', 'Vần', 'Biến điệu']) expect(screen.getByRole('heading', { name })).toBeTruthy()
-  fireEvent.click(screen.getByRole('button', { name: 'Mình biết rồi, bỏ qua' }))
+  await finishSkill('zh.pinyin', 'intro')
   expect(await screen.findByText('Đã xong')).toBeTruthy()
   cleanup()
   await open('/intro/hanzi')
   for (const name of ['Nét cơ bản', 'Quy tắc thứ tự nét', 'Bộ thủ thường gặp']) expect(screen.getByRole('heading', { name })).toBeTruthy()
-  fireEvent.click(screen.getByRole('button', { name: 'Mình biết rồi, bỏ qua' }))
+  await finishSkill('zh.hanzi', 'intro')
   expect(await screen.findByText('Đã xong')).toBeTruthy()
   cleanup()
   await open('/unit/zh.hsk1.u01/grammar')
