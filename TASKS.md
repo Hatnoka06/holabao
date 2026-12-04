@@ -17,7 +17,7 @@
 - [x] Có bản mới thì hiện "Có bản mới, tải lại", dọn cache bản cũ
 - [ ] Màn hình chờ riêng cho iPhone (apple-touch-startup-image)
 - [x] Schema Zod: từ ZH, từ ES, concept
-- [ ] Schema Zod: ngữ pháp, bài đọc, Unit, bài tập
+- [x] Schema Zod: ngữ pháp, bài đọc, Unit, bài tập
 - [x] `validate:content`: trường bắt buộc, ID trùng, conceptId, mạo từ ES
 - [x] `validate:content`: pinyin-pro, dấu thanh, từ vượt cấp trong câu ví dụ
 
@@ -26,7 +26,17 @@
 - [x] Icon, linh vật, cảnh đôi, logo, icon PWA từ brand kit; đổi màu và linh vật theo ngôn ngữ
 - [x] Trang Hôm nay mới (một danh sách kế hoạch, một nút "Học tiếp", ô "Hôm nay"), menu 5 mục
 - [ ] Chủ dự án duyệt giao diện rồi mới đẩy lên web
-- [ ] Màn Luyện viết (làm cùng dạng 6, GĐ3): pointer events + touch-action none
+- [x] Màn Luyện viết chữ Hán (touch-action none; đã thử chuột và cảm ứng giả lập, CHƯA thử iPad thật)
+
+## Tính năng Unit 1 (05/12/2026, đêm)
+- [x] Viết: xem nét, tô theo mẫu, tự viết; tiếng TBN chép chính tả
+- [x] Ngữ pháp: 5 điểm ZH, 4 điểm ES, điền chỗ trống và xếp câu
+- [x] Đọc: chạm từ xem nghĩa, bật tắt pinyin/bản dịch, câu hỏi, dịch Việt sang tiếng học
+- [x] Nghe và chọn nghĩa
+- [x] Từ điển: lọc thứ tiếng, loại từ, trạng thái; yêu thích
+- [x] Lộ trình: 5 kỹ năng bấm được, tiến độ từ, dấu đã làm
+- [x] Hôm nay: kế hoạch có đủ kỹ năng; XP; Hồ sơ có huy hiệu
+- [x] Chuyển động ngắn, tắt khi máy bật giảm chuyển động
 
 ## Giai đoạn 2: tài khoản, đồng bộ, SRS
 - [ ] Tạo Supabase project (chủ dự án), `.env.local`, biến môi trường Vercel
@@ -48,8 +58,8 @@
 - [ ] Giọng đọc: xếp hạng giọng, tốc độ, trang kiểm tra giọng, hướng dẫn cài (chưa có hướng dẫn bằng hình)
 - [ ] Dạng 1, 2, 3, 7 (thẻ lật, trắc nghiệm, nghe chọn, ghép cặp) (thẻ lật chưa có hình minh họa)
 - [ ] Dạng 4, 5 (thanh điệu, gõ pinyin) (đã có gõ pinyin; chưa có nhận diện thanh điệu)
-- [ ] Dạng 6 (viết chữ Hán, Hanzi Writer)
-- [ ] Dạng 8, 9, 14, 15 (sắp xếp câu, điền trống, dịch, chính tả)
+- [x] Dạng 6 (viết chữ Hán, Hanzi Writer)
+- [ ] Dạng 8, 9, 14, 15 (sắp xếp câu, điền trống, dịch, chính tả) (đã có; chính tả mới cho ES, dịch mới một chiều VI sang ES/ZH)
 - [ ] Dạng 10, 11, 12 (chia động từ, el/la, lượng từ)
 - [ ] Dạng 13, 13b, 13c (cầu nối, bộ thủ, thành phần âm)
 - [ ] Dạng 16, 17, 19 (đọc hiểu, bắt lỗi, viết tự do)

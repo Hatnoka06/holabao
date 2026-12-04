@@ -19,3 +19,7 @@
 - 05/12/2026, chủ dự án chốt: thay `color.tone` trong tokens.json bằng bộ sáng/tối riêng (khác file zip brand kit gốc trong `Claude outputs/`).
 - Cập nhật PWA kiểu hỏi trước (`registerType: prompt`). Cache vỏ app của bản cũ được xóa khi bản mới kích hoạt; cache font giữ lại (tên file theo nội dung, cần để học chữ Hán khi mất mạng).
 - Fredoka không có chữ tiếng Việt: tiêu đề giao diện tiếng Việt dùng Nunito đậm; Fredoka chỉ cho số, tiếng Anh, tiếng Tây Ban Nha (khác BRAND.md vì không khả thi).
+- Dữ liệu nét chữ Hán tự chép vào `public/hanzi/` lúc build (không gọi CDN ngoài), để viết được khi mất mạng.
+- Viết: đúng nếu sai không quá 2 nét; viết 5 chữ khác nhau trong ngày thì phần Viết tính là xong.
+- Câu trả lời sai ở ngữ pháp/đọc/nghe/viết không vào Sổ lỗi sai (Sổ này hiện chỉ cho từ vựng).
+- Hiệu ứng giữ dưới 300ms theo SPEC mục 6, không có hoạt ảnh lặp.

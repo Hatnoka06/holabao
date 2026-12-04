@@ -20,7 +20,8 @@ export default function Skill() {
   if (!unit || !View) return <Navigate to="/path" replace />
   return (
     <div data-study={unit.lang}>
-      <Page title={`${t(skill as keyof typeof SKILLS)}: ${unit.title[lang]}`} aside={<Mascot lang={unit.lang} mood="hello" size={56} />}>
+      <Page title={t(skill as keyof typeof SKILLS)} aside={<Mascot lang={unit.lang} mood="hello" size={56} />}>
+        <p className="-mt-2 text-text-muted">{unit.title[lang]}</p>
         <View key={`${unit.id}-${skill}`} unit={unit} />
       </Page>
     </div>

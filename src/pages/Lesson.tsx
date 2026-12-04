@@ -47,7 +47,8 @@ export default function Lesson() {
   if (!words) return <Loading />
   return (
     <div data-study={unit.lang}>
-      <Page title={unit.title[ui]} aside={<Mascot lang={unit.lang} mood="hello" size={64} />}>
+      <Page title={t('vocabulary')} aside={<Mascot lang={unit.lang} mood="hello" size={64} />}>
+        <p className="-mt-2 text-text-muted">{unit.title[ui]}</p>
         {words.practice && <p>{t('limitReached')}</p>}
         <Session words={words.list} />
       </Page>

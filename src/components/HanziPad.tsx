@@ -4,7 +4,12 @@ import { useSettings } from '../settings'
 
 export type PadMode = 'watch' | 'trace' | 'recall'
 
-const color = (name: string, from: Element) => getComputedStyle(from).getPropertyValue(name).trim() || 'currentColor'
+/** Hanzi Writer chỉ hiểu #rrggbb và rgb(a), không hiểu color-mix */
+export function color(name: string, from: Element, alpha = 1) {
+  const hex = getComputedStyle(from).getPropertyValue(name).trim().match(/^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i)
+  const [r, g, b] = hex ? hex.slice(1).map((h) => parseInt(h, 16)) : [128, 128, 128]
+  return `rgba(${r}, ${g}, ${b}, ${alpha})`
+}
 
 /**
  * Ô viết chữ Hán theo nét. Nhận ngón tay, bút iPad và chuột;
@@ -29,7 +34,7 @@ export default function HanziPad({ char, mode, onComplete }: { char: string; mod
       showCharacter: false,
       showOutline: mode !== 'recall',
       strokeColor: color('--c-text', target),
-      outlineColor: color('--line', target),
+      outlineColor: color('--c-text', target, 0.18),
       drawingColor: color('--accent', target),
       highlightColor: color('--accent', target),
       drawingWidth: Math.round(size / 14),

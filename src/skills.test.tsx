@@ -78,3 +78,10 @@ test('lộ trình: năm kỹ năng của Unit đều bấm được; Hôm nay c�
   await screen.findByText('Kế hoạch hôm nay')
   expect(screen.getAllByRole('link').map((a) => a.getAttribute('href'))).toContain('/unit/zh.hsk1.u01/grammar')
 })
+
+test('bài đọc tiếng Trung giữ nguyên dấu câu', () => {
+  open('/unit/zh.hsk1.u01/reading')
+  const text = [...document.querySelectorAll('p[lang="zh-CN"]')].map((p) => p.textContent).join('')
+  expect(text).toContain('你好！')
+  expect(text).toContain('我是学生。')
+})

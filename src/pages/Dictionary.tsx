@@ -16,7 +16,7 @@ const haystack = entries.map((entry) => {
   return { entry, text: fold([entry.display, word.vi, word.en, ...extra].join(' | ')) }
 })
 const POS = [...new Set(entries.map((e) => e.word.pos))]
-const select = 'min-h-12 min-w-0 flex-1 rounded-2xl border-2 border-line bg-card px-3 font-bold'
+const select = 'min-h-12 w-full min-w-0 rounded-2xl border-2 border-line bg-card px-3 font-bold'
 
 export default function Dictionary() {
   const { t } = useSettings()
@@ -39,7 +39,7 @@ export default function Dictionary() {
   return (
     <Page title={t('dictionary')}>
       <input type="search" aria-label={t('search')} placeholder={t('search')} value={query} onChange={(e) => setQuery(e.target.value)} className="min-h-12 rounded-2xl border-2 border-line bg-card px-4" />
-      <div className="flex flex-wrap gap-2">
+      <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 [&>*:last-child]:col-span-2 sm:[&>*:last-child]:col-span-1">
         <select aria-label={t('allLanguages')} value={lang} onChange={(e) => setLang(e.target.value)} className={select}>
           <option value="">{t('allLanguages')}</option>
           <option value="zh">{t('chinese')}</option>

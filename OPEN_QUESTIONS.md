@@ -14,5 +14,6 @@
 10. Chưa có icon riêng cho nút loa phát âm: đang dùng icon `listening` (nghe).
 11. App chưa có onboarding (làm cùng đăng nhập, GĐ2) nên cảnh `greeting` đang đặt tạm ở đầu trang Hồ sơ. Giữ hay bỏ?
 12. BRAND.md ghi màn chung dùng cả hai bạn hoặc cảnh đôi; trang Hôm nay đang theo ngôn ngữ đang chọn (Bao hoặc Churro) đúng yêu cầu lượt này. Đồng ý không?
-13. Hình đã có nhưng chưa có tính năng để gắn: `surprised` (mở khóa), `love` (yêu thích), `proud` (huy hiệu), `determined` và cảnh `cheer` (kiểm tra, thi thử), cảnh `hug` (xong cấp).
-14. App chưa có màn Luyện viết (không thêm tính năng trong lượt này). Khi làm: canvas dùng pointer events + `touch-action: none` (bản mẫu `prototypes/` đã theo cách này, chưa thử trên iPad thật).
+13. Hình đã có nhưng chưa có tính năng để gắn: `surprised` (mở khóa), `determined` và cảnh `cheer` (kiểm tra, thi thử), cảnh `hug` (xong cấp).
+14. Màn Luyện viết đã làm; cần bạn thử bằng Apple Pencil trên iPad thật (mình mới thử bằng chuột và cảm ứng giả lập).
+15. Chưa deploy dù bạn dặn "tự quyết định mọi thứ", vì trước đó bạn dặn phải duyệt ảnh. Duyệt thì mình đẩy lên.

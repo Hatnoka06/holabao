@@ -14,6 +14,15 @@ import { tokens } from '../../lib/sentences'
 import { fold } from '../../lib/text'
 import { useSettings } from '../../settings'
 
+/** Như cắt ô chữ nhưng giữ dấu câu để hiển thị */
+function displayTokens(lang: 'es' | 'zh', text: string): string[] {
+  if (lang === 'es') return text.split(' ')
+  return [...text.matchAll(/([^。，！？]+)([。，！？]*)/g)].flatMap(([, words, mark]) => {
+    const parts = tokens('zh', words, zhWords)
+    return [...parts.slice(0, -1), parts[parts.length - 1] + mark]
+  })
+}
+
 export default function Reading({ unit }: { unit: Unit }) {
   const { t, lang: ui, show, goal } = useSettings()
   const meaning = useMeaning()
@@ -75,9 +84,9 @@ export default function Reading({ unit }: { unit: Unit }) {
           {reading.lines.map((line) => (
             <div key={line.text}>
               <p lang={htmlLang(unit.lang)} className="flex flex-wrap items-center text-2xl leading-relaxed">
-                {(unit.lang === 'zh' ? tokens('zh', line.text, zhWords) : line.text.split(' ')).map((token, i) => {
+                {displayTokens(unit.lang, line.text).map((token, i) => {
                   // Dấu câu đứng ngoài nút từ
-                  const [, before, core, after] = token.match(/^([¿¡]*)(.*?)([.,!?]*)$/)!
+                  const [, before, core, after] = token.match(/^([¿¡]*)(.*?)([.,!?。，！？]*)$/)!
                   const entry = lookup(core)
                   const space = unit.lang === 'es' ? 'mr-1.5' : ''
                   return (
