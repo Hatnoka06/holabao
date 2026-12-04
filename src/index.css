@@ -56,6 +56,10 @@ h3:lang(vi) {
 :lang(zh-CN) {
   font-family: 'Noto Sans SC Variable', sans-serif;
 }
+/* Pinyin nằm trong khối chữ Hán vẫn dùng font Latin để dấu thanh không lệch */
+:lang(zh-Latn) {
+  font-family: var(--font-sans);
+}
 .hanzi:lang(zh-CN) {
   font-family: var(--font-hanzi);
 }

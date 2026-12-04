@@ -9,8 +9,9 @@ const zh = entries.filter((e) => e.lang === 'zh')
 test('Unit đầu mỗi thứ tiếng luôn mở; Unit sau chỉ mở khi Unit trước đạt kiểm tra', () => {
   const es = units.find((u) => u.lang === 'es')!
   const fake = [es, { ...es, id: 'x.u02' }, { ...es, id: 'x.u03' }]
-  expect([...unlockedUnits(fake, new Set())]).toEqual([es.id])
-  expect([...unlockedUnits(fake, new Set([es.id]))]).toEqual([es.id, 'x.u02'])
+  expect([...unlockedUnits(fake, new Set())]).toEqual([])
+  expect([...unlockedUnits(fake, new Set(['es.sounds']))]).toEqual([es.id])
+  expect([...unlockedUnits(fake, new Set(['es.sounds', es.id]))]).toEqual([es.id, 'x.u02'])
   expect(currentUnit(fake, 'es', new Set([es.id]))?.id).toBe('x.u02')
   expect(currentUnit(units, 'zh', new Set())?.id).toBe('zh.hsk1.u01')
 })

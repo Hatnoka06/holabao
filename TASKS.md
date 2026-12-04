@@ -49,6 +49,14 @@
 - [x] Trang Luyện tập: Ôn tập, Kiểm tra nhanh (10 câu trộn nhìn/nhớ/nghe), Luyện lại lỗi sai (đúng thì gỡ khỏi sổ), kỹ năng từng Unit
 - [x] Máy tính toàn màn hình: thanh bên đủ tính năng, thẻ chuỗi ngày/XP; Hôm nay có đầu trang, 8 thẻ màu "Hôm nay học gì?", kế hoạch và lộ trình cạnh nhau
 
+## Cách học nhanh hai thứ tiếng (SPEC 10.8, 05/12/2026)
+- [x] Kiểm tra cuối Unit 12 câu, đạt 80% mở Unit sau; Unit khóa có màn hướng dẫn
+- [x] Nhập môn: Cách học (cả hai), Pinyin + Hán tự (tiếng Trung), Phát âm (tiếng Tây Ban Nha); có luyện nghe, bỏ qua được
+- [x] Người mới hoàn toàn: Hôm nay dẫn qua phần nhập môn trước Unit 1
+- [ ] Đủ 12 Unit A1 và 12 Unit HSK 1, mỗi Unit có hội thoại và bài đọc
+- [ ] Luyện nói kiểu nhại theo (ghi âm, nghe lại)
+- [ ] Ngày dự kiến đạt từng cấp trên lộ trình
+
 ## Giai đoạn 2: tài khoản, đồng bộ, SRS
 - [ ] Tạo Supabase project (chủ dự án), `.env.local`, biến môi trường Vercel
 - [ ] SQL các bảng + Row Level Security + kiểm tra RLS

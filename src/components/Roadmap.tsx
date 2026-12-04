@@ -17,7 +17,7 @@ export default function Roadmap({ detail }: { detail?: boolean }) {
     { label: t('howToLearn'), icon: 'memory-tips', level: '', to: '/intro/how', id: 'how' },
     ...(study === 'zh'
       ? [{ label: t('pinyinIntro'), icon: 'pinyin', level: '', to: '/intro/pinyin', id: 'zh.pinyin' }, { label: t('hanziIntro'), icon: 'hanzi', level: '', to: '/intro/hanzi', id: 'zh.hanzi' }]
-      : []),
+      : [{ label: t('soundsIntro'), icon: 'listening', level: '', to: '/intro/sounds', id: 'es.sounds' }]),
     ...levels.map((level) => ({ label: level, icon: 'path', level, to: '', id: '' })),
   ]
   const withUnits = steps.map((step) => ({
@@ -51,7 +51,7 @@ export default function Roadmap({ detail }: { detail?: boolean }) {
                 <span className={`num flex size-11 shrink-0 items-center justify-center rounded-2xl text-lg font-bold ${open ? 'bg-accent text-on-accent' : 'bg-line'}`}>{unit.unit}</span>
                 <span className="min-w-0 flex-1">
                   <span className="block leading-tight font-extrabold">{unit.title[lang]}</span>
-                  {open ? <Progress done={done} total={unit.words.length} /> : <span className="text-xs">{t(unit === units.find((u) => u.lang === unit.lang) ? 'introNeeded' : 'lockedHelp')}</span>}
+                  {open ? <Progress done={done} total={unit.words.length} /> : <span className="text-xs">{t(unit === units.find((u) => u.lang === unit.lang) ? (unit.lang === 'zh' ? 'introNeeded' : 'introNeededEs') : 'lockedHelp')}</span>}
                 </span>
                 {passed.has(unit.id) ? <span className="rounded-button bg-correct/25 px-2 py-0.5 text-xs font-bold">{t('testDone')}</span> : open ? <Chevron /> : <Lock />}
               </>
@@ -60,8 +60,8 @@ export default function Roadmap({ detail }: { detail?: boolean }) {
               <div key={unit.id} className="mt-2 mb-1 flex flex-col gap-2">
                 {open ? (
                   <Link to={`/lesson/${unit.id}`} className="flex items-center gap-3 rounded-tile border-2 border-accent bg-accent/10 p-3">{body}</Link>
-                ) : unit.lang === 'zh' && unit === units.find((u) => u.lang === 'zh') ? (
-                  <Link to="/intro/pinyin" className="flex items-center gap-3 rounded-tile border-2 border-dashed border-line p-3 text-text-muted">{body}</Link>
+                ) : unit === units.find((u) => u.lang === unit.lang) ? (
+                  <Link to={unit.lang === 'zh' ? '/intro/pinyin' : '/intro/sounds'} className="flex items-center gap-3 rounded-tile border-2 border-dashed border-line p-3 text-text-muted">{body}</Link>
                 ) : (
                   <div aria-label={`${t('unitLocked')}: ${unit.title[lang]}`} className="flex items-center gap-3 rounded-tile border-2 border-dashed border-line p-3 text-text-muted">{body}</div>
                 )}

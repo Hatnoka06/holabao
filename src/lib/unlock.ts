@@ -8,7 +8,7 @@ export const PASS = 0.8
 export const TEST_SIZE = 12
 
 /** Phần nhập môn phải xong (hoặc bỏ qua) trước Unit đầu tiên của thứ tiếng đó */
-export const GATES: Record<'es' | 'zh', string[]> = { es: [], zh: ['zh.pinyin', 'zh.hanzi'] }
+export const GATES: Record<'es' | 'zh', string[]> = { es: ['es.sounds'], zh: ['zh.pinyin', 'zh.hanzi'] }
 
 /** Unit được mở: Unit đầu của mỗi thứ tiếng (sau phần nhập môn), và Unit ngay sau một Unit đã đạt kiểm tra */
 export function unlockedUnits(units: Unit[], passed: Set<string>): Set<string> {

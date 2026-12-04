@@ -9,7 +9,9 @@ import StudySwitch from '../components/StudySwitch'
 import { byId, entries, units } from '../content'
 import { greeting } from '../greeting'
 import { db } from '../lib/db'
-import { buildPlan, headerMood, weekOf } from '../lib/plan'
+import { buildPlan, headerMood, weekOf, type PlanItem } from '../lib/plan'
+import { GATES } from '../lib/unlock'
+import type { Key } from '../i18n'
 import { dayKey, newWordLimits, streak } from '../lib/progress'
 import { useSettings } from '../settings'
 import { useUnits } from '../lib/useCurrentUnit'
@@ -19,7 +21,7 @@ const MILESTONES = [7, 30, 100]
 
 export default function Today() {
   const { t, goal, study, lang } = useSettings()
-  const { current, passed } = useUnits()
+  const { current, passed, unlocked } = useUnits()
   const data = useLiveQuery(async () => {
     const now = new Date()
     const start = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime()
@@ -44,7 +46,7 @@ export default function Today() {
   const own = units.filter((u) => u.lang === study)
   const wordsOf = (id: string) => entries.filter((e) => e.unitId === id)
   const unit = current ?? own[0]
-  const plan = buildPlan({
+  const unitPlan = buildPlan({
     lang: study,
     due: data.states.filter((s) => s.due <= now.getTime() && byId.has(s.wordId)).length,
     reviewedToday: data.reviewedToday,
@@ -56,6 +58,20 @@ export default function Today() {
     skills: ['grammar', 'reading', 'writing', 'listening', 'test'],
     doneSkills: new Set([...data.finished.filter((a) => a.wordId === unit.id).map((a) => a.kind.slice(5)), ...(passed.has(unit.id) ? ['test'] : [])]),
   })
+  // Người mới hoàn toàn: Unit còn khóa thì kế hoạch là phần nhập môn, theo thứ tự
+  const intros = [
+    { id: 'how', key: 'howToLearn' as Key, to: '/intro/how', icon: 'memory-tips' },
+    ...GATES[study].map((gate) => ({
+      id: gate,
+      key: (gate === 'zh.pinyin' ? 'pinyinIntro' : gate === 'zh.hanzi' ? 'hanziIntro' : 'soundsIntro') as Key,
+      to: gate === 'zh.pinyin' ? '/intro/pinyin' : gate === 'zh.hanzi' ? '/intro/hanzi' : '/intro/sounds',
+      icon: gate === 'zh.pinyin' ? 'pinyin' : gate === 'zh.hanzi' ? 'hanzi' : 'listening',
+    })),
+  ]
+  const introLabel = new Map<string, string>(intros.map((i) => [i.to, t(i.key)]))
+  const plan: PlanItem[] = unlocked.has(unit.id)
+    ? unitPlan
+    : intros.map((i) => ({ id: 'intro', icon: i.icon, to: i.to, count: 0, minutes: 10, done: passed.has(i.id) }))
   const next = plan.find((item) => !item.done) ?? plan[plan.length - 1]
 
   const minutes = Math.floor((log?.seconds ?? 0) / 60)
@@ -156,7 +172,7 @@ export default function Today() {
               {plan.map((item) => {
                 const current = item === next && !item.done
                 return (
-                  <li key={item.id}>
+                  <li key={item.id + item.to}>
                     <Link
                       to={item.to}
                       className={`flex min-h-16 items-center gap-3 rounded-tile border-2 p-3 ${current ? 'border-accent bg-accent/10' : 'border-line'} ${item.done ? 'opacity-70' : ''}`}
@@ -164,7 +180,7 @@ export default function Today() {
                       <Icon name={item.icon} size={48} />
                       <span className="min-w-0 flex-1">
                         <span className={`block font-extrabold ${item.done ? 'line-through decoration-2' : ''}`}>
-                          {t(item.id === 'review' ? 'planReview' : item.id === 'new' ? 'planNew' : item.id === 'test' ? 'unitTest' : item.id)}
+                          {item.id === 'intro' ? introLabel.get(item.to) : t(item.id === 'review' ? 'planReview' : item.id === 'new' ? 'planNew' : item.id === 'test' ? 'unitTest' : item.id)}
                         </span>
                         <span className="block text-sm text-text-muted">
                           {item.done ? t('statusDone') : `${item.count ? `${item.count} ${t(item.id === 'review' ? 'cards' : 'words')} · ` : ''}~${item.minutes} ${t('minutes')}`}

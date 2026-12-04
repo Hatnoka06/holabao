@@ -9,7 +9,7 @@ import Pinyin from '../components/Pinyin'
 import { ChoiceQuestion } from '../components/Question'
 import Series from '../components/Series'
 import Speak, { voiceLang } from '../components/Speak'
-import { FINALS, HAN_VIET, HOW_TO, INITIAL_PAIRS, INITIALS, ORDER_RULES, RADICALS, SANDHI, STROKES, TONE_SETS, TONES, WRITE_CHARS, type Sound } from '../content/intro'
+import { ES_CONSONANTS, ES_PAIRS, ES_STRESS, ES_VOWELS, type EsSound, FINALS, HAN_VIET, HOW_TO, INITIAL_PAIRS, INITIALS, ORDER_RULES, RADICALS, SANDHI, STROKES, TONE_SETS, TONES, WRITE_CHARS, type Sound } from '../content/intro'
 import { finishSkill } from '../lib/db'
 import { shuffle } from '../lib/exercises'
 import { speak } from '../lib/tts'
@@ -22,6 +22,7 @@ const INTROS = {
   how: { id: 'how', title: 'howToLearn', lang: undefined },
   pinyin: { id: 'zh.pinyin', title: 'pinyinIntro', lang: 'zh' },
   hanzi: { id: 'zh.hanzi', title: 'hanziIntro', lang: 'zh' },
+  sounds: { id: 'es.sounds', title: 'soundsIntro', lang: 'es' },
 } as const
 
 export default function Intro() {
@@ -40,6 +41,7 @@ export default function Intro() {
         {part === 'how' && <How done={done} />}
         {part === 'pinyin' && <PinyinIntro id={intro.id} done={done} />}
         {part === 'hanzi' && <HanziIntro id={intro.id} done={done} />}
+        {part === 'sounds' && <SoundsIntro id={intro.id} done={done} />}
       </Page>
     </div>
   )
@@ -262,6 +264,70 @@ function RadicalCheck({ id }: { id: string }) {
             </>
           }>
           <p><b>{r.name}</b> · {r.meaning[lang]}</p>
+        </ChoiceQuestion>
+      )}
+    </Series>
+  )
+}
+
+function EsTile({ sound }: { sound: EsSound }) {
+  const { lang } = useSettings()
+  return (
+    <button type="button" onClick={() => speak(sound.word, voiceLang('es'))} className="flex min-h-11 flex-col items-start gap-0.5 rounded-tile border-2 border-line p-3 text-left hover:border-accent">
+      <span className="flex w-full items-baseline gap-2">
+        <b className="text-xl">{sound.label}</b>
+        <span lang="es" className="ml-auto text-lg font-bold">{sound.word}</span>
+      </span>
+      <span className="text-sm text-text-muted">{sound.hint[lang]}</span>
+    </button>
+  )
+}
+
+function SoundsIntro({ id, done }: { id: string; done: boolean }) {
+  const { t, lang } = useSettings()
+  const [checking, setChecking] = useState(false)
+  if (checking) return <SoundsCheck id={id} />
+  return (
+    <>
+      <Section title={t('vowels')} help={t('vowelsHelp')}>
+        <div className="grid grid-cols-2 gap-2 sm:grid-cols-5">{ES_VOWELS.map((s) => <EsTile key={s.label} sound={s} />)}</div>
+      </Section>
+      <Section title={t('consonants')} help={t('tapToHear')}>
+        <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">{ES_CONSONANTS.map((s) => <EsTile key={s.label} sound={s} />)}</div>
+      </Section>
+      <Section title={t('stress')}>
+        <ul className="flex flex-col gap-3">
+          {ES_STRESS.map((s) => (
+            <li key={s.examples} className="flex items-center gap-3">
+              <Speak text={s.examples.replace(/-/g, '').toLowerCase()} lang="es" />
+              <span>
+                <span lang="es" className="text-lg font-bold">{s.examples}</span>
+                <span className="block text-sm text-text-muted">{s.rule[lang]}</span>
+              </span>
+            </li>
+          ))}
+        </ul>
+      </Section>
+      <Section title={t('listenPractice')} help={t('esCheckHelp')}>
+        <Finish id={id} done={done} check={() => {
+          setChecking(true)
+          window.scrollTo?.(0, 0)
+        }} />
+      </Section>
+    </>
+  )
+}
+
+/** Nghe một từ trong cặp dễ nhầm, chọn đúng cách viết */
+function SoundsCheck({ id }: { id: string }) {
+  const { t } = useSettings()
+  const [items] = useState(() => shuffle(ES_PAIRS).map((pair) => ({ pair, target: pair[Math.floor(Math.random() * 2)] })))
+  return (
+    <Series unitId={id} lang="es" skill="intro" items={items} pass={0.7} exit="/intro/sounds">
+      {({ pair, target }, answer, next) => (
+        <ChoiceQuestion lang="es" options={[...pair]} correct={target} optionLang="es" answer={answer} next={next}
+          prompt={<><h2 className="text-lg font-bold">{t('whichWordHeard')}</h2><Speak text={target} lang="es" big /></>}>
+          <p lang="es" className="text-xl font-bold">{target}</p>
         </ChoiceQuestion>
       )}
     </Series>

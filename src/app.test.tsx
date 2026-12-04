@@ -3,7 +3,7 @@ import { cleanup, fireEvent, render, screen, within } from '@testing-library/rea
 import { MemoryRouter } from 'react-router'
 import { afterEach, beforeEach, expect, test, vi } from 'vitest'
 import App from './App'
-import { db } from './lib/db'
+import { db, finishSkill } from './lib/db'
 
 beforeEach(() => {
   localStorage.clear()
@@ -99,6 +99,7 @@ test('đường dẫn lạ quay về Hôm nay', async () => {
 })
 
 test('học hết một bài từ đầu đến cuối', async () => {
+  await finishSkill('es.sounds', 'intro')
   await open('/lesson/es.a1.u01')
   for (let guard = 0; guard < 60; guard++) {
     await new Promise((r) => setTimeout(r, 5))
@@ -127,4 +128,13 @@ test('học hết một bài từ đầu đến cuối', async () => {
   // Lưu tiến độ xong không được đổi danh sách từ của bài đang mở
   expect(screen.getByText(/Đúng ngay lần đầu/).textContent).toMatch(/\/4$/)
   expect(screen.queryByText(/Đã đủ từ mới/)).toBeNull()
+})
+
+test('người mới: Hôm nay dẫn vào phần nhập môn trước Unit 1', async () => {
+  await db.attempts.clear()
+  await open('/')
+  expect((await screen.findAllByRole('link', { name: /Cách học/ })).length).toBeGreaterThan(0)
+  expect(screen.getAllByRole('link', { name: /Pinyin nhập môn/ }).length).toBeGreaterThan(0)
+  fireEvent.click(screen.getByRole('button', { name: 'Español' }))
+  expect((await screen.findAllByRole('link', { name: /Phát âm nhập môn/ })).length).toBeGreaterThan(0)
 })

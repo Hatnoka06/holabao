@@ -3,7 +3,7 @@ import { addDays } from './progress'
 export type PlanSkill = 'grammar' | 'reading' | 'writing' | 'listening' | 'test'
 const SKILL_MINUTES: Record<PlanSkill, number> = { grammar: 5, reading: 5, writing: 5, listening: 3, test: 8 }
 
-export type PlanItem = { id: 'review' | 'new' | PlanSkill; icon: string; to: string; count: number; minutes: number; done: boolean }
+export type PlanItem = { id: 'intro' | 'review' | 'new' | PlanSkill; icon: string; to: string; count: number; minutes: number; done: boolean }
 
 type Input = {
   lang: 'es' | 'zh'

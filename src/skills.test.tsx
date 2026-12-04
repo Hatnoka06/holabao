@@ -17,6 +17,7 @@ beforeEach(async () => {
   // Đa số bài thử giả định đã xong phần nhập môn tiếng Trung
   await finishSkill('zh.pinyin', 'intro')
   await finishSkill('zh.hanzi', 'intro')
+  await finishSkill('es.sounds', 'intro')
   vi.stubGlobal('matchMedia', () => ({ matches: false, addEventListener() {}, removeEventListener() {} }))
 })
 afterEach(cleanup)

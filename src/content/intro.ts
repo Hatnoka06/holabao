@@ -144,3 +144,45 @@ export const HOW_TO: { title: Both; body: Both }[] = [
   { title: { vi: 'Kiểm tra để mở bài', en: 'Test to move on' }, body: { vi: 'Hết mỗi Unit có bài kiểm tra 12 câu; đạt 80% mới mở Unit sau. Sai câu nào thì câu đó vào Sổ lỗi sai để luyện lại.', en: 'Each unit ends with a 12-question test; 80% opens the next unit. Mistakes go to your mistake book.' } },
   { title: { vi: 'Nghe thêm ngoài app', en: 'Extra listening' }, body: { vi: 'Mỗi ngày 10 đến 15 phút podcast hoặc phim có phụ đề, ở mức hiểu được khoảng 70 đến 80%.', en: '10 to 15 minutes a day of podcasts or shows you understand at about 70 to 80%.' } },
 ]
+
+/* ---------- Tiếng Tây Ban Nha: phát âm nhập môn ---------- */
+export type EsSound = { label: string; word: string; hint: Both }
+
+export const ES_VOWELS: EsSound[] = [
+  { label: 'a', word: 'casa', hint: { vi: 'Như "a". casa = nhà', en: 'Like "a" in father. casa = house' } },
+  { label: 'e', word: 'mesa', hint: { vi: 'Như "ê". mesa = cái bàn', en: 'Like "e" in bed. mesa = table' } },
+  { label: 'i', word: 'sí', hint: { vi: 'Như "i". sí = vâng', en: 'Like "ee". sí = yes' } },
+  { label: 'o', word: 'ojo', hint: { vi: 'Như "ô". ojo = mắt', en: 'Like "o" in more. ojo = eye' } },
+  { label: 'u', word: 'uno', hint: { vi: 'Như "u". uno = một', en: 'Like "oo". uno = one' } },
+]
+
+export const ES_CONSONANTS: EsSound[] = [
+  { label: 'h', word: 'hola', hint: { vi: 'Câm, không đọc: hola đọc "ô-la"', en: 'Silent: hola sounds "o-la"' } },
+  { label: 'j', word: 'jamón', hint: { vi: 'Như "h" bật mạnh trong cổ (gần "kh")', en: 'A rough "h" from the throat' } },
+  { label: 'g + e/i', word: 'gente', hint: { vi: 'Đọc như j ("kh"). gente = mọi người', en: 'Same as j. gente = people' } },
+  { label: 'g + a/o/u', word: 'gato', hint: { vi: 'Như "g" tiếng Việt. gato = con mèo', en: 'Hard "g". gato = cat' } },
+  { label: 'gue / gui', word: 'guitarra', hint: { vi: 'Đọc "ghê / ghi", chữ u câm', en: '"ge / gi" with a hard g; u is silent' } },
+  { label: 'c + a/o/u', word: 'como', hint: { vi: 'Như "c/k"', en: 'Like "k"' } },
+  { label: 'c + e/i, z', word: 'cena', hint: { vi: 'Mỹ Latin đọc "x"; Tây Ban Nha đọc như "th" tiếng Anh', en: '"s" in Latin America, "th" in Spain' } },
+  { label: 'qu + e/i', word: 'queso', hint: { vi: 'Đọc "k", chữ u câm. queso = phô mai', en: '"k", u is silent. queso = cheese' } },
+  { label: 'll / y', word: 'llamo', hint: { vi: 'Gần "gi" hoặc "d" tiếng Việt miền Bắc', en: 'Like "y" in yes (or "j" in some regions)' } },
+  { label: 'ñ', word: 'España', hint: { vi: 'Như "nh". España = Tây Ban Nha', en: 'Like "ny" in canyon' } },
+  { label: 'r (giữa từ)', word: 'pero', hint: { vi: 'Rung lưỡi nhẹ một lần. pero = nhưng', en: 'One quick tap. pero = but' } },
+  { label: 'rr, r đầu từ', word: 'perro', hint: { vi: 'Rung lưỡi mạnh nhiều lần. perro = con chó', en: 'Rolled r. perro = dog' } },
+  { label: 'v = b', word: 'vino', hint: { vi: 'v đọc như b. vino = rượu vang', en: 'v sounds like b. vino = wine' } },
+  { label: 'd (giữa từ)', word: 'nada', hint: { vi: 'Nhẹ, gần "đ" lướt. nada = không gì', en: 'Soft, like "th" in this' } },
+  { label: 'ch', word: 'chico', hint: { vi: 'Như "ch". chico = cậu bé', en: 'Like "ch" in chip' } },
+]
+
+export const ES_STRESS: { rule: Both; examples: string }[] = [
+  { rule: { vi: 'Từ tận cùng bằng nguyên âm, n hoặc s: nhấn âm tiết kế cuối', en: 'Ends in a vowel, n or s: stress the second-to-last syllable' }, examples: 'CA-sa, HA-blan, a-MI-gos' },
+  { rule: { vi: 'Tận cùng bằng phụ âm khác: nhấn âm tiết cuối', en: 'Ends in another consonant: stress the last syllable' }, examples: 'ha-BLAR, ciu-DAD, es-pa-ÑOL' },
+  { rule: { vi: 'Có dấu sắc thì nhấn đúng chỗ có dấu (dấu không đổi âm, chỉ chỉ chỗ nhấn)', en: 'A written accent marks the stress' }, examples: 'ca-FÉ, tam-BIÉN, ja-MÓN' },
+  { rule: { vi: 'Câu hỏi, câu cảm thán có thêm dấu ngược ở đầu: ¿…? ¡…!', en: 'Questions and exclamations open with ¿ and ¡' }, examples: '¿Cómo estás? ¡Hola!' },
+]
+
+/** Cặp từ dễ nghe nhầm, để luyện nghe */
+export const ES_PAIRS: [string, string][] = [
+  ['pero', 'perro'], ['caro', 'carro'], ['mesa', 'misa'], ['casa', 'cosa'],
+  ['peso', 'beso'], ['gato', 'pato'], ['papa', 'papá'], ['tomo', 'tomó'],
+]
