@@ -16,4 +16,14 @@
 12. BRAND.md ghi màn chung dùng cả hai bạn hoặc cảnh đôi; trang Hôm nay đang theo ngôn ngữ đang chọn (Bao hoặc Churro) đúng yêu cầu lượt này. Đồng ý không?
 13. Hình đã có nhưng chưa có tính năng để gắn: `surprised` (mở khóa), `determined` và cảnh `cheer` (kiểm tra, thi thử), cảnh `hug` (xong cấp).
 14. Màn Luyện viết đã làm; cần bạn thử bằng Apple Pencil trên iPad thật (mình mới thử bằng chuột và cảm ứng giả lập).
-15. Chưa deploy dù bạn dặn "tự quyết định mọi thứ", vì trước đó bạn dặn phải duyệt ảnh. Duyệt thì mình đẩy lên.
+15. (Đã chốt 05/12/2026) Bạn duyệt layout, đã đưa lên web.
+
+## Đề xuất giáo trình học nhanh hai thứ tiếng (05/12/2026, chờ duyệt)
+16. Mục tiêu thực tế theo số giờ học: giao tiếp cơ bản (A2 + HSK 2) khoảng 4 đến 6 tháng, giao tiếp tốt (B1 + HSK 3 đến 4) khoảng 12 đến 18 tháng, nếu học 60 phút/ngày cho cả hai. Đề xuất app tính ngày dự kiến theo số phút bạn chọn.
+17. Thứ tự đề xuất, cần duyệt để ghi vào SPEC:
+    a. Kiểm tra cuối Unit và mở khóa bài sau (đạt 80%); thi thử cuối cấp.
+    b. Tuần đầu tiếng Trung học Pinyin, thanh điệu, Hán tự nhập môn; tiếng Tây Ban Nha vào Unit 1 luôn.
+    c. Ghép cặp Unit cùng chủ đề hai thứ tiếng; mỗi Unit thêm hội thoại và 2 đến 3 bài đọc ngắn (nghe hiểu nhiều).
+    d. Luyện nói: nghe câu mẫu, ghi âm giọng mình, nghe lại so sánh (shadowing).
+    e. Hán Việt làm cầu nối mạnh nhất cho tiếng Trung; từ giống tiếng Anh cho tiếng Tây Ban Nha.
+    f. Đủ 12 Unit A1 và 12 Unit HSK 1 trước, rồi mới lên cấp sau.
