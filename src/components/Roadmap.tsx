@@ -59,7 +59,7 @@ function Skills({ unitId }: { unitId: string }) {
               <Link to={`/lesson/${unitId}`} className="flex min-h-16 flex-col items-center gap-1">{body}</Link>
             ) : (
               <span className="flex min-h-16 flex-col items-center gap-1 text-text-muted">
-                <span className="flex flex-col items-center gap-1 opacity-50">{body}</span>
+                <span className="flex flex-col items-center gap-1 [&>.chip>*]:opacity-50">{body}</span>
                 <span className="font-normal">{t('soon')}</span>
               </span>
             )}
