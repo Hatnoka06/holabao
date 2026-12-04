@@ -14,10 +14,10 @@
 - [x] Linh vật Bao và Churro (SVG, 5 trạng thái), logo
 - [x] PWA: manifest, icon, service worker, hướng dẫn thêm vào màn hình chính
 - [ ] Màn hình chờ riêng cho iPhone (apple-touch-startup-image)
-- [ ] Schema Zod: từ ZH, từ ES, concept
+- [x] Schema Zod: từ ZH, từ ES, concept
 - [ ] Schema Zod: ngữ pháp, bài đọc, Unit, bài tập
-- [ ] `validate:content`: trường bắt buộc, ID trùng, conceptId, mạo từ ES
-- [ ] `validate:content`: pinyin-pro, dấu thanh, từ vượt cấp trong câu ví dụ
+- [x] `validate:content`: trường bắt buộc, ID trùng, conceptId, mạo từ ES
+- [x] `validate:content`: pinyin-pro, dấu thanh, từ vượt cấp trong câu ví dụ
 
 ## Giai đoạn 2: tài khoản, đồng bộ, SRS
 - [ ] Tạo Supabase project (chủ dự án), `.env.local`, biến môi trường Vercel

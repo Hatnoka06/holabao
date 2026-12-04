@@ -1,0 +1,64 @@
+import { z } from 'zod'
+
+const text = z.string().trim().min(1)
+const both = z.object({ vi: text, en: text })
+
+const common = {
+  id: z.string().regex(/^[a-z0-9.-]+$/),
+  conceptId: text,
+  vi: text,
+  en: text,
+  pos: z.enum(['noun', 'verb', 'adjective', 'adverb', 'pronoun', 'phrase', 'particle', 'number', 'measure', 'other']),
+  emoji: text.optional(),
+  mnemonic: both.optional(),
+  bridge: both.optional(),
+  needsReview: z.boolean(),
+}
+
+const zhExample = z.object({ text, pinyin: text, vi: text, en: text, newWord: text.optional() })
+export const zhWord = z.object({
+  ...common,
+  hanzi: z.string().regex(/^\p{Script=Han}+$/u, 'chỉ gồm chữ Hán'),
+  pinyin: text,
+  hanViet: text,
+  level: z.number().int().min(1).max(6),
+  examples: z.array(zhExample).min(1),
+})
+
+const forms = z.tuple([text, text, text, text, text, text])
+export const esWord = z
+  .object({
+    ...common,
+    word: text,
+    article: z.enum(['el', 'la', 'los', 'las']).optional(),
+    // Giống ngữ pháp, chỉ cần ghi khi không suy được từ đuôi -o/-a
+    gender: z.enum(['m', 'f']).optional(),
+    level: z.enum(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']),
+    examples: z.array(z.object({ text, vi: text, en: text })).min(1),
+    falseFriend: both.optional(),
+    // yo, tú, él, nosotros, vosotros, ellos
+    conjugation: z.record(z.string(), forms).optional(),
+  })
+  .superRefine((word, ctx) => {
+    if (word.pos === 'noun') {
+      const gender = word.gender ?? (word.word.endsWith('o') ? 'm' : word.word.endsWith('a') ? 'f' : undefined)
+      if (!word.article) ctx.addIssue({ code: 'custom', path: ['article'], message: 'danh từ thiếu mạo từ' })
+      else if (!gender) ctx.addIssue({ code: 'custom', path: ['gender'], message: 'cần ghi giống để kiểm tra mạo từ' })
+      else if ((['el', 'los'].includes(word.article) ? 'm' : 'f') !== gender)
+        ctx.addIssue({ code: 'custom', path: ['article'], message: `mạo từ "${word.article}" không khớp giống` })
+    }
+    if (word.pos === 'verb' && !word.conjugation)
+      ctx.addIssue({ code: 'custom', path: ['conjugation'], message: 'động từ thiếu bảng chia' })
+  })
+
+const unitBase = { id: text, unit: z.number().int().positive(), title: both }
+export const unitFile = z.discriminatedUnion('lang', [
+  z.object({ ...unitBase, lang: z.literal('zh'), level: z.number().int().min(1).max(6), words: z.array(zhWord).min(1) }),
+  z.object({ ...unitBase, lang: z.literal('es'), level: z.enum(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']), words: z.array(esWord).min(1) }),
+])
+
+export const conceptsFile = z.array(z.object({ id: text, vi: text, en: text }))
+
+export type ZhWord = z.infer<typeof zhWord>
+export type EsWord = z.infer<typeof esWord>
+export type Unit = z.infer<typeof unitFile>

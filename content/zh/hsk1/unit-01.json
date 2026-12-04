@@ -1,0 +1,541 @@
+{
+  "id": "zh.hsk1.u01",
+  "lang": "zh",
+  "level": 1,
+  "unit": 1,
+  "title": {
+    "vi": "Chào hỏi và giới thiệu",
+    "en": "Greetings and introductions"
+  },
+  "words": [
+    {
+      "id": "zh.hsk1.nihao",
+      "conceptId": "hello",
+      "hanzi": "你好",
+      "pinyin": "nǐ hǎo",
+      "hanViet": "nhĩ hảo",
+      "vi": "xin chào",
+      "en": "hello",
+      "pos": "phrase",
+      "level": 1,
+      "examples": [
+        {
+          "text": "你好！",
+          "pinyin": "Nǐ hǎo!",
+          "vi": "Xin chào!",
+          "en": "Hello!"
+        }
+      ],
+      "needsReview": true,
+      "bridge": {
+        "vi": "Hai âm thanh 3 liền nhau: đọc là ní hǎo.",
+        "en": "Two third tones in a row: say ní hǎo."
+      }
+    },
+    {
+      "id": "zh.hsk1.ni",
+      "conceptId": "you",
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "hanViet": "nhĩ",
+      "vi": "bạn",
+      "en": "you",
+      "pos": "pronoun",
+      "level": 1,
+      "examples": [
+        {
+          "text": "你好！",
+          "pinyin": "Nǐ hǎo!",
+          "vi": "Chào bạn!",
+          "en": "Hello!"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.hao",
+      "conceptId": "good",
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "hanViet": "hảo",
+      "vi": "tốt, khỏe",
+      "en": "good",
+      "pos": "adjective",
+      "level": 1,
+      "examples": [
+        {
+          "text": "你好！",
+          "pinyin": "Nǐ hǎo!",
+          "vi": "Chào bạn!",
+          "en": "Hello!"
+        }
+      ],
+      "needsReview": true,
+      "bridge": {
+        "vi": "Hảo trong \"hảo hạng\", \"hoàn hảo\".",
+        "en": "女 (woman) + 子 (child) = good."
+      }
+    },
+    {
+      "id": "zh.hsk1.wo",
+      "conceptId": "i",
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "hanViet": "ngã",
+      "vi": "tôi",
+      "en": "I, me",
+      "pos": "pronoun",
+      "level": 1,
+      "examples": [
+        {
+          "text": "我很好。",
+          "pinyin": "Wǒ hěn hǎo.",
+          "vi": "Tôi khỏe.",
+          "en": "I am fine."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.hen",
+      "conceptId": "very",
+      "hanzi": "很",
+      "pinyin": "hěn",
+      "hanViet": "ngận",
+      "vi": "rất",
+      "en": "very",
+      "pos": "adverb",
+      "level": 1,
+      "examples": [
+        {
+          "text": "你很好。",
+          "pinyin": "Nǐ hěn hǎo.",
+          "vi": "Bạn rất tốt.",
+          "en": "You are very good."
+        }
+      ],
+      "needsReview": true,
+      "bridge": {
+        "vi": "Tính từ làm vị ngữ thường có 很 đứng trước, không dùng 是.",
+        "en": "Adjectives take 很, not 是."
+      }
+    },
+    {
+      "id": "zh.hsk1.ta",
+      "conceptId": "he",
+      "hanzi": "他",
+      "pinyin": "tā",
+      "hanViet": "tha",
+      "vi": "anh ấy",
+      "en": "he",
+      "pos": "pronoun",
+      "level": 1,
+      "examples": [
+        {
+          "text": "他很好。",
+          "pinyin": "Tā hěn hǎo.",
+          "vi": "Anh ấy khỏe.",
+          "en": "He is fine."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.ta-she",
+      "conceptId": "she",
+      "hanzi": "她",
+      "pinyin": "tā",
+      "hanViet": "tha",
+      "vi": "cô ấy",
+      "en": "she",
+      "pos": "pronoun",
+      "level": 1,
+      "examples": [
+        {
+          "text": "她很好。",
+          "pinyin": "Tā hěn hǎo.",
+          "vi": "Cô ấy khỏe.",
+          "en": "She is fine."
+        }
+      ],
+      "needsReview": true,
+      "bridge": {
+        "vi": "Đọc giống 他, khác chữ: bộ nữ 女.",
+        "en": "Sounds like 他; written with 女."
+      }
+    },
+    {
+      "id": "zh.hsk1.shi",
+      "conceptId": "be",
+      "hanzi": "是",
+      "pinyin": "shì",
+      "hanViet": "thị",
+      "vi": "là",
+      "en": "to be",
+      "pos": "verb",
+      "level": 1,
+      "examples": [
+        {
+          "text": "你是学生。",
+          "pinyin": "Nǐ shì xuéshēng.",
+          "vi": "Bạn là học sinh.",
+          "en": "You are a student."
+        }
+      ],
+      "needsReview": true,
+      "bridge": {
+        "vi": "Không chia theo ngôi, giống chữ \"là\".",
+        "en": "Never conjugated, unlike \"to be\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.bu",
+      "conceptId": "not",
+      "hanzi": "不",
+      "pinyin": "bù",
+      "hanViet": "bất",
+      "vi": "không",
+      "en": "not",
+      "pos": "adverb",
+      "level": 1,
+      "examples": [
+        {
+          "text": "我不是老师。",
+          "pinyin": "Wǒ bú shì lǎoshī.",
+          "vi": "Tôi không phải giáo viên.",
+          "en": "I am not a teacher."
+        }
+      ],
+      "needsReview": true,
+      "bridge": {
+        "vi": "Bất như trong \"bất tiện\". Trước thanh 4 đọc là bú.",
+        "en": "Before a 4th tone, 不 is said bú."
+      }
+    },
+    {
+      "id": "zh.hsk1.xuesheng",
+      "conceptId": "student",
+      "hanzi": "学生",
+      "pinyin": "xuéshēng",
+      "hanViet": "học sinh",
+      "vi": "học sinh, sinh viên",
+      "en": "student",
+      "pos": "noun",
+      "level": 1,
+      "examples": [
+        {
+          "text": "我是学生。",
+          "pinyin": "Wǒ shì xuéshēng.",
+          "vi": "Tôi là sinh viên.",
+          "en": "I am a student."
+        }
+      ],
+      "needsReview": true,
+      "bridge": {
+        "vi": "Hán Việt khớp nghĩa: học sinh.",
+        "en": "Sino-Vietnamese \"học sinh\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.laoshi",
+      "conceptId": "teacher",
+      "hanzi": "老师",
+      "pinyin": "lǎoshī",
+      "hanViet": "lão sư",
+      "vi": "giáo viên",
+      "en": "teacher",
+      "pos": "noun",
+      "level": 1,
+      "examples": [
+        {
+          "text": "她是老师。",
+          "pinyin": "Tā shì lǎoshī.",
+          "vi": "Cô ấy là giáo viên.",
+          "en": "She is a teacher."
+        }
+      ],
+      "needsReview": true,
+      "bridge": {
+        "vi": "\"Lão sư\" là thầy cô, không có nghĩa là già.",
+        "en": "老 here shows respect, not old age."
+      }
+    },
+    {
+      "id": "zh.hsk1.ma",
+      "conceptId": "question-particle",
+      "hanzi": "吗",
+      "pinyin": "ma",
+      "hanViet": "ma",
+      "vi": "...không? (câu hỏi)",
+      "en": "question particle",
+      "pos": "particle",
+      "level": 1,
+      "examples": [
+        {
+          "text": "你是老师吗？",
+          "pinyin": "Nǐ shì lǎoshī ma?",
+          "vi": "Bạn là giáo viên à?",
+          "en": "Are you a teacher?"
+        }
+      ],
+      "needsReview": true,
+      "bridge": {
+        "vi": "Thêm vào cuối câu kể là thành câu hỏi, giống \"à\".",
+        "en": "Add it to a statement to ask yes/no."
+      }
+    },
+    {
+      "id": "zh.hsk1.xiexie",
+      "conceptId": "thanks",
+      "hanzi": "谢谢",
+      "pinyin": "xièxie",
+      "hanViet": "tạ tạ",
+      "vi": "cảm ơn",
+      "en": "thank you",
+      "pos": "verb",
+      "level": 1,
+      "examples": [
+        {
+          "text": "谢谢你！",
+          "pinyin": "Xièxie nǐ!",
+          "vi": "Cảm ơn bạn!",
+          "en": "Thank you!"
+        }
+      ],
+      "needsReview": true,
+      "bridge": {
+        "vi": "Tạ như trong \"cảm tạ\".",
+        "en": "Said twice, second syllable neutral."
+      }
+    },
+    {
+      "id": "zh.hsk1.qing",
+      "conceptId": "please",
+      "hanzi": "请",
+      "pinyin": "qǐng",
+      "hanViet": "thỉnh",
+      "vi": "mời, làm ơn",
+      "en": "please",
+      "pos": "verb",
+      "level": 1,
+      "examples": [
+        {
+          "text": "老师，请！",
+          "pinyin": "Lǎoshī, qǐng!",
+          "vi": "Mời thầy!",
+          "en": "Teacher, please!"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.zaijian",
+      "conceptId": "goodbye",
+      "hanzi": "再见",
+      "pinyin": "zàijiàn",
+      "hanViet": "tái kiến",
+      "vi": "tạm biệt",
+      "en": "goodbye",
+      "pos": "phrase",
+      "level": 1,
+      "examples": [
+        {
+          "text": "老师，再见！",
+          "pinyin": "Lǎoshī, zàijiàn!",
+          "vi": "Chào thầy, tạm biệt!",
+          "en": "Goodbye, teacher!"
+        }
+      ],
+      "needsReview": true,
+      "bridge": {
+        "vi": "Tái kiến = gặp lại.",
+        "en": "再 again + 见 see."
+      }
+    },
+    {
+      "id": "zh.hsk1.pengyou",
+      "conceptId": "friend",
+      "hanzi": "朋友",
+      "pinyin": "péngyou",
+      "hanViet": "bằng hữu",
+      "vi": "bạn bè",
+      "en": "friend",
+      "pos": "noun",
+      "level": 1,
+      "examples": [
+        {
+          "text": "他是我朋友。",
+          "pinyin": "Tā shì wǒ péngyou.",
+          "vi": "Anh ấy là bạn tôi.",
+          "en": "He is my friend."
+        }
+      ],
+      "needsReview": true,
+      "bridge": {
+        "vi": "Bằng hữu = bạn bè.",
+        "en": "Sino-Vietnamese \"bằng hữu\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.de",
+      "conceptId": "possessive",
+      "hanzi": "的",
+      "pinyin": "de",
+      "hanViet": "đích",
+      "vi": "của",
+      "en": "possessive particle",
+      "pos": "particle",
+      "level": 1,
+      "examples": [
+        {
+          "text": "他是我的老师。",
+          "pinyin": "Tā shì wǒ de lǎoshī.",
+          "vi": "Anh ấy là thầy của tôi.",
+          "en": "He is my teacher."
+        }
+      ],
+      "needsReview": true,
+      "bridge": {
+        "vi": "Thứ tự ngược tiếng Việt: 我的老师 = thầy của tôi.",
+        "en": "Works like 's in English."
+      }
+    },
+    {
+      "id": "zh.hsk1.jiao",
+      "conceptId": "called",
+      "hanzi": "叫",
+      "pinyin": "jiào",
+      "hanViet": "khiếu",
+      "vi": "tên là, gọi",
+      "en": "to be called",
+      "pos": "verb",
+      "level": 1,
+      "examples": [
+        {
+          "text": "你叫什么？",
+          "pinyin": "Nǐ jiào shénme?",
+          "vi": "Bạn tên gì?",
+          "en": "What is your name?",
+          "newWord": "什么"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.shenme",
+      "conceptId": "what",
+      "hanzi": "什么",
+      "pinyin": "shénme",
+      "hanViet": "thập ma",
+      "vi": "cái gì",
+      "en": "what",
+      "pos": "pronoun",
+      "level": 1,
+      "examples": [
+        {
+          "text": "你叫什么？",
+          "pinyin": "Nǐ jiào shénme?",
+          "vi": "Bạn tên gì?",
+          "en": "What is your name?"
+        }
+      ],
+      "needsReview": true,
+      "bridge": {
+        "vi": "Từ để hỏi đứng đúng chỗ câu trả lời, giống tiếng Việt.",
+        "en": "The question word stays where the answer goes."
+      }
+    },
+    {
+      "id": "zh.hsk1.mingzi",
+      "conceptId": "name",
+      "hanzi": "名字",
+      "pinyin": "míngzi",
+      "hanViet": "danh tự",
+      "vi": "tên",
+      "en": "name",
+      "pos": "noun",
+      "level": 1,
+      "examples": [
+        {
+          "text": "你叫什么名字？",
+          "pinyin": "Nǐ jiào shénme míngzi?",
+          "vi": "Bạn tên là gì?",
+          "en": "What is your name?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.ren",
+      "conceptId": "person",
+      "hanzi": "人",
+      "pinyin": "rén",
+      "hanViet": "nhân",
+      "vi": "người",
+      "en": "person",
+      "pos": "noun",
+      "level": 1,
+      "examples": [
+        {
+          "text": "他是好人。",
+          "pinyin": "Tā shì hǎo rén.",
+          "vi": "Anh ấy là người tốt.",
+          "en": "He is a good person."
+        }
+      ],
+      "needsReview": true,
+      "bridge": {
+        "vi": "Nhân như trong \"nhân dân\".",
+        "en": "Looks like two legs walking."
+      }
+    },
+    {
+      "id": "zh.hsk1.zhongguo",
+      "conceptId": "china",
+      "hanzi": "中国",
+      "pinyin": "Zhōngguó",
+      "hanViet": "Trung Quốc",
+      "vi": "Trung Quốc",
+      "en": "China",
+      "pos": "noun",
+      "level": 1,
+      "examples": [
+        {
+          "text": "我朋友是中国人。",
+          "pinyin": "Wǒ péngyou shì Zhōngguó rén.",
+          "vi": "Bạn tôi là người Trung Quốc.",
+          "en": "My friend is Chinese."
+        }
+      ],
+      "needsReview": true,
+      "bridge": {
+        "vi": "Tên nước + 人 = người nước đó.",
+        "en": "Country + 人 = nationality."
+      }
+    },
+    {
+      "id": "zh.hsk1.yuenan",
+      "conceptId": "vietnam",
+      "hanzi": "越南",
+      "pinyin": "Yuènán",
+      "hanViet": "Việt Nam",
+      "vi": "Việt Nam",
+      "en": "Vietnam",
+      "pos": "noun",
+      "level": 1,
+      "examples": [
+        {
+          "text": "我是越南人。",
+          "pinyin": "Wǒ shì Yuènán rén.",
+          "vi": "Tôi là người Việt Nam.",
+          "en": "I am Vietnamese."
+        }
+      ],
+      "needsReview": true,
+      "bridge": {
+        "vi": "Hán Việt khớp hoàn toàn: Việt Nam.",
+        "en": "越 Yuè = Viet, 南 nán = south."
+      }
+    }
+  ]
+}

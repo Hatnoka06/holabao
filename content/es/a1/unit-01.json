@@ -1,0 +1,531 @@
+{
+  "id": "es.a1.u01",
+  "lang": "es",
+  "level": "A1",
+  "unit": 1,
+  "title": {
+    "vi": "Chào hỏi và giới thiệu",
+    "en": "Greetings and introductions"
+  },
+  "words": [
+    {
+      "id": "es.a1.hola",
+      "conceptId": "hello",
+      "word": "hola",
+      "vi": "xin chào",
+      "en": "hello",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "¡Hola! ¿Qué tal?",
+          "vi": "Chào! Bạn thế nào?",
+          "en": "Hi! How are you?"
+        }
+      ],
+      "needsReview": true,
+      "bridge": {
+        "vi": "Chữ h câm: đọc là \"ô-la\".",
+        "en": "The h is silent."
+      }
+    },
+    {
+      "id": "es.a1.adios",
+      "conceptId": "goodbye",
+      "word": "adiós",
+      "vi": "tạm biệt",
+      "en": "goodbye",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Adiós, profesor.",
+          "vi": "Tạm biệt thầy.",
+          "en": "Goodbye, teacher."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.gracias",
+      "conceptId": "thanks",
+      "word": "gracias",
+      "vi": "cảm ơn",
+      "en": "thank you",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Muchas gracias.",
+          "vi": "Cảm ơn nhiều.",
+          "en": "Thank you very much."
+        }
+      ],
+      "needsReview": true,
+      "bridge": {
+        "vi": "Cùng gốc với \"grateful\" trong tiếng Anh.",
+        "en": "Related to \"grateful\"."
+      }
+    },
+    {
+      "id": "es.a1.por-favor",
+      "conceptId": "please",
+      "word": "por favor",
+      "vi": "làm ơn",
+      "en": "please",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Un café, por favor.",
+          "vi": "Cho tôi một cà phê.",
+          "en": "A coffee, please."
+        }
+      ],
+      "needsReview": true,
+      "bridge": {
+        "vi": "favor = \"favor\" tiếng Anh.",
+        "en": "favor = favor."
+      }
+    },
+    {
+      "id": "es.a1.yo",
+      "conceptId": "i",
+      "word": "yo",
+      "vi": "tôi",
+      "en": "I",
+      "pos": "pronoun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Yo soy Linh.",
+          "vi": "Tôi là Linh.",
+          "en": "I am Linh."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.tu",
+      "conceptId": "you",
+      "word": "tú",
+      "vi": "bạn",
+      "en": "you",
+      "pos": "pronoun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "¿Y tú?",
+          "vi": "Còn bạn?",
+          "en": "And you?"
+        }
+      ],
+      "needsReview": true,
+      "bridge": {
+        "vi": "Có dấu: tú (bạn) khác tu (của bạn).",
+        "en": "tú (you) differs from tu (your)."
+      }
+    },
+    {
+      "id": "es.a1.el-he",
+      "conceptId": "he",
+      "word": "él",
+      "vi": "anh ấy",
+      "en": "he",
+      "pos": "pronoun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Él es de España.",
+          "vi": "Anh ấy đến từ Tây Ban Nha.",
+          "en": "He is from Spain."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.ella",
+      "conceptId": "she",
+      "word": "ella",
+      "vi": "cô ấy",
+      "en": "she",
+      "pos": "pronoun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Ella es profesora.",
+          "vi": "Cô ấy là giáo viên.",
+          "en": "She is a teacher."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.ser",
+      "conceptId": "be",
+      "word": "ser",
+      "vi": "là",
+      "en": "to be",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Soy estudiante.",
+          "vi": "Tôi là sinh viên.",
+          "en": "I am a student."
+        }
+      ],
+      "needsReview": true,
+      "bridge": {
+        "vi": "Thường bỏ chủ ngữ vì đuôi động từ đã cho biết ngôi. ser dùng cho danh tính, khác estar.",
+        "en": "Subject pronouns are usually dropped."
+      },
+      "conjugation": {
+        "presente": [
+          "soy",
+          "eres",
+          "es",
+          "somos",
+          "sois",
+          "son"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.llamarse",
+      "conceptId": "called",
+      "word": "llamarse",
+      "vi": "tên là",
+      "en": "to be called",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Me llamo Minh.",
+          "vi": "Tôi tên là Minh.",
+          "en": "My name is Minh."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me llamo",
+          "te llamas",
+          "se llama",
+          "nos llamamos",
+          "os llamáis",
+          "se llaman"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.nombre",
+      "conceptId": "name",
+      "word": "nombre",
+      "vi": "tên",
+      "en": "name",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi nombre es Ana.",
+          "vi": "Tên tôi là Ana.",
+          "en": "My name is Ana."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m",
+      "bridge": {
+        "vi": "Giống \"nominate\", \"name\".",
+        "en": "Related to \"nominal\"."
+      }
+    },
+    {
+      "id": "es.a1.estudiante",
+      "conceptId": "student",
+      "word": "estudiante",
+      "vi": "sinh viên",
+      "en": "student",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El estudiante es de Vietnam.",
+          "vi": "Cậu sinh viên đến từ Việt Nam.",
+          "en": "The student is from Vietnam."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m",
+      "bridge": {
+        "vi": "Giống \"student\". Nữ thì dùng la estudiante.",
+        "en": "Cognate of student; la estudiante for women."
+      }
+    },
+    {
+      "id": "es.a1.profesor",
+      "conceptId": "teacher",
+      "word": "profesor",
+      "vi": "giáo viên",
+      "en": "teacher",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El profesor es muy bueno.",
+          "vi": "Thầy giáo rất giỏi.",
+          "en": "The teacher is very good."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m",
+      "bridge": {
+        "vi": "Giống \"professor\" nhưng dùng cho mọi giáo viên.",
+        "en": "Used for any teacher, not only professors."
+      }
+    },
+    {
+      "id": "es.a1.amigo",
+      "conceptId": "friend",
+      "word": "amigo",
+      "vi": "bạn",
+      "en": "friend",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Pablo es mi amigo.",
+          "vi": "Pablo là bạn tôi.",
+          "en": "Pablo is my friend."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "bridge": {
+        "vi": "Nữ: la amiga.",
+        "en": "Female: la amiga."
+      }
+    },
+    {
+      "id": "es.a1.persona",
+      "conceptId": "person",
+      "word": "persona",
+      "vi": "người",
+      "en": "person",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Es una buena persona.",
+          "vi": "Đó là người tốt.",
+          "en": "He or she is a good person."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "bridge": {
+        "vi": "Giống \"person\". Luôn là la, kể cả khi chỉ đàn ông.",
+        "en": "Always feminine."
+      }
+    },
+    {
+      "id": "es.a1.bueno",
+      "conceptId": "good",
+      "word": "bueno",
+      "vi": "tốt",
+      "en": "good",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Es un buen amigo.",
+          "vi": "Đó là bạn tốt.",
+          "en": "He is a good friend."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.muy",
+      "conceptId": "very",
+      "word": "muy",
+      "vi": "rất",
+      "en": "very",
+      "pos": "adverb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Estoy muy bien.",
+          "vi": "Tôi rất khỏe.",
+          "en": "I am very well."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.no",
+      "conceptId": "not",
+      "word": "no",
+      "vi": "không",
+      "en": "no, not",
+      "pos": "adverb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "No soy profesor.",
+          "vi": "Tôi không phải giáo viên.",
+          "en": "I am not a teacher."
+        }
+      ],
+      "needsReview": true,
+      "bridge": {
+        "vi": "Đặt \"no\" trước động từ.",
+        "en": "Put no before the verb."
+      }
+    },
+    {
+      "id": "es.a1.que",
+      "conceptId": "what",
+      "word": "qué",
+      "vi": "cái gì",
+      "en": "what",
+      "pos": "pronoun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "¿Qué es esto?",
+          "vi": "Đây là cái gì?",
+          "en": "What is this?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.espana",
+      "conceptId": "spain",
+      "word": "España",
+      "vi": "Tây Ban Nha",
+      "en": "Spain",
+      "pos": "other",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Soy de España.",
+          "vi": "Tôi đến từ Tây Ban Nha.",
+          "en": "I am from Spain."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.vietnam",
+      "conceptId": "vietnam",
+      "word": "Vietnam",
+      "vi": "Việt Nam",
+      "en": "Vietnam",
+      "pos": "other",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Soy de Vietnam.",
+          "vi": "Tôi đến từ Việt Nam.",
+          "en": "I am from Vietnam."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.china",
+      "conceptId": "china",
+      "word": "China",
+      "vi": "Trung Quốc",
+      "en": "China",
+      "pos": "other",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi amigo es de China.",
+          "vi": "Bạn tôi đến từ Trung Quốc.",
+          "en": "My friend is from China."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.universidad",
+      "conceptId": "university",
+      "word": "universidad",
+      "vi": "đại học",
+      "en": "university",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La universidad es grande.",
+          "vi": "Trường đại học rộng.",
+          "en": "The university is big."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f",
+      "bridge": {
+        "vi": "Đuôi -dad = -ty: universidad = university.",
+        "en": "-dad = -ty."
+      }
+    },
+    {
+      "id": "es.a1.idioma",
+      "conceptId": "language",
+      "word": "idioma",
+      "vi": "ngôn ngữ",
+      "en": "language",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El español es un idioma bonito.",
+          "vi": "Tiếng Tây Ban Nha là ngôn ngữ đẹp.",
+          "en": "Spanish is a beautiful language."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m",
+      "bridge": {
+        "vi": "Kết thúc bằng -a nhưng là giống đực. idioma khác \"idiom\" (thành ngữ).",
+        "en": "Masculine despite -a; not \"idiom\"."
+      }
+    },
+    {
+      "id": "es.a1.hablar",
+      "conceptId": "speak",
+      "word": "hablar",
+      "vi": "nói",
+      "en": "to speak",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Hablo un poco de español.",
+          "vi": "Tôi nói được một chút tiếng Tây Ban Nha.",
+          "en": "I speak a little Spanish."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "hablo",
+          "hablas",
+          "habla",
+          "hablamos",
+          "habláis",
+          "hablan"
+        ]
+      }
+    }
+  ]
+}

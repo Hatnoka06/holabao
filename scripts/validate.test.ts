@@ -1,0 +1,53 @@
+// @vitest-environment node
+import { expect, test } from 'vitest'
+import { validate, type SourceFile } from './validate'
+
+const example = { text: '你好！', pinyin: 'nǐ hǎo', vi: 'Xin chào!', en: 'Hello!' }
+const zhWord = {
+  id: 'zh.hsk1.nihao', conceptId: 'hello', hanzi: '你好', pinyin: 'nǐ hǎo', hanViet: 'nhĩ hảo',
+  vi: 'xin chào', en: 'hello', pos: 'phrase', level: 1, examples: [example], needsReview: true,
+}
+const esWord = {
+  id: 'es.a1.casa', conceptId: 'house', word: 'casa', article: 'la', vi: 'nhà', en: 'house', pos: 'noun', level: 'A1',
+  examples: [{ text: 'La casa es grande.', vi: 'Ngôi nhà to.', en: 'The house is big.' }], needsReview: true,
+}
+const concepts: SourceFile = {
+  path: 'content/concepts/a.json',
+  data: [{ id: 'hello', vi: 'chào', en: 'hello' }, { id: 'house', vi: 'nhà', en: 'house' }],
+}
+const unit = (lang: 'es' | 'zh', words: unknown[], n = 1): SourceFile => ({
+  path: `content/${lang}/x/unit-0${n}.json`,
+  data: { id: `${lang}.u${n}`, lang, level: lang === 'zh' ? 1 : 'A1', unit: n, title: { vi: 'A', en: 'A' }, words },
+})
+const errors = (...files: SourceFile[]) => validate([concepts, ...files]).errors.join('\n')
+
+test('nội dung đúng thì không có lỗi', () => {
+  expect(validate([concepts, unit('zh', [zhWord]), unit('es', [esWord])])).toEqual({ errors: [], warnings: [] })
+})
+test('thiếu trường bắt buộc', () => {
+  const { hanViet: _, ...broken } = zhWord
+  expect(errors(unit('zh', [broken]))).toContain('hanViet')
+})
+test('trùng ID', () => {
+  expect(errors(unit('es', [esWord, esWord]))).toContain('trùng ID es.a1.casa')
+})
+test('conceptId không tồn tại', () => {
+  expect(errors(unit('es', [{ ...esWord, conceptId: 'nope' }]))).toContain('conceptId "nope"')
+})
+test('danh từ thiếu mạo từ, mạo từ sai giống', () => {
+  const { article: _, ...noArticle } = esWord
+  expect(errors(unit('es', [noArticle]))).toContain('mạo từ')
+  expect(errors(unit('es', [{ ...esWord, article: 'el' }]))).toContain('mạo từ')
+})
+test('động từ thiếu bảng chia', () => {
+  expect(errors(unit('es', [{ ...esWord, pos: 'verb', article: undefined }]))).toContain('bảng chia')
+})
+test('pinyin dùng số là lỗi, lệch chữ Hán là cảnh báo', () => {
+  expect(errors(unit('zh', [{ ...zhWord, pinyin: 'ni3 hao3' }]))).toContain('dấu thanh')
+  expect(validate([concepts, unit('zh', [{ ...zhWord, pinyin: 'nǐ hào' }])]).warnings.join()).toContain('lệch')
+})
+test('câu ví dụ ZH chỉ được dùng tối đa 1 từ ngoài cấp, có chú thích', () => {
+  const withText = (text: string, newWord?: string) => unit('zh', [{ ...zhWord, examples: [{ ...example, text, newWord }] }])
+  expect(errors(withText('你好吗'))).toContain('ngoài cấp')
+  expect(errors(withText('你好吗', '吗'))).toBe('')
+})
