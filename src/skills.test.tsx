@@ -1,0 +1,60 @@
+import 'fake-indexeddb/auto'
+import { cleanup, fireEvent, render, screen } from '@testing-library/react'
+import { MemoryRouter } from 'react-router'
+import { afterEach, beforeEach, expect, test, vi } from 'vitest'
+import App from './App'
+import { units } from './content'
+import { db } from './lib/db'
+
+// jsdom không vẽ được nét chữ
+vi.mock('hanzi-writer', () => ({
+  default: { create: () => ({ loopCharacterAnimation() {}, quiz() {}, cancelQuiz() {}, pauseAnimation() {} }) },
+}))
+
+beforeEach(async () => {
+  localStorage.clear()
+  await Promise.all(db.tables.map((t) => t.clear()))
+  vi.stubGlobal('matchMedia', () => ({ matches: false, addEventListener() {}, removeEventListener() {} }))
+})
+afterEach(cleanup)
+
+const open = (path: string) => render(<MemoryRouter initialEntries={[path]}><App /></MemoryRouter>)
+
+test('cả hai Unit đều có ngữ pháp và bài đọc', () => {
+  for (const unit of units) {
+    expect(unit.grammar.length).toBeGreaterThan(2)
+    expect(unit.readings.length).toBeGreaterThan(0)
+  }
+})
+
+test('ngữ pháp: xem bài giảng rồi trả lời câu điền chỗ trống', () => {
+  open('/unit/zh.hsk1.u01/grammar')
+  expect(screen.getByText('Chủ ngữ + 是 + Danh từ')).toBeTruthy()
+  fireEvent.click(screen.getByRole('button', { name: 'Luyện tập' }))
+  fireEvent.click(screen.getByRole('button', { name: '是' }))
+  expect(screen.getByText('Đúng rồi!')).toBeTruthy()
+})
+
+test('đọc: chạm từ thì hiện nghĩa, bản dịch mặc định ẩn', () => {
+  open('/unit/es.a1.u01/reading')
+  expect(screen.queryByText('Xin chào, tôi tên là Lan.')).toBeNull()
+  fireEvent.click(screen.getByRole('button', { name: 'Bản dịch' }))
+  expect(screen.getByText('Xin chào, tôi tên là Lan.')).toBeTruthy()
+  fireEvent.click(screen.getAllByRole('button', { name: 'estudiante' })[0])
+  expect(screen.getByRole('status').textContent).toContain('estudiante')
+})
+
+test('viết: tiếng Trung có ô viết nét, đổi chế độ được; tiếng TBN chép chính tả', () => {
+  open('/unit/zh.hsk1.u01/writing')
+  expect(screen.getByRole('img', { name: 'Viết: 你' })).toBeTruthy()
+  fireEvent.click(screen.getByRole('button', { name: 'Tự viết' }))
+  expect(screen.getByRole('button', { name: 'Tự viết' }).getAttribute('aria-pressed')).toBe('true')
+  cleanup()
+  open('/unit/es.a1.u01/writing')
+  expect(screen.getByLabelText('Nghe và chép lại')).toBeTruthy()
+})
+
+test('đường dẫn kỹ năng sai thì về Lộ trình', () => {
+  open('/unit/es.a1.u01/khong-co')
+  expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('Lộ trình')
+})

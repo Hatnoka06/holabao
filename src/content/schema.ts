@@ -51,7 +51,25 @@ export const esWord = z
       ctx.addIssue({ code: 'custom', path: ['conjugation'], message: 'động từ thiếu bảng chia' })
   })
 
-const unitBase = { id: text, unit: z.number().int().positive(), title: both }
+const sentence = z.object({ text, pinyin: text.optional(), vi: text, en: text })
+const exercise = z.discriminatedUnion('type', [
+  z.object({ type: z.literal('cloze'), before: z.string(), after: z.string(), answer: text, options: z.array(text).min(2), vi: text, en: text })
+    .refine((e) => e.options.includes(e.answer), { message: 'đáp án không nằm trong lựa chọn', path: ['options'] }),
+  z.object({ type: z.literal('order'), text, vi: text, en: text }),
+])
+export const grammarPoint = z.object({
+  id: z.string().regex(/^[a-z0-9.-]+$/), title: both, pattern: text, explain: both,
+  examples: z.array(sentence).min(1), exercises: z.array(exercise).min(1), needsReview: z.boolean(),
+})
+export const reading = z.object({
+  id: z.string().regex(/^[a-z0-9.-]+$/), title: both, lines: z.array(sentence).min(2), needsReview: z.boolean(),
+  questions: z.array(
+    z.object({ q: both, options: z.array(both).min(2), answer: z.number().int().min(0) })
+      .refine((q) => q.answer < q.options.length, { message: 'đáp án ngoài danh sách', path: ['answer'] }),
+  ).min(1),
+})
+
+const unitBase = { id: text, unit: z.number().int().positive(), title: both, grammar: z.array(grammarPoint).default([]), readings: z.array(reading).default([]) }
 export const unitFile = z.discriminatedUnion('lang', [
   z.object({ ...unitBase, lang: z.literal('zh'), level: z.number().int().min(1).max(6), words: z.array(zhWord).min(1) }),
   z.object({ ...unitBase, lang: z.literal('es'), level: z.enum(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']), words: z.array(esWord).min(1) }),
@@ -62,3 +80,7 @@ export const conceptsFile = z.array(z.object({ id: text, vi: text, en: text }))
 export type ZhWord = z.infer<typeof zhWord>
 export type EsWord = z.infer<typeof esWord>
 export type Unit = z.infer<typeof unitFile>
+export type Sentence = z.infer<typeof sentence>
+export type Exercise = z.infer<typeof exercise>
+export type GrammarPoint = z.infer<typeof grammarPoint>
+export type Reading = z.infer<typeof reading>

@@ -537,5 +537,409 @@
         "en": "越 Yuè = Viet, 南 nán = south."
       }
     }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk1.g.shi",
+      "title": {
+        "vi": "是: A là B",
+        "en": "是: A is B"
+      },
+      "pattern": "Chủ ngữ + 是 + Danh từ",
+      "explain": {
+        "vi": "是 (shì) nối hai danh từ và không đổi theo ngôi. Phủ định thêm 不 phía trước: 不是 đọc là bú shì. Không dùng 是 trước tính từ.",
+        "en": "是 (shì) links two nouns and never changes form. Negate with 不: 不是 is read bú shì. Do not use 是 before adjectives."
+      },
+      "examples": [
+        {
+          "text": "我是学生。",
+          "pinyin": "Wǒ shì xuéshēng.",
+          "vi": "Tôi là học sinh.",
+          "en": "I am a student."
+        },
+        {
+          "text": "他是老师。",
+          "pinyin": "Tā shì lǎoshī.",
+          "vi": "Anh ấy là giáo viên.",
+          "en": "He is a teacher."
+        },
+        {
+          "text": "她不是中国人。",
+          "pinyin": "Tā bú shì Zhōngguó rén.",
+          "vi": "Cô ấy không phải người Trung Quốc.",
+          "en": "She is not Chinese."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我",
+          "after": "学生。",
+          "answer": "是",
+          "options": [
+            "是",
+            "很",
+            "吗"
+          ],
+          "vi": "Tôi là học sinh.",
+          "en": "I am a student."
+        },
+        {
+          "type": "cloze",
+          "before": "他",
+          "after": "是老师。",
+          "answer": "不",
+          "options": [
+            "不",
+            "很",
+            "的"
+          ],
+          "vi": "Anh ấy không phải giáo viên.",
+          "en": "He is not a teacher."
+        },
+        {
+          "type": "order",
+          "text": "我不是老师。",
+          "vi": "Tôi không phải là giáo viên.",
+          "en": "I am not a teacher."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.ma",
+      "title": {
+        "vi": "Câu hỏi với 吗",
+        "en": "Questions with 吗"
+      },
+      "pattern": "Câu kể + 吗？",
+      "explain": {
+        "vi": "Thêm 吗 (ma) vào cuối câu kể để thành câu hỏi có/không. Trật tự từ giữ nguyên.",
+        "en": "Add 吗 (ma) at the end of a statement to ask a yes/no question. Word order stays the same."
+      },
+      "examples": [
+        {
+          "text": "你好吗？",
+          "pinyin": "Nǐ hǎo ma?",
+          "vi": "Bạn khỏe không?",
+          "en": "How are you?"
+        },
+        {
+          "text": "你是学生吗？",
+          "pinyin": "Nǐ shì xuéshēng ma?",
+          "vi": "Bạn là học sinh à?",
+          "en": "Are you a student?"
+        },
+        {
+          "text": "他是中国人吗？",
+          "pinyin": "Tā shì Zhōngguó rén ma?",
+          "vi": "Anh ấy là người Trung Quốc phải không?",
+          "en": "Is he Chinese?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "你是中国人",
+          "after": "？",
+          "answer": "吗",
+          "options": [
+            "吗",
+            "的",
+            "很"
+          ],
+          "vi": "Bạn là người Trung Quốc à?",
+          "en": "Are you Chinese?"
+        },
+        {
+          "type": "order",
+          "text": "你是老师吗？",
+          "vi": "Bạn là giáo viên phải không?",
+          "en": "Are you a teacher?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.de",
+      "title": {
+        "vi": "Sở hữu với 的",
+        "en": "Possession with 的"
+      },
+      "pattern": "Người + 的 + Danh từ",
+      "explain": {
+        "vi": "的 (de, thanh nhẹ) giống \"của\", nhưng trật tự ngược tiếng Việt: người sở hữu đứng trước.",
+        "en": "的 (de, neutral tone) marks possession; the owner comes first."
+      },
+      "examples": [
+        {
+          "text": "我的老师",
+          "pinyin": "wǒ de lǎoshī",
+          "vi": "giáo viên của tôi",
+          "en": "my teacher"
+        },
+        {
+          "text": "他的名字",
+          "pinyin": "tā de míngzi",
+          "vi": "tên của anh ấy",
+          "en": "his name"
+        },
+        {
+          "text": "她是我的朋友。",
+          "pinyin": "Tā shì wǒ de péngyou.",
+          "vi": "Cô ấy là bạn của tôi.",
+          "en": "She is my friend."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "他是我",
+          "after": "朋友。",
+          "answer": "的",
+          "options": [
+            "的",
+            "吗",
+            "很"
+          ],
+          "vi": "Anh ấy là bạn của tôi.",
+          "en": "He is my friend."
+        },
+        {
+          "type": "order",
+          "text": "他是你的老师吗？",
+          "vi": "Anh ấy là giáo viên của bạn à?",
+          "en": "Is he your teacher?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.hen",
+      "title": {
+        "vi": "很 + tính từ",
+        "en": "很 + adjective"
+      },
+      "pattern": "Chủ ngữ + 很 + Tính từ",
+      "explain": {
+        "vi": "Tính từ làm vị ngữ không cần 是. Thường chêm 很 (hěn) trước tính từ; ở đây nghĩa \"rất\" khá nhẹ.",
+        "en": "Adjective predicates take no 是. 很 (hěn) usually comes before them and only weakly means \"very\"."
+      },
+      "examples": [
+        {
+          "text": "我很好。",
+          "pinyin": "Wǒ hěn hǎo.",
+          "vi": "Tôi khỏe.",
+          "en": "I am fine."
+        },
+        {
+          "text": "老师很好。",
+          "pinyin": "Lǎoshī hěn hǎo.",
+          "vi": "Thầy giáo rất tốt.",
+          "en": "The teacher is very nice."
+        },
+        {
+          "text": "你的朋友很好。",
+          "pinyin": "Nǐ de péngyou hěn hǎo.",
+          "vi": "Bạn của bạn rất tốt.",
+          "en": "Your friend is very nice."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我",
+          "after": "好。",
+          "answer": "很",
+          "options": [
+            "很",
+            "是",
+            "的"
+          ],
+          "vi": "Tôi khỏe.",
+          "en": "I am fine."
+        },
+        {
+          "type": "order",
+          "text": "她的老师很好。",
+          "vi": "Giáo viên của cô ấy rất tốt.",
+          "en": "Her teacher is very nice."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.shenme",
+      "title": {
+        "vi": "Hỏi bằng 什么",
+        "en": "Asking with 什么"
+      },
+      "pattern": "Chủ ngữ + Động từ + 什么 (+ Danh từ)？",
+      "explain": {
+        "vi": "Từ để hỏi 什么 (shénme, \"gì\") đứng đúng chỗ của câu trả lời, không đảo lên đầu câu và không thêm 吗.",
+        "en": "The question word 什么 (shénme, \"what\") stays where the answer would go; do not add 吗."
+      },
+      "examples": [
+        {
+          "text": "你叫什么名字？",
+          "pinyin": "Nǐ jiào shénme míngzi?",
+          "vi": "Bạn tên là gì?",
+          "en": "What is your name?"
+        },
+        {
+          "text": "他叫什么名字？",
+          "pinyin": "Tā jiào shénme míngzi?",
+          "vi": "Anh ấy tên là gì?",
+          "en": "What is his name?"
+        },
+        {
+          "text": "你的老师叫什么名字？",
+          "pinyin": "Nǐ de lǎoshī jiào shénme míngzi?",
+          "vi": "Giáo viên của bạn tên là gì?",
+          "en": "What is your teacher's name?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "你叫",
+          "after": "名字？",
+          "answer": "什么",
+          "options": [
+            "什么",
+            "很",
+            "吗"
+          ],
+          "vi": "Bạn tên là gì?",
+          "en": "What is your name?"
+        },
+        {
+          "type": "order",
+          "text": "她叫什么名字？",
+          "vi": "Cô ấy tên là gì?",
+          "en": "What is her name?"
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk1.r.pengyou",
+      "title": {
+        "vi": "Bạn và thầy cô",
+        "en": "Friends and teachers"
+      },
+      "needsReview": true,
+      "lines": [
+        {
+          "text": "你好！",
+          "pinyin": "Nǐ hǎo!",
+          "vi": "Xin chào!",
+          "en": "Hello!"
+        },
+        {
+          "text": "我是学生。",
+          "pinyin": "Wǒ shì xuéshēng.",
+          "vi": "Tôi là học sinh.",
+          "en": "I am a student."
+        },
+        {
+          "text": "我是越南人。",
+          "pinyin": "Wǒ shì Yuènán rén.",
+          "vi": "Tôi là người Việt Nam.",
+          "en": "I am Vietnamese."
+        },
+        {
+          "text": "他是我的朋友。",
+          "pinyin": "Tā shì wǒ de péngyou.",
+          "vi": "Anh ấy là bạn của tôi.",
+          "en": "He is my friend."
+        },
+        {
+          "text": "他是中国人。",
+          "pinyin": "Tā shì Zhōngguó rén.",
+          "vi": "Anh ấy là người Trung Quốc.",
+          "en": "He is Chinese."
+        },
+        {
+          "text": "她是老师。",
+          "pinyin": "Tā shì lǎoshī.",
+          "vi": "Cô ấy là giáo viên.",
+          "en": "She is a teacher."
+        },
+        {
+          "text": "她很好。",
+          "pinyin": "Tā hěn hǎo.",
+          "vi": "Cô ấy rất tốt.",
+          "en": "She is very nice."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Người kể là người nước nào?",
+            "en": "Where is the speaker from?"
+          },
+          "options": [
+            {
+              "vi": "Việt Nam",
+              "en": "Vietnam"
+            },
+            {
+              "vi": "Trung Quốc",
+              "en": "China"
+            },
+            {
+              "vi": "Tây Ban Nha",
+              "en": "Spain"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Bạn của người kể là người nước nào?",
+            "en": "Where is the friend from?"
+          },
+          "options": [
+            {
+              "vi": "Việt Nam",
+              "en": "Vietnam"
+            },
+            {
+              "vi": "Trung Quốc",
+              "en": "China"
+            },
+            {
+              "vi": "Tây Ban Nha",
+              "en": "Spain"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "\"她\" làm nghề gì?",
+            "en": "What does \"她\" do?"
+          },
+          "options": [
+            {
+              "vi": "Học sinh",
+              "en": "Student"
+            },
+            {
+              "vi": "Giáo viên",
+              "en": "Teacher"
+            },
+            {
+              "vi": "Không nói",
+              "en": "Not stated"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    }
   ]
 }

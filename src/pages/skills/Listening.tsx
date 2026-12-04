@@ -1,0 +1,37 @@
+import { useState } from 'react'
+import { ChoiceQuestion } from '../../components/Question'
+import { usePick } from '../../components/Sentence'
+import Series from '../../components/Series'
+import Speak from '../../components/Speak'
+import { htmlLang } from '../../components/WordCard'
+import type { Sentence, Unit } from '../../content/schema'
+import { recordPractice } from '../../lib/db'
+import { shuffle } from '../../lib/exercises'
+import { useSettings } from '../../settings'
+
+export default function Listening({ unit }: { unit: Unit }) {
+  const { t, goal } = useSettings()
+  const pick = usePick()
+  const [items] = useState(() => {
+    const pool: Sentence[] = [...unit.grammar.flatMap((g) => g.examples), ...unit.readings.flatMap((r) => r.lines)]
+    const unique = [...new Map(pool.map((s) => [s.vi, s])).values()]
+    return shuffle(unique).slice(0, 6).map((line) => ({
+      line,
+      others: shuffle(unique.filter((s) => s.vi !== line.vi)).slice(0, 3),
+    }))
+  })
+  return (
+    <Series unitId={unit.id} lang={unit.lang} skill="listening" items={items}>
+      {({ line, others }, answer, next) => (
+        <ChoiceQuestion lang={unit.lang} options={[line, ...others].map(pick)} correct={pick(line)} next={next}
+          answer={(ok) => {
+            answer(ok)
+            void recordPractice('listening', unit.id, ok, goal)
+          }}
+          prompt={<><h2 className="text-lg font-bold">{t('listenMeaning')}</h2><Speak text={line.text} lang={unit.lang} big /></>}>
+          <p lang={htmlLang(unit.lang)} className="text-lg font-bold">{line.text}</p>
+        </ChoiceQuestion>
+      )}
+    </Series>
+  )
+}

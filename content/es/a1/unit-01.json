@@ -527,5 +527,362 @@
         ]
       }
     }
+  ],
+  "grammar": [
+    {
+      "id": "es.a1.g.ser",
+      "title": {
+        "vi": "Động từ ser (là)",
+        "en": "The verb ser (to be)"
+      },
+      "pattern": "yo soy · tú eres · él/ella es · nosotros somos · vosotros sois · ellos son",
+      "explain": {
+        "vi": "ser dùng cho danh tính, nghề nghiệp, quê quán. Đuôi động từ đã cho biết ngôi nên thường bỏ chủ ngữ. Nghề nghiệp sau ser không cần mạo từ.",
+        "en": "Use ser for identity, jobs and origin. The ending shows the person, so the subject is often dropped. No article before a job."
+      },
+      "examples": [
+        {
+          "text": "Soy estudiante.",
+          "vi": "Tôi là sinh viên.",
+          "en": "I am a student."
+        },
+        {
+          "text": "Ella es profesora.",
+          "vi": "Cô ấy là giáo viên.",
+          "en": "She is a teacher."
+        },
+        {
+          "text": "Somos de Vietnam.",
+          "vi": "Chúng tôi đến từ Việt Nam.",
+          "en": "We are from Vietnam."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Yo ",
+          "after": " estudiante.",
+          "answer": "soy",
+          "options": [
+            "soy",
+            "eres",
+            "es"
+          ],
+          "vi": "Tôi là sinh viên.",
+          "en": "I am a student."
+        },
+        {
+          "type": "cloze",
+          "before": "Ella ",
+          "after": " profesora.",
+          "answer": "es",
+          "options": [
+            "es",
+            "soy",
+            "eres"
+          ],
+          "vi": "Cô ấy là giáo viên.",
+          "en": "She is a teacher."
+        },
+        {
+          "type": "order",
+          "text": "Tú eres mi amigo.",
+          "vi": "Bạn là bạn của tôi.",
+          "en": "You are my friend."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.llamarse",
+      "title": {
+        "vi": "Nói tên: llamarse",
+        "en": "Saying names: llamarse"
+      },
+      "pattern": "me llamo · te llamas · se llama",
+      "explain": {
+        "vi": "llamarse là động từ phản thân: đại từ me, te, se đứng trước và đổi theo người nói.",
+        "en": "llamarse is reflexive: me, te, se come before the verb and match the person."
+      },
+      "examples": [
+        {
+          "text": "Me llamo Lan.",
+          "vi": "Tôi tên là Lan.",
+          "en": "My name is Lan."
+        },
+        {
+          "text": "¿Cómo te llamas?",
+          "vi": "Bạn tên là gì?",
+          "en": "What is your name?"
+        },
+        {
+          "text": "Él se llama Pablo.",
+          "vi": "Anh ấy tên là Pablo.",
+          "en": "His name is Pablo."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": " llamo Ana.",
+          "answer": "Me",
+          "options": [
+            "Me",
+            "Te",
+            "Se"
+          ],
+          "vi": "Tôi tên là Ana.",
+          "en": "My name is Ana."
+        },
+        {
+          "type": "cloze",
+          "before": "¿Cómo ",
+          "after": " llamas?",
+          "answer": "te",
+          "options": [
+            "te",
+            "me",
+            "se"
+          ],
+          "vi": "Bạn tên là gì?",
+          "en": "What is your name?"
+        },
+        {
+          "type": "order",
+          "text": "Ella se llama Ana.",
+          "vi": "Cô ấy tên là Ana.",
+          "en": "Her name is Ana."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.no",
+      "title": {
+        "vi": "Phủ định với no",
+        "en": "Negation with no"
+      },
+      "pattern": "Chủ ngữ + no + Động từ",
+      "explain": {
+        "vi": "Đặt no ngay trước động từ (và trước me, te, se). Trả lời phủ định thường có hai chữ no.",
+        "en": "Put no right before the verb (and before me, te, se). Negative answers often have two \"no\"."
+      },
+      "examples": [
+        {
+          "text": "No soy profesor.",
+          "vi": "Tôi không phải giáo viên.",
+          "en": "I am not a teacher."
+        },
+        {
+          "text": "Él no es de China.",
+          "vi": "Anh ấy không đến từ Trung Quốc.",
+          "en": "He is not from China."
+        },
+        {
+          "text": "No, no me llamo Ana.",
+          "vi": "Không, tôi không tên là Ana.",
+          "en": "No, my name is not Ana."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Yo ",
+          "after": " soy profesor.",
+          "answer": "no",
+          "options": [
+            "no",
+            "muy",
+            "qué"
+          ],
+          "vi": "Tôi không phải giáo viên.",
+          "en": "I am not a teacher."
+        },
+        {
+          "type": "order",
+          "text": "Ella no es mi profesora.",
+          "vi": "Cô ấy không phải giáo viên của tôi.",
+          "en": "She is not my teacher."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.genero",
+      "title": {
+        "vi": "Giống và mạo từ",
+        "en": "Gender and articles"
+      },
+      "pattern": "el / un + giống đực · la / una + giống cái",
+      "explain": {
+        "vi": "Danh từ có giống. Thường -o là đực, -a là cái, nhưng có ngoại lệ: el idioma. Từ đuôi -dad là giống cái: la universidad.",
+        "en": "Nouns have gender. -o is usually masculine and -a feminine, with exceptions such as el idioma. Words in -dad are feminine."
+      },
+      "examples": [
+        {
+          "text": "El idioma es bueno.",
+          "vi": "Ngôn ngữ đó hay.",
+          "en": "The language is good."
+        },
+        {
+          "text": "La universidad es muy buena.",
+          "vi": "Trường đại học rất tốt.",
+          "en": "The university is very good."
+        },
+        {
+          "text": "Es un amigo.",
+          "vi": "Đó là một người bạn.",
+          "en": "He is a friend."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": " universidad es muy buena.",
+          "answer": "La",
+          "options": [
+            "La",
+            "El",
+            "Un"
+          ],
+          "vi": "Trường đại học rất tốt.",
+          "en": "The university is very good."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": " idioma es bueno.",
+          "answer": "El",
+          "options": [
+            "El",
+            "La",
+            "Una"
+          ],
+          "vi": "Ngôn ngữ đó hay.",
+          "en": "The language is good."
+        },
+        {
+          "type": "order",
+          "text": "Es una persona muy buena.",
+          "vi": "Đó là một người rất tốt.",
+          "en": "That is a very good person."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.a1.r.lan",
+      "title": {
+        "vi": "Lan và các bạn",
+        "en": "Lan and friends"
+      },
+      "needsReview": true,
+      "lines": [
+        {
+          "text": "Hola, me llamo Lan.",
+          "vi": "Xin chào, tôi tên là Lan.",
+          "en": "Hello, my name is Lan."
+        },
+        {
+          "text": "Soy de Vietnam y soy estudiante.",
+          "vi": "Tôi đến từ Việt Nam và là sinh viên.",
+          "en": "I am from Vietnam and I am a student."
+        },
+        {
+          "text": "Pablo es mi amigo.",
+          "vi": "Pablo là bạn của tôi.",
+          "en": "Pablo is my friend."
+        },
+        {
+          "text": "Él es de España.",
+          "vi": "Anh ấy đến từ Tây Ban Nha.",
+          "en": "He is from Spain."
+        },
+        {
+          "text": "Ana es nuestra profesora.",
+          "vi": "Ana là giáo viên của chúng tôi.",
+          "en": "Ana is our teacher."
+        },
+        {
+          "text": "Ella es muy buena persona.",
+          "vi": "Cô ấy là người rất tốt.",
+          "en": "She is a very good person."
+        },
+        {
+          "text": "Habla tres idiomas.",
+          "vi": "Cô ấy nói ba thứ tiếng.",
+          "en": "She speaks three languages."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Lan làm gì?",
+            "en": "What does Lan do?"
+          },
+          "options": [
+            {
+              "vi": "Sinh viên",
+              "en": "Student"
+            },
+            {
+              "vi": "Giáo viên",
+              "en": "Teacher"
+            },
+            {
+              "vi": "Không nói",
+              "en": "Not stated"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Pablo đến từ đâu?",
+            "en": "Where is Pablo from?"
+          },
+          "options": [
+            {
+              "vi": "Việt Nam",
+              "en": "Vietnam"
+            },
+            {
+              "vi": "Tây Ban Nha",
+              "en": "Spain"
+            },
+            {
+              "vi": "Trung Quốc",
+              "en": "China"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Ana nói mấy thứ tiếng?",
+            "en": "How many languages does Ana speak?"
+          },
+          "options": [
+            {
+              "vi": "Một",
+              "en": "One"
+            },
+            {
+              "vi": "Hai",
+              "en": "Two"
+            },
+            {
+              "vi": "Ba",
+              "en": "Three"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    }
   ]
 }

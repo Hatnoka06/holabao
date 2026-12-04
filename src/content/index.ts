@@ -3,7 +3,9 @@ import type { EsWord, Unit, ZhWord } from './schema'
 // Nội dung đã được `npm run validate:content` kiểm tra trước khi build
 const files = import.meta.glob<Unit>(['/content/es/**/*.json', '/content/zh/**/*.json'], { eager: true, import: 'default' })
 
-export const units: Unit[] = Object.values(files).sort((a, b) => a.id.localeCompare(b.id))
+export const units: Unit[] = Object.values(files)
+  .map((u) => ({ ...u, grammar: u.grammar ?? [], readings: u.readings ?? [] }))
+  .sort((a, b) => a.id.localeCompare(b.id))
 
 export type Lang2 = 'es' | 'zh'
 
@@ -29,6 +31,9 @@ export const entries: Entry[] = units.flatMap((unit): Entry[] =>
         display: word.hanzi, word,
       })),
 )
+
+/** Mọi từ tiếng Trung đã có, để cắt câu thành ô chữ */
+export const zhWords = new Set(entries.filter((e) => e.lang === 'zh').map((e) => e.term))
 
 export const byId = new Map(entries.map((e) => [e.id, e]))
 

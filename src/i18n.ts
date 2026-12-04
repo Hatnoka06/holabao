@@ -2,6 +2,15 @@ export type Lang = 'vi' | 'en'
 
 const vi = {
   updateReload: 'Có bản mới, tải lại',
+  yourSentence: 'Câu của bạn',
+  wordBank: 'Ô chữ',
+  orderSentence: 'Xếp thành câu',
+  fillBlank: 'Điền vào chỗ trống',
+  practise: 'Luyện tập',
+  translate: 'Dịch sang tiếng đang học',
+  showTranslation: 'Bản dịch',
+  tapWord: 'Chạm vào từ gạch chân để xem nghĩa.',
+  listenMeaning: 'Nghe và chọn nghĩa',
   redo: 'Làm lại',
   strokeMissing: 'Không tải được nét của chữ này.',
   padWatch: 'Xem nét',
@@ -114,6 +123,15 @@ export type Key = keyof typeof vi
 
 const en: Record<Key, string> = {
   updateReload: 'New version, reload',
+  yourSentence: 'Your sentence',
+  wordBank: 'Word tiles',
+  orderSentence: 'Put in order',
+  fillBlank: 'Fill the blank',
+  practise: 'Practise',
+  translate: 'Translate',
+  showTranslation: 'Translation',
+  tapWord: 'Tap an underlined word to see its meaning.',
+  listenMeaning: 'Listen and pick the meaning',
   redo: 'Try again',
   strokeMissing: 'Could not load strokes for this character.',
   padWatch: 'Watch',

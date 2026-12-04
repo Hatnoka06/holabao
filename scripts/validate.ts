@@ -61,9 +61,20 @@ export function validate(files: SourceFile[]) {
       claim(word.id, path)
       if (!concepts.has(word.conceptId)) errors.push(`${path}: ${word.id}: conceptId "${word.conceptId}" không tồn tại`)
     }
+    for (const item of [...unit.grammar, ...unit.readings]) claim(item.id, path)
     if (unit.lang !== 'zh') continue
 
     const known = new Set(zhWords.filter((w) => w.at <= order(unit.level, unit.unit)).map((w) => w.hanzi))
+    const sentences = [...unit.grammar.flatMap((g) => g.examples), ...unit.readings.flatMap((r) => r.lines)]
+    for (const s of sentences) {
+      if (!s.pinyin || !PINYIN_CHARS.test(s.pinyin)) errors.push(`${path}: câu "${s.text}": thiếu pinyin hoặc dấu thanh không hợp lệ`)
+    }
+    const exercised = unit.grammar.flatMap((g) => g.exercises.map((e) => (e.type === 'order' ? e.text : e.before + e.answer + e.after)))
+    for (const text of [...sentences.map((s) => s.text), ...exercised]) {
+      const unknown = unknownChars(text, known)
+      if (unknown.length) errors.push(`${path}: câu "${text}" có chữ ngoài cấp: ${unknown.join('')}`)
+    }
+
     for (const word of unit.words) {
       for (const text of [word.pinyin, ...word.examples.map((e) => e.pinyin)]) {
         if (!PINYIN_CHARS.test(text)) errors.push(`${path}: ${word.id}: dấu thanh không hợp lệ trong "${text}"`)

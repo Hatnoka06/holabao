@@ -4,9 +4,12 @@ import { Page } from '../components/Page'
 import { units } from '../content'
 import { useShortcuts } from '../lib/useShortcuts'
 import { useSettings } from '../settings'
+import Grammar from './skills/Grammar'
+import Listening from './skills/Listening'
+import Reading from './skills/Reading'
 import Writing from './skills/Writing'
 
-const SKILLS = { writing: Writing }
+const SKILLS = { grammar: Grammar, reading: Reading, writing: Writing, listening: Listening }
 
 export default function Skill() {
   const { unitId, skill } = useParams()

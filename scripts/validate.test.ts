@@ -51,3 +51,15 @@ test('câu ví dụ ZH chỉ được dùng tối đa 1 từ ngoài cấp, có c
   expect(errors(withText('你好吗'))).toContain('ngoài cấp')
   expect(errors(withText('你好吗', '吗'))).toBe('')
 })
+
+test('ngữ pháp: chữ ngoài cấp, thiếu pinyin, đáp án sai đều bị báo', () => {
+  const point = (exercise: object, examples: object[] = [example]) => ({
+    id: 'zh.hsk1.g.x', title: { vi: 'A', en: 'A' }, pattern: 'A', explain: { vi: 'A', en: 'A' }, examples, exercises: [exercise], needsReview: true,
+  })
+  const withGrammar = (g: object) => ({ ...unit('zh', [zhWord]), data: { ...(unit('zh', [zhWord]).data as object), grammar: [g] } })
+  const order = { type: 'order', text: '你好！', vi: 'a', en: 'a' }
+  expect(errors(withGrammar(point(order)))).toBe('')
+  expect(errors(withGrammar(point({ ...order, text: '你好吗' })))).toContain('ngoài cấp')
+  expect(errors(withGrammar(point(order, [{ text: '你好', vi: 'a', en: 'a' }])))).toContain('thiếu pinyin')
+  expect(errors(withGrammar(point({ type: 'cloze', before: '', after: '', answer: '好', options: ['你', '你好'], vi: 'a', en: 'a' })))).toContain('đáp án')
+})
