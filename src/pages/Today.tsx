@@ -12,12 +12,14 @@ import { db } from '../lib/db'
 import { buildPlan, headerMood, weekOf } from '../lib/plan'
 import { dayKey, newWordLimits, streak } from '../lib/progress'
 import { useSettings } from '../settings'
+import { useUnits } from '../lib/useCurrentUnit'
 
 const WEEKDAYS = { vi: ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'], en: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'] }
 const MILESTONES = [7, 30, 100]
 
 export default function Today() {
   const { t, goal, study, lang } = useSettings()
+  const { current, passed } = useUnits()
   const data = useLiveQuery(async () => {
     const now = new Date()
     const start = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime()
@@ -41,7 +43,7 @@ export default function Today() {
   const learned = new Set(data.states.map((s) => s.wordId))
   const own = units.filter((u) => u.lang === study)
   const wordsOf = (id: string) => entries.filter((e) => e.unitId === id)
-  const unit = own.find((u) => wordsOf(u.id).some((e) => !learned.has(e.id))) ?? own[own.length - 1]
+  const unit = current ?? own[0]
   const plan = buildPlan({
     lang: study,
     due: data.states.filter((s) => s.due <= now.getTime() && byId.has(s.wordId)).length,
@@ -51,8 +53,8 @@ export default function Today() {
     unitId: unit.id,
     unitTotal: wordsOf(unit.id).length,
     unitLearned: wordsOf(unit.id).filter((e) => learned.has(e.id)).length,
-    skills: ['grammar', 'reading', 'writing', 'listening'],
-    doneSkills: new Set(data.finished.filter((a) => a.wordId === unit.id).map((a) => a.kind.slice(5))),
+    skills: ['grammar', 'reading', 'writing', 'listening', 'test'],
+    doneSkills: new Set([...data.finished.filter((a) => a.wordId === unit.id).map((a) => a.kind.slice(5)), ...(passed.has(unit.id) ? ['test'] : [])]),
   })
   const next = plan.find((item) => !item.done) ?? plan[plan.length - 1]
 
@@ -162,7 +164,7 @@ export default function Today() {
                       <Icon name={item.icon} size={48} />
                       <span className="min-w-0 flex-1">
                         <span className={`block font-extrabold ${item.done ? 'line-through decoration-2' : ''}`}>
-                          {t(item.id === 'review' ? 'planReview' : item.id === 'new' ? 'planNew' : item.id)}
+                          {t(item.id === 'review' ? 'planReview' : item.id === 'new' ? 'planNew' : item.id === 'test' ? 'unitTest' : item.id)}
                         </span>
                         <span className="block text-sm text-text-muted">
                           {item.done ? t('statusDone') : `${item.count ? `${item.count} ${t(item.id === 'review' ? 'cards' : 'words')} · ` : ''}~${item.minutes} ${t('minutes')}`}

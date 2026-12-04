@@ -1,7 +1,7 @@
 import { addDays } from './progress'
 
-export type PlanSkill = 'grammar' | 'reading' | 'writing' | 'listening'
-const SKILL_MINUTES: Record<PlanSkill, number> = { grammar: 5, reading: 5, writing: 5, listening: 3 }
+export type PlanSkill = 'grammar' | 'reading' | 'writing' | 'listening' | 'test'
+const SKILL_MINUTES: Record<PlanSkill, number> = { grammar: 5, reading: 5, writing: 5, listening: 3, test: 8 }
 
 export type PlanItem = { id: 'review' | 'new' | PlanSkill; icon: string; to: string; count: number; minutes: number; done: boolean }
 
@@ -27,7 +27,7 @@ export function buildPlan(input: Input): PlanItem[] {
   const left = Math.max(0, Math.min(input.limit - input.newToday, input.unitTotal - input.unitLearned))
   plan.push({ id: 'new', icon: 'vocabulary', to: `/lesson/${input.unitId}`, count: left, minutes: left, done: left === 0 })
   for (const skill of input.skills ?? [])
-    plan.push({ id: skill, icon: skill, to: `/unit/${input.unitId}/${skill}`, count: 0, minutes: SKILL_MINUTES[skill], done: !!input.doneSkills?.has(skill) })
+    plan.push({ id: skill, icon: skill === 'test' ? 'mock-exam' : skill, to: `/unit/${input.unitId}/${skill}`, count: 0, minutes: SKILL_MINUTES[skill], done: !!input.doneSkills?.has(skill) })
   return plan
 }
 

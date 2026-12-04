@@ -1,0 +1,70 @@
+import { useState } from 'react'
+import { Scene } from '../../components/Art'
+import { primary } from '../../components/button'
+import { Card } from '../../components/Page'
+import { ChoiceQuestion, OrderQuestion } from '../../components/Question'
+import { usePick } from '../../components/Sentence'
+import Series from '../../components/Series'
+import { htmlLang } from '../../components/WordCard'
+import WordQuestion from '../../components/WordQuestion'
+import { entries, zhWords } from '../../content'
+import type { Unit } from '../../content/schema'
+import { recordAttempt, recordPractice } from '../../lib/db'
+import { PASS, testItems } from '../../lib/unlock'
+import { usePassed } from '../../lib/useCurrentUnit'
+import { useSettings } from '../../settings'
+
+/** Kiểm tra cuối Unit: đạt 80% thì mở Unit sau */
+export default function Test({ unit }: { unit: Unit }) {
+  const { t, goal } = useSettings()
+  const pick = usePick()
+  const passed = usePassed()
+  const [started, setStarted] = useState(false)
+  const [items] = useState(() => testItems(unit, entries.filter((e) => e.unitId === unit.id), entries, zhWords))
+
+  if (!started)
+    return (
+      <Card className="flex flex-col items-center gap-3 text-center">
+        <Scene name="cheer" size={220} />
+        <p className="max-w-md">{t('testIntro')}</p>
+        {passed?.has(unit.id) && <p className="rounded-button bg-correct/20 px-3 py-1 font-bold">{t('testDone')}</p>}
+        <button type="button" className={`${primary} w-full max-w-xs`} onClick={() => setStarted(true)}>{t('testStart')}</button>
+      </Card>
+    )
+
+  return (
+    <Series unitId={unit.id} lang={unit.lang} skill="test" items={items} pass={PASS}>
+      {(item, answer, next) => {
+        const practice = (ok: boolean) => {
+          answer(ok)
+          void recordPractice('test', unit.id, ok, goal)
+        }
+        if (item.kind === 'word')
+          return (
+            <WordQuestion key={item.item.entry.id} item={item.item} next={next} answer={(ok) => {
+              answer(ok)
+              void recordAttempt(item.item.entry.id, 'test', ok, goal)
+            }} />
+          )
+        if (item.kind === 'order')
+          return (
+            <OrderQuestion lang={unit.lang} text={item.text} words={zhWords} answer={practice} next={next}
+              prompt={<><h2 className="text-lg font-bold">{t('orderSentence')}</h2><p className="text-xl">{pick(item)}</p></>} />
+          )
+        const { exercise } = item
+        return (
+          <ChoiceQuestion lang={unit.lang} options={exercise.options} correct={exercise.answer} optionLang={htmlLang(unit.lang)} answer={practice} next={next}
+            prompt={
+              <>
+                <h2 className="text-lg font-bold">{t('fillBlank')}</h2>
+                <p lang={htmlLang(unit.lang)} className="text-2xl font-bold">{exercise.before}<span className="mx-1 inline-block min-w-14 border-b-4 border-accent">&nbsp;</span>{exercise.after}</p>
+                <p className="text-text-muted">{pick(exercise)}</p>
+              </>
+            }>
+            <p lang={htmlLang(unit.lang)} className="text-lg font-bold">{exercise.before + exercise.answer + exercise.after}</p>
+          </ChoiceQuestion>
+        )
+      }}
+    </Series>
+  )
+}

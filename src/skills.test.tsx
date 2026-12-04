@@ -90,3 +90,11 @@ test('bài đọc tiếng Trung giữ nguyên dấu câu', async () => {
   expect(text).toContain('你好！')
   expect(text).toContain('我是学生。')
 })
+
+test('kiểm tra cuối Unit: có lời dặn 80%, bấm bắt đầu thì hiện câu 1/12', async () => {
+  await open('/unit/es.a1.u01/test')
+  expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('Kiểm tra cuối Unit')
+  expect(screen.getByText(/80%/)).toBeTruthy()
+  fireEvent.click(screen.getByRole('button', { name: 'Bắt đầu kiểm tra' }))
+  expect(screen.getByRole('progressbar').getAttribute('aria-valuemax')).toBe('12')
+})

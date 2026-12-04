@@ -34,6 +34,7 @@ export default function Layout() {
       { to: skill('reading'), key: 'readTranslate', icon: 'reading', match: (p) => p.endsWith('/reading') },
       { to: skill('writing'), key: 'writing', icon: 'writing', match: (p) => p.endsWith('/writing') },
       { to: skill('listening'), key: 'listening', icon: 'listening', match: (p) => p.endsWith('/listening') },
+      { to: skill('test'), key: 'unitTest', icon: 'mock-exam', match: (p) => p.endsWith('/test') },
     ],
     [
       { to: '/practice', key: 'practice', icon: 'quiz', match: (p) => p === '/practice' },

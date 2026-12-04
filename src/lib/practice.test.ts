@@ -1,13 +1,26 @@
 import { expect, test } from 'vitest'
-import { entries, units } from '../content'
+import { entries, units, zhWords } from '../content'
 import { quizItems } from './exercises'
-import { currentUnit, quizWords } from './practice'
+import { quizWords } from './practice'
+import { currentUnit, testItems, unlockedUnits, TEST_SIZE } from './unlock'
 
 const zh = entries.filter((e) => e.lang === 'zh')
 
-test('Unit đang học là Unit còn từ chưa học', () => {
-  expect(currentUnit(units, entries, 'zh', new Set())?.id).toBe('zh.hsk1.u01')
-  expect(currentUnit(units, entries, 'es', new Set())?.lang).toBe('es')
+test('Unit đầu mỗi thứ tiếng luôn mở; Unit sau chỉ mở khi Unit trước đạt kiểm tra', () => {
+  const fake = [units[0], { ...units[0], id: 'x.u02' }, { ...units[0], id: 'x.u03' }]
+  expect([...unlockedUnits(fake, new Set())]).toEqual([units[0].id])
+  expect([...unlockedUnits(fake, new Set([units[0].id]))]).toEqual([units[0].id, 'x.u02'])
+  expect(currentUnit(fake, units[0].lang, new Set([units[0].id]))?.id).toBe('x.u02')
+  expect(currentUnit(units, 'zh', new Set())?.id).toBe('zh.hsk1.u01')
+})
+
+test('kiểm tra cuối Unit: 12 câu gồm từ vựng, điền ngữ pháp, xếp câu', () => {
+  for (const unit of units) {
+    const words = entries.filter((e) => e.unitId === unit.id)
+    const items = testItems(unit, words, entries, zhWords)
+    expect(items).toHaveLength(TEST_SIZE)
+    expect(new Set(items.map((i) => i.kind))).toEqual(new Set(['word', 'cloze', 'order']))
+  }
 })
 
 test('chưa học từ nào thì lấy từ của Unit đang học; chế độ lỗi sai chỉ lấy từ sai', () => {

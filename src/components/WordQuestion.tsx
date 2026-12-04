@@ -1,0 +1,28 @@
+import type { QuizItem } from '../lib/exercises'
+import { useSettings } from '../settings'
+import Pinyin from './Pinyin'
+import { ChoiceQuestion } from './Question'
+import Speak from './Speak'
+import { htmlLang, Term, useMeaning } from './WordCard'
+
+/** Một câu từ vựng: nhìn từ chọn nghĩa, nhìn nghĩa chọn từ, hoặc nghe chọn nghĩa */
+export default function WordQuestion({ item, answer, next }: { item: QuizItem; answer: (correct: boolean) => void; next: () => void }) {
+  const { t } = useSettings()
+  const meaning = useMeaning()
+  const { entry, kind } = item
+  const showTerm = kind === 'term'
+  return (
+    <ChoiceQuestion lang={entry.lang} options={item.options.map((o) => (showTerm ? o.display : meaning(o)))} correct={showTerm ? entry.display : meaning(entry)}
+      optionLang={showTerm ? htmlLang(entry.lang) : undefined} answer={answer} next={next}
+      prompt={
+        <>
+          <h2 className="text-lg font-bold">{t(kind === 'meaning' ? 'whatMeans' : kind === 'term' ? 'whichWord' : 'hearWord')}</h2>
+          {kind === 'meaning' && <p><Term entry={entry} /></p>}
+          {kind === 'term' && <p className="text-3xl font-extrabold">{meaning(entry)}</p>}
+          {kind === 'listen' && <Speak text={entry.display} lang={entry.lang} big />}
+        </>
+      }>
+      <p><span lang={htmlLang(entry.lang)} className="text-xl font-bold">{entry.display}</span> {'pinyin' in entry.word && <Pinyin text={entry.word.pinyin} />} · {meaning(entry)}</p>
+    </ChoiceQuestion>
+  )
+}

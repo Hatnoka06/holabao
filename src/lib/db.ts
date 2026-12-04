@@ -27,6 +27,8 @@ db.version(1).stores({
 })
 
 db.version(2).stores({ favorites: 'wordId' })
+// Tìm nhanh bài kiểm tra đã đạt
+db.version(3).stores({ attempts: '++id, wordId, at, kind' })
 
 const DAY = 86_400_000
 

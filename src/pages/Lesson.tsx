@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router'
+import Locked from '../components/Locked'
+import { useUnits } from '../lib/useCurrentUnit'
 import { outline, primary } from '../components/button'
 import { Mascot, Scene } from '../components/Art'
 import EsInput from '../components/EsInput'
@@ -22,6 +24,7 @@ export default function Lesson() {
   const { unitId } = useParams()
   const { t, lang: ui, goal } = useSettings()
   const unit = units.find((u) => u.id === unitId)
+  const { ready, unlocked } = useUnits()
   // Chốt danh sách từ một lần khi mở bài, không đổi giữa chừng
   const [words, setWords] = useState<{ list: Entry[]; practice: boolean }>()
 
@@ -44,7 +47,8 @@ export default function Lesson() {
   }, [unitId])
 
   if (!unit) return <Page title="404"><Link to="/path" className={primary}>{t('path')}</Link></Page>
-  if (!words) return <Loading />
+  if (!words || !ready) return <Loading />
+  if (!unlocked.has(unit.id)) return <Locked unit={unit} />
   return (
     <div data-study={unit.lang}>
       <Page title={t('vocabulary')} aside={<Mascot lang={unit.lang} mood="hello" size={64} />}>

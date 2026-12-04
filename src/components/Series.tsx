@@ -13,20 +13,23 @@ type Props<T> = {
   items: T[]
   /** Nút Đóng về đâu */
   exit?: string
+  /** Bài kiểm tra: tỷ lệ đúng tối thiểu để tính là xong */
+  pass?: number
   /** answer(đúng?) báo kết quả; next() sang câu sau */
   children: (item: T, answer: (correct: boolean) => void, next: () => void) => ReactNode
 }
 
 /** Chuỗi câu luyện: thanh tiến độ, tính giờ học, màn kết quả */
-export default function Series<T>({ unitId, lang, skill, items, exit = '/path', children }: Props<T>) {
+export default function Series<T>({ unitId, lang, skill, items, exit = '/path', pass, children }: Props<T>) {
   const { t, goal } = useSettings()
   const [index, setIndex] = useState(0)
   const [score, setScore] = useState({ right: 0, total: 0 })
   const since = useRef(Date.now())
   const finished = index >= items.length
 
+  const passed = pass === undefined || (score.total > 0 && score.right / score.total >= pass)
   useEffect(() => {
-    if (finished) void finishSkill(unitId, skill)
+    if (finished && passed) void finishSkill(unitId, skill)
   }, [finished])
 
   const next = () => {
@@ -40,8 +43,8 @@ export default function Series<T>({ unitId, lang, skill, items, exit = '/path', 
     return (
       <Card>
         <div className="flex flex-col items-center gap-3 text-center">
-          {score.total === 0 || score.right / score.total >= 0.9 ? <Scene name="celebrate-together" size={240} /> : <Mascot lang={lang} mood="celebrate" size={128} />}
-          <p className="text-xl font-extrabold">{t('lessonDone')}</p>
+          {!passed ? <Scene name="comfort" size={240} /> : score.total === 0 || score.right / score.total >= 0.9 ? <Scene name="celebrate-together" size={240} /> : <Mascot lang={lang} mood="celebrate" size={128} />}
+          <p className="text-xl font-extrabold">{t(pass === undefined ? 'lessonDone' : passed ? 'testPassed' : 'testFailed')}</p>
           {score.total > 0 && <p className="num text-2xl font-bold">{score.right}/{score.total}</p>}
           <button type="button" className={outline} onClick={() => {
             setIndex(0)
