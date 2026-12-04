@@ -1,6 +1,7 @@
 import Choice from '../components/Choice'
 import InstallGuide from '../components/InstallGuide'
 import { Card, Page } from '../components/Page'
+import StudySettings from '../components/StudySettings'
 import { useSettings } from '../settings'
 
 const TONES = [
@@ -53,6 +54,7 @@ export default function Settings() {
           </div>
         </div>
       </Card>
+      <StudySettings />
       <InstallGuide />
     </Page>
   )

@@ -1,0 +1,273 @@
+import { useEffect, useRef, useState } from 'react'
+import { Link, useParams } from 'react-router'
+import { outline, primary } from '../components/button'
+import Mascot from '../components/Mascot'
+import { Card, Page } from '../components/Page'
+import Pinyin from '../components/Pinyin'
+import Speak from '../components/Speak'
+import WordCard, { htmlLang, Term, useMeaning } from '../components/WordCard'
+import { entries, units, type Entry } from '../content'
+import { addStudyTime, db, learnWord, recordAttempt } from '../lib/db'
+import { buildSteps, shuffle, type Step } from '../lib/exercises'
+import { dayKey, newWordLimits } from '../lib/progress'
+import { checkTyped, numberedToMarks } from '../lib/text'
+import { useShortcuts } from '../lib/useShortcuts'
+import { useSettings } from '../settings'
+
+const BATCH = 5
+
+export default function Lesson() {
+  const { unitId } = useParams()
+  const { t, lang: ui, goal } = useSettings()
+  const unit = units.find((u) => u.id === unitId)
+  // Chốt danh sách từ một lần khi mở bài, không đổi giữa chừng
+  const [words, setWords] = useState<{ list: Entry[]; practice: boolean }>()
+
+  useEffect(() => {
+    let cancelled = false
+    setWords(undefined)
+    if (!unit) return
+    void (async () => {
+      const all = entries.filter((e) => e.unitId === unit.id)
+      const learned = new Set((await db.reviewStates.toArray()).map((s) => s.wordId))
+      const today = await db.dailyLog.get(dayKey(new Date()))
+      const left = newWordLimits(goal)[unit.lang] - ((unit.lang === 'es' ? today?.newEs : today?.newZh) ?? 0)
+      const fresh = all.filter((e) => !learned.has(e.id)).slice(0, Math.max(0, Math.min(left, BATCH)))
+      if (!cancelled)
+        setWords(fresh.length ? { list: fresh, practice: false } : { list: shuffle(all).slice(0, BATCH), practice: true })
+    })()
+    return () => {
+      cancelled = true
+    }
+  }, [unitId])
+
+  if (!unit) return <Page title="404"><Link to="/path" className={primary}>{t('path')}</Link></Page>
+  if (!words) return null
+  return (
+    <Page title={unit.title[ui]}>
+      {words.practice && <p>{t('limitReached')}</p>}
+      <Session words={words.list} />
+    </Page>
+  )
+}
+
+function Session({ words }: { words: Entry[] }) {
+  const { t, goal } = useSettings()
+  const [steps, setSteps] = useState<Step[]>(() => buildSteps(words, entries))
+  const [index, setIndex] = useState(0)
+  const [missed, setMissed] = useState<Set<string>>(new Set())
+  const since = useRef(Date.now())
+  useShortcuts()
+
+  const step = steps[index]
+
+  const advance = () => {
+    // Chỉ tính tối đa 60 giây mỗi bước, để bỏ máy đó không được tính là học
+    void addStudyTime(Math.min((Date.now() - since.current) / 1000, 60), goal)
+    since.current = Date.now()
+    if (index + 1 === steps.length) for (const word of words) void learnWord(word.id, word.lang, goal)
+    setIndex(index + 1)
+  }
+
+  const answered = (entry: Entry, correct: boolean) => {
+    void recordAttempt(entry.id, step.kind, correct, goal)
+    if (correct) return
+    setMissed((set) => new Set(set).add(entry.id))
+    // Hỏi lại câu sai ở cuối bài (một lần cho mỗi từ và dạng)
+    if (steps.filter((s) => s.kind === step.kind && 'entry' in s && s.entry.id === entry.id).length < 2) setSteps([...steps, step])
+  }
+
+  if (!step)
+    return (
+      <Card>
+        <div className="flex flex-col items-center gap-3 text-center">
+          <div className="flex gap-2">
+            <Mascot name="bao" mood="celebrate" />
+            <Mascot name="churro" mood="celebrate" />
+          </div>
+          <p className="text-xl font-extrabold">{t('lessonDone')}</p>
+          <p>{t('score')}: {words.length - missed.size}/{words.length}</p>
+          <Link to="/" className={primary}>{t('backHome')}</Link>
+        </div>
+      </Card>
+    )
+
+  return (
+    <>
+      <div className="flex items-center gap-3">
+        <div role="progressbar" aria-valuenow={index} aria-valuemin={0} aria-valuemax={steps.length} className="h-3 flex-1 overflow-hidden rounded-full bg-line">
+          <div className="h-full bg-primary transition-[width]" style={{ width: `${(100 * index) / steps.length}%` }} />
+        </div>
+        <Link to="/path" className={outline}>{t('close')}</Link>
+      </div>
+      <Card key={index}>
+        {step.kind === 'intro' && (
+          <div className="flex flex-col gap-4">
+            <WordCard entry={step.entry} />
+            <button type="button" data-enter className={primary} onClick={advance}>{t('next')}</button>
+          </div>
+        )}
+        {(step.kind === 'choose' || step.kind === 'listen') && (
+          <Choose step={step} onAnswer={answered} onNext={advance} />
+        )}
+        {step.kind === 'type' && <Typing entry={step.entry} onAnswer={answered} onNext={advance} />}
+        {step.kind === 'match' && <Match words={step.entries} onNext={advance} />}
+      </Card>
+    </>
+  )
+}
+
+function Feedback({ entry, correct, onNext }: { entry: Entry; correct: boolean; onNext: () => void }) {
+  const { t, lang, show } = useSettings()
+  const meaning = useMeaning()
+  return (
+    <div role="status" className={`flex flex-col gap-2 rounded-2xl border-4 p-3 ${correct ? 'border-correct' : 'border-wrong'}`}>
+      <div className="flex items-center gap-3">
+        <Mascot name={entry.lang === 'zh' ? 'bao' : 'churro'} mood={correct ? 'happy' : 'sad'} size={56} />
+        <p className="font-bold">{t(correct ? 'correct' : 'wrong')}</p>
+      </div>
+      <p>
+        <Term entry={entry} small /> {'pinyin' in entry.word && <Pinyin text={entry.word.pinyin} />}: {meaning(entry)}
+      </p>
+      {show.bridge && entry.word.bridge?.[lang] && <p>{t('bridge')}: {entry.word.bridge[lang]}</p>}
+      <button type="button" data-enter autoFocus className={primary} onClick={onNext}>{t('next')}</button>
+    </div>
+  )
+}
+
+type Answering = { onAnswer: (entry: Entry, correct: boolean) => void; onNext: () => void }
+
+function Choose({ step, onAnswer, onNext }: Answering & { step: Extract<Step, { options: Entry[] }> }) {
+  const { t } = useSettings()
+  const meaning = useMeaning()
+  const [picked, setPicked] = useState<Entry>()
+  const { entry } = step
+  return (
+    <div className="flex flex-col gap-4 text-center">
+      <h2 className="text-lg font-bold">{t(step.kind === 'listen' ? 'listenChoose' : 'chooseMeaning')}</h2>
+      {step.kind === 'listen' ? <Speak text={entry.display} lang={entry.lang} big /> : <Term entry={entry} />}
+      <div className="grid gap-2 sm:grid-cols-2">
+        {step.options.map((option, i) => (
+          <button
+            key={option.id}
+            type="button"
+            data-key={i + 1}
+            disabled={!!picked}
+            onClick={() => {
+              setPicked(option)
+              onAnswer(entry, option.id === entry.id)
+            }}
+            className={`min-h-14 rounded-2xl border-2 px-3 py-2 text-lg font-bold ${
+              picked && option.id === entry.id ? 'border-correct bg-correct/20' : picked?.id === option.id ? 'border-wrong bg-wrong/20' : 'border-line'
+            }`}
+          >
+            {meaning(option)}
+          </button>
+        ))}
+      </div>
+      {picked && <Feedback entry={entry} correct={picked.id === entry.id} onNext={onNext} />}
+    </div>
+  )
+}
+
+function Typing({ entry, onAnswer, onNext }: Answering & { entry: Entry }) {
+  const { t } = useSettings()
+  const meaning = useMeaning()
+  const [value, setValue] = useState('')
+  const [result, setResult] = useState<boolean>()
+  const input = useRef<HTMLInputElement>(null)
+  const zh = 'pinyin' in entry.word
+  const answer = 'pinyin' in entry.word ? entry.word.pinyin : entry.word.word
+  return (
+    <form
+      className="flex flex-col gap-3 text-center"
+      onSubmit={(event) => {
+        event.preventDefault()
+        if (!value.trim() || result !== undefined) return
+        const correct = checkTyped(entry.lang, value, answer)
+        setResult(correct)
+        onAnswer(entry, correct)
+      }}
+    >
+      <label htmlFor="typed" className="text-lg font-bold">{t(zh ? 'typePinyin' : 'typeWord')}</label>
+      {zh && <Term entry={entry} />}
+      <p className="text-xl">{meaning(entry)}</p>
+      <input
+        id="typed"
+        ref={input}
+        autoFocus
+        autoComplete="off"
+        autoCapitalize="off"
+        spellCheck={false}
+        lang={htmlLang(entry.lang)}
+        value={value}
+        readOnly={result !== undefined}
+        onChange={(e) => setValue(e.target.value)}
+        className="min-h-12 rounded-2xl border-2 border-line bg-bg px-4 text-center text-xl"
+      />
+      {zh ? (
+        <p aria-live="polite" className="min-h-6">{numberedToMarks(value)}</p>
+      ) : (
+        <div className="flex flex-wrap justify-center gap-1">
+          {[...'áéíóúñü¿¡'].map((char) => (
+            <button key={char} type="button" className={`${outline} min-w-11 px-2`} onClick={() => {
+              if (result !== undefined) return
+              setValue((v) => v + char)
+              input.current?.focus()
+            }}>
+              {char}
+            </button>
+          ))}
+        </div>
+      )}
+      {result === undefined ? (
+        <button type="submit" className={primary} disabled={!value.trim()}>{t('check')}</button>
+      ) : (
+        <Feedback entry={entry} correct={result} onNext={onNext} />
+      )}
+    </form>
+  )
+}
+
+function Match({ words, onNext }: { words: Entry[]; onNext: () => void }) {
+  const { t } = useSettings()
+  const meaning = useMeaning()
+  const [right] = useState(() => shuffle(words))
+  const [picked, setPicked] = useState<string>()
+  const [done, setDone] = useState<Set<string>>(new Set())
+  const [wrong, setWrong] = useState<string>()
+  const button = (id: string, active: boolean) =>
+    `min-h-14 rounded-2xl border-2 px-2 py-2 font-bold ${
+      done.has(id) ? 'border-correct bg-correct/20' : active ? 'border-primary bg-primary/20' : 'border-line'
+    }`
+  return (
+    <div className="flex flex-col gap-4 text-center">
+      <h2 className="text-lg font-bold">{t('matchPairs')}</h2>
+      <div className="grid grid-cols-2 gap-2">
+        <div className="flex flex-col gap-2">
+          {words.map((e) => (
+            <button key={e.id} type="button" disabled={done.has(e.id)} aria-pressed={picked === e.id} lang={htmlLang(e.lang)} className={`${button(e.id, picked === e.id)} text-xl`} onClick={() => {
+              setPicked(e.id)
+              setWrong(undefined)
+            }}>
+              {e.display}
+            </button>
+          ))}
+        </div>
+        <div className="flex flex-col gap-2">
+          {right.map((e) => (
+            <button key={e.id} type="button" disabled={done.has(e.id) || !picked} className={`${button(e.id, false)} ${wrong === e.id ? 'border-wrong' : ''}`} onClick={() => {
+              if (picked === e.id) {
+                setDone(new Set(done).add(e.id))
+                setPicked(undefined)
+              } else setWrong(e.id)
+            }}>
+              {meaning(e)}
+            </button>
+          ))}
+        </div>
+      </div>
+      <button type="button" data-enter className={primary} disabled={done.size < words.length} onClick={onNext}>{t('next')}</button>
+    </div>
+  )
+}

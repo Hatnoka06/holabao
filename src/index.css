@@ -73,3 +73,7 @@ body {
     transition: none !important;
   }
 }
+
+.hanzi:lang(zh-CN) {
+  font-family: var(--font-hanzi);
+}

@@ -11,7 +11,23 @@ type Settings = {
   setTheme: (mode: ThemeMode) => void
   toneColors: boolean
   setToneColors: (on: boolean) => void
+  goal: number
+  setGoal: (goal: number) => void
+  show: Show
+  setShow: (show: Show) => void
   t: (key: Key) => string
+}
+
+/** "Ngôn ngữ hiển thị" (SPEC 4.4) */
+export type Show = { vi: boolean; en: boolean; pinyin: boolean; hanViet: boolean; twin: boolean; bridge: boolean }
+const DEFAULT_SHOW: Show = { vi: true, en: false, pinyin: true, hanViet: true, twin: false, bridge: true }
+
+function readShow(): Show {
+  try {
+    return { ...DEFAULT_SHOW, ...JSON.parse(read('holabao.show') ?? '{}') }
+  } catch {
+    return DEFAULT_SHOW
+  }
 }
 
 const Context = createContext<Settings | null>(null)
@@ -20,6 +36,12 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
   const [theme, setTheme] = useTheme()
   const [lang, setLang] = useState<Lang>(() => (read('holabao.lang') === 'en' ? 'en' : 'vi'))
   const [toneColors, setToneColors] = useState(() => read('holabao.toneColors') !== 'off')
+
+  const [goal, setGoal] = useState(() => Number(read('holabao.goal')) || 10)
+  const [show, setShow] = useState(readShow)
+
+  useEffect(() => write('holabao.goal', String(goal)), [goal])
+  useEffect(() => write('holabao.show', JSON.stringify(show)), [show])
 
   useEffect(() => {
     document.documentElement.lang = lang
@@ -34,7 +56,7 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
   const t = (key: Key) => dictionaries[lang][key]
 
   return (
-    <Context value={{ lang, setLang, theme, setTheme, toneColors, setToneColors, t }}>
+    <Context value={{ lang, setLang, theme, setTheme, toneColors, setToneColors, goal, setGoal, show, setShow, t }}>
       {children}
     </Context>
   )

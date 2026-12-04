@@ -1,0 +1,66 @@
+import { twin, type Entry } from '../content'
+import { useSettings } from '../settings'
+import Pinyin from './Pinyin'
+import Speak from './Speak'
+
+export function useMeaning() {
+  const { show } = useSettings()
+  return (entry: Entry) => [show.vi && entry.word.vi, show.en && entry.word.en].filter(Boolean).join(' · ') || entry.word.vi
+}
+
+export const htmlLang = (lang: 'es' | 'zh') => (lang === 'es' ? 'es' : 'zh-CN')
+
+export function Term({ entry, small }: { entry: Entry; small?: boolean }) {
+  const size = small ? 'text-2xl' : entry.lang === 'zh' ? 'text-6xl' : 'text-4xl'
+  return (
+    <span lang={htmlLang(entry.lang)} className={`font-extrabold ${size} ${entry.lang === 'zh' && !small ? 'hanzi' : ''}`}>
+      {entry.display}
+    </span>
+  )
+}
+
+export default function WordCard({ entry }: { entry: Entry }) {
+  const { show, t, lang } = useSettings()
+  const meaning = useMeaning()
+  const { word } = entry
+  const other = show.twin ? twin(entry) : undefined
+  return (
+    <div className="flex flex-col items-center gap-2 text-center">
+      <span className={`rounded-full px-3 py-1 text-sm font-bold text-ink-on-color ${entry.lang === 'es' ? 'bg-es' : 'bg-zh'}`}>
+        {entry.levelLabel}
+      </span>
+      <Term entry={entry} />
+      {'pinyin' in word && show.pinyin && <p className="text-xl"><Pinyin text={word.pinyin} /></p>}
+      <Speak text={entry.display} lang={entry.lang} />
+      <p className="text-xl font-bold">{meaning(entry)}</p>
+      {'hanViet' in word && show.hanViet && <p>Hán Việt: {word.hanViet}</p>}
+      {'conjugation' in word && word.conjugation && (
+        <ul className="grid grid-cols-2 gap-x-4" lang="es">
+          {Object.values(word.conjugation)[0].map((form, i) => (
+            <li key={i}>{['yo', 'tú', 'él', 'nosotros', 'vosotros', 'ellos'][i]}: <b>{form}</b></li>
+          ))}
+        </ul>
+      )}
+      {word.examples.slice(0, 1).map((example) => (
+        <div key={example.text} className="flex w-full flex-col items-center gap-1 rounded-2xl border-2 border-line p-3">
+          <p lang={htmlLang(entry.lang)} className="text-lg">{example.text}</p>
+          {'pinyin' in example && show.pinyin && <p><Pinyin text={String(example.pinyin)} /></p>}
+          <p>{show.en && !show.vi ? example.en : example.vi}</p>
+          <Speak text={example.text} lang={entry.lang} />
+        </div>
+      ))}
+      {show.bridge && word.bridge?.[lang] && <p className="rounded-2xl bg-en/15 p-3">{t('bridge')}: {word.bridge[lang]}</p>}
+      {other && (
+        <p>
+          {t(other.lang === 'es' ? 'spanish' : 'chinese')}: <b lang={htmlLang(other.lang)}>{other.display}</b>
+        </p>
+      )}
+      {word.needsReview && (
+        <p className="flex items-center gap-2 text-sm">
+          <span className="size-2 rounded-full bg-primary" />
+          {t('draft')}
+        </p>
+      )}
+    </div>
+  )
+}

@@ -1,7 +1,10 @@
 import { Navigate, Route, Routes } from 'react-router'
 import Layout from './components/Layout'
+import Dictionary from './pages/Dictionary'
+import Lesson from './pages/Lesson'
 import Path from './pages/Path'
-import { Dictionary, Profile, Review } from './pages/Placeholders'
+import Profile from './pages/Profile'
+import Review from './pages/Review'
 import Settings from './pages/Settings'
 import Today from './pages/Today'
 import { SettingsProvider } from './settings'
@@ -13,6 +16,7 @@ export default function App() {
         <Route element={<Layout />}>
           <Route index element={<Today />} />
           <Route path="path" element={<Path />} />
+          <Route path="lesson/:unitId" element={<Lesson />} />
           <Route path="review" element={<Review />} />
           <Route path="dictionary" element={<Dictionary />} />
           <Route path="profile" element={<Profile />} />

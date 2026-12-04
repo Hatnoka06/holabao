@@ -4,8 +4,8 @@
 - [x] Tài liệu quản lý (CLAUDE, TASKS, OPEN_QUESTIONS, DECISIONS, CONTENT_STATUS, SOURCES)
 - [x] Vite + React + TS + Tailwind, .gitignore
 - [x] Trang chủ tạm, chế độ sáng/tối/hệ thống
-- [ ] Tạo repo GitHub private, đẩy code (chủ dự án)
-- [ ] Kết nối Vercel, deploy (chủ dự án)
+- [x] Tạo repo GitHub private, đẩy code (Hatnoka06/holabao)
+- [x] Kết nối Vercel, deploy (https://holabao.vercel.app)
 
 ## Giai đoạn 1: vỏ ứng dụng và schema
 - [x] React Router, 5 mục (Hôm nay/Lộ trình/Ôn tập/Từ điển/Hồ sơ), thanh dưới + thanh trái
@@ -23,32 +23,32 @@
 - [ ] Tạo Supabase project (chủ dự án), `.env.local`, biến môi trường Vercel
 - [ ] SQL các bảng + Row Level Security + kiểm tra RLS
 - [ ] Đăng nhập email (link + mã số), tùy chọn Google; kiểm tra giới hạn gửi email
-- [ ] Dexie: lưu cục bộ trước
+- [x] Dexie: lưu cục bộ trước (chỉ lưu trên máy, chưa đồng bộ)
 - [ ] Đồng bộ hai chiều (updated_at mới hơn thắng), thông báo khi không đồng bộ được
-- [ ] Lõi SRS ts-fsrs, 4 mức, các hướng thẻ, giới hạn từ mới (SPEC 10.7)
+- [ ] Lõi SRS ts-fsrs, 4 mức, các hướng thẻ, giới hạn từ mới (SPEC 10.7) (2/4 hướng thẻ: nhận diện, nhớ lại)
 - [ ] Onboarding (ngôn ngữ, mục tiêu, tỷ lệ học, đăng nhập)
-- [ ] Hôm nay: check-in tự động, chuỗi ngày, ngày nghỉ phép, vòng tiến độ, gói bài hôm nay
-- [ ] Thống kê: heatmap, retention, từ đã thuộc, phút học
+- [ ] Hôm nay: check-in tự động, chuỗi ngày, ngày nghỉ phép, vòng tiến độ, gói bài hôm nay (chưa có gói bài hôm nay trộn)
+- [ ] Thống kê: heatmap, retention, từ đã thuộc, phút học (chưa tách theo cấp, phút chưa theo tuần dạng biểu đồ)
 - [ ] Huy hiệu, XP, đếm ngược mục tiêu
-- [ ] Xuất dữ liệu JSON, đăng xuất
+- [ ] Xuất dữ liệu JSON, đăng xuất (mới có xuất; đăng xuất chờ đăng nhập)
 - [ ] Playwright: luồng check-in và ôn SRS
 
 ## Giai đoạn 3: bài tập, kiểm tra, giọng đọc, tra cứu
-- [ ] Khung màn hình bài học (tiến độ, phản hồi, Mẹo cầu nối, phím tắt)
-- [ ] Cài đặt "Ngôn ngữ hiển thị" (học mới / ôn tập)
-- [ ] Giọng đọc: xếp hạng giọng, tốc độ, trang kiểm tra giọng, hướng dẫn cài
-- [ ] Dạng 1, 2, 3, 7 (thẻ lật, trắc nghiệm, nghe chọn, ghép cặp)
-- [ ] Dạng 4, 5 (thanh điệu, gõ pinyin)
+- [x] Khung màn hình bài học (tiến độ, phản hồi, Mẹo cầu nối, phím tắt) (tiến độ, phản hồi, mẹo cầu nối, phím tắt)
+- [ ] Cài đặt "Ngôn ngữ hiển thị" (học mới / ôn tập) (chưa tách học mới / ôn tập)
+- [ ] Giọng đọc: xếp hạng giọng, tốc độ, trang kiểm tra giọng, hướng dẫn cài (chưa có hướng dẫn bằng hình)
+- [ ] Dạng 1, 2, 3, 7 (thẻ lật, trắc nghiệm, nghe chọn, ghép cặp) (thẻ lật chưa có hình minh họa)
+- [ ] Dạng 4, 5 (thanh điệu, gõ pinyin) (đã có gõ pinyin; chưa có nhận diện thanh điệu)
 - [ ] Dạng 6 (viết chữ Hán, Hanzi Writer)
 - [ ] Dạng 8, 9, 14, 15 (sắp xếp câu, điền trống, dịch, chính tả)
 - [ ] Dạng 10, 11, 12 (chia động từ, el/la, lượng từ)
 - [ ] Dạng 13, 13b, 13c (cầu nối, bộ thủ, thành phần âm)
 - [ ] Dạng 16, 17, 19 (đọc hiểu, bắt lỗi, viết tự do)
-- [ ] Dạng 18 (vòng 60 giây), Ôn nhanh 5 phút, Sổ lỗi sai
+- [ ] Dạng 18 (vòng 60 giây), Ôn nhanh 5 phút, Sổ lỗi sai (mới có Sổ lỗi sai)
 - [ ] Kiểm tra Unit, kiểm tra vượt cấp, mở khóa
 - [ ] Kiểm tra tùy chỉnh, khung thi thử HSK/DELE
 - [ ] Khung bài xếp lớp
-- [ ] Từ điển tam ngữ: tìm kiếm, bộ lọc, 214 bộ thủ, yêu thích, thêm SRS
+- [ ] Từ điển tam ngữ: tìm kiếm, bộ lọc, 214 bộ thủ, yêu thích, thêm SRS (mới có tìm kiếm, xem chi tiết)
 - [ ] Đọc: popup từ, bật tắt pinyin/bản dịch
 - [ ] Bài giảng ngữ pháp (khối công thức), So sánh cấu trúc, Sổ ngữ pháp
 - [ ] Báo lỗi và trang "Lỗi đã báo"
@@ -62,8 +62,9 @@
 - [ ] Pinyin nhập môn + bài kiểm tra (đạt 80%)
 - [ ] Hán tự: nét, quy tắc, 4 cách tạo chữ
 - [ ] Hán tự: ~50 bộ thủ, thành phần, bài kiểm tra
+- [ ] HSK1 Unit 1 nháp 23 từ đã có để chạy thử
 - [ ] HSK1 Unit (mỗi Unit một task, thêm dòng sau khi chốt danh sách)
-- [ ] Spanish A1 Unit 1
+- [ ] Spanish A1 Unit 1 (nháp 25 từ; chưa có ngữ pháp, đọc, nghe, bài kiểm tra)
 - [ ] A1 Unit 2
 - [ ] A1 Unit 3
 - [ ] A1 Unit 4
