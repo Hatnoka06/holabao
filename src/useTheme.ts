@@ -6,8 +6,11 @@ export function useTheme() {
 
   useEffect(() => {
     const media = matchMedia('(prefers-color-scheme: dark)')
-    const apply = () =>
-      document.documentElement.classList.toggle('dark', resolveTheme(mode, media.matches) === 'dark')
+    const apply = () => {
+      const dark = resolveTheme(mode, media.matches) === 'dark'
+      document.documentElement.classList.toggle('dark', dark)
+      document.querySelector('link[rel="icon"]')?.setAttribute('href', `/brand/logo/${dark ? 'app-icon-dark' : 'favicon'}.svg`)
+    }
     apply()
     saveMode(mode)
     media.addEventListener('change', apply)

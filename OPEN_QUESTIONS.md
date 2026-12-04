@@ -15,4 +15,4 @@
 11. App chưa có onboarding (làm cùng đăng nhập, GĐ2) nên cảnh `greeting` đang đặt tạm ở đầu trang Hồ sơ. Giữ hay bỏ?
 12. BRAND.md ghi màn chung dùng cả hai bạn hoặc cảnh đôi; trang Hôm nay đang theo ngôn ngữ đang chọn (Bao hoặc Churro) đúng yêu cầu lượt này. Đồng ý không?
 13. Hình đã có nhưng chưa có tính năng để gắn: `surprised` (mở khóa), `love` (yêu thích), `proud` (huy hiệu), `determined` và cảnh `cheer` (kiểm tra, thi thử), cảnh `hug` (xong cấp).
-14. App chưa có màn Luyện viết (không thêm tính năng trong lượt này). Khi làm: canvas dùng pointer events + `touch-action: none` (bản mẫu `docs/mockups/` đã theo cách này, chưa thử trên iPad thật).
+14. App chưa có màn Luyện viết (không thêm tính năng trong lượt này). Khi làm: canvas dùng pointer events + `touch-action: none` (bản mẫu `prototypes/` đã theo cách này, chưa thử trên iPad thật).
