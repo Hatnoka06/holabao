@@ -9,10 +9,11 @@
 
 ## Giai đoạn 1: vỏ ứng dụng và schema
 - [x] React Router, 5 mục (Hôm nay/Lộ trình/Ôn tập/Từ điển/Hồ sơ), thanh dưới + thanh trái
-- [ ] Bảng màu, font Nunito / Noto Sans SC / LXGW WenKai, màu thanh điệu đạt WCAG AA
+- [x] Bảng màu, font Nunito / Noto Sans SC / LXGW WenKai, màu thanh điệu đạt WCAG AA
 - [x] i18n giao diện VI/EN, trang Cài đặt cơ bản
-- [ ] Linh vật Bao và Churro (SVG, 5 trạng thái), logo
-- [ ] PWA: manifest, icon, service worker, hướng dẫn thêm vào màn hình chính
+- [x] Linh vật Bao và Churro (SVG, 5 trạng thái), logo
+- [x] PWA: manifest, icon, service worker, hướng dẫn thêm vào màn hình chính
+- [ ] Màn hình chờ riêng cho iPhone (apple-touch-startup-image)
 - [ ] Schema Zod: từ ZH, từ ES, concept
 - [ ] Schema Zod: ngữ pháp, bài đọc, Unit, bài tập
 - [ ] `validate:content`: trường bắt buộc, ID trùng, conceptId, mạo từ ES
