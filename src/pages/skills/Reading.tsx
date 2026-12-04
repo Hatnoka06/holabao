@@ -31,7 +31,8 @@ export default function Reading({ unit }: { unit: Unit }) {
   const [pinyin, setPinyin] = useState(show.pinyin)
   const [translation, setTranslation] = useState(false)
   const [word, setWord] = useState<Entry>()
-  const reading = unit.readings[0]
+  const [which, setWhich] = useState(0)
+  const reading = unit.readings[which] ?? unit.readings[0]
   const lookup = (token: string) => entries.find((e) => e.lang === unit.lang && fold(e.term) === fold(token))
 
   if (practising) {
@@ -57,7 +58,7 @@ export default function Reading({ unit }: { unit: Unit }) {
             <ChoiceQuestion lang={unit.lang} options={options} correct={options[item.question.answer]} answer={record} next={next}
               prompt={
                 <>
-                  <p lang={htmlLang(unit.lang)} className="rounded-2xl bg-accent/15 p-3 text-left text-lg">{reading.lines.map((l) => l.text).join(unit.lang === 'es' ? ' ' : '')}</p>
+                  <div lang={htmlLang(unit.lang)} className="rounded-2xl bg-accent/15 p-3 text-left text-lg">{reading.lines.map((l) => <p key={l.text}>{l.speaker && <b>{l.speaker}: </b>}{l.text}</p>)}</div>
                   <h2 className="text-lg font-bold">{item.question.q[ui]}</h2>
                 </>
               } />
@@ -70,6 +71,16 @@ export default function Reading({ unit }: { unit: Unit }) {
   const toggle = (on: boolean) => `min-h-11 rounded-button border-2 px-4 text-sm font-bold ${on ? 'selected border-accent' : 'border-line'}`
   return (
     <>
+      {unit.readings.length > 1 && (
+        <div role="tablist" className="flex flex-wrap gap-2">
+          {unit.readings.map((r, i) => (
+            <button key={r.id} type="button" role="tab" aria-selected={i === which} onClick={() => {
+              setWhich(i)
+              setWord(undefined)
+            }} className={`min-h-11 rounded-button border-2 px-4 text-sm font-bold ${i === which ? 'selected border-accent' : 'border-line bg-card'}`}>{r.title[ui]}</button>
+          ))}
+        </div>
+      )}
       <div className="flex flex-wrap gap-2">
         {unit.lang === 'zh' && <button type="button" aria-pressed={pinyin} className={toggle(pinyin)} onClick={() => setPinyin(!pinyin)}>{t('showPinyin')}</button>}
         <button type="button" aria-pressed={translation} className={toggle(translation)} onClick={() => setTranslation(!translation)}>{t('showTranslation')}</button>
@@ -84,6 +95,7 @@ export default function Reading({ unit }: { unit: Unit }) {
           {reading.lines.map((line) => (
             <div key={line.text}>
               <p lang={htmlLang(unit.lang)} className="flex flex-wrap items-center text-2xl leading-relaxed">
+                {line.speaker && <b lang="und" className="mr-2 text-base text-text-muted">{line.speaker}:</b>}
                 {displayTokens(unit.lang, line.text).map((token, i) => {
                   // Dấu câu đứng ngoài nút từ
                   const [, before, core, after] = token.match(/^([¿¡]*)(.*?)([.,!?。，！？]*)$/)!

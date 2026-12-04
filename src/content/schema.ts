@@ -51,7 +51,8 @@ export const esWord = z
       ctx.addIssue({ code: 'custom', path: ['conjugation'], message: 'động từ thiếu bảng chia' })
   })
 
-const sentence = z.object({ text, pinyin: text.optional(), vi: text, en: text })
+// speaker: tên người nói, chỉ có ở hội thoại
+const sentence = z.object({ text, pinyin: text.optional(), vi: text, en: text, speaker: text.optional() })
 const exercise = z.discriminatedUnion('type', [
   z.object({ type: z.literal('cloze'), before: z.string(), after: z.string(), answer: text, options: z.array(text).min(2), vi: text, en: text })
     .refine((e) => e.options.includes(e.answer), { message: 'đáp án không nằm trong lựa chọn', path: ['options'] }),

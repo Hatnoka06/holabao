@@ -1,0 +1,933 @@
+{
+  "id": "es.a1.u02",
+  "lang": "es",
+  "level": "A1",
+  "unit": 2,
+  "title": {
+    "vi": "Quốc tịch, nghề nghiệp và số đếm",
+    "en": "Nationality, jobs and numbers"
+  },
+  "words": [
+    {
+      "id": "es.a1.donde",
+      "conceptId": "where",
+      "word": "dónde",
+      "vi": "ở đâu",
+      "en": "where",
+      "pos": "pronoun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿Dónde vives?",
+          "vi": "Bạn sống ở đâu?",
+          "en": "Where do you live?"
+        }
+      ],
+      "bridge": {
+        "vi": "Trong câu hỏi luôn có dấu sắc: dónde. ¿De dónde eres? = Bạn từ đâu đến?",
+        "en": "Always accented in questions."
+      }
+    },
+    {
+      "id": "es.a1.de",
+      "conceptId": "from",
+      "word": "de",
+      "vi": "từ, của",
+      "en": "from, of",
+      "pos": "other",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Soy de Vietnam.",
+          "vi": "Tôi đến từ Việt Nam.",
+          "en": "I am from Vietnam."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.vivir",
+      "conceptId": "live",
+      "word": "vivir",
+      "vi": "sống, ở",
+      "en": "to live",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Vivo en Hanói.",
+          "vi": "Tôi sống ở Hà Nội.",
+          "en": "I live in Hanoi."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "vivo",
+          "vives",
+          "vive",
+          "vivimos",
+          "vivís",
+          "viven"
+        ]
+      },
+      "bridge": {
+        "vi": "Động từ đuôi -ir: bỏ -ir, thêm -o, -es, -e, -imos, -ís, -en.",
+        "en": "Regular -ir verb."
+      }
+    },
+    {
+      "id": "es.a1.trabajar",
+      "conceptId": "work",
+      "word": "trabajar",
+      "vi": "làm việc",
+      "en": "to work",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Trabajo en un hospital.",
+          "vi": "Tôi làm việc ở một bệnh viện.",
+          "en": "I work in a hospital."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "trabajo",
+          "trabajas",
+          "trabaja",
+          "trabajamos",
+          "trabajáis",
+          "trabajan"
+        ]
+      },
+      "bridge": {
+        "vi": "Động từ đuôi -ar: bỏ -ar, thêm -o, -as, -a, -amos, -áis, -an.",
+        "en": "Regular -ar verb."
+      }
+    },
+    {
+      "id": "es.a1.medico",
+      "conceptId": "doctor",
+      "word": "médico",
+      "vi": "bác sĩ",
+      "en": "doctor",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "article": "el",
+      "examples": [
+        {
+          "text": "Mi amigo es médico.",
+          "vi": "Bạn tôi là bác sĩ.",
+          "en": "My friend is a doctor."
+        }
+      ],
+      "bridge": {
+        "vi": "Nữ bác sĩ: la médica. Nói nghề sau ser thì không cần mạo từ.",
+        "en": "Female: la médica. No article after ser."
+      }
+    },
+    {
+      "id": "es.a1.vietnamita",
+      "conceptId": "vietnamese",
+      "word": "vietnamita",
+      "vi": "người/tiếng Việt",
+      "en": "Vietnamese",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Lan es vietnamita.",
+          "vi": "Lan là người Việt.",
+          "en": "Lan is Vietnamese."
+        }
+      ],
+      "bridge": {
+        "vi": "Đuôi -a nhưng dùng chung cho nam và nữ.",
+        "en": "Same form for men and women."
+      }
+    },
+    {
+      "id": "es.a1.espanol",
+      "conceptId": "spanish",
+      "word": "español",
+      "vi": "người/tiếng Tây Ban Nha",
+      "en": "Spanish",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Pablo es español y habla español.",
+          "vi": "Pablo là người Tây Ban Nha và nói tiếng Tây Ban Nha.",
+          "en": "Pablo is Spanish and speaks Spanish."
+        }
+      ],
+      "bridge": {
+        "vi": "Nữ: española. Tên quốc tịch và ngôn ngữ viết thường.",
+        "en": "Female: española. Not capitalised."
+      }
+    },
+    {
+      "id": "es.a1.chino",
+      "conceptId": "chinese",
+      "word": "chino",
+      "vi": "người/tiếng Trung",
+      "en": "Chinese",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Hablo un poco de chino.",
+          "vi": "Tôi nói được một chút tiếng Trung.",
+          "en": "I speak a little Chinese."
+        }
+      ],
+      "bridge": {
+        "vi": "Nữ: china. Viết hoa China là nước Trung Quốc.",
+        "en": "Female: china. Capital C China is the country."
+      }
+    },
+    {
+      "id": "es.a1.ingles",
+      "conceptId": "english",
+      "word": "inglés",
+      "vi": "tiếng Anh, người Anh",
+      "en": "English",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿Hablas inglés?",
+          "vi": "Bạn nói tiếng Anh không?",
+          "en": "Do you speak English?"
+        }
+      ]
+    },
+    {
+      "id": "es.a1.tambien",
+      "conceptId": "also",
+      "word": "también",
+      "vi": "cũng",
+      "en": "also, too",
+      "pos": "adverb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Yo también soy estudiante.",
+          "vi": "Tôi cũng là sinh viên.",
+          "en": "I am a student too."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.tener",
+      "conceptId": "have",
+      "word": "tener",
+      "vi": "có",
+      "en": "to have",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Tengo veinte años.",
+          "vi": "Tôi hai mươi tuổi.",
+          "en": "I am twenty years old."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "tengo",
+          "tienes",
+          "tiene",
+          "tenemos",
+          "tenéis",
+          "tienen"
+        ]
+      },
+      "bridge": {
+        "vi": "Nói tuổi dùng tener (có bao nhiêu năm), không dùng ser.",
+        "en": "Age uses tener, not ser."
+      }
+    },
+    {
+      "id": "es.a1.ano",
+      "conceptId": "year",
+      "word": "año",
+      "vi": "năm",
+      "en": "year",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "article": "el",
+      "examples": [
+        {
+          "text": "Ella tiene diez años.",
+          "vi": "Cô bé mười tuổi.",
+          "en": "She is ten years old."
+        }
+      ],
+      "bridge": {
+        "vi": "Nhớ dấu ñ: año (năm) khác hẳn ano.",
+        "en": "Keep the ñ."
+      }
+    },
+    {
+      "id": "es.a1.cuantos",
+      "conceptId": "how-many",
+      "word": "cuántos",
+      "vi": "bao nhiêu",
+      "en": "how many",
+      "pos": "pronoun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿Cuántos años tienes?",
+          "vi": "Bạn bao nhiêu tuổi?",
+          "en": "How old are you?"
+        }
+      ]
+    },
+    {
+      "id": "es.a1.cero",
+      "conceptId": "zero",
+      "word": "cero",
+      "vi": "số không",
+      "en": "zero",
+      "pos": "number",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Cero, uno, dos.",
+          "vi": "Không, một, hai.",
+          "en": "Zero, one, two."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.uno",
+      "conceptId": "one",
+      "word": "uno",
+      "vi": "một",
+      "en": "one",
+      "pos": "number",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Tengo un amigo español.",
+          "vi": "Tôi có một người bạn Tây Ban Nha.",
+          "en": "I have one Spanish friend."
+        }
+      ],
+      "bridge": {
+        "vi": "Trước danh từ giống đực rút thành un, giống cái là una.",
+        "en": "Becomes un / una before a noun."
+      }
+    },
+    {
+      "id": "es.a1.dos",
+      "conceptId": "two",
+      "word": "dos",
+      "vi": "hai",
+      "en": "two",
+      "pos": "number",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Hablo dos idiomas.",
+          "vi": "Tôi nói hai thứ tiếng.",
+          "en": "I speak two languages."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.tres",
+      "conceptId": "three",
+      "word": "tres",
+      "vi": "ba",
+      "en": "three",
+      "pos": "number",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Tres amigos.",
+          "vi": "Ba người bạn.",
+          "en": "Three friends."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.cuatro",
+      "conceptId": "four",
+      "word": "cuatro",
+      "vi": "bốn",
+      "en": "four",
+      "pos": "number",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Cuatro estudiantes.",
+          "vi": "Bốn sinh viên.",
+          "en": "Four students."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.cinco",
+      "conceptId": "five",
+      "word": "cinco",
+      "vi": "năm",
+      "en": "five",
+      "pos": "number",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Tengo cinco años.",
+          "vi": "Cháu năm tuổi.",
+          "en": "I am five years old."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.seis",
+      "conceptId": "six",
+      "word": "seis",
+      "vi": "sáu",
+      "en": "six",
+      "pos": "number",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Seis profesores.",
+          "vi": "Sáu giáo viên.",
+          "en": "Six teachers."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.siete",
+      "conceptId": "seven",
+      "word": "siete",
+      "vi": "bảy",
+      "en": "seven",
+      "pos": "number",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Siete personas.",
+          "vi": "Bảy người.",
+          "en": "Seven people."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.ocho",
+      "conceptId": "eight",
+      "word": "ocho",
+      "vi": "tám",
+      "en": "eight",
+      "pos": "number",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Ocho años.",
+          "vi": "Tám năm.",
+          "en": "Eight years."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.nueve",
+      "conceptId": "nine",
+      "word": "nueve",
+      "vi": "chín",
+      "en": "nine",
+      "pos": "number",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Nueve médicos.",
+          "vi": "Chín bác sĩ.",
+          "en": "Nine doctors."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.diez",
+      "conceptId": "ten",
+      "word": "diez",
+      "vi": "mười",
+      "en": "ten",
+      "pos": "number",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Diez idiomas.",
+          "vi": "Mười thứ tiếng.",
+          "en": "Ten languages."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.a1.g.nacionalidad",
+      "title": {
+        "vi": "Quốc tịch: giống đực và giống cái",
+        "en": "Nationalities: masculine and feminine"
+      },
+      "pattern": "ser + quốc tịch: español / española · chino / china · vietnamita (chung)",
+      "explain": {
+        "vi": "Quốc tịch là tính từ nên đổi theo người: nam dùng đuôi -o hoặc phụ âm, nữ đổi -o thành -a hoặc thêm -a. Từ tận cùng -a, -e như vietnamita giữ nguyên. Viết thường, không viết hoa như tiếng Việt.",
+        "en": "Nationalities agree with the person: -o or consonant for men, -a for women. Words ending in -a or -e stay the same. Not capitalised."
+      },
+      "examples": [
+        {
+          "text": "Pablo es español.",
+          "vi": "Pablo là người Tây Ban Nha.",
+          "en": "Pablo is Spanish."
+        },
+        {
+          "text": "Ana es española.",
+          "vi": "Ana là người Tây Ban Nha.",
+          "en": "Ana is Spanish."
+        },
+        {
+          "text": "Lan y Minh son vietnamitas.",
+          "vi": "Lan và Minh là người Việt.",
+          "en": "Lan and Minh are Vietnamese."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Ana es ",
+          "after": ".",
+          "answer": "española",
+          "options": [
+            "española",
+            "español"
+          ],
+          "vi": "Ana là người Tây Ban Nha.",
+          "en": "Ana is Spanish."
+        },
+        {
+          "type": "cloze",
+          "before": "Ella es ",
+          "after": ".",
+          "answer": "china",
+          "options": [
+            "china",
+            "chino"
+          ],
+          "vi": "Cô ấy là người Trung Quốc.",
+          "en": "She is Chinese."
+        },
+        {
+          "type": "order",
+          "text": "Lan es vietnamita.",
+          "vi": "Lan là người Việt.",
+          "en": "Lan is Vietnamese."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.presente",
+      "title": {
+        "vi": "Động từ có quy tắc: -ar và -ir",
+        "en": "Regular verbs: -ar and -ir"
+      },
+      "pattern": "trabaj-ar → trabajo, trabajas, trabaja · viv-ir → vivo, vives, vive",
+      "explain": {
+        "vi": "Bỏ đuôi -ar hoặc -ir rồi thêm đuôi theo ngôi. Ngôi tôi luôn tận cùng -o. Vì đuôi đã cho biết ai làm, người ta thường bỏ yo, tú.",
+        "en": "Drop -ar or -ir and add the ending for each person. 'I' always ends in -o, so yo is usually dropped."
+      },
+      "examples": [
+        {
+          "text": "Trabajo en una universidad.",
+          "vi": "Tôi làm việc ở một trường đại học.",
+          "en": "I work at a university."
+        },
+        {
+          "text": "¿Dónde vives?",
+          "vi": "Bạn sống ở đâu?",
+          "en": "Where do you live?"
+        },
+        {
+          "text": "Ella habla tres idiomas.",
+          "vi": "Cô ấy nói ba thứ tiếng.",
+          "en": "She speaks three languages."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Yo ",
+          "after": " en Hanói.",
+          "answer": "vivo",
+          "options": [
+            "vivo",
+            "vives",
+            "vive"
+          ],
+          "vi": "Tôi sống ở Hà Nội.",
+          "en": "I live in Hanoi."
+        },
+        {
+          "type": "cloze",
+          "before": "¿Tú ",
+          "after": " en un hospital?",
+          "answer": "trabajas",
+          "options": [
+            "trabajas",
+            "trabajo",
+            "trabaja"
+          ],
+          "vi": "Bạn làm ở bệnh viện à?",
+          "en": "Do you work in a hospital?"
+        },
+        {
+          "type": "order",
+          "text": "Pablo vive en España.",
+          "vi": "Pablo sống ở Tây Ban Nha.",
+          "en": "Pablo lives in Spain."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.edad",
+      "title": {
+        "vi": "Hỏi và nói tuổi với tener",
+        "en": "Age with tener"
+      },
+      "pattern": "¿Cuántos años tienes? → Tengo + số + años.",
+      "explain": {
+        "vi": "Tiếng Tây Ban Nha nói tuổi bằng \"có bao nhiêu năm\": tener + số + años. Không dùng ser như tiếng Việt \"tôi là 20 tuổi\".",
+        "en": "Spanish says how many years you have: tener + number + años."
+      },
+      "examples": [
+        {
+          "text": "¿Cuántos años tienes?",
+          "vi": "Bạn bao nhiêu tuổi?",
+          "en": "How old are you?"
+        },
+        {
+          "text": "Tengo veinte años.",
+          "vi": "Tôi hai mươi tuổi.",
+          "en": "I am twenty."
+        },
+        {
+          "text": "Mi amigo tiene diez años.",
+          "vi": "Bạn tôi mười tuổi.",
+          "en": "My friend is ten."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Ella ",
+          "after": " ocho años.",
+          "answer": "tiene",
+          "options": [
+            "tiene",
+            "es",
+            "tengo"
+          ],
+          "vi": "Cô bé tám tuổi.",
+          "en": "She is eight."
+        },
+        {
+          "type": "cloze",
+          "before": "¿Cuántos ",
+          "after": " tienes?",
+          "answer": "años",
+          "options": [
+            "años",
+            "amigos",
+            "idiomas"
+          ],
+          "vi": "Bạn bao nhiêu tuổi?",
+          "en": "How old are you?"
+        },
+        {
+          "type": "order",
+          "text": "Tengo cinco amigos.",
+          "vi": "Tôi có năm người bạn.",
+          "en": "I have five friends."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.preguntas",
+      "title": {
+        "vi": "Câu hỏi có từ để hỏi",
+        "en": "Question words"
+      },
+      "pattern": "¿De dónde eres? · ¿Dónde vives? · ¿Qué idiomas hablas?",
+      "explain": {
+        "vi": "Từ để hỏi đứng đầu câu và luôn có dấu sắc (dónde, qué, cuántos). Câu hỏi mở bằng dấu ¿ ngược. Giới từ đi trước từ để hỏi: ¿De dónde…? (từ đâu).",
+        "en": "Question words come first and carry an accent. The preposition goes before them: ¿De dónde…?"
+      },
+      "examples": [
+        {
+          "text": "¿De dónde eres?",
+          "vi": "Bạn từ đâu đến?",
+          "en": "Where are you from?"
+        },
+        {
+          "text": "¿Qué idiomas hablas?",
+          "vi": "Bạn nói những thứ tiếng nào?",
+          "en": "Which languages do you speak?"
+        },
+        {
+          "text": "¿Dónde trabaja tu amigo?",
+          "vi": "Bạn của bạn làm việc ở đâu?",
+          "en": "Where does your friend work?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "¿De ",
+          "after": " eres?",
+          "answer": "dónde",
+          "options": [
+            "dónde",
+            "qué",
+            "cuántos"
+          ],
+          "vi": "Bạn từ đâu đến?",
+          "en": "Where are you from?"
+        },
+        {
+          "type": "order",
+          "text": "¿Qué idiomas hablas?",
+          "vi": "Bạn nói những thứ tiếng nào?",
+          "en": "Which languages do you speak?"
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.a1.r.clase",
+      "title": {
+        "vi": "Hội thoại: Ngày đầu ở lớp",
+        "en": "Dialogue: First day in class"
+      },
+      "needsReview": true,
+      "lines": [
+        {
+          "text": "Hola, ¿cómo te llamas?",
+          "vi": "Chào bạn, bạn tên là gì?",
+          "en": "Hi, what's your name?",
+          "speaker": "Pablo"
+        },
+        {
+          "text": "Me llamo Lan. ¿Y tú?",
+          "vi": "Mình tên Lan. Còn bạn?",
+          "en": "I'm Lan. And you?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "Soy Pablo. ¿De dónde eres?",
+          "vi": "Mình là Pablo. Bạn từ đâu đến?",
+          "en": "I'm Pablo. Where are you from?",
+          "speaker": "Pablo"
+        },
+        {
+          "text": "Soy vietnamita, de Hanói.",
+          "vi": "Mình là người Việt, ở Hà Nội.",
+          "en": "I'm Vietnamese, from Hanoi.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "¿Cuántos años tienes?",
+          "vi": "Bạn bao nhiêu tuổi?",
+          "en": "How old are you?",
+          "speaker": "Pablo"
+        },
+        {
+          "text": "Tengo veinte años. Soy estudiante.",
+          "vi": "Mình hai mươi tuổi. Mình là sinh viên.",
+          "en": "I'm twenty. I'm a student.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "Yo también. Y trabajo en un restaurante.",
+          "vi": "Mình cũng vậy. Và mình làm ở một nhà hàng.",
+          "en": "Me too. And I work in a restaurant.",
+          "speaker": "Pablo"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Lan từ đâu đến?",
+            "en": "Where is Lan from?"
+          },
+          "options": [
+            {
+              "vi": "Hà Nội, Việt Nam",
+              "en": "Hanoi, Vietnam"
+            },
+            {
+              "vi": "Tây Ban Nha",
+              "en": "Spain"
+            },
+            {
+              "vi": "Trung Quốc",
+              "en": "China"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Lan bao nhiêu tuổi?",
+            "en": "How old is Lan?"
+          },
+          "options": [
+            {
+              "vi": "10",
+              "en": "10"
+            },
+            {
+              "vi": "20",
+              "en": "20"
+            },
+            {
+              "vi": "25",
+              "en": "25"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Pablo làm việc ở đâu?",
+            "en": "Where does Pablo work?"
+          },
+          "options": [
+            {
+              "vi": "Bệnh viện",
+              "en": "A hospital"
+            },
+            {
+              "vi": "Nhà hàng",
+              "en": "A restaurant"
+            },
+            {
+              "vi": "Trường đại học",
+              "en": "A university"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "es.a1.r.ana",
+      "title": {
+        "vi": "Ana, giáo viên của chúng tôi",
+        "en": "Ana, our teacher"
+      },
+      "needsReview": true,
+      "lines": [
+        {
+          "text": "Ana es española y vive en Madrid.",
+          "vi": "Ana là người Tây Ban Nha và sống ở Madrid.",
+          "en": "Ana is Spanish and lives in Madrid."
+        },
+        {
+          "text": "Tiene treinta años.",
+          "vi": "Cô ấy ba mươi tuổi.",
+          "en": "She is thirty."
+        },
+        {
+          "text": "Es profesora en una universidad.",
+          "vi": "Cô ấy là giáo viên ở một trường đại học.",
+          "en": "She teaches at a university."
+        },
+        {
+          "text": "Habla español, inglés y un poco de chino.",
+          "vi": "Cô ấy nói tiếng Tây Ban Nha, tiếng Anh và một chút tiếng Trung.",
+          "en": "She speaks Spanish, English and a little Chinese."
+        },
+        {
+          "text": "Su amigo Li es chino y es médico.",
+          "vi": "Bạn cô ấy là Li, người Trung Quốc, làm bác sĩ.",
+          "en": "Her friend Li is Chinese and a doctor."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Ana làm nghề gì?",
+            "en": "What is Ana's job?"
+          },
+          "options": [
+            {
+              "vi": "Bác sĩ",
+              "en": "Doctor"
+            },
+            {
+              "vi": "Giáo viên",
+              "en": "Teacher"
+            },
+            {
+              "vi": "Sinh viên",
+              "en": "Student"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Li là người nước nào?",
+            "en": "Where is Li from?"
+          },
+          "options": [
+            {
+              "vi": "Tây Ban Nha",
+              "en": "Spain"
+            },
+            {
+              "vi": "Việt Nam",
+              "en": "Vietnam"
+            },
+            {
+              "vi": "Trung Quốc",
+              "en": "China"
+            }
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ]
+}

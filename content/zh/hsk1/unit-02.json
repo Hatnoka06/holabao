@@ -1,0 +1,1073 @@
+{
+  "id": "zh.hsk1.u02",
+  "lang": "zh",
+  "level": 1,
+  "unit": 2,
+  "title": {
+    "vi": "Quốc tịch, nghề nghiệp và số đếm",
+    "en": "Nationality, jobs and numbers"
+  },
+  "words": [
+    {
+      "id": "zh.hsk1.na",
+      "conceptId": "which",
+      "hanzi": "哪",
+      "pinyin": "nǎ",
+      "hanViet": "na",
+      "vi": "nào",
+      "en": "which",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你是哪国人？",
+          "pinyin": "Nǐ shì nǎ guó rén?",
+          "vi": "Bạn là người nước nào?",
+          "en": "Which country are you from?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.guo",
+      "conceptId": "country",
+      "hanzi": "国",
+      "pinyin": "guó",
+      "hanViet": "quốc",
+      "vi": "nước",
+      "en": "country",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你是哪国人？",
+          "pinyin": "Nǐ shì nǎ guó rén?",
+          "vi": "Bạn là người nước nào?",
+          "en": "Where are you from?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"quốc\" như quốc gia. 中国 = Trung Quốc.",
+        "en": "Sino-Vietnamese \"quốc\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.nar",
+      "conceptId": "where",
+      "hanzi": "哪儿",
+      "pinyin": "nǎr",
+      "hanViet": "na nhi",
+      "vi": "ở đâu",
+      "en": "where",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你住在哪儿？",
+          "pinyin": "Nǐ zhù zài nǎr?",
+          "vi": "Bạn sống ở đâu?",
+          "en": "Where do you live?"
+        }
+      ],
+      "bridge": {
+        "vi": "儿 ở cuối chỉ thêm âm uốn lưỡi r, không thành âm tiết riêng.",
+        "en": "儿 adds an r sound."
+      }
+    },
+    {
+      "id": "zh.hsk1.zai",
+      "conceptId": "at",
+      "hanzi": "在",
+      "pinyin": "zài",
+      "hanViet": "tại",
+      "vi": "ở, tại",
+      "en": "at, in",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我在中国。",
+          "pinyin": "Wǒ zài Zhōngguó.",
+          "vi": "Tôi ở Trung Quốc.",
+          "en": "I am in China."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"tại\". Nơi chốn đứng sau 在 và trước động từ chính.",
+        "en": "Place goes after 在, before the main verb."
+      }
+    },
+    {
+      "id": "zh.hsk1.zhu",
+      "conceptId": "live",
+      "hanzi": "住",
+      "pinyin": "zhù",
+      "hanViet": "trú",
+      "vi": "sống, ở",
+      "en": "to live",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我住在越南。",
+          "pinyin": "Wǒ zhù zài Yuènán.",
+          "vi": "Tôi sống ở Việt Nam.",
+          "en": "I live in Vietnam."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"trú\" như cư trú.",
+        "en": "Sino-Vietnamese \"trú\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.gongzuo",
+      "conceptId": "work",
+      "hanzi": "工作",
+      "pinyin": "gōngzuò",
+      "hanViet": "công tác",
+      "vi": "làm việc, công việc",
+      "en": "to work, job",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你做什么工作？",
+          "pinyin": "Nǐ zuò shénme gōngzuò?",
+          "vi": "Bạn làm nghề gì?",
+          "en": "What do you do?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"công tác\", nhưng nghĩa là làm việc, công việc nói chung.",
+        "en": "Means work or job."
+      }
+    },
+    {
+      "id": "zh.hsk1.yisheng",
+      "conceptId": "doctor",
+      "hanzi": "医生",
+      "pinyin": "yīshēng",
+      "hanViet": "y sinh",
+      "vi": "bác sĩ",
+      "en": "doctor",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她是医生。",
+          "pinyin": "Tā shì yīshēng.",
+          "vi": "Cô ấy là bác sĩ.",
+          "en": "She is a doctor."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"y sinh\": y như y tế.",
+        "en": "\"Y\" as in medicine."
+      }
+    },
+    {
+      "id": "zh.hsk1.zuo",
+      "conceptId": "do",
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "hanViet": "tố",
+      "vi": "làm",
+      "en": "to do",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你做什么工作？",
+          "pinyin": "Nǐ zuò shénme gōngzuò?",
+          "vi": "Bạn làm nghề gì?",
+          "en": "What do you do?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.hanyu",
+      "conceptId": "chinese",
+      "hanzi": "汉语",
+      "pinyin": "Hànyǔ",
+      "hanViet": "Hán ngữ",
+      "vi": "tiếng Trung",
+      "en": "Chinese (language)",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我会说汉语。",
+          "pinyin": "Wǒ huì shuō Hànyǔ.",
+          "vi": "Tôi biết nói tiếng Trung.",
+          "en": "I can speak Chinese."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"Hán ngữ\".",
+        "en": "Sino-Vietnamese \"Hán ngữ\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.shuo",
+      "conceptId": "speak",
+      "hanzi": "说",
+      "pinyin": "shuō",
+      "hanViet": "thuyết",
+      "vi": "nói",
+      "en": "to speak",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他说汉语。",
+          "pinyin": "Tā shuō Hànyǔ.",
+          "vi": "Anh ấy nói tiếng Trung.",
+          "en": "He speaks Chinese."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.hui",
+      "conceptId": "can",
+      "hanzi": "会",
+      "pinyin": "huì",
+      "hanViet": "hội",
+      "vi": "biết (làm gì)",
+      "en": "can (learned skill)",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我不会说汉语。",
+          "pinyin": "Wǒ bú huì shuō Hànyǔ.",
+          "vi": "Tôi không biết nói tiếng Trung.",
+          "en": "I can't speak Chinese."
+        }
+      ],
+      "bridge": {
+        "vi": "Dùng cho kỹ năng học được, như \"biết\" bơi, \"biết\" nói.",
+        "en": "For learned skills."
+      }
+    },
+    {
+      "id": "zh.hsk1.ye",
+      "conceptId": "also",
+      "hanzi": "也",
+      "pinyin": "yě",
+      "hanViet": "dã",
+      "vi": "cũng",
+      "en": "also",
+      "pos": "adverb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我也是学生。",
+          "pinyin": "Wǒ yě shì xuésheng.",
+          "vi": "Tôi cũng là học sinh.",
+          "en": "I am a student too."
+        }
+      ],
+      "bridge": {
+        "vi": "Đứng trước động từ, không đứng cuối câu như \"too\".",
+        "en": "Goes before the verb."
+      }
+    },
+    {
+      "id": "zh.hsk1.dou",
+      "conceptId": "all",
+      "hanzi": "都",
+      "pinyin": "dōu",
+      "hanViet": "đô",
+      "vi": "đều",
+      "en": "all, both",
+      "pos": "adverb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们都是老师。",
+          "pinyin": "Tāmen dōu shì lǎoshī.",
+          "vi": "Họ đều là giáo viên.",
+          "en": "They are all teachers."
+        }
+      ],
+      "bridge": {
+        "vi": "Đứng trước động từ, giống \"đều\".",
+        "en": "Before the verb, like \"đều\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.men",
+      "conceptId": "plural",
+      "hanzi": "们",
+      "pinyin": "men",
+      "hanViet": "môn",
+      "vi": "(số nhiều)",
+      "en": "plural suffix",
+      "pos": "particle",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们是朋友。",
+          "pinyin": "Wǒmen shì péngyou.",
+          "vi": "Chúng tôi là bạn.",
+          "en": "We are friends."
+        }
+      ],
+      "bridge": {
+        "vi": "Thêm vào sau đại từ: 我们 chúng tôi, 你们 các bạn, 他们 họ.",
+        "en": "Plural for pronouns."
+      }
+    },
+    {
+      "id": "zh.hsk1.ne",
+      "conceptId": "and-you",
+      "hanzi": "呢",
+      "pinyin": "ne",
+      "hanViet": "ni",
+      "vi": "còn … thì sao?",
+      "en": "and you? (particle)",
+      "pos": "particle",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我是越南人，你呢？",
+          "pinyin": "Wǒ shì Yuènán rén, nǐ ne?",
+          "vi": "Tôi là người Việt, còn bạn?",
+          "en": "I'm Vietnamese, and you?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hỏi lại câu vừa nói, giống \"còn bạn?\".",
+        "en": "Asks the same question back."
+      }
+    },
+    {
+      "id": "zh.hsk1.ji",
+      "conceptId": "how-many",
+      "hanzi": "几",
+      "pinyin": "jǐ",
+      "hanViet": "kỉ",
+      "vi": "mấy",
+      "en": "how many (small)",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你几岁？",
+          "pinyin": "Nǐ jǐ suì?",
+          "vi": "Cháu mấy tuổi?",
+          "en": "How old are you? (to a child)"
+        }
+      ],
+      "bridge": {
+        "vi": "Hỏi số nhỏ, thường dưới 10; hỏi tuổi trẻ em.",
+        "en": "For small numbers."
+      }
+    },
+    {
+      "id": "zh.hsk1.sui",
+      "conceptId": "age",
+      "hanzi": "岁",
+      "pinyin": "suì",
+      "hanViet": "tuế",
+      "vi": "tuổi",
+      "en": "years old",
+      "pos": "measure",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我二十岁。",
+          "pinyin": "Wǒ èrshí suì.",
+          "vi": "Tôi hai mươi tuổi.",
+          "en": "I am twenty."
+        }
+      ],
+      "bridge": {
+        "vi": "Nói tuổi không cần 是: 我二十岁 (không nói 我是二十岁).",
+        "en": "No 是 with age."
+      }
+    },
+    {
+      "id": "zh.hsk1.ling",
+      "conceptId": "zero",
+      "hanzi": "零",
+      "pinyin": "líng",
+      "hanViet": "linh",
+      "vi": "số không",
+      "en": "zero",
+      "pos": "number",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "零、一、二。",
+          "pinyin": "Líng, yī, èr.",
+          "vi": "Không, một, hai.",
+          "en": "Zero, one, two."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"linh\" như một trăm linh năm.",
+        "en": "Like \"linh\" in Vietnamese numbers."
+      }
+    },
+    {
+      "id": "zh.hsk1.yi",
+      "conceptId": "one",
+      "hanzi": "一",
+      "pinyin": "yī",
+      "hanViet": "nhất",
+      "vi": "một",
+      "en": "one",
+      "pos": "number",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他一岁。",
+          "pinyin": "Tā yí suì.",
+          "vi": "Bé một tuổi.",
+          "en": "He is one."
+        }
+      ],
+      "bridge": {
+        "vi": "Đọc yī khi đếm; trước thanh 4 đọc yí, trước thanh 1-3 đọc yì.",
+        "en": "Tone changes: yí / yì."
+      }
+    },
+    {
+      "id": "zh.hsk1.er",
+      "conceptId": "two",
+      "hanzi": "二",
+      "pinyin": "èr",
+      "hanViet": "nhị",
+      "vi": "hai",
+      "en": "two",
+      "pos": "number",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我二十岁。",
+          "pinyin": "Wǒ èrshí suì.",
+          "vi": "Tôi hai mươi tuổi.",
+          "en": "I am twenty."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.san",
+      "conceptId": "three",
+      "hanzi": "三",
+      "pinyin": "sān",
+      "hanViet": "tam",
+      "vi": "ba",
+      "en": "three",
+      "pos": "number",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她三岁。",
+          "pinyin": "Tā sān suì.",
+          "vi": "Bé ba tuổi.",
+          "en": "She is three."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.si",
+      "conceptId": "four",
+      "hanzi": "四",
+      "pinyin": "sì",
+      "hanViet": "tứ",
+      "vi": "bốn",
+      "en": "four",
+      "pos": "number",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "老师四十岁。",
+          "pinyin": "Lǎoshī sìshí suì.",
+          "vi": "Thầy giáo bốn mươi tuổi.",
+          "en": "The teacher is forty."
+        }
+      ],
+      "bridge": {
+        "vi": "四 sì và 十 shí dễ nhầm: s phẳng lưỡi, sh uốn lưỡi.",
+        "en": "sì vs shí: flat s, curled sh."
+      }
+    },
+    {
+      "id": "zh.hsk1.wu",
+      "conceptId": "five",
+      "hanzi": "五",
+      "pinyin": "wǔ",
+      "hanViet": "ngũ",
+      "vi": "năm",
+      "en": "five",
+      "pos": "number",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他五岁。",
+          "pinyin": "Tā wǔ suì.",
+          "vi": "Bé năm tuổi.",
+          "en": "He is five."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.liu",
+      "conceptId": "six",
+      "hanzi": "六",
+      "pinyin": "liù",
+      "hanViet": "lục",
+      "vi": "sáu",
+      "en": "six",
+      "pos": "number",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她六岁。",
+          "pinyin": "Tā liù suì.",
+          "vi": "Bé sáu tuổi.",
+          "en": "She is six."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.qi",
+      "conceptId": "seven",
+      "hanzi": "七",
+      "pinyin": "qī",
+      "hanViet": "thất",
+      "vi": "bảy",
+      "en": "seven",
+      "pos": "number",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他七岁。",
+          "pinyin": "Tā qī suì.",
+          "vi": "Bé bảy tuổi.",
+          "en": "He is seven."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.ba",
+      "conceptId": "eight",
+      "hanzi": "八",
+      "pinyin": "bā",
+      "hanViet": "bát",
+      "vi": "tám",
+      "en": "eight",
+      "pos": "number",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她八岁。",
+          "pinyin": "Tā bā suì.",
+          "vi": "Bé tám tuổi.",
+          "en": "She is eight."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.jiu",
+      "conceptId": "nine",
+      "hanzi": "九",
+      "pinyin": "jiǔ",
+      "hanViet": "cửu",
+      "vi": "chín",
+      "en": "nine",
+      "pos": "number",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他九岁。",
+          "pinyin": "Tā jiǔ suì.",
+          "vi": "Bé chín tuổi.",
+          "en": "He is nine."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.shi10",
+      "conceptId": "ten",
+      "hanzi": "十",
+      "pinyin": "shí",
+      "hanViet": "thập",
+      "vi": "mười",
+      "en": "ten",
+      "pos": "number",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我十八岁。",
+          "pinyin": "Wǒ shíbā suì.",
+          "vi": "Tôi mười tám tuổi.",
+          "en": "I am eighteen."
+        }
+      ],
+      "bridge": {
+        "vi": "Ghép số như tiếng Việt: 二十 = hai mươi, 十五 = mười lăm, 三十八 = ba mươi tám.",
+        "en": "Numbers combine like 2×10: 二十 = 20."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk1.g.naguo",
+      "title": {
+        "vi": "Hỏi quốc tịch: 哪国人",
+        "en": "Asking nationality: 哪国人"
+      },
+      "pattern": "A 是 哪国人？ → A 是 + tên nước + 人。",
+      "explain": {
+        "vi": "Tên nước + 人 = người nước đó: 中国人 người Trung Quốc, 越南人 người Việt. Hỏi thì thay tên nước bằng 哪国 (nước nào). Trật tự câu giữ nguyên như câu trả lời.",
+        "en": "Country + 人 = a person from there. To ask, replace the country with 哪国. Word order stays the same."
+      },
+      "examples": [
+        {
+          "text": "你是哪国人？",
+          "pinyin": "Nǐ shì nǎ guó rén?",
+          "vi": "Bạn là người nước nào?",
+          "en": "Where are you from?"
+        },
+        {
+          "text": "我是越南人。",
+          "pinyin": "Wǒ shì Yuènán rén.",
+          "vi": "Tôi là người Việt Nam.",
+          "en": "I am Vietnamese."
+        },
+        {
+          "text": "他是中国人。",
+          "pinyin": "Tā shì Zhōngguó rén.",
+          "vi": "Anh ấy là người Trung Quốc.",
+          "en": "He is Chinese."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "你是",
+          "after": "国人？",
+          "answer": "哪",
+          "options": [
+            "哪",
+            "什么",
+            "几"
+          ],
+          "vi": "Bạn là người nước nào?",
+          "en": "Where are you from?"
+        },
+        {
+          "type": "order",
+          "text": "我是越南人。",
+          "vi": "Tôi là người Việt Nam.",
+          "en": "I am Vietnamese."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.zai",
+      "title": {
+        "vi": "在: nơi chốn đứng trước động từ",
+        "en": "在: place before the verb"
+      },
+      "pattern": "Chủ ngữ + 在 + nơi chốn + động từ · 住在 + nơi chốn",
+      "explain": {
+        "vi": "Tiếng Việt nói \"tôi làm việc ở Trung Quốc\", tiếng Trung đưa nơi chốn lên trước: 我在中国工作. Riêng 住 (sống) thì ghép thành 住在 + nơi chốn.",
+        "en": "Place comes before the action: 我在中国工作. With 住, say 住在 + place."
+      },
+      "examples": [
+        {
+          "text": "我在中国工作。",
+          "pinyin": "Wǒ zài Zhōngguó gōngzuò.",
+          "vi": "Tôi làm việc ở Trung Quốc.",
+          "en": "I work in China."
+        },
+        {
+          "text": "你住在哪儿？",
+          "pinyin": "Nǐ zhù zài nǎr?",
+          "vi": "Bạn sống ở đâu?",
+          "en": "Where do you live?"
+        },
+        {
+          "text": "她在越南做老师。",
+          "pinyin": "Tā zài Yuènán zuò lǎoshī.",
+          "vi": "Cô ấy làm giáo viên ở Việt Nam.",
+          "en": "She is a teacher in Vietnam."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我住",
+          "after": "越南。",
+          "answer": "在",
+          "options": [
+            "在",
+            "是",
+            "很"
+          ],
+          "vi": "Tôi sống ở Việt Nam.",
+          "en": "I live in Vietnam."
+        },
+        {
+          "type": "order",
+          "text": "他在中国工作。",
+          "vi": "Anh ấy làm việc ở Trung Quốc.",
+          "en": "He works in China."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.yedou",
+      "title": {
+        "vi": "也 và 都 đứng trước động từ",
+        "en": "也 and 都 go before the verb"
+      },
+      "pattern": "Chủ ngữ + 也 / 都 + động từ · 也都 (cũng đều)",
+      "explain": {
+        "vi": "也 (cũng) và 都 (đều) luôn đứng ngay trước động từ, giống tiếng Việt. Không đặt 也 cuối câu như \"too\" tiếng Anh. Có cả hai thì nói 也都.",
+        "en": "Both come right before the verb, never at the end. Together: 也都."
+      },
+      "examples": [
+        {
+          "text": "我也是学生。",
+          "pinyin": "Wǒ yě shì xuésheng.",
+          "vi": "Tôi cũng là học sinh.",
+          "en": "I am a student too."
+        },
+        {
+          "text": "他们都是医生。",
+          "pinyin": "Tāmen dōu shì yīshēng.",
+          "vi": "Họ đều là bác sĩ.",
+          "en": "They are all doctors."
+        },
+        {
+          "text": "我们也都会说汉语。",
+          "pinyin": "Wǒmen yě dōu huì shuō Hànyǔ.",
+          "vi": "Chúng tôi cũng đều biết nói tiếng Trung.",
+          "en": "We can all speak Chinese too."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我",
+          "after": "是老师。",
+          "answer": "也",
+          "options": [
+            "也",
+            "吗",
+            "的"
+          ],
+          "vi": "Tôi cũng là giáo viên.",
+          "en": "I am a teacher too."
+        },
+        {
+          "type": "order",
+          "text": "他们都是学生。",
+          "vi": "Họ đều là học sinh.",
+          "en": "They are all students."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.sui",
+      "title": {
+        "vi": "Số đếm và tuổi",
+        "en": "Numbers and age"
+      },
+      "pattern": "二十 = 2 × 10 · 十五 = 10 + 5 · 我 + số + 岁",
+      "explain": {
+        "vi": "Số ghép giống tiếng Việt: 二十 hai mươi, 三十八 ba mươi tám. Nói tuổi: 我二十岁, không cần 是. Hỏi trẻ em dùng 几岁 (mấy tuổi).",
+        "en": "Numbers combine like Vietnamese. Age: 我二十岁, no 是. Ask children with 几岁."
+      },
+      "examples": [
+        {
+          "text": "你几岁？",
+          "pinyin": "Nǐ jǐ suì?",
+          "vi": "Cháu mấy tuổi?",
+          "en": "How old are you?"
+        },
+        {
+          "text": "我八岁。",
+          "pinyin": "Wǒ bā suì.",
+          "vi": "Cháu tám tuổi.",
+          "en": "I am eight."
+        },
+        {
+          "text": "老师三十八岁。",
+          "pinyin": "Lǎoshī sānshíbā suì.",
+          "vi": "Thầy giáo ba mươi tám tuổi.",
+          "en": "The teacher is thirty-eight."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我二十",
+          "after": "。",
+          "answer": "岁",
+          "options": [
+            "岁",
+            "人",
+            "国"
+          ],
+          "vi": "Tôi hai mươi tuổi.",
+          "en": "I am twenty."
+        },
+        {
+          "type": "cloze",
+          "before": "你",
+          "after": "岁？",
+          "answer": "几",
+          "options": [
+            "几",
+            "哪",
+            "什么"
+          ],
+          "vi": "Cháu mấy tuổi?",
+          "en": "How old are you?"
+        },
+        {
+          "type": "order",
+          "text": "我朋友十九岁。",
+          "vi": "Bạn tôi mười chín tuổi.",
+          "en": "My friend is nineteen."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk1.r.naguo",
+      "title": {
+        "vi": "Hội thoại: Bạn là người nước nào?",
+        "en": "Dialogue: Where are you from?"
+      },
+      "needsReview": true,
+      "lines": [
+        {
+          "text": "你好！你是哪国人？",
+          "pinyin": "Nǐ hǎo! Nǐ shì nǎ guó rén?",
+          "vi": "Chào bạn! Bạn là người nước nào?",
+          "en": "Hi! Where are you from?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "我是越南人。你呢？",
+          "pinyin": "Wǒ shì Yuènán rén. Nǐ ne?",
+          "vi": "Mình là người Việt Nam. Còn bạn?",
+          "en": "I'm Vietnamese. And you?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "我是中国人。你住在哪儿？",
+          "pinyin": "Wǒ shì Zhōngguó rén. Nǐ zhù zài nǎr?",
+          "vi": "Mình là người Trung Quốc. Bạn sống ở đâu?",
+          "en": "I'm Chinese. Where do you live?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "我住在中国，我是学生。",
+          "pinyin": "Wǒ zhù zài Zhōngguó, wǒ shì xuésheng.",
+          "vi": "Mình sống ở Trung Quốc, mình là sinh viên.",
+          "en": "I live in China, I'm a student.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "你会说汉语吗？",
+          "pinyin": "Nǐ huì shuō Hànyǔ ma?",
+          "vi": "Bạn biết nói tiếng Trung không?",
+          "en": "Can you speak Chinese?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "会。你做什么工作？",
+          "pinyin": "Huì. Nǐ zuò shénme gōngzuò?",
+          "vi": "Biết. Bạn làm nghề gì?",
+          "en": "Yes. What do you do?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "我是医生。",
+          "pinyin": "Wǒ shì yīshēng.",
+          "vi": "Mình là bác sĩ.",
+          "en": "I'm a doctor.",
+          "speaker": "Minh"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Lan là người nước nào?",
+            "en": "Where is Lan from?"
+          },
+          "options": [
+            {
+              "vi": "Việt Nam",
+              "en": "Vietnam"
+            },
+            {
+              "vi": "Trung Quốc",
+              "en": "China"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Minh làm nghề gì?",
+            "en": "What does Minh do?"
+          },
+          "options": [
+            {
+              "vi": "Giáo viên",
+              "en": "Teacher"
+            },
+            {
+              "vi": "Bác sĩ",
+              "en": "Doctor"
+            },
+            {
+              "vi": "Học sinh",
+              "en": "Student"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Lan có biết nói tiếng Trung không?",
+            "en": "Can Lan speak Chinese?"
+          },
+          "options": [
+            {
+              "vi": "Có",
+              "en": "Yes"
+            },
+            {
+              "vi": "Không",
+              "en": "No"
+            }
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.r.laoshi",
+      "title": {
+        "vi": "Thầy giáo của tôi",
+        "en": "My teacher"
+      },
+      "needsReview": true,
+      "lines": [
+        {
+          "text": "我的老师是中国人。",
+          "pinyin": "Wǒ de lǎoshī shì Zhōngguó rén.",
+          "vi": "Thầy giáo của tôi là người Trung Quốc.",
+          "en": "My teacher is Chinese."
+        },
+        {
+          "text": "他住在越南。",
+          "pinyin": "Tā zhù zài Yuènán.",
+          "vi": "Thầy sống ở Việt Nam.",
+          "en": "He lives in Vietnam."
+        },
+        {
+          "text": "他四十岁。",
+          "pinyin": "Tā sìshí suì.",
+          "vi": "Thầy bốn mươi tuổi.",
+          "en": "He is forty."
+        },
+        {
+          "text": "他的朋友也是老师。",
+          "pinyin": "Tā de péngyou yě shì lǎoshī.",
+          "vi": "Bạn của thầy cũng là giáo viên.",
+          "en": "His friend is a teacher too."
+        },
+        {
+          "text": "他们都很好。",
+          "pinyin": "Tāmen dōu hěn hǎo.",
+          "vi": "Họ đều rất tốt.",
+          "en": "They are both very nice."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Thầy giáo sống ở đâu?",
+            "en": "Where does the teacher live?"
+          },
+          "options": [
+            {
+              "vi": "Trung Quốc",
+              "en": "China"
+            },
+            {
+              "vi": "Việt Nam",
+              "en": "Vietnam"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Thầy bao nhiêu tuổi?",
+            "en": "How old is the teacher?"
+          },
+          "options": [
+            {
+              "vi": "14",
+              "en": "14"
+            },
+            {
+              "vi": "40",
+              "en": "40"
+            },
+            {
+              "vi": "44",
+              "en": "44"
+            }
+          ],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}

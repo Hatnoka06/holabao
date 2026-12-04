@@ -34,7 +34,7 @@ test('kiểm tra cuối Unit: 12 câu gồm từ vựng, điền ngữ pháp, x�
 
 test('chưa học từ nào thì lấy từ của Unit đang học; chế độ lỗi sai chỉ lấy từ sai', () => {
   const words = quizWords(entries, 'zh', { mode: 'all', learned: new Set(), mistakes: new Set(), unitId: 'zh.hsk1.u01' })
-  expect(words.length).toBe(zh.length)
+  expect(words.length).toBe(zh.filter((e) => e.unitId === 'zh.hsk1.u01').length)
   const one = zh[0].id
   expect(quizWords(entries, 'zh', { mode: 'mistakes', learned: new Set(), mistakes: new Set([one]), unitId: '' }).map((e) => e.id)).toEqual([one])
 })
