@@ -62,3 +62,35 @@ export default function HanziPad({ char, mode, onComplete }: { char: string; mod
     </div>
   )
 }
+
+/** Chữ nhỏ hiện sẵn; bấm vào thì chạy hoạt hình thứ tự nét (không lặp, để trang nhiều chữ vẫn nhẹ) */
+export function HanziDemo({ char, size = 112 }: { char: string; size?: number }) {
+  const { t } = useSettings()
+  const box = useRef<HTMLDivElement>(null)
+  const writer = useRef<ReturnType<typeof HanziWriter.create>>(undefined)
+
+  useEffect(() => {
+    const target = box.current!
+    target.replaceChildren()
+    writer.current = HanziWriter.create(target, char, {
+      width: size,
+      height: size,
+      padding: 8,
+      strokeColor: color('--c-text', target),
+      outlineColor: color('--c-text', target, 0.15),
+      radicalColor: color('--accent', target),
+      delayBetweenStrokes: 260,
+      strokeAnimationSpeed: 1.2,
+      charDataLoader: (c, onLoad, onError) => {
+        fetch(`/hanzi/${encodeURIComponent(c)}.json`).then((r) => r.json()).then(onLoad).catch(onError)
+      },
+    })
+    return () => void writer.current?.pauseAnimation()
+  }, [char, size])
+
+  return (
+    <button type="button" aria-label={`${t('padWatch')}: ${char}`} onClick={() => void writer.current?.animateCharacter()} className="hanzi-pad shrink-0 rounded-tile border-2 border-line bg-card" style={{ width: size + 4, height: size + 4 }}>
+      <div ref={box} aria-hidden="true" />
+    </button>
+  )
+}

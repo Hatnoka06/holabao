@@ -7,6 +7,7 @@ import Today from './pages/Today'
 const Dictionary = lazy(() => import('./pages/Dictionary'))
 const Lesson = lazy(() => import('./pages/Lesson'))
 const Practice = lazy(() => import('./pages/Practice'))
+const Intro = lazy(() => import('./pages/Intro'))
 const Quiz = lazy(() => import('./pages/Quiz'))
 const Path = lazy(() => import('./pages/Path'))
 const Profile = lazy(() => import('./pages/Profile'))
@@ -24,6 +25,7 @@ export default function App() {
           <Route path="path" element={<Path />} />
           <Route path="lesson/:unitId" element={<Lesson />} />
           <Route path="unit/:unitId/:skill" element={<Skill />} />
+          <Route path="intro/:part" element={<Intro />} />
           <Route path="practice" element={<Practice />} />
           <Route path="practice/quiz" element={<Quiz />} />
           <Route path="review" element={<Review />} />

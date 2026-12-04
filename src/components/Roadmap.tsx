@@ -14,11 +14,11 @@ export default function Roadmap({ detail }: { detail?: boolean }) {
   const { unlocked, passed } = useUnits()
   const levels = study === 'es' ? ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] : [1, 2, 3, 4, 5, 6].map((n) => `HSK ${n}`)
   const steps = [
-    { label: t('howToLearn'), icon: 'memory-tips', level: '' },
+    { label: t('howToLearn'), icon: 'memory-tips', level: '', to: '/intro/how', id: 'how' },
     ...(study === 'zh'
-      ? [{ label: t('pinyinIntro'), icon: 'pinyin', level: '' }, { label: t('hanziIntro'), icon: 'hanzi', level: '' }]
+      ? [{ label: t('pinyinIntro'), icon: 'pinyin', level: '', to: '/intro/pinyin', id: 'zh.pinyin' }, { label: t('hanziIntro'), icon: 'hanzi', level: '', to: '/intro/hanzi', id: 'zh.hanzi' }]
       : []),
-    ...levels.map((level) => ({ label: level, icon: 'path', level })),
+    ...levels.map((level) => ({ label: level, icon: 'path', level, to: '', id: '' })),
   ]
   const withUnits = steps.map((step) => ({
     ...step,
@@ -30,11 +30,19 @@ export default function Roadmap({ detail }: { detail?: boolean }) {
     <ol className="flex flex-col">
       {withUnits.filter((s) => !s.level || s.own.length).map((step) => (
         <li key={step.label} className="border-b border-line py-2 last:border-b-0">
-          <div className="flex min-h-11 items-center gap-3">
-            <Icon name={step.icon} size={36} className={step.own.length ? '' : '[&>*]:opacity-50'} />
-            <span className={`font-bold ${step.own.length ? '' : 'text-text-muted'}`}>{step.label}</span>
-            {!step.own.length && <Soon />}
-          </div>
+          {step.to ? (
+            <Link to={step.to} className="flex min-h-11 items-center gap-3 rounded-xl hover:bg-accent/5">
+              <Icon name={step.icon} size={36} />
+              <span className="font-bold">{step.label}</span>
+              {passed.has(step.id) ? <span className="ml-auto rounded-button bg-correct/25 px-2 py-0.5 text-xs font-bold">{t('introDone')}</span> : <span className="ml-auto"><Chevron /></span>}
+            </Link>
+          ) : (
+            <div className="flex min-h-11 items-center gap-3">
+              <Icon name={step.icon} size={36} className={step.own.length ? '' : '[&>*]:opacity-50'} />
+              <span className={`font-bold ${step.own.length ? '' : 'text-text-muted'}`}>{step.label}</span>
+              {!step.own.length && <Soon />}
+            </div>
+          )}
           {step.own.map((unit) => {
             const done = entries.filter((e) => e.unitId === unit.id && learned?.has(e.id)).length
             const open = unlocked.has(unit.id)
@@ -43,7 +51,7 @@ export default function Roadmap({ detail }: { detail?: boolean }) {
                 <span className={`num flex size-11 shrink-0 items-center justify-center rounded-2xl text-lg font-bold ${open ? 'bg-accent text-on-accent' : 'bg-line'}`}>{unit.unit}</span>
                 <span className="min-w-0 flex-1">
                   <span className="block leading-tight font-extrabold">{unit.title[lang]}</span>
-                  {open ? <Progress done={done} total={unit.words.length} /> : <span className="text-xs">{t('lockedHelp')}</span>}
+                  {open ? <Progress done={done} total={unit.words.length} /> : <span className="text-xs">{t(unit === units.find((u) => u.lang === unit.lang) ? 'introNeeded' : 'lockedHelp')}</span>}
                 </span>
                 {passed.has(unit.id) ? <span className="rounded-button bg-correct/25 px-2 py-0.5 text-xs font-bold">{t('testDone')}</span> : open ? <Chevron /> : <Lock />}
               </>
@@ -52,6 +60,8 @@ export default function Roadmap({ detail }: { detail?: boolean }) {
               <div key={unit.id} className="mt-2 mb-1 flex flex-col gap-2">
                 {open ? (
                   <Link to={`/lesson/${unit.id}`} className="flex items-center gap-3 rounded-tile border-2 border-accent bg-accent/10 p-3">{body}</Link>
+                ) : unit.lang === 'zh' && unit === units.find((u) => u.lang === 'zh') ? (
+                  <Link to="/intro/pinyin" className="flex items-center gap-3 rounded-tile border-2 border-dashed border-line p-3 text-text-muted">{body}</Link>
                 ) : (
                   <div aria-label={`${t('unitLocked')}: ${unit.title[lang]}`} className="flex items-center gap-3 rounded-tile border-2 border-dashed border-line p-3 text-text-muted">{body}</div>
                 )}

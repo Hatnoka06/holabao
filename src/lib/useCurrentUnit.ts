@@ -4,9 +4,9 @@ import { useSettings } from '../settings'
 import { db } from './db'
 import { currentUnit, unlockedUnits } from './unlock'
 
-/** Unit đã đạt kiểm tra cuối Unit */
+/** Unit đã đạt kiểm tra cuối Unit, và phần nhập môn đã xong (zh.pinyin, zh.hanzi, how) */
 export function usePassed() {
-  return useLiveQuery(async () => new Set((await db.attempts.where('kind').equals('done:test').toArray()).map((a) => a.wordId)))
+  return useLiveQuery(async () => new Set((await db.attempts.where('kind').anyOf(['done:test', 'done:intro']).toArray()).map((a) => a.wordId)))
 }
 
 /** Unit đã mở, Unit đang học của thứ tiếng đang chọn */

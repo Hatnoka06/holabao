@@ -1,8 +1,8 @@
 import type { ReactNode } from 'react'
 
-export function Page({ title, aside, children }: { title: string; aside?: ReactNode; children: ReactNode }) {
+export function Page({ title, aside, wide, children }: { title: string; aside?: ReactNode; wide?: boolean; children: ReactNode }) {
   return (
-    <div className="mx-auto flex max-w-2xl flex-col gap-4">
+    <div className={`mx-auto flex flex-col gap-4 ${wide ? 'max-w-5xl' : 'max-w-2xl'}`}>
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h1 className="text-3xl font-semibold">{title}</h1>
         {aside}

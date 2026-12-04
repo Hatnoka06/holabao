@@ -17,8 +17,15 @@ export default function Locked({ unit }: { unit: Unit }) {
         <div className="flex flex-col items-center gap-3 rounded-card border border-line bg-card p-6 text-center">
           <Mascot lang={unit.lang} mood="shy" size={112} />
           <p className="text-lg font-extrabold">{t('unit')} {unit.unit}: {unit.title[lang]}</p>
-          <p className="max-w-md text-text-muted">{t('lockedHelp')}</p>
+          {before && <p className="max-w-md text-text-muted">{t('lockedHelp')}</p>}
           {before && <Link to={`/unit/${before.id}/test`} className={`${primary} w-full max-w-xs`}>{t('goToTest')}</Link>}
+          {!before && unit.lang === 'zh' && (
+            <>
+              <p className="max-w-md font-bold">{t('introNeeded')}</p>
+              <Link to="/intro/pinyin" className={`${primary} w-full max-w-xs`}>{t('pinyinIntro')}</Link>
+              <Link to="/intro/hanzi" className={`${primary} w-full max-w-xs`}>{t('hanziIntro')}</Link>
+            </>
+          )}
           <Link to="/path" className={`${outline} w-full max-w-xs`}>{t('path')}</Link>
         </div>
       </Page>

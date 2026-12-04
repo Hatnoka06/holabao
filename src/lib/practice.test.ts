@@ -7,11 +7,19 @@ import { currentUnit, testItems, unlockedUnits, TEST_SIZE } from './unlock'
 const zh = entries.filter((e) => e.lang === 'zh')
 
 test('Unit đầu mỗi thứ tiếng luôn mở; Unit sau chỉ mở khi Unit trước đạt kiểm tra', () => {
-  const fake = [units[0], { ...units[0], id: 'x.u02' }, { ...units[0], id: 'x.u03' }]
-  expect([...unlockedUnits(fake, new Set())]).toEqual([units[0].id])
-  expect([...unlockedUnits(fake, new Set([units[0].id]))]).toEqual([units[0].id, 'x.u02'])
-  expect(currentUnit(fake, units[0].lang, new Set([units[0].id]))?.id).toBe('x.u02')
+  const es = units.find((u) => u.lang === 'es')!
+  const fake = [es, { ...es, id: 'x.u02' }, { ...es, id: 'x.u03' }]
+  expect([...unlockedUnits(fake, new Set())]).toEqual([es.id])
+  expect([...unlockedUnits(fake, new Set([es.id]))]).toEqual([es.id, 'x.u02'])
+  expect(currentUnit(fake, 'es', new Set([es.id]))?.id).toBe('x.u02')
   expect(currentUnit(units, 'zh', new Set())?.id).toBe('zh.hsk1.u01')
+})
+
+test('HSK 1 chỉ mở khi xong (hoặc bỏ qua) Pinyin và Hán tự nhập môn', () => {
+  const zh = units.find((u) => u.lang === 'zh')!.id
+  expect(unlockedUnits(units, new Set()).has(zh)).toBe(false)
+  expect(unlockedUnits(units, new Set(['zh.pinyin'])).has(zh)).toBe(false)
+  expect(unlockedUnits(units, new Set(['zh.pinyin', 'zh.hanzi'])).has(zh)).toBe(true)
 })
 
 test('kiểm tra cuối Unit: 12 câu gồm từ vựng, điền ngữ pháp, xếp câu', () => {

@@ -7,13 +7,16 @@ import { tokens } from './sentences'
 export const PASS = 0.8
 export const TEST_SIZE = 12
 
-/** Unit được mở: Unit đầu của mỗi thứ tiếng, và Unit ngay sau một Unit đã đạt kiểm tra */
+/** Phần nhập môn phải xong (hoặc bỏ qua) trước Unit đầu tiên của thứ tiếng đó */
+export const GATES: Record<'es' | 'zh', string[]> = { es: [], zh: ['zh.pinyin', 'zh.hanzi'] }
+
+/** Unit được mở: Unit đầu của mỗi thứ tiếng (sau phần nhập môn), và Unit ngay sau một Unit đã đạt kiểm tra */
 export function unlockedUnits(units: Unit[], passed: Set<string>): Set<string> {
   const open = new Set<string>()
   for (const lang of ['es', 'zh'] as const) {
     const own = units.filter((u) => u.lang === lang)
     own.forEach((unit, i) => {
-      if (i === 0 || passed.has(own[i - 1].id)) open.add(unit.id)
+      if (i === 0 ? GATES[lang].every((g) => passed.has(g)) : passed.has(own[i - 1].id)) open.add(unit.id)
     })
   }
   return open
