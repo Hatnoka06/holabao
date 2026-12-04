@@ -21,7 +21,7 @@ export default function Roadmap({ detail }: { detail?: boolean }) {
         return (
           <li key={step.label} className="border-b border-line py-2 last:border-b-0">
             <div className="flex min-h-11 items-center gap-3">
-              <Icon name={step.icon} size={44} className={own.length ? '' : '[&>*]:opacity-60'} />
+              <Icon name={step.icon} size={40} className={own.length ? '' : '[&>*]:opacity-60'} />
               <span className="font-bold">{step.label}</span>
               {!own.length && <span className="ml-auto text-sm text-text-muted">{t('noContent')}</span>}
             </div>

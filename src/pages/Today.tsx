@@ -64,7 +64,7 @@ export default function Today() {
         <Mascot lang={study} mood={mood} size={96} />
       </header>
 
-      <div className="grid items-start gap-4 lg:grid-cols-[minmax(0,1fr)_340px]">
+      <div className="grid items-start gap-4 lg:grid-cols-[minmax(0,1fr)_380px]">
         <div className="flex flex-col gap-4">
           <Card>
             <div className="flex items-center gap-3">
