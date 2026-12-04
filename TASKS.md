@@ -8,9 +8,9 @@
 - [ ] Kết nối Vercel, deploy (chủ dự án)
 
 ## Giai đoạn 1: vỏ ứng dụng và schema
-- [ ] React Router, 5 mục (Hôm nay/Lộ trình/Ôn tập/Từ điển/Hồ sơ), thanh dưới + thanh trái
+- [x] React Router, 5 mục (Hôm nay/Lộ trình/Ôn tập/Từ điển/Hồ sơ), thanh dưới + thanh trái
 - [ ] Bảng màu, font Nunito / Noto Sans SC / LXGW WenKai, màu thanh điệu đạt WCAG AA
-- [ ] i18n giao diện VI/EN, trang Cài đặt cơ bản
+- [x] i18n giao diện VI/EN, trang Cài đặt cơ bản
 - [ ] Linh vật Bao và Churro (SVG, 5 trạng thái), logo
 - [ ] PWA: manifest, icon, service worker, hướng dẫn thêm vào màn hình chính
 - [ ] Schema Zod: từ ZH, từ ES, concept

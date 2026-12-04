@@ -8,6 +8,11 @@
   --card: #ffffff;
   --text: #2b2a33;
   --line: #e9dfd4;
+  --tone1: #c62828;
+  --tone2: #a34700;
+  --tone3: #256d29;
+  --tone4: #1d5ac0;
+  --tone0: #5f5d6b;
   color-scheme: light;
 }
 :root.dark {
@@ -15,16 +20,27 @@
   --card: #26252e;
   --text: #f2efea;
   --line: #3d3b47;
+  --tone1: #ff8a80;
+  --tone2: #ffb547;
+  --tone3: #6fd39f;
+  --tone4: #8ab4ff;
+  --tone0: #b6b3c2;
   color-scheme: dark;
 }
 
 @theme inline {
-  --font-sans: 'Nunito Variable', system-ui, sans-serif;
+  --font-sans: 'Nunito Variable', 'Noto Sans SC Variable', system-ui, sans-serif;
+  --font-hanzi: 'LXGW WenKai Screen', 'Noto Sans SC Variable', serif;
   --color-bg: var(--bg);
   --color-card: var(--card);
   --color-text: var(--text);
   --color-line: var(--line);
   --color-primary: #ff8a65;
+  --color-tone1: var(--tone1);
+  --color-tone2: var(--tone2);
+  --color-tone3: var(--tone3);
+  --color-tone4: var(--tone4);
+  --color-tone0: var(--tone0);
   --color-es: #ffb547;
   --color-zh: #e85d75;
   --color-en: #5b8def;
@@ -38,4 +54,22 @@ body {
   color: var(--text);
   font-family: var(--font-sans);
   font-size: 1rem;
+}
+
+/* Chữ Hán dùng đúng kiểu giản thể */
+:lang(zh-CN) {
+  font-family: 'Noto Sans SC Variable', sans-serif;
+}
+
+:root.no-tone-colors .tone {
+  color: var(--text);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }
