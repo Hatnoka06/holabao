@@ -1,0 +1,861 @@
+{
+  "id": "zh.hsk1.u03",
+  "lang": "zh",
+  "level": 1,
+  "unit": 3,
+  "title": {
+    "vi": "Gia đình",
+    "en": "Family"
+  },
+  "words": [
+    {
+      "id": "zh.hsk1.jia",
+      "conceptId": "home",
+      "hanzi": "家",
+      "pinyin": "jiā",
+      "hanViet": "gia",
+      "vi": "nhà, gia đình",
+      "en": "home, family",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我家在越南。",
+          "pinyin": "Wǒ jiā zài Yuènán.",
+          "vi": "Nhà tôi ở Việt Nam.",
+          "en": "My home is in Vietnam."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"gia\" như gia đình. 我家 = nhà tôi, không cần 的.",
+        "en": "Sino-Vietnamese \"gia\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.baba",
+      "conceptId": "father",
+      "hanzi": "爸爸",
+      "pinyin": "bàba",
+      "hanViet": "ba ba",
+      "vi": "bố",
+      "en": "dad",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我爸爸是医生。",
+          "pinyin": "Wǒ bàba shì yīshēng.",
+          "vi": "Bố tôi là bác sĩ.",
+          "en": "My dad is a doctor."
+        }
+      ],
+      "bridge": {
+        "vi": "Âm \"ba\" giống tiếng Việt. Chữ thứ hai đọc thanh nhẹ.",
+        "en": "Second syllable is neutral tone."
+      }
+    },
+    {
+      "id": "zh.hsk1.mama",
+      "conceptId": "mother",
+      "hanzi": "妈妈",
+      "pinyin": "māma",
+      "hanViet": "ma ma",
+      "vi": "mẹ",
+      "en": "mum",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我妈妈是老师。",
+          "pinyin": "Wǒ māma shì lǎoshī.",
+          "vi": "Mẹ tôi là giáo viên.",
+          "en": "My mum is a teacher."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.gege",
+      "conceptId": "brother",
+      "hanzi": "哥哥",
+      "pinyin": "gēge",
+      "hanViet": "ca ca",
+      "vi": "anh trai",
+      "en": "older brother",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我有一个哥哥。",
+          "pinyin": "Wǒ yǒu yí gè gēge.",
+          "vi": "Tôi có một anh trai.",
+          "en": "I have an older brother."
+        }
+      ],
+      "bridge": {
+        "vi": "Tiếng Trung phân rõ anh (哥哥) và em trai (弟弟), như tiếng Việt.",
+        "en": "Older vs younger is distinguished."
+      }
+    },
+    {
+      "id": "zh.hsk1.jiejie",
+      "conceptId": "sister",
+      "hanzi": "姐姐",
+      "pinyin": "jiějie",
+      "hanViet": "thư thư",
+      "vi": "chị gái",
+      "en": "older sister",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我姐姐住在中国。",
+          "pinyin": "Wǒ jiějie zhù zài Zhōngguó.",
+          "vi": "Chị tôi sống ở Trung Quốc.",
+          "en": "My older sister lives in China."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.didi",
+      "conceptId": "brother",
+      "hanzi": "弟弟",
+      "pinyin": "dìdi",
+      "hanViet": "đệ đệ",
+      "vi": "em trai",
+      "en": "younger brother",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我弟弟八岁。",
+          "pinyin": "Wǒ dìdi bā suì.",
+          "vi": "Em trai tôi tám tuổi.",
+          "en": "My younger brother is eight."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"đệ\" như huynh đệ.",
+        "en": "Sino-Vietnamese \"đệ\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.meimei",
+      "conceptId": "sister",
+      "hanzi": "妹妹",
+      "pinyin": "mèimei",
+      "hanViet": "muội muội",
+      "vi": "em gái",
+      "en": "younger sister",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她是我妹妹。",
+          "pinyin": "Tā shì wǒ mèimei.",
+          "vi": "Cô ấy là em gái tôi.",
+          "en": "She is my younger sister."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.erzi",
+      "conceptId": "son",
+      "hanzi": "儿子",
+      "pinyin": "érzi",
+      "hanViet": "nhi tử",
+      "vi": "con trai",
+      "en": "son",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他儿子五岁。",
+          "pinyin": "Tā érzi wǔ suì.",
+          "vi": "Con trai anh ấy năm tuổi.",
+          "en": "His son is five."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.nver",
+      "conceptId": "daughter",
+      "hanzi": "女儿",
+      "pinyin": "nǚ'ér",
+      "hanViet": "nữ nhi",
+      "vi": "con gái",
+      "en": "daughter",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她有两个女儿。",
+          "pinyin": "Tā yǒu liǎng gè nǚ'ér.",
+          "vi": "Chị ấy có hai con gái.",
+          "en": "She has two daughters."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"nữ nhi\". ü đọc như \"uy\" chúm môi.",
+        "en": "ü as in the pinyin intro."
+      }
+    },
+    {
+      "id": "zh.hsk1.you",
+      "conceptId": "have",
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "hanViet": "hữu",
+      "vi": "có",
+      "en": "to have; there is",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你有哥哥吗？",
+          "pinyin": "Nǐ yǒu gēge ma?",
+          "vi": "Bạn có anh trai không?",
+          "en": "Do you have an older brother?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"hữu\". Phủ định KHÔNG dùng 不 mà dùng 没有.",
+        "en": "Negated with 没, not 不."
+      }
+    },
+    {
+      "id": "zh.hsk1.meiyou",
+      "conceptId": "not-have",
+      "hanzi": "没有",
+      "pinyin": "méiyǒu",
+      "hanViet": "một hữu",
+      "vi": "không có",
+      "en": "don't have",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我没有弟弟。",
+          "pinyin": "Wǒ méiyǒu dìdi.",
+          "vi": "Tôi không có em trai.",
+          "en": "I don't have a younger brother."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.he",
+      "conceptId": "and",
+      "hanzi": "和",
+      "pinyin": "hé",
+      "hanViet": "hòa",
+      "vi": "và",
+      "en": "and",
+      "pos": "particle",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "爸爸和妈妈都是老师。",
+          "pinyin": "Bàba hé māma dōu shì lǎoshī.",
+          "vi": "Bố và mẹ đều là giáo viên.",
+          "en": "Dad and mum are both teachers."
+        }
+      ],
+      "bridge": {
+        "vi": "Chỉ nối danh từ (bố và mẹ), không nối hai câu như \"và\" tiếng Việt.",
+        "en": "Joins nouns only."
+      }
+    },
+    {
+      "id": "zh.hsk1.kou",
+      "conceptId": "measure-family",
+      "hanzi": "口",
+      "pinyin": "kǒu",
+      "hanViet": "khẩu",
+      "vi": "(lượng từ: người trong nhà)",
+      "en": "measure word for family members",
+      "pos": "measure",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我家有四口人。",
+          "pinyin": "Wǒ jiā yǒu sì kǒu rén.",
+          "vi": "Nhà tôi có bốn người.",
+          "en": "There are four people in my family."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"khẩu\" như nhân khẩu: đếm số người trong nhà.",
+        "en": "Like \"nhân khẩu\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.ge",
+      "conceptId": "measure-general",
+      "hanzi": "个",
+      "pinyin": "gè",
+      "hanViet": "cá",
+      "vi": "(lượng từ chung)",
+      "en": "general measure word",
+      "pos": "measure",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我有一个妹妹。",
+          "pinyin": "Wǒ yǒu yí gè mèimei.",
+          "vi": "Tôi có một em gái.",
+          "en": "I have a younger sister."
+        }
+      ],
+      "bridge": {
+        "vi": "Giữa số và danh từ phải có lượng từ, như \"một CON mèo\". 个 dùng được cho rất nhiều thứ.",
+        "en": "Number + measure + noun."
+      }
+    },
+    {
+      "id": "zh.hsk1.liang",
+      "conceptId": "two-of",
+      "hanzi": "两",
+      "pinyin": "liǎng",
+      "hanViet": "lưỡng",
+      "vi": "hai (khi đếm cái gì)",
+      "en": "two (of something)",
+      "pos": "number",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我有两个哥哥。",
+          "pinyin": "Wǒ yǒu liǎng gè gēge.",
+          "vi": "Tôi có hai anh trai.",
+          "en": "I have two older brothers."
+        }
+      ],
+      "bridge": {
+        "vi": "Đếm đồ vật hay người thì nói 两个, không nói 二个.",
+        "en": "Use 两, not 二, before a measure word."
+      }
+    },
+    {
+      "id": "zh.hsk1.gou",
+      "conceptId": "dog",
+      "hanzi": "狗",
+      "pinyin": "gǒu",
+      "hanViet": "cẩu",
+      "vi": "con chó",
+      "en": "dog",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我家有一个狗。",
+          "pinyin": "Wǒ jiā yǒu yí gè gǒu.",
+          "vi": "Nhà tôi có một con chó.",
+          "en": "We have a dog."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"cẩu\". Người bản ngữ hay dùng lượng từ 只 (zhī) cho con vật; ở đây tạm dùng 个.",
+        "en": "Natives often use 只 for animals."
+      }
+    },
+    {
+      "id": "zh.hsk1.mao",
+      "conceptId": "cat",
+      "hanzi": "猫",
+      "pinyin": "māo",
+      "hanViet": "miêu",
+      "vi": "con mèo",
+      "en": "cat",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我妹妹很爱猫。",
+          "pinyin": "Wǒ mèimei hěn ài māo.",
+          "vi": "Em gái tôi rất yêu mèo.",
+          "en": "My little sister loves cats."
+        }
+      ],
+      "bridge": {
+        "vi": "Đọc \"mão\", giống tiếng mèo kêu.",
+        "en": "Sounds like a meow."
+      }
+    },
+    {
+      "id": "zh.hsk1.ai",
+      "conceptId": "love",
+      "hanzi": "爱",
+      "pinyin": "ài",
+      "hanViet": "ái",
+      "vi": "yêu",
+      "en": "to love",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我爱我的家。",
+          "pinyin": "Wǒ ài wǒ de jiā.",
+          "vi": "Tôi yêu gia đình tôi.",
+          "en": "I love my family."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"ái\" như ái mộ.",
+        "en": "Sino-Vietnamese \"ái\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.shei",
+      "conceptId": "who",
+      "hanzi": "谁",
+      "pinyin": "shéi",
+      "hanViet": "thùy",
+      "vi": "ai",
+      "en": "who",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他是谁？",
+          "pinyin": "Tā shì shéi?",
+          "vi": "Anh ấy là ai?",
+          "en": "Who is he?"
+        }
+      ],
+      "bridge": {
+        "vi": "Như 什么: đặt 谁 vào đúng chỗ của câu trả lời, không đảo trật tự.",
+        "en": "Stays where the answer goes."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk1.g.you",
+      "title": {
+        "vi": "có và không có: 有 / 没有",
+        "en": "Have and not have: 有 / 没有"
+      },
+      "pattern": "A 有 B · A 没有 B · A 有 B 吗？",
+      "explain": {
+        "vi": "有 vừa là \"có\" (sở hữu), vừa là \"ở đâu có gì\". Phủ định của 有 là 没有, KHÔNG bao giờ nói 不有.",
+        "en": "有 means \"have\" or \"there is\". The negative is always 没有, never 不有."
+      },
+      "examples": [
+        {
+          "text": "我有一个姐姐。",
+          "pinyin": "Wǒ yǒu yí gè jiějie.",
+          "vi": "Tôi có một chị gái.",
+          "en": "I have an older sister."
+        },
+        {
+          "text": "他没有妹妹。",
+          "pinyin": "Tā méiyǒu mèimei.",
+          "vi": "Anh ấy không có em gái.",
+          "en": "He doesn't have a younger sister."
+        },
+        {
+          "text": "你家有狗吗？",
+          "pinyin": "Nǐ jiā yǒu gǒu ma?",
+          "vi": "Nhà bạn có chó không?",
+          "en": "Do you have a dog?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我",
+          "after": "弟弟。",
+          "answer": "没有",
+          "options": [
+            "没有",
+            "不有",
+            "不是"
+          ],
+          "vi": "Tôi không có em trai.",
+          "en": "I don't have a younger brother."
+        },
+        {
+          "type": "cloze",
+          "before": "你",
+          "after": "哥哥吗？",
+          "answer": "有",
+          "options": [
+            "有",
+            "是",
+            "在"
+          ],
+          "vi": "Bạn có anh trai không?",
+          "en": "Do you have an older brother?"
+        },
+        {
+          "type": "order",
+          "text": "我有两个妹妹。",
+          "vi": "Tôi có hai em gái.",
+          "en": "I have two younger sisters."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.liangci",
+      "title": {
+        "vi": "Số + lượng từ + danh từ",
+        "en": "Number + measure word + noun"
+      },
+      "pattern": "một + 个 + 姐姐 · 两 + 个 + 哥哥 · 几 + 口 + 人",
+      "explain": {
+        "vi": "Giống tiếng Việt \"một CON mèo\", tiếng Trung luôn đặt lượng từ giữa số và danh từ. 个 dùng chung nhiều nhất. Đếm người trong nhà dùng 口. Số 2 khi đếm là 两, không phải 二.",
+        "en": "A measure word always sits between number and noun. 个 is the default; 口 counts family members; 2 is 两 here."
+      },
+      "examples": [
+        {
+          "text": "你家有几口人？",
+          "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+          "vi": "Nhà bạn có mấy người?",
+          "en": "How many people are in your family?"
+        },
+        {
+          "text": "我家有五口人。",
+          "pinyin": "Wǒ jiā yǒu wǔ kǒu rén.",
+          "vi": "Nhà tôi có năm người.",
+          "en": "There are five people in my family."
+        },
+        {
+          "text": "她有两个儿子。",
+          "pinyin": "Tā yǒu liǎng gè érzi.",
+          "vi": "Chị ấy có hai con trai.",
+          "en": "She has two sons."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我有一",
+          "after": "哥哥。",
+          "answer": "个",
+          "options": [
+            "个",
+            "口",
+            "岁"
+          ],
+          "vi": "Tôi có một anh trai.",
+          "en": "I have an older brother."
+        },
+        {
+          "type": "cloze",
+          "before": "我有",
+          "after": "个妹妹。",
+          "answer": "两",
+          "options": [
+            "两",
+            "二"
+          ],
+          "vi": "Tôi có hai em gái.",
+          "en": "I have two younger sisters."
+        },
+        {
+          "type": "cloze",
+          "before": "你家有几",
+          "after": "人？",
+          "answer": "口",
+          "options": [
+            "口",
+            "个",
+            "岁"
+          ],
+          "vi": "Nhà bạn có mấy người?",
+          "en": "How many people are in your family?"
+        },
+        {
+          "type": "order",
+          "text": "我家有三口人。",
+          "vi": "Nhà tôi có ba người.",
+          "en": "There are three people in my family."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.shei",
+      "title": {
+        "vi": "Hỏi ai: 谁 và nối bằng 和",
+        "en": "Asking who: 谁, joining with 和"
+      },
+      "pattern": "A 是谁？ → A 是 + người · 谁是 A？ · danh từ + 和 + danh từ",
+      "explain": {
+        "vi": "谁 (ai) đứng đúng chỗ của câu trả lời, giống tiếng Việt: \"Anh ấy là ai?\" → 他是谁？ 和 chỉ nối hai danh từ: 爸爸和妈妈.",
+        "en": "谁 takes the place of the answer. 和 joins nouns only."
+      },
+      "examples": [
+        {
+          "text": "她是谁？",
+          "pinyin": "Tā shì shéi?",
+          "vi": "Cô ấy là ai?",
+          "en": "Who is she?"
+        },
+        {
+          "text": "她是我姐姐。",
+          "pinyin": "Tā shì wǒ jiějie.",
+          "vi": "Cô ấy là chị tôi.",
+          "en": "She is my older sister."
+        },
+        {
+          "text": "我和我弟弟都是学生。",
+          "pinyin": "Wǒ hé wǒ dìdi dōu shì xuésheng.",
+          "vi": "Tôi và em trai đều là học sinh.",
+          "en": "My brother and I are both students."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "他是",
+          "after": "？",
+          "answer": "谁",
+          "options": [
+            "谁",
+            "什么",
+            "哪"
+          ],
+          "vi": "Anh ấy là ai?",
+          "en": "Who is he?"
+        },
+        {
+          "type": "cloze",
+          "before": "爸爸",
+          "after": "妈妈都是医生。",
+          "answer": "和",
+          "options": [
+            "和",
+            "也",
+            "都"
+          ],
+          "vi": "Bố và mẹ đều là bác sĩ.",
+          "en": "Dad and mum are both doctors."
+        },
+        {
+          "type": "order",
+          "text": "他是我爸爸。",
+          "vi": "Ông ấy là bố tôi.",
+          "en": "He is my dad."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk1.r.jia-dialogue",
+      "title": {
+        "vi": "Hội thoại: Nhà bạn có mấy người?",
+        "en": "Dialogue: How many in your family?"
+      },
+      "lines": [
+        {
+          "text": "你家有几口人？",
+          "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+          "vi": "Nhà bạn có mấy người?",
+          "en": "How many people are in your family?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "我家有五口人。",
+          "pinyin": "Wǒ jiā yǒu wǔ kǒu rén.",
+          "vi": "Nhà mình có năm người.",
+          "en": "Five.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "你有哥哥吗？",
+          "pinyin": "Nǐ yǒu gēge ma?",
+          "vi": "Bạn có anh trai không?",
+          "en": "Do you have an older brother?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "没有。我有一个姐姐和一个弟弟。",
+          "pinyin": "Méiyǒu. Wǒ yǒu yí gè jiějie hé yí gè dìdi.",
+          "vi": "Không. Mình có một chị gái và một em trai.",
+          "en": "No. I have an older sister and a younger brother.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "你弟弟几岁？",
+          "pinyin": "Nǐ dìdi jǐ suì?",
+          "vi": "Em trai bạn mấy tuổi?",
+          "en": "How old is your little brother?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "他九岁。你呢？",
+          "pinyin": "Tā jiǔ suì. Nǐ ne?",
+          "vi": "Em ấy chín tuổi. Còn bạn?",
+          "en": "He's nine. And you?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "我家有三口人：爸爸、妈妈和我。",
+          "pinyin": "Wǒ jiā yǒu sān kǒu rén, bàba, māma hé wǒ.",
+          "vi": "Nhà mình có ba người: bố, mẹ và mình.",
+          "en": "Three: dad, mum and me.",
+          "speaker": "Minh"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Nhà Lan có mấy người?",
+            "en": "How many people are in Lan's family?"
+          },
+          "options": [
+            {
+              "vi": "Ba",
+              "en": "Three"
+            },
+            {
+              "vi": "Năm",
+              "en": "Five"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Lan có anh trai không?",
+            "en": "Does Lan have an older brother?"
+          },
+          "options": [
+            {
+              "vi": "Có",
+              "en": "Yes"
+            },
+            {
+              "vi": "Không",
+              "en": "No"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Em trai Lan mấy tuổi?",
+            "en": "How old is Lan's brother?"
+          },
+          "options": [
+            {
+              "vi": "Chín",
+              "en": "Nine"
+            },
+            {
+              "vi": "Năm",
+              "en": "Five"
+            },
+            {
+              "vi": "Tám",
+              "en": "Eight"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.r.wo-jia",
+      "title": {
+        "vi": "Nhà tôi",
+        "en": "My family"
+      },
+      "lines": [
+        {
+          "text": "我是中国人，我是学生。",
+          "pinyin": "Wǒ shì Zhōngguó rén, wǒ shì xuésheng.",
+          "vi": "Tôi là người Trung Quốc, tôi là sinh viên.",
+          "en": "I'm Chinese and I'm a student."
+        },
+        {
+          "text": "我家有四口人。",
+          "pinyin": "Wǒ jiā yǒu sì kǒu rén.",
+          "vi": "Nhà tôi có bốn người.",
+          "en": "There are four people in my family."
+        },
+        {
+          "text": "爸爸是医生，妈妈是老师。",
+          "pinyin": "Bàba shì yīshēng, māma shì lǎoshī.",
+          "vi": "Bố là bác sĩ, mẹ là giáo viên.",
+          "en": "Dad is a doctor, mum is a teacher."
+        },
+        {
+          "text": "我有一个妹妹，她六岁。",
+          "pinyin": "Wǒ yǒu yí gè mèimei, tā liù suì.",
+          "vi": "Tôi có một em gái, em ấy sáu tuổi.",
+          "en": "I have a little sister, she is six."
+        },
+        {
+          "text": "我们家有一个狗。我很爱我的家。",
+          "pinyin": "Wǒmen jiā yǒu yí gè gǒu. Wǒ hěn ài wǒ de jiā.",
+          "vi": "Nhà chúng tôi có một con chó. Tôi rất yêu gia đình mình.",
+          "en": "We have a dog. I love my family."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Mẹ của bạn ấy làm nghề gì?",
+            "en": "What does the writer's mum do?"
+          },
+          "options": [
+            {
+              "vi": "Bác sĩ",
+              "en": "Doctor"
+            },
+            {
+              "vi": "Giáo viên",
+              "en": "Teacher"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Em gái mấy tuổi?",
+            "en": "How old is his sister?"
+          },
+          "options": [
+            {
+              "vi": "Sáu",
+              "en": "Six"
+            },
+            {
+              "vi": "Bốn",
+              "en": "Four"
+            },
+            {
+              "vi": "Mười",
+              "en": "Ten"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

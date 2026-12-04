@@ -1,0 +1,818 @@
+{
+  "id": "es.a1.u03",
+  "lang": "es",
+  "level": "A1",
+  "unit": 3,
+  "title": {
+    "vi": "Gia đình",
+    "en": "Family"
+  },
+  "words": [
+    {
+      "id": "es.a1.familia",
+      "conceptId": "family",
+      "word": "familia",
+      "vi": "gia đình",
+      "en": "family",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi familia es pequeña.",
+          "vi": "Gia đình tôi nhỏ.",
+          "en": "My family is small."
+        }
+      ],
+      "article": "la"
+    },
+    {
+      "id": "es.a1.padre",
+      "conceptId": "father",
+      "word": "padre",
+      "vi": "bố",
+      "en": "father",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi padre es profesor.",
+          "vi": "Bố tôi là giáo viên.",
+          "en": "My father is a teacher."
+        }
+      ],
+      "article": "el",
+      "gender": "m",
+      "bridge": {
+        "vi": "Nói thân mật: papá. Los padres = bố mẹ.",
+        "en": "Informal: papá. Los padres = parents."
+      }
+    },
+    {
+      "id": "es.a1.madre",
+      "conceptId": "mother",
+      "word": "madre",
+      "vi": "mẹ",
+      "en": "mother",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi madre es médica.",
+          "vi": "Mẹ tôi là bác sĩ.",
+          "en": "My mother is a doctor."
+        }
+      ],
+      "article": "la",
+      "gender": "f",
+      "bridge": {
+        "vi": "Nói thân mật: mamá.",
+        "en": "Informal: mamá."
+      }
+    },
+    {
+      "id": "es.a1.hermano",
+      "conceptId": "brother",
+      "word": "hermano",
+      "vi": "anh trai, em trai",
+      "en": "brother",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Tengo un hermano.",
+          "vi": "Tôi có một anh (em) trai.",
+          "en": "I have a brother."
+        }
+      ],
+      "article": "el",
+      "bridge": {
+        "vi": "Tiếng Tây Ban Nha không phân anh hay em: hermano mayor (anh), hermano menor (em).",
+        "en": "Older: mayor, younger: menor."
+      }
+    },
+    {
+      "id": "es.a1.hermana",
+      "conceptId": "sister",
+      "word": "hermana",
+      "vi": "chị gái, em gái",
+      "en": "sister",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi hermana vive en China.",
+          "vi": "Chị gái tôi sống ở Trung Quốc.",
+          "en": "My sister lives in China."
+        }
+      ],
+      "article": "la"
+    },
+    {
+      "id": "es.a1.hijo",
+      "conceptId": "son",
+      "word": "hijo",
+      "vi": "con trai",
+      "en": "son",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Su hijo tiene cinco años.",
+          "vi": "Con trai anh ấy năm tuổi.",
+          "en": "His son is five."
+        }
+      ],
+      "article": "el",
+      "bridge": {
+        "vi": "Los hijos = các con (cả trai lẫn gái).",
+        "en": "Los hijos = children."
+      }
+    },
+    {
+      "id": "es.a1.hija",
+      "conceptId": "daughter",
+      "word": "hija",
+      "vi": "con gái",
+      "en": "daughter",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Tengo dos hijas.",
+          "vi": "Tôi có hai con gái.",
+          "en": "I have two daughters."
+        }
+      ],
+      "article": "la"
+    },
+    {
+      "id": "es.a1.abuelo",
+      "conceptId": "grandfather",
+      "word": "abuelo",
+      "vi": "ông",
+      "en": "grandfather",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi abuelo tiene setenta años.",
+          "vi": "Ông tôi bảy mươi tuổi.",
+          "en": "My grandfather is seventy."
+        }
+      ],
+      "article": "el"
+    },
+    {
+      "id": "es.a1.abuela",
+      "conceptId": "grandmother",
+      "word": "abuela",
+      "vi": "bà",
+      "en": "grandmother",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi abuela vive con nosotros.",
+          "vi": "Bà tôi sống với chúng tôi.",
+          "en": "My grandmother lives with us."
+        }
+      ],
+      "article": "la"
+    },
+    {
+      "id": "es.a1.marido",
+      "conceptId": "husband",
+      "word": "marido",
+      "vi": "chồng",
+      "en": "husband",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Su marido es chino.",
+          "vi": "Chồng cô ấy là người Trung Quốc.",
+          "en": "Her husband is Chinese."
+        }
+      ],
+      "article": "el"
+    },
+    {
+      "id": "es.a1.mujer",
+      "conceptId": "wife",
+      "word": "mujer",
+      "vi": "vợ; phụ nữ",
+      "en": "wife; woman",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi mujer se llama Hoa.",
+          "vi": "Vợ tôi tên Hoa.",
+          "en": "My wife is called Hoa."
+        }
+      ],
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a1.mi",
+      "conceptId": "my",
+      "word": "mi",
+      "vi": "của tôi",
+      "en": "my",
+      "pos": "other",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi padre trabaja mucho.",
+          "vi": "Bố tôi làm việc nhiều.",
+          "en": "My father works a lot."
+        }
+      ],
+      "bridge": {
+        "vi": "Đứng TRƯỚC danh từ: mi casa = nhà tôi. Số nhiều: mis hermanos.",
+        "en": "Before the noun. Plural: mis."
+      }
+    },
+    {
+      "id": "es.a1.tu-pos",
+      "conceptId": "your",
+      "word": "tu",
+      "vi": "của bạn",
+      "en": "your",
+      "pos": "other",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿Cómo se llama tu madre?",
+          "vi": "Mẹ bạn tên gì?",
+          "en": "What's your mother's name?"
+        }
+      ],
+      "bridge": {
+        "vi": "tu (của bạn) không có dấu; tú (bạn) có dấu.",
+        "en": "tu = your, tú = you."
+      }
+    },
+    {
+      "id": "es.a1.su",
+      "conceptId": "his-her",
+      "word": "su",
+      "vi": "của anh ấy, cô ấy, họ",
+      "en": "his, her, their",
+      "pos": "other",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Ana vive con su abuela.",
+          "vi": "Ana sống với bà của cô ấy.",
+          "en": "Ana lives with her grandmother."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.nuestro",
+      "conceptId": "our",
+      "word": "nuestro",
+      "vi": "của chúng tôi",
+      "en": "our",
+      "pos": "other",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Nuestra familia es grande.",
+          "vi": "Gia đình chúng tôi đông.",
+          "en": "Our family is big."
+        }
+      ],
+      "bridge": {
+        "vi": "Đổi theo danh từ: nuestro padre, nuestra madre.",
+        "en": "Agrees: nuestro / nuestra."
+      }
+    },
+    {
+      "id": "es.a1.y",
+      "conceptId": "and",
+      "word": "y",
+      "vi": "và",
+      "en": "and",
+      "pos": "other",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Tengo un hermano y una hermana.",
+          "vi": "Tôi có một anh trai và một chị gái.",
+          "en": "I have a brother and a sister."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.con",
+      "conceptId": "with",
+      "word": "con",
+      "vi": "với, cùng",
+      "en": "with",
+      "pos": "other",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Vivo con mis padres.",
+          "vi": "Tôi sống với bố mẹ.",
+          "en": "I live with my parents."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.hay",
+      "conceptId": "there-is",
+      "word": "hay",
+      "vi": "có (ở đâu đó có ...)",
+      "en": "there is, there are",
+      "pos": "other",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "En mi familia hay cinco personas.",
+          "vi": "Nhà tôi có năm người.",
+          "en": "There are five people in my family."
+        }
+      ],
+      "bridge": {
+        "vi": "Đọc là \"ai\". Dùng cho số ít lẫn số nhiều.",
+        "en": "Pronounced \"eye\". Singular and plural."
+      }
+    },
+    {
+      "id": "es.a1.perro",
+      "conceptId": "dog",
+      "word": "perro",
+      "vi": "con chó",
+      "en": "dog",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Tenemos un perro.",
+          "vi": "Chúng tôi có một con chó.",
+          "en": "We have a dog."
+        }
+      ],
+      "article": "el",
+      "bridge": {
+        "vi": "rr rung lưỡi mạnh, như ở phần phát âm.",
+        "en": "Rolled rr."
+      }
+    },
+    {
+      "id": "es.a1.gato",
+      "conceptId": "cat",
+      "word": "gato",
+      "vi": "con mèo",
+      "en": "cat",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "El gato de mi abuela es negro.",
+          "vi": "Con mèo của bà tôi màu đen.",
+          "en": "My grandmother's cat is black."
+        }
+      ],
+      "article": "el"
+    },
+    {
+      "id": "es.a1.casado",
+      "conceptId": "married",
+      "word": "casado",
+      "vi": "đã kết hôn",
+      "en": "married",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi hermano está casado.",
+          "vi": "Anh trai tôi đã lập gia đình.",
+          "en": "My brother is married."
+        }
+      ],
+      "bridge": {
+        "vi": "Dùng estar: estoy casado / casada.",
+        "en": "Used with estar."
+      }
+    },
+    {
+      "id": "es.a1.quien",
+      "conceptId": "who",
+      "word": "quién",
+      "vi": "ai",
+      "en": "who",
+      "pos": "pronoun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿Quién es él?",
+          "vi": "Anh ấy là ai?",
+          "en": "Who is he?"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.a1.g.posesivos",
+      "title": {
+        "vi": "Tính từ sở hữu: mi, tu, su",
+        "en": "Possessives: mi, tu, su"
+      },
+      "pattern": "mi / tu / su + danh từ · mis / tus / sus + danh từ số nhiều",
+      "explain": {
+        "vi": "Tiếng Việt nói \"mẹ tôi\", tiếng Tây Ban Nha đặt \"của tôi\" lên TRƯỚC: mi madre. Danh từ số nhiều thì thêm -s: mis padres. su dùng cho anh ấy, cô ấy, họ và cả \"ngài\".",
+        "en": "Possessives go before the noun and add -s for plurals. su covers his, her, their and formal your."
+      },
+      "examples": [
+        {
+          "text": "Mi madre es profesora.",
+          "vi": "Mẹ tôi là giáo viên.",
+          "en": "My mother is a teacher."
+        },
+        {
+          "text": "¿Dónde viven tus padres?",
+          "vi": "Bố mẹ bạn sống ở đâu?",
+          "en": "Where do your parents live?"
+        },
+        {
+          "text": "Pablo y su hermana son españoles.",
+          "vi": "Pablo và chị gái anh ấy là người Tây Ban Nha.",
+          "en": "Pablo and his sister are Spanish."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": " padres viven en Hanói.",
+          "answer": "Mis",
+          "options": [
+            "Mis",
+            "Mi"
+          ],
+          "vi": "Bố mẹ tôi sống ở Hà Nội.",
+          "en": "My parents live in Hanoi."
+        },
+        {
+          "type": "cloze",
+          "before": "Ana vive con ",
+          "after": " abuela.",
+          "answer": "su",
+          "options": [
+            "su",
+            "tu",
+            "mi"
+          ],
+          "vi": "Ana sống với bà của cô ấy.",
+          "en": "Ana lives with her grandmother."
+        },
+        {
+          "type": "order",
+          "text": "Mi hermano es médico.",
+          "vi": "Anh trai tôi là bác sĩ.",
+          "en": "My brother is a doctor."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.hay",
+      "title": {
+        "vi": "hay: có (bao nhiêu người, vật)",
+        "en": "hay: there is / there are"
+      },
+      "pattern": "hay + số / un, una + danh từ · ¿Cuántos ... hay?",
+      "explain": {
+        "vi": "hay nghĩa là \"có\" theo kiểu tồn tại: ở đâu đó có cái gì. Không đổi dạng, số ít hay số nhiều đều là hay. Muốn nói \"tôi có\" (sở hữu) thì dùng tener.",
+        "en": "hay means \"there is/are\" and never changes. For possession use tener."
+      },
+      "examples": [
+        {
+          "text": "En mi familia hay cuatro personas.",
+          "vi": "Nhà tôi có bốn người.",
+          "en": "There are four people in my family."
+        },
+        {
+          "text": "¿Cuántas personas hay en tu familia?",
+          "vi": "Nhà bạn có mấy người?",
+          "en": "How many people are in your family?"
+        },
+        {
+          "text": "Hay un perro y dos gatos.",
+          "vi": "Có một con chó và hai con mèo.",
+          "en": "There is a dog and two cats."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "En mi familia ",
+          "after": " cinco personas.",
+          "answer": "hay",
+          "options": [
+            "hay",
+            "es",
+            "tiene"
+          ],
+          "vi": "Nhà tôi có năm người.",
+          "en": "There are five people in my family."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": " dos hermanas.",
+          "answer": "Tengo",
+          "options": [
+            "Tengo",
+            "Hay"
+          ],
+          "vi": "Tôi có hai chị em gái.",
+          "en": "I have two sisters."
+        },
+        {
+          "type": "order",
+          "text": "Hay tres personas en mi familia.",
+          "vi": "Nhà tôi có ba người.",
+          "en": "There are three people in my family."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.plural",
+      "title": {
+        "vi": "Số nhiều của danh từ",
+        "en": "Plural nouns"
+      },
+      "pattern": "nguyên âm + s: hermano → hermanos · phụ âm + es: profesor → profesores",
+      "explain": {
+        "vi": "Từ kết thúc bằng nguyên âm thêm -s, bằng phụ âm thêm -es. Mạo từ cũng đổi: el → los, la → las. Nhóm có cả nam và nữ dùng dạng giống đực: los padres là bố mẹ, los hermanos là anh chị em.",
+        "en": "Add -s after a vowel, -es after a consonant. Mixed groups take the masculine form."
+      },
+      "examples": [
+        {
+          "text": "Tengo dos hermanos.",
+          "vi": "Tôi có hai anh em.",
+          "en": "I have two siblings."
+        },
+        {
+          "text": "Mis padres son profesores.",
+          "vi": "Bố mẹ tôi là giáo viên.",
+          "en": "My parents are teachers."
+        },
+        {
+          "text": "Los abuelos de Ana viven en España.",
+          "vi": "Ông bà của Ana sống ở Tây Ban Nha.",
+          "en": "Ana's grandparents live in Spain."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Tengo tres ",
+          "after": ".",
+          "answer": "hijos",
+          "options": [
+            "hijos",
+            "hijo"
+          ],
+          "vi": "Tôi có ba con.",
+          "en": "I have three children."
+        },
+        {
+          "type": "cloze",
+          "before": "Ellos son ",
+          "after": ".",
+          "answer": "profesores",
+          "options": [
+            "profesores",
+            "profesors"
+          ],
+          "vi": "Họ là giáo viên.",
+          "en": "They are teachers."
+        },
+        {
+          "type": "order",
+          "text": "Mis abuelos viven con nosotros.",
+          "vi": "Ông bà tôi sống với chúng tôi.",
+          "en": "My grandparents live with us."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.a1.r.familia-dialogo",
+      "title": {
+        "vi": "Hội thoại: Ảnh gia đình",
+        "en": "Dialogue: A family photo"
+      },
+      "lines": [
+        {
+          "text": "¿Quién es él?",
+          "vi": "Đây là ai vậy?",
+          "en": "Who is he?",
+          "speaker": "Pablo"
+        },
+        {
+          "text": "Es mi padre. Es médico.",
+          "vi": "Bố mình đấy. Bố là bác sĩ.",
+          "en": "That's my father. He's a doctor.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "¿Y ella es tu madre?",
+          "vi": "Còn cô này là mẹ bạn à?",
+          "en": "And is she your mother?",
+          "speaker": "Pablo"
+        },
+        {
+          "text": "Sí, y ella es mi hermana Mai.",
+          "vi": "Ừ, còn đây là em gái mình, Mai.",
+          "en": "Yes, and this is my sister Mai.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "¿Cuántos años tiene Mai?",
+          "vi": "Mai mấy tuổi?",
+          "en": "How old is Mai?",
+          "speaker": "Pablo"
+        },
+        {
+          "text": "Tiene diez años. ¿Tienes hermanos?",
+          "vi": "Em ấy mười tuổi. Bạn có anh chị em không?",
+          "en": "She is ten. Do you have siblings?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "No, pero tengo un perro.",
+          "vi": "Không, nhưng mình có một con chó.",
+          "en": "No, but I have a dog.",
+          "speaker": "Pablo"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Bố của Lan làm nghề gì?",
+            "en": "What is Lan's father's job?"
+          },
+          "options": [
+            {
+              "vi": "Giáo viên",
+              "en": "Teacher"
+            },
+            {
+              "vi": "Bác sĩ",
+              "en": "Doctor"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Mai bao nhiêu tuổi?",
+            "en": "How old is Mai?"
+          },
+          "options": [
+            {
+              "vi": "Mười tuổi",
+              "en": "Ten"
+            },
+            {
+              "vi": "Hai tuổi",
+              "en": "Two"
+            },
+            {
+              "vi": "Năm tuổi",
+              "en": "Five"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Pablo có anh chị em không?",
+            "en": "Does Pablo have siblings?"
+          },
+          "options": [
+            {
+              "vi": "Có",
+              "en": "Yes"
+            },
+            {
+              "vi": "Không",
+              "en": "No"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.r.familia-ana",
+      "title": {
+        "vi": "Gia đình của Ana",
+        "en": "Ana's family"
+      },
+      "lines": [
+        {
+          "text": "Me llamo Ana y soy española.",
+          "vi": "Tôi tên Ana, tôi là người Tây Ban Nha.",
+          "en": "My name is Ana and I'm Spanish."
+        },
+        {
+          "text": "En mi familia hay cinco personas.",
+          "vi": "Nhà tôi có năm người.",
+          "en": "There are five people in my family."
+        },
+        {
+          "text": "Mi padre trabaja en un hospital y mi madre es profesora.",
+          "vi": "Bố tôi làm ở bệnh viện, mẹ tôi là giáo viên.",
+          "en": "My father works in a hospital and my mother is a teacher."
+        },
+        {
+          "text": "Tengo dos hermanos.",
+          "vi": "Tôi có hai anh em trai.",
+          "en": "I have two brothers."
+        },
+        {
+          "text": "Mi abuela también vive con nosotros.",
+          "vi": "Bà tôi cũng sống với chúng tôi.",
+          "en": "My grandmother also lives with us."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Nhà Ana có mấy người?",
+            "en": "How many people are in Ana's family?"
+          },
+          "options": [
+            {
+              "vi": "Bốn",
+              "en": "Four"
+            },
+            {
+              "vi": "Năm",
+              "en": "Five"
+            },
+            {
+              "vi": "Sáu",
+              "en": "Six"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Ai sống cùng gia đình Ana?",
+            "en": "Who lives with Ana's family?"
+          },
+          "options": [
+            {
+              "vi": "Ông",
+              "en": "Grandfather"
+            },
+            {
+              "vi": "Bà",
+              "en": "Grandmother"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
