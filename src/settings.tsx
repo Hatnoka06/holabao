@@ -11,12 +11,17 @@ type Settings = {
   setTheme: (mode: ThemeMode) => void
   toneColors: boolean
   setToneColors: (on: boolean) => void
+  study: Study
+  setStudy: (study: Study) => void
   goal: number
   setGoal: (goal: number) => void
   show: Show
   setShow: (show: Show) => void
   t: (key: Key) => string
 }
+
+/** Thứ tiếng đang học: quyết định màu nhấn và linh vật */
+export type Study = 'es' | 'zh'
 
 /** "Ngôn ngữ hiển thị" (SPEC 4.4) */
 export type Show = { vi: boolean; en: boolean; pinyin: boolean; hanViet: boolean; twin: boolean; bridge: boolean }
@@ -39,6 +44,8 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
 
   const [goal, setGoal] = useState(() => Number(read('holabao.goal')) || 10)
   const [show, setShow] = useState(readShow)
+  const [study, setStudy] = useState<Study>(() => (read('holabao.study') === 'es' ? 'es' : 'zh'))
+  useEffect(() => write('holabao.study', study), [study])
 
   useEffect(() => write('holabao.goal', String(goal)), [goal])
   useEffect(() => write('holabao.show', JSON.stringify(show)), [show])
@@ -56,7 +63,7 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
   const t = (key: Key) => dictionaries[lang][key]
 
   return (
-    <Context value={{ lang, setLang, theme, setTheme, toneColors, setToneColors, goal, setGoal, show, setShow, t }}>
+    <Context value={{ lang, setLang, theme, setTheme, toneColors, setToneColors, study, setStudy, goal, setGoal, show, setShow, t }}>
       {children}
     </Context>
   )

@@ -1,5 +1,6 @@
 import { twin, type Entry } from '../content'
 import { useSettings } from '../settings'
+import { Mascot } from './Art'
 import Pinyin from './Pinyin'
 import Speak from './Speak'
 
@@ -26,7 +27,7 @@ export default function WordCard({ entry }: { entry: Entry }) {
   const other = show.twin ? twin(entry) : undefined
   return (
     <div className="flex flex-col items-center gap-2 text-center">
-      <span className={`rounded-full px-3 py-1 text-sm font-bold text-ink-on-color ${entry.lang === 'es' ? 'bg-es' : 'bg-zh'}`}>
+      <span className={`rounded-full px-3 py-1 text-sm font-bold text-on-accent ${entry.lang === 'es' ? 'bg-spanish' : 'bg-chinese'}`}>
         {entry.levelLabel}
       </span>
       <Term entry={entry} />
@@ -49,7 +50,12 @@ export default function WordCard({ entry }: { entry: Entry }) {
           <Speak text={example.text} lang={entry.lang} />
         </div>
       ))}
-      {show.bridge && word.bridge?.[lang] && <p className="rounded-2xl bg-en/15 p-3">{t('bridge')}: {word.bridge[lang]}</p>}
+      {show.bridge && word.bridge?.[lang] && (
+        <p className="flex items-center gap-2 rounded-2xl bg-accent/15 p-3 text-left">
+          <Mascot lang={entry.lang} mood="wink" size={48} />
+          <span>{t('bridge')}: {word.bridge[lang]}</span>
+        </p>
+      )}
       {other && (
         <p>
           {t(other.lang === 'es' ? 'spanish' : 'chinese')}: <b lang={htmlLang(other.lang)}>{other.display}</b>
@@ -57,7 +63,7 @@ export default function WordCard({ entry }: { entry: Entry }) {
       )}
       {word.needsReview && (
         <p className="flex items-center gap-2 text-sm">
-          <span className="size-2 rounded-full bg-primary" />
+          <span className="size-2 rounded-full bg-accent" />
           {t('draft')}
         </p>
       )}

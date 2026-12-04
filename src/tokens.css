@@ -1,0 +1,74 @@
+/* TỰ SINH từ brand/tokens.json bằng `npm run tokens`. Không sửa tay. */
+:root {
+  --c-bg: #FFF9F2;
+  --c-bg-light: #FFF9F2;
+  --c-bg-dark: #1F1B24;
+  --c-surface: #FFFFFF;
+  --c-surface-light: #FFFFFF;
+  --c-surface-dark: #2A2430;
+  --c-text: #4A3630;
+  --c-text-light: #4A3630;
+  --c-text-dark: #F2EFEA;
+  --c-text-muted: #7A6660;
+  --c-text-muted-light: #7A6660;
+  --c-text-muted-dark: #BDB2AC;
+  --c-outline: #5A3E36;
+  --c-primary: #FF8A65;
+  --c-primary-text: #8F3A20;
+  --c-bao: #FFF6EC;
+  --c-churro: #FFC56B;
+  --c-spanish: #E8962E;
+  --c-chinese: #F2708A;
+  --c-english: #5B7FE0;
+  --c-blush: #FF9EAA;
+  --c-tint-pink: #FFE9EE;
+  --c-tint-butter: #FFF1D6;
+  --c-tint-mint: #E9F6EF;
+  --c-tint-sky: #EAF0FF;
+  --c-tint-lilac: #E9E6F7;
+  --c-tint-peach: #FFE6DC;
+  --c-correct: #4CB782;
+  --c-wrong: #E5534B;
+  --c-tone-1: #E5534B;
+  --c-tone-2: #E8962E;
+  --c-tone-3: #3E9B6A;
+  --c-tone-4: #3F62C4;
+  --c-tone-5: #8C8C8C;
+}
+:root.dark {
+  --c-bg: #1F1B24;
+  --c-surface: #2A2430;
+  --c-text: #F2EFEA;
+  --c-text-muted: #BDB2AC;
+}
+@theme inline {
+  --color-bg: var(--c-bg);
+  --color-surface: var(--c-surface);
+  --color-text: var(--c-text);
+  --color-text-muted: var(--c-text-muted);
+  --color-outline: var(--c-outline);
+  --color-primary: var(--c-primary);
+  --color-primary-text: var(--c-primary-text);
+  --color-bao: var(--c-bao);
+  --color-churro: var(--c-churro);
+  --color-spanish: var(--c-spanish);
+  --color-chinese: var(--c-chinese);
+  --color-english: var(--c-english);
+  --color-blush: var(--c-blush);
+  --color-tint-pink: var(--c-tint-pink);
+  --color-tint-butter: var(--c-tint-butter);
+  --color-tint-mint: var(--c-tint-mint);
+  --color-tint-sky: var(--c-tint-sky);
+  --color-tint-lilac: var(--c-tint-lilac);
+  --color-tint-peach: var(--c-tint-peach);
+  --color-correct: var(--c-correct);
+  --color-wrong: var(--c-wrong);
+  --color-tone-1: var(--c-tone-1);
+  --color-tone-2: var(--c-tone-2);
+  --color-tone-3: var(--c-tone-3);
+  --color-tone-4: var(--c-tone-4);
+  --color-tone-5: var(--c-tone-5);
+  --radius-card: 28px;
+  --radius-tile: 24px;
+  --radius-button: 999px;
+}

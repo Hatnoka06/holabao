@@ -34,11 +34,23 @@ test('đổi sang tiếng Anh thì giao diện đổi và được ghi nhớ', (
   expect(document.documentElement.lang).toBe('en')
 })
 
-test('lộ trình có ES đến C2 và ZH đến HSK 6', () => {
+test('lộ trình theo thứ tiếng đang chọn: ZH đến HSK 6, ES đến C2', () => {
   open('/path')
-  for (const level of ['A1', 'B2', 'C2', 'HSK 1', 'HSK 6']) {
-    expect(screen.getByText(level)).toBeTruthy()
-  }
+  for (const level of ['HSK 1', 'HSK 6']) expect(screen.getByText(level)).toBeTruthy()
+  fireEvent.click(screen.getByRole('button', { name: 'Español' }))
+  for (const level of ['A1', 'B2', 'C2']) expect(screen.getByText(level)).toBeTruthy()
+  expect(localStorage.getItem('holabao.study')).toBe('es')
+})
+
+test('Hôm nay: một nút Học tiếp, không checkbox, ô hôm nay ghi chữ, linh vật đổi theo thứ tiếng', async () => {
+  open('/')
+  expect((await screen.findAllByRole('link', { name: 'Học tiếp' })).length).toBe(1)
+  expect(screen.queryByRole('checkbox')).toBeNull()
+  expect(document.querySelector('[aria-current="date"]')!.textContent).toContain('Hôm nay')
+  expect(document.querySelector('[data-art="mascots/bao-sleep"]')).toBeTruthy()
+  fireEvent.click(screen.getByRole('button', { name: 'Español' }))
+  expect(document.querySelector('[data-art="mascots/churro-sleep"]')).toBeTruthy()
+  expect(document.querySelector('[data-art="mascots/bao-sleep"]')).toBeNull()
 })
 
 test('tắt màu thanh điệu thì được ghi nhớ', () => {
@@ -49,7 +61,7 @@ test('tắt màu thanh điệu thì được ghi nhớ', () => {
 
 test('đường dẫn lạ quay về Hôm nay', async () => {
   open('/khong-co')
-  expect((await screen.findByRole('heading', { level: 1 })).textContent).toBe('Hôm nay')
+  expect(await screen.findByText('Kế hoạch hôm nay')).toBeTruthy()
 })
 
 test('học hết một bài từ đầu đến cuối', async () => {

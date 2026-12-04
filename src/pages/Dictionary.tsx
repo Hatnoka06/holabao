@@ -1,5 +1,6 @@
 import { useState } from 'react'
-import { Card, Page } from '../components/Page'
+import { Scene } from '../components/Art'
+import { Card, Empty, Page } from '../components/Page'
 import WordCard, { htmlLang, useMeaning } from '../components/WordCard'
 import Pinyin from '../components/Pinyin'
 import { entries } from '../content'
@@ -21,14 +22,14 @@ export default function Dictionary() {
   return (
     <Page title={t('dictionary')}>
       <input type="search" aria-label={t('search')} placeholder={t('search')} value={query} onChange={(e) => setQuery(e.target.value)} className="min-h-12 rounded-2xl border-2 border-line bg-card px-4" />
-      {found.length === 0 && <p>{t('noResult')}</p>}
+      {found.length === 0 && <Empty art={<Scene name="read-together" size={240} />} text={t('noResult')} />}
       <ul className="flex flex-col gap-2">
         {found.map(({ entry }) => (
           <li key={entry.id}>
             <Card>
               <details>
                 <summary className="flex min-h-11 cursor-pointer flex-wrap items-center gap-2">
-                  <span className={`size-3 rounded-full ${entry.lang === 'es' ? 'bg-es' : 'bg-zh'}`} />
+                  <span className={`size-3 rounded-full ${entry.lang === 'es' ? 'bg-spanish' : 'bg-chinese'}`} />
                   <b className="text-xl" lang={htmlLang(entry.lang)}>{entry.display}</b>
                   {'pinyin' in entry.word && <Pinyin text={entry.word.pinyin} />}
                   <span>{meaning(entry)}</span>

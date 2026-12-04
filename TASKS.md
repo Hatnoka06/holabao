@@ -9,15 +9,23 @@
 
 ## Giai đoạn 1: vỏ ứng dụng và schema
 - [x] React Router, 5 mục (Hôm nay/Lộ trình/Ôn tập/Từ điển/Hồ sơ), thanh dưới + thanh trái
-- [x] Bảng màu, font Nunito / Noto Sans SC / LXGW WenKai, màu thanh điệu đạt WCAG AA
+- [x] Bảng màu, font Nunito / Noto Sans SC / LXGW WenKai
+- [ ] Màu thanh điệu đạt WCAG AA (màu brand mới chưa đạt, chờ câu hỏi 8)
 - [x] i18n giao diện VI/EN, trang Cài đặt cơ bản
-- [x] Linh vật Bao và Churro (SVG, 5 trạng thái), logo
+- [x] Linh vật Bao và Churro, logo (đã thay bằng brand kit)
 - [x] PWA: manifest, icon, service worker, hướng dẫn thêm vào màn hình chính
 - [ ] Màn hình chờ riêng cho iPhone (apple-touch-startup-image)
 - [x] Schema Zod: từ ZH, từ ES, concept
 - [ ] Schema Zod: ngữ pháp, bài đọc, Unit, bài tập
 - [x] `validate:content`: trường bắt buộc, ID trùng, conceptId, mạo từ ES
 - [x] `validate:content`: pinyin-pro, dấu thanh, từ vượt cấp trong câu ví dụ
+
+## Làm lại giao diện theo brand kit (05/12/2026)
+- [x] tokens.json -> src/tokens.css, test chống lệch và chống mã màu viết tay
+- [x] Icon, linh vật, cảnh đôi, logo, icon PWA từ brand kit; đổi màu và linh vật theo ngôn ngữ
+- [x] Trang Hôm nay mới (một danh sách kế hoạch, một nút "Học tiếp", ô "Hôm nay"), menu 5 mục
+- [ ] Chủ dự án duyệt giao diện rồi mới đẩy lên web
+- [ ] Màn Luyện viết (làm cùng dạng 6, GĐ3): pointer events + touch-action none
 
 ## Giai đoạn 2: tài khoản, đồng bộ, SRS
 - [ ] Tạo Supabase project (chủ dự án), `.env.local`, biến môi trường Vercel

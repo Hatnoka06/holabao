@@ -9,3 +9,9 @@
 - Thẻ mới học xong đến hạn sau 1 ngày; FSRS mục tiêu ghi nhớ 0,9.
 - Thời gian học: mỗi bước tính tối đa 60 giây.
 - Vercel: project `holabao`, team Hobby "UniFlow"; GitHub App chỉ được truy cập repo `holabao`.
+- 05/12/2026, chủ dự án chốt: giao diện theo brand kit `brand/`; `tokens.json` là nguồn màu duy nhất (thay bảng màu cũ ở SPEC mục 6). Bản mẫu `docs/mockups/` không được duyệt.
+- `src/tokens.css` sinh từ `brand/tokens.json` bằng `npm run tokens`; có test chống lệch.
+- Linh vật, icon nhúng inline từ `public/brand/` (để dùng được font Fredoka/ZCOOL trong SVG).
+- Linh vật `worried`: từ 21:00 (còn dưới 3 giờ), chưa check-in và chuỗi đang > 0.
+- Chữ trên nút màu tiếng Trung dùng `color.bg.dark` để đạt tương phản.
+- Kế hoạch hôm nay sinh từ dữ liệu thật (thẻ đến hạn, từ mới); mục ôn chỉ hiện khi có thẻ.

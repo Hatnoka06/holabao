@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import { outline, primary } from '../components/button'
-import Mascot from '../components/Mascot'
+import { Mascot, Scene } from '../components/Art'
+import Loading from '../components/Loading'
 import { Card, Page } from '../components/Page'
 import Pinyin from '../components/Pinyin'
 import Speak from '../components/Speak'
@@ -42,12 +43,14 @@ export default function Lesson() {
   }, [unitId])
 
   if (!unit) return <Page title="404"><Link to="/path" className={primary}>{t('path')}</Link></Page>
-  if (!words) return null
+  if (!words) return <Loading />
   return (
-    <Page title={unit.title[ui]}>
-      {words.practice && <p>{t('limitReached')}</p>}
-      <Session words={words.list} />
-    </Page>
+    <div data-study={unit.lang}>
+      <Page title={unit.title[ui]} aside={<Mascot lang={unit.lang} mood="hello" size={64} />}>
+        {words.practice && <p>{t('limitReached')}</p>}
+        <Session words={words.list} />
+      </Page>
+    </div>
   )
 }
 
@@ -57,6 +60,9 @@ function Session({ words }: { words: Entry[] }) {
   const [index, setIndex] = useState(0)
   const [missed, setMissed] = useState<Set<string>>(new Set())
   const since = useRef(Date.now())
+  const wrongOnce = useRef(new Set<string>())
+  const wrongRow = useRef(0)
+  const [reaction, setReaction] = useState<Reaction>({ shy: false, comfort: false })
   useShortcuts()
 
   const step = steps[index]
@@ -71,6 +77,10 @@ function Session({ words }: { words: Entry[] }) {
 
   const answered = (entry: Entry, correct: boolean) => {
     void recordAttempt(entry.id, step.kind, correct, goal)
+    wrongRow.current = correct ? 0 : wrongRow.current + 1
+    const key = `${step.kind}:${entry.id}`
+    setReaction({ shy: !correct && wrongOnce.current.has(key), comfort: wrongRow.current >= 3 })
+    if (!correct) wrongOnce.current.add(key)
     if (correct) return
     setMissed((set) => new Set(set).add(entry.id))
     // Hỏi lại câu sai ở cuối bài (một lần cho mỗi từ và dạng)
@@ -81,10 +91,11 @@ function Session({ words }: { words: Entry[] }) {
     return (
       <Card>
         <div className="flex flex-col items-center gap-3 text-center">
-          <div className="flex gap-2">
-            <Mascot name="bao" mood="celebrate" />
-            <Mascot name="churro" mood="celebrate" />
-          </div>
+          {(words.length - missed.size) / words.length >= 0.9 ? (
+            <Scene name="celebrate-together" size={240} />
+          ) : (
+            <Mascot lang={words[0].lang} mood="celebrate" size={128} />
+          )}
           <p className="text-xl font-extrabold">{t('lessonDone')}</p>
           <p>{t('score')}: {words.length - missed.size}/{words.length}</p>
           <Link to="/" className={primary}>{t('backHome')}</Link>
@@ -96,7 +107,7 @@ function Session({ words }: { words: Entry[] }) {
     <>
       <div className="flex items-center gap-3">
         <div role="progressbar" aria-valuenow={index} aria-valuemin={0} aria-valuemax={steps.length} className="h-3 flex-1 overflow-hidden rounded-full bg-line">
-          <div className="h-full bg-primary transition-[width]" style={{ width: `${(100 * index) / steps.length}%` }} />
+          <div className="h-full bg-accent transition-[width]" style={{ width: `${(100 * index) / steps.length}%` }} />
         </div>
         <Link to="/path" className={outline}>{t('close')}</Link>
       </div>
@@ -108,36 +119,44 @@ function Session({ words }: { words: Entry[] }) {
           </div>
         )}
         {(step.kind === 'choose' || step.kind === 'listen') && (
-          <Choose step={step} onAnswer={answered} onNext={advance} />
+          <Choose step={step} onAnswer={answered} onNext={advance} reaction={reaction} />
         )}
-        {step.kind === 'type' && <Typing entry={step.entry} onAnswer={answered} onNext={advance} />}
+        {step.kind === 'type' && <Typing entry={step.entry} onAnswer={answered} onNext={advance} reaction={reaction} />}
         {step.kind === 'match' && <Match words={step.entries} onNext={advance} />}
       </Card>
     </>
   )
 }
 
-function Feedback({ entry, correct, onNext }: { entry: Entry; correct: boolean; onNext: () => void }) {
+type Reaction = { shy: boolean; comfort: boolean }
+
+function Feedback({ entry, correct, onNext, reaction }: { entry: Entry; correct: boolean; onNext: () => void; reaction: Reaction }) {
   const { t, lang, show } = useSettings()
   const meaning = useMeaning()
   return (
     <div role="status" className={`flex flex-col gap-2 rounded-2xl border-4 p-3 ${correct ? 'border-correct' : 'border-wrong'}`}>
       <div className="flex items-center gap-3">
-        <Mascot name={entry.lang === 'zh' ? 'bao' : 'churro'} mood={correct ? 'happy' : 'sad'} size={56} />
+        {!correct && reaction.comfort ? (
+          <Scene name="comfort" size={120} />
+        ) : (
+          <Mascot lang={entry.lang} mood={correct ? 'happy' : reaction.shy ? 'shy' : 'sad'} size={72} />
+        )}
         <p className="font-bold">{t(correct ? 'correct' : 'wrong')}</p>
       </div>
       <p>
         <Term entry={entry} small /> {'pinyin' in entry.word && <Pinyin text={entry.word.pinyin} />}: {meaning(entry)}
       </p>
-      {show.bridge && entry.word.bridge?.[lang] && <p>{t('bridge')}: {entry.word.bridge[lang]}</p>}
+      {show.bridge && entry.word.bridge?.[lang] && (
+        <p className="flex items-center gap-2"><Mascot lang={entry.lang} mood="wink" size={44} /> {t('bridge')}: {entry.word.bridge[lang]}</p>
+      )}
       <button type="button" data-enter autoFocus className={primary} onClick={onNext}>{t('next')}</button>
     </div>
   )
 }
 
-type Answering = { onAnswer: (entry: Entry, correct: boolean) => void; onNext: () => void }
+type Answering = { onAnswer: (entry: Entry, correct: boolean) => void; onNext: () => void; reaction: Reaction }
 
-function Choose({ step, onAnswer, onNext }: Answering & { step: Extract<Step, { options: Entry[] }> }) {
+function Choose({ step, onAnswer, onNext, reaction }: Answering & { step: Extract<Step, { options: Entry[] }> }) {
   const { t } = useSettings()
   const meaning = useMeaning()
   const [picked, setPicked] = useState<Entry>()
@@ -165,12 +184,12 @@ function Choose({ step, onAnswer, onNext }: Answering & { step: Extract<Step, { 
           </button>
         ))}
       </div>
-      {picked && <Feedback entry={entry} correct={picked.id === entry.id} onNext={onNext} />}
+      {picked && <Feedback entry={entry} correct={picked.id === entry.id} onNext={onNext} reaction={reaction} />}
     </div>
   )
 }
 
-function Typing({ entry, onAnswer, onNext }: Answering & { entry: Entry }) {
+function Typing({ entry, onAnswer, onNext, reaction }: Answering & { entry: Entry }) {
   const { t } = useSettings()
   const meaning = useMeaning()
   const [value, setValue] = useState('')
@@ -223,7 +242,7 @@ function Typing({ entry, onAnswer, onNext }: Answering & { entry: Entry }) {
       {result === undefined ? (
         <button type="submit" className={primary} disabled={!value.trim()}>{t('check')}</button>
       ) : (
-        <Feedback entry={entry} correct={result} onNext={onNext} />
+        <Feedback entry={entry} correct={result} onNext={onNext} reaction={reaction} />
       )}
     </form>
   )
@@ -238,7 +257,7 @@ function Match({ words, onNext }: { words: Entry[]; onNext: () => void }) {
   const [wrong, setWrong] = useState<string>()
   const button = (id: string, active: boolean) =>
     `min-h-14 rounded-2xl border-2 px-2 py-2 font-bold ${
-      done.has(id) ? 'border-correct bg-correct/20' : active ? 'border-primary bg-primary/20' : 'border-line'
+      done.has(id) ? 'border-correct bg-correct/20' : active ? 'border-accent bg-accent/20' : 'border-line'
     }`
   return (
     <div className="flex flex-col gap-4 text-center">

@@ -61,7 +61,7 @@ export default function StudySettings() {
         {SHOW.map(([key, label]) => (
           <label key={key} className="flex min-h-11 items-center justify-between gap-3">
             {t(label)}
-            <input type="checkbox" className="size-6 shrink-0 accent-primary" checked={show[key]} onChange={(e) => {
+            <input type="checkbox" className="size-6 shrink-0 accent-accent" checked={show[key]} onChange={(e) => {
               const next = { ...show, [key]: e.target.checked }
               // Phải bật ít nhất một ngôn ngữ nghĩa
               if (next.vi || next.en) setShow(next)

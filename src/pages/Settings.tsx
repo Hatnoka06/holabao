@@ -5,11 +5,11 @@ import StudySettings from '../components/StudySettings'
 import { useSettings } from '../settings'
 
 const TONES = [
-  ['mā', 'text-tone1'],
-  ['má', 'text-tone2'],
-  ['mǎ', 'text-tone3'],
-  ['mà', 'text-tone4'],
-  ['ma', 'text-tone0'],
+  ['mā', 'text-tone-1'],
+  ['má', 'text-tone-2'],
+  ['mǎ', 'text-tone-3'],
+  ['mà', 'text-tone-4'],
+  ['ma', 'text-tone-5'],
 ]
 
 export default function Settings() {
@@ -42,7 +42,7 @@ export default function Settings() {
           <div>
             <label className="flex min-h-11 items-center justify-between gap-3 font-bold">
               {t('toneColors')}
-              <input type="checkbox" className="size-6 accent-primary" checked={toneColors} onChange={(e) => setToneColors(e.target.checked)} />
+              <input type="checkbox" className="size-6 accent-accent" checked={toneColors} onChange={(e) => setToneColors(e.target.checked)} />
             </label>
             <p className="flex gap-4 text-2xl" lang="zh-Latn">
               {TONES.map(([syllable, color]) => (

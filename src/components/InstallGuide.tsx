@@ -27,7 +27,7 @@ export default function InstallGuide() {
         <button
           type="button"
           onClick={() => void prompt.prompt().finally(() => setPrompt(null))}
-          className="mt-3 min-h-11 rounded-2xl bg-primary px-6 font-bold text-ink-on-color"
+          className="mt-3 min-h-11 rounded-2xl bg-accent px-6 font-bold text-on-accent"
         >
           {t('installButton')}
         </button>

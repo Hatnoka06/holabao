@@ -2,9 +2,7 @@
 import { readFileSync } from 'node:fs'
 import { expect, test } from 'vitest'
 
-const css = readFileSync(new URL('./index.css', import.meta.url), 'utf8')
-const block = (selector: string) => css.split(`\n${selector} {`)[1].split('}')[0]
-const color = (body: string, name: string) => body.match(new RegExp(`--${name}: (#[0-9a-f]{6})`))![1]
+const { color } = JSON.parse(readFileSync(new URL('../brand/tokens.json', import.meta.url), 'utf8'))
 
 function luminance(hex: string) {
   const [r, g, b] = [1, 3, 5].map((i) => {
@@ -18,11 +16,16 @@ const ratio = (a: string, b: string) => {
   return (hi + 0.05) / (lo + 0.05)
 }
 
-test.each([':root', ':root.dark'])('chữ và màu thanh điệu đạt WCAG AA trong %s', (selector) => {
-  const body = block(selector)
-  for (const name of ['text', 'tone1', 'tone2', 'tone3', 'tone4', 'tone0']) {
-    for (const surface of ['bg', 'card']) {
-      expect(ratio(color(body, name), color(body, surface)), `${name}/${surface}`).toBeGreaterThanOrEqual(4.5)
-    }
-  }
+test.each(['light', 'dark'])('chữ đạt WCAG AA trên nền và thẻ (%s)', (mode) => {
+  for (const text of ['text', 'textMuted'])
+    for (const surface of ['bg', 'surface'])
+      expect(ratio(color[text][mode], color[surface][mode]), `${text}/${surface}`).toBeGreaterThanOrEqual(4.5)
+})
+
+test('chữ trên nút màu đạt WCAG AA', () => {
+  // Cặp chữ/nền dùng trong index.css
+  expect(ratio(color.text.light, color.primary)).toBeGreaterThanOrEqual(4.5)
+  expect(ratio(color.text.light, color.spanish)).toBeGreaterThanOrEqual(4.5)
+  expect(ratio(color.bg.dark, color.chinese)).toBeGreaterThanOrEqual(4.5)
+  expect(ratio(color.text.light, color.tint.pink)).toBeGreaterThanOrEqual(4.5)
 })

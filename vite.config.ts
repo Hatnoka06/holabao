@@ -3,6 +3,7 @@ import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
+import tokens from './brand/tokens.json' with { type: 'json' }
 
 export default defineConfig({
   plugins: [
@@ -17,8 +18,8 @@ export default defineConfig({
         lang: 'vi',
         start_url: '/',
         display: 'standalone',
-        background_color: '#FFF9F2',
-        theme_color: '#FF8A65',
+        background_color: tokens.color.bg.light,
+        theme_color: tokens.color.primary,
         icons: [
           { src: 'pwa-192.png', sizes: '192x192', type: 'image/png' },
           { src: 'pwa-512.png', sizes: '512x512', type: 'image/png' },
@@ -27,7 +28,8 @@ export default defineConfig({
       },
       workbox: {
         // Lưu sẵn vỏ app; font chữ Hán nhiều mảnh nên chỉ lưu khi dùng tới
-        globPatterns: ['**/*.{js,css,html,svg,png}', '**/nunito-{latin,latin-ext,vietnamese}-*.woff2'],
+        globIgnores: ['brand/{icons,mascots,scenes}/**'],
+        globPatterns: ['**/*.{js,css,html,svg,png}', '**/nunito-{latin,latin-ext,vietnamese}-*.woff2', '**/fredoka-latin*.woff2'],
         runtimeCaching: [
           {
             urlPattern: ({ request }) => request.destination === 'font',

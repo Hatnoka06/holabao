@@ -1,68 +1,103 @@
 @import 'tailwindcss';
+@import './tokens.css';
 
 @custom-variant dark (&:where(.dark, .dark *));
 
-/* Bảng màu SPEC mục 6 */
+/* Mọi màu lấy từ tokens.css; ở đây chỉ gán vai trò */
 :root {
-  --bg: #fff9f2;
-  --card: #ffffff;
-  --text: #2b2a33;
-  --line: #e9dfd4;
-  --tone1: #c62828;
-  --tone2: #a34700;
-  --tone3: #256d29;
-  --tone4: #1d5ac0;
-  --tone0: #5f5d6b;
+  --accent: var(--c-primary);
+  --on-accent: var(--c-text-light);
+  --line: color-mix(in srgb, var(--c-outline) 16%, transparent);
   color-scheme: light;
 }
 :root.dark {
-  --bg: #1c1b22;
-  --card: #26252e;
-  --text: #f2efea;
-  --line: #3d3b47;
-  --tone1: #ff8a80;
-  --tone2: #ffb547;
-  --tone3: #6fd39f;
-  --tone4: #8ab4ff;
-  --tone0: #b6b3c2;
+  --line: color-mix(in srgb, var(--c-text-dark) 16%, transparent);
   color-scheme: dark;
+}
+[data-study='es'] {
+  --accent: var(--c-spanish);
+}
+[data-study='zh'] {
+  --accent: var(--c-chinese);
+  --on-accent: var(--c-bg-dark);
 }
 
 @theme inline {
   --font-sans: 'Nunito Variable', 'Noto Sans SC Variable', system-ui, sans-serif;
+  --font-display: 'Fredoka', 'Nunito Variable', sans-serif;
   --font-hanzi: 'LXGW WenKai Screen', 'Noto Sans SC Variable', serif;
-  --color-bg: var(--bg);
-  --color-card: var(--card);
-  --color-text: var(--text);
+  --color-card: var(--c-surface);
   --color-line: var(--line);
-  --color-primary: #ff8a65;
-  --color-tone1: var(--tone1);
-  --color-tone2: var(--tone2);
-  --color-tone3: var(--tone3);
-  --color-tone4: var(--tone4);
-  --color-tone0: var(--tone0);
-  --color-es: #ffb547;
-  --color-zh: #e85d75;
-  --color-en: #5b8def;
-  --color-correct: #4cb782;
-  --color-wrong: #e5534b;
-  --color-ink-on-color: #1c1b22;
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
 }
 
 body {
-  background: var(--bg);
-  color: var(--text);
+  background: var(--c-bg);
+  color: var(--c-text);
   font-family: var(--font-sans);
   font-size: 1rem;
 }
 
-/* Chữ Hán dùng đúng kiểu giản thể */
+h1,
+h2,
+h3,
+.num {
+  font-family: var(--font-display);
+}
+
 :lang(zh-CN) {
   font-family: 'Noto Sans SC Variable', sans-serif;
 }
+.hanzi:lang(zh-CN) {
+  font-family: var(--font-hanzi);
+}
+
+/* Mục đang chọn: nền hồng nhạt, chữ đậm (chữ luôn tối để đọc được trên hồng) */
+.selected,
+.navlink[aria-current='page'] {
+  background: var(--c-tint-pink);
+  color: var(--c-text-light);
+  font-weight: 800;
+}
+
+/* Icon brand viền nâu: trên nền tối đặt lên ô sáng cho rõ */
+.dark .chip {
+  background: var(--c-bg-light);
+}
 
 :root.no-tone-colors .tone {
-  color: var(--text);
+  color: var(--c-text);
+}
+
+/* Animation ngắn dưới 300ms */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+@keyframes pop {
+  50% {
+    transform: scale(1.08);
+  }
+}
+.rise {
+  animation: rise 0.26s ease-out both;
+}
+.pop {
+  animation: pop 0.28s ease-out;
+}
+a,
+button {
+  transition:
+    transform 0.15s,
+    background-color 0.15s,
+    border-color 0.15s;
+}
+a:active,
+button:active:not(:disabled) {
+  transform: scale(0.97);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -72,8 +107,4 @@ body {
     animation: none !important;
     transition: none !important;
   }
-}
-
-.hanzi:lang(zh-CN) {
-  font-family: var(--font-hanzi);
 }

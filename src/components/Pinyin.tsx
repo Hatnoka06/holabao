@@ -1,6 +1,6 @@
 import { splitPinyin, toneOf } from '../lib/pinyin'
 
-const COLORS = ['text-tone0', 'text-tone1', 'text-tone2', 'text-tone3', 'text-tone4']
+const COLORS = ['text-tone-5', 'text-tone-1', 'text-tone-2', 'text-tone-3', 'text-tone-4']
 
 export default function Pinyin({ text }: { text: string }) {
   return (

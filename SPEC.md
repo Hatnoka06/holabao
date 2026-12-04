@@ -113,9 +113,9 @@ Mỗi khái niệm vẫn có `conceptId` chung để nối dữ liệu ES / ZH /
 - Giải thích ngữ pháp viết bằng tiếng Việt (mặc định) hoặc tiếng Anh (theo cài đặt).
 
 4.5 Ảnh và minh họa
-- Không có logo sẵn: dùng placeholder, sau đó tạo logo SVG đơn giản.
-- Hai linh vật tự vẽ bằng SVG: "Bao" (một chiếc bánh bao, đại diện tiếng Trung) và "Churro" (một chiếc churro, đại diện tiếng Tây Ban Nha). Mỗi linh vật 5 trạng thái: chào, vui (đúng), buồn nhẹ (sai), ăn mừng (xong bài), ngủ (chưa check-in).
-- Phong cách: phẳng, đường nét tròn, độ dày nét đồng nhất, bảng màu giới hạn, giống minh họa vẽ tay đơn giản. Không dùng ảnh do AI tạo, không 3D bóng bẩy, không ảnh stock.
+- Nguồn thiết kế duy nhất: brand kit `brand/` (bản phục vụ web: `public/brand/`). Đọc `brand/BRAND.md`.
+- Logo, 24 icon tính năng, linh vật Bao và Churro (13 trạng thái mỗi bạn), 8 cảnh đôi: chỉ lấy từ brand kit. Khi nào hiện hình nào theo bảng trong `brand/BRAND.md`.
+- Không tự vẽ thêm, không dùng Lucide/Heroicons hay icon nét mảnh, không ảnh AI, không ảnh stock. Thiếu hình thì ghi vào `OPEN_QUESTIONS.md`.
 - Hình minh họa từ vựng: dùng bộ Microsoft Fluent Emoji (Flat, giấy phép MIT), ghi nguồn trong `content/SOURCES.md`. Chỉ gắn hình cho danh từ/động từ cụ thể, từ trừu tượng không cần hình.
 
 Ngôn ngữ giao diện: song ngữ Việt (mặc định) / Anh, chuyển trong Cài đặt. Nội dung học hiển thị theo cài đặt "Ngôn ngữ hiển thị" ở mục 4.4.
@@ -194,17 +194,12 @@ Mỗi câu sai được đưa vào Sổ lỗi sai và quay lại trong 1 đến 
 === 6. PHONG CÁCH ===
 Cảm giác mong muốn: trẻ trung, dễ thương, thân thiện, sạch sẽ, dễ nhìn lâu. Cute nhưng không trẻ con.
 
-Màu chủ đạo:
-- Nền sáng #FFF9F2 (kem), thẻ #FFFFFF, chữ #2B2A33.
-- Nền tối #1C1B22, thẻ #26252E, chữ #F2EFEA.
-- Màu chính (nút, điểm nhấn): #FF8A65 (cam đào).
-- Màu tiếng Tây Ban Nha: #FFB547 (vàng nghệ). Màu tiếng Trung: #E85D75 (đỏ hồng đèn lồng). Màu tiếng Anh: #5B8DEF (xanh dương). Dùng để gắn nhãn ngôn ngữ nhất quán.
-- Đúng #4CB782, sai #E5534B.
-- Màu thanh điệu pinyin (bật tắt được): thanh 1 đỏ, thanh 2 cam, thanh 3 xanh lá, thanh 4 xanh dương, thanh nhẹ xám. Kiểm tra độ tương phản đạt WCAG AA ở cả chế độ sáng và tối.
-
-Font:
-- Giao diện và chữ Latin: Nunito (tròn, hỗ trợ đủ dấu tiếng Việt và tiếng Tây Ban Nha).
-- Chữ Hán: Noto Sans SC cho văn bản; LXGW WenKai (giấy phép OFL) cho chữ Hán cỡ lớn trên thẻ học. Chữ Hán trên thẻ tối thiểu 48px trên điện thoại.
+Màu, font, bo góc:
+- `brand/tokens.json` là nguồn màu DUY NHẤT. Không viết mã màu ở nơi khác; CSS được sinh từ file này.
+- Màu theo ngôn ngữ đang chọn: `chinese` (Bao), `spanish` (Churro). Màn chung dùng `primary`.
+- Mục menu đang chọn: nền `tint.pink`, chữ đậm.
+- Màu thanh điệu pinyin lấy theo `color.tone`, bật tắt được. Kiểm tra độ tương phản đạt WCAG AA ở cả chế độ sáng và tối (xem câu hỏi 8 trong `OPEN_QUESTIONS.md`).
+- Font: Fredoka cho tiêu đề và số, Nunito cho chữ thường, ZCOOL KuaiLe chỉ trang trí chữ Hán lớn; chữ Hán để học dùng LXGW WenKai hoặc Noto Sans SC. Chữ Hán trên thẻ tối thiểu 48px trên điện thoại.
 
 Website tham khảo:
 - Duolingo: lộ trình dạng con đường, bài học ngắn, linh vật có cảm xúc.
@@ -218,7 +213,7 @@ Tránh:
 - Emoji rải khắp giao diện (chỉ dùng emoji như hình minh họa từ vựng).
 - Chữ quá nhỏ: thân chữ tối thiểu 16px, vùng chạm tối thiểu 44x44px.
 
-Bố cục đáp ứng: thiết kế cho điện thoại trước (360px), sau đó tablet và máy tính (tối đa nội dung khoảng 1100px). Phím tắt trên máy tính: 1 đến 4 chọn đáp án, Space lật thẻ/nghe, Enter kiểm tra.
+Bố cục đáp ứng: thiết kế cho điện thoại trước (390px, không vỡ ở 360px), sau đó tablet và máy tính (tối đa nội dung khoảng 1100px). Phím tắt trên máy tính: 1 đến 4 chọn đáp án, Space lật thẻ/nghe, Enter kiểm tra.
 
 === 7. DỮ LIỆU ===
 Có lưu dữ liệu người dùng nhập.

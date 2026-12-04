@@ -1,11 +1,14 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useRef, useState } from 'react'
+import { Icon, Mascot, Scene } from '../components/Art'
 import { primary } from '../components/button'
+import Loading from '../components/Loading'
 import { Card, Empty, Page } from '../components/Page'
 import Speak from '../components/Speak'
 import WordCard, { Term, useMeaning } from '../components/WordCard'
 import { byId } from '../content'
 import { addStudyTime, db, reviewCard, type ReviewState } from '../lib/db'
+import { dayKey } from '../lib/progress'
 import type { Answer } from '../lib/srs'
 import { useShortcuts } from '../lib/useShortcuts'
 import { useSettings } from '../settings'
@@ -13,12 +16,14 @@ import { useSettings } from '../settings'
 const ANSWERS: Answer[] = ['again', 'hard', 'good', 'easy']
 
 export default function Review() {
-  const { t } = useSettings()
+  const { t, study } = useSettings()
   const meaning = useMeaning()
+  const todayLog = useLiveQuery(async () => (await db.dailyLog.get(dayKey(new Date()))) ?? null)
   const due = useLiveQuery(() => db.reviewStates.where('due').belowOrEqual(Date.now()).sortBy('due'))
   const mistakes = useLiveQuery(() => db.mistakes.toArray())
   useShortcuts()
-  if (!due || !mistakes) return null
+  if (!due || !mistakes) return <Loading />
+  const evening = new Date().getHours() >= 18 && !todayLog?.checkedIn
   const current = due.find((s) => byId.has(s.wordId))
 
   return (
@@ -29,11 +34,11 @@ export default function Review() {
           <Flashcard key={`${current.id}-${current.updated_at}`} state={current} />
         </>
       ) : (
-        <Empty mascot="churro" mood="sleep" text={t('noDue')} />
+        <Empty art={evening ? <Scene name="sleep-together" size={240} /> : <Mascot lang={study} mood="hello" size={112} />} text={t('noDue')} />
       )}
       {mistakes.length > 0 && (
         <Card>
-          <h2 className="mb-2 text-xl font-extrabold">{t('mistakeBook')}</h2>
+          <h2 className="mb-2 flex items-center gap-2 text-xl font-semibold"><Icon name="mistakes" size={40} className="chip rounded-xl" />{t('mistakeBook')}</h2>
           <ul className="flex flex-col gap-2">
             {mistakes.map((m) => {
               const entry = byId.get(m.wordId)

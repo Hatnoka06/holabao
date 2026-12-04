@@ -1,59 +1,139 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router'
-import { outline, primary } from '../components/button'
-import Mascot from '../components/Mascot'
-import { Card, Page } from '../components/Page'
-import { units } from '../content'
+import { Icon, Mascot, Scene } from '../components/Art'
+import { primary } from '../components/button'
+import Loading from '../components/Loading'
+import { Card } from '../components/Page'
+import Roadmap from '../components/Roadmap'
+import StudySwitch from '../components/StudySwitch'
+import { byId, entries, units } from '../content'
 import { greeting } from '../greeting'
 import { db } from '../lib/db'
-import { dayKey, streak } from '../lib/progress'
+import { buildPlan, headerMood, weekOf } from '../lib/plan'
+import { dayKey, newWordLimits, streak } from '../lib/progress'
 import { useSettings } from '../settings'
 
+const WEEKDAYS = { vi: ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'], en: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'] }
+const MILESTONES = [7, 30, 100]
+
 export default function Today() {
-  const { t, goal } = useSettings()
+  const { t, goal, study, lang } = useSettings()
   const data = useLiveQuery(async () => {
-    const today = dayKey(new Date())
-    const logs = await db.dailyLog.toArray()
+    const now = new Date()
+    const start = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime()
     return {
-      minutes: Math.floor((logs.find((l) => l.date === today)?.seconds ?? 0) / 60),
-      checkedIn: logs.some((l) => l.date === today && l.checkedIn),
-      streak: streak(new Set(logs.filter((l) => l.checkedIn).map((l) => l.date)), today),
-      due: await db.reviewStates.where('due').belowOrEqual(Date.now()).count(),
+      logs: await db.dailyLog.toArray(),
+      states: await db.reviewStates.toArray(),
+      reviewedToday: await db.attempts.where('at').aboveOrEqual(start).filter((a) => a.review).count(),
     }
   })
-  if (!data) return null
-  const { key, mood } = greeting(new Date().getHours())
-  const done = Math.min(1, data.minutes / goal)
+  if (!data) return <Loading />
+
+  const now = new Date()
+  const today = dayKey(now)
+  const log = data.logs.find((l) => l.date === today)
+  const checked = new Set(data.logs.filter((l) => l.checkedIn).map((l) => l.date))
+  const checkedIn = checked.has(today)
+  const days = streak(checked, today)
+  const mood = headerMood(now.getHours(), checkedIn, days)
+
+  const learned = new Set(data.states.map((s) => s.wordId))
+  const own = units.filter((u) => u.lang === study)
+  const wordsOf = (id: string) => entries.filter((e) => e.unitId === id)
+  const unit = own.find((u) => wordsOf(u.id).some((e) => !learned.has(e.id))) ?? own[own.length - 1]
+  const plan = buildPlan({
+    lang: study,
+    due: data.states.filter((s) => s.due <= now.getTime() && byId.has(s.wordId)).length,
+    reviewedToday: data.reviewedToday,
+    newToday: (study === 'es' ? log?.newEs : log?.newZh) ?? 0,
+    limit: newWordLimits(goal)[study],
+    unitId: unit.id,
+    unitTotal: wordsOf(unit.id).length,
+    unitLearned: wordsOf(unit.id).filter((e) => learned.has(e.id)).length,
+  })
+  const next = plan.find((item) => !item.done) ?? plan[plan.length - 1]
 
   return (
-    <Page title={t('today')}>
-      <Card>
-        <div className="flex flex-col items-center gap-3 text-center">
-          <div className="flex gap-2">
-            <Mascot name="bao" mood={data.checkedIn ? 'happy' : mood} />
-            <Mascot name="churro" mood={data.checkedIn ? 'happy' : mood} />
-          </div>
-          <p className="text-xl font-bold">{t(key)}</p>
-          <div className="relative size-36">
-            <svg viewBox="0 0 120 120" className="size-full -rotate-90" aria-hidden="true">
-              <circle cx="60" cy="60" r="52" fill="none" strokeWidth="12" className="stroke-line" />
-              {done > 0 && <circle cx="60" cy="60" r="52" fill="none" strokeWidth="12" strokeLinecap="round" className={data.checkedIn ? 'stroke-correct' : 'stroke-primary'} strokeDasharray={`${done * 326.7} 326.7`} />}
-            </svg>
-            <p className="absolute inset-0 flex flex-col items-center justify-center font-extrabold">
-              <span className="text-2xl">{data.minutes}/{goal}</span>
-              <span>{t('minutes')}</span>
-            </p>
-          </div>
-          <p className="font-bold">{t(data.checkedIn ? 'checkedIn' : 'notCheckedIn')}</p>
-          <p>{t('streak')}: <b>{data.streak}</b></p>
+    <div data-study={study} className="flex flex-col gap-4">
+      <header className="flex items-start justify-between gap-3">
+        <div className="flex min-w-0 flex-col gap-3">
+          <h1 className="text-2xl font-semibold md:text-3xl">{t(greeting(now.getHours()))}</h1>
+          <StudySwitch />
+          {mood === 'worried' && <p role="status" className="font-bold">{t('keepStreak')}</p>}
         </div>
-      </Card>
-      {data.due > 0 && <Link to="/review" className={primary}>{t('startReview')} ({data.due})</Link>}
-      {units.map((unit) => (
-        <Link key={unit.id} to={`/lesson/${unit.id}`} className={data.due ? outline : primary}>
-          {t('learnNew')}: {t(unit.lang === 'es' ? 'spanish' : 'chinese')}
-        </Link>
-      ))}
-    </Page>
+        <Mascot lang={study} mood={mood} size={96} />
+      </header>
+
+      <div className="grid items-start gap-4 lg:grid-cols-[minmax(0,1fr)_340px]">
+        <div className="flex flex-col gap-4">
+          <Card>
+            <div className="flex items-center gap-3">
+              <Icon name="streak" size={44} className="chip rounded-xl" />
+              <p>
+                <span className="num text-3xl font-bold">{days}</span> <span className="font-bold">{t('streak').toLowerCase()}</span>
+                <span className="block text-sm text-text-muted">{t(checkedIn ? 'checkedIn' : 'notCheckedIn')}</span>
+              </p>
+              {!checkedIn && <span className="ml-auto"><Mascot lang={study} mood="sleep" size={64} /></span>}
+            </div>
+            <ol className="mt-3 grid grid-cols-7 gap-1 text-center">
+              {weekOf(today).map((day, i) => (
+                <li key={day} aria-current={day === today ? 'date' : undefined} className="flex flex-col items-center gap-1">
+                  <span className={`text-xs whitespace-nowrap ${day === today ? 'font-extrabold' : 'text-text-muted'}`}>
+                    {day === today ? t('todayLabel') : WEEKDAYS[lang][i]}
+                  </span>
+                  <span className={`num flex size-9 items-center justify-center rounded-full border-2 font-semibold sm:size-11 ${
+                    checked.has(day) ? 'border-accent bg-accent text-on-accent' : day === today ? 'border-accent' : 'border-line'
+                  }`}>
+                    {Number(day.slice(8))}
+                  </span>
+                </li>
+              ))}
+            </ol>
+            <div className="mt-4 flex items-center gap-3">
+              <Icon name="daily-goal" size={36} className="chip rounded-xl" />
+              <div className="h-3 flex-1 overflow-hidden rounded-full bg-line" role="progressbar" aria-label={t('dailyGoal')} aria-valuemin={0} aria-valuemax={goal} aria-valuenow={Math.min(goal, Math.floor((log?.seconds ?? 0) / 60))}>
+                <div className="h-full rounded-full bg-accent" style={{ width: `${Math.min(100, ((log?.seconds ?? 0) / 60 / goal) * 100)}%` }} />
+              </div>
+              <span className="num font-semibold">{Math.floor((log?.seconds ?? 0) / 60)}/{goal} {t('minutes')}</span>
+            </div>
+          </Card>
+
+          {checkedIn && MILESTONES.includes(days) && (
+            <Card className="flex flex-col items-center gap-2 text-center">
+              <Scene name="high-five" />
+              <p className="font-extrabold">{t('milestone')}</p>
+            </Card>
+          )}
+
+          <Card>
+            <h2 className="mb-3 text-xl font-semibold">{t('todayPlan')}</h2>
+            <ul className="flex flex-col gap-2">
+              {plan.map((item) => (
+                <li key={item.id}>
+                  <Link to={item.to} className={`flex min-h-16 items-center gap-3 rounded-tile border-2 p-3 ${item === next && !item.done ? 'border-accent' : 'border-line'}`}>
+                    <Icon name={item.icon} size={44} className="chip rounded-xl" />
+                    <span className="min-w-0 flex-1">
+                      <span className="block font-extrabold">{t(item.id === 'review' ? 'planReview' : 'planNew')}</span>
+                      <span className="block text-sm text-text-muted">
+                        {item.done ? '' : `${item.count} ${t(item.id === 'review' ? 'cards' : 'words')} · ~${item.minutes} ${t('minutes')}`}
+                      </span>
+                    </span>
+                    <span className={`rounded-button px-3 py-1 text-sm font-bold whitespace-nowrap ${item.done ? 'pop bg-correct/25' : 'bg-line'}`}>
+                      {t(item.done ? 'statusDone' : 'statusTodo')}
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <Link to={next.to} className={`${primary} mt-4 w-full text-lg`}>{t('continueLearning')}</Link>
+          </Card>
+        </div>
+
+        <Card>
+          <h2 className="mb-2 text-xl font-semibold">{t('path')}</h2>
+          <Roadmap />
+        </Card>
+      </div>
+    </div>
   )
 }
