@@ -1,0 +1,829 @@
+{
+  "id": "es.a1.u04",
+  "lang": "es",
+  "level": "A1",
+  "unit": 4,
+  "title": {
+    "vi": "Mô tả người",
+    "en": "Describing people"
+  },
+  "words": [
+    {
+      "id": "es.a1.alto",
+      "conceptId": "tall",
+      "word": "alto",
+      "vi": "cao",
+      "en": "tall",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi hermano es muy alto.",
+          "vi": "Anh trai tôi rất cao.",
+          "en": "My brother is very tall."
+        }
+      ],
+      "bridge": {
+        "vi": "Nữ: alta. Tính từ đổi đuôi theo người được tả.",
+        "en": "Feminine: alta."
+      }
+    },
+    {
+      "id": "es.a1.bajo",
+      "conceptId": "short-height",
+      "word": "bajo",
+      "vi": "thấp",
+      "en": "short",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi abuela es baja.",
+          "vi": "Bà tôi thấp.",
+          "en": "My grandmother is short."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.joven",
+      "conceptId": "young",
+      "word": "joven",
+      "vi": "trẻ",
+      "en": "young",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Nuestra profesora es joven.",
+          "vi": "Cô giáo chúng tôi còn trẻ.",
+          "en": "Our teacher is young."
+        }
+      ],
+      "bridge": {
+        "vi": "Tận cùng phụ âm nên nam nữ như nhau. Số nhiều: jóvenes (thêm dấu).",
+        "en": "Same for both genders; plural jóvenes."
+      }
+    },
+    {
+      "id": "es.a1.mayor",
+      "conceptId": "old-person",
+      "word": "mayor",
+      "vi": "lớn tuổi; lớn hơn",
+      "en": "older, elderly",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi abuelo es mayor.",
+          "vi": "Ông tôi đã lớn tuổi.",
+          "en": "My grandfather is elderly."
+        }
+      ],
+      "bridge": {
+        "vi": "Lịch sự hơn viejo khi nói về người. Hermano mayor = anh trai.",
+        "en": "Politer than viejo."
+      }
+    },
+    {
+      "id": "es.a1.guapo",
+      "conceptId": "handsome",
+      "word": "guapo",
+      "vi": "đẹp (người)",
+      "en": "good-looking",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Tu hermana es muy guapa.",
+          "vi": "Chị bạn rất xinh.",
+          "en": "Your sister is very pretty."
+        }
+      ],
+      "bridge": {
+        "vi": "Dùng cho cả nam (guapo) và nữ (guapa).",
+        "en": "For both men and women."
+      }
+    },
+    {
+      "id": "es.a1.simpatico",
+      "conceptId": "nice",
+      "word": "simpático",
+      "vi": "dễ mến, thân thiện",
+      "en": "nice, friendly",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Pablo es muy simpático.",
+          "vi": "Pablo rất dễ mến.",
+          "en": "Pablo is very nice."
+        }
+      ],
+      "falseFriend": {
+        "vi": "Không phải \"thông cảm\" (sympathetic): simpático là dễ mến.",
+        "en": "Means nice, not sympathetic."
+      }
+    },
+    {
+      "id": "es.a1.inteligente",
+      "conceptId": "clever",
+      "word": "inteligente",
+      "vi": "thông minh",
+      "en": "clever",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi hija es inteligente.",
+          "vi": "Con gái tôi thông minh.",
+          "en": "My daughter is clever."
+        }
+      ],
+      "bridge": {
+        "vi": "Tận cùng -e: nam nữ như nhau.",
+        "en": "Ends in -e: same for both."
+      }
+    },
+    {
+      "id": "es.a1.delgado",
+      "conceptId": "slim",
+      "word": "delgado",
+      "vi": "gầy, mảnh khảnh",
+      "en": "slim",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Ana es alta y delgada.",
+          "vi": "Ana cao và mảnh khảnh.",
+          "en": "Ana is tall and slim."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.pelo",
+      "conceptId": "hair",
+      "word": "pelo",
+      "vi": "tóc",
+      "en": "hair",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Tengo el pelo largo.",
+          "vi": "Tôi để tóc dài.",
+          "en": "I have long hair."
+        }
+      ],
+      "article": "el",
+      "bridge": {
+        "vi": "Nói tóc với tener: tengo el pelo corto (tôi có tóc ngắn).",
+        "en": "tener el pelo + adjective."
+      }
+    },
+    {
+      "id": "es.a1.ojo",
+      "conceptId": "eye",
+      "word": "ojo",
+      "vi": "mắt",
+      "en": "eye",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Ella tiene los ojos negros.",
+          "vi": "Cô ấy có đôi mắt đen.",
+          "en": "She has dark eyes."
+        }
+      ],
+      "article": "el",
+      "bridge": {
+        "vi": "j đọc như \"h\" mạnh trong cổ họng: ojo ≈ \"ô-hô\".",
+        "en": "j is a throaty h."
+      }
+    },
+    {
+      "id": "es.a1.largo",
+      "conceptId": "long",
+      "word": "largo",
+      "vi": "dài",
+      "en": "long",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi madre tiene el pelo largo.",
+          "vi": "Mẹ tôi tóc dài.",
+          "en": "My mother has long hair."
+        }
+      ],
+      "falseFriend": {
+        "vi": "Không phải \"large\" (to): largo là dài.",
+        "en": "Means long, not large."
+      }
+    },
+    {
+      "id": "es.a1.corto",
+      "conceptId": "short-length",
+      "word": "corto",
+      "vi": "ngắn",
+      "en": "short (length)",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi padre tiene el pelo corto.",
+          "vi": "Bố tôi tóc ngắn.",
+          "en": "My father has short hair."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.negro",
+      "conceptId": "dark",
+      "word": "negro",
+      "vi": "đen",
+      "en": "black",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "El gato es negro.",
+          "vi": "Con mèo màu đen.",
+          "en": "The cat is black."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.rubio",
+      "conceptId": "blond",
+      "word": "rubio",
+      "vi": "tóc vàng",
+      "en": "blond",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Su hijo es rubio.",
+          "vi": "Con trai cô ấy tóc vàng.",
+          "en": "Her son is blond."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.grande",
+      "conceptId": "big",
+      "word": "grande",
+      "vi": "to, lớn",
+      "en": "big",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi familia es grande.",
+          "vi": "Gia đình tôi đông người.",
+          "en": "My family is big."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.pequeno",
+      "conceptId": "small",
+      "word": "pequeño",
+      "vi": "nhỏ",
+      "en": "small",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi hermana es pequeña.",
+          "vi": "Em gái tôi còn nhỏ.",
+          "en": "My sister is little."
+        }
+      ],
+      "bridge": {
+        "vi": "ñ đọc như \"nh\": pequeño ≈ \"pê-kê-nhô\".",
+        "en": "ñ = ny."
+      }
+    },
+    {
+      "id": "es.a1.como",
+      "conceptId": "how",
+      "word": "cómo",
+      "vi": "thế nào",
+      "en": "how, what ... like",
+      "pos": "adverb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿Cómo es tu padre?",
+          "vi": "Bố bạn trông thế nào?",
+          "en": "What is your father like?"
+        }
+      ],
+      "bridge": {
+        "vi": "¿Cómo es? hỏi tính cách, ngoại hình. ¿Cómo estás? hỏi trạng thái.",
+        "en": "es = description, estás = state."
+      }
+    },
+    {
+      "id": "es.a1.estar",
+      "conceptId": "be-state",
+      "word": "estar",
+      "vi": "thì, đang (trạng thái, vị trí)",
+      "en": "to be (state, location)",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Estoy cansado.",
+          "vi": "Tôi mệt.",
+          "en": "I'm tired."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "estoy",
+          "estás",
+          "está",
+          "estamos",
+          "estáis",
+          "están"
+        ]
+      },
+      "bridge": {
+        "vi": "ser = bản chất lâu dài, estar = trạng thái lúc này hoặc vị trí.",
+        "en": "ser = what it is, estar = how/where it is."
+      }
+    },
+    {
+      "id": "es.a1.contento",
+      "conceptId": "happy",
+      "word": "contento",
+      "vi": "vui",
+      "en": "happy",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Hoy estoy muy contenta.",
+          "vi": "Hôm nay tôi rất vui.",
+          "en": "I'm very happy today."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.cansado",
+      "conceptId": "tired",
+      "word": "cansado",
+      "vi": "mệt",
+      "en": "tired",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi madre está cansada.",
+          "vi": "Mẹ tôi mệt.",
+          "en": "My mother is tired."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.ocupado",
+      "conceptId": "busy",
+      "word": "ocupado",
+      "vi": "bận",
+      "en": "busy",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿Estás ocupado?",
+          "vi": "Bạn có bận không?",
+          "en": "Are you busy?"
+        }
+      ]
+    },
+    {
+      "id": "es.a1.pero",
+      "conceptId": "but",
+      "word": "pero",
+      "vi": "nhưng",
+      "en": "but",
+      "pos": "other",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Es alto, pero mi hermano es bajo.",
+          "vi": "Anh ấy cao, nhưng em tôi thấp.",
+          "en": "He is tall, but my brother is short."
+        }
+      ],
+      "bridge": {
+        "vi": "Một chữ r: pero = nhưng. Hai chữ r: perro = con chó.",
+        "en": "pero vs perro."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.a1.g.concordancia",
+      "title": {
+        "vi": "Tính từ đổi theo danh từ",
+        "en": "Adjective agreement"
+      },
+      "pattern": "danh từ + tính từ · -o / -a / -os / -as · -e và phụ âm: chỉ thêm -s / -es",
+      "explain": {
+        "vi": "Tính từ thường đứng SAU danh từ như tiếng Việt (pelo largo = tóc dài) và đổi theo giống, số: alto, alta, altos, altas. Tính từ tận cùng -e hoặc phụ âm (inteligente, joven) giống nhau cho nam nữ, chỉ đổi số nhiều.",
+        "en": "Adjectives follow the noun and agree in gender and number. -e and consonant endings only change for plural."
+      },
+      "examples": [
+        {
+          "text": "Pablo es alto y Ana es alta.",
+          "vi": "Pablo cao và Ana cũng cao.",
+          "en": "Pablo is tall and Ana is tall."
+        },
+        {
+          "text": "Mis hermanas son simpáticas.",
+          "vi": "Các chị em gái tôi rất dễ mến.",
+          "en": "My sisters are nice."
+        },
+        {
+          "text": "Tiene los ojos negros.",
+          "vi": "Cô ấy có mắt đen.",
+          "en": "She has dark eyes."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Mi madre es ",
+          "after": ".",
+          "answer": "alta",
+          "options": [
+            "alta",
+            "alto"
+          ],
+          "vi": "Mẹ tôi cao.",
+          "en": "My mother is tall."
+        },
+        {
+          "type": "cloze",
+          "before": "Mis abuelos son ",
+          "after": ".",
+          "answer": "simpáticos",
+          "options": [
+            "simpáticos",
+            "simpático"
+          ],
+          "vi": "Ông bà tôi rất dễ mến.",
+          "en": "My grandparents are nice."
+        },
+        {
+          "type": "cloze",
+          "before": "Ella es ",
+          "after": ".",
+          "answer": "inteligente",
+          "options": [
+            "inteligente",
+            "inteligenta"
+          ],
+          "vi": "Cô ấy thông minh.",
+          "en": "She is clever."
+        },
+        {
+          "type": "order",
+          "text": "Mi hermano tiene el pelo corto.",
+          "vi": "Anh trai tôi tóc ngắn.",
+          "en": "My brother has short hair."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.ser-estar",
+      "title": {
+        "vi": "ser hay estar?",
+        "en": "ser or estar?"
+      },
+      "pattern": "ser + đặc điểm lâu dài (alto, simpático) · estar + trạng thái lúc này (cansado, contento)",
+      "explain": {
+        "vi": "Cả hai đều là \"là, thì\". ser cho thứ khó thay đổi: ngoại hình, tính cách, quốc tịch, nghề. estar cho cảm giác, trạng thái lúc này và vị trí. Mẹo: hôm nay thấy thế nào thì dùng estar.",
+        "en": "ser for lasting traits, estar for current states and location."
+      },
+      "examples": [
+        {
+          "text": "Mi padre es simpático.",
+          "vi": "Bố tôi là người dễ mến.",
+          "en": "My father is nice."
+        },
+        {
+          "text": "Hoy mi padre está cansado.",
+          "vi": "Hôm nay bố tôi mệt.",
+          "en": "Today my father is tired."
+        },
+        {
+          "text": "¿Cómo estás? Estoy bien.",
+          "vi": "Bạn thế nào? Mình ổn.",
+          "en": "How are you? I'm fine."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Ana ",
+          "after": " alta.",
+          "answer": "es",
+          "options": [
+            "es",
+            "está"
+          ],
+          "vi": "Ana cao.",
+          "en": "Ana is tall."
+        },
+        {
+          "type": "cloze",
+          "before": "Hoy ",
+          "after": " muy cansado.",
+          "answer": "estoy",
+          "options": [
+            "estoy",
+            "soy"
+          ],
+          "vi": "Hôm nay tôi rất mệt.",
+          "en": "Today I'm very tired."
+        },
+        {
+          "type": "cloze",
+          "before": "Mis padres ",
+          "after": " contentos.",
+          "answer": "están",
+          "options": [
+            "están",
+            "son"
+          ],
+          "vi": "Bố mẹ tôi đang vui.",
+          "en": "My parents are happy."
+        },
+        {
+          "type": "order",
+          "text": "Mi hermana está ocupada.",
+          "vi": "Chị tôi đang bận.",
+          "en": "My sister is busy."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.como-es",
+      "title": {
+        "vi": "Hỏi ngoại hình: ¿Cómo es?",
+        "en": "Describing people: ¿Cómo es?"
+      },
+      "pattern": "¿Cómo es + người? → Es + tính từ. / Tiene el pelo + tính từ.",
+      "explain": {
+        "vi": "Muốn biết một người trông thế nào, tính ra sao thì hỏi ¿Cómo es...? Trả lời bằng ser + tính từ, hoặc tener + el pelo, los ojos + tính từ.",
+        "en": "Ask ¿Cómo es...? Answer with ser + adjective or tener + hair/eyes."
+      },
+      "examples": [
+        {
+          "text": "¿Cómo es tu hermana?",
+          "vi": "Chị bạn trông thế nào?",
+          "en": "What is your sister like?"
+        },
+        {
+          "text": "Es joven y muy simpática.",
+          "vi": "Chị ấy trẻ và rất dễ mến.",
+          "en": "She's young and very nice."
+        },
+        {
+          "text": "Tiene el pelo largo y los ojos negros.",
+          "vi": "Chị ấy tóc dài, mắt đen.",
+          "en": "She has long hair and dark eyes."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "¿",
+          "after": " es tu profesor?",
+          "answer": "Cómo",
+          "options": [
+            "Cómo",
+            "Qué",
+            "Dónde"
+          ],
+          "vi": "Thầy giáo bạn thế nào?",
+          "en": "What is your teacher like?"
+        },
+        {
+          "type": "cloze",
+          "before": "Mi amiga ",
+          "after": " el pelo rubio.",
+          "answer": "tiene",
+          "options": [
+            "tiene",
+            "es",
+            "está"
+          ],
+          "vi": "Bạn tôi có tóc vàng.",
+          "en": "My friend has blond hair."
+        },
+        {
+          "type": "order",
+          "text": "Mi profesora es joven y simpática.",
+          "vi": "Cô giáo tôi trẻ và dễ mến.",
+          "en": "My teacher is young and nice."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.a1.r.como-es",
+      "title": {
+        "vi": "Hội thoại: Bạn mới của mình",
+        "en": "Dialogue: My new friend"
+      },
+      "lines": [
+        {
+          "text": "Tengo un amigo nuevo. Se llama Minh.",
+          "vi": "Mình có một người bạn mới. Bạn ấy tên Minh.",
+          "en": "I have a new friend. His name is Minh.",
+          "speaker": "Ana"
+        },
+        {
+          "text": "¿Cómo es?",
+          "vi": "Bạn ấy thế nào?",
+          "en": "What is he like?",
+          "speaker": "Pablo"
+        },
+        {
+          "text": "Es alto y delgado. Tiene el pelo corto.",
+          "vi": "Cao và gầy. Tóc ngắn.",
+          "en": "Tall and slim. He has short hair.",
+          "speaker": "Ana"
+        },
+        {
+          "text": "¿Es simpático?",
+          "vi": "Có dễ mến không?",
+          "en": "Is he nice?",
+          "speaker": "Pablo"
+        },
+        {
+          "text": "Sí, muy simpático y muy inteligente.",
+          "vi": "Có, rất dễ mến và rất thông minh.",
+          "en": "Yes, very nice and very clever.",
+          "speaker": "Ana"
+        },
+        {
+          "text": "¿Y dónde está ahora?",
+          "vi": "Thế bây giờ bạn ấy ở đâu?",
+          "en": "And where is he now?",
+          "speaker": "Pablo"
+        },
+        {
+          "text": "Está en casa. Hoy está cansado.",
+          "vi": "Ở nhà. Hôm nay bạn ấy mệt.",
+          "en": "At home. He's tired today.",
+          "speaker": "Ana"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Minh trông thế nào?",
+            "en": "What does Minh look like?"
+          },
+          "options": [
+            {
+              "vi": "Cao và gầy",
+              "en": "Tall and slim"
+            },
+            {
+              "vi": "Thấp và tóc dài",
+              "en": "Short with long hair"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Hôm nay Minh thế nào?",
+            "en": "How is Minh today?"
+          },
+          "options": [
+            {
+              "vi": "Vui",
+              "en": "Happy"
+            },
+            {
+              "vi": "Mệt",
+              "en": "Tired"
+            },
+            {
+              "vi": "Bận",
+              "en": "Busy"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.r.mi-abuela",
+      "title": {
+        "vi": "Bà của tôi",
+        "en": "My grandmother"
+      },
+      "lines": [
+        {
+          "text": "Mi abuela se llama Carmen.",
+          "vi": "Bà tôi tên Carmen.",
+          "en": "My grandmother is called Carmen."
+        },
+        {
+          "text": "Es mayor, tiene ochenta años.",
+          "vi": "Bà đã lớn tuổi, tám mươi tuổi rồi.",
+          "en": "She's elderly, eighty years old."
+        },
+        {
+          "text": "Es baja y tiene el pelo blanco y corto.",
+          "vi": "Bà thấp, tóc bạc và ngắn.",
+          "en": "She is short with short white hair."
+        },
+        {
+          "text": "Es muy simpática y habla mucho.",
+          "vi": "Bà rất vui tính và nói nhiều.",
+          "en": "She's very nice and talks a lot."
+        },
+        {
+          "text": "Hoy no está contenta: su gato está enfermo.",
+          "vi": "Hôm nay bà không vui: con mèo của bà bị ốm.",
+          "en": "Today she isn't happy: her cat is ill."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Bà Carmen bao nhiêu tuổi?",
+            "en": "How old is Carmen?"
+          },
+          "options": [
+            {
+              "vi": "Bảy mươi",
+              "en": "Seventy"
+            },
+            {
+              "vi": "Tám mươi",
+              "en": "Eighty"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Vì sao hôm nay bà không vui?",
+            "en": "Why isn't she happy today?"
+          },
+          "options": [
+            {
+              "vi": "Bà mệt",
+              "en": "She's tired"
+            },
+            {
+              "vi": "Con mèo bị ốm",
+              "en": "The cat is ill"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

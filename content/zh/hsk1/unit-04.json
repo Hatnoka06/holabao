@@ -1,0 +1,909 @@
+{
+  "id": "zh.hsk1.u04",
+  "lang": "zh",
+  "level": 1,
+  "unit": 4,
+  "title": {
+    "vi": "Mô tả người",
+    "en": "Describing people"
+  },
+  "words": [
+    {
+      "id": "zh.hsk1.gao",
+      "conceptId": "tall",
+      "hanzi": "高",
+      "pinyin": "gāo",
+      "hanViet": "cao",
+      "vi": "cao",
+      "en": "tall, high",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我哥哥很高。",
+          "pinyin": "Wǒ gēge hěn gāo.",
+          "vi": "Anh trai tôi rất cao.",
+          "en": "My brother is very tall."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"cao\", nghĩa giống hệt.",
+        "en": "Same as Vietnamese \"cao\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.ai-short",
+      "conceptId": "short-height",
+      "hanzi": "矮",
+      "pinyin": "ǎi",
+      "hanViet": "ải",
+      "vi": "thấp",
+      "en": "short",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我妹妹很矮。",
+          "pinyin": "Wǒ mèimei hěn ǎi.",
+          "vi": "Em gái tôi thấp.",
+          "en": "My little sister is short."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.da",
+      "conceptId": "big",
+      "hanzi": "大",
+      "pinyin": "dà",
+      "hanViet": "đại",
+      "vi": "to, lớn",
+      "en": "big",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他家很大。",
+          "pinyin": "Tā jiā hěn dà.",
+          "vi": "Nhà anh ấy rất to.",
+          "en": "His home is big."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"đại\" như đại học. Hỏi tuổi người lớn: 你多大？",
+        "en": "Sino-Vietnamese \"đại\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.xiao",
+      "conceptId": "small",
+      "hanzi": "小",
+      "pinyin": "xiǎo",
+      "hanViet": "tiểu",
+      "vi": "nhỏ",
+      "en": "small",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的猫很小。",
+          "pinyin": "Wǒ de māo hěn xiǎo.",
+          "vi": "Con mèo của tôi rất nhỏ.",
+          "en": "My cat is small."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"tiểu\" như tiểu học.",
+        "en": "Sino-Vietnamese \"tiểu\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.nianqing",
+      "conceptId": "young",
+      "hanzi": "年轻",
+      "pinyin": "niánqīng",
+      "hanViet": "niên khinh",
+      "vi": "trẻ",
+      "en": "young",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们的老师很年轻。",
+          "pinyin": "Wǒmen de lǎoshī hěn niánqīng.",
+          "vi": "Thầy giáo chúng tôi rất trẻ.",
+          "en": "Our teacher is young."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.piaoliang",
+      "conceptId": "pretty",
+      "hanzi": "漂亮",
+      "pinyin": "piàoliang",
+      "hanViet": "phiêu lượng",
+      "vi": "đẹp, xinh",
+      "en": "pretty, beautiful",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你妹妹真漂亮！",
+          "pinyin": "Nǐ mèimei zhēn piàoliang!",
+          "vi": "Em gái bạn xinh thật!",
+          "en": "Your sister is really pretty!"
+        }
+      ],
+      "bridge": {
+        "vi": "Dùng cho người, quần áo, nơi chốn. Chữ thứ hai thanh nhẹ.",
+        "en": "For people, clothes, places."
+      }
+    },
+    {
+      "id": "zh.hsk1.shuai",
+      "conceptId": "handsome",
+      "hanzi": "帅",
+      "pinyin": "shuài",
+      "hanViet": "soái",
+      "vi": "đẹp trai",
+      "en": "handsome",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他很帅。",
+          "pinyin": "Tā hěn shuài.",
+          "vi": "Anh ấy rất đẹp trai.",
+          "en": "He is handsome."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"soái\" như soái ca.",
+        "en": "Like \"soái ca\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.toufa",
+      "conceptId": "hair",
+      "hanzi": "头发",
+      "pinyin": "tóufa",
+      "hanViet": "đầu phát",
+      "vi": "tóc",
+      "en": "hair",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "妈妈的头发很长。",
+          "pinyin": "Māma de tóufa hěn cháng.",
+          "vi": "Tóc mẹ rất dài.",
+          "en": "Mum's hair is long."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.yanjing",
+      "conceptId": "eye",
+      "hanzi": "眼睛",
+      "pinyin": "yǎnjing",
+      "hanViet": "nhãn tình",
+      "vi": "mắt",
+      "en": "eye",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她的眼睛很大。",
+          "pinyin": "Tā de yǎnjing hěn dà.",
+          "vi": "Mắt cô ấy rất to.",
+          "en": "Her eyes are big."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"nhãn\" như nhãn khoa.",
+        "en": "Like \"nhãn khoa\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.chang",
+      "conceptId": "long",
+      "hanzi": "长",
+      "pinyin": "cháng",
+      "hanViet": "trường",
+      "vi": "dài",
+      "en": "long",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "姐姐的头发很长。",
+          "pinyin": "Jiějie de tóufa hěn cháng.",
+          "vi": "Tóc chị dài.",
+          "en": "My sister's hair is long."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"trường\" như trường giang (sông dài).",
+        "en": "Sino-Vietnamese \"trường\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.hei",
+      "conceptId": "dark",
+      "hanzi": "黑",
+      "pinyin": "hēi",
+      "hanViet": "hắc",
+      "vi": "đen",
+      "en": "black",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的头发很黑。",
+          "pinyin": "Tā de tóufa hěn hēi.",
+          "vi": "Tóc anh ấy rất đen.",
+          "en": "His hair is very black."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.tai",
+      "conceptId": "too",
+      "hanzi": "太",
+      "pinyin": "tài",
+      "hanViet": "thái",
+      "vi": "quá",
+      "en": "too",
+      "pos": "adverb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他太高了！",
+          "pinyin": "Tā tài gāo le!",
+          "vi": "Anh ấy cao quá!",
+          "en": "He's so tall!"
+        }
+      ],
+      "bridge": {
+        "vi": "Thường đi với 了 ở cuối: 太 + tính từ + 了.",
+        "en": "太 ... 了."
+      }
+    },
+    {
+      "id": "zh.hsk1.le",
+      "conceptId": "too",
+      "hanzi": "了",
+      "pinyin": "le",
+      "hanViet": "liễu",
+      "vi": "(trợ từ cuối câu)",
+      "en": "sentence particle",
+      "pos": "particle",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我太累了。",
+          "pinyin": "Wǒ tài lèi le.",
+          "vi": "Tôi mệt quá.",
+          "en": "I'm so tired."
+        }
+      ],
+      "bridge": {
+        "vi": "Ở bài này 了 đi với 太: 太好了 = tuyệt quá. Các nghĩa khác học sau.",
+        "en": "Here only in 太...了."
+      }
+    },
+    {
+      "id": "zh.hsk1.zenmeyang",
+      "conceptId": "how",
+      "hanzi": "怎么样",
+      "pinyin": "zěnmeyàng",
+      "hanViet": "chẩm ma dạng",
+      "vi": "thế nào",
+      "en": "how is it",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你的老师怎么样？",
+          "pinyin": "Nǐ de lǎoshī zěnmeyàng?",
+          "vi": "Thầy giáo bạn thế nào?",
+          "en": "What's your teacher like?"
+        }
+      ],
+      "bridge": {
+        "vi": "Đặt cuối câu để hỏi ý kiến hoặc tình hình.",
+        "en": "Goes at the end of the question."
+      }
+    },
+    {
+      "id": "zh.hsk1.feichang",
+      "conceptId": "extremely",
+      "hanzi": "非常",
+      "pinyin": "fēicháng",
+      "hanViet": "phi thường",
+      "vi": "rất, cực kỳ",
+      "en": "extremely",
+      "pos": "adverb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她非常漂亮。",
+          "pinyin": "Tā fēicháng piàoliang.",
+          "vi": "Cô ấy cực kỳ xinh.",
+          "en": "She is extremely pretty."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"phi thường\", mạnh hơn 很.",
+        "en": "Stronger than 很."
+      }
+    },
+    {
+      "id": "zh.hsk1.lei",
+      "conceptId": "tired",
+      "hanzi": "累",
+      "pinyin": "lèi",
+      "hanViet": "lụy",
+      "vi": "mệt",
+      "en": "tired",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你累吗？",
+          "pinyin": "Nǐ lèi ma?",
+          "vi": "Bạn mệt không?",
+          "en": "Are you tired?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.gaoxing",
+      "conceptId": "happy",
+      "hanzi": "高兴",
+      "pinyin": "gāoxìng",
+      "hanViet": "cao hứng",
+      "vi": "vui",
+      "en": "happy",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "认识你很高兴。",
+          "pinyin": "Rènshi nǐ hěn gāoxìng.",
+          "vi": "Rất vui được biết bạn.",
+          "en": "Nice to meet you."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"cao hứng\", nghĩa là vui.",
+        "en": "Sino-Vietnamese \"cao hứng\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.mang",
+      "conceptId": "busy",
+      "hanzi": "忙",
+      "pinyin": "máng",
+      "hanViet": "mang",
+      "vi": "bận",
+      "en": "busy",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "爸爸非常忙。",
+          "pinyin": "Bàba fēicháng máng.",
+          "vi": "Bố cực kỳ bận.",
+          "en": "Dad is extremely busy."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.zhen",
+      "conceptId": "really",
+      "hanzi": "真",
+      "pinyin": "zhēn",
+      "hanViet": "chân",
+      "vi": "thật",
+      "en": "really",
+      "pos": "adverb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你的猫真小！",
+          "pinyin": "Nǐ de māo zhēn xiǎo!",
+          "vi": "Con mèo của bạn nhỏ thật!",
+          "en": "Your cat is really small!"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"chân\" như chân thật. Dùng khi cảm thán.",
+        "en": "For exclamations."
+      }
+    },
+    {
+      "id": "zh.hsk1.renshi",
+      "conceptId": "know-person",
+      "hanzi": "认识",
+      "pinyin": "rènshi",
+      "hanViet": "nhận thức",
+      "vi": "quen, biết (người)",
+      "en": "to know (someone)",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你认识他吗？",
+          "pinyin": "Nǐ rènshi tā ma?",
+          "vi": "Bạn có quen anh ấy không?",
+          "en": "Do you know him?"
+        }
+      ],
+      "bridge": {
+        "vi": "Dùng cho người: quen biết ai. Câu chào quen thuộc: 认识你很高兴.",
+        "en": "For knowing people."
+      }
+    },
+    {
+      "id": "zh.hsk1.keshi",
+      "conceptId": "but",
+      "hanzi": "可是",
+      "pinyin": "kěshì",
+      "hanViet": "khả thị",
+      "vi": "nhưng",
+      "en": "but",
+      "pos": "particle",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他很高，可是我很矮。",
+          "pinyin": "Tā hěn gāo, kěshì wǒ hěn ǎi.",
+          "vi": "Anh ấy cao, nhưng tôi thấp.",
+          "en": "He's tall, but I'm short."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.mei",
+      "conceptId": "every",
+      "hanzi": "每",
+      "pinyin": "měi",
+      "hanViet": "mỗi",
+      "vi": "mỗi",
+      "en": "every",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "每个人都很高兴。",
+          "pinyin": "Měi gè rén dōu hěn gāoxìng.",
+          "vi": "Mọi người đều vui.",
+          "en": "Everyone is happy."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"mỗi\". Thường đi với 都: 每个人都 ...",
+        "en": "Often with 都."
+      }
+    },
+    {
+      "id": "zh.hsk1.xin",
+      "conceptId": "new",
+      "hanzi": "新",
+      "pinyin": "xīn",
+      "hanViet": "tân",
+      "vi": "mới",
+      "en": "new",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她是我的新朋友。",
+          "pinyin": "Tā shì wǒ de xīn péngyou.",
+          "vi": "Cô ấy là bạn mới của tôi.",
+          "en": "She is my new friend."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"tân\" như tân binh.",
+        "en": "Sino-Vietnamese \"tân\"."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk1.g.adj",
+      "title": {
+        "vi": "Tính từ làm vị ngữ: 很 + tính từ",
+        "en": "Adjective predicates: 很 + adj"
+      },
+      "pattern": "Chủ ngữ + 很 / 非常 / 真 + tính từ · KHÔNG dùng 是",
+      "explain": {
+        "vi": "Tiếng Việt nói \"anh ấy cao\", tiếng Trung cũng vậy nhưng gần như luôn thêm 很 (rất) trước tính từ, kể cả khi không có ý \"rất\". Không đặt 是 trước tính từ: nói 他很高, không nói 他是高.",
+        "en": "Adjectives act as verbs: 他很高, never 他是高. 很 is usually added even when \"very\" is not meant."
+      },
+      "examples": [
+        {
+          "text": "他很高。",
+          "pinyin": "Tā hěn gāo.",
+          "vi": "Anh ấy cao.",
+          "en": "He is tall."
+        },
+        {
+          "text": "我妈妈非常年轻。",
+          "pinyin": "Wǒ māma fēicháng niánqīng.",
+          "vi": "Mẹ tôi rất trẻ.",
+          "en": "My mum is very young."
+        },
+        {
+          "text": "你的头发真长！",
+          "pinyin": "Nǐ de tóufa zhēn cháng!",
+          "vi": "Tóc bạn dài thật!",
+          "en": "Your hair is really long!"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我妹妹",
+          "after": "漂亮。",
+          "answer": "很",
+          "options": [
+            "很",
+            "是",
+            "有"
+          ],
+          "vi": "Em gái tôi xinh.",
+          "en": "My sister is pretty."
+        },
+        {
+          "type": "cloze",
+          "before": "他",
+          "after": "高。",
+          "answer": "不",
+          "options": [
+            "不",
+            "没",
+            "没有"
+          ],
+          "vi": "Anh ấy không cao.",
+          "en": "He isn't tall."
+        },
+        {
+          "type": "order",
+          "text": "我的老师很年轻。",
+          "vi": "Thầy giáo tôi rất trẻ.",
+          "en": "My teacher is young."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.tai-le",
+      "title": {
+        "vi": "Quá ...: 太 + tính từ + 了",
+        "en": "Too / so: 太 + adj + 了"
+      },
+      "pattern": "太 + tính từ + 了 · 太好了！",
+      "explain": {
+        "vi": "太 ... 了 nghĩa là \"quá ...\" để cảm thán (太好了 = tuyệt quá) hoặc chê (太长了 = dài quá). Nhớ có 了 ở cuối.",
+        "en": "太 ... 了 for exclamations or \"too much\". Remember the 了."
+      },
+      "examples": [
+        {
+          "text": "太好了！",
+          "pinyin": "Tài hǎo le!",
+          "vi": "Tuyệt quá!",
+          "en": "Great!"
+        },
+        {
+          "text": "我太累了。",
+          "pinyin": "Wǒ tài lèi le.",
+          "vi": "Tôi mệt quá.",
+          "en": "I'm so tired."
+        },
+        {
+          "text": "他的头发太长了。",
+          "pinyin": "Tā de tóufa tài cháng le.",
+          "vi": "Tóc anh ấy dài quá.",
+          "en": "His hair is too long."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "你的猫",
+          "after": "小了！",
+          "answer": "太",
+          "options": [
+            "太",
+            "很",
+            "都"
+          ],
+          "vi": "Con mèo của bạn nhỏ quá!",
+          "en": "Your cat is so small!"
+        },
+        {
+          "type": "cloze",
+          "before": "爸爸太忙",
+          "after": "。",
+          "answer": "了",
+          "options": [
+            "了",
+            "吗",
+            "呢"
+          ],
+          "vi": "Bố bận quá.",
+          "en": "Dad is too busy."
+        },
+        {
+          "type": "order",
+          "text": "我妈妈太忙了。",
+          "vi": "Mẹ tôi bận quá.",
+          "en": "My mum is too busy."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.zenmeyang",
+      "title": {
+        "vi": "Hỏi ý kiến: ... 怎么样？",
+        "en": "Asking about someone: ... 怎么样？"
+      },
+      "pattern": "A 怎么样？ → A 很 + tính từ。",
+      "explain": {
+        "vi": "怎么样 đặt cuối câu để hỏi \"thế nào\": người, đồ vật, tình hình. Trả lời bằng tính từ, thường có 很.",
+        "en": "怎么样 goes at the end. Answer with an adjective."
+      },
+      "examples": [
+        {
+          "text": "你哥哥怎么样？",
+          "pinyin": "Nǐ gēge zěnmeyàng?",
+          "vi": "Anh trai bạn thế nào?",
+          "en": "How's your brother?"
+        },
+        {
+          "text": "他很好，可是很忙。",
+          "pinyin": "Tā hěn hǎo, kěshì hěn máng.",
+          "vi": "Anh ấy khỏe, nhưng rất bận.",
+          "en": "He's well, but very busy."
+        },
+        {
+          "text": "你的新老师怎么样？",
+          "pinyin": "Nǐ de xīn lǎoshī zěnmeyàng?",
+          "vi": "Thầy giáo mới của bạn thế nào?",
+          "en": "What's your new teacher like?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "你妈妈",
+          "after": "？",
+          "answer": "怎么样",
+          "options": [
+            "怎么样",
+            "什么",
+            "谁"
+          ],
+          "vi": "Mẹ bạn thế nào?",
+          "en": "How's your mum?"
+        },
+        {
+          "type": "order",
+          "text": "他的眼睛非常大。",
+          "vi": "Mắt anh ấy rất to.",
+          "en": "His eyes are very big."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk1.r.ta-zenmeyang",
+      "title": {
+        "vi": "Hội thoại: Bạn của bạn thế nào?",
+        "en": "Dialogue: What is your friend like?"
+      },
+      "lines": [
+        {
+          "text": "他是谁？",
+          "pinyin": "Tā shì shéi?",
+          "vi": "Anh ấy là ai?",
+          "en": "Who is he?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "他是我的中国朋友。",
+          "pinyin": "Tā shì wǒ de Zhōngguó péngyou.",
+          "vi": "Bạn người Trung Quốc của mình.",
+          "en": "He's my Chinese friend.",
+          "speaker": "Minh"
+        },
+        {
+          "text": "他很高，也很帅！",
+          "pinyin": "Tā hěn gāo, yě hěn shuài!",
+          "vi": "Anh ấy cao, lại đẹp trai nữa!",
+          "en": "He's tall and handsome too!",
+          "speaker": "Lan"
+        },
+        {
+          "text": "他非常好。你认识他吗？",
+          "pinyin": "Tā fēicháng hǎo. Nǐ rènshi tā ma?",
+          "vi": "Cậu ấy rất tốt. Bạn quen cậu ấy không?",
+          "en": "He's really nice. Do you know him?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "不认识。他怎么样？忙吗？",
+          "pinyin": "Bú rènshi. Tā zěnmeyàng? Máng ma?",
+          "vi": "Không quen. Cậu ấy thế nào? Có bận không?",
+          "en": "No. How is he? Busy?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "他太忙了，也太累了。",
+          "pinyin": "Tā tài máng le, yě tài lèi le.",
+          "vi": "Bận lắm, mà cũng mệt lắm.",
+          "en": "He's so busy, and so tired.",
+          "speaker": "Minh"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Người bạn của Minh là người nước nào?",
+            "en": "Where is Minh's friend from?"
+          },
+          "options": [
+            {
+              "vi": "Việt Nam",
+              "en": "Vietnam"
+            },
+            {
+              "vi": "Trung Quốc",
+              "en": "China"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Lan có quen bạn ấy không?",
+            "en": "Does Lan know him?"
+          },
+          "options": [
+            {
+              "vi": "Có",
+              "en": "Yes"
+            },
+            {
+              "vi": "Không",
+              "en": "No"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Dạo này bạn ấy thế nào?",
+            "en": "How is he these days?"
+          },
+          "options": [
+            {
+              "vi": "Rất bận",
+              "en": "Very busy"
+            },
+            {
+              "vi": "Rất vui",
+              "en": "Very happy"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.r.jiejie",
+      "title": {
+        "vi": "Chị gái tôi",
+        "en": "My older sister"
+      },
+      "lines": [
+        {
+          "text": "我姐姐二十五岁。",
+          "pinyin": "Wǒ jiějie èrshíwǔ suì.",
+          "vi": "Chị tôi hai mươi lăm tuổi.",
+          "en": "My older sister is twenty-five."
+        },
+        {
+          "text": "她不高，可是非常漂亮。",
+          "pinyin": "Tā bù gāo, kěshì fēicháng piàoliang.",
+          "vi": "Chị không cao nhưng rất xinh.",
+          "en": "She isn't tall, but she's very pretty."
+        },
+        {
+          "text": "她的头发很长，眼睛很大。",
+          "pinyin": "Tā de tóufa hěn cháng, yǎnjing hěn dà.",
+          "vi": "Tóc chị dài, mắt to.",
+          "en": "Her hair is long and her eyes are big."
+        },
+        {
+          "text": "她是医生，每个人都认识她。",
+          "pinyin": "Tā shì yīshēng, měi gè rén dōu rènshi tā.",
+          "vi": "Chị là bác sĩ, ai cũng biết chị.",
+          "en": "She is a doctor, everyone knows her."
+        },
+        {
+          "text": "她很忙，可是很高兴。",
+          "pinyin": "Tā hěn máng, kěshì hěn gāoxìng.",
+          "vi": "Chị rất bận nhưng rất vui.",
+          "en": "She is busy but happy."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Chị gái bao nhiêu tuổi?",
+            "en": "How old is the sister?"
+          },
+          "options": [
+            {
+              "vi": "25",
+              "en": "25"
+            },
+            {
+              "vi": "52",
+              "en": "52"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Chị gái trông thế nào?",
+            "en": "What does she look like?"
+          },
+          "options": [
+            {
+              "vi": "Cao, tóc ngắn",
+              "en": "Tall, short hair"
+            },
+            {
+              "vi": "Tóc dài, mắt to",
+              "en": "Long hair, big eyes"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
