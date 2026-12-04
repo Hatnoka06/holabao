@@ -38,6 +38,15 @@
 - [x] Hôm nay: kế hoạch có đủ kỹ năng; XP; Hồ sơ có huy hiệu
 - [x] Chuyển động ngắn, tắt khi máy bật giảm chuyển động
 
+## Chau chuốt giao diện và tốc độ (05/12/2026, sáng)
+- [x] Máy tính: thanh bên sát mép trái, phần nội dung căn giữa
+- [x] Kế hoạch hôm nay: đếm số mục xong, mục kế tiếp có nút "Bắt đầu", mục xong có dấu tích; bỏ nhãn "Chưa làm"
+- [x] Lộ trình: thẻ Unit có số thứ tự và thanh tiến độ; cấp độ chưa có bài gom lại một dòng "Sắp có"
+- [x] Từ điển: danh sách gọn một khối, có dấu yêu thích; Hồ sơ: XP nổi bật, chỉ số gọn 2x2, huy hiệu chưa đạt viền đứt
+- [x] Bài đọc: bỏ khoảng hở quanh từ ngắn; nút bật/tắt pinyin và bản dịch gọn lại
+- [x] Bôi đen chữ, viền khi dùng bàn phím, con trỏ nhập, thanh cuộn theo màu thương hiệu
+- [x] Các màn ngoài Hôm nay tải khi mở (file chính giảm từ 612 kB xuống 536 kB)
+
 ## Giai đoạn 2: tài khoản, đồng bộ, SRS
 - [ ] Tạo Supabase project (chủ dự án), `.env.local`, biến môi trường Vercel
 - [ ] SQL các bảng + Row Level Security + kiểm tra RLS

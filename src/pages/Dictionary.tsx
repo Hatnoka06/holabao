@@ -2,7 +2,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { useState } from 'react'
 import { Mascot, Scene } from '../components/Art'
 import { outline } from '../components/button'
-import { Card, Empty, Page } from '../components/Page'
+import { Empty, Page } from '../components/Page'
 import Pinyin from '../components/Pinyin'
 import WordCard, { htmlLang, useMeaning } from '../components/WordCard'
 import { entries, type Entry } from '../content'
@@ -60,24 +60,30 @@ export default function Dictionary() {
       </div>
       <p className="text-sm text-text-muted" aria-live="polite">{matched.length} {t('results')}</p>
       {matched.length === 0 && <Empty art={<Scene name="read-together" size={240} />} text={t('noResult')} />}
-      <ul className="flex flex-col gap-2">
-        {matched.slice(0, 60).map(({ entry }) => (
-          <li key={entry.id}>
-            <Card>
-              <details>
-                <summary className="flex min-h-11 cursor-pointer flex-wrap items-center gap-2">
-                  <span className={`size-3 rounded-full ${entry.lang === 'es' ? 'bg-spanish' : 'bg-chinese'}`} />
-                  <b className="text-xl" lang={htmlLang(entry.lang)}>{entry.display}</b>
-                  {'pinyin' in entry.word && <Pinyin text={entry.word.pinyin} />}
-                  <span>{meaning(entry)}</span>
+      {matched.length > 0 && (
+        <ul className="rise overflow-hidden rounded-card border border-line bg-card">
+          {matched.slice(0, 60).map(({ entry }) => (
+            <li key={entry.id} className="border-b border-line last:border-b-0">
+              <details className="group">
+                <summary className="flex min-h-14 cursor-pointer list-none items-center gap-3 px-4 py-2 hover:bg-accent/5 [&::-webkit-details-marker]:hidden">
+                  <span className={`size-2.5 shrink-0 rounded-full ${entry.lang === 'es' ? 'bg-spanish' : 'bg-chinese'}`} />
+                  <span className="flex min-w-0 flex-1 flex-wrap items-baseline gap-x-2">
+                    <b className="text-lg" lang={htmlLang(entry.lang)}>{entry.display}</b>
+                    {'pinyin' in entry.word && <Pinyin text={entry.word.pinyin} />}
+                    <span className="text-text-muted">{meaning(entry)}</span>
+                  </span>
+                  {favorites?.has(entry.id) && <svg viewBox="0 0 24 24" className="size-5 shrink-0 text-accent" fill="currentColor" role="img" aria-label={t('filterFavorite')}><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z" /></svg>}
+                  <svg viewBox="0 0 24 24" className="size-5 shrink-0 text-text-muted transition-transform group-open:rotate-90" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
                 </summary>
-                <WordCard entry={entry} />
-                <Favorite entry={entry} on={!!favorites?.has(entry.id)} />
+                <div className="px-4 pb-4">
+                  <WordCard entry={entry} />
+                  <Favorite entry={entry} on={!!favorites?.has(entry.id)} />
+                </div>
               </details>
-            </Card>
-          </li>
-        ))}
-      </ul>
+            </li>
+          ))}
+        </ul>
+      )}
     </Page>
   )
 }

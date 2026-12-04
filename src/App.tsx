@@ -1,14 +1,16 @@
+import { lazy } from 'react'
 import { Navigate, Route, Routes } from 'react-router'
 import Layout from './components/Layout'
 import UpdatePrompt from './components/UpdatePrompt'
-import Dictionary from './pages/Dictionary'
-import Lesson from './pages/Lesson'
-import Path from './pages/Path'
-import Profile from './pages/Profile'
-import Review from './pages/Review'
-import Settings from './pages/Settings'
-import Skill from './pages/Skill'
 import Today from './pages/Today'
+// Hôm nay tải ngay; các màn khác tải khi mở để app mở nhanh hơn
+const Dictionary = lazy(() => import('./pages/Dictionary'))
+const Lesson = lazy(() => import('./pages/Lesson'))
+const Path = lazy(() => import('./pages/Path'))
+const Profile = lazy(() => import('./pages/Profile'))
+const Review = lazy(() => import('./pages/Review'))
+const Settings = lazy(() => import('./pages/Settings'))
+const Skill = lazy(() => import('./pages/Skill'))
 import { SettingsProvider } from './settings'
 
 export default function App() {

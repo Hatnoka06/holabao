@@ -40,25 +40,34 @@ export default function Profile() {
   const xp = data.logs.reduce((sum, l) => sum + l.xp, 0)
 
   const stats = [
-    ['XP', xp, 'badges'],
-    [`${t('learned')} (${t('spanish')})`, count('es'), 'vocabulary'],
-    [`${t('learned')} (${t('chinese')})`, count('zh'), 'hanzi'],
-    [t('retention'), retention, 'stats'],
-    [t('weekMinutes'), week, 'daily-goal'],
+    [t('spanish'), count('es'), 'vocabulary', t('words')],
+    [t('chinese'), count('zh'), 'hanzi', t('words')],
+    [t('retention'), retention, 'stats', ''],
+    [t('weekMinutes'), week, 'daily-goal', t('minutes')],
   ]
 
   return (
     <Page title={t('profile')}>
-      <div className="flex justify-center"><Scene name="greeting" size={200} /></div>
-      <dl className="grid grid-cols-2 gap-3 [&>*:first-child]:col-span-2">
-        {stats.map(([label, value, icon]) => (
-          <Card key={label}>
-            <Icon name={String(icon)} size={48} />
-            <dt>{label}</dt>
-            <dd className="num text-3xl font-bold">{value}</dd>
-          </Card>
-        ))}
-      </dl>
+      <Card className="flex items-center gap-4 !bg-accent/10">
+        <Scene name="greeting" size={140} />
+        <div>
+          <p className="text-sm font-bold text-text-muted">XP</p>
+          <p className="num text-5xl leading-none font-bold">{xp}</p>
+        </div>
+      </Card>
+      <Card className="!p-0">
+        <dl className="grid grid-cols-2">
+          {stats.map(([label, value, icon, unit], i) => (
+            <div key={label} className={`flex items-center gap-3 p-4 ${i % 2 ? '' : 'border-r border-line'} ${i < 2 ? 'border-b border-line' : ''}`}>
+              <Icon name={String(icon)} size={40} />
+              <div className="flex min-w-0 flex-col-reverse">
+                <dt className="text-sm leading-snug text-text-muted">{label}</dt>
+                <dd className="text-2xl leading-tight font-bold"><span className="num">{value}</span>{unit && <span className="ml-1 text-sm">{unit}</span>}</dd>
+              </div>
+            </div>
+          ))}
+        </dl>
+      </Card>
       <Card>
         <div className="mb-3 flex items-center justify-between gap-3">
           <h2 className="text-xl font-extrabold">{t('badges')}</h2>
@@ -66,10 +75,10 @@ export default function Profile() {
         </div>
         <ul className="grid grid-cols-3 gap-2 text-center text-sm font-bold">
           {earned.map((badge) => (
-            <li key={`${badge.kind}${badge.goal}`} className={`flex flex-col items-center gap-1 rounded-tile border-2 p-2 ${badge.earned ? 'border-correct' : 'border-line'}`}>
+            <li key={`${badge.kind}${badge.goal}`} className={`flex flex-col items-center gap-1 rounded-tile border-2 p-2 ${badge.earned ? 'border-correct bg-correct/10' : 'border-dashed border-line text-text-muted'}`}>
               <Icon name={badge.kind === 'streak' ? 'streak' : 'vocabulary'} size={48} className={badge.earned ? '' : '[&>*]:opacity-40'} />
               <span><span className="num">{badge.goal}</span> {t(badge.kind === 'streak' ? 'days' : 'words')}</span>
-              <span className="font-normal text-text-muted">{t(badge.earned ? 'earned' : 'locked')}</span>
+              <span className="sr-only">{t(badge.earned ? 'earned' : 'locked')}</span>
             </li>
           ))}
         </ul>

@@ -11,31 +11,35 @@ beforeEach(() => {
 })
 afterEach(cleanup)
 
-const open = (path = '/') =>
-  render(
+// Các màn tải sau (lazy): chờ tiêu đề trang hiện ra
+const open = async (path = '/') => {
+  const view = render(
     <MemoryRouter initialEntries={[path]}>
       <App />
     </MemoryRouter>,
   )
+  await screen.findByRole('heading', { level: 1 })
+  return view
+}
 
-test('có đủ 5 mục điều hướng theo SPEC', () => {
-  open()
+test('có đủ 5 mục điều hướng theo SPEC', async () => {
+  await open()
   const nav = screen.getByRole('navigation')
   expect(within(nav).getAllByRole('link').map((a) => a.textContent)).toEqual([
     'Hôm nay', 'Lộ trình', 'Ôn tập', 'Từ điển', 'Hồ sơ',
   ])
 })
 
-test('đổi sang tiếng Anh thì giao diện đổi và được ghi nhớ', () => {
-  open('/settings')
+test('đổi sang tiếng Anh thì giao diện đổi và được ghi nhớ', async () => {
+  await open('/settings')
   fireEvent.click(screen.getByRole('radio', { name: 'English' }))
   expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('Settings')
   expect(localStorage.getItem('holabao.lang')).toBe('en')
   expect(document.documentElement.lang).toBe('en')
 })
 
-test('lộ trình theo thứ tiếng đang chọn: ZH đến HSK 6, ES đến C2', () => {
-  open('/path')
+test('lộ trình theo thứ tiếng đang chọn: ZH đến HSK 6, ES đến C2', async () => {
+  await open('/path')
   for (const level of ['HSK 1', 'HSK 6']) expect(screen.getByText(level)).toBeTruthy()
   fireEvent.click(screen.getByRole('button', { name: 'Español' }))
   for (const level of ['A1', 'B2', 'C2']) expect(screen.getByText(level)).toBeTruthy()
@@ -43,7 +47,7 @@ test('lộ trình theo thứ tiếng đang chọn: ZH đến HSK 6, ES đến C2
 })
 
 test('Hôm nay: một nút Học tiếp, không checkbox, ô hôm nay ghi chữ, linh vật đổi theo thứ tiếng', async () => {
-  open('/')
+  await open('/')
   expect((await screen.findAllByRole('link', { name: 'Học tiếp' })).length).toBe(1)
   expect(screen.queryByRole('checkbox')).toBeNull()
   expect(document.querySelector('[aria-current="date"]')!.textContent).toContain('Hôm nay')
@@ -53,19 +57,19 @@ test('Hôm nay: một nút Học tiếp, không checkbox, ô hôm nay ghi chữ,
   expect(document.querySelector('[data-art="mascots/bao-sleep"]')).toBeNull()
 })
 
-test('tắt màu thanh điệu thì được ghi nhớ', () => {
-  open('/settings')
+test('tắt màu thanh điệu thì được ghi nhớ', async () => {
+  await open('/settings')
   fireEvent.click(screen.getByRole('checkbox', { name: 'Màu thanh điệu' }))
   expect(localStorage.getItem('holabao.toneColors')).toBe('off')
 })
 
 test('đường dẫn lạ quay về Hôm nay', async () => {
-  open('/khong-co')
+  await open('/khong-co')
   expect(await screen.findByText('Kế hoạch hôm nay')).toBeTruthy()
 })
 
 test('học hết một bài từ đầu đến cuối', async () => {
-  open('/lesson/es.a1.u01')
+  await open('/lesson/es.a1.u01')
   for (let guard = 0; guard < 60; guard++) {
     await new Promise((r) => setTimeout(r, 5))
     if (screen.queryByText('Xong bài rồi!')) break

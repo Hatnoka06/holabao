@@ -18,37 +18,70 @@ export default function Roadmap({ detail }: { detail?: boolean }) {
       : []),
     ...levels.map((level) => ({ label: level, icon: 'path', level })),
   ]
+  const withUnits = steps.map((step) => ({
+    ...step,
+    own: units.filter((u) => u.lang === study && (u.lang === 'es' ? u.level : `HSK ${u.level}`) === step.level),
+  }))
+  // Cấp độ chưa có bài gom thành một dòng "Sắp có" cho gọn
+  const later = withUnits.filter((s) => s.level && !s.own.length)
   return (
     <ol className="flex flex-col">
-      {steps.map((step) => {
-        const own = units.filter((u) => u.lang === study && (u.lang === 'es' ? u.level : `HSK ${u.level}`) === step.level)
-        return (
-          <li key={step.label} className="border-b border-line py-2 last:border-b-0">
-            <div className="flex min-h-11 items-center gap-3">
-              <Icon name={step.icon} size={40} className={own.length ? '' : '[&>*]:opacity-60'} />
-              <span className="font-bold">{step.label}</span>
-              {!own.length && <span className="ml-auto text-sm text-text-muted">{t('noContent')}</span>}
-            </div>
-            {own.map((unit) => (
-              <div key={unit.id} className="mt-1 mb-2 flex flex-col gap-2">
-                <Link to={`/lesson/${unit.id}`} className="flex min-h-12 items-center rounded-2xl border-2 border-accent bg-accent/15 px-4 py-2 font-bold">
-                  {t('unit')} {unit.unit}: {unit.title[lang]} ({unit.words.length} {t('words')})
+      {withUnits.filter((s) => !s.level || s.own.length).map((step) => (
+        <li key={step.label} className="border-b border-line py-2 last:border-b-0">
+          <div className="flex min-h-11 items-center gap-3">
+            <Icon name={step.icon} size={36} className={step.own.length ? '' : '[&>*]:opacity-50'} />
+            <span className={`font-bold ${step.own.length ? '' : 'text-text-muted'}`}>{step.label}</span>
+            {!step.own.length && <Soon />}
+          </div>
+          {step.own.map((unit) => {
+            const done = entries.filter((e) => e.unitId === unit.id && learned?.has(e.id)).length
+            return (
+              <div key={unit.id} className="mt-2 mb-1 flex flex-col gap-2">
+                <Link to={`/lesson/${unit.id}`} className="flex items-center gap-3 rounded-tile border-2 border-accent bg-accent/10 p-3">
+                  <span className="num flex size-11 shrink-0 items-center justify-center rounded-2xl bg-accent text-lg font-bold text-on-accent">{unit.unit}</span>
+                  <span className="min-w-0 flex-1">
+                    <span className="block leading-tight font-extrabold">{unit.title[lang]}</span>
+                    <Progress done={done} total={unit.words.length} />
+                  </span>
+                  <Chevron />
                 </Link>
-                <Progress done={entries.filter((e) => e.unitId === unit.id && learned?.has(e.id)).length} total={unit.words.length} />
                 {detail && <Skills unitId={unit.id} />}
               </div>
+            )
+          })}
+        </li>
+      ))}
+      {later.length > 0 && (
+        <li className="pt-3">
+          <p className="mb-2 flex items-center gap-2 text-sm font-bold text-text-muted">{t('comingSoon')}</p>
+          <ul className="flex flex-wrap gap-2">
+            {later.map((step) => (
+              <li key={step.label} className="rounded-button border-2 border-dashed border-line px-3 py-1 text-sm font-bold text-text-muted">{step.label}</li>
             ))}
-          </li>
-        )
-      })}
+          </ul>
+        </li>
+      )}
     </ol>
+  )
+}
+
+function Soon() {
+  const { t } = useSettings()
+  return <span className="ml-auto rounded-button bg-line px-2 py-0.5 text-xs font-bold text-text-muted">{t('comingSoon')}</span>
+}
+
+function Chevron() {
+  return (
+    <svg viewBox="0 0 24 24" className="size-5 shrink-0 text-text-muted" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M9 5l7 7-7 7" />
+    </svg>
   )
 }
 
 function Progress({ done, total }: { done: number; total: number }) {
   const { t } = useSettings()
   return (
-    <div className="flex items-center gap-2 text-sm">
+    <div className="mt-1.5 flex items-center gap-2 text-xs">
       <div role="progressbar" aria-label={t('learned')} aria-valuemin={0} aria-valuemax={total} aria-valuenow={done} className="h-2 flex-1 overflow-hidden rounded-full bg-line">
         <div className="h-full rounded-full bg-accent transition-[width] duration-300" style={{ width: `${(100 * done) / total}%` }} />
       </div>

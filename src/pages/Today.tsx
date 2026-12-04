@@ -109,24 +109,43 @@ export default function Today() {
           )}
 
           <Card>
-            <h2 className="mb-3 text-xl font-semibold">{t('todayPlan')}</h2>
+            <div className="mb-3 flex items-baseline justify-between gap-3">
+              <h2 className="text-xl font-semibold">{t('todayPlan')}</h2>
+              <span className="text-sm font-bold text-text-muted">
+                <span className="num">{plan.filter((i) => i.done).length}/{plan.length}</span> {t('planProgress')}
+              </span>
+            </div>
             <ul className="flex flex-col gap-2">
-              {plan.map((item) => (
-                <li key={item.id}>
-                  <Link to={item.to} className={`flex min-h-16 items-center gap-3 rounded-tile border-2 p-3 ${item === next && !item.done ? 'border-accent' : 'border-line'}`}>
-                    <Icon name={item.icon} size={52} />
-                    <span className="min-w-0 flex-1">
-                      <span className="block font-extrabold">{t(item.id === 'review' ? 'planReview' : item.id === 'new' ? 'planNew' : item.id)}</span>
-                      <span className="block text-sm text-text-muted">
-                        {item.done ? '' : `${item.count ? `${item.count} ${t(item.id === 'review' ? 'cards' : 'words')} · ` : ''}~${item.minutes} ${t('minutes')}`}
+              {plan.map((item) => {
+                const current = item === next && !item.done
+                return (
+                  <li key={item.id}>
+                    <Link
+                      to={item.to}
+                      className={`flex min-h-16 items-center gap-3 rounded-tile border-2 p-3 ${current ? 'border-accent bg-accent/10' : 'border-line'} ${item.done ? 'opacity-70' : ''}`}
+                    >
+                      <Icon name={item.icon} size={48} />
+                      <span className="min-w-0 flex-1">
+                        <span className={`block font-extrabold ${item.done ? 'line-through decoration-2' : ''}`}>
+                          {t(item.id === 'review' ? 'planReview' : item.id === 'new' ? 'planNew' : item.id)}
+                        </span>
+                        <span className="block text-sm text-text-muted">
+                          {item.done ? t('statusDone') : `${item.count ? `${item.count} ${t(item.id === 'review' ? 'cards' : 'words')} · ` : ''}~${item.minutes} ${t('minutes')}`}
+                        </span>
                       </span>
-                    </span>
-                    <span className={`rounded-button px-3 py-1 text-sm font-bold whitespace-nowrap ${item.done ? 'pop bg-correct/25' : 'bg-line'}`}>
-                      {t(item.done ? 'statusDone' : 'statusTodo')}
-                    </span>
-                  </Link>
-                </li>
-              ))}
+                      {item.done ? (
+                        <span className="pop flex size-8 shrink-0 items-center justify-center rounded-full bg-correct text-on-accent" aria-label={t('statusDone')}>
+                          <Check />
+                        </span>
+                      ) : current ? (
+                        <span className="rounded-button bg-accent px-3 py-1 text-sm font-extrabold whitespace-nowrap text-on-accent">{t('start')}</span>
+                      ) : (
+                        <span className="size-8 shrink-0 rounded-full border-2 border-line" aria-label={t('statusTodo')} />
+                      )}
+                    </Link>
+                  </li>
+                )
+              })}
             </ul>
             <Link to={next.to} className={`${primary} mt-4 w-full text-lg`}>{t('continueLearning')}</Link>
           </Card>
@@ -138,5 +157,13 @@ export default function Today() {
         </Card>
       </div>
     </div>
+  )
+}
+
+function Check() {
+  return (
+    <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M5 12.5l4.5 4.5L19 7.5" />
+    </svg>
   )
 }

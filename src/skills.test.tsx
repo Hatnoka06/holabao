@@ -18,25 +18,30 @@ beforeEach(async () => {
 })
 afterEach(cleanup)
 
-const open = (path: string) => render(<MemoryRouter initialEntries={[path]}><App /></MemoryRouter>)
+// Các màn tải sau (lazy): chờ tiêu đề trang hiện ra
+const open = async (path: string) => {
+  const view = render(<MemoryRouter initialEntries={[path]}><App /></MemoryRouter>)
+  await screen.findByRole('heading', { level: 1 })
+  return view
+}
 
-test('cả hai Unit đều có ngữ pháp và bài đọc', () => {
+test('cả hai Unit đều có ngữ pháp và bài đọc', async () => {
   for (const unit of units) {
     expect(unit.grammar.length).toBeGreaterThan(2)
     expect(unit.readings.length).toBeGreaterThan(0)
   }
 })
 
-test('ngữ pháp: xem bài giảng rồi trả lời câu điền chỗ trống', () => {
-  open('/unit/zh.hsk1.u01/grammar')
+test('ngữ pháp: xem bài giảng rồi trả lời câu điền chỗ trống', async () => {
+  await open('/unit/zh.hsk1.u01/grammar')
   expect(screen.getByText('Chủ ngữ + 是 + Danh từ')).toBeTruthy()
   fireEvent.click(screen.getByRole('button', { name: 'Luyện tập' }))
   fireEvent.click(screen.getByRole('button', { name: '是' }))
   expect(screen.getByText('Đúng rồi!')).toBeTruthy()
 })
 
-test('đọc: chạm từ thì hiện nghĩa, bản dịch mặc định ẩn', () => {
-  open('/unit/es.a1.u01/reading')
+test('đọc: chạm từ thì hiện nghĩa, bản dịch mặc định ẩn', async () => {
+  await open('/unit/es.a1.u01/reading')
   expect(screen.queryByText('Xin chào, tôi tên là Lan.')).toBeNull()
   fireEvent.click(screen.getByRole('button', { name: 'Bản dịch' }))
   expect(screen.getByText('Xin chào, tôi tên là Lan.')).toBeTruthy()
@@ -44,23 +49,23 @@ test('đọc: chạm từ thì hiện nghĩa, bản dịch mặc định ẩn', 
   expect(screen.getByRole('status').textContent).toContain('estudiante')
 })
 
-test('viết: tiếng Trung có ô viết nét, đổi chế độ được; tiếng TBN chép chính tả', () => {
-  open('/unit/zh.hsk1.u01/writing')
+test('viết: tiếng Trung có ô viết nét, đổi chế độ được; tiếng TBN chép chính tả', async () => {
+  await open('/unit/zh.hsk1.u01/writing')
   expect(screen.getByRole('img', { name: 'Viết: 你' })).toBeTruthy()
   fireEvent.click(screen.getByRole('button', { name: 'Tự viết' }))
   expect(screen.getByRole('button', { name: 'Tự viết' }).getAttribute('aria-pressed')).toBe('true')
   cleanup()
-  open('/unit/es.a1.u01/writing')
+  await open('/unit/es.a1.u01/writing')
   expect(screen.getByLabelText('Nghe và chép lại')).toBeTruthy()
 })
 
-test('đường dẫn kỹ năng sai thì về Lộ trình', () => {
-  open('/unit/es.a1.u01/khong-co')
+test('đường dẫn kỹ năng sai thì về Lộ trình', async () => {
+  await open('/unit/es.a1.u01/khong-co')
   expect(screen.getByRole('heading', { level: 1 }).textContent).toBe('Lộ trình')
 })
 
 test('từ điển lọc theo thứ tiếng, yêu thích được lưu lại', async () => {
-  open('/dictionary')
+  await open('/dictionary')
   fireEvent.change(screen.getByRole('combobox', { name: 'Mọi thứ tiếng' }), { target: { value: 'es' } })
   expect(screen.queryByText('你好')).toBeNull()
   fireEvent.click(screen.getAllByRole('button', { name: 'Thêm yêu thích', hidden: true })[0])
@@ -70,17 +75,17 @@ test('từ điển lọc theo thứ tiếng, yêu thích được lưu lại', a
 })
 
 test('lộ trình: năm kỹ năng của Unit đều bấm được; Hôm nay có đủ mục luyện', async () => {
-  open('/path')
+  await open('/path')
   const hrefs = screen.getAllByRole('link').map((a) => a.getAttribute('href'))
   for (const skill of ['grammar', 'reading', 'writing', 'listening']) expect(hrefs).toContain(`/unit/zh.hsk1.u01/${skill}`)
   cleanup()
-  open('/')
+  await open('/')
   await screen.findByText('Kế hoạch hôm nay')
   expect(screen.getAllByRole('link').map((a) => a.getAttribute('href'))).toContain('/unit/zh.hsk1.u01/grammar')
 })
 
-test('bài đọc tiếng Trung giữ nguyên dấu câu', () => {
-  open('/unit/zh.hsk1.u01/reading')
+test('bài đọc tiếng Trung giữ nguyên dấu câu', async () => {
+  await open('/unit/zh.hsk1.u01/reading')
   const text = [...document.querySelectorAll('p[lang="zh-CN"]')].map((p) => p.textContent).join('')
   expect(text).toContain('你好！')
   expect(text).toContain('我是学生。')

@@ -196,3 +196,21 @@ button:active:not(:disabled) {
     transition: none !important;
   }
 }
+
+/* Phần trình duyệt tự vẽ cũng theo màu thương hiệu */
+::selection {
+  background: var(--c-tint-pink);
+  color: var(--c-text-light);
+}
+:root {
+  caret-color: var(--accent);
+  accent-color: var(--accent);
+  scrollbar-color: color-mix(in srgb, var(--c-text) 25%, transparent) transparent;
+}
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+.num {
+  font-variant-numeric: tabular-nums;
+}

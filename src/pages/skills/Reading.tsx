@@ -67,10 +67,10 @@ export default function Reading({ unit }: { unit: Unit }) {
     )
   }
 
-  const toggle = (on: boolean) => `min-h-12 flex-1 rounded-button border-2 px-3 font-bold ${on ? 'selected border-accent' : 'border-line'}`
+  const toggle = (on: boolean) => `min-h-11 rounded-button border-2 px-4 text-sm font-bold ${on ? 'selected border-accent' : 'border-line'}`
   return (
     <>
-      <div className="flex gap-2">
+      <div className="flex flex-wrap gap-2">
         {unit.lang === 'zh' && <button type="button" aria-pressed={pinyin} className={toggle(pinyin)} onClick={() => setPinyin(!pinyin)}>{t('showPinyin')}</button>}
         <button type="button" aria-pressed={translation} className={toggle(translation)} onClick={() => setTranslation(!translation)}>{t('showTranslation')}</button>
       </div>
@@ -93,7 +93,7 @@ export default function Reading({ unit }: { unit: Unit }) {
                     <span key={i} className={space}>
                       {before}
                       {entry ? (
-                        <button type="button" onClick={() => setWord(entry)} className={`min-h-11 min-w-11 rounded-lg underline decoration-accent decoration-dotted underline-offset-4 ${word?.id === entry.id ? 'bg-accent/20' : ''}`}>
+                        <button type="button" onClick={() => setWord(entry)} className={`word -mx-0.5 min-h-11 rounded-md px-0.5 underline decoration-accent decoration-dotted underline-offset-4 ${word?.id === entry.id ? 'bg-accent/20' : ''}`}>
                           {core}
                         </button>
                       ) : (
