@@ -2,6 +2,10 @@ export type Lang = 'vi' | 'en'
 
 const vi = {
   updateReload: 'Có bản mới, tải lại',
+  badges: 'Huy hiệu',
+  days: 'ngày',
+  earned: 'Đã đạt',
+  locked: 'Chưa đạt',
   allLanguages: 'Mọi thứ tiếng',
   allTypes: 'Mọi loại từ',
   allStatus: 'Mọi trạng thái',
@@ -141,6 +145,10 @@ export type Key = keyof typeof vi
 
 const en: Record<Key, string> = {
   updateReload: 'New version, reload',
+  badges: 'Badges',
+  days: 'days',
+  earned: 'Earned',
+  locked: 'Locked',
   allLanguages: 'All languages',
   allTypes: 'All word types',
   allStatus: 'Any status',

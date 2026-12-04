@@ -1,4 +1,4 @@
-import { NavLink, Outlet } from 'react-router'
+import { NavLink, Outlet, useLocation } from 'react-router'
 import { useSettings } from '../settings'
 import Art, { Icon } from './Art'
 
@@ -12,10 +12,14 @@ const ITEMS = [
 
 export default function Layout() {
   const { t } = useSettings()
+  const { pathname } = useLocation()
   return (
     <div className="mx-auto min-h-dvh max-w-[1200px] md:flex">
       <main className="min-w-0 flex-1 px-4 pt-4 pb-32 md:order-2 md:px-6 md:pt-6 md:pb-8">
-        <Outlet />
+        {/* Đổi màn thì hiện nhẹ vào */}
+        <div key={pathname} className="page-in">
+          <Outlet />
+        </div>
       </main>
       {/* Điện thoại: thanh dưới. Máy tính: thanh bên trái. */}
       <nav

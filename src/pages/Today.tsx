@@ -74,7 +74,7 @@ export default function Today() {
               <Icon name="streak" size={52} />
               <p>
                 <span className="num text-3xl font-bold">{days}</span> <span className="font-bold">{t('streak').toLowerCase()}</span>
-                <span className="block text-sm text-text-muted">{t(checkedIn ? 'checkedIn' : 'notCheckedIn')}</span>
+                <span className="block text-sm text-text-muted">{t(checkedIn ? 'checkedIn' : 'notCheckedIn')} · <span className="num">{log?.xp ?? 0}</span> XP {t('todayLabel').toLowerCase()}</span>
               </p>
               {!checkedIn && <span className="ml-auto"><Mascot lang={study} mood="sleep" size={64} /></span>}
             </div>

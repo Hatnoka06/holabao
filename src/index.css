@@ -134,6 +134,36 @@ h3:lang(vi) {
 .pop {
   animation: pop 0.28s ease-out;
 }
+/* Thẻ hiện lần lượt */
+.rise:nth-of-type(2) {
+  animation-delay: 0.05s;
+}
+.rise:nth-of-type(3) {
+  animation-delay: 0.1s;
+}
+.rise:nth-of-type(n + 4) {
+  animation-delay: 0.14s;
+}
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}
+.page-in {
+  animation: fade 0.2s ease-out;
+}
+/* Máy tính: ô bấm được nhấc nhẹ khi rê chuột */
+@media (hover: hover) {
+  a.rounded-tile:hover,
+  .chip-lift:hover {
+    transform: translateY(-2px);
+  }
+}
+/* Linh vật nảy một cái khi xuất hiện */
+[data-art^='mascots/'],
+[data-art^='scenes/'] {
+  animation: pop 0.28s ease-out;
+}
 a,
 button {
   transition:
