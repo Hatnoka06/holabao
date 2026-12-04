@@ -1,0 +1,833 @@
+{
+  "id": "es.a1.u07",
+  "lang": "es",
+  "level": "A1",
+  "unit": 7,
+  "title": {
+    "vi": "Đồ ăn và gọi món",
+    "en": "Food and ordering"
+  },
+  "words": [
+    {
+      "id": "es.a1.comida",
+      "conceptId": "food",
+      "word": "comida",
+      "vi": "đồ ăn; bữa trưa",
+      "en": "food; lunch",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "La comida española es muy rica.",
+          "vi": "Đồ ăn Tây Ban Nha rất ngon.",
+          "en": "Spanish food is delicious."
+        }
+      ],
+      "article": "la"
+    },
+    {
+      "id": "es.a1.cafe",
+      "conceptId": "coffee",
+      "word": "café",
+      "vi": "cà phê",
+      "en": "coffee",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Un café con leche, por favor.",
+          "vi": "Cho một cà phê sữa.",
+          "en": "A white coffee, please."
+        }
+      ],
+      "article": "el",
+      "gender": "m",
+      "bridge": {
+        "vi": "Tiếng Việt \"cà phê\" mượn từ tiếng Pháp, gần giống café.",
+        "en": "Like Vietnamese \"cà phê\"."
+      }
+    },
+    {
+      "id": "es.a1.te",
+      "conceptId": "tea",
+      "word": "té",
+      "vi": "trà",
+      "en": "tea",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿Quieres un té?",
+          "vi": "Bạn uống trà không?",
+          "en": "Would you like a tea?"
+        }
+      ],
+      "article": "el",
+      "gender": "m",
+      "bridge": {
+        "vi": "té (trà) có dấu; te (đại từ) không dấu.",
+        "en": "té = tea, te = you (object)."
+      }
+    },
+    {
+      "id": "es.a1.leche",
+      "conceptId": "milk",
+      "word": "leche",
+      "vi": "sữa",
+      "en": "milk",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "No bebo leche.",
+          "vi": "Tôi không uống sữa.",
+          "en": "I don't drink milk."
+        }
+      ],
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a1.pan",
+      "conceptId": "bread",
+      "word": "pan",
+      "vi": "bánh mì",
+      "en": "bread",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Desayuno pan con tomate.",
+          "vi": "Tôi ăn sáng bánh mì cà chua.",
+          "en": "I have bread with tomato for breakfast."
+        }
+      ],
+      "article": "el",
+      "gender": "m",
+      "bridge": {
+        "vi": "Bánh mì kẹp kiểu Tây Ban Nha gọi là bocadillo.",
+        "en": "A sandwich is a bocadillo."
+      }
+    },
+    {
+      "id": "es.a1.arroz",
+      "conceptId": "rice",
+      "word": "arroz",
+      "vi": "cơm, gạo",
+      "en": "rice",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "En Vietnam comemos arroz todos los días.",
+          "vi": "Ở Việt Nam ngày nào chúng tôi cũng ăn cơm.",
+          "en": "In Vietnam we eat rice every day."
+        }
+      ],
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.pollo",
+      "conceptId": "chicken",
+      "word": "pollo",
+      "vi": "thịt gà",
+      "en": "chicken",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Quiero arroz con pollo.",
+          "vi": "Tôi muốn cơm gà.",
+          "en": "I want chicken and rice."
+        }
+      ],
+      "article": "el"
+    },
+    {
+      "id": "es.a1.carne",
+      "conceptId": "meat",
+      "word": "carne",
+      "vi": "thịt",
+      "en": "meat",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "No como carne.",
+          "vi": "Tôi không ăn thịt.",
+          "en": "I don't eat meat."
+        }
+      ],
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a1.pescado",
+      "conceptId": "fish",
+      "word": "pescado",
+      "vi": "cá (món ăn)",
+      "en": "fish (food)",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "El pescado está muy rico.",
+          "vi": "Món cá rất ngon.",
+          "en": "The fish is delicious."
+        }
+      ],
+      "article": "el",
+      "bridge": {
+        "vi": "Cá đã thành món ăn là pescado; cá còn bơi là pez.",
+        "en": "Food: pescado; live fish: pez."
+      }
+    },
+    {
+      "id": "es.a1.fruta",
+      "conceptId": "fruit",
+      "word": "fruta",
+      "vi": "hoa quả",
+      "en": "fruit",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Como mucha fruta.",
+          "vi": "Tôi ăn nhiều hoa quả.",
+          "en": "I eat a lot of fruit."
+        }
+      ],
+      "article": "la"
+    },
+    {
+      "id": "es.a1.manzana",
+      "conceptId": "apple",
+      "word": "manzana",
+      "vi": "quả táo",
+      "en": "apple",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Una manzana al día.",
+          "vi": "Mỗi ngày một quả táo.",
+          "en": "An apple a day."
+        }
+      ],
+      "article": "la"
+    },
+    {
+      "id": "es.a1.sopa",
+      "conceptId": "soup",
+      "word": "sopa",
+      "vi": "súp, canh",
+      "en": "soup",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "De primero, sopa.",
+          "vi": "Món đầu là súp.",
+          "en": "Soup for the first course."
+        }
+      ],
+      "article": "la"
+    },
+    {
+      "id": "es.a1.zumo",
+      "conceptId": "juice",
+      "word": "zumo",
+      "vi": "nước ép",
+      "en": "juice",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Un zumo de naranja, por favor.",
+          "vi": "Cho một nước cam.",
+          "en": "An orange juice, please."
+        }
+      ],
+      "article": "el",
+      "bridge": {
+        "vi": "Ở Mỹ Latinh nói jugo.",
+        "en": "Latin America: jugo."
+      }
+    },
+    {
+      "id": "es.a1.querer",
+      "conceptId": "want",
+      "word": "querer",
+      "vi": "muốn",
+      "en": "to want",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Quiero un café.",
+          "vi": "Tôi muốn một cà phê.",
+          "en": "I want a coffee."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "quiero",
+          "quieres",
+          "quiere",
+          "queremos",
+          "queréis",
+          "quieren"
+        ]
+      },
+      "bridge": {
+        "vi": "e đổi thành ie, trừ nosotros và vosotros.",
+        "en": "e → ie."
+      }
+    },
+    {
+      "id": "es.a1.beber",
+      "conceptId": "drink",
+      "word": "beber",
+      "vi": "uống",
+      "en": "to drink",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿Qué quieres beber?",
+          "vi": "Bạn muốn uống gì?",
+          "en": "What do you want to drink?"
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "bebo",
+          "bebes",
+          "bebe",
+          "bebemos",
+          "bebéis",
+          "beben"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.tomar",
+      "conceptId": "drink",
+      "word": "tomar",
+      "vi": "dùng (đồ ăn uống); cầm",
+      "en": "to have (food, drink); to take",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Tomo un té por la tarde.",
+          "vi": "Buổi chiều tôi uống một chén trà.",
+          "en": "I have a tea in the afternoon."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "tomo",
+          "tomas",
+          "toma",
+          "tomamos",
+          "tomáis",
+          "toman"
+        ]
+      },
+      "bridge": {
+        "vi": "Rất hay dùng khi gọi món: ¿Qué vas a tomar? = Bạn dùng gì?",
+        "en": "Common when ordering."
+      }
+    },
+    {
+      "id": "es.a1.cuenta",
+      "conceptId": "bill",
+      "word": "cuenta",
+      "vi": "hóa đơn",
+      "en": "bill",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "La cuenta, por favor.",
+          "vi": "Cho xin hóa đơn.",
+          "en": "The bill, please."
+        }
+      ],
+      "article": "la"
+    },
+    {
+      "id": "es.a1.camarero",
+      "conceptId": "waiter",
+      "word": "camarero",
+      "vi": "người phục vụ",
+      "en": "waiter",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "El camarero es muy simpático.",
+          "vi": "Anh phục vụ rất dễ mến.",
+          "en": "The waiter is very nice."
+        }
+      ],
+      "article": "el"
+    },
+    {
+      "id": "es.a1.menu",
+      "conceptId": "menu",
+      "word": "menú",
+      "vi": "thực đơn; suất cơm trưa",
+      "en": "menu; set lunch",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "El menú del día cuesta doce euros.",
+          "vi": "Suất ăn trưa hôm nay giá mười hai euro.",
+          "en": "Today's set menu is twelve euros."
+        }
+      ],
+      "article": "el",
+      "gender": "m",
+      "bridge": {
+        "vi": "Ở Tây Ban Nha, menú del día là suất trưa có món đầu, món chính, tráng miệng.",
+        "en": "Set lunch with several courses."
+      }
+    },
+    {
+      "id": "es.a1.rico",
+      "conceptId": "tasty",
+      "word": "rico",
+      "vi": "ngon",
+      "en": "tasty",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¡Qué rico!",
+          "vi": "Ngon quá!",
+          "en": "Delicious!"
+        }
+      ],
+      "bridge": {
+        "vi": "Nói về món ăn: está rico. Nói về người: es rico = giàu.",
+        "en": "Food: está rico; person: es rico = rich."
+      }
+    },
+    {
+      "id": "es.a1.para",
+      "conceptId": "for",
+      "word": "para",
+      "vi": "cho, để",
+      "en": "for",
+      "pos": "other",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Para mí, pescado.",
+          "vi": "Phần tôi là món cá.",
+          "en": "Fish for me."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.quisiera",
+      "conceptId": "would-like",
+      "word": "quisiera",
+      "vi": "tôi muốn (lịch sự)",
+      "en": "I would like",
+      "pos": "phrase",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Quisiera una mesa para dos.",
+          "vi": "Tôi muốn một bàn cho hai người.",
+          "en": "I'd like a table for two."
+        }
+      ],
+      "bridge": {
+        "vi": "Lịch sự hơn quiero, dùng khi gọi món hoặc nhờ việc.",
+        "en": "Politer than quiero."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.a1.g.querer",
+      "title": {
+        "vi": "querer: muốn + món / + động từ",
+        "en": "querer + noun / + infinitive"
+      },
+      "pattern": "quiero / quieres / quiere + danh từ · + động từ nguyên mẫu",
+      "explain": {
+        "vi": "querer đổi e thành ie (quiero, quieres...), trừ nosotros và vosotros. Sau querer có thể là món đồ (quiero un café) hoặc một động từ chưa chia (quiero comer).",
+        "en": "querer: e → ie. Follow with a noun or an infinitive."
+      },
+      "examples": [
+        {
+          "text": "Quiero un té, por favor.",
+          "vi": "Cho tôi một chén trà.",
+          "en": "I'd like a tea, please."
+        },
+        {
+          "text": "¿Qué quieres comer?",
+          "vi": "Bạn muốn ăn gì?",
+          "en": "What do you want to eat?"
+        },
+        {
+          "text": "Queremos beber agua.",
+          "vi": "Chúng tôi muốn uống nước.",
+          "en": "We want to drink water."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Yo ",
+          "after": " arroz con pollo.",
+          "answer": "quiero",
+          "options": [
+            "quiero",
+            "quero",
+            "queremos"
+          ],
+          "vi": "Tôi muốn cơm gà.",
+          "en": "I want chicken and rice."
+        },
+        {
+          "type": "cloze",
+          "before": "Nosotros ",
+          "after": " comer pescado.",
+          "answer": "queremos",
+          "options": [
+            "queremos",
+            "quieremos"
+          ],
+          "vi": "Chúng tôi muốn ăn cá.",
+          "en": "We want to eat fish."
+        },
+        {
+          "type": "order",
+          "text": "¿Qué quieres beber?",
+          "vi": "Bạn muốn uống gì?",
+          "en": "What do you want to drink?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.pedir",
+      "title": {
+        "vi": "Gọi món ở nhà hàng",
+        "en": "Ordering at a restaurant"
+      },
+      "pattern": "Quisiera ... · Para mí, ... · De primero / de segundo ... · La cuenta, por favor.",
+      "explain": {
+        "vi": "Nói lịch sự: quisiera (tôi muốn). Khi cả bàn gọi, mỗi người nói para mí + món. Bữa trưa Tây Ban Nha có de primero (món đầu) và de segundo (món chính). Gọi tính tiền: la cuenta, por favor.",
+        "en": "Polite: quisiera; para mí + dish; de primero / de segundo; la cuenta."
+      },
+      "examples": [
+        {
+          "text": "Quisiera el menú del día.",
+          "vi": "Tôi muốn suất ăn trưa hôm nay.",
+          "en": "I'd like the set menu."
+        },
+        {
+          "text": "De primero, sopa, y de segundo, pollo.",
+          "vi": "Món đầu là súp, món chính là gà.",
+          "en": "Soup to start, then chicken."
+        },
+        {
+          "text": "Para mí, un zumo.",
+          "vi": "Phần tôi một ly nước ép.",
+          "en": "A juice for me."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": " mí, un café.",
+          "answer": "Para",
+          "options": [
+            "Para",
+            "Por"
+          ],
+          "vi": "Phần tôi một cà phê.",
+          "en": "A coffee for me."
+        },
+        {
+          "type": "cloze",
+          "before": "La ",
+          "after": ", por favor.",
+          "answer": "cuenta",
+          "options": [
+            "cuenta",
+            "comida"
+          ],
+          "vi": "Cho xin hóa đơn.",
+          "en": "The bill, please."
+        },
+        {
+          "type": "order",
+          "text": "Quisiera una sopa, por favor.",
+          "vi": "Cho tôi một bát súp.",
+          "en": "I'd like a soup, please."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.un-una",
+      "title": {
+        "vi": "Mạo từ không xác định: un, una",
+        "en": "Indefinite articles: un, una"
+      },
+      "pattern": "un + danh từ giống đực · una + danh từ giống cái · unos / unas (vài)",
+      "explain": {
+        "vi": "un, una nghĩa là \"một\" khi nói lần đầu: un café, una manzana. Lần sau nói lại thì dùng el, la: el café está rico. Số nhiều unos, unas nghĩa là \"vài\".",
+        "en": "un/una introduce something; el/la for something already known."
+      },
+      "examples": [
+        {
+          "text": "Quiero un café y una manzana.",
+          "vi": "Tôi muốn một cà phê và một quả táo.",
+          "en": "I want a coffee and an apple."
+        },
+        {
+          "text": "El café está muy rico.",
+          "vi": "Cà phê rất ngon.",
+          "en": "The coffee is delicious."
+        },
+        {
+          "text": "Hay unos restaurantes en mi calle.",
+          "vi": "Phố tôi có vài nhà hàng.",
+          "en": "There are some restaurants on my street."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Quiero ",
+          "after": " sopa.",
+          "answer": "una",
+          "options": [
+            "una",
+            "un"
+          ],
+          "vi": "Tôi muốn một bát súp.",
+          "en": "I want a soup."
+        },
+        {
+          "type": "cloze",
+          "before": "Un ",
+          "after": ", por favor.",
+          "answer": "zumo",
+          "options": [
+            "zumo",
+            "leche"
+          ],
+          "vi": "Cho một nước ép.",
+          "en": "A juice, please."
+        },
+        {
+          "type": "order",
+          "text": "El pescado está muy rico.",
+          "vi": "Món cá rất ngon.",
+          "en": "The fish is delicious."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.a1.r.restaurante",
+      "title": {
+        "vi": "Hội thoại: Ở nhà hàng",
+        "en": "Dialogue: At the restaurant"
+      },
+      "lines": [
+        {
+          "text": "Hola, ¿qué van a tomar?",
+          "vi": "Xin chào, hai bạn dùng gì ạ?",
+          "en": "Hello, what will you have?",
+          "speaker": "Camarero"
+        },
+        {
+          "text": "Quisiera el menú del día.",
+          "vi": "Cho tôi suất ăn trưa hôm nay.",
+          "en": "I'd like the set menu.",
+          "speaker": "Ana"
+        },
+        {
+          "text": "¿Y de primero?",
+          "vi": "Món đầu thì sao ạ?",
+          "en": "And to start?",
+          "speaker": "Camarero"
+        },
+        {
+          "text": "Sopa, y de segundo, pescado.",
+          "vi": "Súp, còn món chính là cá.",
+          "en": "Soup, and fish for the main.",
+          "speaker": "Ana"
+        },
+        {
+          "text": "Para mí, arroz con pollo y un zumo.",
+          "vi": "Phần tôi cơm gà và một ly nước ép.",
+          "en": "Chicken and rice and a juice for me.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "Muy bien. ¿Algo más?",
+          "vi": "Vâng. Còn gì nữa không ạ?",
+          "en": "Very good. Anything else?",
+          "speaker": "Camarero"
+        },
+        {
+          "text": "No, gracias. Después, la cuenta, por favor.",
+          "vi": "Không, cảm ơn. Lát nữa cho xin hóa đơn.",
+          "en": "No, thanks. The bill afterwards, please.",
+          "speaker": "Lan"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Món chính của Ana là gì?",
+            "en": "What is Ana's main course?"
+          },
+          "options": [
+            {
+              "vi": "Cá",
+              "en": "Fish"
+            },
+            {
+              "vi": "Gà",
+              "en": "Chicken"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Lan uống gì?",
+            "en": "What does Lan drink?"
+          },
+          "options": [
+            {
+              "vi": "Cà phê",
+              "en": "Coffee"
+            },
+            {
+              "vi": "Nước ép",
+              "en": "Juice"
+            },
+            {
+              "vi": "Trà",
+              "en": "Tea"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.r.comida-espana",
+      "title": {
+        "vi": "Bữa ăn ở Tây Ban Nha",
+        "en": "Meals in Spain"
+      },
+      "lines": [
+        {
+          "text": "En España el desayuno es pequeño: un café y pan.",
+          "vi": "Ở Tây Ban Nha bữa sáng nhẹ: một cà phê và bánh mì.",
+          "en": "In Spain breakfast is small: coffee and bread."
+        },
+        {
+          "text": "La comida es a las dos y es grande.",
+          "vi": "Bữa trưa lúc hai giờ và là bữa chính.",
+          "en": "Lunch is at two and it is big."
+        },
+        {
+          "text": "Muchas personas toman el menú del día en un restaurante.",
+          "vi": "Nhiều người ăn suất cơm trưa ở nhà hàng.",
+          "en": "Many people have the set menu at a restaurant."
+        },
+        {
+          "text": "La cena es muy tarde, a las nueve o a las diez.",
+          "vi": "Bữa tối rất muộn, lúc chín hoặc mười giờ.",
+          "en": "Dinner is very late, at nine or ten."
+        },
+        {
+          "text": "Mi amiga vietnamita dice: ¡yo ceno a las seis!",
+          "vi": "Bạn người Việt của tôi bảo: mình ăn tối lúc sáu giờ!",
+          "en": "My Vietnamese friend says: I have dinner at six!"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Bữa trưa ở Tây Ban Nha lúc mấy giờ?",
+            "en": "When is lunch in Spain?"
+          },
+          "options": [
+            {
+              "vi": "12 giờ",
+              "en": "Twelve"
+            },
+            {
+              "vi": "2 giờ",
+              "en": "Two"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Bữa nào lớn nhất?",
+            "en": "Which meal is the biggest?"
+          },
+          "options": [
+            {
+              "vi": "Bữa sáng",
+              "en": "Breakfast"
+            },
+            {
+              "vi": "Bữa trưa",
+              "en": "Lunch"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

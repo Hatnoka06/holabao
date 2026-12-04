@@ -13,3 +13,4 @@
 - 3 cảnh báo pinyin (xièxie, péngyou, míngzi): do thanh nhẹ, pinyin-pro đọc thanh gốc. Mình giữ thanh nhẹ.
 - Ngữ pháp và bài đọc Unit 1 (05/12) do mình tự viết, `needsReview: true`: cần người biết tiếng xem lại, nhất là pinyin biến điệu (bú shì) và lời giải thích.
 - Unit 2 (Quốc tịch, nghề nghiệp, số đếm): cảnh báo `nǎr` (哪儿) là do pinyin-pro tách 儿 thành âm riêng; mình giữ cách viết nhi hóa `nǎr`. Câu hội thoại có trường `speaker` (tên người nói).
+- Unit 3–7 (gia đình, mô tả người, nhà và thành phố, thói quen, đồ ăn) soạn 05/12/2026: mỗi Unit 19–24 từ, 3 điểm ngữ pháp, 1 hội thoại + 1 bài đọc, đều `needsReview: true`. 0 lỗi; các cảnh báo là thanh nhẹ hoặc âm nhi hóa (yǎnjing, zǎoshang, zhèr…), mình giữ cách viết thông dụng. Còn Unit 8–12.

@@ -1,0 +1,898 @@
+{
+  "id": "zh.hsk1.u07",
+  "lang": "zh",
+  "level": 1,
+  "unit": 7,
+  "title": {
+    "vi": "Đồ ăn và gọi món",
+    "en": "Food and ordering"
+  },
+  "words": [
+    {
+      "id": "zh.hsk1.he-drink",
+      "conceptId": "drink",
+      "hanzi": "喝",
+      "pinyin": "hē",
+      "hanViet": "hát",
+      "vi": "uống",
+      "en": "to drink",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你喝什么？",
+          "pinyin": "Nǐ hē shénme?",
+          "vi": "Bạn uống gì?",
+          "en": "What would you like to drink?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.shui",
+      "conceptId": "water",
+      "hanzi": "水",
+      "pinyin": "shuǐ",
+      "hanViet": "thủy",
+      "vi": "nước",
+      "en": "water",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我想喝水。",
+          "pinyin": "Wǒ xiǎng hē shuǐ.",
+          "vi": "Tôi muốn uống nước.",
+          "en": "I want to drink water."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"thủy\" như thủy điện.",
+        "en": "Like \"thủy\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.cha",
+      "conceptId": "tea",
+      "hanzi": "茶",
+      "pinyin": "chá",
+      "hanViet": "trà",
+      "vi": "trà",
+      "en": "tea",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "中国人很爱喝茶。",
+          "pinyin": "Zhōngguó rén hěn ài hē chá.",
+          "vi": "Người Trung Quốc rất thích uống trà.",
+          "en": "Chinese people love tea."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"trà\", đọc gần giống tiếng Việt.",
+        "en": "Sounds like Vietnamese \"trà\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.kafei",
+      "conceptId": "coffee",
+      "hanzi": "咖啡",
+      "pinyin": "kāfēi",
+      "hanViet": "già phi",
+      "vi": "cà phê",
+      "en": "coffee",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "越南的咖啡很好喝。",
+          "pinyin": "Yuènán de kāfēi hěn hǎohē.",
+          "vi": "Cà phê Việt Nam rất ngon.",
+          "en": "Vietnamese coffee tastes great."
+        }
+      ],
+      "bridge": {
+        "vi": "Phiên âm từ \"coffee\", giống tiếng Việt \"cà phê\".",
+        "en": "Borrowed sound, like \"cà phê\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.niunai",
+      "conceptId": "milk",
+      "hanzi": "牛奶",
+      "pinyin": "niúnǎi",
+      "hanViet": "ngưu nãi",
+      "vi": "sữa bò",
+      "en": "milk",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我早上喝牛奶。",
+          "pinyin": "Wǒ zǎoshang hē niúnǎi.",
+          "vi": "Buổi sáng tôi uống sữa.",
+          "en": "I drink milk in the morning."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"ngưu\" là bò, \"nãi\" là sữa.",
+        "en": "\"Cow\" + \"milk\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.mifan",
+      "conceptId": "rice",
+      "hanzi": "米饭",
+      "pinyin": "mǐfàn",
+      "hanViet": "mễ phạn",
+      "vi": "cơm",
+      "en": "cooked rice",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我要一碗米饭。",
+          "pinyin": "Wǒ yào yì wǎn mǐfàn.",
+          "vi": "Cho tôi một bát cơm.",
+          "en": "I'd like a bowl of rice."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.cai",
+      "conceptId": "dish",
+      "hanzi": "菜",
+      "pinyin": "cài",
+      "hanViet": "thái",
+      "vi": "món ăn; rau",
+      "en": "dish; vegetable",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "中国菜很好吃。",
+          "pinyin": "Zhōngguó cài hěn hǎochī.",
+          "vi": "Món Trung Quốc rất ngon.",
+          "en": "Chinese food is delicious."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.mian",
+      "conceptId": "noodles",
+      "hanzi": "面条",
+      "pinyin": "miàntiáo",
+      "hanViet": "diện điều",
+      "vi": "mì sợi",
+      "en": "noodles",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "中午我吃面条。",
+          "pinyin": "Zhōngwǔ wǒ chī miàntiáo.",
+          "vi": "Buổi trưa tôi ăn mì.",
+          "en": "I have noodles for lunch."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.pingguo",
+      "conceptId": "apple",
+      "hanzi": "苹果",
+      "pinyin": "píngguǒ",
+      "hanViet": "bình quả",
+      "vi": "quả táo",
+      "en": "apple",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我每天吃一个苹果。",
+          "pinyin": "Wǒ měitiān chī yí gè píngguǒ.",
+          "vi": "Mỗi ngày tôi ăn một quả táo.",
+          "en": "I eat an apple every day."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"quả\" như hoa quả.",
+        "en": "果 = \"quả\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.shuiguo",
+      "conceptId": "fruit",
+      "hanzi": "水果",
+      "pinyin": "shuǐguǒ",
+      "hanViet": "thủy quả",
+      "vi": "hoa quả",
+      "en": "fruit",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你爱吃水果吗？",
+          "pinyin": "Nǐ ài chī shuǐguǒ ma?",
+          "vi": "Bạn có thích ăn hoa quả không?",
+          "en": "Do you like fruit?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.xiang",
+      "conceptId": "want",
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "hanViet": "tưởng",
+      "vi": "muốn; nghĩ, nhớ",
+      "en": "to want; to think, miss",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我想吃面条。",
+          "pinyin": "Wǒ xiǎng chī miàntiáo.",
+          "vi": "Tôi muốn ăn mì.",
+          "en": "I want to eat noodles."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"tưởng\". 想 + động từ = muốn làm gì (nhẹ nhàng, mong muốn).",
+        "en": "想 + verb = would like to."
+      }
+    },
+    {
+      "id": "zh.hsk1.yao",
+      "conceptId": "want",
+      "hanzi": "要",
+      "pinyin": "yào",
+      "hanViet": "yếu",
+      "vi": "muốn, cần; lấy",
+      "en": "to want; will",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我要一杯茶。",
+          "pinyin": "Wǒ yào yì bēi chá.",
+          "vi": "Cho tôi một chén trà.",
+          "en": "I'll have a cup of tea."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"yếu\" như cần yếu. Gọi món hay dùng 要: 我要 ... = cho tôi ...",
+        "en": "Common when ordering."
+      }
+    },
+    {
+      "id": "zh.hsk1.bei",
+      "conceptId": "cup",
+      "hanzi": "杯",
+      "pinyin": "bēi",
+      "hanViet": "bôi",
+      "vi": "cốc, chén",
+      "en": "cup, glass",
+      "pos": "measure",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请给我一杯水。",
+          "pinyin": "Qǐng gěi wǒ yì bēi shuǐ.",
+          "vi": "Làm ơn cho tôi một cốc nước.",
+          "en": "A glass of water, please."
+        }
+      ],
+      "bridge": {
+        "vi": "Lượng từ cho đồ uống: 一杯咖啡 = một cốc cà phê.",
+        "en": "Measure word for drinks."
+      }
+    },
+    {
+      "id": "zh.hsk1.wan-bowl",
+      "conceptId": "bowl",
+      "hanzi": "碗",
+      "pinyin": "wǎn",
+      "hanViet": "oản",
+      "vi": "bát",
+      "en": "bowl",
+      "pos": "measure",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我吃两碗米饭。",
+          "pinyin": "Wǒ chī liǎng wǎn mǐfàn.",
+          "vi": "Tôi ăn hai bát cơm.",
+          "en": "I eat two bowls of rice."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.haochi",
+      "conceptId": "tasty",
+      "hanzi": "好吃",
+      "pinyin": "hǎochī",
+      "hanViet": "hảo ngật",
+      "vi": "ngon (đồ ăn)",
+      "en": "tasty (food)",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个菜太好吃了！",
+          "pinyin": "Zhège cài tài hǎochī le!",
+          "vi": "Món này ngon quá!",
+          "en": "This dish is so tasty!"
+        }
+      ],
+      "bridge": {
+        "vi": "好 + 吃 = ăn thấy ngon. Đồ uống ngon thì nói 好喝.",
+        "en": "Drinks: 好喝."
+      }
+    },
+    {
+      "id": "zh.hsk1.haohe",
+      "conceptId": "tasty",
+      "hanzi": "好喝",
+      "pinyin": "hǎohē",
+      "hanViet": "hảo hát",
+      "vi": "ngon (đồ uống)",
+      "en": "tasty (drink)",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个茶很好喝。",
+          "pinyin": "Zhège chá hěn hǎohē.",
+          "vi": "Trà này rất ngon.",
+          "en": "This tea is nice."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.fuwuyuan",
+      "conceptId": "waiter",
+      "hanzi": "服务员",
+      "pinyin": "fúwùyuán",
+      "hanViet": "phục vụ viên",
+      "vi": "người phục vụ",
+      "en": "waiter",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "服务员，请给我菜单。",
+          "pinyin": "Fúwùyuán, qǐng gěi wǒ càidān.",
+          "vi": "Anh phục vụ ơi, cho tôi xin thực đơn.",
+          "en": "Waiter, the menu please."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt: \"phục vụ viên\". Gọi phục vụ cũng nói 服务员!",
+        "en": "Also used to call the waiter."
+      }
+    },
+    {
+      "id": "zh.hsk1.caidan",
+      "conceptId": "menu",
+      "hanzi": "菜单",
+      "pinyin": "càidān",
+      "hanViet": "thái đơn",
+      "vi": "thực đơn",
+      "en": "menu",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是菜单。",
+          "pinyin": "Zhè shì càidān.",
+          "vi": "Đây là thực đơn.",
+          "en": "Here's the menu."
+        }
+      ],
+      "bridge": {
+        "vi": "菜 (món) + 单 (đơn, tờ).",
+        "en": "\"Dish\" + \"list\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.gei",
+      "conceptId": "for",
+      "hanzi": "给",
+      "pinyin": "gěi",
+      "hanViet": "cấp",
+      "vi": "cho, đưa",
+      "en": "to give; for",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请给我一个苹果。",
+          "pinyin": "Qǐng gěi wǒ yí gè píngguǒ.",
+          "vi": "Làm ơn đưa tôi một quả táo.",
+          "en": "Please give me an apple."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"cấp\" như cung cấp. 给 + người + vật.",
+        "en": "给 + person + thing."
+      }
+    },
+    {
+      "id": "zh.hsk1.e",
+      "conceptId": "hungry",
+      "hanzi": "饿",
+      "pinyin": "è",
+      "hanViet": "ngạ",
+      "vi": "đói",
+      "en": "hungry",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我饿了，我们去吃饭吧。",
+          "pinyin": "Wǒ è le, wǒmen qù chī fàn ba.",
+          "vi": "Tôi đói rồi, mình đi ăn đi.",
+          "en": "I'm hungry, let's go eat."
+        }
+      ],
+      "bridge": {
+        "vi": "饿了 = đói rồi (了 báo trạng thái mới).",
+        "en": "饿了 = I'm hungry now."
+      }
+    },
+    {
+      "id": "zh.hsk1.hai",
+      "conceptId": "still",
+      "hanzi": "还",
+      "pinyin": "hái",
+      "hanViet": "hoàn",
+      "vi": "còn, nữa",
+      "en": "also, still",
+      "pos": "adverb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你还要什么？",
+          "pinyin": "Nǐ hái yào shénme?",
+          "vi": "Bạn còn muốn gì nữa?",
+          "en": "What else would you like?"
+        }
+      ],
+      "bridge": {
+        "vi": "还 + động từ = còn ... nữa.",
+        "en": "还 = also, more."
+      }
+    },
+    {
+      "id": "zh.hsk1.maidan",
+      "conceptId": "bill",
+      "hanzi": "买单",
+      "pinyin": "mǎidān",
+      "hanViet": "mãi đơn",
+      "vi": "tính tiền",
+      "en": "the bill, please",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "服务员，买单！",
+          "pinyin": "Fúwùyuán, mǎidān!",
+          "vi": "Anh ơi, tính tiền!",
+          "en": "Waiter, the bill!"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk1.g.xiang-yao",
+      "title": {
+        "vi": "Muốn: 想 và 要",
+        "en": "Wanting: 想 and 要"
+      },
+      "pattern": "想 + động từ (mong muốn) · 要 + món / động từ (muốn chắc chắn, gọi món)",
+      "explain": {
+        "vi": "想 + động từ là \"muốn, thích làm gì\", nghe nhẹ nhàng. 要 mạnh hơn và hay dùng khi gọi món: 我要一杯茶 = cho tôi một chén trà. Phủ định \"không muốn\" thường nói 不想.",
+        "en": "想 is softer \"would like to\"; 要 is firmer and used for ordering. \"Don't want\" is usually 不想."
+      },
+      "examples": [
+        {
+          "text": "我想喝咖啡。",
+          "pinyin": "Wǒ xiǎng hē kāfēi.",
+          "vi": "Tôi muốn uống cà phê.",
+          "en": "I'd like a coffee."
+        },
+        {
+          "text": "我要一碗面条。",
+          "pinyin": "Wǒ yào yì wǎn miàntiáo.",
+          "vi": "Cho tôi một bát mì.",
+          "en": "I'll have a bowl of noodles."
+        },
+        {
+          "text": "我不想吃米饭。",
+          "pinyin": "Wǒ bù xiǎng chī mǐfàn.",
+          "vi": "Tôi không muốn ăn cơm.",
+          "en": "I don't want rice."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我",
+          "after": "喝茶。",
+          "answer": "想",
+          "options": [
+            "想",
+            "很",
+            "都"
+          ],
+          "vi": "Tôi muốn uống trà.",
+          "en": "I'd like some tea."
+        },
+        {
+          "type": "cloze",
+          "before": "你",
+          "after": "什么？",
+          "answer": "要",
+          "options": [
+            "要",
+            "是",
+            "在"
+          ],
+          "vi": "Bạn lấy gì?",
+          "en": "What will you have?"
+        },
+        {
+          "type": "order",
+          "text": "我不想喝牛奶。",
+          "vi": "Tôi không muốn uống sữa.",
+          "en": "I don't want milk."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.bei-wan",
+      "title": {
+        "vi": "Lượng từ đồ ăn uống: 杯, 碗, 个",
+        "en": "Measure words for food: 杯, 碗, 个"
+      },
+      "pattern": "số + 杯 + đồ uống · số + 碗 + cơm / mì · số + 个 + quả",
+      "explain": {
+        "vi": "Đồ uống đếm bằng 杯 (cốc), cơm và mì đếm bằng 碗 (bát), quả táo đếm bằng 个. Giống tiếng Việt: một CỐC trà, một BÁT cơm.",
+        "en": "杯 for drinks, 碗 for rice and noodles, 个 for fruit."
+      },
+      "examples": [
+        {
+          "text": "一杯咖啡",
+          "pinyin": "yì bēi kāfēi",
+          "vi": "một cốc cà phê",
+          "en": "a cup of coffee"
+        },
+        {
+          "text": "两碗米饭",
+          "pinyin": "liǎng wǎn mǐfàn",
+          "vi": "hai bát cơm",
+          "en": "two bowls of rice"
+        },
+        {
+          "text": "三个苹果",
+          "pinyin": "sān gè píngguǒ",
+          "vi": "ba quả táo",
+          "en": "three apples"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我要一",
+          "after": "水。",
+          "answer": "杯",
+          "options": [
+            "杯",
+            "碗",
+            "口"
+          ],
+          "vi": "Cho tôi một cốc nước.",
+          "en": "A glass of water, please."
+        },
+        {
+          "type": "cloze",
+          "before": "他吃两",
+          "after": "面条。",
+          "answer": "碗",
+          "options": [
+            "碗",
+            "杯",
+            "岁"
+          ],
+          "vi": "Anh ấy ăn hai bát mì.",
+          "en": "He eats two bowls of noodles."
+        },
+        {
+          "type": "order",
+          "text": "请给我一杯茶。",
+          "vi": "Làm ơn cho tôi một chén trà.",
+          "en": "A cup of tea, please."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.haochi",
+      "title": {
+        "vi": "Ngon: 好吃 / 好喝 · còn nữa: 还",
+        "en": "Tasty: 好吃 / 好喝 · more: 还"
+      },
+      "pattern": "很 / 太 + 好吃 / 好喝 · 还 + 要 / 想 + ...",
+      "explain": {
+        "vi": "好 + động từ tạo tính từ \"dễ ..., ... ngon\": 好吃 (ăn ngon), 好喝 (uống ngon). 还 đứng trước động từ nghĩa là \"còn ... nữa\": 你还要什么？",
+        "en": "好 + verb = nice to ...; 还 = more, else."
+      },
+      "examples": [
+        {
+          "text": "这个面条很好吃。",
+          "pinyin": "Zhège miàntiáo hěn hǎochī.",
+          "vi": "Mì này rất ngon.",
+          "en": "These noodles are tasty."
+        },
+        {
+          "text": "越南咖啡太好喝了！",
+          "pinyin": "Yuènán kāfēi tài hǎohē le!",
+          "vi": "Cà phê Việt Nam ngon quá!",
+          "en": "Vietnamese coffee is so good!"
+        },
+        {
+          "text": "我还要一碗米饭。",
+          "pinyin": "Wǒ hái yào yì wǎn mǐfàn.",
+          "vi": "Cho tôi thêm một bát cơm.",
+          "en": "I'd like another bowl of rice."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "这个茶很",
+          "after": "。",
+          "answer": "好喝",
+          "options": [
+            "好喝",
+            "好吃"
+          ],
+          "vi": "Trà này rất ngon.",
+          "en": "This tea is nice."
+        },
+        {
+          "type": "cloze",
+          "before": "你",
+          "after": "要什么？",
+          "answer": "还",
+          "options": [
+            "还",
+            "先",
+            "都"
+          ],
+          "vi": "Bạn còn muốn gì nữa?",
+          "en": "Anything else?"
+        },
+        {
+          "type": "order",
+          "text": "中国菜很好吃。",
+          "vi": "Món Trung Quốc rất ngon.",
+          "en": "Chinese food is tasty."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk1.r.fandian",
+      "title": {
+        "vi": "Hội thoại: Gọi món",
+        "en": "Dialogue: Ordering food"
+      },
+      "lines": [
+        {
+          "text": "你好！你们要什么？",
+          "pinyin": "Nǐ hǎo! Nǐmen yào shénme?",
+          "vi": "Xin chào! Hai bạn dùng gì ạ?",
+          "en": "Hello! What would you like?",
+          "speaker": "服务员"
+        },
+        {
+          "text": "我要一碗面条。",
+          "pinyin": "Wǒ yào yì wǎn miàntiáo.",
+          "vi": "Cho tôi một bát mì.",
+          "en": "I'll have a bowl of noodles.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "我想吃米饭和菜。",
+          "pinyin": "Wǒ xiǎng chī mǐfàn hé cài.",
+          "vi": "Tôi muốn ăn cơm với thức ăn.",
+          "en": "I'd like rice and a dish.",
+          "speaker": "Minh"
+        },
+        {
+          "text": "你们喝什么？",
+          "pinyin": "Nǐmen hē shénme?",
+          "vi": "Hai bạn uống gì ạ?",
+          "en": "What would you like to drink?",
+          "speaker": "服务员"
+        },
+        {
+          "text": "两杯茶，谢谢。",
+          "pinyin": "Liǎng bēi chá, xièxie.",
+          "vi": "Hai chén trà, cảm ơn.",
+          "en": "Two teas, thanks.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "这个菜太好吃了！我还要一碗米饭。",
+          "pinyin": "Zhège cài tài hǎochī le! Wǒ hái yào yì wǎn mǐfàn.",
+          "vi": "Món này ngon quá! Cho tôi thêm một bát cơm.",
+          "en": "This dish is great! Another bowl of rice, please.",
+          "speaker": "Minh"
+        },
+        {
+          "text": "服务员，买单！",
+          "pinyin": "Fúwùyuán, mǎidān!",
+          "vi": "Anh ơi, tính tiền!",
+          "en": "Waiter, the bill!",
+          "speaker": "Lan"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Lan gọi món gì?",
+            "en": "What does Lan order?"
+          },
+          "options": [
+            {
+              "vi": "Mì",
+              "en": "Noodles"
+            },
+            {
+              "vi": "Cơm",
+              "en": "Rice"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Họ uống gì?",
+            "en": "What do they drink?"
+          },
+          "options": [
+            {
+              "vi": "Cà phê",
+              "en": "Coffee"
+            },
+            {
+              "vi": "Trà",
+              "en": "Tea"
+            },
+            {
+              "vi": "Nước",
+              "en": "Water"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Minh còn gọi thêm gì?",
+            "en": "What else does Minh order?"
+          },
+          "options": [
+            {
+              "vi": "Một bát cơm",
+              "en": "A bowl of rice"
+            },
+            {
+              "vi": "Một cốc nước",
+              "en": "A glass of water"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.r.chi-shenme",
+      "title": {
+        "vi": "Tôi thích ăn gì",
+        "en": "What I like to eat"
+      },
+      "lines": [
+        {
+          "text": "我是越南人，我很爱吃米饭。",
+          "pinyin": "Wǒ shì Yuènán rén, wǒ hěn ài chī mǐfàn.",
+          "vi": "Tôi là người Việt, tôi rất thích ăn cơm.",
+          "en": "I'm Vietnamese and I love rice."
+        },
+        {
+          "text": "早上我喝一杯咖啡，吃一个苹果。",
+          "pinyin": "Zǎoshang wǒ hē yì bēi kāfēi, chī yí gè píngguǒ.",
+          "vi": "Buổi sáng tôi uống một cốc cà phê, ăn một quả táo.",
+          "en": "In the morning I have a coffee and an apple."
+        },
+        {
+          "text": "中午我常常吃面条。",
+          "pinyin": "Zhōngwǔ wǒ chángcháng chī miàntiáo.",
+          "vi": "Buổi trưa tôi thường ăn mì.",
+          "en": "At noon I often have noodles."
+        },
+        {
+          "text": "我的中国朋友不喝咖啡，他每天都喝茶。",
+          "pinyin": "Wǒ de Zhōngguó péngyou bù hē kāfēi, tā měitiān dōu hē chá.",
+          "vi": "Bạn Trung Quốc của tôi không uống cà phê, ngày nào cũng uống trà.",
+          "en": "My Chinese friend doesn't drink coffee; he drinks tea every day."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Buổi sáng người viết uống gì?",
+            "en": "What does the writer drink in the morning?"
+          },
+          "options": [
+            {
+              "vi": "Trà",
+              "en": "Tea"
+            },
+            {
+              "vi": "Cà phê",
+              "en": "Coffee"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Người bạn Trung Quốc uống gì mỗi ngày?",
+            "en": "What does the Chinese friend drink every day?"
+          },
+          "options": [
+            {
+              "vi": "Trà",
+              "en": "Tea"
+            },
+            {
+              "vi": "Sữa",
+              "en": "Milk"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
