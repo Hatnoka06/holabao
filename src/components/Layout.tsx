@@ -103,7 +103,7 @@ function Me() {
     <div className="mt-auto rounded-tile border border-line p-3">
       <div className="mb-2 flex items-center gap-2">
         <Mascot lang={study} mood="happy" size={40} />
-        <Link to="/profile" className="min-w-0 flex-1 truncate font-extrabold">{t('profile')}</Link>
+        <Link to="/profile" className="flex min-h-11 min-w-0 flex-1 items-center truncate font-extrabold">{t('profile')}</Link>
         <Link to="/settings" aria-label={t('settings')} className="flex size-11 items-center justify-center rounded-2xl hover:bg-line">
           <Icon name="settings" size={28} />
         </Link>
