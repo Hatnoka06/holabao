@@ -1,0 +1,1194 @@
+{
+  "id": "zh.hsk5.u09",
+  "lang": "zh",
+  "level": 5,
+  "unit": 9,
+  "title": {
+    "vi": "Giao thông và du lịch",
+    "en": "Transport and travel"
+  },
+  "words": [
+    {
+      "id": "zh.hsk5.changtu",
+      "conceptId": "zh-changtu",
+      "hanzi": "长途",
+      "pinyin": "chángtú",
+      "hanViet": "trường đồ",
+      "vi": "đường dài",
+      "en": "long-distance",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "坐长途汽车很累。",
+          "pinyin": "Zuò chángtú qìchē hěn lèi.",
+          "vi": "Đi xe đường dài mệt.",
+          "en": "Long-distance coaches are tiring."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.lieche",
+      "conceptId": "zh-lieche",
+      "hanzi": "列车",
+      "pinyin": "lièchē",
+      "hanViet": "liệt xa",
+      "vi": "đoàn tàu",
+      "en": "train",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "列车马上就要进站了。",
+          "pinyin": "Lièchē mǎshàng jiùyào jìn zhàn le.",
+          "vi": "Tàu sắp vào ga.",
+          "en": "The train is about to pull in."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chexiang",
+      "conceptId": "zh-chexiang",
+      "hanzi": "车厢",
+      "pinyin": "chēxiāng",
+      "hanViet": "xa sương",
+      "vi": "toa xe",
+      "en": "carriage",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们在第五节车厢。",
+          "pinyin": "Wǒmen zài dì wǔ jié chēxiāng.",
+          "vi": "Chúng ta ở toa số năm.",
+          "en": "We are in carriage five."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.cheku",
+      "conceptId": "zh-cheku",
+      "hanzi": "车库",
+      "pinyin": "chēkù",
+      "hanViet": "xa khố",
+      "vi": "nhà để xe",
+      "en": "garage",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "爸爸把车停在车库里。",
+          "pinyin": "Bàba bǎ chē tíng zài chēkù lǐ.",
+          "vi": "Bố đỗ xe trong gara.",
+          "en": "Dad parked in the garage."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.cheliang",
+      "conceptId": "zh-cheliang",
+      "hanzi": "车辆",
+      "pinyin": "chēliàng",
+      "hanViet": "xa lượng",
+      "vi": "xe cộ",
+      "en": "vehicles",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "节日期间路上车辆很多。",
+          "pinyin": "Jiérì qījiān lùshang chēliàng hěn duō.",
+          "vi": "Ngày lễ xe cộ đông.",
+          "en": "Traffic is heavy over the holidays."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chezhu",
+      "conceptId": "zh-chezhu",
+      "hanzi": "车主",
+      "pinyin": "chēzhǔ",
+      "hanViet": "xa chủ",
+      "vi": "chủ xe",
+      "en": "car owner",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请车主把车开走。",
+          "pinyin": "Qǐng chēzhǔ bǎ chē kāi zǒu.",
+          "vi": "Mời chủ xe lái đi.",
+          "en": "Would the owner please move the car."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chehuo",
+      "conceptId": "zh-chehuo",
+      "hanzi": "车祸",
+      "pinyin": "chēhuò",
+      "hanViet": "xa họa",
+      "vi": "tai nạn xe",
+      "en": "road accident",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他在车祸中受了伤。",
+          "pinyin": "Tā zài chēhuò zhōng shòu le shāng.",
+          "vi": "Anh bị thương trong tai nạn.",
+          "en": "He was hurt in a car crash."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chaosu",
+      "conceptId": "zh-chaosu",
+      "hanzi": "超速",
+      "pinyin": "chāosù",
+      "hanViet": "siêu tốc",
+      "vi": "quá tốc độ",
+      "en": "to speed",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "开车超速很危险。",
+          "pinyin": "Kāichē chāosù hěn wēixiǎn.",
+          "vi": "Chạy quá tốc độ rất nguy hiểm.",
+          "en": "Speeding is dangerous."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jiashi",
+      "conceptId": "zh-jiashi",
+      "hanzi": "驾驶",
+      "pinyin": "jiàshǐ",
+      "hanViet": "giá sử",
+      "vi": "lái",
+      "en": "to drive",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他驾驶汽车很小心。",
+          "pinyin": "Tā jiàshǐ qìchē hěn xiǎoxīn.",
+          "vi": "Anh lái xe cẩn thận.",
+          "en": "He drives carefully."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jiazhao",
+      "conceptId": "zh-jiazhao",
+      "hanzi": "驾照",
+      "pinyin": "jiàzhào",
+      "hanViet": "giá chiếu",
+      "vi": "bằng lái",
+      "en": "driving licence",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我今年拿到了驾照。",
+          "pinyin": "Wǒ jīnnián nádào le jiàzhào.",
+          "vi": "Năm nay tôi lấy được bằng lái.",
+          "en": "I got my licence this year."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xingshi",
+      "conceptId": "zh-xingshi",
+      "hanzi": "行驶",
+      "pinyin": "xíngshǐ",
+      "hanViet": "hành sử",
+      "vi": "chạy (xe, tàu)",
+      "en": "to travel (of vehicles)",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "汽车在山路上行驶。",
+          "pinyin": "Qìchē zài shānlù shang xíngshǐ.",
+          "vi": "Xe chạy trên đường núi.",
+          "en": "The car drove along the mountain road."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tielu",
+      "conceptId": "zh-tielu",
+      "hanzi": "铁路",
+      "pinyin": "tiělù",
+      "hanViet": "thiết lộ",
+      "vi": "đường sắt",
+      "en": "railway",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这条铁路是新建的。",
+          "pinyin": "Zhè tiáo tiělù shì xīn jiàn de.",
+          "vi": "Tuyến đường sắt này mới xây.",
+          "en": "This railway is newly built."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xianlu",
+      "conceptId": "zh-xianlu",
+      "hanzi": "线路",
+      "pinyin": "xiànlù",
+      "hanViet": "tuyến lộ",
+      "vi": "tuyến, đường dây",
+      "en": "route, line",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这条公交线路很长。",
+          "pinyin": "Zhè tiáo gōng jiāo xiànlù hěn cháng.",
+          "vi": "Tuyến buýt này dài.",
+          "en": "This bus route is long."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.luxian",
+      "conceptId": "zh-luxian",
+      "hanzi": "路线",
+      "pinyin": "lùxiàn",
+      "hanViet": "lộ tuyến",
+      "vi": "lộ trình",
+      "en": "route",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们先看看旅游路线。",
+          "pinyin": "Wǒmen xiān kàn kàn lǚyóu lùxiàn.",
+          "vi": "Xem lộ trình du lịch trước đã.",
+          "en": "Let's check the tour route first."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.luren",
+      "conceptId": "zh-luren",
+      "hanzi": "路人",
+      "pinyin": "lùrén",
+      "hanViet": "lộ nhân",
+      "vi": "người qua đường",
+      "en": "passer-by",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我向路人问路。",
+          "pinyin": "Wǒ xiàng lùrén wènlù.",
+          "vi": "Tôi hỏi đường người đi đường.",
+          "en": "I asked a passer-by the way."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xingren",
+      "conceptId": "zh-xingren",
+      "hanzi": "行人",
+      "pinyin": "xíngrén",
+      "hanViet": "hành nhân",
+      "vi": "người đi bộ",
+      "en": "pedestrian",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "开车要注意行人。",
+          "pinyin": "Kāichē yào zhùyì xíngrén.",
+          "vi": "Lái xe phải để ý người đi bộ.",
+          "en": "Drivers must watch for pedestrians."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.milu",
+      "conceptId": "zh-milu",
+      "hanzi": "迷路",
+      "pinyin": "mílù",
+      "hanViet": "mê lộ",
+      "vi": "lạc đường",
+      "en": "to get lost",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我第一次来这里就迷路了。",
+          "pinyin": "Wǒ dìyī cì lái zhèlǐ jiù mílù le.",
+          "vi": "Lần đầu đến đây tôi lạc đường.",
+          "en": "I got lost my first time here."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.buxing-2",
+      "conceptId": "zh-buxing-2",
+      "hanzi": "步行",
+      "pinyin": "bùxíng",
+      "hanViet": "bộ hành",
+      "vi": "đi bộ",
+      "en": "to walk",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "从这儿步行到车站要十分钟。",
+          "pinyin": "Cóng zhè’ér bùxíng dào chēzhàn yào shífēn zhōng.",
+          "vi": "Từ đây đi bộ ra ga mất mười phút.",
+          "en": "It is ten minutes on foot to the station."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xingzou",
+      "conceptId": "zh-xingzou",
+      "hanzi": "行走",
+      "pinyin": "xíngzǒu",
+      "hanViet": "hành tẩu",
+      "vi": "đi lại",
+      "en": "to walk",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "老人行走不太方便。",
+          "pinyin": "Lǎorén xíngzǒu bútài fāngbiàn.",
+          "vi": "Người già đi lại không tiện.",
+          "en": "Old people find walking hard."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xingcheng",
+      "conceptId": "zh-xingcheng",
+      "hanzi": "行程",
+      "pinyin": "xíngchéng",
+      "hanViet": "hành trình",
+      "vi": "hành trình",
+      "en": "itinerary",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这次旅行的行程很紧。",
+          "pinyin": "Zhè cì lǚxíng de xíngchéng hěn jǐn.",
+          "vi": "Lịch chuyến đi rất khít.",
+          "en": "The itinerary is tight."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.wangfan",
+      "conceptId": "zh-wangfan",
+      "hanzi": "往返",
+      "pinyin": "wǎngfǎn",
+      "hanViet": "vãng phản",
+      "vi": "đi về",
+      "en": "there and back",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "往返机票比较便宜。",
+          "pinyin": "Wǎngfǎn jīpiào bǐjiào piányi.",
+          "vi": "Vé khứ hồi rẻ hơn.",
+          "en": "A return ticket is cheaper."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.fanhui",
+      "conceptId": "zh-fanhui",
+      "hanzi": "返回",
+      "pinyin": "fǎnhuí",
+      "hanViet": "phản hồi",
+      "vi": "trở về",
+      "en": "to return",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们明天返回北京。",
+          "pinyin": "Tāmen míngtiān fǎnhuí Běijīng.",
+          "vi": "Mai họ về Bắc Kinh.",
+          "en": "They return to Beijing tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.qianwang",
+      "conceptId": "zh-qianwang",
+      "hanzi": "前往",
+      "pinyin": "qiánwǎng",
+      "hanViet": "tiền vãng",
+      "vi": "đi đến",
+      "en": "to head for",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们乘火车前往上海。",
+          "pinyin": "Wǒmen chéng huǒchē qiánwǎng shàng hǎi.",
+          "vi": "Chúng tôi đi tàu đến Thượng Hải.",
+          "en": "We travel to Shanghai by train."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dida",
+      "conceptId": "zh-dida",
+      "hanzi": "抵达",
+      "pinyin": "dǐdá",
+      "hanViet": "để đạt",
+      "vi": "đến nơi",
+      "en": "to arrive",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "飞机下午三点抵达。",
+          "pinyin": "Fēijī xiàwǔ sān diǎn dǐdá.",
+          "vi": "Máy bay đến lúc ba giờ chiều.",
+          "en": "The plane lands at three."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.daoda",
+      "conceptId": "zh-daoda",
+      "hanzi": "到达",
+      "pinyin": "dàodá",
+      "hanViet": "đáo đạt",
+      "vi": "đến",
+      "en": "to reach",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "火车准时到达了。",
+          "pinyin": "Huǒchē zhǔnshí dàodá le.",
+          "vi": "Tàu đến đúng giờ.",
+          "en": "The train arrived on time."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jiejin",
+      "conceptId": "zh-jiejin",
+      "hanzi": "接近",
+      "pinyin": "jiējìn",
+      "hanViet": "tiếp cận",
+      "vi": "đến gần",
+      "en": "to approach",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们快接近目的地了。",
+          "pinyin": "Wǒmen kuài jiējìn mùdìdì le.",
+          "vi": "Sắp đến nơi rồi.",
+          "en": "We are nearing our destination."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.kaojin",
+      "conceptId": "zh-kaojin",
+      "hanzi": "靠近",
+      "pinyin": "kàojìn",
+      "hanViet": "kháo cận",
+      "vi": "gần, sát",
+      "en": "to be close to",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "酒店靠近海边。",
+          "pinyin": "Jiǔdiàn kàojìn hǎibiān.",
+          "vi": "Khách sạn gần biển.",
+          "en": "The hotel is near the sea."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.luxingshe",
+      "conceptId": "zh-luxingshe",
+      "hanzi": "旅行社",
+      "pinyin": "lǚxíngshè",
+      "hanViet": "lữ hành xã",
+      "vi": "công ty du lịch",
+      "en": "travel agency",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "旅行社帮我们订了票。",
+          "pinyin": "Lǚxíngshè bāng wǒmen dìng le piào.",
+          "vi": "Công ty du lịch đặt vé giúp.",
+          "en": "The agency booked our tickets."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.youlan",
+      "conceptId": "zh-youlan",
+      "hanzi": "游览",
+      "pinyin": "yóulǎn",
+      "hanViet": "du lãm",
+      "vi": "tham quan",
+      "en": "to tour",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们游览了长城。",
+          "pinyin": "Wǒmen yóulǎn le Chángchéng.",
+          "vi": "Chúng tôi tham quan Trường Thành.",
+          "en": "We toured the Great Wall."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.ouzhou",
+      "conceptId": "zh-ouzhou",
+      "hanzi": "欧洲",
+      "pinyin": "oūzhōu",
+      "hanViet": "âu châu",
+      "vi": "châu Âu",
+      "en": "Europe",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他打算去欧洲旅行。",
+          "pinyin": "Tā dǎsuàn qù oūzhōu lǚxíng.",
+          "vi": "Anh định đi du lịch châu Âu.",
+          "en": "He plans a trip to Europe."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.haiwai",
+      "conceptId": "zh-haiwai",
+      "hanzi": "海外",
+      "pinyin": "hǎiwài",
+      "hanViet": "hải ngoại",
+      "vi": "nước ngoài",
+      "en": "overseas",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他在海外生活了多年。",
+          "pinyin": "Tā zài hǎiwài shēnghuó le duōnián.",
+          "vi": "Ông sống ở nước ngoài nhiều năm.",
+          "en": "He lived abroad for years."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.haiguan",
+      "conceptId": "zh-haiguan",
+      "hanzi": "海关",
+      "pinyin": "hǎiguān",
+      "hanViet": "hải quan",
+      "vi": "hải quan",
+      "en": "customs",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "过海关要看护照。",
+          "pinyin": "Guò hǎiguān yào kānhù zhào.",
+          "vi": "Qua hải quan phải xem hộ chiếu.",
+          "en": "Customs will check your passport."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhusu",
+      "conceptId": "zh-zhusu",
+      "hanzi": "住宿",
+      "pinyin": "zhùsù",
+      "hanViet": "trú túc",
+      "vi": "chỗ ở qua đêm",
+      "en": "accommodation",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "旅行社安排住宿。",
+          "pinyin": "Lǚxíngshè ānpái zhùsù.",
+          "vi": "Công ty du lịch lo chỗ ở.",
+          "en": "The agency arranges lodging."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.youju",
+      "conceptId": "zh-youju",
+      "hanzi": "邮局",
+      "pinyin": "yóujú",
+      "hanViet": "bưu cục",
+      "vi": "bưu điện",
+      "en": "post office",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "邮局就在车站旁边。",
+          "pinyin": "Yóujú jiù zài chēzhàn pángbiān.",
+          "vi": "Bưu điện ngay cạnh ga.",
+          "en": "The post office is by the station."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.youpiao",
+      "conceptId": "zh-youpiao",
+      "hanzi": "邮票",
+      "pinyin": "yóupiào",
+      "hanViet": "bưu phiếu",
+      "vi": "tem",
+      "en": "postage stamp",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我买了几张纪念邮票。",
+          "pinyin": "Wǒ mǎi le jǐ zhāng jìniàn yóupiào.",
+          "vi": "Tôi mua mấy con tem kỷ niệm.",
+          "en": "I bought some commemorative stamps."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.baoguo",
+      "conceptId": "zh-baoguo",
+      "hanzi": "包裹",
+      "pinyin": "bāoguǒ",
+      "hanViet": "bao khỏa",
+      "vi": "bưu kiện",
+      "en": "parcel",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我去取一个包裹。",
+          "pinyin": "Wǒ qù qǔ yí gè bāoguǒ.",
+          "vi": "Tôi đi lấy bưu kiện.",
+          "en": "I'm collecting a parcel."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.feixing",
+      "conceptId": "zh-feixing",
+      "hanzi": "飞行",
+      "pinyin": "fēixíng",
+      "hanViet": "phi hành",
+      "vi": "bay",
+      "en": "to fly",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "飞机飞行了十个小时。",
+          "pinyin": "Fēijī fēixíng le shí gè xiǎoshí.",
+          "vi": "Máy bay bay mười tiếng.",
+          "en": "The flight lasted ten hours."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.feixingyuan",
+      "conceptId": "zh-feixingyuan",
+      "hanzi": "飞行员",
+      "pinyin": "fēixíngyuán",
+      "hanViet": "phi hành viên",
+      "vi": "phi công",
+      "en": "pilot",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的理想是当飞行员。",
+          "pinyin": "Tā de lǐxiǎng shì dāng fēixíngyuán.",
+          "vi": "Mơ ước của cậu là làm phi công.",
+          "en": "He dreams of being a pilot."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chengwuyuan",
+      "conceptId": "zh-chengwuyuan",
+      "hanzi": "乘务员",
+      "pinyin": "chéngwùyuán",
+      "hanViet": "thừa vụ viên",
+      "vi": "tiếp viên",
+      "en": "flight/train attendant",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "乘务员送来了饮料。",
+          "pinyin": "Chéngwùyuán sòng lái le yǐnliào.",
+          "vi": "Tiếp viên mang đồ uống đến.",
+          "en": "The attendant brought drinks."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yunche",
+      "conceptId": "zh-yunche",
+      "hanzi": "晕车",
+      "pinyin": "yùnchē",
+      "hanViet": "vựng xa",
+      "vi": "say xe",
+      "en": "to be carsick",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我坐长途车常常晕车。",
+          "pinyin": "Wǒ zuò chángtú chē chángcháng yùnchē.",
+          "vi": "Tôi đi xe dài hay say.",
+          "en": "I get carsick on long rides."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yongji",
+      "conceptId": "zh-yongji",
+      "hanzi": "拥挤",
+      "pinyin": "yōngjǐ",
+      "hanViet": "ủng tễ",
+      "vi": "chen chúc",
+      "en": "crowded",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "早上地铁很拥挤。",
+          "pinyin": "Zǎoshang dìtiě hěn yōngjǐ.",
+          "vi": "Sáng tàu điện chật ních.",
+          "en": "The metro is packed in the morning."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.du-2",
+      "conceptId": "zh-du-2",
+      "hanzi": "堵",
+      "pinyin": "dǔ",
+      "hanViet": "đổ",
+      "vi": "tắc",
+      "en": "to block, jam",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "前面堵车了。",
+          "pinyin": "Qiánmiàn dǔchē le.",
+          "vi": "Phía trước tắc đường.",
+          "en": "There's a jam ahead."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.rao",
+      "conceptId": "zh-rao",
+      "hanzi": "绕",
+      "pinyin": "rào",
+      "hanViet": "nhiễu",
+      "vi": "đi vòng",
+      "en": "to go round",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们绕路回家吧。",
+          "pinyin": "Wǒmen rào lù huíjiā ba.",
+          "vi": "Mình đi vòng về nhà nhé.",
+          "en": "Let's take the long way home."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk5.g.cong-qi",
+      "title": {
+        "vi": "从…起 / 自…起",
+        "en": "starting from"
+      },
+      "pattern": "从/自 + 时间或地点 + 起",
+      "explain": {
+        "vi": "\"Kể từ…\".",
+        "en": "From … onwards."
+      },
+      "examples": [
+        {
+          "text": "从明天起，我步行上班。",
+          "pinyin": "Cóng míngtiān qǐ, wǒ bùxíng shàngbān.",
+          "vi": "Từ mai tôi đi bộ đi làm.",
+          "en": "From tomorrow I walk to work."
+        },
+        {
+          "text": "自今天起，这条线路停车。",
+          "pinyin": "Zì jīntiān qǐ, zhè tiáo xiànlù tíngchē.",
+          "vi": "Từ hôm nay tuyến này ngừng.",
+          "en": "From today this line is closed."
+        },
+        {
+          "text": "从这里起，路就窄了。",
+          "pinyin": "Cóng zhèlǐ qǐ, lù jiù zhǎi le.",
+          "vi": "Từ đây đường hẹp lại.",
+          "en": "From here the road narrows."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "从下个月",
+          "after": "，车票涨价。",
+          "answer": "起",
+          "options": [
+            "起",
+            "来",
+            "去"
+          ],
+          "vi": "Từ tháng sau vé tăng giá.",
+          "en": "Fares rise from next month."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "今天起，我不再超速。",
+          "answer": "从",
+          "options": [
+            "从",
+            "在",
+            "向"
+          ],
+          "vi": "Từ nay tôi không chạy quá tốc độ.",
+          "en": "From today I'll not speed."
+        },
+        {
+          "type": "cloze",
+          "before": "自开车那天起，他一直很",
+          "after": "。",
+          "answer": "小心",
+          "options": [
+            "小心",
+            "担忧着",
+            "心小"
+          ],
+          "vi": "Từ ngày biết lái anh luôn cẩn thận.",
+          "en": "Since the day he started driving he has been careful."
+        },
+        {
+          "type": "order",
+          "text": "从现在起，我们按计划走。",
+          "vi": "Từ giờ cứ theo kế hoạch.",
+          "en": "From now on we follow the plan."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.shunbian",
+      "title": {
+        "vi": "顺便",
+        "en": "while at it"
+      },
+      "pattern": "顺便 + V",
+      "explain": {
+        "vi": "\"Tiện thể\".",
+        "en": "Conveniently, in passing."
+      },
+      "examples": [
+        {
+          "text": "我去邮局，顺便买点儿水果。",
+          "pinyin": "Wǒ qù yóujú, shùnbiàn mǎi diǎn ér shuǐguǒ.",
+          "vi": "Tôi ra bưu điện, tiện mua ít hoa quả.",
+          "en": "I'm going to the post office and will pick up fruit on the way."
+        },
+        {
+          "text": "你路过的时候顺便来看看我。",
+          "pinyin": "Nǐ lùguò de shíhou shùnbiàn lái kàn kàn wǒ.",
+          "vi": "Đi ngang thì ghé thăm tôi.",
+          "en": "Drop in on me when you pass."
+        },
+        {
+          "text": "出差的时候，他顺便游览了长城。",
+          "pinyin": "Chūchāi de shíhou, tā shùnbiàn yóulǎn le Chángchéng.",
+          "vi": "Đi công tác, anh tiện tham quan Trường Thành.",
+          "en": "On a business trip he also saw the Great Wall."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "你出去的时候",
+          "after": "帮我取个包裹。",
+          "answer": "顺便",
+          "options": [
+            "顺便",
+            "顺利",
+            "方便面"
+          ],
+          "vi": "Ra ngoài thì lấy giúp tôi bưu kiện.",
+          "en": "While you are out, collect my parcel."
+        },
+        {
+          "type": "cloze",
+          "before": "我去北京开会，顺便",
+          "after": "老朋友。",
+          "answer": "看看",
+          "options": [
+            "看看",
+            "看见过",
+            "难看"
+          ],
+          "vi": "Đi họp ở Bắc Kinh, tiện thăm bạn cũ.",
+          "en": "I'll see old friends while in Beijing."
+        },
+        {
+          "type": "cloze",
+          "before": "散步的时候顺便",
+          "after": "。",
+          "answer": "买菜",
+          "options": [
+            "买菜",
+            "卖掉的",
+            "菜单的"
+          ],
+          "vi": "Đi dạo tiện mua rau.",
+          "en": "Buy vegetables during your walk."
+        },
+        {
+          "type": "order",
+          "text": "回家时顺便把牛奶带回来。",
+          "vi": "Về nhà tiện mang sữa về.",
+          "en": "Bring milk on your way home."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.yidan",
+      "title": {
+        "vi": "一旦",
+        "en": "once"
+      },
+      "pattern": "一旦 + 情况，就…",
+      "explain": {
+        "vi": "\"Một khi\".",
+        "en": "Once something happens."
+      },
+      "examples": [
+        {
+          "text": "一旦堵车，就会迟到。",
+          "pinyin": "Yídàn dǔchē, jiù huì chídào.",
+          "vi": "Một khi tắc đường là trễ.",
+          "en": "Once there's a jam, you'll be late."
+        },
+        {
+          "text": "一旦发生车祸，后果很严重。",
+          "pinyin": "Yídàn fāshēng chēhuò, hòuguǒ hěn yánzhòng.",
+          "vi": "Một khi tai nạn, hậu quả nặng.",
+          "en": "Should an accident happen, the consequences are serious."
+        },
+        {
+          "text": "一旦迷路，就打电话给我。",
+          "pinyin": "Yídàn mílù, jiù dǎdiànhuà gěi wǒ.",
+          "vi": "Lạc đường thì gọi tôi.",
+          "en": "If you get lost, ring me."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "决定了，就不要改。",
+          "answer": "一旦",
+          "options": [
+            "一旦",
+            "一直",
+            "一切"
+          ],
+          "vi": "Đã quyết thì đừng đổi.",
+          "en": "Once decided, do not change it."
+        },
+        {
+          "type": "cloze",
+          "before": "一旦超速，",
+          "after": "可能被罚款。",
+          "answer": "就",
+          "options": [
+            "就",
+            "才",
+            "再"
+          ],
+          "vi": "Quá tốc độ là có thể bị phạt.",
+          "en": "Speed and you may be fined."
+        },
+        {
+          "type": "cloze",
+          "before": "一旦",
+          "after": "这班车，就要等一个小时。",
+          "answer": "错过",
+          "options": [
+            "错过",
+            "过错",
+            "不错"
+          ],
+          "vi": "Lỡ chuyến này phải đợi một tiếng.",
+          "en": "Miss this bus and you wait an hour."
+        },
+        {
+          "type": "order",
+          "text": "一旦下雪，山路就很危险。",
+          "vi": "Hễ tuyết rơi là đường núi nguy hiểm.",
+          "en": "Once it snows, the mountain road is dangerous."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk5.r.milu",
+      "title": {
+        "vi": "在老城迷路",
+        "en": "Lost in the old town"
+      },
+      "lines": [
+        {
+          "text": "去年夏天，我跟旅行社去南方旅行。",
+          "pinyin": "Qùnián xiàtiān, wǒ gēn lǚxíngshè qù nánfāng lǚxíng.",
+          "vi": "Hè năm ngoái tôi theo tour xuống miền Nam.",
+          "en": "Last summer I took a tour to the south."
+        },
+        {
+          "text": "有一天下午，我一个人步行游览老城，结果迷路了。",
+          "pinyin": "Yǒu yì tiānxià wǔ, wǒ yí gè rén bùxíng yóulǎn lǎo chéng, jiéguǒ mílù le.",
+          "vi": "Một chiều, tôi tự đi bộ thăm phố cổ, kết quả bị lạc.",
+          "en": "One afternoon I walked round the old town alone and got lost."
+        },
+        {
+          "text": "一位路人很热情，把我送到了车站。",
+          "pinyin": "Yí wèi lùrén hěn rèqíng, bǎ wǒ sòngdào le chēzhàn.",
+          "vi": "Một người đi đường nhiệt tình đưa tôi ra ga.",
+          "en": "A kind passer-by took me to the station."
+        },
+        {
+          "text": "回到酒店以后，大家都说我运气好。",
+          "pinyin": "Huídào jiǔdiàn yǐhòu, dàjiā dōu shuō wǒ yùnqi hǎo.",
+          "vi": "Về khách sạn, ai cũng bảo tôi may.",
+          "en": "Back at the hotel everyone said I was lucky."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Chuyện gì xảy ra?",
+            "en": "What happened?"
+          },
+          "options": [
+            {
+              "vi": "Bị lạc",
+              "en": "Got lost"
+            },
+            {
+              "vi": "Lỡ máy bay",
+              "en": "Missed a flight"
+            },
+            {
+              "vi": "Mất hộ chiếu",
+              "en": "Lost a passport"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Ai giúp?",
+            "en": "Who helped?"
+          },
+          "options": [
+            {
+              "vi": "Người đi đường",
+              "en": "A passer-by"
+            },
+            {
+              "vi": "Hướng dẫn viên",
+              "en": "The guide"
+            },
+            {
+              "vi": "Cảnh sát",
+              "en": "The police"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

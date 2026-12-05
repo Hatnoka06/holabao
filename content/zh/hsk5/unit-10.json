@@ -1,0 +1,1294 @@
+{
+  "id": "zh.hsk5.u10",
+  "lang": "zh",
+  "level": 5,
+  "unit": 10,
+  "title": {
+    "vi": "Công nghệ và mạng",
+    "en": "Technology and the internet"
+  },
+  "words": [
+    {
+      "id": "zh.hsk5.sheji",
+      "conceptId": "zh-sheji",
+      "hanzi": "设计",
+      "pinyin": "shèjì",
+      "hanViet": "thiết kế",
+      "vi": "thiết kế",
+      "en": "to design",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他设计了一个网站。",
+          "pinyin": "Tā shèjì le yí gè wǎngzhàn.",
+          "vi": "Anh thiết kế một trang web.",
+          "en": "He designed a website."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chengxu",
+      "conceptId": "zh-chengxu",
+      "hanzi": "程序",
+      "pinyin": "chéngxù",
+      "hanViet": "trình tự",
+      "vi": "chương trình; trình tự",
+      "en": "programme; procedure",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个电脑程序很好用。",
+          "pinyin": "Zhè ge diànnǎo chéngxù hěn hǎo yòng.",
+          "vi": "Chương trình này dễ dùng.",
+          "en": "This program is handy."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.ruanjian",
+      "conceptId": "zh-ruanjian",
+      "hanzi": "软件",
+      "pinyin": "ruǎnjiàn",
+      "hanViet": "nhuyễn kiện",
+      "vi": "phần mềm",
+      "en": "software",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我下载了一个学习软件。",
+          "pinyin": "Wǒ xiàzǎi le yí gè xuéxí ruǎnjiàn.",
+          "vi": "Tôi tải một phần mềm học.",
+          "en": "I downloaded a study app."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yingjian",
+      "conceptId": "zh-yingjian",
+      "hanzi": "硬件",
+      "pinyin": "yìngjiàn",
+      "hanViet": "ngạnh kiện",
+      "vi": "phần cứng",
+      "en": "hardware",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "电脑的硬件需要更新。",
+          "pinyin": "Diànnǎo de yìngjiàn xūyào gēngxīn.",
+          "vi": "Phần cứng máy cần nâng cấp.",
+          "en": "The hardware needs upgrading."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xitong",
+      "conceptId": "zh-xitong",
+      "hanzi": "系统",
+      "pinyin": "xìtǒng",
+      "hanViet": "hệ thống",
+      "vi": "hệ thống",
+      "en": "system",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "手机系统更新了。",
+          "pinyin": "Shǒujī xìtǒng gēngxīn le.",
+          "vi": "Hệ điều hành điện thoại đã cập nhật.",
+          "en": "The phone system has updated."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jianpan",
+      "conceptId": "zh-jianpan",
+      "hanzi": "键盘",
+      "pinyin": "jiànpán",
+      "hanViet": "kiện bàn",
+      "vi": "bàn phím",
+      "en": "keyboard",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个键盘不太好用。",
+          "pinyin": "Zhè ge jiànpán bútài hǎo yòng.",
+          "vi": "Bàn phím này khó dùng.",
+          "en": "This keyboard is awkward."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jian-4",
+      "conceptId": "zh-jian-4",
+      "hanzi": "键",
+      "pinyin": "jiàn",
+      "hanViet": "kiện",
+      "vi": "phím",
+      "en": "key",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请按这个红色的键。",
+          "pinyin": "Qǐng àn zhè ge hóngsè de jiàn.",
+          "vi": "Hãy bấm phím đỏ.",
+          "en": "Press the red key."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shubiao",
+      "conceptId": "zh-shubiao",
+      "hanzi": "鼠标",
+      "pinyin": "shǔbiāo",
+      "hanViet": "thử tiêu",
+      "vi": "chuột máy tính",
+      "en": "computer mouse",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的鼠标坏了。",
+          "pinyin": "Wǒ de shǔbiāo huài le.",
+          "vi": "Chuột máy tôi hỏng.",
+          "en": "My mouse is broken."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.pingmu",
+      "conceptId": "zh-pingmu",
+      "hanzi": "屏幕",
+      "pinyin": "píngmù",
+      "hanViet": "bình mạc",
+      "vi": "màn hình",
+      "en": "screen",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "手机屏幕摔坏了。",
+          "pinyin": "Shǒujī píngmù shuāi huài le.",
+          "vi": "Màn hình điện thoại bị rơi vỡ.",
+          "en": "The phone screen got smashed."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.denglu",
+      "conceptId": "zh-denglu",
+      "hanzi": "登录",
+      "pinyin": "dēnglù",
+      "hanViet": "đăng lục",
+      "vi": "đăng nhập",
+      "en": "to log in",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请先登录你的账号。",
+          "pinyin": "Qǐng xiān dēnglù nǐ de zhànghào.",
+          "vi": "Hãy đăng nhập trước.",
+          "en": "Log in to your account first."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dengji-2",
+      "conceptId": "zh-dengji-2",
+      "hanzi": "登记",
+      "pinyin": "dēngjì",
+      "hanViet": "đăng ký",
+      "vi": "đăng ký",
+      "en": "to register",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "客人要先登记。",
+          "pinyin": "Kèrén yào xiān dēngjì.",
+          "vi": "Khách phải đăng ký trước.",
+          "en": "Guests must register first."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhuce",
+      "conceptId": "zh-zhuce",
+      "hanzi": "注册",
+      "pinyin": "zhùcè",
+      "hanViet": "chú sách",
+      "vi": "đăng ký tài khoản",
+      "en": "to sign up",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "注册只需要一分钟。",
+          "pinyin": "Zhùcè zhī xūyào yì fēnzhōng.",
+          "vi": "Đăng ký chỉ mất một phút.",
+          "en": "Signing up takes a minute."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xiazai",
+      "conceptId": "zh-xiazai",
+      "hanzi": "下载",
+      "pinyin": "xiàzǎi",
+      "hanViet": "hạ tải",
+      "vi": "tải xuống",
+      "en": "to download",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这首歌可以免费下载。",
+          "pinyin": "Zhè shǒu gē kěyǐ miǎnfèi xiàzǎi.",
+          "vi": "Bài hát này tải miễn phí.",
+          "en": "This song is a free download."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.sou",
+      "conceptId": "zh-sou",
+      "hanzi": "搜",
+      "pinyin": "sōu",
+      "hanViet": "sưu",
+      "vi": "tìm",
+      "en": "to search",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你上网搜一下。",
+          "pinyin": "Nǐ shàngwǎng sōu yí xià.",
+          "vi": "Bạn lên mạng tìm thử.",
+          "en": "Search for it online."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.sousuo",
+      "conceptId": "zh-sousuo",
+      "hanzi": "搜索",
+      "pinyin": "sōusuǒ",
+      "hanViet": "sưu sách",
+      "vi": "tìm kiếm",
+      "en": "to search",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他在网上搜索资料。",
+          "pinyin": "Tā zài wǎngshàng sōusuǒ zīliào.",
+          "vi": "Anh tìm tư liệu trên mạng.",
+          "en": "He is searching for material online."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.liulan",
+      "conceptId": "zh-liulan",
+      "hanzi": "浏览",
+      "pinyin": "liúlǎn",
+      "hanViet": "lưu lãm",
+      "vi": "lướt xem",
+      "en": "to browse",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我每天浏览新闻网站。",
+          "pinyin": "Wǒ měi tiān liúlǎn xīnwén wǎngzhàn.",
+          "vi": "Ngày nào tôi cũng lướt trang tin.",
+          "en": "I browse news sites daily."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shuru",
+      "conceptId": "zh-shuru",
+      "hanzi": "输入",
+      "pinyin": "shūrù",
+      "hanViet": "thâu nhập",
+      "vi": "nhập vào",
+      "en": "to input",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请输入密码。",
+          "pinyin": "Qǐng shūrù mìmǎ.",
+          "vi": "Xin nhập mật khẩu.",
+          "en": "Enter the password."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.fuzhi",
+      "conceptId": "zh-fuzhi",
+      "hanzi": "复制",
+      "pinyin": "fùzhì",
+      "hanViet": "phục chế",
+      "vi": "sao chép",
+      "en": "to copy",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你把这段话复制一下。",
+          "pinyin": "Nǐ bǎ zhè duàn huà fùzhì yí xià.",
+          "vi": "Bạn copy đoạn này đi.",
+          "en": "Copy this passage."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shan-3",
+      "conceptId": "zh-shan-3",
+      "hanzi": "删",
+      "pinyin": "shān",
+      "hanViet": "san",
+      "vi": "xóa",
+      "en": "to delete",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我不小心把照片删了。",
+          "pinyin": "Wǒ bù xiǎoxīn bǎ zhàopiàn shān le.",
+          "vi": "Tôi lỡ xóa ảnh.",
+          "en": "I deleted the photo by mistake."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shanchu",
+      "conceptId": "zh-shanchu",
+      "hanzi": "删除",
+      "pinyin": "shānchú",
+      "hanViet": "san trừ",
+      "vi": "xóa bỏ",
+      "en": "to delete",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个文件已经删除了。",
+          "pinyin": "Zhè ge wénjiàn yǐjīng shānchú le.",
+          "vi": "Tệp này đã xóa.",
+          "en": "The file has been deleted."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.baocun",
+      "conceptId": "zh-baocun",
+      "hanzi": "保存",
+      "pinyin": "bǎocún",
+      "hanViet": "bảo tồn",
+      "vi": "lưu",
+      "en": "to save",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "别忘了保存文件。",
+          "pinyin": "Bié wàng le bǎocún wénjiàn.",
+          "vi": "Đừng quên lưu tệp.",
+          "en": "Don't forget to save the file."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shuju",
+      "conceptId": "zh-shuju",
+      "hanzi": "数据",
+      "pinyin": "shùjù",
+      "hanViet": "số cứ",
+      "vi": "dữ liệu",
+      "en": "data",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这些数据很重要。",
+          "pinyin": "Zhèxiē shùjù hěn zhòngyào.",
+          "vi": "Dữ liệu này quan trọng.",
+          "en": "These data are important."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.erweima",
+      "conceptId": "zh-erweima",
+      "hanzi": "二维码",
+      "pinyin": "èrwéimǎ",
+      "hanViet": "nhị duy mã",
+      "vi": "mã QR",
+      "en": "QR code",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请扫这个二维码。",
+          "pinyin": "Qǐng sǎo zhè ge èrwéimǎ.",
+          "vi": "Hãy quét mã QR này.",
+          "en": "Please scan this QR code."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dianziban",
+      "conceptId": "zh-dianziban",
+      "hanzi": "电子版",
+      "pinyin": "diànzǐbǎn",
+      "hanViet": "điện tử bản",
+      "vi": "bản điện tử",
+      "en": "digital version",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这本书有电子版。",
+          "pinyin": "Zhè běn shū yǒu diànzǐbǎn.",
+          "vi": "Sách này có bản điện tử.",
+          "en": "There is a digital edition."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zaixian",
+      "conceptId": "zh-zaixian",
+      "hanzi": "在线",
+      "pinyin": "zàixiàn",
+      "hanViet": "tại tuyến",
+      "vi": "trực tuyến",
+      "en": "online",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们可以在线学习。",
+          "pinyin": "Wǒmen kěyǐ zàixiàn xuéxí.",
+          "vi": "Ta có thể học trực tuyến.",
+          "en": "We can study online."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.pingtai",
+      "conceptId": "zh-pingtai",
+      "hanzi": "平台",
+      "pinyin": "píngtái",
+      "hanViet": "bình đài",
+      "vi": "nền tảng",
+      "en": "platform",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个学习平台很受欢迎。",
+          "pinyin": "Zhè ge xuéxí píngtái hěn shòu huānyíng.",
+          "vi": "Nền tảng học này được ưa chuộng.",
+          "en": "This learning platform is popular."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yonghu",
+      "conceptId": "zh-yonghu",
+      "hanzi": "用户",
+      "pinyin": "yònghù",
+      "hanViet": "dụng hộ",
+      "vi": "người dùng",
+      "en": "user",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个软件有很多用户。",
+          "pinyin": "Zhè ge ruǎnjiàn yǒu hěn duō yònghù.",
+          "vi": "Phần mềm này nhiều người dùng.",
+          "en": "The app has many users."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhanghu",
+      "conceptId": "zh-zhanghu",
+      "hanzi": "账户",
+      "pinyin": "zhànghù",
+      "hanViet": "trướng hộ",
+      "vi": "tài khoản",
+      "en": "account",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请检查你的银行账户。",
+          "pinyin": "Qǐng jiǎnchá nǐ de yínháng zhànghù.",
+          "vi": "Kiểm tra tài khoản ngân hàng.",
+          "en": "Check your bank account."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.hudong",
+      "conceptId": "zh-hudong",
+      "hanzi": "互动",
+      "pinyin": "hùdòng",
+      "hanViet": "hỗ động",
+      "vi": "tương tác",
+      "en": "to interact",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "老师和学生在线互动。",
+          "pinyin": "Lǎoshī hé xuésheng zàixiàn hùdòng.",
+          "vi": "Thầy trò tương tác trực tuyến.",
+          "en": "Teacher and pupils interact online."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.gongxiang",
+      "conceptId": "zh-gongxiang",
+      "hanzi": "共享",
+      "pinyin": "gòngxiǎng",
+      "hanViet": "cộng hưởng",
+      "vi": "chia sẻ dùng chung",
+      "en": "to share",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们可以共享这些资源。",
+          "pinyin": "Wǒmen kěyǐ gòngxiǎng zhèxiē zīyuán.",
+          "vi": "Ta dùng chung tài nguyên này được.",
+          "en": "We can share these resources."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.fenxiang",
+      "conceptId": "zh-fenxiang",
+      "hanzi": "分享",
+      "pinyin": "fēnxiǎng",
+      "hanViet": "phân hưởng",
+      "vi": "chia sẻ",
+      "en": "to share",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她喜欢跟朋友分享照片。",
+          "pinyin": "Tā xǐhuan gēn péngyou fēnxiǎng zhàopiàn.",
+          "vi": "Cô thích chia sẻ ảnh với bạn.",
+          "en": "She likes sharing photos with friends."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.liuyan",
+      "conceptId": "zh-liuyan",
+      "hanzi": "留言",
+      "pinyin": "liúyán",
+      "hanViet": "lưu ngôn",
+      "vi": "để lại lời nhắn",
+      "en": "to leave a message",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "看完请给我留言。",
+          "pinyin": "Kàn wán qǐng gěi wǒ liúyán.",
+          "vi": "Xem xong để lại lời nhắn nhé.",
+          "en": "Leave me a comment after reading."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.keyan",
+      "conceptId": "zh-keyan",
+      "hanzi": "科研",
+      "pinyin": "kēyán",
+      "hanViet": "khoa nghiên",
+      "vi": "nghiên cứu khoa học",
+      "en": "scientific research",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他从事科研工作。",
+          "pinyin": "Tā cóngshì kēyán gōngzuò.",
+          "vi": "Anh làm nghiên cứu khoa học.",
+          "en": "He works in research."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yanfa",
+      "conceptId": "zh-yanfa",
+      "hanzi": "研发",
+      "pinyin": "yánfā",
+      "hanViet": "nghiên phát",
+      "vi": "nghiên cứu phát triển",
+      "en": "to research and develop",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公司在研发新产品。",
+          "pinyin": "Gōngsī zài yánfā xīn chǎnpǐn.",
+          "vi": "Công ty đang phát triển sản phẩm mới.",
+          "en": "The firm is developing new products."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yanzhi",
+      "conceptId": "zh-yanzhi",
+      "hanzi": "研制",
+      "pinyin": "yánzhì",
+      "hanViet": "nghiên chế",
+      "vi": "nghiên cứu chế tạo",
+      "en": "to develop, manufacture",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们研制出了新药。",
+          "pinyin": "Tāmen yánzhì chū le xīn yào.",
+          "vi": "Họ chế ra thuốc mới.",
+          "en": "They developed a new drug."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.faming",
+      "conceptId": "zh-faming",
+      "hanzi": "发明",
+      "pinyin": "fāmíng",
+      "hanViet": "phát minh",
+      "vi": "phát minh",
+      "en": "to invent",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "电话是谁发明的？",
+          "pinyin": "Diànhuà shì shuí fāmíng de?",
+          "vi": "Ai phát minh điện thoại?",
+          "en": "Who invented the telephone?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chuangxin",
+      "conceptId": "zh-chuangxin",
+      "hanzi": "创新",
+      "pinyin": "chuàngxīn",
+      "hanViet": "sáng tân",
+      "vi": "đổi mới",
+      "en": "to innovate",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公司需要不断创新。",
+          "pinyin": "Gōngsī xūyào búduàn chuàngxīn.",
+          "vi": "Công ty phải không ngừng đổi mới.",
+          "en": "Firms must keep innovating."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.gaokeji",
+      "conceptId": "zh-gaokeji",
+      "hanzi": "高科技",
+      "pinyin": "gāokējì",
+      "hanViet": "cao khoa kỹ",
+      "vi": "công nghệ cao",
+      "en": "high tech",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是一家高科技公司。",
+          "pinyin": "Zhè shì yì jiā gāokējì gōngsī.",
+          "vi": "Đây là công ty công nghệ cao.",
+          "en": "This is a high-tech company."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhineng-2",
+      "conceptId": "zh-zhineng-2",
+      "hanzi": "智能",
+      "pinyin": "zhìnéng",
+      "hanViet": "trí năng",
+      "vi": "thông minh (máy)",
+      "en": "smart, intelligent",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "智能手机很方便。",
+          "pinyin": "Zhìnéng shǒujī hěn fāngbiàn.",
+          "vi": "Điện thoại thông minh tiện lợi.",
+          "en": "Smartphones are handy."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jiqi",
+      "conceptId": "zh-jiqi",
+      "hanzi": "机器",
+      "pinyin": "jīqì",
+      "hanViet": "cơ khí",
+      "vi": "máy móc",
+      "en": "machine",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这台机器很新。",
+          "pinyin": "Zhè tái jīqì hěn xīn.",
+          "vi": "Cái máy này mới.",
+          "en": "This machine is new."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jiqiren",
+      "conceptId": "zh-jiqiren",
+      "hanzi": "机器人",
+      "pinyin": "jīqìrén",
+      "hanViet": "cơ khí nhân",
+      "vi": "robot",
+      "en": "robot",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "机器人可以帮人打扫房间。",
+          "pinyin": "Jīqìrén kěyǐ bāng rén dǎsǎo fángjiān.",
+          "vi": "Robot có thể giúp dọn phòng.",
+          "en": "Robots can help clean rooms."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jisuan",
+      "conceptId": "zh-jisuan",
+      "hanzi": "计算",
+      "pinyin": "jìsuàn",
+      "hanViet": "kế toán",
+      "vi": "tính toán",
+      "en": "to calculate",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请计算一下总数。",
+          "pinyin": "Qǐng jìsuàn yí xià zǒngshù.",
+          "vi": "Tính giúp tổng số.",
+          "en": "Please work out the total."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jisuanji",
+      "conceptId": "zh-jisuanji",
+      "hanzi": "计算机",
+      "pinyin": "jìsuànjī",
+      "hanViet": "kế toán cơ",
+      "vi": "máy tính",
+      "en": "computer",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他在大学学计算机。",
+          "pinyin": "Tā zài dàxué xué jìsuànjī.",
+          "vi": "Anh học tin học ở đại học.",
+          "en": "He studies computing at university."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.ceshi",
+      "conceptId": "zh-ceshi",
+      "hanzi": "测试",
+      "pinyin": "cèshì",
+      "hanViet": "trắc thí",
+      "vi": "chạy thử, kiểm tra",
+      "en": "to test",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "新软件还在测试。",
+          "pinyin": "Xīn ruǎnjiàn hái zài cèshì.",
+          "vi": "Phần mềm mới còn đang chạy thử.",
+          "en": "The new software is still in testing."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shengji",
+      "conceptId": "zh-shengji",
+      "hanzi": "升级",
+      "pinyin": "shēngjí",
+      "hanViet": "thăng cấp",
+      "vi": "nâng cấp",
+      "en": "to upgrade",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "手机系统需要升级。",
+          "pinyin": "Shǒujī xìtǒng xūyào shēngjí.",
+          "vi": "Hệ thống điện thoại cần nâng cấp.",
+          "en": "The phone needs an upgrade."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.gengxin",
+      "conceptId": "zh-gengxin",
+      "hanzi": "更新",
+      "pinyin": "gēngxīn",
+      "hanViet": "canh tân",
+      "vi": "cập nhật",
+      "en": "to update",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "网站每天更新。",
+          "pinyin": "Wǎngzhàn měi tiān gēngxīn.",
+          "vi": "Trang web cập nhật hằng ngày.",
+          "en": "The site is updated daily."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chongdian-2",
+      "conceptId": "zh-chongdian-2",
+      "hanzi": "充电",
+      "pinyin": "chōngdiàn",
+      "hanViet": "sung điện",
+      "vi": "sạc điện",
+      "en": "to charge",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的手机该充电了。",
+          "pinyin": "Wǒ de shǒujī gāi chōngdiàn le.",
+          "vi": "Điện thoại tôi cần sạc.",
+          "en": "My phone needs charging."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.diandong",
+      "conceptId": "zh-diandong",
+      "hanzi": "电动",
+      "pinyin": "diàndòng",
+      "hanViet": "điện động",
+      "vi": "chạy điện",
+      "en": "electric",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "电动汽车越来越多。",
+          "pinyin": "Diàndòng qìchē yuèláiyuè duō.",
+          "vi": "Ô tô điện ngày càng nhiều.",
+          "en": "There are more and more electric cars."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk5.g.tongguo-lai",
+      "title": {
+        "vi": "通过…来…",
+        "en": "by means of"
+      },
+      "pattern": "通过 + 手段 + 来 + V",
+      "explain": {
+        "vi": "\"Thông qua… để…\".",
+        "en": "Do something through a means."
+      },
+      "examples": [
+        {
+          "text": "很多人通过网络来学习。",
+          "pinyin": "Hěn duō rén tōngguò wǎngluò lái xuéxí.",
+          "vi": "Nhiều người học qua mạng.",
+          "en": "Many people learn through the internet."
+        },
+        {
+          "text": "我们通过视频来开会。",
+          "pinyin": "Wǒmen tōngguò shìpín lái kāihuì.",
+          "vi": "Chúng tôi họp qua video.",
+          "en": "We meet by video."
+        },
+        {
+          "text": "公司通过创新来发展。",
+          "pinyin": "Gōngsī tōngguò chuàngxīn lái fāzhǎn.",
+          "vi": "Công ty phát triển nhờ đổi mới.",
+          "en": "The firm grows through innovation."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "他",
+          "after": "这个软件来练口语。",
+          "answer": "通过",
+          "options": [
+            "通过",
+            "经过着",
+            "超过"
+          ],
+          "vi": "Anh luyện nói qua phần mềm này.",
+          "en": "He practises speaking with this app."
+        },
+        {
+          "type": "cloze",
+          "before": "我们通过网站",
+          "after": "分享照片。",
+          "answer": "来",
+          "options": [
+            "来",
+            "去过",
+            "着"
+          ],
+          "vi": "Chúng tôi chia sẻ ảnh qua web.",
+          "en": "We share photos through a website."
+        },
+        {
+          "type": "cloze",
+          "before": "通过搜索，我找到了",
+          "after": "。",
+          "answer": "答案",
+          "options": [
+            "答案",
+            "回应着",
+            "回答地"
+          ],
+          "vi": "Tìm kiếm xong tôi thấy đáp án.",
+          "en": "By searching I found the answer."
+        },
+        {
+          "type": "order",
+          "text": "大家可以通过手机来注册。",
+          "vi": "Mọi người đăng ký bằng điện thoại được.",
+          "en": "You can register by phone."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.buduan",
+      "title": {
+        "vi": "不断",
+        "en": "continuously"
+      },
+      "pattern": "不断 + V",
+      "explain": {
+        "vi": "\"Không ngừng\".",
+        "en": "Constantly."
+      },
+      "examples": [
+        {
+          "text": "科技在不断进步。",
+          "pinyin": "Kējì zài búduàn jìnbù.",
+          "vi": "Khoa học không ngừng tiến bộ.",
+          "en": "Technology keeps advancing."
+        },
+        {
+          "text": "用户不断增加。",
+          "pinyin": "Yònghù búduàn zēngjiā.",
+          "vi": "Người dùng tăng liên tục.",
+          "en": "Users keep increasing."
+        },
+        {
+          "text": "他不断更新自己的网站。",
+          "pinyin": "Tā búduàn gēngxīn zìjǐ de wǎngzhàn.",
+          "vi": "Anh liên tục cập nhật trang web.",
+          "en": "He keeps updating his site."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "公司",
+          "after": "研发新产品。",
+          "answer": "不断",
+          "options": [
+            "不断",
+            "不然",
+            "不必要"
+          ],
+          "vi": "Công ty liên tục phát triển sản phẩm.",
+          "en": "The firm keeps developing products."
+        },
+        {
+          "type": "cloze",
+          "before": "手机系统不断",
+          "after": "。",
+          "answer": "升级",
+          "options": [
+            "升级",
+            "上涨着",
+            "登高"
+          ],
+          "vi": "Hệ thống điện thoại liên tục nâng cấp.",
+          "en": "Phone systems keep upgrading."
+        },
+        {
+          "type": "cloze",
+          "before": "问题",
+          "after": "出现。",
+          "answer": "不断",
+          "options": [
+            "不断",
+            "不足",
+            "不利"
+          ],
+          "vi": "Vấn đề liên tiếp xuất hiện.",
+          "en": "Problems keep cropping up."
+        },
+        {
+          "type": "order",
+          "text": "我们应该不断学习新知识。",
+          "vi": "Ta nên không ngừng học điều mới.",
+          "en": "We should keep learning."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.shide",
+      "title": {
+        "vi": "使得",
+        "en": "so that, causing"
+      },
+      "pattern": "原因，使得 + 结果",
+      "explain": {
+        "vi": "\"Khiến cho\".",
+        "en": "Which causes."
+      },
+      "examples": [
+        {
+          "text": "网络的发展使得生活更方便。",
+          "pinyin": "Wǎngluò de fāzhǎn shǐde shēnghuó gèng fāngbiàn.",
+          "vi": "Mạng phát triển khiến đời sống tiện hơn.",
+          "en": "The internet has made life easier."
+        },
+        {
+          "text": "新技术使得成本降低了。",
+          "pinyin": "Xīn jìshù shǐde chéngběn jiàngdī le.",
+          "vi": "Công nghệ mới làm giảm chi phí.",
+          "en": "New technology has cut costs."
+        },
+        {
+          "text": "这件事使得大家很担心。",
+          "pinyin": "Zhè jiàn shì shǐde dàjiā hěn dānxīn.",
+          "vi": "Chuyện này khiến mọi người lo.",
+          "en": "This made everyone worry."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "智能手机",
+          "after": "付钱更简单。",
+          "answer": "使得",
+          "options": [
+            "使得",
+            "值得",
+            "舍得"
+          ],
+          "vi": "Điện thoại thông minh khiến trả tiền đơn giản.",
+          "en": "Smartphones make paying simpler."
+        },
+        {
+          "type": "cloze",
+          "before": "长时间看屏幕",
+          "after": "眼睛很累。",
+          "answer": "使得",
+          "options": [
+            "使得",
+            "觉得是",
+            "记得"
+          ],
+          "vi": "Nhìn màn hình lâu làm mỏi mắt.",
+          "en": "Long screen time tires the eyes."
+        },
+        {
+          "type": "cloze",
+          "before": "机器人使得效率",
+          "after": "了。",
+          "answer": "提高",
+          "options": [
+            "提高",
+            "提出",
+            "提醒的"
+          ],
+          "vi": "Robot làm tăng hiệu suất.",
+          "en": "Robots have raised efficiency."
+        },
+        {
+          "type": "order",
+          "text": "在线学习使得时间更自由。",
+          "vi": "Học trực tuyến giúp thời gian tự do hơn.",
+          "en": "Online study frees up your time."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk5.r.wangshang",
+      "title": {
+        "vi": "网上学汉语",
+        "en": "Learning Chinese online"
+      },
+      "lines": [
+        {
+          "text": "玛丽通过一个在线平台学汉语。",
+          "pinyin": "Mǎ lì tōngguò yí gè zàixiàn píngtái xué Hànyǔ.",
+          "vi": "Mary học tiếng Trung qua một nền tảng trực tuyến.",
+          "en": "Mary learns Chinese on an online platform."
+        },
+        {
+          "text": "她先注册账号，然后下载了学习软件。",
+          "pinyin": "Tā xiān zhùcè zhànghào, ránhòu xiàzǎi le xuéxí ruǎnjiàn.",
+          "vi": "Cô đăng ký tài khoản rồi tải phần mềm học.",
+          "en": "She signed up and downloaded the app."
+        },
+        {
+          "text": "软件不断更新，老师也常常跟学生互动。",
+          "pinyin": "Ruǎnjiàn búduàn gēngxīn, lǎoshī yě chángcháng gēn xuésheng hùdòng.",
+          "vi": "Phần mềm cập nhật liên tục, thầy cũng hay tương tác.",
+          "en": "The app is updated often and teachers interact with pupils."
+        },
+        {
+          "text": "这样使得她的汉语进步很快。",
+          "pinyin": "Zhèyàng shǐde tā de Hànyǔ jìnbù hěn kuài.",
+          "vi": "Nhờ vậy tiếng Trung của cô tiến bộ nhanh.",
+          "en": "As a result her Chinese has improved fast."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Mary làm gì trước?",
+            "en": "What did Mary do first?"
+          },
+          "options": [
+            {
+              "vi": "Đăng ký tài khoản",
+              "en": "Signed up"
+            },
+            {
+              "vi": "Mua máy tính",
+              "en": "Bought a computer"
+            },
+            {
+              "vi": "Thi",
+              "en": "Took an exam"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Kết quả?",
+            "en": "The result?"
+          },
+          "options": [
+            {
+              "vi": "Tiến bộ nhanh",
+              "en": "Rapid progress"
+            },
+            {
+              "vi": "Bỏ học",
+              "en": "She gave up"
+            },
+            {
+              "vi": "Mất tài khoản",
+              "en": "Lost the account"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

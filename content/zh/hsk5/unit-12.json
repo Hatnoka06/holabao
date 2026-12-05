@@ -1,0 +1,1294 @@
+{
+  "id": "zh.hsk5.u12",
+  "lang": "zh",
+  "level": 5,
+  "unit": 12,
+  "title": {
+    "vi": "Nghệ thuật, văn học và truyền thống",
+    "en": "Arts, literature and tradition"
+  },
+  "words": [
+    {
+      "id": "zh.hsk5.wenxue",
+      "conceptId": "zh-wenxue",
+      "hanzi": "文学",
+      "pinyin": "wénxué",
+      "hanViet": "văn học",
+      "vi": "văn học",
+      "en": "literature",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她从小喜欢文学。",
+          "pinyin": "Tā cóngxiǎo xǐhuan wénxué.",
+          "vi": "Cô mê văn học từ nhỏ.",
+          "en": "She has loved literature since childhood."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shi-7",
+      "conceptId": "zh-shi-7",
+      "hanzi": "诗",
+      "pinyin": "shī",
+      "hanViet": "thi",
+      "vi": "thơ",
+      "en": "poem",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "老师让我们背一首诗。",
+          "pinyin": "Lǎoshī ràng wǒmen bèi yì shǒu shī.",
+          "vi": "Thầy bảo học thuộc một bài thơ.",
+          "en": "The teacher had us learn a poem."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shiren",
+      "conceptId": "zh-shiren",
+      "hanzi": "诗人",
+      "pinyin": "shīrén",
+      "hanViet": "thi nhân",
+      "vi": "nhà thơ",
+      "en": "poet",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "李白是有名的诗人。",
+          "pinyin": "Lǐ bái shì yǒumíng de shīrén.",
+          "vi": "Lý Bạch là thi nhân nổi tiếng.",
+          "en": "Li Bai is a famous poet."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xiezuo",
+      "conceptId": "zh-xiezuo",
+      "hanzi": "写作",
+      "pinyin": "xiězuò",
+      "hanViet": "tả tác",
+      "vi": "viết lách",
+      "en": "writing",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他每天早上写作。",
+          "pinyin": "Tā měi tiān zǎoshang xiězuò.",
+          "vi": "Sáng nào ông cũng viết.",
+          "en": "He writes every morning."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chuangzuo",
+      "conceptId": "zh-chuangzuo",
+      "hanzi": "创作",
+      "pinyin": "chuàngzuò",
+      "hanViet": "sáng tác",
+      "vi": "sáng tác",
+      "en": "to create",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他创作了很多歌曲。",
+          "pinyin": "Tā chuàngzuò le hěn duō gēqǔ.",
+          "vi": "Anh sáng tác nhiều bài hát.",
+          "en": "He has written many songs."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chuban",
+      "conceptId": "zh-chuban",
+      "hanzi": "出版",
+      "pinyin": "chūbǎn",
+      "hanViet": "xuất bản",
+      "vi": "xuất bản",
+      "en": "to publish",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她的新书出版了。",
+          "pinyin": "Tā de xīn shū chūbǎn le.",
+          "vi": "Sách mới của cô đã ra.",
+          "en": "Her new book is out."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yinshua",
+      "conceptId": "zh-yinshua",
+      "hanzi": "印刷",
+      "pinyin": "yìnshuā",
+      "hanViet": "ấn loát",
+      "vi": "in ấn",
+      "en": "to print",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这本书印刷得很清楚。",
+          "pinyin": "Zhè běn shū yìnshuā de hěn qīngchu.",
+          "vi": "Sách này in rõ.",
+          "en": "The book is clearly printed."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tushu",
+      "conceptId": "zh-tushu",
+      "hanzi": "图书",
+      "pinyin": "túshū",
+      "hanViet": "đồ thư",
+      "vi": "sách vở",
+      "en": "books",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "图书馆的图书很多。",
+          "pinyin": "Túshūguǎn de túshū hěn duō.",
+          "vi": "Thư viện nhiều sách.",
+          "en": "The library has many books."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tuhua",
+      "conceptId": "zh-tuhua",
+      "hanzi": "图画",
+      "pinyin": "túhuà",
+      "hanViet": "đồ họa",
+      "vi": "tranh vẽ",
+      "en": "picture",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "书里有很多图画。",
+          "pinyin": "Shū lǐ yǒu hěn duō túhuà.",
+          "vi": "Sách nhiều tranh.",
+          "en": "The book is full of pictures."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.ce",
+      "conceptId": "zh-ce",
+      "hanzi": "册",
+      "pinyin": "cè",
+      "hanViet": "sách",
+      "vi": "quyển, tập",
+      "en": "volume",
+      "pos": "measure",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这套书一共三册。",
+          "pinyin": "Zhè tào shū yígòng sān cè.",
+          "vi": "Bộ sách gồm ba tập.",
+          "en": "The set has three volumes."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jingdian-2",
+      "conceptId": "zh-jingdian-2",
+      "hanzi": "经典",
+      "pinyin": "jīngdiǎn",
+      "hanViet": "kinh điển",
+      "vi": "kinh điển",
+      "en": "classic",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是一部经典电影。",
+          "pinyin": "Zhè shì yí bù jīngdiǎn diànyǐng.",
+          "vi": "Đây là phim kinh điển.",
+          "en": "This is a classic film."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jizai",
+      "conceptId": "zh-jizai",
+      "hanzi": "记载",
+      "pinyin": "jìzǎi",
+      "hanViet": "ký tải",
+      "vi": "ghi chép",
+      "en": "to record in writing",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "书上记载了这件事。",
+          "pinyin": "Shū shàng jìzǎi le zhè jiàn shì.",
+          "vi": "Sách có ghi chuyện này.",
+          "en": "The book records the event."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.miaoshu",
+      "conceptId": "zh-miaoshu",
+      "hanzi": "描述",
+      "pinyin": "miáoshù",
+      "hanViet": "miêu thuật",
+      "vi": "miêu tả",
+      "en": "to describe",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他描述了当时的情景。",
+          "pinyin": "Tā miáoshù le dāngshí de qíngjǐng.",
+          "vi": "Anh tả lại cảnh lúc đó.",
+          "en": "He described the scene."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xingrong",
+      "conceptId": "zh-xingrong",
+      "hanzi": "形容",
+      "pinyin": "xíngróng",
+      "hanViet": "hình dung",
+      "vi": "hình dung, miêu tả",
+      "en": "to describe",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我很难形容那种感觉。",
+          "pinyin": "Wǒ hěn nán xíngróng nà zhǒng gǎnjué.",
+          "vi": "Khó tả cảm giác ấy.",
+          "en": "It's hard to describe the feeling."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.biyu",
+      "conceptId": "zh-biyu",
+      "hanzi": "比喻",
+      "pinyin": "bǐyù",
+      "hanViet": "tỷ dụ",
+      "vi": "ví von",
+      "en": "metaphor",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个比喻很生动。",
+          "pinyin": "Zhè ge bǐyù hěn shēngdòng.",
+          "vi": "Phép ví này sinh động.",
+          "en": "This metaphor is vivid."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.meishu",
+      "conceptId": "zh-meishu",
+      "hanzi": "美术",
+      "pinyin": "měishù",
+      "hanViet": "mỹ thuật",
+      "vi": "mỹ thuật",
+      "en": "fine art",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他是美术老师。",
+          "pinyin": "Tā shì měishù lǎoshī.",
+          "vi": "Anh là giáo viên mỹ thuật.",
+          "en": "He is an art teacher."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.guohua",
+      "conceptId": "zh-guohua",
+      "hanzi": "国画",
+      "pinyin": "guóhuà",
+      "hanViet": "quốc họa",
+      "vi": "tranh Trung Quốc",
+      "en": "Chinese painting",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "奶奶在学国画。",
+          "pinyin": "Nǎinai zài xué guóhuà.",
+          "vi": "Bà đang học vẽ quốc họa.",
+          "en": "Grandma is learning Chinese painting."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shufa",
+      "conceptId": "zh-shufa",
+      "hanzi": "书法",
+      "pinyin": "shūfǎ",
+      "hanViet": "thư pháp",
+      "vi": "thư pháp",
+      "en": "calligraphy",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "爷爷的书法很好。",
+          "pinyin": "Yéye de shūfǎ hěn hǎo.",
+          "vi": "Thư pháp của ông rất đẹp.",
+          "en": "Grandpa's calligraphy is fine."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.maobi",
+      "conceptId": "zh-maobi",
+      "hanzi": "毛笔",
+      "pinyin": "máobǐ",
+      "hanViet": "mao bút",
+      "vi": "bút lông",
+      "en": "writing brush",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "写书法要用毛笔。",
+          "pinyin": "Xiě shūfǎ yào yòng máobǐ.",
+          "vi": "Viết thư pháp dùng bút lông.",
+          "en": "Calligraphy needs a brush."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.wudao",
+      "conceptId": "zh-wudao",
+      "hanzi": "舞蹈",
+      "pinyin": "wǔdǎo",
+      "hanViet": "vũ đạo",
+      "vi": "múa",
+      "en": "dance",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她学了十年舞蹈。",
+          "pinyin": "Tā xué le shí nián wǔdǎo.",
+          "vi": "Cô học múa mười năm.",
+          "en": "She studied dance for ten years."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.wushu",
+      "conceptId": "zh-wushu",
+      "hanzi": "武术",
+      "pinyin": "wǔshù",
+      "hanViet": "võ thuật",
+      "vi": "võ thuật",
+      "en": "martial arts",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "很多外国人喜欢中国武术。",
+          "pinyin": "Hěn duō wàiguó rén xǐhuan Zhōngguó wǔshù.",
+          "vi": "Nhiều người nước ngoài thích võ Trung Quốc.",
+          "en": "Many foreigners like Chinese martial arts."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shougong",
+      "conceptId": "zh-shougong",
+      "hanzi": "手工",
+      "pinyin": "shǒugōng",
+      "hanViet": "thủ công",
+      "vi": "thủ công",
+      "en": "handmade",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是手工做的鞋。",
+          "pinyin": "Zhè shì shǒugōng zuò de xié.",
+          "vi": "Đây là giày thủ công.",
+          "en": "These shoes are handmade."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.gongyi",
+      "conceptId": "zh-gongyi",
+      "hanzi": "工艺",
+      "pinyin": "gōngyì",
+      "hanViet": "công nghệ",
+      "vi": "tay nghề thủ công",
+      "en": "craft",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这里的传统工艺很有名。",
+          "pinyin": "Zhèlǐ de chuántǒng gōngyì hěn yǒumíng.",
+          "vi": "Nghề thủ công vùng này nổi tiếng.",
+          "en": "The traditional craft here is famous."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhanlan",
+      "conceptId": "zh-zhanlan",
+      "hanzi": "展览",
+      "pinyin": "zhǎnlǎn",
+      "hanViet": "triển lãm",
+      "vi": "triển lãm",
+      "en": "exhibition",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "博物馆有一个画展览。",
+          "pinyin": "Bówùguǎn yǒu yí gè huàzhǎn lǎn.",
+          "vi": "Bảo tàng có triển lãm tranh.",
+          "en": "The museum has a painting exhibition."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhanchu",
+      "conceptId": "zh-zhanchu",
+      "hanzi": "展出",
+      "pinyin": "zhǎnchū",
+      "hanViet": "triển xuất",
+      "vi": "trưng bày",
+      "en": "to be on display",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这些作品正在展出。",
+          "pinyin": "Zhèxiē zuòpǐn zhèngzài zhǎnchū.",
+          "vi": "Những tác phẩm này đang trưng bày.",
+          "en": "These works are on show."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhankai",
+      "conceptId": "zh-zhankai",
+      "hanzi": "展开",
+      "pinyin": "zhǎnkāi",
+      "hanViet": "triển khai",
+      "vi": "mở ra, triển khai",
+      "en": "to unfold",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "大家展开了热烈的讨论。",
+          "pinyin": "Dàjiā zhǎnkāi le rèliè de tǎolùn.",
+          "vi": "Mọi người thảo luận sôi nổi.",
+          "en": "A lively discussion began."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhanshi",
+      "conceptId": "zh-zhanshi",
+      "hanzi": "展示",
+      "pinyin": "zhǎnshì",
+      "hanViet": "triển thị",
+      "vi": "trình bày, phô diễn",
+      "en": "to show",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她向我们展示了她的作品。",
+          "pinyin": "Tā xiàng wǒmen zhǎnshì le tā de zuòpǐn.",
+          "vi": "Cô giới thiệu tác phẩm của mình.",
+          "en": "She showed us her work."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhanxian",
+      "conceptId": "zh-zhanxian",
+      "hanzi": "展现",
+      "pinyin": "zhǎnxiàn",
+      "hanViet": "triển hiện",
+      "vi": "thể hiện",
+      "en": "to display, reveal",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "画中展现了乡村的美。",
+          "pinyin": "Huà zhōng zhǎnxiàn le xiāngcūn de měi.",
+          "vi": "Tranh thể hiện vẻ đẹp làng quê.",
+          "en": "The painting reveals the beauty of the countryside."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xinshang",
+      "conceptId": "zh-xinshang",
+      "hanzi": "欣赏",
+      "pinyin": "xīnshǎng",
+      "hanViet": "hân thưởng",
+      "vi": "thưởng thức",
+      "en": "to appreciate",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我喜欢欣赏音乐。",
+          "pinyin": "Wǒ xǐhuan xīnshǎng yīnyuè.",
+          "vi": "Tôi thích thưởng thức âm nhạc.",
+          "en": "I enjoy listening to music."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.fengge",
+      "conceptId": "zh-fengge",
+      "hanzi": "风格",
+      "pinyin": "fēnggé",
+      "hanViet": "phong cách",
+      "vi": "phong cách",
+      "en": "style",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的画很有风格。",
+          "pinyin": "Tā de huà hěn yǒu fēnggé.",
+          "vi": "Tranh anh rất có phong cách.",
+          "en": "His paintings have real style."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.meili-2",
+      "conceptId": "zh-meili-2",
+      "hanzi": "魅力",
+      "pinyin": "mèilì",
+      "hanViet": "mị lực",
+      "vi": "sức quyến rũ",
+      "en": "charm",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个城市很有魅力。",
+          "pinyin": "Zhè ge chéngshì hěn yǒu mèilì.",
+          "vi": "Thành phố này quyến rũ.",
+          "en": "The city has great charm."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.youmei",
+      "conceptId": "zh-youmei",
+      "hanzi": "优美",
+      "pinyin": "yōuměi",
+      "hanViet": "ưu mỹ",
+      "vi": "đẹp đẽ",
+      "en": "graceful",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她的舞蹈很优美。",
+          "pinyin": "Tā de wǔdǎo hěn yōuměi.",
+          "vi": "Điệu múa của cô uyển chuyển.",
+          "en": "Her dancing is graceful."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dongren",
+      "conceptId": "zh-dongren",
+      "hanzi": "动人",
+      "pinyin": "dòngrén",
+      "hanViet": "động nhân",
+      "vi": "cảm động",
+      "en": "moving",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个故事很动人。",
+          "pinyin": "Zhè ge gùshì hěn dòngrén.",
+          "vi": "Câu chuyện cảm động.",
+          "en": "It is a moving story."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shengdong",
+      "conceptId": "zh-shengdong",
+      "hanzi": "生动",
+      "pinyin": "shēngdòng",
+      "hanViet": "sinh động",
+      "vi": "sinh động",
+      "en": "vivid",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "老师讲得很生动。",
+          "pinyin": "Lǎoshī jiǎng de hěn shēngdòng.",
+          "vi": "Thầy giảng sinh động.",
+          "en": "The teacher explains vividly."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.gudai",
+      "conceptId": "zh-gudai",
+      "hanzi": "古代",
+      "pinyin": "gǔdài",
+      "hanViet": "cổ đại",
+      "vi": "cổ đại",
+      "en": "ancient times",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是古代的建筑。",
+          "pinyin": "Zhè shì gǔdài de jiànzhù.",
+          "vi": "Đây là kiến trúc cổ.",
+          "en": "This is ancient architecture."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.gulao",
+      "conceptId": "zh-gulao",
+      "hanzi": "古老",
+      "pinyin": "gǔlǎo",
+      "hanViet": "cổ lão",
+      "vi": "cổ xưa",
+      "en": "age-old",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是一个古老的城市。",
+          "pinyin": "Zhè shì yí gè gǔlǎo de chéngshì.",
+          "vi": "Đây là thành phố cổ.",
+          "en": "This is an old city."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.gu",
+      "conceptId": "zh-gu",
+      "hanzi": "古",
+      "pinyin": "gǔ",
+      "hanViet": "cổ",
+      "vi": "xưa",
+      "en": "ancient",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "村子里有很多古树。",
+          "pinyin": "Cūn zǐ lǐ yǒu hěn duō gǔ shù.",
+          "vi": "Làng nhiều cổ thụ.",
+          "en": "The village has many ancient trees."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jindai",
+      "conceptId": "zh-jindai",
+      "hanzi": "近代",
+      "pinyin": "jìndài",
+      "hanViet": "cận đại",
+      "vi": "cận đại",
+      "en": "modern era (19th–20th c.)",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他研究中国近代历史。",
+          "pinyin": "Tā yánjiū Zhōngguó jìndài lìshǐ.",
+          "vi": "Anh nghiên cứu sử cận đại.",
+          "en": "He studies modern history."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xiandai",
+      "conceptId": "zh-xiandai",
+      "hanzi": "现代",
+      "pinyin": "xiàndài",
+      "hanViet": "hiện đại",
+      "vi": "hiện đại",
+      "en": "modern",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "现代人的生活节奏很快。",
+          "pinyin": "Xiàndài rén de shēnghuó jiézòu hěn kuài.",
+          "vi": "Nhịp sống người hiện đại nhanh.",
+          "en": "Modern life is fast-paced."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xiandaihua",
+      "conceptId": "zh-xiandaihua",
+      "hanzi": "现代化",
+      "pinyin": "xiàndàihuà",
+      "hanViet": "hiện đại hóa",
+      "vi": "hiện đại hóa",
+      "en": "modernisation",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "城市越来越现代化。",
+          "pinyin": "Chéngshì yuèláiyuè xiàndàihuà.",
+          "vi": "Thành phố ngày càng hiện đại.",
+          "en": "The city is modernising."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shidai",
+      "conceptId": "zh-shidai",
+      "hanzi": "时代",
+      "pinyin": "shídài",
+      "hanViet": "thời đại",
+      "vi": "thời đại",
+      "en": "era",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们生活在网络时代。",
+          "pinyin": "Wǒmen shēnghuó zài wǎngluò shídài.",
+          "vi": "Ta sống trong thời đại mạng.",
+          "en": "We live in the internet age."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chuanshuo",
+      "conceptId": "zh-chuanshuo",
+      "hanzi": "传说",
+      "pinyin": "chuánshuō",
+      "hanViet": "truyền thuyết",
+      "vi": "truyền thuyết",
+      "en": "legend",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个地方有很多传说。",
+          "pinyin": "Zhè ge dìfāng yǒu hěn duō chuánshuō.",
+          "vi": "Vùng này nhiều truyền thuyết.",
+          "en": "There are many legends here."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shenhua",
+      "conceptId": "zh-shenhua",
+      "hanzi": "神话",
+      "pinyin": "shénhuà",
+      "hanViet": "thần thoại",
+      "vi": "thần thoại",
+      "en": "myth",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "孩子们喜欢听神话故事。",
+          "pinyin": "Háizi men xǐhuan tīng shénhuà gùshì.",
+          "vi": "Trẻ em thích nghe thần thoại.",
+          "en": "Children love myths."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chuantong",
+      "conceptId": "zh-chuantong",
+      "hanzi": "传统",
+      "pinyin": "chuántǒng",
+      "hanViet": "truyền thống",
+      "vi": "truyền thống",
+      "en": "tradition",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "春节是中国的传统节日。",
+          "pinyin": "Chūnjié shì Zhōngguó de chuántǒng jiérì.",
+          "vi": "Tết là lễ truyền thống.",
+          "en": "Spring Festival is a traditional holiday."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.liuchuan",
+      "conceptId": "zh-liuchuan",
+      "hanzi": "流传",
+      "pinyin": "liúchuán",
+      "hanViet": "lưu truyền",
+      "vi": "lưu truyền",
+      "en": "to be handed down",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个故事流传了很久。",
+          "pinyin": "Zhè ge gùshì liúchuán le hěn jiǔ.",
+          "vi": "Chuyện này lưu truyền đã lâu.",
+          "en": "The story has been handed down for ages."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhonghua",
+      "conceptId": "zh-zhonghua",
+      "hanzi": "中华",
+      "pinyin": "zhōnghuá",
+      "hanViet": "trung hoa",
+      "vi": "Trung Hoa",
+      "en": "China (cultural)",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "书法是中华文化的一部分。",
+          "pinyin": "Shūfǎ shì zhōnghuá wénhuà de yíbùfen.",
+          "vi": "Thư pháp là một phần văn hóa Trung Hoa.",
+          "en": "Calligraphy is part of Chinese culture."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhonghuaminzu",
+      "conceptId": "zh-zhonghuaminzu",
+      "hanzi": "中华民族",
+      "pinyin": "zhōnghuámínzú",
+      "hanViet": "trung hoa dân tộc",
+      "vi": "dân tộc Trung Hoa",
+      "en": "the Chinese nation",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "春节是中华民族的节日。",
+          "pinyin": "Chūnjié shì zhōnghuámínzú de jiérì.",
+          "vi": "Tết là lễ của dân tộc Trung Hoa.",
+          "en": "Spring Festival belongs to the Chinese nation."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.hutong",
+      "conceptId": "zh-hutong",
+      "hanzi": "胡同",
+      "pinyin": "hútòng",
+      "hanViet": "hồ đồng",
+      "vi": "ngõ hẻm (Bắc Kinh)",
+      "en": "hutong",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们去北京逛胡同。",
+          "pinyin": "Wǒmen qù Běijīng guàng hútòng.",
+          "vi": "Chúng tôi dạo ngõ cổ Bắc Kinh.",
+          "en": "We strolled the Beijing hutongs."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk5.g.zhengru",
+      "title": {
+        "vi": "正如",
+        "en": "just as"
+      },
+      "pattern": "正如 + 所说/所想，…",
+      "explain": {
+        "vi": "\"Đúng như\".",
+        "en": "Just as."
+      },
+      "examples": [
+        {
+          "text": "正如书上所说，书法需要耐心。",
+          "pinyin": "Zhèngrú shū shàng suǒ shuō, shūfǎ xūyào nàixīn.",
+          "vi": "Đúng như sách nói, thư pháp cần kiên nhẫn.",
+          "en": "As the book says, calligraphy takes patience."
+        },
+        {
+          "text": "正如你想的那样，展览很精彩。",
+          "pinyin": "Zhèngrú nǐ xiǎng de nàyàng, zhǎnlǎn hěn jīngcǎi.",
+          "vi": "Đúng như bạn nghĩ, triển lãm rất hay.",
+          "en": "Just as you thought, the show was great."
+        },
+        {
+          "text": "正如老师说的，要多读经典。",
+          "pinyin": "Zhèngrú lǎoshī shuō de, yào duō dú jīngdiǎn.",
+          "vi": "Như thầy nói, nên đọc nhiều kinh điển.",
+          "en": "As the teacher said, read the classics."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "大家知道的，他是一位诗人。",
+          "answer": "正如",
+          "options": [
+            "正如",
+            "真正",
+            "正好"
+          ],
+          "vi": "Như mọi người biết, ông là nhà thơ.",
+          "en": "As everyone knows, he is a poet."
+        },
+        {
+          "type": "cloze",
+          "before": "正如这首诗",
+          "after": "描述的，秋天很美。",
+          "answer": "所",
+          "options": [
+            "所",
+            "被",
+            "把"
+          ],
+          "vi": "Đúng như bài thơ tả, mùa thu đẹp.",
+          "en": "As the poem describes, autumn is lovely."
+        },
+        {
+          "type": "cloze",
+          "before": "事情正如我",
+          "after": "的那样。",
+          "answer": "预计",
+          "options": [
+            "预计",
+            "预订",
+            "计算机"
+          ],
+          "vi": "Sự việc đúng như tôi dự liệu.",
+          "en": "Things went as I expected."
+        },
+        {
+          "type": "order",
+          "text": "正如传说中的那样，这里很美。",
+          "vi": "Đúng như truyền thuyết, nơi đây đẹp.",
+          "en": "Just as the legend says, it is beautiful."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.buguang",
+      "title": {
+        "vi": "不仅…还/也…",
+        "en": "not only… but also"
+      },
+      "pattern": "不仅 A，还/也 B",
+      "explain": {
+        "vi": "\"Không chỉ… mà còn\".",
+        "en": "Not only but also."
+      },
+      "examples": [
+        {
+          "text": "他不仅会书法，还会武术。",
+          "pinyin": "Tā bùjǐn huì shūfǎ, hái huì wǔshù.",
+          "vi": "Anh không chỉ biết thư pháp mà còn biết võ.",
+          "en": "He does calligraphy and martial arts too."
+        },
+        {
+          "text": "这本书不仅有趣，也很有价值。",
+          "pinyin": "Zhè běn shū bùjǐn yǒuqù, yě hěn yǒu jiàzhí.",
+          "vi": "Sách này không chỉ thú vị mà còn giá trị.",
+          "en": "The book is fun and valuable."
+        },
+        {
+          "text": "她不仅写诗，还写小说。",
+          "pinyin": "Tā bùjǐn xiě shī, hái xiě xiǎoshuō.",
+          "vi": "Cô không chỉ làm thơ mà còn viết tiểu thuyết.",
+          "en": "She writes novels as well as poems."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "国画不仅美，",
+          "after": "能让人安静下来。",
+          "answer": "还",
+          "options": [
+            "还",
+            "才",
+            "就算"
+          ],
+          "vi": "Quốc họa không chỉ đẹp mà còn khiến người ta tĩnh tâm.",
+          "en": "Chinese painting is lovely and calming."
+        },
+        {
+          "type": "cloze",
+          "before": "这个展览",
+          "after": "免费，还送图书。",
+          "answer": "不仅",
+          "options": [
+            "不仅",
+            "不然",
+            "不得了"
+          ],
+          "vi": "Triển lãm không chỉ miễn phí mà còn tặng sách.",
+          "en": "The show is free and gives out books."
+        },
+        {
+          "type": "cloze",
+          "before": "胡同不仅古老，",
+          "after": "很热闹。",
+          "answer": "而且",
+          "options": [
+            "而且",
+            "然而",
+            "反而"
+          ],
+          "vi": "Ngõ cổ không chỉ xưa mà còn đông vui.",
+          "en": "The hutongs are old and lively too."
+        },
+        {
+          "type": "order",
+          "text": "舞蹈不仅优美，还能锻炼身体。",
+          "vi": "Múa đẹp lại rèn thân thể.",
+          "en": "Dance is graceful and good exercise."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.suo",
+      "title": {
+        "vi": "所 + V + 的",
+        "en": "what is V-ed"
+      },
+      "pattern": "N + 所 + V + 的",
+      "explain": {
+        "vi": "所 nhấn mạnh đối tượng của động từ, văn viết.",
+        "en": "A formal relative clause."
+      },
+      "examples": [
+        {
+          "text": "我所知道的就这些。",
+          "pinyin": "Wǒ suǒ zhīdào de jiù zhèxiē.",
+          "vi": "Điều tôi biết chỉ vậy.",
+          "en": "That is all I know."
+        },
+        {
+          "text": "他所创作的歌曲很流行。",
+          "pinyin": "Tā suǒ chuàngzuò de gēqǔ hěn liúxíng.",
+          "vi": "Bài hát anh sáng tác thịnh hành.",
+          "en": "The songs he wrote are popular."
+        },
+        {
+          "text": "这就是书上所记载的地方。",
+          "pinyin": "Zhè jiùshì shū shàng suǒ jìzǎi de dìfāng.",
+          "vi": "Đây là nơi sách ghi lại.",
+          "en": "This is the place the book records."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我",
+          "after": "欣赏的是他的风格。",
+          "answer": "所",
+          "options": [
+            "所",
+            "把",
+            "让"
+          ],
+          "vi": "Điều tôi thưởng thức là phong cách anh.",
+          "en": "What I admire is his style."
+        },
+        {
+          "type": "cloze",
+          "before": "画家所画",
+          "after": "是他的故乡。",
+          "answer": "的",
+          "options": [
+            "的",
+            "得",
+            "地"
+          ],
+          "vi": "Họa sĩ vẽ quê mình.",
+          "en": "What the painter painted is his home town."
+        },
+        {
+          "type": "cloze",
+          "before": "这是大家",
+          "after": "喜爱的传统。",
+          "answer": "所",
+          "options": [
+            "所",
+            "被",
+            "给"
+          ],
+          "vi": "Đây là truyền thống được yêu thích.",
+          "en": "This is a tradition everyone loves."
+        },
+        {
+          "type": "order",
+          "text": "她所说的故事很动人。",
+          "vi": "Câu chuyện cô kể cảm động.",
+          "en": "The story she told is moving."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk5.r.shufa",
+      "title": {
+        "vi": "爷爷的书法",
+        "en": "Grandpa's calligraphy"
+      },
+      "lines": [
+        {
+          "text": "爷爷退休以后开始学书法。",
+          "pinyin": "Yéye tuìxiū yǐhòu kāishǐ xué shūfǎ.",
+          "vi": "Ông nghỉ hưu rồi bắt đầu học thư pháp.",
+          "en": "Grandpa took up calligraphy after retiring."
+        },
+        {
+          "text": "他每天早上用毛笔写一首诗。",
+          "pinyin": "Tā měi tiān zǎoshang yòng máobǐ xiě yì shǒu shī.",
+          "vi": "Sáng nào ông cũng dùng bút lông chép một bài thơ.",
+          "en": "Each morning he writes out a poem with a brush."
+        },
+        {
+          "text": "正如他所说，书法不仅是一种艺术，也能让人安静下来。",
+          "pinyin": "Zhèngrú tā suǒ shuō, shūfǎ bùjǐn shì yì zhǒng yìshù, yě néng ràng rén ānjìng xiàlai.",
+          "vi": "Đúng như ông nói, thư pháp không chỉ là nghệ thuật mà còn giúp tĩnh tâm.",
+          "en": "As he says, calligraphy is an art and also calms you."
+        },
+        {
+          "text": "今年他的作品还在社区展出了。",
+          "pinyin": "Jīnnián tā de zuòpǐn hái zài shèqū zhǎnchū le.",
+          "vi": "Năm nay tác phẩm của ông còn được trưng bày ở khu phố.",
+          "en": "This year his work was even exhibited in the neighbourhood."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Ông học thư pháp khi nào?",
+            "en": "When did he start?"
+          },
+          "options": [
+            {
+              "vi": "Sau khi nghỉ hưu",
+              "en": "After retiring"
+            },
+            {
+              "vi": "Hồi nhỏ",
+              "en": "As a child"
+            },
+            {
+              "vi": "Ở đại học",
+              "en": "At university"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Năm nay có gì?",
+            "en": "What happened this year?"
+          },
+          "options": [
+            {
+              "vi": "Tác phẩm được trưng bày",
+              "en": "His work was exhibited"
+            },
+            {
+              "vi": "Ông bán tranh",
+              "en": "He sold paintings"
+            },
+            {
+              "vi": "Ông nghỉ viết",
+              "en": "He stopped"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
