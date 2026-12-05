@@ -34,3 +34,5 @@
 - Chủ dự án hỏi có học dồn được không và chọn thêm mức tăng tốc.
 - Thêm 60 và 90 phút thay vì bỏ hẳn giới hạn: số thẻ ôn mỗi ngày tăng theo số từ mới, không có trần thì vài tuần sau sẽ ngập thẻ ôn.
 - Cài đặt hiện số từ mới tương ứng mỗi mức và lời nhắc chia 2 buổi khi chọn mức tăng tốc.
+
+- 05/12/2026: Đồng bộ nhật ký ngày lấy số lớn hơn của từng cột (không ghi đè theo updated_at), để học trên hai máy cùng ngày không mất phút/XP. Máy đã có tiến độ của tài khoản A thì không đồng bộ khi đăng nhập tài khoản B.

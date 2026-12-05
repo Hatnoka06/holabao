@@ -5,12 +5,15 @@ import { newCard, rate, type Answer } from './srs'
 
 export type Direction = 'recognize' | 'recall'
 export type ReviewState = { id: string; wordId: string; direction: Direction; card: Card; due: number; updated_at: number }
-export type Attempt = { id?: number; wordId: string; correct: boolean; kind: string; review: boolean; at: number }
+export type Attempt = { id?: number; wordId: string; correct: boolean; kind: string; review: boolean; at: number; key?: string }
 export type DailyLog = { date: string; seconds: number; xp: number; newEs: number; newZh: number; checkedIn: boolean; updated_at: number }
 export type Mistake = { wordId: string; count: number; dueAt: number; updated_at: number }
 
-// Lưu trên máy trước; phần đồng bộ Supabase (Giai đoạn 2) sẽ đọc updated_at
+// Lưu trên máy trước; đồng bộ Supabase (lib/sync.ts) so updated_at
 export type Favorite = { wordId: string; updated_at: number }
+
+/** Dấu đã xóa, để máy khác cũng xóa theo */
+export type Deletion = { key: string; table: 'favorites' | 'mistakes'; wordId: string; updated_at: number }
 
 export const db = new Dexie('holabao') as Dexie & {
   favorites: EntityTable<Favorite, 'wordId'>
@@ -18,6 +21,7 @@ export const db = new Dexie('holabao') as Dexie & {
   attempts: EntityTable<Attempt, 'id'>
   dailyLog: EntityTable<DailyLog, 'date'>
   mistakes: EntityTable<Mistake, 'wordId'>
+  deletions: EntityTable<Deletion, 'key'>
 }
 db.version(1).stores({
   reviewStates: 'id, wordId, due',
@@ -29,6 +33,8 @@ db.version(1).stores({
 db.version(2).stores({ favorites: 'wordId' })
 // Tìm nhanh bài kiểm tra đã đạt
 db.version(3).stores({ attempts: '++id, wordId, at, kind' })
+
+db.version(4).stores({ deletions: 'key' })
 
 const DAY = 86_400_000
 
@@ -71,11 +77,18 @@ export async function finishSkill(unitId: string, skill: string, now = new Date(
   })
 }
 
+export async function removeWord(table: 'favorites' | 'mistakes', wordId: string, now = new Date()) {
+  await db.transaction('rw', db[table], db.deletions, async () => {
+    await db[table].delete(wordId)
+    await db.deletions.put({ key: `${table}:${wordId}`, table, wordId, updated_at: now.getTime() })
+  })
+}
+
 /** Trả về true nếu vừa thêm vào Yêu thích */
 export async function toggleFavorite(wordId: string, now = new Date()) {
-  return db.transaction('rw', db.favorites, async () => {
+  return db.transaction('rw', db.favorites, db.deletions, async () => {
     if (await db.favorites.get(wordId)) {
-      await db.favorites.delete(wordId)
+      await removeWord('favorites', wordId, now)
       return false
     }
     await db.favorites.put({ wordId, updated_at: now.getTime() })
@@ -101,7 +114,7 @@ export async function reviewCard(state: ReviewState, answer: Answer, goalMinutes
   const card = rate(state.card, answer, now)
   await db.reviewStates.put({ ...state, card, due: card.due.getTime(), updated_at: now.getTime() })
   await recordAttempt(state.wordId, state.direction, answer !== 'again', goalMinutes, true, now)
-  if (answer !== 'again') await db.mistakes.delete(state.wordId)
+  if (answer !== 'again') await removeWord('mistakes', state.wordId, now)
 }
 
 export async function exportData() {

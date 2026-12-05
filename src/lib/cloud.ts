@@ -1,0 +1,103 @@
+/** Tài khoản Supabase. Không có khóa trong .env.local thì app chạy như cũ, chỉ lưu trên máy. */
+import type { SupabaseClient } from '@supabase/supabase-js'
+import { useSyncExternalStore } from 'react'
+import { read, write } from '../storage'
+import { syncAll, type Remote, type Row } from './sync'
+
+const url = import.meta.env.VITE_SUPABASE_URL as string | undefined
+const key = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined
+export const cloudReady = !!(url && key) && import.meta.env.MODE !== 'test'
+
+export type CloudState = {
+  email: string | null
+  status: 'idle' | 'syncing' | 'done' | 'error' | 'otherUser'
+  syncedAt: number
+}
+let state: CloudState = { email: null, status: 'idle', syncedAt: Number(read('holabao.syncedAt')) || 0 }
+const listeners = new Set<() => void>()
+function set(change: Partial<CloudState>) {
+  state = { ...state, ...change }
+  listeners.forEach((l) => l())
+}
+export const useCloud = () =>
+  useSyncExternalStore((l) => (listeners.add(l), () => listeners.delete(l)), () => state)
+
+let client: Promise<SupabaseClient> | undefined
+// Tải thư viện khi cần để app mở nhanh
+const supabase = () => (client ??= import('@supabase/supabase-js').then((m) => m.createClient(url!, key!)))
+
+const PAGE = 1000
+function remoteOf(sb: SupabaseClient): Remote {
+  return {
+    async all(table) {
+      const rows: Row[] = []
+      for (let from = 0; ; from += PAGE) {
+        const order = table === 'daily_log' ? 'date' : table === 'attempts' ? 'client_key' : table === 'review_states' ? 'id' : 'word_id'
+        const { data, error } = await sb.from(table).select('*').order(order).range(from, from + PAGE - 1)
+        if (error) throw error
+        rows.push(...data)
+        if (data.length < PAGE) return rows
+      }
+    },
+    async upsert(table, rows, onConflict) {
+      for (let i = 0; i < rows.length; i += PAGE) {
+        const { error } = await sb.from(table).upsert(rows.slice(i, i + PAGE), { onConflict })
+        if (error) throw error
+      }
+    },
+  }
+}
+
+let running = false
+export async function syncNow() {
+  if (!cloudReady || running) return
+  running = true
+  try {
+    const sb = await supabase()
+    const { data } = await sb.auth.getSession()
+    const user = data.session?.user
+    if (!user) return
+    // Không trộn tiến độ của hai tài khoản trên cùng một máy
+    const owner = read('holabao.uid')
+    if (owner && owner !== user.id) return set({ status: 'otherUser' })
+    write('holabao.uid', user.id)
+    set({ status: 'syncing' })
+    await syncAll(remoteOf(sb), user.id)
+    const syncedAt = Date.now()
+    write('holabao.syncedAt', String(syncedAt))
+    set({ status: 'done', syncedAt })
+  } catch (error) {
+    console.warn('Đồng bộ lỗi', error)
+    set({ status: 'error' })
+  } finally {
+    running = false
+  }
+}
+
+export async function startCloud() {
+  if (!cloudReady) return
+  const sb = await supabase()
+  sb.auth.onAuthStateChange((_event, session) => {
+    set({ email: session?.user.email ?? null })
+    // Không gọi Supabase ngay trong callback này (sẽ kẹt khóa auth)
+    if (session) setTimeout(() => void syncNow(), 0)
+  })
+  window.addEventListener('online', () => void syncNow())
+  document.addEventListener('visibilitychange', () => void syncNow())
+}
+
+/** Gửi email chứa link đăng nhập (và mã số, nếu mẫu email có {{ .Token }}) */
+export async function sendLogin(email: string) {
+  const { error } = await (await supabase()).auth.signInWithOtp({ email, options: { emailRedirectTo: location.origin } })
+  if (error) throw error
+}
+
+export async function confirmCode(email: string, token: string) {
+  const { error } = await (await supabase()).auth.verifyOtp({ email, token, type: 'email' })
+  if (error) throw error
+}
+
+export async function signOut() {
+  await (await supabase()).auth.signOut()
+  set({ email: null, status: 'idle' })
+}

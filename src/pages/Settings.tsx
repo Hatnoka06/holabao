@@ -1,3 +1,4 @@
+import Account from '../components/Account'
 import Choice from '../components/Choice'
 import InstallGuide from '../components/InstallGuide'
 import { Card, Page } from '../components/Page'
@@ -54,6 +55,7 @@ export default function Settings() {
           </div>
         </div>
       </Card>
+      <Account />
       <StudySettings />
       <InstallGuide />
     </Page>

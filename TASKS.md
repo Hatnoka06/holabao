@@ -59,11 +59,15 @@
 - [ ] Ngày dự kiến đạt từng cấp trên lộ trình
 
 ## Giai đoạn 2: tài khoản, đồng bộ, SRS
-- [ ] Tạo Supabase project (chủ dự án), `.env.local`, biến môi trường Vercel
-- [ ] SQL các bảng + Row Level Security + kiểm tra RLS
+- [x] Tạo Supabase project (chủ dự án), `.env.local`
+- [ ] Biến môi trường Vercel + Site URL + mẫu email có mã `{{ .Token }}` (chủ dự án)
+- [x] SQL các bảng + Row Level Security; kiểm tra: người chưa đăng nhập bị chặn ghi
+- [x] Đăng nhập email (link hoặc mã) trong Cài đặt
+- [ ] Thử thật trên 2 máy sau khi cấu hình xong
+- [ ] Đồng bộ cài đặt (bảng settings), form báo lỗi nội dung (content_reports)
 - [ ] Đăng nhập email (link + mã số), tùy chọn Google; kiểm tra giới hạn gửi email
 - [x] Dexie: lưu cục bộ trước (chỉ lưu trên máy, chưa đồng bộ)
-- [ ] Đồng bộ hai chiều (updated_at mới hơn thắng), thông báo khi không đồng bộ được
+- [x] Đồng bộ hai chiều (updated_at mới hơn thắng), thông báo khi không đồng bộ được
 - [ ] Lõi SRS ts-fsrs, 4 mức, các hướng thẻ, giới hạn từ mới (SPEC 10.7) (2/4 hướng thẻ: nhận diện, nhớ lại)
 - [ ] Onboarding (ngôn ngữ, mục tiêu, tỷ lệ học, đăng nhập)
 - [ ] Hôm nay: check-in tự động, chuỗi ngày, ngày nghỉ phép, vòng tiến độ, gói bài hôm nay (chưa có gói bài hôm nay trộn)

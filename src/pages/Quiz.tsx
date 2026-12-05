@@ -7,7 +7,7 @@ import { Empty, Page } from '../components/Page'
 import Series from '../components/Series'
 import WordQuestion from '../components/WordQuestion'
 import { entries, type Entry } from '../content'
-import { db, recordAttempt } from '../lib/db'
+import { db, recordAttempt, removeWord } from '../lib/db'
 import { quizItems, type QuizItem } from '../lib/exercises'
 import { quizWords } from '../lib/practice'
 import { useCurrentUnit } from '../lib/useCurrentUnit'
@@ -49,7 +49,7 @@ function Run({ words, unitId, mode }: { words: Entry[]; unitId: string; mode: 'a
           answer(ok)
           // Câu sai vào Sổ lỗi sai; luyện lỗi sai mà làm đúng thì gỡ khỏi sổ
           void recordAttempt(item.entry.id, 'quiz', ok, goal).then(() => {
-            if (ok && mode === 'mistakes') return db.mistakes.delete(item.entry.id)
+            if (ok && mode === 'mistakes') return removeWord('mistakes', item.entry.id)
           })
         }} />
       )}
