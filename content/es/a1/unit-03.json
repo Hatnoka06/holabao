@@ -437,6 +437,477 @@
           "en": "Who is he?"
         }
       ]
+    },
+    {
+      "id": "es.a1.padres",
+      "conceptId": "zh-fumu",
+      "word": "padres",
+      "vi": "bố mẹ",
+      "en": "parents",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mis padres viven en Hanói.",
+          "vi": "Bố mẹ tôi sống ở Hà Nội.",
+          "en": "My parents live in Hanoi."
+        }
+      ],
+      "needsReview": true,
+      "article": "los",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.tio",
+      "conceptId": "zh-shushu",
+      "word": "tío",
+      "vi": "chú, bác, cậu",
+      "en": "uncle",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi tío trabaja en un banco.",
+          "vi": "Chú tôi làm ở ngân hàng.",
+          "en": "My uncle works at a bank."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.tia",
+      "conceptId": "es-tia",
+      "word": "tía",
+      "vi": "cô, dì",
+      "en": "aunt",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi tía es médica.",
+          "vi": "Dì tôi là bác sĩ.",
+          "en": "My aunt is a doctor."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.primo",
+      "conceptId": "es-primo",
+      "word": "primo",
+      "vi": "anh em họ (nam)",
+      "en": "cousin (male)",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi primo tiene diez años.",
+          "vi": "Em họ tôi mười tuổi.",
+          "en": "My cousin is ten."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.prima",
+      "conceptId": "es-prima",
+      "word": "prima",
+      "vi": "chị em họ (nữ)",
+      "en": "cousin (female)",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi prima estudia chino.",
+          "vi": "Chị họ tôi học tiếng Trung.",
+          "en": "My cousin studies Chinese."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.nieto",
+      "conceptId": "zh-sunzi",
+      "word": "nieto",
+      "vi": "cháu (của ông bà)",
+      "en": "grandson",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El abuelo juega con su nieto.",
+          "vi": "Ông chơi với cháu.",
+          "en": "Grandad plays with his grandson."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.sobrino",
+      "conceptId": "es-sobrino",
+      "word": "sobrino",
+      "vi": "cháu (của chú bác)",
+      "en": "nephew",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Tengo un sobrino pequeño.",
+          "vi": "Tôi có đứa cháu nhỏ.",
+          "en": "I have a little nephew."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.novio",
+      "conceptId": "zh-nanpengyou",
+      "word": "novio",
+      "vi": "bạn trai",
+      "en": "boyfriend",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Su novio es español.",
+          "vi": "Bạn trai cô ấy là người TBN.",
+          "en": "Her boyfriend is Spanish."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.novia",
+      "conceptId": "zh-nupengyou",
+      "word": "novia",
+      "vi": "bạn gái",
+      "en": "girlfriend",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi novia vive aquí.",
+          "vi": "Bạn gái tôi sống ở đây.",
+          "en": "My girlfriend lives here."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.soltero",
+      "conceptId": "es-soltero",
+      "word": "soltero",
+      "vi": "độc thân",
+      "en": "single",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi hermano está soltero.",
+          "vi": "Anh tôi còn độc thân.",
+          "en": "My brother is single."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.divorciado",
+      "conceptId": "es-divorciado",
+      "word": "divorciado",
+      "vi": "đã ly hôn",
+      "en": "divorced",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi tío está divorciado.",
+          "vi": "Chú tôi đã ly hôn.",
+          "en": "My uncle is divorced."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.bebe",
+      "conceptId": "es-bebe",
+      "word": "bebé",
+      "vi": "em bé",
+      "en": "baby",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El bebé duerme mucho.",
+          "vi": "Em bé ngủ nhiều.",
+          "en": "The baby sleeps a lot."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.ninyo",
+      "conceptId": "es-ninyo",
+      "word": "niño",
+      "vi": "đứa trẻ (trai)",
+      "en": "child, boy",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El niño está en la escuela.",
+          "vi": "Cậu bé ở trường.",
+          "en": "The boy is at school."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.adulto",
+      "conceptId": "zh-daren",
+      "word": "adulto",
+      "vi": "người lớn",
+      "en": "adult",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Dos adultos y un niño.",
+          "vi": "Hai người lớn một trẻ em.",
+          "en": "Two adults and one child."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.mascota",
+      "conceptId": "es-mascota",
+      "word": "mascota",
+      "vi": "thú cưng",
+      "en": "pet",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi mascota es un gato.",
+          "vi": "Thú cưng của tôi là con mèo.",
+          "en": "My pet is a cat."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.pajaro",
+      "conceptId": "zh-niao",
+      "word": "pájaro",
+      "vi": "con chim",
+      "en": "bird",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Tenemos un pájaro.",
+          "vi": "Chúng tôi nuôi một con chim.",
+          "en": "We have a bird."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.pez",
+      "conceptId": "es-pez",
+      "word": "pez",
+      "vi": "con cá (sống)",
+      "en": "fish (animal)",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El pez es naranja.",
+          "vi": "Con cá màu cam.",
+          "en": "The fish is orange."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.vuestro",
+      "conceptId": "es-vuestro",
+      "word": "vuestro",
+      "vi": "của các bạn",
+      "en": "your (plural)",
+      "pos": "pronoun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "¿Es vuestra casa?",
+          "vi": "Đây là nhà các bạn à?",
+          "en": "Is this your house?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.sus",
+      "conceptId": "es-sus",
+      "word": "sus",
+      "vi": "của họ, của anh ấy (số nhiều)",
+      "en": "his/her/their (plural)",
+      "pos": "pronoun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Sus hijos son altos.",
+          "vi": "Con của họ cao.",
+          "en": "Their children are tall."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.mis",
+      "conceptId": "es-mis",
+      "word": "mis",
+      "vi": "của tôi (số nhiều)",
+      "en": "my (plural)",
+      "pos": "pronoun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mis abuelos son mayores.",
+          "vi": "Ông bà tôi đã già.",
+          "en": "My grandparents are elderly."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.pareja",
+      "conceptId": "es-pareja",
+      "word": "pareja",
+      "vi": "bạn đời, cặp đôi",
+      "en": "partner, couple",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Son una pareja feliz.",
+          "vi": "Họ là cặp đôi hạnh phúc.",
+          "en": "They are a happy couple."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.vivo",
+      "conceptId": "es-vivo",
+      "word": "vivo",
+      "vi": "còn sống",
+      "en": "alive",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi bisabuela está viva.",
+          "vi": "Cụ bà tôi vẫn còn sống.",
+          "en": "My great-grandmother is alive."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.juntarse",
+      "conceptId": "es-juntarse",
+      "word": "juntarse",
+      "vi": "tụ họp",
+      "en": "to get together",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Nos juntamos los domingos.",
+          "vi": "Chủ nhật chúng tôi tụ họp.",
+          "en": "We get together on Sundays."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me junto",
+          "te juntas",
+          "se junta",
+          "nos juntamos",
+          "os juntáis",
+          "se juntan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.querido",
+      "conceptId": "es-querido",
+      "word": "querido",
+      "vi": "thân yêu",
+      "en": "dear, beloved",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi querida abuela cocina muy bien.",
+          "vi": "Bà yêu của tôi nấu rất ngon.",
+          "en": "My dear grandma cooks very well."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.carinyoso",
+      "conceptId": "es-carinyoso",
+      "word": "cariñoso",
+      "vi": "trìu mến, tình cảm",
+      "en": "affectionate",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi madre es muy cariñosa.",
+          "vi": "Mẹ tôi rất tình cảm.",
+          "en": "My mum is very affectionate."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.parecido",
+      "conceptId": "es-parecido",
+      "word": "parecido",
+      "vi": "giống nhau",
+      "en": "similar, alike",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi hermano y yo somos parecidos.",
+          "vi": "Anh em tôi giống nhau.",
+          "en": "My brother and I look alike."
+        }
+      ],
+      "needsReview": true
     }
   ],
   "grammar": [

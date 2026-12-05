@@ -512,6 +512,598 @@
         }
       ],
       "article": "el"
+    },
+    {
+      "id": "es.a1.despertarse",
+      "conceptId": "zh-xing-3",
+      "word": "despertarse",
+      "vi": "tỉnh giấc",
+      "en": "to wake up",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Me despierto a las seis.",
+          "vi": "Tôi tỉnh lúc sáu giờ.",
+          "en": "I wake up at six."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me despierto",
+          "te despiertas",
+          "se despierta",
+          "nos despertamos",
+          "os despertáis",
+          "se despiertan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.acostarse",
+      "conceptId": "es-acostarse",
+      "word": "acostarse",
+      "vi": "đi ngủ",
+      "en": "to go to bed",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Me acuesto a las once.",
+          "vi": "Tôi đi ngủ lúc mười một giờ.",
+          "en": "I go to bed at eleven."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me acuesto",
+          "te acuestas",
+          "se acuesta",
+          "nos acostamos",
+          "os acostáis",
+          "se acuestan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.vestirse",
+      "conceptId": "es-vestirse",
+      "word": "vestirse",
+      "vi": "mặc quần áo",
+      "en": "to get dressed",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Me visto rápido.",
+          "vi": "Tôi mặc đồ nhanh.",
+          "en": "I get dressed quickly."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me visto",
+          "te vistes",
+          "se viste",
+          "nos vestimos",
+          "os vestís",
+          "se visten"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.peinarse",
+      "conceptId": "es-peinarse",
+      "word": "peinarse",
+      "vi": "chải đầu",
+      "en": "to comb your hair",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La niña se peina.",
+          "vi": "Bé gái chải đầu.",
+          "en": "The girl combs her hair."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me peino",
+          "te peinas",
+          "se peina",
+          "nos peinamos",
+          "os peináis",
+          "se peinan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.lavarse",
+      "conceptId": "es-lavarse",
+      "word": "lavarse",
+      "vi": "rửa",
+      "en": "to wash (yourself)",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Me lavo las manos.",
+          "vi": "Tôi rửa tay.",
+          "en": "I wash my hands."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me lavo",
+          "te lavas",
+          "se lava",
+          "nos lavamos",
+          "os laváis",
+          "se lavan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.cepillarse",
+      "conceptId": "zh-shua",
+      "word": "cepillarse",
+      "vi": "đánh (răng), chải",
+      "en": "to brush",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Me cepillo los dientes.",
+          "vi": "Tôi đánh răng.",
+          "en": "I brush my teeth."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me cepillo",
+          "te cepillas",
+          "se cepilla",
+          "nos cepillamos",
+          "os cepilláis",
+          "se cepillan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.diente",
+      "conceptId": "zh-ya",
+      "word": "diente",
+      "vi": "cái răng",
+      "en": "tooth",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El niño tiene dientes blancos.",
+          "vi": "Cậu bé răng trắng.",
+          "en": "The boy has white teeth."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.salir",
+      "conceptId": "zh-waichu",
+      "word": "salir",
+      "vi": "ra ngoài",
+      "en": "to go out",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Salgo de casa a las ocho.",
+          "vi": "Tôi ra khỏi nhà lúc tám giờ.",
+          "en": "I leave home at eight."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "salgo",
+          "sales",
+          "sale",
+          "salimos",
+          "salís",
+          "salen"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.llegar",
+      "conceptId": "zh-daolai",
+      "word": "llegar",
+      "vi": "đến",
+      "en": "to arrive",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Llego a la oficina temprano.",
+          "vi": "Tôi đến cơ quan sớm.",
+          "en": "I get to the office early."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "llego",
+          "llegas",
+          "llega",
+          "llegamos",
+          "llegáis",
+          "llegan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.empezar-a-trabajar",
+      "conceptId": "es-empezar-a-trabajar",
+      "word": "empezar a trabajar",
+      "vi": "bắt đầu làm việc",
+      "en": "to start work",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Empiezo a trabajar a las nueve.",
+          "vi": "Tôi bắt đầu làm lúc chín giờ.",
+          "en": "I start work at nine."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.descansar",
+      "conceptId": "zh-xiuxi",
+      "word": "descansar",
+      "vi": "nghỉ ngơi",
+      "en": "to rest",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Descanso después de comer.",
+          "vi": "Tôi nghỉ sau bữa trưa.",
+          "en": "I rest after lunch."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "descanso",
+          "descansas",
+          "descansa",
+          "descansamos",
+          "descansáis",
+          "descansan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.limpiar",
+      "conceptId": "zh-dasao",
+      "word": "limpiar",
+      "vi": "dọn dẹp",
+      "en": "to clean",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Limpio la casa los sábados.",
+          "vi": "Thứ Bảy tôi dọn nhà.",
+          "en": "I clean the house on Saturdays."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "limpio",
+          "limpias",
+          "limpia",
+          "limpiamos",
+          "limpiáis",
+          "limpian"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.cocinar",
+      "conceptId": "zh-zuofan",
+      "word": "cocinar",
+      "vi": "nấu ăn",
+      "en": "to cook",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi padre cocina por la noche.",
+          "vi": "Tối bố tôi nấu ăn.",
+          "en": "My dad cooks in the evening."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "cocino",
+          "cocinas",
+          "cocina",
+          "cocinamos",
+          "cocináis",
+          "cocinan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.lavar",
+      "conceptId": "zh-xi",
+      "word": "lavar",
+      "vi": "giặt, rửa",
+      "en": "to wash",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Lavo la ropa el domingo.",
+          "vi": "Chủ nhật tôi giặt đồ.",
+          "en": "I wash the clothes on Sunday."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "lavo",
+          "lavas",
+          "lava",
+          "lavamos",
+          "laváis",
+          "lavan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.pasear",
+      "conceptId": "es-pasear",
+      "word": "pasear",
+      "vi": "đi dạo",
+      "en": "to go for a walk",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Paseo con el perro.",
+          "vi": "Tôi dắt chó đi dạo.",
+          "en": "I walk the dog."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "paseo",
+          "paseas",
+          "pasea",
+          "paseamos",
+          "paseáis",
+          "pasean"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.ver-la-tele",
+      "conceptId": "es-ver-la-tele",
+      "word": "ver la tele",
+      "vi": "xem tivi",
+      "en": "to watch TV",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Por la noche veo la tele.",
+          "vi": "Tối tôi xem tivi.",
+          "en": "In the evening I watch TV."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.hacer-deporte",
+      "conceptId": "es-hacer-deporte",
+      "word": "hacer deporte",
+      "vi": "chơi thể thao",
+      "en": "to do sport",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Hago deporte tres veces a la semana.",
+          "vi": "Tôi tập ba lần một tuần.",
+          "en": "I exercise three times a week."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.hacer-la-compra",
+      "conceptId": "es-hacer-la-compra",
+      "word": "hacer la compra",
+      "vi": "đi chợ",
+      "en": "to do the shopping",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi madre hace la compra.",
+          "vi": "Mẹ tôi đi chợ.",
+          "en": "My mum does the shopping."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.hacer-los-deberes",
+      "conceptId": "es-hacer-los-deberes",
+      "word": "hacer los deberes",
+      "vi": "làm bài tập",
+      "en": "to do homework",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Los niños hacen los deberes.",
+          "vi": "Bọn trẻ làm bài tập.",
+          "en": "The children do their homework."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.normalmente",
+      "conceptId": "zh-pingshi",
+      "word": "normalmente",
+      "vi": "thông thường",
+      "en": "usually",
+      "pos": "adverb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Normalmente como en casa.",
+          "vi": "Thường tôi ăn ở nhà.",
+          "en": "I usually eat at home."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.todavia",
+      "conceptId": "es-todavia",
+      "word": "todavía",
+      "vi": "vẫn, còn",
+      "en": "still, yet",
+      "pos": "adverb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Todavía estoy en la cama.",
+          "vi": "Tôi vẫn còn trên giường.",
+          "en": "I'm still in bed."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.ya",
+      "conceptId": "zh-yi-2",
+      "word": "ya",
+      "vi": "đã, rồi",
+      "en": "already",
+      "pos": "adverb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Ya son las ocho.",
+          "vi": "Đã tám giờ rồi.",
+          "en": "It's already eight."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.antes",
+      "conceptId": "zh-zhiqian",
+      "word": "antes",
+      "vi": "trước đó",
+      "en": "before",
+      "pos": "adverb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Me ducho antes de desayunar.",
+          "vi": "Tôi tắm trước khi ăn sáng.",
+          "en": "I shower before breakfast."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.luego",
+      "conceptId": "es-luego",
+      "word": "luego",
+      "vi": "sau đó",
+      "en": "then, later",
+      "pos": "adverb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Estudio y luego duermo.",
+          "vi": "Tôi học rồi ngủ.",
+          "en": "I study and then sleep."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.rapido",
+      "conceptId": "zh-kuai-2",
+      "word": "rápido",
+      "vi": "nhanh",
+      "en": "fast",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Es un desayuno rápido.",
+          "vi": "Bữa sáng nhanh gọn.",
+          "en": "It's a quick breakfast."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.lento",
+      "conceptId": "zh-man",
+      "word": "lento",
+      "vi": "chậm",
+      "en": "slow",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El autobús es muy lento.",
+          "vi": "Xe buýt rất chậm.",
+          "en": "The bus is very slow."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.horario",
+      "conceptId": "zh-shijianbiao",
+      "word": "horario",
+      "vi": "thời gian biểu",
+      "en": "timetable",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi horario es de nueve a cinco.",
+          "vi": "Giờ làm của tôi từ chín đến năm giờ.",
+          "en": "My hours are nine to five."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
     }
   ],
   "grammar": [

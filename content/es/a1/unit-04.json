@@ -445,6 +445,495 @@
         "vi": "Một chữ r: pero = nhưng. Hai chữ r: perro = con chó.",
         "en": "pero vs perro."
       }
+    },
+    {
+      "id": "es.a1.gordo",
+      "conceptId": "zh-pang",
+      "word": "gordo",
+      "vi": "béo",
+      "en": "fat",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El gato está gordo.",
+          "vi": "Con mèo béo.",
+          "en": "The cat is fat."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.feo",
+      "conceptId": "zh-nankan",
+      "word": "feo",
+      "vi": "xấu",
+      "en": "ugly",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El perro no es feo.",
+          "vi": "Con chó không xấu.",
+          "en": "The dog isn't ugly."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.bonito",
+      "conceptId": "es-bonito",
+      "word": "bonito",
+      "vi": "đẹp, xinh",
+      "en": "pretty",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Tienes unos ojos bonitos.",
+          "vi": "Bạn có đôi mắt đẹp.",
+          "en": "You have pretty eyes."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.rizado",
+      "conceptId": "es-rizado",
+      "word": "rizado",
+      "vi": "xoăn",
+      "en": "curly",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Tengo el pelo rizado.",
+          "vi": "Tôi tóc xoăn.",
+          "en": "I have curly hair."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.liso",
+      "conceptId": "es-liso",
+      "word": "liso",
+      "vi": "thẳng (tóc)",
+      "en": "straight (hair)",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Ella tiene el pelo liso.",
+          "vi": "Cô ấy tóc thẳng.",
+          "en": "She has straight hair."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.castanyo",
+      "conceptId": "es-castanyo",
+      "word": "castaño",
+      "vi": "nâu hạt dẻ",
+      "en": "brown (hair)",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi pelo es castaño.",
+          "vi": "Tóc tôi nâu.",
+          "en": "My hair is brown."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.pelirrojo",
+      "conceptId": "es-pelirrojo",
+      "word": "pelirrojo",
+      "vi": "tóc đỏ",
+      "en": "red-haired",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El chico es pelirrojo.",
+          "vi": "Cậu bé tóc đỏ.",
+          "en": "The boy is red-haired."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.calvo",
+      "conceptId": "es-calvo",
+      "word": "calvo",
+      "vi": "hói",
+      "en": "bald",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi abuelo es calvo.",
+          "vi": "Ông tôi hói.",
+          "en": "My grandad is bald."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.gafas",
+      "conceptId": "zh-yanjing-2",
+      "word": "gafas",
+      "vi": "kính mắt",
+      "en": "glasses",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Llevo gafas.",
+          "vi": "Tôi đeo kính.",
+          "en": "I wear glasses."
+        }
+      ],
+      "needsReview": true,
+      "article": "las",
+      "gender": "f"
+    },
+    {
+      "id": "es.a1.barba",
+      "conceptId": "es-barba",
+      "word": "barba",
+      "vi": "râu quai nón",
+      "en": "beard",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi padre tiene barba.",
+          "vi": "Bố tôi có râu.",
+          "en": "My dad has a beard."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.bigote",
+      "conceptId": "es-bigote",
+      "word": "bigote",
+      "vi": "ria mép",
+      "en": "moustache",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El señor tiene bigote.",
+          "vi": "Người đàn ông có ria.",
+          "en": "The man has a moustache."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.cara",
+      "conceptId": "zh-lian-2",
+      "word": "cara",
+      "vi": "khuôn mặt",
+      "en": "face",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Tiene la cara redonda.",
+          "vi": "Cô ấy mặt tròn.",
+          "en": "She has a round face."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.nariz",
+      "conceptId": "zh-bizi",
+      "word": "nariz",
+      "vi": "mũi",
+      "en": "nose",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Tengo la nariz pequeña.",
+          "vi": "Mũi tôi nhỏ.",
+          "en": "I have a small nose."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a1.boca",
+      "conceptId": "zh-zui-2",
+      "word": "boca",
+      "vi": "miệng",
+      "en": "mouth",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Abre la boca, por favor.",
+          "vi": "Há miệng ra nào.",
+          "en": "Open your mouth, please."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.oreja",
+      "conceptId": "zh-erduo",
+      "word": "oreja",
+      "vi": "tai",
+      "en": "ear",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El conejo tiene orejas largas.",
+          "vi": "Thỏ tai dài.",
+          "en": "Rabbits have long ears."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.mano",
+      "conceptId": "zh-shou",
+      "word": "mano",
+      "vi": "bàn tay",
+      "en": "hand",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Tiene las manos grandes.",
+          "vi": "Anh ấy tay to.",
+          "en": "He has big hands."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a1.pierna",
+      "conceptId": "zh-tui",
+      "word": "pierna",
+      "vi": "chân (cẳng chân)",
+      "en": "leg",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El jugador tiene piernas fuertes.",
+          "vi": "Cầu thủ có đôi chân khỏe.",
+          "en": "The player has strong legs."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.fuerte",
+      "conceptId": "zh-qiang",
+      "word": "fuerte",
+      "vi": "khỏe, mạnh",
+      "en": "strong",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi hermano es muy fuerte.",
+          "vi": "Anh tôi rất khỏe.",
+          "en": "My brother is very strong."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.debil",
+      "conceptId": "es-debil",
+      "word": "débil",
+      "vi": "yếu",
+      "en": "weak",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Hoy me siento débil.",
+          "vi": "Hôm nay tôi thấy yếu.",
+          "en": "I feel weak today."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.timido",
+      "conceptId": "zh-haixiu",
+      "word": "tímido",
+      "vi": "nhút nhát",
+      "en": "shy",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El niño es tímido.",
+          "vi": "Cậu bé nhút nhát.",
+          "en": "The boy is shy."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.divertido",
+      "conceptId": "es-divertido",
+      "word": "divertido",
+      "vi": "vui tính",
+      "en": "fun, funny",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi amigo es muy divertido.",
+          "vi": "Bạn tôi rất vui tính.",
+          "en": "My friend is great fun."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.serio",
+      "conceptId": "zh-yanzhong",
+      "word": "serio",
+      "vi": "nghiêm túc",
+      "en": "serious",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El profesor es serio.",
+          "vi": "Thầy giáo nghiêm túc.",
+          "en": "The teacher is serious."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.trabajador",
+      "conceptId": "es-trabajador",
+      "word": "trabajador",
+      "vi": "chăm chỉ",
+      "en": "hard-working",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi madre es muy trabajadora.",
+          "vi": "Mẹ tôi rất chăm.",
+          "en": "My mum is very hard-working."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.perezoso",
+      "conceptId": "zh-lan-2",
+      "word": "perezoso",
+      "vi": "lười",
+      "en": "lazy",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi gato es perezoso.",
+          "vi": "Mèo tôi lười.",
+          "en": "My cat is lazy."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.amable",
+      "conceptId": "es-amable",
+      "word": "amable",
+      "vi": "tử tế, dễ thương",
+      "en": "kind",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La vecina es muy amable.",
+          "vi": "Cô hàng xóm rất tốt bụng.",
+          "en": "The neighbour is very kind."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.triste",
+      "conceptId": "zh-nanguo",
+      "word": "triste",
+      "vi": "buồn",
+      "en": "sad",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Hoy estoy triste.",
+          "vi": "Hôm nay tôi buồn.",
+          "en": "I'm sad today."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.nervioso",
+      "conceptId": "zh-jinzhang",
+      "word": "nervioso",
+      "vi": "lo lắng, hồi hộp",
+      "en": "nervous",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Estoy nervioso por el examen.",
+          "vi": "Tôi hồi hộp vì kỳ thi.",
+          "en": "I'm nervous about the exam."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.tranquilo",
+      "conceptId": "zh-lengjing",
+      "word": "tranquilo",
+      "vi": "điềm tĩnh, yên tĩnh",
+      "en": "calm",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Es una persona tranquila.",
+          "vi": "Đó là người điềm tĩnh.",
+          "en": "He is a calm person."
+        }
+      ],
+      "needsReview": true
     }
   ],
   "grammar": [

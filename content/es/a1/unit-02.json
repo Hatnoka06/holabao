@@ -487,6 +487,507 @@
           "en": "Ten languages."
         }
       ]
+    },
+    {
+      "id": "es.a1.pais",
+      "conceptId": "zh-guojia",
+      "word": "país",
+      "vi": "đất nước",
+      "en": "country",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Vietnam es mi país.",
+          "vi": "Việt Nam là đất nước tôi.",
+          "en": "Vietnam is my country."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.nacionalidad",
+      "conceptId": "zh-guoji-2",
+      "word": "nacionalidad",
+      "vi": "quốc tịch",
+      "en": "nationality",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "¿Cuál es tu nacionalidad?",
+          "vi": "Quốc tịch của bạn là gì?",
+          "en": "What is your nationality?"
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a1.frances",
+      "conceptId": "zh-fayu",
+      "word": "francés",
+      "vi": "người Pháp, tiếng Pháp",
+      "en": "French",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Marie es francesa y habla francés.",
+          "vi": "Marie là người Pháp, nói tiếng Pháp.",
+          "en": "Marie is French and speaks French."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.mexicano",
+      "conceptId": "es-mexicano",
+      "word": "mexicano",
+      "vi": "người Mexico",
+      "en": "Mexican",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Carlos es mexicano.",
+          "vi": "Carlos là người Mexico.",
+          "en": "Carlos is Mexican."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.argentino",
+      "conceptId": "es-argentino",
+      "word": "argentino",
+      "vi": "người Argentina",
+      "en": "Argentinian",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi profesor es argentino.",
+          "vi": "Thầy tôi người Argentina.",
+          "en": "My teacher is Argentinian."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.japones",
+      "conceptId": "es-japones",
+      "word": "japonés",
+      "vi": "người Nhật, tiếng Nhật",
+      "en": "Japanese",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Yuki es japonés.",
+          "vi": "Yuki là người Nhật.",
+          "en": "Yuki is Japanese."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.aleman",
+      "conceptId": "es-aleman",
+      "word": "alemán",
+      "vi": "người Đức, tiếng Đức",
+      "en": "German",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Hans habla alemán.",
+          "vi": "Hans nói tiếng Đức.",
+          "en": "Hans speaks German."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.enfermero",
+      "conceptId": "es-enfermero",
+      "word": "enfermero",
+      "vi": "y tá (nam)",
+      "en": "nurse (male)",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi tío es enfermero.",
+          "vi": "Chú tôi là y tá.",
+          "en": "My uncle is a nurse."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.ingeniero",
+      "conceptId": "es-ingeniero",
+      "word": "ingeniero",
+      "vi": "kỹ sư",
+      "en": "engineer",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Soy ingeniero.",
+          "vi": "Tôi là kỹ sư.",
+          "en": "I am an engineer."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.abogado",
+      "conceptId": "zh-lushi",
+      "word": "abogado",
+      "vi": "luật sư",
+      "en": "lawyer",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Ella quiere ser abogada.",
+          "vi": "Cô ấy muốn làm luật sư.",
+          "en": "She wants to be a lawyer."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.cocinero",
+      "conceptId": "es-cocinero",
+      "word": "cocinero",
+      "vi": "đầu bếp",
+      "en": "cook",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El cocinero es italiano.",
+          "vi": "Đầu bếp là người Ý.",
+          "en": "The cook is Italian."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.dependiente",
+      "conceptId": "es-dependiente",
+      "word": "dependiente",
+      "vi": "nhân viên bán hàng",
+      "en": "shop assistant",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El dependiente es muy simpático.",
+          "vi": "Anh bán hàng rất thân thiện.",
+          "en": "The shop assistant is very friendly."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.empresa",
+      "conceptId": "zh-gongsi",
+      "word": "empresa",
+      "vi": "công ty",
+      "en": "company",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Trabajo en una empresa pequeña.",
+          "vi": "Tôi làm ở công ty nhỏ.",
+          "en": "I work at a small company."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.oficina",
+      "conceptId": "zh-bangongshi",
+      "word": "oficina",
+      "vi": "văn phòng",
+      "en": "office",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La oficina está cerca.",
+          "vi": "Văn phòng ở gần.",
+          "en": "The office is nearby."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.once",
+      "conceptId": "es-once",
+      "word": "once",
+      "vi": "mười một",
+      "en": "eleven",
+      "pos": "number",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Tengo once libros.",
+          "vi": "Tôi có mười một quyển sách.",
+          "en": "I have eleven books."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.doce",
+      "conceptId": "es-doce",
+      "word": "doce",
+      "vi": "mười hai",
+      "en": "twelve",
+      "pos": "number",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El año tiene doce meses.",
+          "vi": "Một năm có mười hai tháng.",
+          "en": "A year has twelve months."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.trece",
+      "conceptId": "es-trece",
+      "word": "trece",
+      "vi": "mười ba",
+      "en": "thirteen",
+      "pos": "number",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi hermana tiene trece años.",
+          "vi": "Em gái tôi mười ba tuổi.",
+          "en": "My sister is thirteen."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.catorce",
+      "conceptId": "es-catorce",
+      "word": "catorce",
+      "vi": "mười bốn",
+      "en": "fourteen",
+      "pos": "number",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Somos catorce en clase.",
+          "vi": "Lớp có mười bốn người.",
+          "en": "There are fourteen of us."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.quince",
+      "conceptId": "es-quince",
+      "word": "quince",
+      "vi": "mười lăm",
+      "en": "fifteen",
+      "pos": "number",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Cuesta quince euros.",
+          "vi": "Giá mười lăm euro.",
+          "en": "It costs fifteen euros."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.dieciseis",
+      "conceptId": "es-dieciseis",
+      "word": "dieciséis",
+      "vi": "mười sáu",
+      "en": "sixteen",
+      "pos": "number",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Él tiene dieciséis años.",
+          "vi": "Cậu ấy mười sáu tuổi.",
+          "en": "He is sixteen."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.diecisiete",
+      "conceptId": "es-diecisiete",
+      "word": "diecisiete",
+      "vi": "mười bảy",
+      "en": "seventeen",
+      "pos": "number",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Vivo en el número diecisiete.",
+          "vi": "Tôi ở số mười bảy.",
+          "en": "I live at number seventeen."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.dieciocho",
+      "conceptId": "es-dieciocho",
+      "word": "dieciocho",
+      "vi": "mười tám",
+      "en": "eighteen",
+      "pos": "number",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Tengo dieciocho años.",
+          "vi": "Tôi mười tám tuổi.",
+          "en": "I am eighteen."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.diecinueve",
+      "conceptId": "es-diecinueve",
+      "word": "diecinueve",
+      "vi": "mười chín",
+      "en": "nineteen",
+      "pos": "number",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Hay diecinueve personas.",
+          "vi": "Có mười chín người.",
+          "en": "There are nineteen people."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.cumplir",
+      "conceptId": "es-cumplir",
+      "word": "cumplir",
+      "vi": "tròn (tuổi); hoàn thành",
+      "en": "to turn (an age)",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Hoy cumplo veinte años.",
+          "vi": "Hôm nay tôi tròn hai mươi tuổi.",
+          "en": "I turn twenty today."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "cumplo",
+          "cumples",
+          "cumple",
+          "cumplimos",
+          "cumplís",
+          "cumplen"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.numero",
+      "conceptId": "zh-haoma",
+      "word": "número",
+      "vi": "con số, số",
+      "en": "number",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "¿Cuál es tu número de teléfono?",
+          "vi": "Số điện thoại của bạn là gì?",
+          "en": "What's your phone number?"
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.telefono",
+      "conceptId": "zh-dianhua",
+      "word": "teléfono",
+      "vi": "điện thoại",
+      "en": "telephone",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi teléfono es nuevo.",
+          "vi": "Điện thoại tôi mới.",
+          "en": "My phone is new."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.correo",
+      "conceptId": "es-correo",
+      "word": "correo",
+      "vi": "thư điện tử",
+      "en": "email, mail",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi correo es muy fácil.",
+          "vi": "Email của tôi rất dễ.",
+          "en": "My email address is very easy."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.mismo",
+      "conceptId": "es-mismo",
+      "word": "mismo",
+      "vi": "cùng, giống",
+      "en": "same",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Somos de la misma ciudad.",
+          "vi": "Chúng tôi cùng thành phố.",
+          "en": "We are from the same city."
+        }
+      ],
+      "needsReview": true
     }
   ],
   "grammar": [

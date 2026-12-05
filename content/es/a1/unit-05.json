@@ -443,6 +443,525 @@
           "en": "The park is behind the school."
         }
       ]
+    },
+    {
+      "id": "es.a1.piso",
+      "conceptId": "es-piso",
+      "word": "piso",
+      "vi": "căn hộ, tầng",
+      "en": "flat, floor",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi piso está en la tercera planta.",
+          "vi": "Căn hộ tôi ở tầng ba.",
+          "en": "My flat is on the third floor."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.salon",
+      "conceptId": "zh-keting",
+      "word": "salón",
+      "vi": "phòng khách",
+      "en": "living room",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El salón es muy grande.",
+          "vi": "Phòng khách rất rộng.",
+          "en": "The living room is very big."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.comedor",
+      "conceptId": "es-comedor",
+      "word": "comedor",
+      "vi": "phòng ăn",
+      "en": "dining room",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Comemos en el comedor.",
+          "vi": "Chúng tôi ăn ở phòng ăn.",
+          "en": "We eat in the dining room."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.dormitorio",
+      "conceptId": "es-dormitorio",
+      "word": "dormitorio",
+      "vi": "phòng ngủ",
+      "en": "bedroom",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi dormitorio es pequeño.",
+          "vi": "Phòng ngủ tôi nhỏ.",
+          "en": "My bedroom is small."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.jardin",
+      "conceptId": "zh-yuan-4",
+      "word": "jardín",
+      "vi": "vườn",
+      "en": "garden",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La casa tiene un jardín.",
+          "vi": "Nhà có vườn.",
+          "en": "The house has a garden."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.ventana",
+      "conceptId": "zh-chuanghu",
+      "word": "ventana",
+      "vi": "cửa sổ",
+      "en": "window",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Abre la ventana.",
+          "vi": "Mở cửa sổ đi.",
+          "en": "Open the window."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.puerta",
+      "conceptId": "zh-men-2",
+      "word": "puerta",
+      "vi": "cửa",
+      "en": "door",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La puerta está cerrada.",
+          "vi": "Cửa đang đóng.",
+          "en": "The door is closed."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.mesa",
+      "conceptId": "zh-zhuozi",
+      "word": "mesa",
+      "vi": "cái bàn",
+      "en": "table",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El libro está en la mesa.",
+          "vi": "Sách ở trên bàn.",
+          "en": "The book is on the table."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.silla",
+      "conceptId": "zh-yizi",
+      "word": "silla",
+      "vi": "cái ghế",
+      "en": "chair",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Hay cuatro sillas.",
+          "vi": "Có bốn cái ghế.",
+          "en": "There are four chairs."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.cama",
+      "conceptId": "zh-chuang",
+      "word": "cama",
+      "vi": "cái giường",
+      "en": "bed",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La cama es cómoda.",
+          "vi": "Giường êm.",
+          "en": "The bed is comfortable."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.sofa",
+      "conceptId": "zh-shafa",
+      "word": "sofá",
+      "vi": "ghế sofa",
+      "en": "sofa",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El gato duerme en el sofá.",
+          "vi": "Mèo ngủ trên sofa.",
+          "en": "The cat sleeps on the sofa."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.armario",
+      "conceptId": "es-armario",
+      "word": "armario",
+      "vi": "tủ quần áo",
+      "en": "wardrobe",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La ropa está en el armario.",
+          "vi": "Quần áo trong tủ.",
+          "en": "The clothes are in the wardrobe."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.nevera",
+      "conceptId": "zh-bingxiang",
+      "word": "nevera",
+      "vi": "tủ lạnh",
+      "en": "fridge",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La leche está en la nevera.",
+          "vi": "Sữa trong tủ lạnh.",
+          "en": "The milk is in the fridge."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.lampara",
+      "conceptId": "es-lampara",
+      "word": "lámpara",
+      "vi": "đèn bàn, đèn",
+      "en": "lamp",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La lámpara es nueva.",
+          "vi": "Đèn mới.",
+          "en": "The lamp is new."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.farmacia",
+      "conceptId": "es-farmacia",
+      "word": "farmacia",
+      "vi": "hiệu thuốc",
+      "en": "chemist's",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La farmacia está en esta calle.",
+          "vi": "Hiệu thuốc ở phố này.",
+          "en": "The chemist's is on this street."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.supermercado",
+      "conceptId": "zh-chaoshi",
+      "word": "supermercado",
+      "vi": "siêu thị",
+      "en": "supermarket",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Voy al supermercado.",
+          "vi": "Tôi đi siêu thị.",
+          "en": "I'm going to the supermarket."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.aeropuerto",
+      "conceptId": "zh-jichang",
+      "word": "aeropuerto",
+      "vi": "sân bay",
+      "en": "airport",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El aeropuerto es muy grande.",
+          "vi": "Sân bay rất lớn.",
+          "en": "The airport is very big."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.museo",
+      "conceptId": "zh-bowuguan",
+      "word": "museo",
+      "vi": "bảo tàng",
+      "en": "museum",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El museo abre a las diez.",
+          "vi": "Bảo tàng mở lúc mười giờ.",
+          "en": "The museum opens at ten."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.biblioteca",
+      "conceptId": "zh-tushuguan",
+      "word": "biblioteca",
+      "vi": "thư viện",
+      "en": "library",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Estudio en la biblioteca.",
+          "vi": "Tôi học ở thư viện.",
+          "en": "I study at the library."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.iglesia",
+      "conceptId": "es-iglesia",
+      "word": "iglesia",
+      "vi": "nhà thờ",
+      "en": "church",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La iglesia es muy antigua.",
+          "vi": "Nhà thờ rất cổ.",
+          "en": "The church is very old."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.plaza",
+      "conceptId": "es-plaza",
+      "word": "plaza",
+      "vi": "quảng trường",
+      "en": "square",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Nos vemos en la plaza.",
+          "vi": "Gặp nhau ở quảng trường.",
+          "en": "See you in the square."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.avenida",
+      "conceptId": "es-avenida",
+      "word": "avenida",
+      "vi": "đại lộ",
+      "en": "avenue",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El hotel está en la avenida.",
+          "vi": "Khách sạn ở đại lộ.",
+          "en": "The hotel is on the avenue."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.entre",
+      "conceptId": "zh-zhijian",
+      "word": "entre",
+      "vi": "ở giữa",
+      "en": "between",
+      "pos": "other",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La tienda está entre el banco y el cine.",
+          "vi": "Cửa hàng nằm giữa ngân hàng và rạp phim.",
+          "en": "The shop is between the bank and the cinema."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.debajo-de",
+      "conceptId": "es-debajo-de",
+      "word": "debajo de",
+      "vi": "bên dưới",
+      "en": "under",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El perro está debajo de la mesa.",
+          "vi": "Chó dưới gầm bàn.",
+          "en": "The dog is under the table."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.encima-de",
+      "conceptId": "es-encima-de",
+      "word": "encima de",
+      "vi": "bên trên",
+      "en": "on top of",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La llave está encima de la mesa.",
+          "vi": "Chìa khóa trên bàn.",
+          "en": "The key is on the table."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.delante-de",
+      "conceptId": "zh-mianqian",
+      "word": "delante de",
+      "vi": "phía trước",
+      "en": "in front of",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Hay un árbol delante de la casa.",
+          "vi": "Trước nhà có cái cây.",
+          "en": "There is a tree in front of the house."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.dentro-de",
+      "conceptId": "zh-nei",
+      "word": "dentro de",
+      "vi": "bên trong",
+      "en": "inside",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El dinero está dentro de la bolsa.",
+          "vi": "Tiền trong túi.",
+          "en": "The money is inside the bag."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.nuevo",
+      "conceptId": "new",
+      "word": "nuevo",
+      "vi": "mới",
+      "en": "new",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Vivimos en un barrio nuevo.",
+          "vi": "Chúng tôi ở khu phố mới.",
+          "en": "We live in a new neighbourhood."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.viejo",
+      "conceptId": "zh-lao",
+      "word": "viejo",
+      "vi": "cũ, già",
+      "en": "old",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El edificio es viejo.",
+          "vi": "Tòa nhà cũ.",
+          "en": "The building is old."
+        }
+      ],
+      "needsReview": true
     }
   ],
   "grammar": [

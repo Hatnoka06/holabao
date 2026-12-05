@@ -526,6 +526,477 @@
           "hablan"
         ]
       }
+    },
+    {
+      "id": "es.a1.buenos-dias",
+      "conceptId": "es-buenos-dias",
+      "word": "buenos días",
+      "vi": "chào buổi sáng",
+      "en": "good morning",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Buenos días, señora.",
+          "vi": "Chào buổi sáng, thưa bà.",
+          "en": "Good morning, madam."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.buenas-tardes",
+      "conceptId": "es-buenas-tardes",
+      "word": "buenas tardes",
+      "vi": "chào buổi chiều",
+      "en": "good afternoon",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Buenas tardes a todos.",
+          "vi": "Chào buổi chiều mọi người.",
+          "en": "Good afternoon, everyone."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.buenas-noches",
+      "conceptId": "es-buenas-noches",
+      "word": "buenas noches",
+      "vi": "chào buổi tối; chúc ngủ ngon",
+      "en": "good evening; good night",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Buenas noches, mamá.",
+          "vi": "Chúc mẹ ngủ ngon.",
+          "en": "Good night, Mum."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.hasta-luego",
+      "conceptId": "es-hasta-luego",
+      "word": "hasta luego",
+      "vi": "hẹn gặp lại",
+      "en": "see you later",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Adiós, hasta luego.",
+          "vi": "Tạm biệt, hẹn gặp lại.",
+          "en": "Bye, see you later."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.que-tal",
+      "conceptId": "es-que-tal",
+      "word": "¿qué tal?",
+      "vi": "khỏe không?",
+      "en": "how are things?",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Hola, Ana, ¿qué tal?",
+          "vi": "Chào Ana, khỏe không?",
+          "en": "Hi Ana, how are things?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.perdon",
+      "conceptId": "es-perdon",
+      "word": "perdón",
+      "vi": "xin lỗi",
+      "en": "sorry, excuse me",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Perdón, ¿cómo te llamas?",
+          "vi": "Xin lỗi, bạn tên gì?",
+          "en": "Sorry, what's your name?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.lo-siento",
+      "conceptId": "es-lo-siento",
+      "word": "lo siento",
+      "vi": "tôi rất tiếc",
+      "en": "I am sorry",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Lo siento, no hablo chino.",
+          "vi": "Rất tiếc, tôi không nói tiếng Trung.",
+          "en": "I'm sorry, I don't speak Chinese."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.de-nada",
+      "conceptId": "zh-bukeqi",
+      "word": "de nada",
+      "vi": "không có gì",
+      "en": "you're welcome",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Gracias. De nada.",
+          "vi": "Cảm ơn. Không có gì.",
+          "en": "Thanks. You're welcome."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.si",
+      "conceptId": "es-si",
+      "word": "sí",
+      "vi": "vâng, có",
+      "en": "yes",
+      "pos": "adverb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Sí, soy estudiante.",
+          "vi": "Vâng, tôi là sinh viên.",
+          "en": "Yes, I'm a student."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.senyor",
+      "conceptId": "es-senyor",
+      "word": "señor",
+      "vi": "ông, ngài",
+      "en": "Mr, sir",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El señor García es profesor.",
+          "vi": "Ông García là giáo viên.",
+          "en": "Mr García is a teacher."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.senyora",
+      "conceptId": "es-senyora",
+      "word": "señora",
+      "vi": "bà",
+      "en": "Mrs, madam",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La señora López es de España.",
+          "vi": "Bà López đến từ Tây Ban Nha.",
+          "en": "Mrs López is from Spain."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.chico",
+      "conceptId": "zh-nanhair",
+      "word": "chico",
+      "vi": "cậu con trai",
+      "en": "boy",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El chico se llama Pablo.",
+          "vi": "Cậu bé tên là Pablo.",
+          "en": "The boy is called Pablo."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.chica",
+      "conceptId": "zh-nuhair",
+      "word": "chica",
+      "vi": "cô gái",
+      "en": "girl",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La chica es mi amiga.",
+          "vi": "Cô gái là bạn tôi.",
+          "en": "The girl is my friend."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.apellido",
+      "conceptId": "es-apellido",
+      "word": "apellido",
+      "vi": "họ (tên họ)",
+      "en": "surname",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi apellido es Nguyen.",
+          "vi": "Họ của tôi là Nguyễn.",
+          "en": "My surname is Nguyen."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.encantado",
+      "conceptId": "es-encantado",
+      "word": "encantado",
+      "vi": "rất hân hạnh",
+      "en": "pleased to meet you",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Encantado, soy Juan.",
+          "vi": "Hân hạnh, tôi là Juan.",
+          "en": "Pleased to meet you, I'm Juan."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.nosotros",
+      "conceptId": "we",
+      "word": "nosotros",
+      "vi": "chúng tôi",
+      "en": "we",
+      "pos": "pronoun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Nosotros somos estudiantes.",
+          "vi": "Chúng tôi là sinh viên.",
+          "en": "We are students."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.vosotros",
+      "conceptId": "zh-nimen",
+      "word": "vosotros",
+      "vi": "các bạn",
+      "en": "you (plural)",
+      "pos": "pronoun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "¿Vosotros sois de Vietnam?",
+          "vi": "Các bạn đến từ Việt Nam à?",
+          "en": "Are you from Vietnam?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.ellos",
+      "conceptId": "zh-tamen",
+      "word": "ellos",
+      "vi": "họ",
+      "en": "they",
+      "pos": "pronoun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Ellos son profesores.",
+          "vi": "Họ là giáo viên.",
+          "en": "They are teachers."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.usted",
+      "conceptId": "es-usted",
+      "word": "usted",
+      "vi": "ngài, ông/bà (lịch sự)",
+      "en": "you (formal)",
+      "pos": "pronoun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "¿Usted es médico?",
+          "vi": "Ông là bác sĩ ạ?",
+          "en": "Are you a doctor?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.aprender",
+      "conceptId": "zh-xue-learn",
+      "word": "aprender",
+      "vi": "học (được)",
+      "en": "to learn",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Aprendo español.",
+          "vi": "Tôi học tiếng Tây Ban Nha.",
+          "en": "I am learning Spanish."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "aprendo",
+          "aprendes",
+          "aprende",
+          "aprendemos",
+          "aprendéis",
+          "aprenden"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.entender",
+      "conceptId": "zh-lijie",
+      "word": "entender",
+      "vi": "hiểu",
+      "en": "to understand",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "No entiendo.",
+          "vi": "Tôi không hiểu.",
+          "en": "I don't understand."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "entiendo",
+          "entiendes",
+          "entiende",
+          "entendemos",
+          "entendéis",
+          "entienden"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.repetir",
+      "conceptId": "es-repetir",
+      "word": "repetir",
+      "vi": "nhắc lại",
+      "en": "to repeat",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "¿Puede repetir, por favor?",
+          "vi": "Làm ơn nhắc lại được không?",
+          "en": "Could you repeat that, please?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.bien",
+      "conceptId": "es-bien",
+      "word": "bien",
+      "vi": "tốt, khỏe",
+      "en": "well, fine",
+      "pos": "adverb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Estoy bien, gracias.",
+          "vi": "Tôi khỏe, cảm ơn.",
+          "en": "I'm fine, thanks."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.mal",
+      "conceptId": "es-mal",
+      "word": "mal",
+      "vi": "tệ, không khỏe",
+      "en": "badly, not well",
+      "pos": "adverb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Hoy estoy mal.",
+          "vi": "Hôm nay tôi không khỏe.",
+          "en": "I'm not well today."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.clase",
+      "conceptId": "zh-banji",
+      "word": "clase",
+      "vi": "lớp học, giờ học",
+      "en": "class",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La clase de español es hoy.",
+          "vi": "Hôm nay có giờ tiếng TBN.",
+          "en": "Spanish class is today."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a1.companyero",
+      "conceptId": "es-companyero",
+      "word": "compañero",
+      "vi": "bạn cùng lớp, đồng nghiệp",
+      "en": "classmate, colleague",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Pedro es mi compañero de clase.",
+          "vi": "Pedro là bạn cùng lớp.",
+          "en": "Pedro is my classmate."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
     }
   ],
   "grammar": [
