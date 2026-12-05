@@ -1,0 +1,1314 @@
+{
+  "id": "zh.hsk6.u05",
+  "lang": "zh",
+  "level": 6,
+  "unit": 5,
+  "title": {
+    "vi": "Bệnh viện và chữa bệnh",
+    "en": "Hospitals and treatment"
+  },
+  "words": [
+    {
+      "id": "zh.hsk6.neike",
+      "conceptId": "zh-neike",
+      "hanzi": "内科",
+      "pinyin": "nèikē",
+      "hanViet": "nội khoa",
+      "vi": "khoa nội",
+      "en": "internal medicine",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "感冒应该看内科。",
+          "pinyin": "Gǎnmào yīnggāi kàn nèikē.",
+          "vi": "Bị cảm nên khám khoa nội.",
+          "en": "For a cold, see internal medicine."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.waike",
+      "conceptId": "zh-waike",
+      "hanzi": "外科",
+      "pinyin": "wàikē",
+      "hanViet": "ngoại khoa",
+      "vi": "khoa ngoại",
+      "en": "surgery department",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他叔叔是外科医生。",
+          "pinyin": "Tā shūshu shì wàikē yīshēng.",
+          "vi": "Chú cậu ấy là bác sĩ ngoại khoa.",
+          "en": "His uncle is a surgeon."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.erke",
+      "conceptId": "zh-erke",
+      "hanzi": "儿科",
+      "pinyin": "érkē",
+      "hanViet": "nhi khoa",
+      "vi": "khoa nhi",
+      "en": "paediatrics",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "儿科病人今天特别多。",
+          "pinyin": "Érkē bìngrén jīntiān tèbié duō.",
+          "vi": "Hôm nay bệnh nhi đặc biệt đông.",
+          "en": "Paediatrics is very busy today."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.shangyuan",
+      "conceptId": "zh-shangyuan",
+      "hanzi": "伤员",
+      "pinyin": "shāngyuán",
+      "hanViet": "thương viên",
+      "vi": "người bị thương",
+      "en": "casualty",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "伤员已经被送到医院。",
+          "pinyin": "Shāngyuán yǐjīng bèi sòngdào yīyuàn.",
+          "vi": "Người bị thương đã được đưa đến viện.",
+          "en": "The injured were taken to hospital."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.huanzhe",
+      "conceptId": "zh-huanzhe",
+      "hanzi": "患者",
+      "pinyin": "huànzhě",
+      "hanViet": "hoạn giả",
+      "vi": "người bệnh",
+      "en": "patient",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "医生耐心地回答患者的问题。",
+          "pinyin": "Yīshēng nàixīn dì huídá huànzhě de wèntí.",
+          "vi": "Bác sĩ kiên nhẫn trả lời bệnh nhân.",
+          "en": "The doctor answers patients patiently."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.huan-2",
+      "conceptId": "zh-huan-2",
+      "hanzi": "患",
+      "pinyin": "huàn",
+      "hanViet": "hoạn",
+      "vi": "mắc (bệnh)",
+      "en": "to suffer from",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他去年患了一场大病。",
+          "pinyin": "Tā qùnián huàn le yì chǎng dà bìng.",
+          "vi": "Năm ngoái ông ấy mắc một trận bệnh nặng.",
+          "en": "He had a serious illness last year."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.fabing",
+      "conceptId": "zh-fabing",
+      "hanzi": "发病",
+      "pinyin": "fābìng",
+      "hanViet": "phát bệnh",
+      "vi": "phát bệnh",
+      "en": "onset of illness",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这种病冬天容易发病。",
+          "pinyin": "Zhè zhǒng bìng dōngtiān róngyì fābìng.",
+          "vi": "Bệnh này mùa đông dễ phát.",
+          "en": "This illness tends to flare in winter."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.fayan-2",
+      "conceptId": "zh-fayan-2",
+      "hanzi": "发炎",
+      "pinyin": "fāyán",
+      "hanViet": "phát viêm",
+      "vi": "bị viêm",
+      "en": "to become inflamed",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "伤口有点儿发炎。",
+          "pinyin": "Shāngkǒu yǒudiǎn’er fāyán.",
+          "vi": "Vết thương hơi bị viêm.",
+          "en": "The wound is a bit inflamed."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.yanzheng",
+      "conceptId": "zh-yanzheng",
+      "hanzi": "炎症",
+      "pinyin": "yánzhèng",
+      "hanViet": "viêm chứng",
+      "vi": "chứng viêm",
+      "en": "inflammation",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "吃了药，炎症好多了。",
+          "pinyin": "Chī le yào, yánzhèng hǎoduō le.",
+          "vi": "Uống thuốc xong viêm đỡ nhiều.",
+          "en": "The medicine eased the inflammation."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.ganran",
+      "conceptId": "zh-ganran",
+      "hanzi": "感染",
+      "pinyin": "gǎnrǎn",
+      "hanViet": "cảm nhiễm",
+      "vi": "nhiễm trùng",
+      "en": "to be infected",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "要注意清洁，不然容易感染。",
+          "pinyin": "Yào zhùyì qīngjié, bùrán róngyì gǎnrǎn.",
+          "vi": "Phải giữ sạch, nếu không dễ nhiễm trùng.",
+          "en": "Keep it clean or it may get infected."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.chuanran",
+      "conceptId": "zh-chuanran",
+      "hanzi": "传染",
+      "pinyin": "chuánrǎn",
+      "hanViet": "truyền nhiễm",
+      "vi": "lây",
+      "en": "to infect",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "感冒很容易传染给别人。",
+          "pinyin": "Gǎnmào hěn róngyì chuánrǎn gěi biéren.",
+          "vi": "Cảm rất dễ lây cho người khác.",
+          "en": "Colds spread easily."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.chuanranbing",
+      "conceptId": "zh-chuanranbing",
+      "hanzi": "传染病",
+      "pinyin": "chuánrǎnbìng",
+      "hanViet": "truyền nhiễm bệnh",
+      "vi": "bệnh truyền nhiễm",
+      "en": "infectious disease",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学校很重视传染病的防治。",
+          "pinyin": "Xuéxiào hěn zhòngshì chuánrǎnbìng de fángzhì.",
+          "vi": "Nhà trường rất coi trọng phòng chữa bệnh truyền nhiễm.",
+          "en": "The school takes infectious disease control seriously."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.bingdu",
+      "conceptId": "zh-bingdu",
+      "hanzi": "病毒",
+      "pinyin": "bìngdú",
+      "hanViet": "bệnh độc",
+      "vi": "vi rút",
+      "en": "virus",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这种病毒传染得很快。",
+          "pinyin": "Zhè zhǒng bìngdú chuánrǎn de hěn kuài.",
+          "vi": "Loại vi rút này lây rất nhanh.",
+          "en": "This virus spreads quickly."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.xijun",
+      "conceptId": "zh-xijun",
+      "hanzi": "细菌",
+      "pinyin": "xìjūn",
+      "hanViet": "tế khuẩn",
+      "vi": "vi khuẩn",
+      "en": "bacteria",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "手上有很多细菌。",
+          "pinyin": "Shǒu shàng yǒu hěn duō xìjūn.",
+          "vi": "Trên tay có rất nhiều vi khuẩn.",
+          "en": "There are many bacteria on hands."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.fangzhi-2",
+      "conceptId": "zh-fangzhi-2",
+      "hanzi": "防治",
+      "pinyin": "fángzhì",
+      "hanViet": "phòng trị",
+      "vi": "phòng và chữa",
+      "en": "to prevent and treat",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "防治污染是大家的责任。",
+          "pinyin": "Fángzhì wūrǎn shì dàjiā de zérèn.",
+          "vi": "Phòng chống ô nhiễm là trách nhiệm chung.",
+          "en": "Preventing pollution is everyone's duty."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.mianyi",
+      "conceptId": "zh-mianyi",
+      "hanzi": "免疫",
+      "pinyin": "miǎnyì",
+      "hanViet": "miễn dịch",
+      "vi": "miễn dịch",
+      "en": "immunity",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "运动可以提高免疫力。",
+          "pinyin": "Yùndòng kěyǐ tígāo miǎnyì lì.",
+          "vi": "Vận động giúp tăng sức miễn dịch.",
+          "en": "Exercise boosts immunity."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.xiaodu",
+      "conceptId": "zh-xiaodu",
+      "hanzi": "消毒",
+      "pinyin": "xiāodú",
+      "hanViet": "tiêu độc",
+      "vi": "khử trùng",
+      "en": "to disinfect",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "病房每天都要消毒。",
+          "pinyin": "Bìngfáng měi tiān dōu yào xiāodú.",
+          "vi": "Phòng bệnh ngày nào cũng phải khử trùng.",
+          "en": "The wards are disinfected daily."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jijiu",
+      "conceptId": "zh-jijiu",
+      "hanzi": "急救",
+      "pinyin": "jíjiù",
+      "hanViet": "cấp cứu",
+      "vi": "cấp cứu",
+      "en": "first aid",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "每个人都应该学一点儿急救知识。",
+          "pinyin": "Měi gè rén dōu yīnggāi xué yìdiǎn’ér jíjiù zhīshi.",
+          "vi": "Ai cũng nên học chút kiến thức cấp cứu.",
+          "en": "Everyone should learn some first aid."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jiuming",
+      "conceptId": "zh-jiuming",
+      "hanzi": "救命",
+      "pinyin": "jiùmìng",
+      "hanViet": "cứu mệnh",
+      "vi": "cứu người; cứu với",
+      "en": "to save a life",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "是这位医生救了他的命。",
+          "pinyin": "Shì zhè wèi yīshēng jiù le tā de mìng.",
+          "vi": "Chính bác sĩ này đã cứu mạng anh ấy.",
+          "en": "This doctor saved his life."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.qiujiu",
+      "conceptId": "zh-qiujiu",
+      "hanzi": "求救",
+      "pinyin": "qiújiù",
+      "hanViet": "cầu cứu",
+      "vi": "kêu cứu",
+      "en": "to call for help",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他大声向周围的人求救。",
+          "pinyin": "Tā dàshēng xiàng zhōuwéi de rén qiújiù.",
+          "vi": "Anh ấy lớn tiếng kêu cứu mọi người.",
+          "en": "He shouted to those around for help."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.xueye",
+      "conceptId": "zh-xueye",
+      "hanzi": "血液",
+      "pinyin": "xuèyè",
+      "hanViet": "huyết dịch",
+      "vi": "máu",
+      "en": "blood",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "检查血液需要早上空着肚子。",
+          "pinyin": "Jiǎnchá xuèyè xūyào zǎoshang kōng zhe dùzi.",
+          "vi": "Xét nghiệm máu cần nhịn ăn buổi sáng.",
+          "en": "Blood tests need an empty stomach."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.xueya",
+      "conceptId": "zh-xueya",
+      "hanzi": "血压",
+      "pinyin": "xuèyā",
+      "hanViet": "huyết áp",
+      "vi": "huyết áp",
+      "en": "blood pressure",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "爸爸每天量血压。",
+          "pinyin": "Bàba měi tiān liáng xuèyā.",
+          "vi": "Bố đo huyết áp mỗi ngày.",
+          "en": "Dad checks his blood pressure daily."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.xueguan",
+      "conceptId": "zh-xueguan",
+      "hanzi": "血管",
+      "pinyin": "xuèguǎn",
+      "hanViet": "huyết quản",
+      "vi": "mạch máu",
+      "en": "blood vessel",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "吃得太油对血管不好。",
+          "pinyin": "Chī de tài yóu duì xuèguǎn bù hǎo.",
+          "vi": "Ăn nhiều dầu mỡ không tốt cho mạch máu.",
+          "en": "Greasy food is bad for blood vessels."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.xibao",
+      "conceptId": "zh-xibao",
+      "hanzi": "细胞",
+      "pinyin": "xìbāo",
+      "hanViet": "tế bào",
+      "vi": "tế bào",
+      "en": "cell",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "人体有很多细胞。",
+          "pinyin": "Réntǐ yǒu hěn duō xìbāo.",
+          "vi": "Cơ thể người có rất nhiều tế bào.",
+          "en": "The human body has many cells."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jiyin",
+      "conceptId": "zh-jiyin",
+      "hanzi": "基因",
+      "pinyin": "jīyīn",
+      "hanViet": "cơ nhân",
+      "vi": "gien",
+      "en": "gene",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这种病跟基因有关系。",
+          "pinyin": "Zhè zhǒng bìng gēn jīyīn yǒuguān xì.",
+          "vi": "Bệnh này liên quan đến gien.",
+          "en": "This disease is linked to genes."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.yichuan",
+      "conceptId": "zh-yichuan",
+      "hanzi": "遗传",
+      "pinyin": "yíchuán",
+      "hanViet": "di truyền",
+      "vi": "di truyền",
+      "en": "heredity",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的高个子是遗传的。",
+          "pinyin": "Tā de gāo gèzi shì yíchuán de.",
+          "vi": "Dáng cao của cậu ấy là do di truyền.",
+          "en": "His height is inherited."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.yangqi",
+      "conceptId": "zh-yangqi",
+      "hanzi": "氧气",
+      "pinyin": "yǎngqì",
+      "hanViet": "dưỡng khí",
+      "vi": "khí ô xy",
+      "en": "oxygen",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "病人需要吸氧气。",
+          "pinyin": "Bìngrén xūyào xī yǎngqì.",
+          "vi": "Bệnh nhân cần thở ô xy.",
+          "en": "The patient needs oxygen."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.yiyao",
+      "conceptId": "zh-yiyao",
+      "hanzi": "医药",
+      "pinyin": "yīyào",
+      "hanViet": "y dược",
+      "vi": "y dược",
+      "en": "medicine",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "保险公司付了一部分医药费。",
+          "pinyin": "Bǎoxiǎn gōngsī fù le yíbùfen yīyào fèi.",
+          "vi": "Công ty bảo hiểm trả một phần tiền thuốc men.",
+          "en": "The insurer paid part of the medical costs."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.fuyong",
+      "conceptId": "zh-fuyong",
+      "hanzi": "服用",
+      "pinyin": "fúyòng",
+      "hanViet": "phục dụng",
+      "vi": "uống (thuốc)",
+      "en": "to take medicine",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这种药每天服用两次。",
+          "pinyin": "Zhè zhǒng yào měi tiān fúyòng liǎng cì.",
+          "vi": "Thuốc này ngày uống hai lần.",
+          "en": "Take this medicine twice a day."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.fu-7",
+      "conceptId": "zh-fu-7",
+      "hanzi": "服",
+      "pinyin": "fú",
+      "hanViet": "phục",
+      "vi": "uống thuốc; phục",
+      "en": "to take; to be convinced",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "饭后半个小时服药。",
+          "pinyin": "Fàn hòu bàn gè xiǎoshí fú yào.",
+          "vi": "Uống thuốc sau ăn nửa tiếng.",
+          "en": "Take the medicine half an hour after meals."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.kangfu",
+      "conceptId": "zh-kangfu",
+      "hanzi": "康复",
+      "pinyin": "kāngfù",
+      "hanViet": "khang phục",
+      "vi": "bình phục",
+      "en": "to recover",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "祝你早日康复。",
+          "pinyin": "Zhù nǐ zǎorì kāngfù.",
+          "vi": "Chúc bạn sớm bình phục.",
+          "en": "Get well soon."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zhongdu",
+      "conceptId": "zh-zhongdu",
+      "hanzi": "中毒",
+      "pinyin": "zhòngdú",
+      "hanViet": "trúng độc",
+      "vi": "trúng độc",
+      "en": "to be poisoned",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "吃了变质的食物可能中毒。",
+          "pinyin": "Chī le biànzhì de shíwù kěnéng zhòngdú.",
+          "vi": "Ăn đồ hỏng có thể bị ngộ độc.",
+          "en": "Spoiled food can poison you."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.du-3",
+      "conceptId": "zh-du-3",
+      "hanzi": "毒",
+      "pinyin": "dú",
+      "hanViet": "độc",
+      "vi": "chất độc",
+      "en": "poison",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这种花有毒，不能吃。",
+          "pinyin": "Zhè zhǒng huā yǒudú, bù néng chī.",
+          "vi": "Loại hoa này có độc, không ăn được.",
+          "en": "This flower is poisonous."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zhong-3",
+      "conceptId": "zh-zhong-3",
+      "hanzi": "肿",
+      "pinyin": "zhǒng",
+      "hanViet": "thũng",
+      "vi": "sưng",
+      "en": "swollen",
+      "pos": "adjective",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的脚肿了，走不了路。",
+          "pinyin": "Tā de jiǎo zhǒng le, zǒu bù liǎo lù.",
+          "vi": "Chân anh ấy sưng, không đi được.",
+          "en": "His foot is swollen and he can't walk."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.yun-3",
+      "conceptId": "zh-yun-3",
+      "hanzi": "晕",
+      "pinyin": "yūn",
+      "hanViet": "vựng",
+      "vi": "chóng mặt",
+      "en": "dizzy",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我坐船会晕。",
+          "pinyin": "Wǒ zuò chuán huì yūn.",
+          "vi": "Tôi đi thuyền hay bị chóng mặt.",
+          "en": "I get dizzy on boats."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.exin",
+      "conceptId": "zh-exin",
+      "hanzi": "恶心",
+      "pinyin": "ěxīn",
+      "hanViet": "ác tâm",
+      "vi": "buồn nôn",
+      "en": "nauseous",
+      "pos": "adjective",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "闻到这个味道我就恶心。",
+          "pinyin": "Wén dào zhè ge wèidao wǒ jiù ěxīn.",
+          "vi": "Ngửi mùi này là tôi buồn nôn.",
+          "en": "This smell makes me feel sick."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.canji",
+      "conceptId": "zh-canji",
+      "hanzi": "残疾",
+      "pinyin": "cánjí",
+      "hanViet": "tàn tật",
+      "vi": "khuyết tật",
+      "en": "disability",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他虽然有残疾，但是很乐观。",
+          "pinyin": "Tā suīrán yǒu cánjí, dànshì hěn lèguān.",
+          "vi": "Anh ấy tuy khuyết tật nhưng rất lạc quan.",
+          "en": "He has a disability but is optimistic."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.siwang",
+      "conceptId": "zh-siwang",
+      "hanzi": "死亡",
+      "pinyin": "sǐwáng",
+      "hanViet": "tử vong",
+      "vi": "tử vong",
+      "en": "death",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这场事故没有造成人员死亡。",
+          "pinyin": "Zhè chǎng shìgù méiyǒu zàochéng rényuán sǐwáng.",
+          "vi": "Vụ tai nạn không làm ai thiệt mạng.",
+          "en": "No one died in the accident."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.shangwang-2",
+      "conceptId": "zh-shangwang-2",
+      "hanzi": "伤亡",
+      "pinyin": "shāngwáng",
+      "hanViet": "thương vong",
+      "vi": "thương vong",
+      "en": "casualties",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "火灾没有造成伤亡。",
+          "pinyin": "Huǒzāi méiyǒu zàochéng shāngwáng.",
+          "vi": "Vụ cháy không gây thương vong.",
+          "en": "The fire caused no casualties."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.shangkou",
+      "conceptId": "zh-shangkou",
+      "hanzi": "伤口",
+      "pinyin": "shāngkǒu",
+      "hanViet": "thương khẩu",
+      "vi": "vết thương",
+      "en": "wound",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "护士帮他清洗伤口。",
+          "pinyin": "Hùshi bāng tā qīngxǐ shāngkǒu.",
+          "vi": "Y tá giúp anh ấy rửa vết thương.",
+          "en": "The nurse cleaned his wound."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zha-2",
+      "conceptId": "zh-zha-2",
+      "hanzi": "扎",
+      "pinyin": "zhā",
+      "hanViet": "trát",
+      "vi": "đâm, châm",
+      "en": "to prick",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "护士扎针一点儿也不疼。",
+          "pinyin": "Hùshi zhā zhēn yìdiǎn’ér yě bù téng.",
+          "vi": "Y tá tiêm không đau chút nào.",
+          "en": "The nurse's injection didn't hurt."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zhen-3",
+      "conceptId": "zh-zhen-3",
+      "hanzi": "针",
+      "pinyin": "zhēn",
+      "hanViet": "châm",
+      "vi": "kim, mũi tiêm",
+      "en": "needle, injection",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "小孩子一般害怕打针。",
+          "pinyin": "Xiǎo háizi yìbān hàipà dǎzhēn.",
+          "vi": "Trẻ con thường sợ tiêm.",
+          "en": "Children are usually afraid of injections."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zhifang",
+      "conceptId": "zh-zhifang",
+      "hanzi": "脂肪",
+      "pinyin": "zhīfáng",
+      "hanViet": "chi phương",
+      "vi": "mỡ",
+      "en": "fat",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "运动能消耗脂肪。",
+          "pinyin": "Yùndòng néng xiāohào zhīfáng.",
+          "vi": "Vận động đốt được mỡ.",
+          "en": "Exercise burns fat."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.feipang",
+      "conceptId": "zh-feipang",
+      "hanzi": "肥胖",
+      "pinyin": "féipàng",
+      "hanViet": "phì bàng",
+      "vi": "béo phì",
+      "en": "obesity",
+      "pos": "adjective",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "肥胖会带来很多健康问题。",
+          "pinyin": "Féipàng huì dàilái hěn duō jiànkāng wèntí.",
+          "vi": "Béo phì gây nhiều vấn đề sức khỏe.",
+          "en": "Obesity brings many health problems."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.fei-3",
+      "conceptId": "zh-fei-3",
+      "hanzi": "肥",
+      "pinyin": "féi",
+      "hanViet": "phì",
+      "vi": "béo",
+      "en": "fat",
+      "pos": "adjective",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这块肉太肥了。",
+          "pinyin": "Zhè kuài ròu tài féi le.",
+          "vi": "Miếng thịt này mỡ quá.",
+          "en": "This piece of meat is too fatty."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.baojian",
+      "conceptId": "zh-baojian",
+      "hanzi": "保健",
+      "pinyin": "bǎojiàn",
+      "hanViet": "bảo kiện",
+      "vi": "giữ gìn sức khỏe",
+      "en": "health care",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "老人很注意保健。",
+          "pinyin": "Lǎorén hěn zhùyì bǎojiàn.",
+          "vi": "Người già rất chú ý giữ sức khỏe.",
+          "en": "Older people look after their health."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jianquan",
+      "conceptId": "zh-jianquan",
+      "hanzi": "健全",
+      "pinyin": "jiànquán",
+      "hanViet": "kiện toàn",
+      "vi": "lành mạnh, hoàn chỉnh",
+      "en": "sound, complete",
+      "pos": "adjective",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这里的医疗制度还不健全。",
+          "pinyin": "Zhèlǐ de yīliáo zhìdù hái bú jiànquán.",
+          "vi": "Chế độ y tế ở đây chưa hoàn thiện.",
+          "en": "The medical system here is still incomplete."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.changshou",
+      "conceptId": "zh-changshou",
+      "hanzi": "长寿",
+      "pinyin": "chángshòu",
+      "hanViet": "trường thọ",
+      "vi": "sống lâu",
+      "en": "longevity",
+      "pos": "adjective",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个村子的老人很长寿。",
+          "pinyin": "Zhè ge cūn zǐ de lǎorén hěn chángshòu.",
+          "vi": "Người già làng này rất thọ.",
+          "en": "People in this village live long."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.shouming",
+      "conceptId": "zh-shouming",
+      "hanzi": "寿命",
+      "pinyin": "shòumìng",
+      "hanViet": "thọ mệnh",
+      "vi": "tuổi thọ",
+      "en": "lifespan",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "人的平均寿命越来越长。",
+          "pinyin": "Rén de píngjūn shòumìng yuèláiyuè cháng.",
+          "vi": "Tuổi thọ trung bình ngày càng cao.",
+          "en": "Average lifespan keeps rising."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk6.g.buyi",
+      "title": {
+        "vi": "Không nên: 不宜",
+        "en": "Not advisable: 不宜"
+      },
+      "pattern": "不宜 + động từ",
+      "explain": {
+        "vi": "Văn trang trọng, hay gặp trong lời dặn: không nên.",
+        "en": "Formal, common in advice: should not."
+      },
+      "examples": [
+        {
+          "text": "这种药不宜空着肚子服用。",
+          "pinyin": "Zhè zhǒng yào bùyí kōng zhe dùzi fúyòng.",
+          "vi": "Thuốc này không nên uống lúc đói.",
+          "en": "This medicine shouldn't be taken on an empty stomach."
+        },
+        {
+          "text": "血压高的人不宜吃太咸。",
+          "pinyin": "Xuèyā gāo de rén bùyí chī tài xián.",
+          "vi": "Người huyết áp cao không nên ăn mặn.",
+          "en": "People with high blood pressure shouldn't eat salty food."
+        },
+        {
+          "text": "伤口没好，不宜游泳。",
+          "pinyin": "Shāngkǒu méi hǎo, bùyí yóuyǒng.",
+          "vi": "Vết thương chưa lành, không nên bơi.",
+          "en": "Don't swim before the wound heals."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "发烧时",
+          "after": "做激烈运动。",
+          "answer": "不宜",
+          "options": [
+            "不宜",
+            "便宜",
+            "适宜"
+          ],
+          "vi": "Đang sốt không nên vận động mạnh.",
+          "en": "No strenuous exercise with a fever."
+        },
+        {
+          "type": "cloze",
+          "before": "患者刚做完手术，",
+          "after": "马上吃东西。",
+          "answer": "不宜",
+          "options": [
+            "不宜",
+            "不仅",
+            "不断"
+          ],
+          "vi": "Bệnh nhân vừa mổ không nên ăn ngay.",
+          "en": "A patient just out of surgery shouldn't eat at once."
+        },
+        {
+          "type": "cloze",
+          "before": "这件事",
+          "after": "让太多人知道。",
+          "answer": "不宜",
+          "options": [
+            "不宜",
+            "不止",
+            "不料"
+          ],
+          "vi": "Việc này không nên để nhiều người biết.",
+          "en": "Too many people shouldn't know this."
+        },
+        {
+          "type": "order",
+          "text": "晚饭不宜吃得太多。",
+          "vi": "Bữa tối không nên ăn quá nhiều.",
+          "en": "Dinner shouldn't be too big."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk6.g.budaoyu",
+      "title": {
+        "vi": "Chưa đến mức: 不至于",
+        "en": "Not to the point of: 不至于"
+      },
+      "pattern": "不至于 + động từ",
+      "explain": {
+        "vi": "Tình hình chưa nghiêm trọng tới mức đó.",
+        "en": "Things are not that bad."
+      },
+      "examples": [
+        {
+          "text": "只是小感冒，不至于住院。",
+          "pinyin": "Zhǐshì xiǎo gǎnmào, búzhìyú zhùyuàn.",
+          "vi": "Chỉ cảm nhẹ, chưa đến mức nằm viện.",
+          "en": "It's only a cold, not worth hospital."
+        },
+        {
+          "text": "他很忙，但是不至于没时间看病。",
+          "pinyin": "Tā hěn máng, dànshì búzhìyú méi shíjiān kànbìng.",
+          "vi": "Anh ấy bận nhưng chưa đến mức không có giờ đi khám.",
+          "en": "He's busy but not too busy to see a doctor."
+        },
+        {
+          "text": "这点儿伤口不至于感染。",
+          "pinyin": "Zhè diǎn ér shāngkǒu búzhìyú gǎnrǎn.",
+          "vi": "Vết thương bé thế chưa đến mức nhiễm trùng.",
+          "en": "Such a small cut won't get infected."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "打一针而已，",
+          "after": "哭吧。",
+          "answer": "不至于",
+          "options": [
+            "不至于",
+            "至于",
+            "不由于"
+          ],
+          "vi": "Tiêm một mũi thôi, đâu đến mức khóc.",
+          "en": "It's just a jab, no need to cry."
+        },
+        {
+          "type": "cloze",
+          "before": "少睡一个小时",
+          "after": "生病。",
+          "answer": "不至于",
+          "options": [
+            "不至于",
+            "甚至于",
+            "关于"
+          ],
+          "vi": "Ngủ ít một tiếng chưa đến mức ốm.",
+          "en": "An hour less sleep won't make you ill."
+        },
+        {
+          "type": "cloze",
+          "before": "病情",
+          "after": "那么严重。",
+          "answer": "不至于",
+          "options": [
+            "不至于",
+            "不一定要",
+            "不得了"
+          ],
+          "vi": "Bệnh tình chưa nghiêm trọng đến thế.",
+          "en": "The condition isn't that serious."
+        },
+        {
+          "type": "order",
+          "text": "喝一杯咖啡不至于睡不着。",
+          "vi": "Uống một cốc cà phê chưa đến mức mất ngủ.",
+          "en": "One coffee won't keep you awake."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk6.g.youyu-congsi",
+      "title": {
+        "vi": "Từ đó: 从而",
+        "en": "Thereby: 从而"
+      },
+      "pattern": "A，从而 B",
+      "explain": {
+        "vi": "从而 dẫn ra kết quả đạt được nhờ cách nói ở vế trước.",
+        "en": "从而 introduces the result achieved by A."
+      },
+      "examples": [
+        {
+          "text": "他每天运动，从而提高了免疫力。",
+          "pinyin": "Tā měi tiān yùndòng, cóng’ér tígāo le miǎnyì lì.",
+          "vi": "Ngày nào anh ấy cũng tập, nhờ đó tăng miễn dịch.",
+          "en": "He exercises daily, thereby boosting immunity."
+        },
+        {
+          "text": "医院增加了医生，从而减少了排队时间。",
+          "pinyin": "Yīyuàn zēngjiā le yīshēng, cóng’ér jiǎnshǎo le páiduì shíjiān.",
+          "vi": "Bệnh viện thêm bác sĩ, từ đó giảm giờ xếp hàng.",
+          "en": "The hospital added doctors, cutting waiting time."
+        },
+        {
+          "text": "经常消毒，从而减少细菌。",
+          "pinyin": "Jīngcháng xiāodú, cóng’ér jiǎnshǎo xìjūn.",
+          "vi": "Khử trùng thường xuyên để giảm vi khuẩn.",
+          "en": "Disinfect often and so reduce bacteria."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "大家常洗手，",
+          "after": "减少了传染。",
+          "answer": "从而",
+          "options": [
+            "从而",
+            "然而",
+            "反而"
+          ],
+          "vi": "Mọi người chăm rửa tay, nhờ đó giảm lây.",
+          "en": "Frequent handwashing reduced infection."
+        },
+        {
+          "type": "cloze",
+          "before": "他改变了生活习惯，",
+          "after": "康复得很快。",
+          "answer": "从而",
+          "options": [
+            "从而",
+            "从此以前",
+            "从未"
+          ],
+          "vi": "Anh ấy đổi nếp sống nên bình phục nhanh.",
+          "en": "He changed habits and so recovered fast."
+        },
+        {
+          "type": "cloze",
+          "before": "新方法节约了时间，",
+          "after": "提高了效率。",
+          "answer": "从而",
+          "options": [
+            "从而",
+            "进而是",
+            "因而为"
+          ],
+          "vi": "Cách mới tiết kiệm thời gian, từ đó tăng hiệu suất.",
+          "en": "The new method saves time and raises efficiency."
+        },
+        {
+          "type": "order",
+          "text": "他坚持锻炼从而减轻了体重。",
+          "vi": "Anh ấy kiên trì tập nên giảm cân.",
+          "en": "He kept training and lost weight."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk6.r.kanbing",
+      "title": {
+        "vi": "Đi khám bệnh",
+        "en": "Seeing a doctor"
+      },
+      "lines": [
+        {
+          "text": "昨天爷爷觉得头晕、恶心，我陪他去医院。",
+          "pinyin": "Zuótiān yéye juéde tóuyūn, ěxīn, wǒ péi tā qù yīyuàn.",
+          "vi": "Hôm qua ông thấy chóng mặt, buồn nôn, tôi đưa ông đi viện.",
+          "en": "Yesterday Grandpa felt dizzy and sick, so I took him to hospital."
+        },
+        {
+          "text": "内科医生给他量了血压，又检查了血液。",
+          "pinyin": "Nèikē yīshēng gěi tā liáng le xuèyā, yòu jiǎnchá le xuèyè.",
+          "vi": "Bác sĩ khoa nội đo huyết áp rồi xét nghiệm máu.",
+          "en": "The doctor checked his blood pressure and blood."
+        },
+        {
+          "text": "医生说血压有点儿高，但是不至于住院。",
+          "pinyin": "Yīshēng shuō xuèyā yǒudiǎn’er gāo, dànshì búzhìyú zhùyuàn.",
+          "vi": "Bác sĩ nói huyết áp hơi cao nhưng chưa đến mức nằm viện.",
+          "en": "It was a bit high, but not enough to be admitted."
+        },
+        {
+          "text": "他提醒爷爷按时服药，不宜吃太咸、太油的东西。",
+          "pinyin": "Tā tíxǐng yéye ànshí fú yào, bùyí chī tài xián, tài yóu de dōngxī.",
+          "vi": "Bác sĩ nhắc ông uống thuốc đúng giờ, không nên ăn mặn và béo.",
+          "en": "He told Grandpa to take medicine and avoid salty, greasy food."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "爷爷哪里不舒服？",
+            "en": "What was wrong?"
+          },
+          "options": [
+            {
+              "vi": "chóng mặt và buồn nôn",
+              "en": "dizzy and nauseous"
+            },
+            {
+              "vi": "chân sưng",
+              "en": "swollen foot"
+            },
+            {
+              "vi": "bị cảm",
+              "en": "a cold"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "医生建议什么？",
+            "en": "What did the doctor advise?"
+          },
+          "options": [
+            {
+              "vi": "uống thuốc đúng giờ",
+              "en": "take medicine on time"
+            },
+            {
+              "vi": "nằm viện",
+              "en": "stay in hospital"
+            },
+            {
+              "vi": "ăn mặn hơn",
+              "en": "eat saltier food"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
