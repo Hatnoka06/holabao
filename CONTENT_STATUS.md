@@ -49,3 +49,4 @@
 - HSK 4 Unit 15 (hành động hằng ngày): 57 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
 - HSK 4 Unit 16 (mục tiêu, kế hoạch): 48 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
 - HSK 4 Unit 17 (so sánh, diễn đạt): 46 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
+- HSK 4 Unit 18 (con người, quê hương, lễ tết): 51 từ, 3 ngữ pháp, 1 bài đọc; needsReview.

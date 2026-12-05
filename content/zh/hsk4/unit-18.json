@@ -1,0 +1,1232 @@
+{
+  "id": "zh.hsk4.u18",
+  "lang": "zh",
+  "level": 4,
+  "unit": 18,
+  "title": {
+    "vi": "Con người, quê hương, lễ tết",
+    "en": "People, home and festivals"
+  },
+  "words": [
+    {
+      "id": "zh.hsk4.rensheng",
+      "conceptId": "zh-rensheng",
+      "hanzi": "人生",
+      "pinyin": "rénshēng",
+      "hanViet": "nhân sinh",
+      "vi": "đời người",
+      "en": "life",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "读书是人生中重要的事。",
+          "pinyin": "Dúshū shì rénshēng zhōng zhòngyào de shì.",
+          "vi": "Đọc sách là việc quan trọng trong đời.",
+          "en": "Reading is an important thing in life."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.yisheng-2",
+      "conceptId": "zh-yisheng-2",
+      "hanzi": "一生",
+      "pinyin": "yìshēng",
+      "hanViet": "nhất sinh",
+      "vi": "cả đời",
+      "en": "all your life",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他一生都在教书。",
+          "pinyin": "Tā yìshēng dōu zài jiāoshū.",
+          "vi": "Cả đời ông dạy học.",
+          "en": "He taught all his life."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.tongnian",
+      "conceptId": "zh-tongnian",
+      "hanzi": "童年",
+      "pinyin": "tóngnián",
+      "hanViet": "đồng niên",
+      "vi": "tuổi thơ",
+      "en": "childhood",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的童年很快乐。",
+          "pinyin": "Wǒ de tóngnián hěn kuàilè.",
+          "vi": "Tuổi thơ tôi rất vui.",
+          "en": "I had a happy childhood."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shaonian",
+      "conceptId": "zh-shaonian",
+      "hanzi": "少年",
+      "pinyin": "shàonián",
+      "hanViet": "thiếu niên",
+      "vi": "thiếu niên",
+      "en": "youth; teenager",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "那个少年很勇敢。",
+          "pinyin": "Nàge shàonián hěn yǒnggǎn.",
+          "vi": "Cậu thiếu niên đó rất dũng cảm.",
+          "en": "That lad is very brave."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.qingnian",
+      "conceptId": "zh-qingnian",
+      "hanzi": "青年",
+      "pinyin": "qīngnián",
+      "hanViet": "thanh niên",
+      "vi": "thanh niên",
+      "en": "young person",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "很多青年喜欢这个节目。",
+          "pinyin": "Hěn duō qīngnián xǐhuan zhège jiémù.",
+          "vi": "Nhiều thanh niên thích tiết mục này.",
+          "en": "Many young people like this show."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zhongnian",
+      "conceptId": "zh-zhongnian",
+      "hanzi": "中年",
+      "pinyin": "zhōngnián",
+      "hanViet": "trung niên",
+      "vi": "trung niên",
+      "en": "middle age",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他是一位中年人。",
+          "pinyin": "Tā shì yí wèi zhōngniánrén.",
+          "vi": "Ông ấy là người trung niên.",
+          "en": "He is middle-aged."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.nanshi",
+      "conceptId": "zh-nanshi",
+      "hanzi": "男士",
+      "pinyin": "nánshì",
+      "hanViet": "nam sĩ",
+      "vi": "quý ông",
+      "en": "gentleman",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这位男士是谁？",
+          "pinyin": "Zhè wèi nánshì shì shéi?",
+          "vi": "Quý ông này là ai?",
+          "en": "Who is this gentleman?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.nanxing",
+      "conceptId": "zh-nanxing",
+      "hanzi": "男性",
+      "pinyin": "nánxìng",
+      "hanViet": "nam tính (phái nam)",
+      "vi": "nam giới",
+      "en": "male",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "来的人多数是男性。",
+          "pinyin": "Lái de rén duōshù shì nánxìng.",
+          "vi": "Người đến đa số là nam.",
+          "en": "Most of those who came were men."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.nuxing",
+      "conceptId": "zh-nuxing",
+      "hanzi": "女性",
+      "pinyin": "nǚxìng",
+      "hanViet": "nữ tính (phái nữ)",
+      "vi": "nữ giới",
+      "en": "female",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这本杂志的读者多数是女性。",
+          "pinyin": "Zhè běn zázhì de dúzhě duōshù shì nǚxìng.",
+          "vi": "Độc giả tạp chí này đa số là nữ.",
+          "en": "Most readers of this magazine are women."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.xingbie",
+      "conceptId": "zh-xingbie",
+      "hanzi": "性别",
+      "pinyin": "xìngbié",
+      "hanViet": "tính biệt",
+      "vi": "giới tính",
+      "en": "gender",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请填写你的性别。",
+          "pinyin": "Qǐng tiánxiě nǐ de xìngbié.",
+          "vi": "Xin điền giới tính.",
+          "en": "Please state your gender."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.xing-4",
+      "conceptId": "zh-xing-4",
+      "hanzi": "性",
+      "pinyin": "xìng",
+      "hanViet": "tính",
+      "vi": "tính chất; giới",
+      "en": "nature; sex",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "安全性很重要。",
+          "pinyin": "Ānquánxìng hěn zhòngyào.",
+          "vi": "Tính an toàn rất quan trọng.",
+          "en": "Safety matters a lot."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.guniang",
+      "conceptId": "zh-guniang",
+      "hanzi": "姑娘",
+      "pinyin": "gūniang",
+      "hanViet": "cô nương",
+      "vi": "cô gái",
+      "en": "young woman",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "那个姑娘唱歌很好听。",
+          "pinyin": "Nàge gūniang chànggē hěn hǎotīng.",
+          "vi": "Cô gái đó hát hay.",
+          "en": "That girl sings beautifully."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.xiaohuozi",
+      "conceptId": "zh-xiaohuozi",
+      "hanzi": "小伙子",
+      "pinyin": "xiǎohuǒzi",
+      "hanViet": "tiểu hỏa tử",
+      "vi": "chàng trai",
+      "en": "young man",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个小伙子很能干。",
+          "pinyin": "Zhège xiǎohuǒzi hěn nénggàn.",
+          "vi": "Chàng trai này rất tháo vát.",
+          "en": "This young chap is very capable."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.nenggan",
+      "conceptId": "zh-nenggan",
+      "hanzi": "能干",
+      "pinyin": "nénggàn",
+      "hanViet": "năng cán",
+      "vi": "tháo vát",
+      "en": "capable",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她又聪明又能干。",
+          "pinyin": "Tā yòu cōngming yòu nénggàn.",
+          "vi": "Cô ấy vừa thông minh vừa tháo vát.",
+          "en": "She is clever and capable."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.biyesheng",
+      "conceptId": "zh-biyesheng",
+      "hanzi": "毕业生",
+      "pinyin": "bìyèshēng",
+      "hanViet": "tất nghiệp sinh",
+      "vi": "sinh viên tốt nghiệp",
+      "en": "graduate",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今年的毕业生很多。",
+          "pinyin": "Jīnnián de bìyèshēng hěn duō.",
+          "vi": "Năm nay nhiều người tốt nghiệp.",
+          "en": "There are many graduates this year."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shisheng",
+      "conceptId": "zh-shisheng",
+      "hanzi": "师生",
+      "pinyin": "shīshēng",
+      "hanViet": "sư sinh",
+      "vi": "thầy trò",
+      "en": "teachers and students",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学校师生都参加了。",
+          "pinyin": "Xuéxiào shīshēng dōu cānjiā le.",
+          "vi": "Thầy trò nhà trường đều tham gia.",
+          "en": "All staff and students took part."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.yuanzhang",
+      "conceptId": "zh-yuanzhang",
+      "hanzi": "院长",
+      "pinyin": "yuànzhǎng",
+      "hanViet": "viện trưởng",
+      "vi": "viện trưởng, trưởng khoa",
+      "en": "dean; director",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "院长正在开会。",
+          "pinyin": "Yuànzhǎng zhèngzài kāihuì.",
+          "vi": "Viện trưởng đang họp.",
+          "en": "The director is in a meeting."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.huiyuan",
+      "conceptId": "zh-huiyuan",
+      "hanzi": "会员",
+      "pinyin": "huìyuán",
+      "hanViet": "hội viên",
+      "vi": "hội viên",
+      "en": "member",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "会员可以打折。",
+          "pinyin": "Huìyuán kěyǐ dǎzhé.",
+          "vi": "Hội viên được giảm giá.",
+          "en": "Members get a discount."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zu-2",
+      "conceptId": "zh-zu-2",
+      "hanzi": "组",
+      "pinyin": "zǔ",
+      "hanViet": "tổ",
+      "vi": "tổ, nhóm",
+      "en": "group",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们分为三个组。",
+          "pinyin": "Wǒmen fēnwéi sān gè zǔ.",
+          "vi": "Chúng ta chia ba nhóm.",
+          "en": "We'll split into three groups."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.xiaozu",
+      "conceptId": "zh-xiaozu",
+      "hanzi": "小组",
+      "pinyin": "xiǎozǔ",
+      "hanViet": "tiểu tổ",
+      "vi": "nhóm nhỏ",
+      "en": "small group",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请小组讨论一下。",
+          "pinyin": "Qǐng xiǎozǔ tǎolùn yíxià.",
+          "vi": "Các nhóm thảo luận.",
+          "en": "Discuss in your groups."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.renshu",
+      "conceptId": "zh-renshu",
+      "hanzi": "人数",
+      "pinyin": "rénshù",
+      "hanViet": "nhân số",
+      "vi": "số người",
+      "en": "number of people",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "参加的人数超过了一百。",
+          "pinyin": "Cānjiā de rénshù chāoguò le yìbǎi.",
+          "vi": "Số người tham gia hơn một trăm.",
+          "en": "Over a hundred took part."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.renyuan",
+      "conceptId": "zh-renyuan",
+      "hanzi": "人员",
+      "pinyin": "rényuán",
+      "hanViet": "nhân viên",
+      "vi": "nhân sự",
+      "en": "personnel",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "工作人员很热情。",
+          "pinyin": "Gōngzuò rényuán hěn rèqíng.",
+          "vi": "Nhân viên rất nhiệt tình.",
+          "en": "The staff are very warm."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.sheng-born",
+      "conceptId": "zh-sheng-born",
+      "hanzi": "生",
+      "pinyin": "shēng",
+      "hanViet": "sinh",
+      "vi": "sinh; sống",
+      "en": "to be born; raw",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她生了一个女儿。",
+          "pinyin": "Tā shēng le yí gè nǚ’ér.",
+          "vi": "Cô ấy sinh con gái.",
+          "en": "She had a daughter."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.huo-4",
+      "conceptId": "zh-huo-4",
+      "hanzi": "活",
+      "pinyin": "huó",
+      "hanViet": "hoạt",
+      "vi": "sống",
+      "en": "to live; alive",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这条鱼还活着。",
+          "pinyin": "Zhè tiáo yú hái huó zhe.",
+          "vi": "Con cá này còn sống.",
+          "en": "This fish is still alive."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.si-2",
+      "conceptId": "zh-si-2",
+      "hanzi": "死",
+      "pinyin": "sǐ",
+      "hanViet": "tử",
+      "vi": "chết",
+      "en": "to die",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "花死了。",
+          "pinyin": "Huā sǐ le.",
+          "vi": "Hoa chết rồi.",
+          "en": "The flowers have died."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jiaxiang",
+      "conceptId": "zh-jiaxiang",
+      "hanzi": "家乡",
+      "pinyin": "jiāxiāng",
+      "hanViet": "gia hương",
+      "vi": "quê hương",
+      "en": "hometown",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我很想念我的家乡。",
+          "pinyin": "Wǒ hěn xiǎngniàn wǒ de jiāxiāng.",
+          "vi": "Tôi rất nhớ quê.",
+          "en": "I miss my hometown."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.laojia",
+      "conceptId": "zh-laojia",
+      "hanzi": "老家",
+      "pinyin": "lǎojiā",
+      "hanViet": "lão gia",
+      "vi": "quê nhà",
+      "en": "old home",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "过年我回老家。",
+          "pinyin": "Guònián wǒ huí lǎojiā.",
+          "vi": "Tết tôi về quê.",
+          "en": "I'm going back home for New Year."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.xiangnian",
+      "conceptId": "zh-xiangnian",
+      "hanzi": "想念",
+      "pinyin": "xiǎngniàn",
+      "hanViet": "tưởng niệm (nhớ)",
+      "vi": "nhớ",
+      "en": "to miss",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我想念我的朋友。",
+          "pinyin": "Wǒ xiǎngniàn wǒ de péngyou.",
+          "vi": "Tôi nhớ bạn bè.",
+          "en": "I miss my friends."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.sheng-3",
+      "conceptId": "zh-sheng-3",
+      "hanzi": "省",
+      "pinyin": "shěng",
+      "hanViet": "tỉnh; tiết",
+      "vi": "tỉnh; tiết kiệm",
+      "en": "province; to save",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你是哪个省的人？",
+          "pinyin": "Nǐ shì nǎge shěng de rén?",
+          "vi": "Bạn người tỉnh nào?",
+          "en": "Which province are you from?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shoudu",
+      "conceptId": "zh-shoudu",
+      "hanzi": "首都",
+      "pinyin": "shǒudū",
+      "hanViet": "thủ đô",
+      "vi": "thủ đô",
+      "en": "capital city",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "北京是中国的首都。",
+          "pinyin": "Běijīng shì Zhōngguó de shǒudū.",
+          "vi": "Bắc Kinh là thủ đô Trung Quốc.",
+          "en": "Beijing is the capital of China."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.tu-2",
+      "conceptId": "zh-tu-2",
+      "hanzi": "土",
+      "pinyin": "tǔ",
+      "hanViet": "thổ",
+      "vi": "đất",
+      "en": "soil",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这里的土太干了。",
+          "pinyin": "Zhèlǐ de tǔ tài gān le.",
+          "vi": "Đất ở đây khô quá.",
+          "en": "The soil here is too dry."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shichang",
+      "conceptId": "zh-shichang",
+      "hanzi": "市场",
+      "pinyin": "shìchǎng",
+      "hanViet": "thị trường (chợ)",
+      "vi": "chợ; thị trường",
+      "en": "market",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我早上去市场买菜。",
+          "pinyin": "Wǒ zǎoshang qù shìchǎng mǎi cài.",
+          "vi": "Sáng tôi ra chợ mua rau.",
+          "en": "I go to the market in the morning."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shengyi",
+      "conceptId": "zh-shengyi",
+      "hanzi": "生意",
+      "pinyin": "shēngyi",
+      "hanViet": "sinh ý",
+      "vi": "việc buôn bán",
+      "en": "business",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "最近生意很好。",
+          "pinyin": "Zuìjìn shēngyi hěn hǎo.",
+          "vi": "Dạo này buôn bán tốt.",
+          "en": "Business is good lately."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jia-leave",
+      "conceptId": "zh-jia-leave",
+      "hanzi": "假",
+      "pinyin": "jià",
+      "hanViet": "giả",
+      "vi": "nghỉ phép",
+      "en": "holiday; leave",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我想请三天假。",
+          "pinyin": "Wǒ xiǎng qǐng sān tiān jià.",
+          "vi": "Tôi muốn xin nghỉ ba ngày.",
+          "en": "I'd like three days' leave."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jiari",
+      "conceptId": "zh-jiari",
+      "hanzi": "假日",
+      "pinyin": "jiàrì",
+      "hanViet": "giả nhật",
+      "vi": "ngày nghỉ",
+      "en": "holiday",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "假日里公园人很多。",
+          "pinyin": "Jiàrì lǐ gōngyuán rén hěn duō.",
+          "vi": "Ngày nghỉ công viên đông.",
+          "en": "Parks are crowded on holidays."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jiejiari",
+      "conceptId": "zh-jiejiari",
+      "hanzi": "节假日",
+      "pinyin": "jiéjiàrì",
+      "hanViet": "tiết giả nhật",
+      "vi": "ngày lễ, ngày nghỉ",
+      "en": "public holidays",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "节假日商店不关门。",
+          "pinyin": "Jiéjiàrì shāngdiàn bù guānmén.",
+          "vi": "Ngày lễ cửa hàng vẫn mở.",
+          "en": "Shops don't close on holidays."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.dujia",
+      "conceptId": "zh-dujia",
+      "hanzi": "度假",
+      "pinyin": "dùjià",
+      "hanViet": "độ giả",
+      "vi": "đi nghỉ",
+      "en": "to holiday",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们去海边度假了。",
+          "pinyin": "Tāmen qù hǎibiān dùjià le.",
+          "vi": "Họ đi nghỉ ở biển.",
+          "en": "They have gone to the seaside on holiday."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.waichu",
+      "conceptId": "zh-waichu",
+      "hanzi": "外出",
+      "pinyin": "wàichū",
+      "hanViet": "ngoại xuất",
+      "vi": "đi ra ngoài",
+      "en": "to go out",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "经理外出办事了。",
+          "pinyin": "Jīnglǐ wàichū bànshì le.",
+          "vi": "Quản lý ra ngoài làm việc rồi.",
+          "en": "The manager is out on business."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.hongbao",
+      "conceptId": "zh-hongbao",
+      "hanzi": "红包",
+      "pinyin": "hóngbāo",
+      "hanViet": "hồng bao",
+      "vi": "phong bao lì xì",
+      "en": "red envelope",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "过年的时候孩子们能拿到红包。",
+          "pinyin": "Guònián de shíhou háizimen néng ná dào hóngbāo.",
+          "vi": "Tết trẻ con được lì xì.",
+          "en": "Children get red envelopes at New Year."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.qingzhu",
+      "conceptId": "zh-qingzhu",
+      "hanzi": "庆祝",
+      "pinyin": "qìngzhù",
+      "hanViet": "khánh chúc",
+      "vi": "ăn mừng",
+      "en": "to celebrate",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们一起庆祝他的生日。",
+          "pinyin": "Wǒmen yìqǐ qìngzhù tā de shēngrì.",
+          "vi": "Cùng mừng sinh nhật anh ấy.",
+          "en": "Let's celebrate his birthday together."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zhuhe",
+      "conceptId": "zh-zhuhe",
+      "hanzi": "祝贺",
+      "pinyin": "zhùhè",
+      "hanViet": "chúc hạ",
+      "vi": "chúc mừng",
+      "en": "to congratulate",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "祝贺你毕业了！",
+          "pinyin": "Zhùhè nǐ bìyè le!",
+          "vi": "Chúc mừng bạn tốt nghiệp!",
+          "en": "Congratulations on graduating!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.putong",
+      "conceptId": "zh-putong",
+      "hanzi": "普通",
+      "pinyin": "pǔtōng",
+      "hanViet": "phổ thông",
+      "vi": "bình thường",
+      "en": "ordinary",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他是一个普通的工人。",
+          "pinyin": "Tā shì yí gè pǔtōng de gōngrén.",
+          "vi": "Anh ấy là công nhân bình thường.",
+          "en": "He is an ordinary worker."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.putonghua",
+      "conceptId": "zh-putonghua",
+      "hanzi": "普通话",
+      "pinyin": "pǔtōnghuà",
+      "hanViet": "phổ thông thoại",
+      "vi": "tiếng phổ thông",
+      "en": "Mandarin",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请说普通话。",
+          "pinyin": "Qǐng shuō pǔtōnghuà.",
+          "vi": "Xin nói tiếng phổ thông.",
+          "en": "Please speak Mandarin."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.fanyi",
+      "conceptId": "zh-fanyi",
+      "hanzi": "翻译",
+      "pinyin": "fānyì",
+      "hanViet": "phiên dịch",
+      "vi": "dịch; người dịch",
+      "en": "to translate",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请把这个句子翻译一下。",
+          "pinyin": "Qǐng bǎ zhège jùzi fānyì yíxià.",
+          "vi": "Dịch câu này giúp tôi.",
+          "en": "Please translate this sentence."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jiaozuo",
+      "conceptId": "zh-jiaozuo",
+      "hanzi": "叫作",
+      "pinyin": "jiàozuò",
+      "hanViet": "khiếu tác",
+      "vi": "gọi là",
+      "en": "to be called",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这种水果叫作什么？",
+          "pinyin": "Zhè zhǒng shuǐguǒ jiàozuò shénme?",
+          "vi": "Loại quả này gọi là gì?",
+          "en": "What is this fruit called?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shaojian",
+      "conceptId": "zh-shaojian",
+      "hanzi": "少见",
+      "pinyin": "shǎojiàn",
+      "hanViet": "thiểu kiến",
+      "vi": "hiếm gặp",
+      "en": "rare",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这么大的雪很少见。",
+          "pinyin": "Zhème dà de xuě hěn shǎojiàn.",
+          "vi": "Tuyết to thế hiếm gặp.",
+          "en": "Snow this heavy is unusual."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.ru",
+      "conceptId": "zh-ru",
+      "hanzi": "入",
+      "pinyin": "rù",
+      "hanViet": "nhập",
+      "vi": "vào",
+      "en": "to enter",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请从东门入。",
+          "pinyin": "Qǐng cóng dōng mén rù.",
+          "vi": "Mời vào từ cửa đông.",
+          "en": "Please enter by the east gate."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.ruxue",
+      "conceptId": "zh-ruxue",
+      "hanzi": "入学",
+      "pinyin": "rùxué",
+      "hanViet": "nhập học",
+      "vi": "nhập học",
+      "en": "to enrol",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "九月新生入学。",
+          "pinyin": "Jiǔyuè xīnshēng rùxué.",
+          "vi": "Tháng chín tân sinh viên nhập học.",
+          "en": "New students enrol in September."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.baokao",
+      "conceptId": "zh-baokao",
+      "hanzi": "报考",
+      "pinyin": "bàokǎo",
+      "hanViet": "báo khảo",
+      "vi": "đăng ký thi",
+      "en": "to apply to sit an exam",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他打算报考研究生。",
+          "pinyin": "Tā dǎsuàn bàokǎo yánjiūshēng.",
+          "vi": "Anh ấy định thi cao học.",
+          "en": "He plans to sit the postgraduate exam."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.kaosheng",
+      "conceptId": "zh-kaosheng",
+      "hanzi": "考生",
+      "pinyin": "kǎoshēng",
+      "hanViet": "khảo sinh",
+      "vi": "thí sinh",
+      "en": "candidate",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "考生请提前进入考场。",
+          "pinyin": "Kǎoshēng qǐng tíqián jìnrù kǎochǎng.",
+          "vi": "Thí sinh vào phòng thi sớm.",
+          "en": "Candidates should enter the hall early."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.huiyi-2",
+      "conceptId": "zh-huiyi-2",
+      "hanzi": "回忆",
+      "pinyin": "huíyì",
+      "hanViet": "hồi ức",
+      "vi": "kỷ niệm, nhớ lại",
+      "en": "memory",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "照片让我回忆起很多事。",
+          "pinyin": "Zhàopiàn ràng wǒ huíyì qǐ hěn duō shì.",
+          "vi": "Ảnh làm tôi nhớ lại nhiều chuyện.",
+          "en": "The photos bring back many things."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk4.g.xing",
+      "title": {
+        "vi": "Hậu tố 性, 者, 员",
+        "en": "Suffixes 性 / 者 / 员"
+      },
+      "pattern": "tính từ/động từ + 性 (tính chất) · động từ + 者 (người làm) · danh từ + 员 (thành viên)",
+      "explain": {
+        "vi": "Biết hậu tố giúp đoán nghĩa từ mới: 安全性 (tính an toàn), 读者 (người đọc), 会员 (hội viên).",
+        "en": "Suffixes help you guess new words."
+      },
+      "examples": [
+        {
+          "text": "学校的老师和管理人员都来了。",
+          "pinyin": "Xuéxiào de lǎoshī hé guǎnlǐ rényuán dōu lái le.",
+          "vi": "Giáo viên và cán bộ quản lý đều đến.",
+          "en": "Teachers and administrators all came."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "这本书的作",
+          "after": "很有名。",
+          "answer": "者",
+          "options": [
+            "者",
+            "员",
+            "性"
+          ],
+          "vi": "Tác giả cuốn này rất nổi tiếng.",
+          "en": "The author of this book is famous."
+        },
+        {
+          "type": "order",
+          "text": "他是这家健身房的会员。",
+          "vi": "Anh ấy là hội viên phòng tập này.",
+          "en": "He is a member of this gym."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk4.g.jiaozuo",
+      "title": {
+        "vi": "Giải thích tên gọi: … 叫作 …",
+        "en": "Naming: 叫作"
+      },
+      "pattern": "A + 叫作 + B · 把 A 叫作 B",
+      "explain": {
+        "vi": "Dùng để định nghĩa hoặc giới thiệu tên gọi của một sự vật.",
+        "en": "Define or name something."
+      },
+      "examples": [
+        {
+          "text": "中国人把父亲的母亲叫作奶奶。",
+          "pinyin": "Zhōngguórén bǎ fùqīn de mǔqīn jiàozuò nǎinai.",
+          "vi": "Người Trung Quốc gọi mẹ của bố là nãinai.",
+          "en": "The Chinese call a father’s mother nǎinai."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "大家把他",
+          "after": "“小老师”。",
+          "answer": "叫作",
+          "options": [
+            "叫作",
+            "变成",
+            "当作"
+          ],
+          "vi": "Mọi người gọi cậu ấy là \"thầy nhỏ\".",
+          "en": "Everyone calls him \"little teacher\"."
+        },
+        {
+          "type": "order",
+          "text": "这种菜叫作什么？",
+          "vi": "Món này gọi là gì?",
+          "en": "What is this dish called?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk4.g.zhuhe",
+      "title": {
+        "vi": "Chúc tụng: 祝 và 祝贺",
+        "en": "Wishing and congratulating"
+      },
+      "pattern": "祝 + người + điều mong · 祝贺 + người + việc đã đạt",
+      "explain": {
+        "vi": "祝 dùng cho điều sắp tới (祝你顺利); 祝贺 dùng cho điều đã đạt (祝贺你毕业).",
+        "en": "祝 looks forward; 祝贺 marks an achievement."
+      },
+      "examples": [
+        {
+          "text": "祝贺你获得了奖学金！",
+          "pinyin": "Zhùhè nǐ huòdé le jiǎngxuéjīn!",
+          "vi": "Chúc mừng bạn được học bổng!",
+          "en": "Congratulations on your scholarship!"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "你旅行愉快！",
+          "answer": "祝",
+          "options": [
+            "祝",
+            "祝贺",
+            "庆祝"
+          ],
+          "vi": "Chúc bạn đi chơi vui!",
+          "en": "Have a lovely trip!"
+        },
+        {
+          "type": "order",
+          "text": "祝贺你们队赢了比赛！",
+          "vi": "Chúc mừng đội bạn thắng trận!",
+          "en": "Congratulations on your team's win!"
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk4.r.guonian",
+      "title": {
+        "vi": "Bài đọc: Về quê ăn Tết",
+        "en": "Reading: Home for New Year"
+      },
+      "lines": [
+        {
+          "text": "过年是中国人最重要的节日。",
+          "pinyin": "Guònián shì Zhōngguórén zuì zhòngyào de jiérì.",
+          "vi": "Tết là ngày lễ quan trọng nhất của người Trung Quốc.",
+          "en": "New Year is the most important festival for the Chinese."
+        },
+        {
+          "text": "很多在外面工作的青年都要回老家。",
+          "pinyin": "Hěn duō zài wàimiàn gōngzuò de qīngnián dōu yào huí lǎojiā.",
+          "vi": "Nhiều thanh niên đi làm xa đều về quê.",
+          "en": "Many young people working away go home."
+        },
+        {
+          "text": "一家人在一起庆祝，孩子们还能拿到红包。",
+          "pinyin": "Yìjiārén zài yìqǐ qìngzhù, háizimen hái néng ná dào hóngbāo.",
+          "vi": "Cả nhà quây quần ăn mừng, trẻ con được lì xì.",
+          "en": "Families celebrate together and children get red envelopes."
+        },
+        {
+          "text": "对很多人来说，这是童年最美好的回忆。",
+          "pinyin": "Duì hěn duō rén lái shuō, zhè shì tóngnián zuì měihǎo de huíyì.",
+          "vi": "Với nhiều người, đó là kỷ niệm đẹp nhất tuổi thơ.",
+          "en": "For many it is the best memory of childhood."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Thanh niên đi làm xa làm gì dịp Tết?",
+            "en": "What do young workers do at New Year?"
+          },
+          "options": [
+            {
+              "vi": "Về quê",
+              "en": "Go home"
+            },
+            {
+              "vi": "Đi làm thêm",
+              "en": "Work extra"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Trẻ con nhận được gì?",
+            "en": "What do children receive?"
+          },
+          "options": [
+            {
+              "vi": "Lì xì",
+              "en": "Red envelopes"
+            },
+            {
+              "vi": "Vé xem phim",
+              "en": "Cinema tickets"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
