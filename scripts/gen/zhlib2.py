@@ -10,7 +10,7 @@ POS = {'n': 'noun', 'v': 'verb', 'a': 'adjective', 'adv': 'adverb', 'p': 'phrase
 FIX = {'长得': ['zhǎng', 'de'], '还给': ['huán', 'gěi'], '睡着': ['shuì', 'zháo'], '长大': ['zhǎng', 'dà']}
 RISKY = set('得重行乐便种处调差应着背朝切传倒量藏曾占转弹率系血降')
 _D = {w['simplified']: w for w in json.load(open(os.path.join(ROOT, 'reference/zh/hsk/complete.json')))}
-PUNCT = {'，': ',', '。': '.', '？': '?', '！': '!', '：': ':', '；': ';', '、': ',', '“': '"', '”': '"', '（': '(', '）': ')', '《': '"', '》': '"', '…': '…', '—': '—'}
+PUNCT = {'，': ',', '。': '.', '？': '?', '！': '!', '：': ',', '；': ',', '、': ',', '“': '"', '”': '"', '（': '(', '）': ')', '《': '"', '》': '"', '…': '…', '—': '—'}
 
 
 def _base(s):
@@ -24,7 +24,7 @@ def _toneless(s):
 def dict_syl(w):
     forms = _D[w]['forms']
     f = next((f for f in forms if not f['transcriptions']['pinyin'][0].isupper()), forms[0])
-    return f['transcriptions']['pinyin'].split()
+    return f['transcriptions']['pinyin'].replace('u:', 'ü').replace('r5', 'r').split()
 
 
 def segment(text, extra):
