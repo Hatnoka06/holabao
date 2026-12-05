@@ -1,0 +1,1334 @@
+{
+  "id": "zh.hsk5.u23",
+  "lang": "zh",
+  "level": 5,
+  "unit": 23,
+  "title": {
+    "vi": "Thời gian và thay đổi",
+    "en": "Time and change"
+  },
+  "words": [
+    {
+      "id": "zh.hsk5.dangnian",
+      "conceptId": "zh-dangnian",
+      "hanzi": "当年",
+      "pinyin": "dāngnián",
+      "hanViet": "đương niên",
+      "vi": "năm đó",
+      "en": "back then",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "当年我才十岁。",
+          "pinyin": "Dāngnián wǒ cái shí suì.",
+          "vi": "Năm đó tôi mới mười tuổi.",
+          "en": "I was only ten back then."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dangqian",
+      "conceptId": "zh-dangqian",
+      "hanzi": "当前",
+      "pinyin": "dāngqián",
+      "hanViet": "đương tiền",
+      "vi": "hiện nay",
+      "en": "at present",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "当前最重要的是安全。",
+          "pinyin": "Dāngqián zuì zhòngyào de shì ānquán.",
+          "vi": "Hiện quan trọng nhất là an toàn.",
+          "en": "Safety comes first at present."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jinnianlai",
+      "conceptId": "zh-jinnianlai",
+      "hanzi": "近年来",
+      "pinyin": "jìnniánlái",
+      "hanViet": "cận niên lai",
+      "vi": "những năm gần đây",
+      "en": "in recent years",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "近年来这里变化很大。",
+          "pinyin": "Jìnniánlái zhèlǐ biànhuà hěn dà.",
+          "vi": "Mấy năm nay nơi đây đổi nhiều.",
+          "en": "It has changed a lot in recent years."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jinqi",
+      "conceptId": "zh-jinqi",
+      "hanzi": "近期",
+      "pinyin": "jìnqī",
+      "hanViet": "cận kỳ",
+      "vi": "thời gian gần đây",
+      "en": "near term",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公司近期没有招聘计划。",
+          "pinyin": "Gōngsī jìnqī méiyǒu zhāopìn jìhuà.",
+          "vi": "Gần đây công ty chưa định tuyển.",
+          "en": "No hiring is planned for now."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jinri",
+      "conceptId": "zh-jinri",
+      "hanzi": "近日",
+      "pinyin": "jìnrì",
+      "hanViet": "cận nhật",
+      "vi": "mấy ngày nay",
+      "en": "recently",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "近日天气很热。",
+          "pinyin": "Jìnrì tiānqì hěn rè.",
+          "vi": "Mấy hôm nay nóng.",
+          "en": "It has been hot of late."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jinri-2",
+      "conceptId": "zh-jinri-2",
+      "hanzi": "今日",
+      "pinyin": "jīnrì",
+      "hanViet": "kim nhật",
+      "vi": "hôm nay",
+      "en": "today (formal)",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今日商店休息。",
+          "pinyin": "Jīnrì shāngdiàn xiūxi.",
+          "vi": "Hôm nay tiệm nghỉ.",
+          "en": "The shop is closed today."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.nianchu",
+      "conceptId": "zh-nianchu",
+      "hanzi": "年初",
+      "pinyin": "niánchū",
+      "hanViet": "niên sơ",
+      "vi": "đầu năm",
+      "en": "start of year",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他年初换了工作。",
+          "pinyin": "Tā niánchū huàn le gōngzuò.",
+          "vi": "Đầu năm anh đổi việc.",
+          "en": "He changed jobs early in the year."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.niandai",
+      "conceptId": "zh-niandai",
+      "hanzi": "年代",
+      "pinyin": "niándài",
+      "hanViet": "niên đại",
+      "vi": "thập niên",
+      "en": "decade, era",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是八十年代的歌。",
+          "pinyin": "Zhè shì bā shí niándài de gē.",
+          "vi": "Đây là bài hát thập niên 80.",
+          "en": "This is a song from the eighties."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.nianji-2",
+      "conceptId": "zh-nianji-2",
+      "hanzi": "年纪",
+      "pinyin": "niánjì",
+      "hanViet": "niên kỷ",
+      "vi": "tuổi tác",
+      "en": "age",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "爷爷年纪大了。",
+          "pinyin": "Yéye niánjì dà le.",
+          "vi": "Ông đã cao tuổi.",
+          "en": "Grandpa is getting old."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shichang-2",
+      "conceptId": "zh-shichang-2",
+      "hanzi": "时常",
+      "pinyin": "shícháng",
+      "hanViet": "thời thường",
+      "vi": "thường hay",
+      "en": "often",
+      "pos": "adverb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我时常想起他。",
+          "pinyin": "Wǒ shícháng xiǎngqǐ tā.",
+          "vi": "Tôi hay nhớ anh ấy.",
+          "en": "I often think of him."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shike",
+      "conceptId": "zh-shike",
+      "hanzi": "时刻",
+      "pinyin": "shíkè",
+      "hanViet": "thời khắc",
+      "vi": "thời khắc",
+      "en": "moment",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是一个重要的时刻。",
+          "pinyin": "Zhè shì yí gè zhòngyào de shíkè.",
+          "vi": "Đây là thời khắc quan trọng.",
+          "en": "This is an important moment."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shiqi",
+      "conceptId": "zh-shiqi",
+      "hanzi": "时期",
+      "pinyin": "shíqī",
+      "hanViet": "thời kỳ",
+      "vi": "thời kỳ",
+      "en": "period",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "那是他最困难的时期。",
+          "pinyin": "Nà shì tā zuì kùnnan de shíqī.",
+          "vi": "Đó là thời kỳ khó khăn nhất của anh.",
+          "en": "That was his hardest period."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shicha",
+      "conceptId": "zh-shicha",
+      "hanzi": "时差",
+      "pinyin": "shíchā",
+      "hanViet": "thời sai",
+      "vi": "chênh lệch múi giờ",
+      "en": "time difference",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我还没适应时差。",
+          "pinyin": "Wǒ hái méi shìyìng shíchā.",
+          "vi": "Tôi chưa quen múi giờ.",
+          "en": "I haven't got over the jet lag."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.qijian",
+      "conceptId": "zh-qijian",
+      "hanzi": "期间",
+      "pinyin": "qījiān",
+      "hanViet": "kỳ gian",
+      "vi": "trong thời gian",
+      "en": "period, during",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "假期期间图书馆开放。",
+          "pinyin": "Jiàqī qījiān túshūguǎn kāifàng.",
+          "vi": "Trong kỳ nghỉ thư viện mở.",
+          "en": "The library opens during the holiday."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jidu",
+      "conceptId": "zh-jidu",
+      "hanzi": "季度",
+      "pinyin": "jìdù",
+      "hanViet": "quý độ",
+      "vi": "quý",
+      "en": "quarter",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "第一季度销量不错。",
+          "pinyin": "Dìyī jìdù xiāoliàng búcuò.",
+          "vi": "Quý một bán khá.",
+          "en": "First-quarter sales were good."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jie-5",
+      "conceptId": "zh-jie-5",
+      "hanzi": "届",
+      "pinyin": "jiè",
+      "hanViet": "giới",
+      "vi": "khóa, lần",
+      "en": "session, year (of graduates)",
+      "pos": "measure",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他是上一届的毕业生。",
+          "pinyin": "Tā shì shàng yí jiè de bìyèshēng.",
+          "vi": "Anh là sinh viên khóa trước.",
+          "en": "He graduated the year before."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.changjiu",
+      "conceptId": "zh-changjiu",
+      "hanzi": "长久",
+      "pinyin": "chángjiǔ",
+      "hanViet": "trường cửu",
+      "vi": "lâu dài",
+      "en": "long-lasting",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这不是长久的办法。",
+          "pinyin": "Zhè bú shì chángjiǔ de bànfǎ.",
+          "vi": "Đây không phải kế lâu dài.",
+          "en": "This is no long-term solution."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.changyuan",
+      "conceptId": "zh-changyuan",
+      "hanzi": "长远",
+      "pinyin": "chángyuǎn",
+      "hanViet": "trường viễn",
+      "vi": "lâu dài",
+      "en": "long-range",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "做事要有长远的打算。",
+          "pinyin": "Zuò shì yào yǒu chángyuǎn de dǎsuàn.",
+          "vi": "Làm gì cũng nên tính xa.",
+          "en": "Plan for the long run."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.linshi",
+      "conceptId": "zh-linshi",
+      "hanzi": "临时",
+      "pinyin": "línshí",
+      "hanViet": "lâm thời",
+      "vi": "tạm thời",
+      "en": "temporary; at short notice",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他临时有事，来不了了。",
+          "pinyin": "Tā línshí yǒushì, lái bù liǎo liǎo.",
+          "vi": "Anh bận đột xuất, không đến được.",
+          "en": "Something came up and he can't make it."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shizhong",
+      "conceptId": "zh-shizhong",
+      "hanzi": "始终",
+      "pinyin": "shǐzhōng",
+      "hanViet": "thủy chung",
+      "vi": "từ đầu đến cuối",
+      "en": "all along",
+      "pos": "adverb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他始终没有放弃。",
+          "pinyin": "Tā shǐzhōng méiyǒu fàngqì.",
+          "vi": "Anh trước sau không bỏ.",
+          "en": "He never gave up."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xianhou",
+      "conceptId": "zh-xianhou",
+      "hanzi": "先后",
+      "pinyin": "xiānhòu",
+      "hanViet": "tiên hậu",
+      "vi": "lần lượt trước sau",
+      "en": "successively",
+      "pos": "adverb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他先后去过三个国家。",
+          "pinyin": "Tā xiānhòu qù guò sān gè guójiā.",
+          "vi": "Anh lần lượt đến ba nước.",
+          "en": "He visited three countries in turn."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.lianxu",
+      "conceptId": "zh-lianxu",
+      "hanzi": "连续",
+      "pinyin": "liánxù",
+      "hanViet": "liên tục",
+      "vi": "liên tục",
+      "en": "continuous",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "连续下了三天雨。",
+          "pinyin": "Liánxù xià le sān tiān yǔ.",
+          "vi": "Mưa ba ngày liền.",
+          "en": "It rained three days running."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tingliu",
+      "conceptId": "zh-tingliu",
+      "hanzi": "停留",
+      "pinyin": "tíngliú",
+      "hanViet": "đình lưu",
+      "vi": "dừng lại",
+      "en": "to stay, stop over",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们在上海停留了两天。",
+          "pinyin": "Wǒmen zài shàng hǎi tíngliú le liǎng tiān.",
+          "vi": "Chúng tôi ở lại Thượng Hải hai ngày.",
+          "en": "We stopped two days in Shanghai."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yanchang-2",
+      "conceptId": "zh-yanchang-2",
+      "hanzi": "延长",
+      "pinyin": "yáncháng",
+      "hanViet": "diên trường",
+      "vi": "kéo dài",
+      "en": "to extend",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "营业时间延长了。",
+          "pinyin": "Yíngyè shíjiān yáncháng le.",
+          "vi": "Giờ mở cửa được kéo dài.",
+          "en": "Opening hours have been extended."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.suoduan",
+      "conceptId": "zh-suoduan",
+      "hanzi": "缩短",
+      "pinyin": "suōduǎn",
+      "hanViet": "súc đoản",
+      "vi": "rút ngắn",
+      "en": "to shorten",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "高铁缩短了两地的时间。",
+          "pinyin": "Gāotiě suōduǎn le liǎng dì de shíjiān.",
+          "vi": "Tàu cao tốc rút ngắn thời gian.",
+          "en": "High-speed rail has cut the journey."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.suoxiao",
+      "conceptId": "zh-suoxiao",
+      "hanzi": "缩小",
+      "pinyin": "suōxiǎo",
+      "hanViet": "súc tiểu",
+      "vi": "thu nhỏ",
+      "en": "to shrink",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "两地的差距缩小了。",
+          "pinyin": "Liǎng dì de chājù suōxiǎo le.",
+          "vi": "Khoảng cách hai nơi thu hẹp.",
+          "en": "The gap has narrowed."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jiasu",
+      "conceptId": "zh-jiasu",
+      "hanzi": "加速",
+      "pinyin": "jiāsù",
+      "hanViet": "gia tốc",
+      "vi": "tăng tốc",
+      "en": "to speed up",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "经济发展在加速。",
+          "pinyin": "Jīngjì fāzhǎn zài jiāsù.",
+          "vi": "Kinh tế phát triển nhanh lên.",
+          "en": "Growth is accelerating."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.huanman",
+      "conceptId": "zh-huanman",
+      "hanzi": "缓慢",
+      "pinyin": "huǎnmàn",
+      "hanViet": "hoãn mạn",
+      "vi": "chậm chạp",
+      "en": "slow",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "老人走路很缓慢。",
+          "pinyin": "Lǎorén zǒulù hěn huǎnmàn.",
+          "vi": "Cụ đi chậm rãi.",
+          "en": "The old man walks slowly."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xunsu",
+      "conceptId": "zh-xunsu",
+      "hanzi": "迅速",
+      "pinyin": "xùnsù",
+      "hanViet": "tấn tốc",
+      "vi": "nhanh chóng",
+      "en": "rapid",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "城市发展得很迅速。",
+          "pinyin": "Chéngshì fāzhǎn de hěn xùnsù.",
+          "vi": "Thành phố phát triển nhanh.",
+          "en": "The city is developing fast."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yidong",
+      "conceptId": "zh-yidong",
+      "hanzi": "移动",
+      "pinyin": "yídòng",
+      "hanViet": "di động",
+      "vi": "di chuyển",
+      "en": "to move",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请不要移动这些东西。",
+          "pinyin": "Qǐng búyào yídòng zhèxiē dōngxī.",
+          "vi": "Đừng xê dịch đồ này.",
+          "en": "Please don't move these things."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yi-4",
+      "conceptId": "zh-yi-4",
+      "hanzi": "移",
+      "pinyin": "yí",
+      "hanViet": "di",
+      "vi": "dời",
+      "en": "to shift",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "把桌子移到窗边。",
+          "pinyin": "Bǎ zhuōzi yí dào chuāng biān.",
+          "vi": "Dời bàn ra cửa sổ.",
+          "en": "Move the table to the window."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shangsheng",
+      "conceptId": "zh-shangsheng",
+      "hanzi": "上升",
+      "pinyin": "shàngshēng",
+      "hanViet": "thượng thăng",
+      "vi": "tăng lên",
+      "en": "to rise",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "气温开始上升。",
+          "pinyin": "Qìwēn kāishǐ shàngshēng.",
+          "vi": "Nhiệt độ bắt đầu tăng.",
+          "en": "Temperatures are rising."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shangxia",
+      "conceptId": "zh-shangxia",
+      "hanzi": "上下",
+      "pinyin": "shàngxià",
+      "hanViet": "thượng hạ",
+      "vi": "trên dưới",
+      "en": "up and down; about",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "全家上下都很高兴。",
+          "pinyin": "Quánjiā shàngxià dōu hěn gāoxìng.",
+          "vi": "Cả nhà trên dưới đều vui.",
+          "en": "The whole family were delighted."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tisheng",
+      "conceptId": "zh-tisheng",
+      "hanzi": "提升",
+      "pinyin": "tíshēng",
+      "hanViet": "đề thăng",
+      "vi": "nâng cao",
+      "en": "to raise, promote",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "培训能提升能力。",
+          "pinyin": "Péixùn néng tíshēng nénglì.",
+          "vi": "Tập huấn nâng năng lực.",
+          "en": "Training raises ability."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.gaijin",
+      "conceptId": "zh-gaijin",
+      "hanzi": "改进",
+      "pinyin": "gǎijìn",
+      "hanViet": "cải tiến",
+      "vi": "cải tiến",
+      "en": "to improve",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们要改进工作方法。",
+          "pinyin": "Wǒmen yào gǎijìn gōngzuò fāngfǎ.",
+          "vi": "Phải cải tiến cách làm.",
+          "en": "We must improve our methods."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.gaige",
+      "conceptId": "zh-gaige",
+      "hanzi": "改革",
+      "pinyin": "gǎigé",
+      "hanViet": "cải cách",
+      "vi": "cải cách",
+      "en": "reform",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "教育改革很重要。",
+          "pinyin": "Jiàoyù gǎigé hěn zhòngyào.",
+          "vi": "Cải cách giáo dục quan trọng.",
+          "en": "Education reform matters."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.gaizheng",
+      "conceptId": "zh-gaizheng",
+      "hanzi": "改正",
+      "pinyin": "gǎizhèng",
+      "hanViet": "cải chính",
+      "vi": "sửa chữa",
+      "en": "to correct",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请改正错误。",
+          "pinyin": "Qǐng gǎizhèng cuòwù.",
+          "vi": "Hãy sửa lỗi.",
+          "en": "Please correct the mistakes."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.genghuan",
+      "conceptId": "zh-genghuan",
+      "hanzi": "更换",
+      "pinyin": "gēnghuàn",
+      "hanViet": "canh hoán",
+      "vi": "thay",
+      "en": "to replace",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "电池该更换了。",
+          "pinyin": "Diànchí gāi gēnghuàn le.",
+          "vi": "Phải thay pin rồi.",
+          "en": "The battery needs replacing."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xiugai",
+      "conceptId": "zh-xiugai",
+      "hanzi": "修改",
+      "pinyin": "xiūgǎi",
+      "hanViet": "tu cải",
+      "vi": "sửa đổi",
+      "en": "to revise",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "论文还要修改。",
+          "pinyin": "Lùnwén hái yào xiūgǎi.",
+          "vi": "Luận văn còn phải sửa.",
+          "en": "The thesis needs revising."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tiaozheng",
+      "conceptId": "zh-tiaozheng",
+      "hanzi": "调整",
+      "pinyin": "tiáozhěng",
+      "hanViet": "điều chỉnh",
+      "vi": "điều chỉnh",
+      "en": "to adjust",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们调整了计划。",
+          "pinyin": "Wǒmen tiáozhěng le jìhuà.",
+          "vi": "Chúng tôi chỉnh kế hoạch.",
+          "en": "We have adjusted the plan."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.diao-2",
+      "conceptId": "zh-diao-2",
+      "hanzi": "调",
+      "pinyin": "diào",
+      "hanViet": "điều",
+      "vi": "chỉnh; pha",
+      "en": "to adjust; to mix",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请把空调温度调高一点。",
+          "pinyin": "Qǐng bǎ kōngdiào wēndù tiáo gāo yì diǎn.",
+          "vi": "Chỉnh điều hòa cao lên chút.",
+          "en": "Turn the air-con up a bit."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.biandong",
+      "conceptId": "zh-biandong",
+      "hanzi": "变动",
+      "pinyin": "biàndòng",
+      "hanViet": "biến động",
+      "vi": "thay đổi",
+      "en": "change",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "时间有一些变动。",
+          "pinyin": "Shíjiān yǒuyìxiē biàndòng.",
+          "vi": "Giờ giấc có thay đổi.",
+          "en": "There are some changes to the times."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhuanbian",
+      "conceptId": "zh-zhuanbian",
+      "hanzi": "转变",
+      "pinyin": "zhuǎnbiàn",
+      "hanViet": "chuyển biến",
+      "vi": "chuyển biến",
+      "en": "to transform",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的态度转变了。",
+          "pinyin": "Tā de tàidu zhuǎnbiàn le.",
+          "vi": "Thái độ anh đã đổi.",
+          "en": "His attitude has changed."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.hua-4",
+      "conceptId": "zh-hua-4",
+      "hanzi": "化",
+      "pinyin": "huā",
+      "hanViet": "hóa",
+      "vi": "hóa (hậu tố)",
+      "en": "-ise, -isation",
+      "pos": "other",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "城市绿化越来越好。",
+          "pinyin": "Chéngshì lǜhuà yuèláiyuè hǎo.",
+          "vi": "Cây xanh đô thị ngày càng tốt.",
+          "en": "The city is greener and greener."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.sheng-5",
+      "conceptId": "zh-sheng-5",
+      "hanzi": "升",
+      "pinyin": "shēng",
+      "hanViet": "thăng",
+      "vi": "lên",
+      "en": "to rise",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "太阳从东边升起来。",
+          "pinyin": "Tàiyang cóng dōngbian shēng qǐlai.",
+          "vi": "Mặt trời mọc đằng đông.",
+          "en": "The sun rises in the east."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xiaoshi-2",
+      "conceptId": "zh-xiaoshi-2",
+      "hanzi": "消失",
+      "pinyin": "xiāoshī",
+      "hanViet": "tiêu thất",
+      "vi": "biến mất",
+      "en": "to vanish",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他消失在人群中。",
+          "pinyin": "Tā xiāoshī zài rénqún zhōng.",
+          "vi": "Anh mất hút trong đám đông.",
+          "en": "He vanished into the crowd."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.cunzai",
+      "conceptId": "zh-cunzai",
+      "hanzi": "存在",
+      "pinyin": "cúnzài",
+      "hanViet": "tồn tại",
+      "vi": "tồn tại",
+      "en": "to exist",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个问题仍然存在。",
+          "pinyin": "Zhè ge wèntí réngrán cúnzài.",
+          "vi": "Vấn đề vẫn còn đó.",
+          "en": "The problem still exists."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.baochi",
+      "conceptId": "zh-baochi",
+      "hanzi": "保持",
+      "pinyin": "bǎochí",
+      "hanViet": "bảo trì",
+      "vi": "duy trì",
+      "en": "to maintain",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请保持安静。",
+          "pinyin": "Qǐng bǎochí ānjìng.",
+          "vi": "Xin giữ yên lặng.",
+          "en": "Please keep quiet."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.weichi",
+      "conceptId": "zh-weichi",
+      "hanzi": "维持",
+      "pinyin": "wéichí",
+      "hanViet": "duy trì",
+      "vi": "giữ",
+      "en": "to keep up",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他靠打工维持生活。",
+          "pinyin": "Tā kào dǎgōng wéichí shēnghuó.",
+          "vi": "Anh làm thuê để sống.",
+          "en": "He gets by on casual work."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.guding",
+      "conceptId": "zh-guding",
+      "hanzi": "固定",
+      "pinyin": "gùdìng",
+      "hanViet": "cố định",
+      "vi": "cố định",
+      "en": "fixed",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他没有固定的工作。",
+          "pinyin": "Tā méiyǒu gùdìng de gōngzuò.",
+          "vi": "Anh không có việc ổn định.",
+          "en": "He has no fixed job."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk5.g.yi-lai",
+      "title": {
+        "vi": "…以来",
+        "en": "since"
+      },
+      "pattern": "自从/从 + 时间点 + 以来",
+      "explain": {
+        "vi": "\"Từ… đến nay\".",
+        "en": "Ever since."
+      },
+      "examples": [
+        {
+          "text": "今年以来，天气一直很好。",
+          "pinyin": "Jīnnián yǐlái, tiānqì yìzhí hěn hǎo.",
+          "vi": "Từ đầu năm trời đẹp.",
+          "en": "The weather has been fine all year."
+        },
+        {
+          "text": "开业以来，客人很多。",
+          "pinyin": "Kāiyè yǐlái, kèrén hěn duō.",
+          "vi": "Từ khi khai trương khách đông.",
+          "en": "It has been busy since opening."
+        },
+        {
+          "text": "毕业以来，我们没见过面。",
+          "pinyin": "Bìyè yǐlái, wǒmen méi jiànguò miàn.",
+          "vi": "Từ tốt nghiệp ta chưa gặp lại.",
+          "en": "We haven't met since graduating."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "改革",
+          "after": "，生活好了很多。",
+          "answer": "以来",
+          "options": [
+            "以来",
+            "以后来",
+            "过来"
+          ],
+          "vi": "Từ cải cách đến nay đời sống khá hơn.",
+          "en": "Life has improved greatly since the reform."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "搬家以来，他睡得很好。",
+          "answer": "自从",
+          "options": [
+            "自从",
+            "自动",
+            "自己的"
+          ],
+          "vi": "Từ khi chuyển nhà anh ngủ ngon.",
+          "en": "He's slept well since moving."
+        },
+        {
+          "type": "cloze",
+          "before": "三年以来，价格一直在",
+          "after": "。",
+          "answer": "上涨",
+          "options": [
+            "上涨",
+            "上班",
+            "上当"
+          ],
+          "vi": "Ba năm nay giá cứ tăng.",
+          "en": "Prices have risen for three years."
+        },
+        {
+          "type": "order",
+          "text": "成立以来，公司发展得很快。",
+          "vi": "Từ khi thành lập công ty phát triển nhanh.",
+          "en": "The firm has grown fast since its founding."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.zai-qijian",
+      "title": {
+        "vi": "在…期间",
+        "en": "during"
+      },
+      "pattern": "在 + N/V + 期间",
+      "explain": {
+        "vi": "\"Trong thời gian\".",
+        "en": "In the course of."
+      },
+      "examples": [
+        {
+          "text": "在旅行期间，我认识了他。",
+          "pinyin": "Zài lǚxíng qījiān, wǒ rènshi le tā.",
+          "vi": "Trong chuyến đi tôi quen anh.",
+          "en": "I met him on the trip."
+        },
+        {
+          "text": "在比赛期间，请保持安静。",
+          "pinyin": "Zài bǐsài qījiān, qǐng bǎochí ānjìng.",
+          "vi": "Trong trận đấu xin giữ yên.",
+          "en": "Keep quiet during the match."
+        },
+        {
+          "text": "在装修期间，我们住宾馆。",
+          "pinyin": "Zài zhuāngxiū qījiān, wǒmen zhù bīnguǎn.",
+          "vi": "Trong khi sửa nhà chúng tôi ở khách sạn.",
+          "en": "We stayed in a hotel during the works."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "假期期间，学校关门。",
+          "answer": "在",
+          "options": [
+            "在",
+            "从来",
+            "对"
+          ],
+          "vi": "Kỳ nghỉ trường đóng cửa.",
+          "en": "The school closes over the holiday."
+        },
+        {
+          "type": "cloze",
+          "before": "在住院",
+          "after": "，朋友常来看他。",
+          "answer": "期间",
+          "options": [
+            "期间",
+            "时候儿地",
+            "中间人"
+          ],
+          "vi": "Khi nằm viện bạn bè hay thăm.",
+          "en": "Friends visited while he was in hospital."
+        },
+        {
+          "type": "cloze",
+          "before": "在实习期间，她学到了很多",
+          "after": "。",
+          "answer": "东西",
+          "options": [
+            "东西",
+            "东边",
+            "房东"
+          ],
+          "vi": "Thời gian thực tập cô học nhiều.",
+          "en": "She learnt much as an intern."
+        },
+        {
+          "type": "order",
+          "text": "会议期间不能打电话。",
+          "vi": "Trong giờ họp không gọi điện.",
+          "en": "No phone calls during the meeting."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.sui-er",
+      "title": {
+        "vi": "从而 vs 进而",
+        "en": "and then further"
+      },
+      "pattern": "…，进而…",
+      "explain": {
+        "vi": "进而: tiến thêm một bước sau kết quả đầu.",
+        "en": "Going on to a further step."
+      },
+      "examples": [
+        {
+          "text": "我们先熟悉市场，进而扩大销售。",
+          "pinyin": "Wǒmen xiān shúxī shìchǎng, jìn’ér kuòdà xiāoshòu.",
+          "vi": "Làm quen thị trường rồi mở rộng bán.",
+          "en": "First learn the market, then expand sales."
+        },
+        {
+          "text": "他先学语言，进而研究文化。",
+          "pinyin": "Tā xiān xué yǔyán, jìn’ér yánjiū wénhuà.",
+          "vi": "Anh học tiếng rồi nghiên cứu văn hóa.",
+          "en": "He learnt the language and went on to study the culture."
+        },
+        {
+          "text": "改善服务，进而提升形象。",
+          "pinyin": "Gǎishàn fúwù, jìn’ér tíshēng xíngxiàng.",
+          "vi": "Cải thiện dịch vụ, tiến tới nâng hình ảnh.",
+          "en": "Better service, and thence a better image."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "她先当翻译，",
+          "after": "自己写书。",
+          "answer": "进而",
+          "options": [
+            "进而",
+            "进口",
+            "反而"
+          ],
+          "vi": "Cô làm dịch rồi tiến tới viết sách.",
+          "en": "She translated and went on to write."
+        },
+        {
+          "type": "cloze",
+          "before": "先解决小问题，进而",
+          "after": "整个制度。",
+          "answer": "改革",
+          "options": [
+            "改革",
+            "改天",
+            "变化的"
+          ],
+          "vi": "Giải quyết việc nhỏ rồi cải cách cả chế độ.",
+          "en": "Fix small things, then reform the system."
+        },
+        {
+          "type": "cloze",
+          "before": "孩子先模仿，进而学会",
+          "after": "。",
+          "answer": "创造",
+          "options": [
+            "创造",
+            "制成的是",
+            "造句子"
+          ],
+          "vi": "Trẻ bắt chước rồi biết sáng tạo.",
+          "en": "Children imitate and then learn to create."
+        },
+        {
+          "type": "order",
+          "text": "我们应该先了解问题，进而找出办法。",
+          "vi": "Hiểu vấn đề rồi tìm cách giải.",
+          "en": "Understand the problem, then find a way."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk5.r.bianhua",
+      "title": {
+        "vi": "老家的变化",
+        "en": "Changes back home"
+      },
+      "lines": [
+        {
+          "text": "近年来，我老家发生了很大的变化。",
+          "pinyin": "Jìnniánlái, wǒ lǎojiā fāshēng le hěn dà de biànhuà.",
+          "vi": "Mấy năm nay quê tôi đổi thay lớn.",
+          "en": "My home town has changed greatly in recent years."
+        },
+        {
+          "text": "高铁开通以后，回家的时间缩短了一半。",
+          "pinyin": "Gāotiě kāitōng yǐhòu, huíjiā de shíjiān suōduǎn le yíbàn.",
+          "vi": "Có tàu cao tốc, thời gian về nhà giảm nửa.",
+          "en": "High-speed rail has halved the journey home."
+        },
+        {
+          "text": "当年的小路变成了大街，房价也迅速上升。",
+          "pinyin": "Dāngnián de xiǎolù biànchéng le dàjiē, fángjià yě xùnsù shàngshēng.",
+          "vi": "Đường nhỏ năm xưa thành phố lớn, giá nhà cũng tăng nhanh.",
+          "en": "The old lanes are now wide streets and house prices have shot up."
+        },
+        {
+          "text": "不过，邻居们的热情始终没有改变。",
+          "pinyin": "Búguò, línjū men de rèqíng shǐzhōng méiyǒu gǎibiàn.",
+          "vi": "Nhưng sự nhiệt tình của hàng xóm vẫn vậy.",
+          "en": "The neighbours' warmth, though, has never changed."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Điều gì rút ngắn đường về?",
+            "en": "What shortened the trip?"
+          },
+          "options": [
+            {
+              "vi": "Tàu cao tốc",
+              "en": "High-speed rail"
+            },
+            {
+              "vi": "Máy bay",
+              "en": "Flights"
+            },
+            {
+              "vi": "Xe máy",
+              "en": "A motorbike"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Điều gì không đổi?",
+            "en": "What has not changed?"
+          },
+          "options": [
+            {
+              "vi": "Tình hàng xóm",
+              "en": "Neighbours' warmth"
+            },
+            {
+              "vi": "Giá nhà",
+              "en": "House prices"
+            },
+            {
+              "vi": "Đường nhỏ",
+              "en": "The lanes"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

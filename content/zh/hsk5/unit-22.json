@@ -1,0 +1,1414 @@
+{
+  "id": "zh.hsk5.u22",
+  "lang": "zh",
+  "level": 5,
+  "unit": 22,
+  "title": {
+    "vi": "Số lượng và phạm vi",
+    "en": "Quantity and range"
+  },
+  "words": [
+    {
+      "id": "zh.hsk5.bili",
+      "conceptId": "zh-bili",
+      "hanzi": "比例",
+      "pinyin": "bǐlì",
+      "hanViet": "tỷ lệ",
+      "vi": "tỷ lệ",
+      "en": "proportion",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "男女学生的比例差不多。",
+          "pinyin": "Nánnǚ xuésheng de bǐlì chàbuduō.",
+          "vi": "Tỷ lệ nam nữ xấp xỉ.",
+          "en": "The ratio of boys to girls is about even."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chabie",
+      "conceptId": "zh-chabie",
+      "hanzi": "差别",
+      "pinyin": "chābié",
+      "hanViet": "sai biệt",
+      "vi": "khác biệt",
+      "en": "difference",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这两种茶差别很大。",
+          "pinyin": "Zhè liǎng zhǒng chá chābié hěn dà.",
+          "vi": "Hai loại trà khác nhau nhiều.",
+          "en": "The two teas differ greatly."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chaju",
+      "conceptId": "zh-chaju",
+      "hanzi": "差距",
+      "pinyin": "chājù",
+      "hanViet": "sai cự",
+      "vi": "chênh lệch",
+      "en": "gap",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "城乡差距在缩小。",
+          "pinyin": "Chéngxiāng chājù zài suōxiǎo.",
+          "vi": "Chênh lệch thành thị nông thôn đang thu hẹp.",
+          "en": "The urban-rural gap is narrowing."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.changdu",
+      "conceptId": "zh-changdu",
+      "hanzi": "长度",
+      "pinyin": "chángdù",
+      "hanViet": "trường độ",
+      "vi": "chiều dài",
+      "en": "length",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请量一下绳子的长度。",
+          "pinyin": "Qǐng liáng yí xià shéngzi de chángdù.",
+          "vi": "Đo chiều dài sợi dây.",
+          "en": "Measure the length of the rope."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.gaodu",
+      "conceptId": "zh-gaodu",
+      "hanzi": "高度",
+      "pinyin": "gāodù",
+      "hanViet": "cao độ",
+      "vi": "độ cao",
+      "en": "height",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这座山的高度是多少？",
+          "pinyin": "Zhè zuò shān de gāodù shì duōshǎo?",
+          "vi": "Núi này cao bao nhiêu?",
+          "en": "How high is this mountain?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shendu",
+      "conceptId": "zh-shendu",
+      "hanzi": "深度",
+      "pinyin": "shēndù",
+      "hanViet": "thâm độ",
+      "vi": "độ sâu",
+      "en": "depth",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "湖的深度超过十米。",
+          "pinyin": "Hú de shēndù chāoguò shí mǐ.",
+          "vi": "Hồ sâu hơn mười mét.",
+          "en": "The lake is over ten metres deep."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.houdu",
+      "conceptId": "zh-houdu",
+      "hanzi": "厚度",
+      "pinyin": "hòudù",
+      "hanViet": "hậu độ",
+      "vi": "độ dày",
+      "en": "thickness",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这本书的厚度让人害怕。",
+          "pinyin": "Zhè běn shū de hòudù ràng rén hàipà.",
+          "vi": "Độ dày cuốn sách phát sợ.",
+          "en": "The thickness of this book is daunting."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhongliang",
+      "conceptId": "zh-zhongliang",
+      "hanzi": "重量",
+      "pinyin": "zhòngliàng",
+      "hanViet": "trọng lượng",
+      "vi": "trọng lượng",
+      "en": "weight",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个箱子的重量超过了规定。",
+          "pinyin": "Zhè ge xiāngzi de zhòngliàng chāoguò le guīdìng.",
+          "vi": "Vali này quá cân.",
+          "en": "The case is over the weight limit."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.nandu",
+      "conceptId": "zh-nandu",
+      "hanzi": "难度",
+      "pinyin": "nándù",
+      "hanViet": "nan độ",
+      "vi": "độ khó",
+      "en": "difficulty",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这次考试难度很大。",
+          "pinyin": "Zhè cì kǎoshì nándù hěn dà.",
+          "vi": "Bài thi lần này khó.",
+          "en": "The exam was very hard."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.limi",
+      "conceptId": "zh-limi",
+      "hanzi": "厘米",
+      "pinyin": "límǐ",
+      "hanViet": "ly mễ",
+      "vi": "xăng-ti-mét",
+      "en": "centimetre",
+      "pos": "measure",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "孩子长高了五厘米。",
+          "pinyin": "Háizi cháng gāo le wǔ límǐ.",
+          "vi": "Bé cao thêm năm phân.",
+          "en": "The child has grown five centimetres."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dun-2",
+      "conceptId": "zh-dun-2",
+      "hanzi": "吨",
+      "pinyin": "dūn",
+      "hanViet": "đốn",
+      "vi": "tấn",
+      "en": "tonne",
+      "pos": "measure",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这辆车能装五吨货。",
+          "pinyin": "Zhè liàng chē néng zhuāng wǔ dūn huò.",
+          "vi": "Xe này chở năm tấn.",
+          "en": "The lorry carries five tonnes."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yi-3",
+      "conceptId": "zh-yi-3",
+      "hanzi": "亿",
+      "pinyin": "yì",
+      "hanViet": "ức",
+      "vi": "trăm triệu",
+      "en": "hundred million",
+      "pos": "number",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "中国有十四亿人。",
+          "pinyin": "Zhōngguó yǒu shí sì yì rén.",
+          "vi": "Trung Quốc có 1,4 tỷ người.",
+          "en": "China has 1.4 billion people."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.pi-2",
+      "conceptId": "zh-pi-2",
+      "hanzi": "批",
+      "pinyin": "pī",
+      "hanViet": "phê",
+      "vi": "đợt, lô",
+      "en": "batch",
+      "pos": "measure",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "第一批学生已经到了。",
+          "pinyin": "Dìyī pī xuésheng yǐjīng dào le.",
+          "vi": "Đợt học sinh đầu đã đến.",
+          "en": "The first group of students has arrived."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dui-4",
+      "conceptId": "zh-dui-4",
+      "hanzi": "堆",
+      "pinyin": "duī",
+      "hanViet": "đôi",
+      "vi": "đống",
+      "en": "pile",
+      "pos": "measure",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "桌上有一堆书。",
+          "pinyin": "Zhuō shàng yǒu yì duī shū.",
+          "vi": "Bàn có một chồng sách.",
+          "en": "There is a pile of books on the table."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhen-2",
+      "conceptId": "zh-zhen-2",
+      "hanzi": "阵",
+      "pinyin": "zhèn",
+      "hanViet": "trận",
+      "vi": "cơn, trận",
+      "en": "burst, spell",
+      "pos": "measure",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "刚才下了一阵雨。",
+          "pinyin": "Gāngcái xià le yízhèn yǔ.",
+          "vi": "Vừa rồi mưa một trận.",
+          "en": "There was a shower just now."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.lei-3",
+      "conceptId": "zh-lei-3",
+      "hanzi": "类",
+      "pinyin": "lèi",
+      "hanViet": "loại",
+      "vi": "loại",
+      "en": "kind, category",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这类问题很常见。",
+          "pinyin": "Zhè lèi wèntí hěn chángjiàn.",
+          "vi": "Loại vấn đề này thường gặp.",
+          "en": "Problems of this kind are common."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.leixing",
+      "conceptId": "zh-leixing",
+      "hanzi": "类型",
+      "pinyin": "lèixíng",
+      "hanViet": "loại hình",
+      "vi": "loại hình",
+      "en": "type",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你喜欢什么类型的电影？",
+          "pinyin": "Nǐ xǐhuan shénme lèixíng de diànyǐng?",
+          "vi": "Bạn thích thể loại phim nào?",
+          "en": "What type of film do you like?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.leisi",
+      "conceptId": "zh-leisi",
+      "hanzi": "类似",
+      "pinyin": "lèisì",
+      "hanViet": "loại tự",
+      "vi": "tương tự",
+      "en": "similar",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我也遇到过类似的情况。",
+          "pinyin": "Wǒ yě yùdào guò lèisì de qíngkuàng.",
+          "vi": "Tôi cũng gặp tình huống tương tự.",
+          "en": "I've met a similar situation."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xiangsi",
+      "conceptId": "zh-xiangsi",
+      "hanzi": "相似",
+      "pinyin": "xiāngsì",
+      "hanViet": "tương tự",
+      "vi": "giống nhau",
+      "en": "alike",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们的性格很相似。",
+          "pinyin": "Tāmen de xìnggé hěn xiāngsì.",
+          "vi": "Tính họ giống nhau.",
+          "en": "Their characters are alike."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xiangguan",
+      "conceptId": "zh-xiangguan",
+      "hanzi": "相关",
+      "pinyin": "xiāngguān",
+      "hanViet": "tương quan",
+      "vi": "liên quan",
+      "en": "related",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请查一下相关资料。",
+          "pinyin": "Qǐng chá yí xià xiāngguān zīliào.",
+          "vi": "Tra tài liệu liên quan.",
+          "en": "Look up the relevant material."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xiangdui",
+      "conceptId": "zh-xiangdui",
+      "hanzi": "相对",
+      "pinyin": "xiāngduì",
+      "hanViet": "tương đối",
+      "vi": "tương đối",
+      "en": "relatively",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这里的房价相对便宜。",
+          "pinyin": "Zhèlǐ de fángjià xiāngduì piányi.",
+          "vi": "Giá nhà đây tương đối rẻ.",
+          "en": "Homes here are relatively cheap."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xiangdang",
+      "conceptId": "zh-xiangdang",
+      "hanzi": "相当",
+      "pinyin": "xiāngdāng",
+      "hanViet": "tương đương",
+      "vi": "khá; tương đương",
+      "en": "quite; equivalent",
+      "pos": "adverb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的汉语相当好。",
+          "pinyin": "Tā de Hànyǔ xiāngdāng hǎo.",
+          "vi": "Tiếng Hán anh khá giỏi.",
+          "en": "His Chinese is rather good."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.daduo",
+      "conceptId": "zh-daduo",
+      "hanzi": "大多",
+      "pinyin": "dàduō",
+      "hanViet": "đại đa",
+      "vi": "phần lớn",
+      "en": "mostly",
+      "pos": "adverb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "客人大多是年轻人。",
+          "pinyin": "Kèrén dàduō shì niánqīng rén.",
+          "vi": "Khách phần lớn là người trẻ.",
+          "en": "The guests are mostly young."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dapi",
+      "conceptId": "zh-dapi",
+      "hanzi": "大批",
+      "pinyin": "dàpī",
+      "hanViet": "đại phê",
+      "vi": "hàng loạt",
+      "en": "large numbers of",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "大批游客来到这里。",
+          "pinyin": "Dàpī yóukè láidào zhèlǐ.",
+          "vi": "Hàng loạt du khách đến đây.",
+          "en": "Crowds of tourists come here."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.daxing",
+      "conceptId": "zh-daxing",
+      "hanzi": "大型",
+      "pinyin": "dàxíng",
+      "hanViet": "đại hình",
+      "vi": "cỡ lớn",
+      "en": "large-scale",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是一个大型超市。",
+          "pinyin": "Zhè shì yí gè dàxíng chāoshì.",
+          "vi": "Đây là siêu thị lớn.",
+          "en": "This is a large supermarket."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xiaoxing",
+      "conceptId": "zh-xiaoxing",
+      "hanzi": "小型",
+      "pinyin": "xiǎoxíng",
+      "hanViet": "tiểu hình",
+      "vi": "cỡ nhỏ",
+      "en": "small-scale",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公司开了一个小型会议。",
+          "pinyin": "Gōngsī kāi le yí gè xiǎoxíng huìyì.",
+          "vi": "Công ty họp quy mô nhỏ.",
+          "en": "The firm held a small meeting."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dali",
+      "conceptId": "zh-dali",
+      "hanzi": "大力",
+      "pinyin": "dàlì",
+      "hanViet": "đại lực",
+      "vi": "hết sức",
+      "en": "vigorously",
+      "pos": "adverb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "政府大力发展旅游。",
+          "pinyin": "Zhèngfǔ dàlì fāzhǎn lǚyóu.",
+          "vi": "Chính phủ ra sức phát triển du lịch.",
+          "en": "The government is vigorously promoting tourism."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dayu",
+      "conceptId": "zh-dayu",
+      "hanzi": "大于",
+      "pinyin": "dàyú",
+      "hanViet": "đại vu",
+      "vi": "lớn hơn",
+      "en": "greater than",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "五大于三。",
+          "pinyin": "Wǔ dàyú sān.",
+          "vi": "Năm lớn hơn ba.",
+          "en": "Five is greater than three."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xiaoyu",
+      "conceptId": "zh-xiaoyu",
+      "hanzi": "小于",
+      "pinyin": "xiǎoyú",
+      "hanViet": "tiểu vu",
+      "vi": "nhỏ hơn",
+      "en": "less than",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "三小于五。",
+          "pinyin": "Sān xiǎoyú wǔ.",
+          "vi": "Ba nhỏ hơn năm.",
+          "en": "Three is less than five."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dengyu",
+      "conceptId": "zh-dengyu",
+      "hanzi": "等于",
+      "pinyin": "děngyú",
+      "hanViet": "đẳng vu",
+      "vi": "bằng",
+      "en": "to equal",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "二加三等于五。",
+          "pinyin": "Èr jiā sān děngyú wǔ.",
+          "vi": "Hai cộng ba bằng năm.",
+          "en": "Two plus three equals five."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zonggong",
+      "conceptId": "zh-zonggong",
+      "hanzi": "总共",
+      "pinyin": "zǒnggòng",
+      "hanViet": "tổng cộng",
+      "vi": "tổng cộng",
+      "en": "in total",
+      "pos": "adverb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "总共有三十个人。",
+          "pinyin": "Zǒnggòng yǒu sān shí gè rén.",
+          "vi": "Tổng cộng ba mươi người.",
+          "en": "There are thirty people in all."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zongshu",
+      "conceptId": "zh-zongshu",
+      "hanzi": "总数",
+      "pinyin": "zǒngshù",
+      "hanViet": "tổng số",
+      "vi": "tổng số",
+      "en": "total number",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学生总数是两千。",
+          "pinyin": "Xuésheng zǒngshù shì liǎng qiān.",
+          "vi": "Tổng số học sinh hai nghìn.",
+          "en": "The total number of pupils is two thousand."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zongti",
+      "conceptId": "zh-zongti",
+      "hanzi": "总体",
+      "pinyin": "zǒngtǐ",
+      "hanViet": "tổng thể",
+      "vi": "tổng thể",
+      "en": "overall",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "总体情况还不错。",
+          "pinyin": "Zǒngtǐ qíngkuàng hái búcuò.",
+          "vi": "Nhìn chung tình hình khá.",
+          "en": "Overall things are fine."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhengti",
+      "conceptId": "zh-zhengti",
+      "hanzi": "整体",
+      "pinyin": "zhěngtǐ",
+      "hanViet": "chỉnh thể",
+      "vi": "toàn thể",
+      "en": "whole",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们要从整体考虑。",
+          "pinyin": "Wǒmen yào cóng zhěngtǐ kǎolǜ.",
+          "vi": "Phải xét toàn cục.",
+          "en": "We must consider the whole."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhengzheng",
+      "conceptId": "zh-zhengzheng",
+      "hanzi": "整整",
+      "pinyin": "zhěngzhěng",
+      "hanViet": "chỉnh chỉnh",
+      "vi": "trọn",
+      "en": "a full",
+      "pos": "adverb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我整整等了两个小时。",
+          "pinyin": "Wǒ zhěngzhěng děng le liǎng gè xiǎoshí.",
+          "vi": "Tôi đợi trọn hai tiếng.",
+          "en": "I waited a full two hours."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.quanmian",
+      "conceptId": "zh-quanmian",
+      "hanzi": "全面",
+      "pinyin": "quánmiàn",
+      "hanViet": "toàn diện",
+      "vi": "toàn diện",
+      "en": "all-round",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请全面地分析问题。",
+          "pinyin": "Qǐng quánmiàn dì fēnxī wèntí.",
+          "vi": "Hãy phân tích toàn diện.",
+          "en": "Analyse the problem from all sides."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.quanti",
+      "conceptId": "zh-quanti",
+      "hanzi": "全体",
+      "pinyin": "quántǐ",
+      "hanViet": "toàn thể",
+      "vi": "toàn thể",
+      "en": "all, entire",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "全体员工都参加了。",
+          "pinyin": "Quántǐ yuángōng dōu cānjiā le.",
+          "vi": "Toàn thể nhân viên đều dự.",
+          "en": "The entire staff took part."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.quanxin",
+      "conceptId": "zh-quanxin",
+      "hanzi": "全新",
+      "pinyin": "quánxīn",
+      "hanViet": "toàn tân",
+      "vi": "hoàn toàn mới",
+      "en": "brand new",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是一次全新的体验。",
+          "pinyin": "Zhè shì yí cì quánxīn de tǐyàn.",
+          "vi": "Trải nghiệm hoàn toàn mới.",
+          "en": "It is a brand-new experience."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.guangda",
+      "conceptId": "zh-guangda",
+      "hanzi": "广大",
+      "pinyin": "guǎngdà",
+      "hanViet": "quảng đại",
+      "vi": "rộng lớn, đông đảo",
+      "en": "vast; numerous",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这本书受到广大读者喜爱。",
+          "pinyin": "Zhè běn shū shòudào guǎngdà dúzhě xǐ’ài.",
+          "vi": "Sách được đông đảo bạn đọc yêu thích.",
+          "en": "The book is loved by readers at large."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.guangfan",
+      "conceptId": "zh-guangfan",
+      "hanzi": "广泛",
+      "pinyin": "guǎngfàn",
+      "hanViet": "quảng phiếm",
+      "vi": "rộng rãi",
+      "en": "wide-ranging",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的兴趣很广泛。",
+          "pinyin": "Tā de xìngqù hěn guǎngfàn.",
+          "vi": "Sở thích anh rộng.",
+          "en": "He has wide interests."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhongduo",
+      "conceptId": "zh-zhongduo",
+      "hanzi": "众多",
+      "pinyin": "zhòngduō",
+      "hanViet": "chúng đa",
+      "vi": "đông đảo",
+      "en": "numerous",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这里吸引了众多游客。",
+          "pinyin": "Zhèlǐ xīyǐn le zhòngduō yóukè.",
+          "vi": "Nơi đây hút đông du khách.",
+          "en": "It draws numerous visitors."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.wushu-2",
+      "conceptId": "zh-wushu-2",
+      "hanzi": "无数",
+      "pinyin": "wúshù",
+      "hanViet": "vô số",
+      "vi": "vô số",
+      "en": "countless",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "天上有无数颗星星。",
+          "pinyin": "Tiānshàng yǒu wúshù kē xīngxing.",
+          "vi": "Trời vô số sao.",
+          "en": "The sky has countless stars."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.wuxian",
+      "conceptId": "zh-wuxian",
+      "hanzi": "无限",
+      "pinyin": "wúxiàn",
+      "hanViet": "vô hạn",
+      "vi": "vô hạn",
+      "en": "unlimited",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "孩子的想象是无限的。",
+          "pinyin": "Háizi de xiǎngxiàng shì wúxiàn de.",
+          "vi": "Trí tưởng tượng của trẻ vô hạn.",
+          "en": "A child's imagination knows no limits."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.youxian",
+      "conceptId": "zh-youxian",
+      "hanzi": "有限",
+      "pinyin": "yǒuxiàn",
+      "hanViet": "hữu hạn",
+      "vi": "có hạn",
+      "en": "limited",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "时间有限，请快一点。",
+          "pinyin": "Shíjiān yǒuxiàn, qǐng kuài yì diǎn.",
+          "vi": "Thời gian có hạn, nhanh lên.",
+          "en": "Time is limited; please hurry."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zugou",
+      "conceptId": "zh-zugou",
+      "hanzi": "足够",
+      "pinyin": "zúgòu",
+      "hanViet": "túc cú",
+      "vi": "đủ",
+      "en": "enough",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们有足够的时间。",
+          "pinyin": "Wǒmen yǒu zúgòu de shíjiān.",
+          "vi": "Ta đủ thời gian.",
+          "en": "We have enough time."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chongzu",
+      "conceptId": "zh-chongzu",
+      "hanzi": "充足",
+      "pinyin": "chōngzú",
+      "hanViet": "sung túc",
+      "vi": "dồi dào",
+      "en": "ample",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这里阳光很充足。",
+          "pinyin": "Zhèlǐ yángguāng hěn chōngzú.",
+          "vi": "Đây đầy nắng.",
+          "en": "There is plenty of sunshine here."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.buzu",
+      "conceptId": "zh-buzu",
+      "hanzi": "不足",
+      "pinyin": "bùzú",
+      "hanViet": "bất túc",
+      "vi": "thiếu",
+      "en": "insufficient",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "经验不足可以慢慢学。",
+          "pinyin": "Jīngyàn bùzú kěyǐ mànmàn xué.",
+          "vi": "Thiếu kinh nghiệm thì học dần.",
+          "en": "Inexperience can be made up in time."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.quefa",
+      "conceptId": "zh-quefa",
+      "hanzi": "缺乏",
+      "pinyin": "quēfá",
+      "hanViet": "khuyết phạp",
+      "vi": "thiếu",
+      "en": "to lack",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他缺乏锻炼。",
+          "pinyin": "Tā quēfá duànliàn.",
+          "vi": "Anh thiếu vận động.",
+          "en": "He lacks exercise."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.ge-4",
+      "conceptId": "zh-ge-4",
+      "hanzi": "合",
+      "pinyin": "gě",
+      "hanViet": "hợp",
+      "vi": "hợp, tổng cộng",
+      "en": "to combine; to suit",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这些东西合起来多少钱？",
+          "pinyin": "Zhèxiē dōngxī hé qǐlai duōshǎo qián?",
+          "vi": "Những thứ này cộng lại bao nhiêu?",
+          "en": "What do these come to altogether?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.mou",
+      "conceptId": "zh-mou",
+      "hanzi": "某",
+      "pinyin": "mǒu",
+      "hanViet": "mỗ",
+      "vi": "nào đó",
+      "en": "a certain",
+      "pos": "pronoun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "某一天，他突然回来了。",
+          "pinyin": "Mǒu yì tiān, tā tūrán huílai le.",
+          "vi": "Một ngày nọ anh đột nhiên về.",
+          "en": "One day he suddenly returned."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.gebie",
+      "conceptId": "zh-gebie",
+      "hanzi": "个别",
+      "pinyin": "gèbié",
+      "hanViet": "cá biệt",
+      "vi": "cá biệt",
+      "en": "a few; individual",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "只有个别人没来。",
+          "pinyin": "Zhǐyǒu gèbié rén méi lái.",
+          "vi": "Chỉ vài người không đến.",
+          "en": "Only one or two did not come."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.danyi",
+      "conceptId": "zh-danyi",
+      "hanzi": "单一",
+      "pinyin": "dānyī",
+      "hanViet": "đơn nhất",
+      "vi": "đơn điệu",
+      "en": "single",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "饮食不能太单一。",
+          "pinyin": "Yǐnshí bù néng tài dānyī.",
+          "vi": "Ăn uống không nên đơn điệu.",
+          "en": "A diet should not be too narrow."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dandu",
+      "conceptId": "zh-dandu",
+      "hanzi": "单独",
+      "pinyin": "dāndú",
+      "hanViet": "đơn độc",
+      "vi": "riêng",
+      "en": "alone, separately",
+      "pos": "adverb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我想单独跟你谈谈。",
+          "pinyin": "Wǒ xiǎng dāndú gēn nǐ tán tán.",
+          "vi": "Tôi muốn nói riêng với bạn.",
+          "en": "I'd like a word alone."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.duzi-2",
+      "conceptId": "zh-duzi-2",
+      "hanzi": "独自",
+      "pinyin": "dúzì",
+      "hanViet": "độc tự",
+      "vi": "một mình",
+      "en": "by oneself",
+      "pos": "adverb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她独自去旅行。",
+          "pinyin": "Tā dúzì qù lǚxíng.",
+          "vi": "Cô đi du lịch một mình.",
+          "en": "She travels on her own."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk5.g.zhan-bili",
+      "title": {
+        "vi": "占…的…",
+        "en": "to account for"
+      },
+      "pattern": "占 + 总数的 + 百分之…",
+      "explain": {
+        "vi": "\"Chiếm\".",
+        "en": "To make up a share."
+      },
+      "examples": [
+        {
+          "text": "女学生占总数的一半。",
+          "pinyin": "Nǚ xuésheng zhàn zǒngshù de yíbàn.",
+          "vi": "Nữ chiếm một nửa tổng số.",
+          "en": "Girls make up half."
+        },
+        {
+          "text": "房租占收入的三分之一。",
+          "pinyin": "Fángzū zhàn shōurù de sān fēnzhī yī.",
+          "vi": "Tiền nhà chiếm một phần ba thu nhập.",
+          "en": "Rent takes a third of income."
+        },
+        {
+          "text": "年轻人占百分之六十。",
+          "pinyin": "Niánqīng rén zhàn bǎi fēnzhī liù shí.",
+          "vi": "Người trẻ chiếm 60%.",
+          "en": "The young account for sixty per cent."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "农业",
+          "after": "当地经济的一半。",
+          "answer": "占",
+          "options": [
+            "占",
+            "站",
+            "展"
+          ],
+          "vi": "Nông nghiệp chiếm nửa kinh tế địa phương.",
+          "en": "Farming is half the local economy."
+        },
+        {
+          "type": "cloze",
+          "before": "游客占总数的百分",
+          "after": "八十。",
+          "answer": "之",
+          "options": [
+            "之",
+            "的",
+            "以"
+          ],
+          "vi": "Du khách chiếm 80%.",
+          "en": "Tourists are eighty per cent."
+        },
+        {
+          "type": "cloze",
+          "before": "这笔钱",
+          "after": "了存款的大部分。",
+          "answer": "占",
+          "options": [
+            "占",
+            "花费的",
+            "用掉的"
+          ],
+          "vi": "Khoản này chiếm phần lớn tiết kiệm.",
+          "en": "This sum is most of the savings."
+        },
+        {
+          "type": "order",
+          "text": "睡眠占一天时间的三分之一。",
+          "vi": "Ngủ chiếm một phần ba ngày.",
+          "en": "Sleep takes a third of the day."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.beishu",
+      "title": {
+        "vi": "倍 và 增加了…",
+        "en": "multiples and increases"
+      },
+      "pattern": "是…的 N 倍；增加了…",
+      "explain": {
+        "vi": "增加了两倍 = gấp ba lần ban đầu.",
+        "en": "Zengjia states the increase itself."
+      },
+      "examples": [
+        {
+          "text": "今年的产量是去年的两倍。",
+          "pinyin": "Jīnnián de chǎnliàng shì qùnián de liǎng bèi.",
+          "vi": "Sản lượng năm nay gấp đôi năm ngoái.",
+          "en": "This year's output is double last year's."
+        },
+        {
+          "text": "学生增加了一百人。",
+          "pinyin": "Xuésheng zēngjiā le yì bǎi rén.",
+          "vi": "Học sinh tăng một trăm người.",
+          "en": "Pupil numbers rose by a hundred."
+        },
+        {
+          "text": "价格降低了一半。",
+          "pinyin": "Jiàgé jiàngdī le yíbàn.",
+          "vi": "Giá giảm một nửa.",
+          "en": "The price halved."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "这个城市的人口是那个城市的三",
+          "after": "。",
+          "answer": "倍",
+          "options": [
+            "倍",
+            "次",
+            "番号"
+          ],
+          "vi": "Dân thành phố này gấp ba thành phố kia.",
+          "en": "This city has three times the population."
+        },
+        {
+          "type": "cloze",
+          "before": "成本",
+          "after": "了百分之十。",
+          "answer": "减少",
+          "options": [
+            "减少",
+            "减肥",
+            "缩小的是"
+          ],
+          "vi": "Chi phí giảm 10%.",
+          "en": "Costs fell ten per cent."
+        },
+        {
+          "type": "cloze",
+          "before": "游客比去年增加",
+          "after": "两倍。",
+          "answer": "了",
+          "options": [
+            "了",
+            "过着",
+            "地"
+          ],
+          "vi": "Du khách tăng hai lần so năm ngoái.",
+          "en": "Visitors rose twofold."
+        },
+        {
+          "type": "order",
+          "text": "今年的收入增加了很多。",
+          "vi": "Thu nhập năm nay tăng nhiều.",
+          "en": "Income has risen a lot this year."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.dao-zhijian",
+      "title": {
+        "vi": "…左右 / 以上 / 以下",
+        "en": "around, above, below"
+      },
+      "pattern": "数量 + 左右/以上/以下",
+      "explain": {
+        "vi": "Đặt sau số lượng.",
+        "en": "Placed after the number."
+      },
+      "examples": [
+        {
+          "text": "他身高一米八左右。",
+          "pinyin": "Tā shēngāo yì mǐ bā zuǒyòu.",
+          "vi": "Anh cao khoảng 1m8.",
+          "en": "He is about 1.8 metres."
+        },
+        {
+          "text": "六十岁以上的老人免费。",
+          "pinyin": "Liù shí suì yǐshàng de lǎorén miǎnfèi.",
+          "vi": "Người trên 60 miễn phí.",
+          "en": "Free for over-sixties."
+        },
+        {
+          "text": "一米二以下的孩子不用买票。",
+          "pinyin": "Yì mǐ èr yǐxià de háizi búyòng mǎi piào.",
+          "vi": "Trẻ dưới 1m2 khỏi mua vé.",
+          "en": "Children under 1.2 m need no ticket."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "这件行李二十公斤",
+          "after": "。",
+          "answer": "左右",
+          "options": [
+            "左右",
+            "前后左右",
+            "上下面的"
+          ],
+          "vi": "Hành lý chừng hai mươi cân.",
+          "en": "The bag is around twenty kilos."
+        },
+        {
+          "type": "cloze",
+          "before": "十八岁",
+          "after": "不能喝酒。",
+          "answer": "以下",
+          "options": [
+            "以下",
+            "下面的是",
+            "之内部"
+          ],
+          "vi": "Dưới mười tám không được uống rượu.",
+          "en": "Under-eighteens may not drink."
+        },
+        {
+          "type": "cloze",
+          "before": "成绩在八十分",
+          "after": "的同学可以报名。",
+          "answer": "以上",
+          "options": [
+            "以上",
+            "上边儿",
+            "之前面"
+          ],
+          "vi": "Điểm từ 80 trở lên được đăng ký.",
+          "en": "Those scoring over 80 may apply."
+        },
+        {
+          "type": "order",
+          "text": "会议大概两个小时左右。",
+          "vi": "Họp chừng hai tiếng.",
+          "en": "The meeting lasts about two hours."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk5.r.shuju",
+      "title": {
+        "vi": "一份调查",
+        "en": "A survey"
+      },
+      "lines": [
+        {
+          "text": "公司对员工的睡眠做了一次小型调查。",
+          "pinyin": "Gōngsī duì yuángōng de shuìmián zuò le yí cì xiǎoxíng diàochá.",
+          "vi": "Công ty làm khảo sát nhỏ về giấc ngủ nhân viên.",
+          "en": "The firm ran a small survey on staff sleep."
+        },
+        {
+          "text": "总共有二百人参加，其中大多是年轻人。",
+          "pinyin": "Zǒnggòng yǒu èr bǎi rén shēnjiā, qízhōng dàduō shì niánqīng rén.",
+          "vi": "Tổng cộng hai trăm người, phần lớn trẻ.",
+          "en": "Two hundred took part, mostly young."
+        },
+        {
+          "text": "每天睡七个小时以上的人只占百分之三十左右。",
+          "pinyin": "Měi tiān shuì qī gè xiǎoshí yǐshàng de rén zhī zhàn bǎi fēnzhī sān shí zuǒyòu.",
+          "vi": "Ngủ trên bảy tiếng chỉ chiếm chừng 30%.",
+          "en": "Only about thirty per cent sleep over seven hours."
+        },
+        {
+          "text": "经理认为，缺乏睡眠是整体效率下降的原因之一。",
+          "pinyin": "Jīnglǐ rènwéi, quēfá shuìmián shì zhěngtǐ xiàolǜ xiàjiàng de yuányīn zhīyī.",
+          "vi": "Giám đốc cho rằng thiếu ngủ là một nguyên nhân khiến hiệu suất chung giảm.",
+          "en": "The manager sees lack of sleep as one cause of falling efficiency."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Bao nhiêu người tham gia?",
+            "en": "How many took part?"
+          },
+          "options": [
+            {
+              "vi": "Hai trăm",
+              "en": "Two hundred"
+            },
+            {
+              "vi": "Ba mươi",
+              "en": "Thirty"
+            },
+            {
+              "vi": "Bảy",
+              "en": "Seven"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Tỷ lệ ngủ trên bảy tiếng?",
+            "en": "Share sleeping over seven hours?"
+          },
+          "options": [
+            {
+              "vi": "Khoảng 30%",
+              "en": "About 30%"
+            },
+            {
+              "vi": "Hơn 80%",
+              "en": "Over 80%"
+            },
+            {
+              "vi": "Một nửa",
+              "en": "Half"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

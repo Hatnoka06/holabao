@@ -1,0 +1,1274 @@
+{
+  "id": "zh.hsk5.u24",
+  "lang": "zh",
+  "level": 5,
+  "unit": 24,
+  "title": {
+    "vi": "Từ nối và giới từ",
+    "en": "Connectors and prepositions"
+  },
+  "words": [
+    {
+      "id": "zh.hsk5.buran",
+      "conceptId": "zh-buran",
+      "hanzi": "不然",
+      "pinyin": "bùrán",
+      "hanViet": "bất nhiên",
+      "vi": "nếu không",
+      "en": "otherwise",
+      "pos": "other",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "快点儿，不然来不及了。",
+          "pinyin": "Kuàidiǎn’ér, bùrán láibují le.",
+          "vi": "Nhanh lên, không thì muộn.",
+          "en": "Hurry, or we'll be too late."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yaobu",
+      "conceptId": "zh-yaobu",
+      "hanzi": "要不",
+      "pinyin": "yàobù",
+      "hanViet": "yếu bất",
+      "vi": "hay là; không thì",
+      "en": "or else; how about",
+      "pos": "other",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "要不我们明天再去？",
+          "pinyin": "Yàobù wǒmen míngtiān zài qù?",
+          "vi": "Hay mai ta đi?",
+          "en": "How about going tomorrow?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yaobushi",
+      "conceptId": "zh-yaobushi",
+      "hanzi": "要不是",
+      "pinyin": "yàobushì",
+      "hanViet": "yếu bất thị",
+      "vi": "nếu không nhờ",
+      "en": "if it weren't for",
+      "pos": "other",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "要不是你帮忙，我就迟到了。",
+          "pinyin": "Yàobushì nǐ bāngmáng, wǒ jiù chídào le.",
+          "vi": "Không nhờ bạn thì tôi trễ.",
+          "en": "But for your help I'd have been late."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.cong-er",
+      "conceptId": "zh-cong-er",
+      "hanzi": "从而",
+      "pinyin": "cóng’ér",
+      "hanViet": "tòng nhi",
+      "vi": "nhờ đó",
+      "en": "thus",
+      "pos": "other",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他改变方法，从而提高了成绩。",
+          "pinyin": "Tā gǎibiàn fāngfǎ, cóng’ér tígāo le chéngjì.",
+          "vi": "Đổi phương pháp, nhờ đó điểm cao.",
+          "en": "He changed method and so did better."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.fan-er",
+      "conceptId": "zh-fan-er",
+      "hanzi": "反而",
+      "pinyin": "fǎn’ér",
+      "hanViet": "phản nhi",
+      "vi": "trái lại",
+      "en": "on the contrary",
+      "pos": "adverb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "休息以后反而更累了。",
+          "pinyin": "Xiūxi yǐhòu fǎn’ér gèng lèi le.",
+          "vi": "Nghỉ xong lại mệt hơn.",
+          "en": "Resting only made me more tired."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yin-er",
+      "conceptId": "zh-yin-er",
+      "hanzi": "因而",
+      "pinyin": "yīn’ér",
+      "hanViet": "nhân nhi",
+      "vi": "do đó",
+      "en": "therefore",
+      "pos": "other",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "天气恶劣，因而航班取消。",
+          "pinyin": "Tiānqì èliè, yīn’ér hángbān qǔxiāo.",
+          "vi": "Thời tiết xấu, do đó hủy chuyến.",
+          "en": "The weather was foul, so the flight was cancelled."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.youci",
+      "conceptId": "zh-youci",
+      "hanzi": "由此",
+      "pinyin": "yóucǐ",
+      "hanViet": "do thử",
+      "vi": "từ đây",
+      "en": "from this",
+      "pos": "other",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "问题由此产生。",
+          "pinyin": "Wèntí yóucǐ chǎnshēng.",
+          "vi": "Vấn đề nảy sinh từ đó.",
+          "en": "The problem arose from this."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.huoshi",
+      "conceptId": "zh-huoshi",
+      "hanzi": "或是",
+      "pinyin": "huòshì",
+      "hanViet": "hoặc thị",
+      "vi": "hoặc là",
+      "en": "or",
+      "pos": "other",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "坐车或是步行都可以。",
+          "pinyin": "Zuò chē huòshì bùxíng dōu kěyǐ.",
+          "vi": "Đi xe hay đi bộ đều được.",
+          "en": "By bus or on foot, either will do."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.huoxu",
+      "conceptId": "zh-huoxu",
+      "hanzi": "或许",
+      "pinyin": "huòxǔ",
+      "hanViet": "hoặc hứa",
+      "vi": "có lẽ",
+      "en": "perhaps",
+      "pos": "adverb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他或许已经知道了。",
+          "pinyin": "Tā huòxǔ yǐjīng zhīdào le.",
+          "vi": "Có lẽ anh biết rồi.",
+          "en": "Perhaps he already knows."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shuobuding",
+      "conceptId": "zh-shuobuding",
+      "hanzi": "说不定",
+      "pinyin": "shuōbudìng",
+      "hanViet": "thuyết bất định",
+      "vi": "biết đâu",
+      "en": "maybe",
+      "pos": "adverb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "说不定明天会下雪。",
+          "pinyin": "Shuōbudìng míngtiān huì xiàxuě.",
+          "vi": "Biết đâu mai có tuyết.",
+          "en": "It might snow tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jiaru-2",
+      "conceptId": "zh-jiaru-2",
+      "hanzi": "假如",
+      "pinyin": "jiǎrú",
+      "hanViet": "giả như",
+      "vi": "giả sử",
+      "en": "supposing",
+      "pos": "other",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "假如我是你，我就答应。",
+          "pinyin": "Jiǎrú wǒ shì nǐ, wǒ jiù dāying.",
+          "vi": "Giả sử là bạn, tôi nhận lời.",
+          "en": "If I were you, I'd agree."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.ru-2",
+      "conceptId": "zh-ru-2",
+      "hanzi": "如",
+      "pinyin": "rú",
+      "hanViet": "như",
+      "vi": "như; nếu",
+      "en": "such as; if",
+      "pos": "other",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "如有问题，请打电话。",
+          "pinyin": "Rú yǒu wèntí, qǐng dǎdiànhuà.",
+          "vi": "Nếu có gì xin gọi.",
+          "en": "Please phone if there are problems."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.ruci",
+      "conceptId": "zh-ruci",
+      "hanzi": "如此",
+      "pinyin": "rúcǐ",
+      "hanViet": "như thử",
+      "vi": "như thế",
+      "en": "so, like this",
+      "pos": "adverb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "事情竟然如此简单。",
+          "pinyin": "Shìqing jìngrán rúcǐ jiǎndān.",
+          "vi": "Không ngờ việc đơn giản thế.",
+          "en": "Who knew it was so simple?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.ruhe",
+      "conceptId": "zh-ruhe",
+      "hanzi": "如何",
+      "pinyin": "rúhé",
+      "hanViet": "như hà",
+      "vi": "thế nào",
+      "en": "how",
+      "pos": "pronoun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你觉得结果如何？",
+          "pinyin": "Nǐ juéde jiéguǒ rúhé?",
+          "vi": "Bạn thấy kết quả ra sao?",
+          "en": "What do you make of the result?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.rujin",
+      "conceptId": "zh-rujin",
+      "hanzi": "如今",
+      "pinyin": "rújīn",
+      "hanViet": "như kim",
+      "vi": "ngày nay",
+      "en": "nowadays",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "如今生活方便多了。",
+          "pinyin": "Rújīn shēnghuó fāngbiàn duō le.",
+          "vi": "Ngày nay đời sống tiện hơn nhiều.",
+          "en": "Life is far easier nowadays."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.rutong",
+      "conceptId": "zh-rutong",
+      "hanzi": "如同",
+      "pinyin": "rútóng",
+      "hanViet": "như đồng",
+      "vi": "giống như",
+      "en": "just like",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们的感情如同兄弟。",
+          "pinyin": "Tāmen de gǎnqíng rútóng xiōngdì.",
+          "vi": "Tình họ như anh em.",
+          "en": "They are like brothers."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.ruxia",
+      "conceptId": "zh-ruxia",
+      "hanzi": "如下",
+      "pinyin": "rúxià",
+      "hanViet": "như hạ",
+      "vi": "như sau",
+      "en": "as follows",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "具体安排如下。",
+          "pinyin": "Jùtǐ ānpái rúxià.",
+          "vi": "Sắp xếp cụ thể như sau.",
+          "en": "The arrangements are as follows."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.kejian",
+      "conceptId": "zh-kejian",
+      "hanzi": "可见",
+      "pinyin": "kějiàn",
+      "hanViet": "khả kiến",
+      "vi": "đủ thấy",
+      "en": "it is evident",
+      "pos": "other",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他一夜没睡，可见多着急。",
+          "pinyin": "Tā yí yè méi shuì, kějiàn duō zháojí.",
+          "vi": "Thức trắng đêm, đủ thấy lo thế nào.",
+          "en": "He didn't sleep: clearly he was worried."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhi-6",
+      "conceptId": "zh-zhi-6",
+      "hanzi": "至",
+      "pinyin": "zhì",
+      "hanViet": "chí",
+      "vi": "đến",
+      "en": "until, to",
+      "pos": "other",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "营业时间为早九点至晚九点。",
+          "pinyin": "Yíngyè shíjiān wèi zǎo jiǔ diǎn zhì wǎn jiǔ diǎn.",
+          "vi": "Giờ mở cửa chín giờ sáng đến chín giờ tối.",
+          "en": "Open 9 a.m. to 9 p.m."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhijin",
+      "conceptId": "zh-zhijin",
+      "hanzi": "至今",
+      "pinyin": "zhìjīn",
+      "hanViet": "chí kim",
+      "vi": "đến nay",
+      "en": "so far",
+      "pos": "adverb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我至今忘不了那一天。",
+          "pinyin": "Wǒ zhìjīn wàngbùliǎo nà yì tiān.",
+          "vi": "Đến nay tôi chưa quên ngày đó.",
+          "en": "I still can't forget that day."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yi-5",
+      "conceptId": "zh-yi-5",
+      "hanzi": "以",
+      "pinyin": "yǐ",
+      "hanViet": "dĩ",
+      "vi": "để; bằng",
+      "en": "in order to; with",
+      "pos": "other",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他早起以避开高峰。",
+          "pinyin": "Tā zǎo qǐ yǐ bì kāi gāofēng.",
+          "vi": "Anh dậy sớm để tránh cao điểm.",
+          "en": "He rises early to beat the rush."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yilai",
+      "conceptId": "zh-yilai",
+      "hanzi": "以来",
+      "pinyin": "yǐlái",
+      "hanViet": "dĩ lai",
+      "vi": "đến nay",
+      "en": "since",
+      "pos": "other",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "入秋以来很少下雨。",
+          "pinyin": "Rù qiū yǐlái hěn shǎo xiàyǔ.",
+          "vi": "Từ vào thu ít mưa.",
+          "en": "Little rain has fallen since autumn began."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.youzhuyu",
+      "conceptId": "zh-youzhuyu",
+      "hanzi": "有助于",
+      "pinyin": "yǒuzhùyú",
+      "hanViet": "hữu trợ vu",
+      "vi": "có ích cho",
+      "en": "conducive to",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "运动有助于睡眠。",
+          "pinyin": "Yùndòng yǒuzhùyú shuìmián.",
+          "vi": "Vận động giúp ngủ ngon.",
+          "en": "Exercise helps you sleep."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zaiyu",
+      "conceptId": "zh-zaiyu",
+      "hanzi": "在于",
+      "pinyin": "zàiyú",
+      "hanViet": "tại vu",
+      "vi": "ở chỗ",
+      "en": "to lie in",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "成功在于坚持。",
+          "pinyin": "Chénggōng zàiyú jiānchí.",
+          "vi": "Thành công nằm ở kiên trì.",
+          "en": "Success lies in persistence."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chuyu",
+      "conceptId": "zh-chuyu",
+      "hanzi": "处于",
+      "pinyin": "chǔyú",
+      "hanViet": "xử vu",
+      "vi": "đang ở trong",
+      "en": "to be in (a state)",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公司处于困难时期。",
+          "pinyin": "Gōngsī chǔyú kùnnan shíqī.",
+          "vi": "Công ty đang lúc khó khăn.",
+          "en": "The firm is going through hard times."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shuyu",
+      "conceptId": "zh-shuyu",
+      "hanzi": "属于",
+      "pinyin": "shǔyú",
+      "hanViet": "thuộc vu",
+      "vi": "thuộc về",
+      "en": "to belong to",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "成绩属于大家。",
+          "pinyin": "Chéngjì shǔyú dàjiā.",
+          "vi": "Thành tích thuộc về mọi người.",
+          "en": "The achievement belongs to everyone."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.weiyu",
+      "conceptId": "zh-weiyu",
+      "hanzi": "位于",
+      "pinyin": "wèiyú",
+      "hanViet": "vị vu",
+      "vi": "nằm ở",
+      "en": "to be located",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学校位于城市北部。",
+          "pinyin": "Xuéxiào wèiyú chéngshì běibù.",
+          "vi": "Trường nằm phía bắc thành phố.",
+          "en": "The school lies in the north of the city."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.denghou",
+      "conceptId": "zh-denghou",
+      "hanzi": "等候",
+      "pinyin": "děnghòu",
+      "hanViet": "đẳng hậu",
+      "vi": "chờ",
+      "en": "to wait",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请在这里等候。",
+          "pinyin": "Qǐng zài zhèlǐ děnghòu.",
+          "vi": "Xin chờ ở đây.",
+          "en": "Please wait here."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dengdai",
+      "conceptId": "zh-dengdai",
+      "hanzi": "等待",
+      "pinyin": "děngdài",
+      "hanViet": "đẳng đãi",
+      "vi": "chờ đợi",
+      "en": "to await",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "大家在等待结果。",
+          "pinyin": "Dàjiā zài děngdài jiéguǒ.",
+          "vi": "Mọi người chờ kết quả.",
+          "en": "Everyone is awaiting the result."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhendui",
+      "conceptId": "zh-zhendui",
+      "hanzi": "针对",
+      "pinyin": "zhēnduì",
+      "hanViet": "châm đối",
+      "vi": "nhằm vào",
+      "en": "aimed at",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个课程针对老年人。",
+          "pinyin": "Zhè ge kèchéng zhēnduì lǎonián rén.",
+          "vi": "Khóa này dành cho người già.",
+          "en": "The course is aimed at the elderly."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.mianxiang",
+      "conceptId": "zh-mianxiang",
+      "hanzi": "面向",
+      "pinyin": "miànxiàng",
+      "hanViet": "diện hướng",
+      "vi": "hướng tới",
+      "en": "to face, cater to",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "图书馆面向所有市民。",
+          "pinyin": "Túshūguǎn miànxiàng suǒyǒu shìmín.",
+          "vi": "Thư viện phục vụ mọi người dân.",
+          "en": "The library is open to all residents."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.mianlin",
+      "conceptId": "zh-mianlin",
+      "hanzi": "面临",
+      "pinyin": "miànlín",
+      "hanViet": "diện lâm",
+      "vi": "đối mặt",
+      "en": "to be faced with",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们面临一个难题。",
+          "pinyin": "Wǒmen miànlín yí gè nántí.",
+          "vi": "Ta đối mặt bài toán khó.",
+          "en": "We face a tough problem."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.ping-2",
+      "conceptId": "zh-ping-2",
+      "hanzi": "凭",
+      "pinyin": "píng",
+      "hanViet": "bằng",
+      "vi": "dựa vào",
+      "en": "to rely on",
+      "pos": "other",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "凭票进场。",
+          "pinyin": "Píng piào jìnchǎng.",
+          "vi": "Có vé mới vào.",
+          "en": "Admission by ticket only."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.pingjie",
+      "conceptId": "zh-pingjie",
+      "hanzi": "凭借",
+      "pinyin": "píngjiè",
+      "hanViet": "bằng tá",
+      "vi": "dựa vào, nhờ",
+      "en": "by means of",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他凭借努力取得了成功。",
+          "pinyin": "Tā píngjiè nǔlì qǔdé le chénggōng.",
+          "vi": "Anh thành công nhờ nỗ lực.",
+          "en": "He succeeded through hard work."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yikao",
+      "conceptId": "zh-yikao",
+      "hanzi": "依靠",
+      "pinyin": "yīkào",
+      "hanViet": "y kháo",
+      "vi": "dựa dẫm",
+      "en": "to depend on",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他依靠父母生活。",
+          "pinyin": "Tā yīkào fùmǔ shēnghuó.",
+          "vi": "Anh sống dựa bố mẹ.",
+          "en": "He depends on his parents."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.kao-3",
+      "conceptId": "zh-kao-3",
+      "hanzi": "靠",
+      "pinyin": "kào",
+      "hanViet": "kháo",
+      "vi": "dựa; nhờ",
+      "en": "to lean; to rely",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他靠自己的努力。",
+          "pinyin": "Tā kào zìjǐ de nǔlì.",
+          "vi": "Anh nhờ nỗ lực bản thân.",
+          "en": "He relies on his own efforts."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yiju",
+      "conceptId": "zh-yiju",
+      "hanzi": "依据",
+      "pinyin": "yījù",
+      "hanViet": "y cứ",
+      "vi": "căn cứ",
+      "en": "basis",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你的话有什么依据？",
+          "pinyin": "Nǐ dehuà yǒu shénme yījù?",
+          "vi": "Lời bạn có căn cứ gì?",
+          "en": "What basis do you have for that?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yidan",
+      "conceptId": "zh-yidan",
+      "hanzi": "一旦",
+      "pinyin": "yīdàn",
+      "hanViet": "nhất đán",
+      "vi": "một khi",
+      "en": "once",
+      "pos": "adverb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "一旦开始就不要停。",
+          "pinyin": "Yīdàn kāishǐ jiù búyào tíng.",
+          "vi": "Đã bắt đầu thì đừng dừng.",
+          "en": "Once you start, don't stop."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shide-2",
+      "conceptId": "zh-shide-2",
+      "hanzi": "使得",
+      "pinyin": "shǐde",
+      "hanViet": "sử đắc",
+      "vi": "khiến",
+      "en": "to cause",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "大雨使得交通很乱。",
+          "pinyin": "Dà yǔ shǐde jiāotōng hěn luàn.",
+          "vi": "Mưa to làm giao thông rối.",
+          "en": "The downpour threw traffic into chaos."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.cushi",
+      "conceptId": "zh-cushi",
+      "hanzi": "促使",
+      "pinyin": "cùshǐ",
+      "hanViet": "xúc sử",
+      "vi": "thúc đẩy khiến",
+      "en": "to prompt",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这件事促使他改变了。",
+          "pinyin": "Zhè jiàn shì cùshǐ tā gǎibiàn le.",
+          "vi": "Việc này khiến anh thay đổi.",
+          "en": "It prompted him to change."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.cujin",
+      "conceptId": "zh-cujin",
+      "hanzi": "促进",
+      "pinyin": "cùjìn",
+      "hanViet": "xúc tiến",
+      "vi": "thúc đẩy",
+      "en": "to promote",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "交流促进了理解。",
+          "pinyin": "Jiāoliú cùjìn le lǐjiě.",
+          "vi": "Giao lưu thúc đẩy hiểu biết.",
+          "en": "Exchange fosters understanding."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.cui",
+      "conceptId": "zh-cui",
+      "hanzi": "催",
+      "pinyin": "cuī",
+      "hanViet": "thôi",
+      "vi": "giục",
+      "en": "to urge, hurry",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "妈妈催我起床。",
+          "pinyin": "Māma cuī wǒ qǐchuáng.",
+          "vi": "Mẹ giục tôi dậy.",
+          "en": "Mum nags me to get up."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tongchang",
+      "conceptId": "zh-tongchang",
+      "hanzi": "通常",
+      "pinyin": "tōngcháng",
+      "hanViet": "thông thường",
+      "vi": "thường",
+      "en": "usually",
+      "pos": "adverb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我通常六点起床。",
+          "pinyin": "Wǒ tōngcháng liù diǎn qǐchuáng.",
+          "vi": "Tôi thường dậy lúc sáu giờ.",
+          "en": "I usually get up at six."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tongxing",
+      "conceptId": "zh-tongxing",
+      "hanzi": "通行",
+      "pinyin": "tōngxíng",
+      "hanViet": "thông hành",
+      "vi": "lưu thông",
+      "en": "to pass through",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "前面修路，禁止通行。",
+          "pinyin": "Qiánmiàn xiūlù, jìnzhǐ tōngxíng.",
+          "vi": "Phía trước sửa đường, cấm đi.",
+          "en": "Road works ahead: no passage."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tongyi-2",
+      "conceptId": "zh-tongyi-2",
+      "hanzi": "同一",
+      "pinyin": "tóngyī",
+      "hanViet": "đồng nhất",
+      "vi": "cùng một",
+      "en": "the same",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们住在同一座楼。",
+          "pinyin": "Wǒmen zhù zài tóngyī zuò lóu.",
+          "vi": "Chúng tôi ở cùng tòa nhà.",
+          "en": "We live in the same building."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zongzhi",
+      "conceptId": "zh-zongzhi",
+      "hanzi": "总之",
+      "pinyin": "zǒngzhī",
+      "hanViet": "tổng chi",
+      "vi": "tóm lại",
+      "en": "in short",
+      "pos": "other",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "总之，我们要小心。",
+          "pinyin": "Zǒngzhī, wǒmen yào xiǎoxīn.",
+          "vi": "Tóm lại phải cẩn thận.",
+          "en": "In short, we must be careful."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.wuguan",
+      "conceptId": "zh-wuguan",
+      "hanzi": "无关",
+      "pinyin": "wúguān",
+      "hanViet": "vô quan",
+      "vi": "không liên quan",
+      "en": "unrelated",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这件事与我无关。",
+          "pinyin": "Zhè jiàn shì yǔ wǒ wúguān.",
+          "vi": "Việc này không dính đến tôi.",
+          "en": "This has nothing to do with me."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk5.g.yaobushi",
+      "title": {
+        "vi": "要不是…，就…了",
+        "en": "but for"
+      },
+      "pattern": "要不是 + 事实，(主语)就/早就…了",
+      "explain": {
+        "vi": "Giả định trái thực tế trong quá khứ.",
+        "en": "Counterfactual: if it had not been for."
+      },
+      "examples": [
+        {
+          "text": "要不是你提醒，我就忘了。",
+          "pinyin": "Yàobushì nǐ tíxǐng, wǒ jiù wàng le.",
+          "vi": "Bạn không nhắc thì tôi quên rồi.",
+          "en": "If you hadn't reminded me I'd have forgotten."
+        },
+        {
+          "text": "要不是下雨，我们早就到了。",
+          "pinyin": "Yàobushì xiàyǔ, wǒmen zǎojiù dào le.",
+          "vi": "Không mưa thì đến lâu rồi.",
+          "en": "But for the rain we would be there."
+        },
+        {
+          "text": "要不是他帮我，我就输了。",
+          "pinyin": "Yàobushì tā bāng wǒ, wǒ jiù shū le.",
+          "vi": "Không có anh giúp thì tôi thua.",
+          "en": "Without his help I'd have lost."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "堵车，我不会迟到。",
+          "answer": "要不是",
+          "options": [
+            "要不是",
+            "要不然是的",
+            "只要是"
+          ],
+          "vi": "Không kẹt xe tôi đã không trễ.",
+          "en": "But for the jam I'd not have been late."
+        },
+        {
+          "type": "cloze",
+          "before": "要不是天气不好，我们",
+          "after": "出发了。",
+          "answer": "就",
+          "options": [
+            "就",
+            "才",
+            "却"
+          ],
+          "vi": "Trời không xấu thì đi rồi.",
+          "en": "We'd have set off but for the weather."
+        },
+        {
+          "type": "cloze",
+          "before": "要不是看见照片，我早把他",
+          "after": "了。",
+          "answer": "忘",
+          "options": [
+            "忘",
+            "记得",
+            "想起过"
+          ],
+          "vi": "Không thấy ảnh tôi quên anh rồi.",
+          "en": "Without the photo I'd have forgotten him."
+        },
+        {
+          "type": "order",
+          "text": "要不是你说，我还不知道呢。",
+          "vi": "Bạn không nói tôi chưa biết.",
+          "en": "I wouldn't know if you hadn't said."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.zaiyu",
+      "title": {
+        "vi": "…在于…",
+        "en": "lies in"
+      },
+      "pattern": "主题 + 在于 + 关键",
+      "explain": {
+        "vi": "\"Mấu chốt ở\".",
+        "en": "The key lies in."
+      },
+      "examples": [
+        {
+          "text": "学语言的关键在于多说。",
+          "pinyin": "Xué yǔyán de guānjiàn zàiyú duō shuō.",
+          "vi": "Mấu chốt học tiếng là nói nhiều.",
+          "en": "The key to languages is speaking."
+        },
+        {
+          "text": "两者的差别在于价格。",
+          "pinyin": "Liǎng zhě de chābié zàiyú jiàgé.",
+          "vi": "Khác biệt nằm ở giá.",
+          "en": "The difference lies in price."
+        },
+        {
+          "text": "问题不在于钱。",
+          "pinyin": "Wèntí bú zàiyú qián.",
+          "vi": "Vấn đề không ở tiền.",
+          "en": "Money is not the issue."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "健康的秘密",
+          "after": "运动。",
+          "answer": "在于",
+          "options": [
+            "在于",
+            "由于",
+            "对于"
+          ],
+          "vi": "Bí quyết khỏe là vận động.",
+          "en": "The secret of health is exercise."
+        },
+        {
+          "type": "cloze",
+          "before": "他成功的原因在于",
+          "after": "。",
+          "answer": "坚持",
+          "options": [
+            "坚持",
+            "坚决的是",
+            "支持到"
+          ],
+          "vi": "Anh thành công nhờ kiên trì.",
+          "en": "He succeeded through persistence."
+        },
+        {
+          "type": "cloze",
+          "before": "难点不在于记忆，",
+          "after": "在于使用。",
+          "answer": "而",
+          "options": [
+            "而",
+            "就",
+            "却是"
+          ],
+          "vi": "Khó không ở nhớ mà ở dùng.",
+          "en": "The hard part is not memory but use."
+        },
+        {
+          "type": "order",
+          "text": "生活的乐趣在于发现。",
+          "vi": "Niềm vui sống là khám phá.",
+          "en": "The joy of life lies in discovery."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.bianyu",
+      "title": {
+        "vi": "便于 / 有助于",
+        "en": "making it easy / helping"
+      },
+      "pattern": "便于 + V；有助于 + V/N",
+      "explain": {
+        "vi": "Văn viết: tiện cho, có ích cho.",
+        "en": "Formal \"to facilitate\"."
+      },
+      "examples": [
+        {
+          "text": "请排好队，便于检查。",
+          "pinyin": "Qǐng pái hǎo duì, biànyú jiǎnchá.",
+          "vi": "Xếp hàng cho tiện kiểm tra.",
+          "en": "Line up to make checks easier."
+        },
+        {
+          "text": "多读书有助于写作。",
+          "pinyin": "Duō dúshū yǒuzhùyú xiězuò.",
+          "vi": "Đọc nhiều giúp viết.",
+          "en": "Reading helps writing."
+        },
+        {
+          "text": "这种设计便于使用。",
+          "pinyin": "Zhè zhǒng shèjì biànyú shǐyòng.",
+          "vi": "Thiết kế này dễ dùng.",
+          "en": "This design is easy to use."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "按类型放书，",
+          "after": "查找。",
+          "answer": "便于",
+          "options": [
+            "便于",
+            "关于是",
+            "由于"
+          ],
+          "vi": "Xếp sách theo loại cho dễ tìm.",
+          "en": "Shelve by type for easy finding."
+        },
+        {
+          "type": "cloze",
+          "before": "充足的睡眠",
+          "after": "记忆。",
+          "answer": "有助于",
+          "options": [
+            "有助于",
+            "有害于是",
+            "在于是"
+          ],
+          "vi": "Ngủ đủ giúp trí nhớ.",
+          "en": "Enough sleep aids memory."
+        },
+        {
+          "type": "cloze",
+          "before": "记笔记有助于",
+          "after": "。",
+          "answer": "复习",
+          "options": [
+            "复习",
+            "复印机",
+            "重复的"
+          ],
+          "vi": "Ghi chép giúp ôn tập.",
+          "en": "Note-taking helps revision."
+        },
+        {
+          "type": "order",
+          "text": "交流有助于解决矛盾。",
+          "vi": "Trao đổi giúp giải mâu thuẫn.",
+          "en": "Talking helps resolve conflicts."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk5.r.chidao",
+      "title": {
+        "vi": "差一点儿迟到",
+        "en": "Nearly late"
+      },
+      "lines": [
+        {
+          "text": "昨天早上有一个重要的面试，我却睡过了头。",
+          "pinyin": "Zuótiān zǎoshang yǒu yí gè zhòngyào de miànshì, wǒ què shuì guò le tóu.",
+          "vi": "Sáng qua có phỏng vấn quan trọng mà tôi ngủ quên.",
+          "en": "I had an important interview yesterday and overslept."
+        },
+        {
+          "text": "要不是妈妈打电话催我，我就错过了。",
+          "pinyin": "Yàobushì māma dǎdiànhuà cuī wǒ, wǒ jiù cuòguò le.",
+          "vi": "Không nhờ mẹ gọi giục thì tôi lỡ rồi.",
+          "en": "If Mum hadn't rung, I'd have missed it."
+        },
+        {
+          "text": "公司位于市中心，坐车或是步行都来不及。",
+          "pinyin": "Gōngsī wèiyú shì zhōngxīn, zuò chē huòshì bùxíng dōu láibují.",
+          "vi": "Công ty ở trung tâm, đi xe hay đi bộ đều không kịp.",
+          "en": "The office is in the centre: neither bus nor walking would do."
+        },
+        {
+          "text": "最后我坐地铁，总算准时到了。总之，以后一定要早睡。",
+          "pinyin": "Zuìhòu wǒ zuò dìtiě, zǒngsuàn zhǔnshí dào le. Zǒngzhī, yǐhòu yídìng yào zǎo shuì.",
+          "vi": "Cuối cùng đi tàu điện, may mà đúng giờ. Tóm lại từ nay phải ngủ sớm.",
+          "en": "I took the metro and just made it. In short, early nights from now on."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Ai gọi đánh thức?",
+            "en": "Who rang?"
+          },
+          "options": [
+            {
+              "vi": "Mẹ",
+              "en": "Mum"
+            },
+            {
+              "vi": "Sếp",
+              "en": "The boss"
+            },
+            {
+              "vi": "Bạn",
+              "en": "A friend"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Đi bằng gì?",
+            "en": "How did they get there?"
+          },
+          "options": [
+            {
+              "vi": "Tàu điện ngầm",
+              "en": "By metro"
+            },
+            {
+              "vi": "Đi bộ",
+              "en": "On foot"
+            },
+            {
+              "vi": "Máy bay",
+              "en": "By plane"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

@@ -1,0 +1,1314 @@
+{
+  "id": "zh.hsk5.u26",
+  "lang": "zh",
+  "level": 5,
+  "unit": 26,
+  "title": {
+    "vi": "Tổ chức và quản lý",
+    "en": "Organising and managing"
+  },
+  "words": [
+    {
+      "id": "zh.hsk5.zuzhi",
+      "conceptId": "zh-zuzhi",
+      "hanzi": "组织",
+      "pinyin": "zǔzhī",
+      "hanViet": "tổ chức",
+      "vi": "tổ chức",
+      "en": "to organise",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学校组织了一次活动。",
+          "pinyin": "Xuéxiào zǔzhī le yí cì huódòng.",
+          "vi": "Trường tổ chức một hoạt động.",
+          "en": "The school organised an event."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zucheng",
+      "conceptId": "zh-zucheng",
+      "hanzi": "组成",
+      "pinyin": "zǔchéng",
+      "hanViet": "tổ thành",
+      "vi": "hợp thành",
+      "en": "to form",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个队由五个人组成。",
+          "pinyin": "Zhè ge duì yóu wǔ gè rén zǔchéng.",
+          "vi": "Đội gồm năm người.",
+          "en": "The team consists of five people."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zuhe",
+      "conceptId": "zh-zuhe",
+      "hanzi": "组合",
+      "pinyin": "zǔhé",
+      "hanViet": "tổ hợp",
+      "vi": "kết hợp",
+      "en": "combination",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是一个很好的组合。",
+          "pinyin": "Zhè shì yí gè hěn hǎo de zǔhé.",
+          "vi": "Đây là sự kết hợp hay.",
+          "en": "It is a great combination."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.goucheng",
+      "conceptId": "zh-goucheng",
+      "hanzi": "构成",
+      "pinyin": "gòuchéng",
+      "hanViet": "cấu thành",
+      "vi": "cấu thành",
+      "en": "to constitute",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "水由什么构成？",
+          "pinyin": "Shuǐ yóu shénme gòuchéng?",
+          "vi": "Nước cấu tạo từ gì?",
+          "en": "What is water made of?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jiegou",
+      "conceptId": "zh-jiegou",
+      "hanzi": "结构",
+      "pinyin": "jiégòu",
+      "hanViet": "kết cấu",
+      "vi": "kết cấu",
+      "en": "structure",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "文章的结构很清楚。",
+          "pinyin": "Wénzhāng de jiégòu hěn qīngchu.",
+          "vi": "Bố cục bài rõ ràng.",
+          "en": "The essay is clearly structured."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jiehe",
+      "conceptId": "zh-jiehe",
+      "hanzi": "结合",
+      "pinyin": "jiéhé",
+      "hanViet": "kết hợp",
+      "vi": "kết hợp",
+      "en": "to combine",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学习要结合实际。",
+          "pinyin": "Xuéxí yào jiéhé shíjì.",
+          "vi": "Học phải gắn thực tế.",
+          "en": "Study must connect with reality."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zonghe",
+      "conceptId": "zh-zonghe",
+      "hanzi": "综合",
+      "pinyin": "zōnghé",
+      "hanViet": "tổng hợp",
+      "vi": "tổng hợp",
+      "en": "comprehensive",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的综合能力很强。",
+          "pinyin": "Tā de zōnghé nénglì hěn qiáng.",
+          "vi": "Năng lực tổng hợp của anh mạnh.",
+          "en": "He has strong all-round ability."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.fenpei",
+      "conceptId": "zh-fenpei",
+      "hanzi": "分配",
+      "pinyin": "fēnpèi",
+      "hanViet": "phân phối",
+      "vi": "phân chia",
+      "en": "to allocate",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "老师分配了任务。",
+          "pinyin": "Lǎoshī fēnpèi le rènwu.",
+          "vi": "Thầy phân công nhiệm vụ.",
+          "en": "The teacher shared out the tasks."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.fenbie",
+      "conceptId": "zh-fenbie",
+      "hanzi": "分别",
+      "pinyin": "fēnbié",
+      "hanViet": "phân biệt",
+      "vi": "lần lượt; chia tay",
+      "en": "separately; to part",
+      "pos": "adverb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们分别去了不同的城市。",
+          "pinyin": "Tāmen fēnbié qù le bùtóng de chéngshì.",
+          "vi": "Họ mỗi người đi một thành phố.",
+          "en": "They each went to different cities."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.fenbu",
+      "conceptId": "zh-fenbu",
+      "hanzi": "分布",
+      "pinyin": "fēnbù",
+      "hanViet": "phân bố",
+      "vi": "phân bố",
+      "en": "to be distributed",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这种植物分布很广。",
+          "pinyin": "Zhè zhǒngzhí wù fēnbù hěn guǎng.",
+          "vi": "Loài cây này phân bố rộng.",
+          "en": "This plant is widespread."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jihe",
+      "conceptId": "zh-jihe",
+      "hanzi": "集合",
+      "pinyin": "jíhé",
+      "hanViet": "tập hợp",
+      "vi": "tập trung",
+      "en": "to assemble",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "明天七点在门口集合。",
+          "pinyin": "Míngtiān qī diǎn zài ménkǒu jíhé.",
+          "vi": "Mai bảy giờ tập trung ở cổng.",
+          "en": "Assemble at the gate at seven tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jizhong",
+      "conceptId": "zh-jizhong",
+      "hanzi": "集中",
+      "pinyin": "jízhōng",
+      "hanViet": "tập trung",
+      "vi": "tập trung",
+      "en": "to concentrate",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请集中精力听课。",
+          "pinyin": "Qǐng jízhōng jīnglì tīng kè.",
+          "vi": "Hãy tập trung nghe giảng.",
+          "en": "Concentrate on the lesson."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jiti",
+      "conceptId": "zh-jiti",
+      "hanzi": "集体",
+      "pinyin": "jítǐ",
+      "hanViet": "tập thể",
+      "vi": "tập thể",
+      "en": "collective",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们是一个集体。",
+          "pinyin": "Wǒmen shì yí gè jítǐ.",
+          "vi": "Chúng ta là một tập thể.",
+          "en": "We are one body."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.ji-9",
+      "conceptId": "zh-ji-9",
+      "hanzi": "集",
+      "pinyin": "jí",
+      "hanViet": "tập",
+      "vi": "tập (phim); gom",
+      "en": "episode; to gather",
+      "pos": "measure",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这部电视剧有三十集。",
+          "pinyin": "Zhè bù diànshìjù yǒu sān shí jí.",
+          "vi": "Phim này ba mươi tập.",
+          "en": "The series has thirty episodes."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tongyi-3",
+      "conceptId": "zh-tongyi-3",
+      "hanzi": "统一",
+      "pinyin": "tǒngyī",
+      "hanViet": "thống nhất",
+      "vi": "thống nhất",
+      "en": "unified",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "大家的意见不统一。",
+          "pinyin": "Dàjiā de yìjiàn bù tǒngyī.",
+          "vi": "Ý kiến chưa thống nhất.",
+          "en": "Opinions are divided."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhaokai",
+      "conceptId": "zh-zhaokai",
+      "hanzi": "召开",
+      "pinyin": "zhàokāi",
+      "hanViet": "triệu khai",
+      "vi": "triệu tập (họp)",
+      "en": "to convene",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公司召开了大会。",
+          "pinyin": "Gōngsī zhàokāi le dàhuì.",
+          "vi": "Công ty triệu tập đại hội.",
+          "en": "The firm convened a general meeting."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dahui",
+      "conceptId": "zh-dahui",
+      "hanzi": "大会",
+      "pinyin": "dàhuì",
+      "hanViet": "đại hội",
+      "vi": "đại hội",
+      "en": "assembly",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "大会下午开始。",
+          "pinyin": "Dàhuì xiàwǔ kāishǐ.",
+          "vi": "Đại hội bắt đầu buổi chiều.",
+          "en": "The assembly begins in the afternoon."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.kaimu",
+      "conceptId": "zh-kaimu",
+      "hanzi": "开幕",
+      "pinyin": "kāimù",
+      "hanViet": "khai mạc",
+      "vi": "khai mạc",
+      "en": "to open",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "运动会明天开幕。",
+          "pinyin": "Yùndònghuì míngtiān kāimù.",
+          "vi": "Mai khai mạc hội thao.",
+          "en": "The games open tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.kaimushi",
+      "conceptId": "zh-kaimushi",
+      "hanzi": "开幕式",
+      "pinyin": "kāimùshì",
+      "hanViet": "khai mạc thức",
+      "vi": "lễ khai mạc",
+      "en": "opening ceremony",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "开幕式很热闹。",
+          "pinyin": "Kāimùshì hěn rènao.",
+          "vi": "Lễ khai mạc náo nhiệt.",
+          "en": "The opening ceremony was lively."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.bimushi",
+      "conceptId": "zh-bimushi",
+      "hanzi": "闭幕式",
+      "pinyin": "bìmùshì",
+      "hanViet": "bế mạc thức",
+      "vi": "lễ bế mạc",
+      "en": "closing ceremony",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "闭幕式上大家合影了。",
+          "pinyin": "Bìmùshì shàng dàjiā héyǐng le.",
+          "vi": "Lễ bế mạc mọi người chụp ảnh chung.",
+          "en": "There was a group photo at the closing ceremony."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.kaizhan",
+      "conceptId": "zh-kaizhan",
+      "hanzi": "开展",
+      "pinyin": "kāizhǎn",
+      "hanViet": "khai triển",
+      "vi": "triển khai",
+      "en": "to carry out",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "社区开展了环保活动。",
+          "pinyin": "Shèqū kāizhǎn le huánbǎo huódòng.",
+          "vi": "Khu phố triển khai hoạt động môi trường.",
+          "en": "The community ran a green campaign."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.kaifa",
+      "conceptId": "zh-kaifa",
+      "hanzi": "开发",
+      "pinyin": "kāifā",
+      "hanViet": "khai phát",
+      "vi": "khai thác, phát triển",
+      "en": "to develop",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们在开发新市场。",
+          "pinyin": "Tāmen zài kāifā xīn shìchǎng.",
+          "vi": "Họ đang khai phá thị trường mới.",
+          "en": "They are developing a new market."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.kaifang",
+      "conceptId": "zh-kaifang",
+      "hanzi": "开放",
+      "pinyin": "kāifàng",
+      "hanViet": "khai phóng",
+      "vi": "mở cửa",
+      "en": "to open to public",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "博物馆免费开放。",
+          "pinyin": "Bówùguǎn miǎnfèi kāifàng.",
+          "vi": "Bảo tàng mở miễn phí.",
+          "en": "The museum is open free."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.kaitong",
+      "conceptId": "zh-kaitong",
+      "hanzi": "开通",
+      "pinyin": "kāitōng",
+      "hanViet": "khai thông",
+      "vi": "thông tuyến",
+      "en": "to open (a service)",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "新地铁下月开通。",
+          "pinyin": "Xīn dìtiě xià yuè kāitōng.",
+          "vi": "Tuyến mới tháng sau thông.",
+          "en": "The new line opens next month."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jianli-2",
+      "conceptId": "zh-jianli-2",
+      "hanzi": "建立",
+      "pinyin": "jiànlì",
+      "hanViet": "kiến lập",
+      "vi": "xây dựng",
+      "en": "to establish",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "两国建立了友好关系。",
+          "pinyin": "Liǎng guó jiànlì le yǒuhǎo guānxi.",
+          "vi": "Hai nước lập quan hệ hữu nghị.",
+          "en": "The two countries established friendly ties."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.lianjie",
+      "conceptId": "zh-lianjie",
+      "hanzi": "连接",
+      "pinyin": "liánjiē",
+      "hanViet": "liên tiếp",
+      "vi": "nối liền",
+      "en": "to connect",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这座桥连接两个城市。",
+          "pinyin": "Zhè zuò qiáo liánjiē liǎng gè chéngshì.",
+          "vi": "Cầu nối hai thành phố.",
+          "en": "The bridge links two cities."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.lianheguo",
+      "conceptId": "zh-lianheguo",
+      "hanzi": "联合国",
+      "pinyin": "liánhéguó",
+      "hanViet": "liên hợp quốc",
+      "vi": "Liên Hợp Quốc",
+      "en": "United Nations",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她在联合国工作。",
+          "pinyin": "Tā zài liánhéguó gōngzuò.",
+          "vi": "Cô làm ở Liên Hợp Quốc.",
+          "en": "She works at the UN."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.lingdao",
+      "conceptId": "zh-lingdao",
+      "hanzi": "领导",
+      "pinyin": "lǐngdǎo",
+      "hanViet": "lãnh đạo",
+      "vi": "lãnh đạo",
+      "en": "leader; to lead",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他是一位好领导。",
+          "pinyin": "Tā shì yí wèi hǎo lǐngdǎo.",
+          "vi": "Anh là lãnh đạo giỏi.",
+          "en": "He is a good leader."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.ling-3",
+      "conceptId": "zh-ling-3",
+      "hanzi": "领",
+      "pinyin": "lǐng",
+      "hanViet": "lĩnh",
+      "vi": "dẫn; lĩnh",
+      "en": "to lead; to receive",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "服务员领我们进去。",
+          "pinyin": "Fúwùyuán lǐng wǒmen jìnqù.",
+          "vi": "Phục vụ dẫn chúng tôi vào.",
+          "en": "The waiter showed us in."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.lingyu",
+      "conceptId": "zh-lingyu",
+      "hanzi": "领域",
+      "pinyin": "lǐngyù",
+      "hanViet": "lĩnh vực",
+      "vi": "lĩnh vực",
+      "en": "field",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是一个新领域。",
+          "pinyin": "Zhè shì yí gè xīn lǐngyù.",
+          "vi": "Đây là lĩnh vực mới.",
+          "en": "This is a new field."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.daidong",
+      "conceptId": "zh-daidong",
+      "hanzi": "带动",
+      "pinyin": "dàidòng",
+      "hanViet": "đái động",
+      "vi": "kéo theo, thúc đẩy",
+      "en": "to drive, spur",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "旅游带动了经济。",
+          "pinyin": "Lǚyóu dàidòng le jīngjì.",
+          "vi": "Du lịch kéo kinh tế.",
+          "en": "Tourism has boosted the economy."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.daibiao",
+      "conceptId": "zh-daibiao",
+      "hanzi": "代表",
+      "pinyin": "dàibiǎo",
+      "hanViet": "đại biểu",
+      "vi": "đại diện",
+      "en": "representative",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他代表学校参加比赛。",
+          "pinyin": "Tā dàibiǎo xuéxiào cānjiā bǐsài.",
+          "vi": "Anh đại diện trường thi đấu.",
+          "en": "He competes for the school."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.daiti",
+      "conceptId": "zh-daiti",
+      "hanzi": "代替",
+      "pinyin": "dàitì",
+      "hanViet": "đại thế",
+      "vi": "thay thế",
+      "en": "to replace",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "机器代替了很多工作。",
+          "pinyin": "Jīqì dàitì le hěn duō gōngzuò.",
+          "vi": "Máy thay nhiều việc.",
+          "en": "Machines have replaced many jobs."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dai-4",
+      "conceptId": "zh-dai-4",
+      "hanzi": "代",
+      "pinyin": "dài",
+      "hanViet": "đại",
+      "vi": "thay; đời",
+      "en": "generation; on behalf",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "年轻一代很有想法。",
+          "pinyin": "Niánqīng yīdài hěn yǒu xiǎngfǎ.",
+          "vi": "Thế hệ trẻ nhiều ý tưởng.",
+          "en": "The younger generation is full of ideas."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yidai",
+      "conceptId": "zh-yidai",
+      "hanzi": "一代",
+      "pinyin": "yīdài",
+      "hanViet": "nhất đại",
+      "vi": "một thế hệ",
+      "en": "a generation",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是一代人的记忆。",
+          "pinyin": "Zhè shì yīdài rén de jìyì.",
+          "vi": "Đây là ký ức một thế hệ.",
+          "en": "It is a generation's memory."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tijiao",
+      "conceptId": "zh-tijiao",
+      "hanzi": "提交",
+      "pinyin": "tíjiāo",
+      "hanViet": "đề giao",
+      "vi": "nộp, đệ trình",
+      "en": "to submit",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请按时提交报告。",
+          "pinyin": "Qǐng ànshí tíjiāo bàogào.",
+          "vi": "Nộp báo cáo đúng hạn.",
+          "en": "Submit the report on time."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tiqi",
+      "conceptId": "zh-tiqi",
+      "hanzi": "提起",
+      "pinyin": "tíqǐ",
+      "hanViet": "đề khởi",
+      "vi": "nhắc đến",
+      "en": "to mention",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他常常提起你。",
+          "pinyin": "Tā chángcháng tíqǐ nǐ.",
+          "vi": "Anh hay nhắc bạn.",
+          "en": "He often mentions you."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tichang",
+      "conceptId": "zh-tichang",
+      "hanzi": "提倡",
+      "pinyin": "tíchàng",
+      "hanViet": "đề xướng",
+      "vi": "đề xướng",
+      "en": "to advocate",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "政府提倡节约用水。",
+          "pinyin": "Zhèngfǔ tíchàng jiéyuē yòng shuǐ.",
+          "vi": "Chính phủ khuyến khích tiết kiệm nước.",
+          "en": "The government urges water saving."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.pizhun",
+      "conceptId": "zh-pizhun",
+      "hanzi": "批准",
+      "pinyin": "pīzhǔn",
+      "hanViet": "phê chuẩn",
+      "vi": "phê chuẩn",
+      "en": "to approve",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "经理批准了我的假。",
+          "pinyin": "Jīnglǐ pīzhǔn le wǒ de jiǎ.",
+          "vi": "Giám đốc duyệt nghỉ phép.",
+          "en": "The manager approved my leave."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhi-7",
+      "conceptId": "zh-zhi-7",
+      "hanzi": "支",
+      "pinyin": "zhī",
+      "hanViet": "chi",
+      "vi": "cây (bút); đội",
+      "en": "measure for pens, teams",
+      "pos": "measure",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "借我一支笔。",
+          "pinyin": "Jiè wǒ yì zhī bǐ.",
+          "vi": "Cho mượn cây bút.",
+          "en": "Lend me a pen."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chu-3",
+      "conceptId": "zh-chu-3",
+      "hanzi": "处",
+      "pinyin": "chǔ",
+      "hanViet": "xử",
+      "vi": "xử lý; ở",
+      "en": "to deal with",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这件事很难处理。",
+          "pinyin": "Zhè jiàn shì hěn nánchu lǐ.",
+          "vi": "Việc này khó xử lý.",
+          "en": "This is hard to deal with."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chuli",
+      "conceptId": "zh-chuli",
+      "hanzi": "处理",
+      "pinyin": "chǔlǐ",
+      "hanViet": "xử lý",
+      "vi": "xử lý",
+      "en": "to handle",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他正在处理问题。",
+          "pinyin": "Tā zhèngzài chǔlǐ wèntí.",
+          "vi": "Anh đang xử lý vấn đề.",
+          "en": "He is handling the problem."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yingdui",
+      "conceptId": "zh-yingdui",
+      "hanzi": "应对",
+      "pinyin": "yìngduì",
+      "hanViet": "ứng đối",
+      "vi": "ứng phó",
+      "en": "to cope with",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们要学会应对压力。",
+          "pinyin": "Wǒmen yào xuéhuì yìngduì yālì.",
+          "vi": "Phải học ứng phó áp lực.",
+          "en": "We must learn to cope with pressure."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yingyong",
+      "conceptId": "zh-yingyong",
+      "hanzi": "应用",
+      "pinyin": "yìngyòng",
+      "hanViet": "ứng dụng",
+      "vi": "ứng dụng",
+      "en": "to apply",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这项技术应用很广。",
+          "pinyin": "Zhè xiàng jìshù yìngyòng hěn guǎng.",
+          "vi": "Công nghệ này ứng dụng rộng.",
+          "en": "The technology is widely applied."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yunyong",
+      "conceptId": "zh-yunyong",
+      "hanzi": "运用",
+      "pinyin": "yùnyòng",
+      "hanViet": "vận dụng",
+      "vi": "vận dụng",
+      "en": "to utilise",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "要学会运用知识。",
+          "pinyin": "Yào xuéhuì yùnyòng zhīshi.",
+          "vi": "Phải biết vận dụng kiến thức.",
+          "en": "Learn to use what you know."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shiyong-5",
+      "conceptId": "zh-shiyong-5",
+      "hanzi": "适用",
+      "pinyin": "shìyòng",
+      "hanViet": "thích dụng",
+      "vi": "áp dụng được",
+      "en": "applicable",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个方法适用于孩子。",
+          "pinyin": "Zhè ge fāngfǎ shìyòng yú háizi.",
+          "vi": "Cách này hợp với trẻ.",
+          "en": "This method works for children."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.caiyong",
+      "conceptId": "zh-caiyong",
+      "hanzi": "采用",
+      "pinyin": "cǎiyòng",
+      "hanViet": "thải dụng",
+      "vi": "áp dụng",
+      "en": "to adopt",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公司采用了新系统。",
+          "pinyin": "Gōngsī cǎiyòng le xīn xìtǒng.",
+          "vi": "Công ty dùng hệ thống mới.",
+          "en": "The firm adopted a new system."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shixian",
+      "conceptId": "zh-shixian",
+      "hanzi": "实现",
+      "pinyin": "shíxiàn",
+      "hanViet": "thực hiện",
+      "vi": "thực hiện được",
+      "en": "to realise",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他实现了自己的理想。",
+          "pinyin": "Tā shíxiàn le zìjǐ de lǐxiǎng.",
+          "vi": "Anh thực hiện được lý tưởng.",
+          "en": "He realised his ideal."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.luoshi",
+      "conceptId": "zh-luoshi",
+      "hanzi": "落实",
+      "pinyin": "luòshí",
+      "hanViet": "lạc thực",
+      "vi": "thực hiện đến nơi",
+      "en": "to implement",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "计划要认真落实。",
+          "pinyin": "Jìhuà yào rènzhēn luòshí.",
+          "vi": "Kế hoạch phải thực hiện đến nơi.",
+          "en": "The plan must be carried through."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk5.g.you-zucheng",
+      "title": {
+        "vi": "由…组成",
+        "en": "consisting of"
+      },
+      "pattern": "N + 由 + 成分 + 组成/构成",
+      "explain": {
+        "vi": "\"Do… hợp thành\".",
+        "en": "Made up of."
+      },
+      "examples": [
+        {
+          "text": "这个班由二十个学生组成。",
+          "pinyin": "Zhè ge bān yóu èr shí gè xuésheng zǔchéng.",
+          "vi": "Lớp gồm hai mươi học sinh.",
+          "en": "The class is made up of twenty pupils."
+        },
+        {
+          "text": "比赛由三部分组成。",
+          "pinyin": "Bǐsài yóu sān bùfen zǔchéng.",
+          "vi": "Cuộc thi gồm ba phần.",
+          "en": "The contest has three parts."
+        },
+        {
+          "text": "这支队伍由志愿者组成。",
+          "pinyin": "Zhè zhī duìwu yóu zhìyuànzhě zǔchéng.",
+          "vi": "Đội này gồm tình nguyện viên.",
+          "en": "The team is made up of volunteers."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "考试",
+          "after": "听、读、写组成。",
+          "answer": "由",
+          "options": [
+            "由",
+            "把",
+            "给"
+          ],
+          "vi": "Bài thi gồm nghe, đọc, viết.",
+          "en": "The exam consists of listening, reading, writing."
+        },
+        {
+          "type": "cloze",
+          "before": "家庭是社会的基本",
+          "after": "部分。",
+          "answer": "组成",
+          "options": [
+            "组成",
+            "组织人",
+            "成组的"
+          ],
+          "vi": "Gia đình là bộ phận cơ bản của xã hội.",
+          "en": "The family is a basic part of society."
+        },
+        {
+          "type": "cloze",
+          "before": "委员会由五名专家",
+          "after": "。",
+          "answer": "构成",
+          "options": [
+            "构成",
+            "结构化",
+            "成绩"
+          ],
+          "vi": "Hội đồng gồm năm chuyên gia.",
+          "en": "The committee comprises five experts."
+        },
+        {
+          "type": "order",
+          "text": "这个节目由学生组织。",
+          "vi": "Chương trình do học sinh tổ chức.",
+          "en": "The show is organised by pupils."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.shiyong-yu",
+      "title": {
+        "vi": "adj/V + 于",
+        "en": "verb + yu (formal)"
+      },
+      "pattern": "适用于 / 属于 / 有利于 + N",
+      "explain": {
+        "vi": "于 văn viết: \"đối với, cho\".",
+        "en": "Formal complement with yu."
+      },
+      "examples": [
+        {
+          "text": "本规定适用于全体员工。",
+          "pinyin": "Běn guīdìng shìyòng yú quántǐ yuángōng.",
+          "vi": "Quy định áp dụng cho toàn thể nhân viên.",
+          "en": "The rule applies to all staff."
+        },
+        {
+          "text": "早睡有利于健康。",
+          "pinyin": "Zǎo shuì yǒulìyú jiànkāng.",
+          "vi": "Ngủ sớm lợi cho sức khỏe.",
+          "en": "Early nights benefit health."
+        },
+        {
+          "text": "胜利属于大家。",
+          "pinyin": "Shènglì shǔyú dàjiā.",
+          "vi": "Thắng lợi thuộc về mọi người.",
+          "en": "The victory is everyone's."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "这种药不适用",
+          "after": "儿童。",
+          "answer": "于",
+          "options": [
+            "于",
+            "给",
+            "对于是"
+          ],
+          "vi": "Thuốc này không dùng cho trẻ.",
+          "en": "The drug is not for children."
+        },
+        {
+          "type": "cloze",
+          "before": "开放",
+          "after": "经济发展。",
+          "answer": "有利于",
+          "options": [
+            "有利于",
+            "有害处于",
+            "在乎于"
+          ],
+          "vi": "Mở cửa có lợi cho phát triển.",
+          "en": "Openness helps the economy."
+        },
+        {
+          "type": "cloze",
+          "before": "这本书",
+          "after": "图书馆。",
+          "answer": "属于",
+          "options": [
+            "属于",
+            "关于",
+            "位于"
+          ],
+          "vi": "Sách này của thư viện.",
+          "en": "This book belongs to the library."
+        },
+        {
+          "type": "order",
+          "text": "锻炼有助于提高效率。",
+          "vi": "Tập luyện giúp tăng hiệu suất.",
+          "en": "Exercise helps raise efficiency."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.daibiao",
+      "title": {
+        "vi": "代表 + người/tổ chức + V",
+        "en": "on behalf of"
+      },
+      "pattern": "我代表 + 团体，+ 表示…",
+      "explain": {
+        "vi": "Dùng trong phát biểu trang trọng.",
+        "en": "Formal speech opening."
+      },
+      "examples": [
+        {
+          "text": "我代表全体员工感谢您。",
+          "pinyin": "Wǒ dàibiǎo quántǐ yuángōng gǎnxiè nín.",
+          "vi": "Thay mặt toàn thể nhân viên cảm ơn ông.",
+          "en": "On behalf of all staff, thank you."
+        },
+        {
+          "text": "他代表学校欢迎大家。",
+          "pinyin": "Tā dàibiǎo xuéxiào huānyíng dàjiā.",
+          "vi": "Anh thay mặt trường chào mừng.",
+          "en": "He welcomed all on behalf of the school."
+        },
+        {
+          "text": "她代表公司出席会议。",
+          "pinyin": "Tā dàibiǎo gōngsī chūxí huìyì.",
+          "vi": "Cô đại diện công ty dự họp.",
+          "en": "She attended for the company."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我",
+          "after": "全班向老师表示感谢。",
+          "answer": "代表",
+          "options": [
+            "代表",
+            "代替着",
+            "带动"
+          ],
+          "vi": "Em thay mặt lớp cảm ơn thầy.",
+          "en": "For the class I thank our teacher."
+        },
+        {
+          "type": "cloze",
+          "before": "经理代表公司",
+          "after": "了合同。",
+          "answer": "签订",
+          "options": [
+            "签订",
+            "签证处",
+            "定期"
+          ],
+          "vi": "Giám đốc đại diện công ty ký hợp đồng.",
+          "en": "The manager signed for the firm."
+        },
+        {
+          "type": "cloze",
+          "before": "他代表国家",
+          "after": "比赛。",
+          "answer": "参加",
+          "options": [
+            "参加",
+            "增加",
+            "加入了到"
+          ],
+          "vi": "Anh đại diện nước nhà thi đấu.",
+          "en": "He competes for his country."
+        },
+        {
+          "type": "order",
+          "text": "请允许我代表大家说几句话。",
+          "vi": "Cho phép tôi thay mặt mọi người nói đôi lời.",
+          "en": "Allow me to say a few words on everyone's behalf."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk5.r.huodong",
+      "title": {
+        "vi": "组织环保活动",
+        "en": "Organising a green event"
+      },
+      "lines": [
+        {
+          "text": "上个月，社区组织了一次环保活动。",
+          "pinyin": "Shànggèyuè, shèqū zǔzhī le yí cì huánbǎo huódòng.",
+          "vi": "Tháng trước khu phố tổ chức hoạt động môi trường.",
+          "en": "Last month our community held a green event."
+        },
+        {
+          "text": "活动由居民和志愿者组成的小组负责。",
+          "pinyin": "Huódòng yóu jūmín hé zhìyuànzhě zǔchéng de xiǎozǔ fùzé.",
+          "vi": "Một nhóm gồm cư dân và tình nguyện viên phụ trách.",
+          "en": "A group of residents and volunteers ran it."
+        },
+        {
+          "text": "大家早上八点在广场集合，然后分别去不同的地方捡垃圾。",
+          "pinyin": "Dàjiā zǎoshang bā diǎn zài guǎngchǎng jíhé, ránhòu fēnbié qù bùtóng de dìfāng jiǎn lājī.",
+          "vi": "Tám giờ tập trung ở quảng trường rồi chia nhau đi nhặt rác.",
+          "en": "Everyone met in the square at eight and spread out to pick up litter."
+        },
+        {
+          "text": "这个活动带动了很多家庭参加，社区决定以后继续开展。",
+          "pinyin": "Zhè gè huódòng dàidòng le hěn duō jiātíng cānjiā, shèqū juédìng yǐhòu jìxù kāizhǎn.",
+          "vi": "Hoạt động kéo nhiều gia đình tham gia, khu phố quyết định làm tiếp.",
+          "en": "It drew in many families, and the community will keep it going."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Mấy giờ tập trung?",
+            "en": "When did they meet?"
+          },
+          "options": [
+            {
+              "vi": "Tám giờ",
+              "en": "Eight"
+            },
+            {
+              "vi": "Bảy giờ",
+              "en": "Seven"
+            },
+            {
+              "vi": "Chiều",
+              "en": "In the afternoon"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Quyết định sau đó?",
+            "en": "The decision?"
+          },
+          "options": [
+            {
+              "vi": "Tiếp tục tổ chức",
+              "en": "Keep it going"
+            },
+            {
+              "vi": "Dừng lại",
+              "en": "Stop"
+            },
+            {
+              "vi": "Thu phí",
+              "en": "Charge a fee"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
