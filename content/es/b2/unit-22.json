@@ -1,0 +1,1643 @@
+{
+  "id": "es.b2.u22",
+  "lang": "es",
+  "level": "B2",
+  "unit": 22,
+  "title": {
+    "vi": "Địa lý và cảnh quan",
+    "en": "Geography and landscape"
+  },
+  "words": [
+    {
+      "id": "es.b2.relieve",
+      "conceptId": "es-b2-relieve",
+      "word": "relieve",
+      "vi": "địa hình",
+      "en": "terrain, relief",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El relieve es montañoso.",
+          "vi": "Địa hình đồi núi.",
+          "en": "The terrain is mountainous."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.meseta",
+      "conceptId": "es-b2-meseta",
+      "word": "meseta",
+      "vi": "cao nguyên",
+      "en": "plateau",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Madrid está en la meseta.",
+          "vi": "Madrid nằm trên cao nguyên.",
+          "en": "Madrid sits on the plateau."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.llanura",
+      "conceptId": "es-b2-llanura",
+      "word": "llanura",
+      "vi": "đồng bằng",
+      "en": "plain",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Se extiende una gran llanura.",
+          "vi": "Trải ra đồng bằng mênh mông.",
+          "en": "A great plain stretches out."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.canyon",
+      "conceptId": "es-b2-canyon",
+      "word": "cañón",
+      "vi": "hẻm núi; đại bác",
+      "en": "canyon; cannon",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El río forma un cañón.",
+          "vi": "Sông tạo hẻm núi.",
+          "en": "The river forms a canyon."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.desfiladero",
+      "conceptId": "es-b2-desfiladero",
+      "word": "desfiladero",
+      "vi": "khe núi hẹp",
+      "en": "gorge, pass",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Cruzamos el desfiladero.",
+          "vi": "Chúng tôi qua khe núi.",
+          "en": "We crossed the gorge."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.golfo",
+      "conceptId": "es-b2-golfo",
+      "word": "golfo",
+      "vi": "vịnh lớn",
+      "en": "gulf",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El golfo de Cádiz.",
+          "vi": "Vịnh Cadiz.",
+          "en": "The Gulf of Cádiz."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.cabo",
+      "conceptId": "es-b2-cabo",
+      "word": "cabo",
+      "vi": "mũi đất; hạ sĩ",
+      "en": "cape; corporal",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El faro está en el cabo.",
+          "vi": "Hải đăng ở mũi đất.",
+          "en": "The lighthouse is on the cape."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.archipielago",
+      "conceptId": "es-b2-archipielago",
+      "word": "archipiélago",
+      "vi": "quần đảo",
+      "en": "archipelago",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Canarias es un archipiélago.",
+          "vi": "Canarias là quần đảo.",
+          "en": "The Canaries are an archipelago."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.istmo",
+      "conceptId": "es-b2-istmo",
+      "word": "istmo",
+      "vi": "eo đất",
+      "en": "isthmus",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El istmo une dos mares.",
+          "vi": "Eo đất ngăn hai biển.",
+          "en": "The isthmus lies between two seas."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.delta",
+      "conceptId": "es-b2-delta",
+      "word": "delta",
+      "vi": "châu thổ",
+      "en": "delta",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El delta del Ebro.",
+          "vi": "Châu thổ sông Ebro.",
+          "en": "The Ebro delta."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.desembocadura",
+      "conceptId": "es-b2-desembocadura",
+      "word": "desembocadura",
+      "vi": "cửa sông",
+      "en": "river mouth",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Viven en la desembocadura.",
+          "vi": "Họ sống ở cửa sông.",
+          "en": "They live at the river mouth."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.manantial",
+      "conceptId": "es-b2-manantial",
+      "word": "manantial",
+      "vi": "mạch nước, suối nguồn",
+      "en": "spring (water)",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El agua brota del manantial.",
+          "vi": "Nước trào từ mạch.",
+          "en": "Water flows from the spring."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.afluente",
+      "conceptId": "es-b2-afluente",
+      "word": "afluente",
+      "vi": "phụ lưu",
+      "en": "tributary",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un afluente del Tajo.",
+          "vi": "Phụ lưu sông Tajo.",
+          "en": "It is a tributary of the Tagus."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.cascada",
+      "conceptId": "es-b2-cascada",
+      "word": "cascada",
+      "vi": "thác nước",
+      "en": "waterfall",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La cascada es espectacular.",
+          "vi": "Thác ngoạn mục.",
+          "en": "The waterfall is spectacular."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.marisma",
+      "conceptId": "es-b2-marisma",
+      "word": "marisma",
+      "vi": "đầm lầy ven biển",
+      "en": "salt marsh",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Las marismas atraen aves.",
+          "vi": "Đầm lầy hút chim.",
+          "en": "The marshes attract birds."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.humedal",
+      "conceptId": "es-b2-humedal",
+      "word": "humedal",
+      "vi": "vùng đất ngập nước",
+      "en": "wetland",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Protegen el humedal.",
+          "vi": "Họ bảo vệ đất ngập nước.",
+          "en": "They protect the wetland."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.duna",
+      "conceptId": "es-b2-duna",
+      "word": "duna",
+      "vi": "cồn cát",
+      "en": "dune",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Subimos una duna.",
+          "vi": "Chúng tôi leo cồn cát.",
+          "en": "We climbed a dune."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.oasis",
+      "conceptId": "es-b2-oasis",
+      "word": "oasis",
+      "vi": "ốc đảo",
+      "en": "oasis",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un oasis de paz.",
+          "vi": "Một ốc đảo bình yên.",
+          "en": "It's an oasis of peace."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.sabana",
+      "conceptId": "es-b2-sabana",
+      "word": "sabana",
+      "vi": "xavan",
+      "en": "savannah",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los leones viven en la sabana.",
+          "vi": "Sư tử sống ở xavan.",
+          "en": "Lions live on the savannah."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.estepa",
+      "conceptId": "es-b2-estepa",
+      "word": "estepa",
+      "vi": "thảo nguyên khô",
+      "en": "steppe",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La estepa es fría.",
+          "vi": "Thảo nguyên lạnh.",
+          "en": "The steppe is cold."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.latitud",
+      "conceptId": "es-b2-latitud",
+      "word": "latitud",
+      "vi": "vĩ độ",
+      "en": "latitude",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "A esa latitud hace frío.",
+          "vi": "Vĩ độ ấy lạnh.",
+          "en": "It's cold at that latitude."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.altitud",
+      "conceptId": "es-b2-altitud",
+      "word": "altitud",
+      "vi": "độ cao",
+      "en": "altitude",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El pueblo está a gran altitud.",
+          "vi": "Làng ở độ cao lớn.",
+          "en": "The village is at high altitude."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.hemisferio",
+      "conceptId": "es-b2-hemisferio",
+      "word": "hemisferio",
+      "vi": "bán cầu",
+      "en": "hemisphere",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Está en el hemisferio sur.",
+          "vi": "Ở nam bán cầu.",
+          "en": "It's in the southern hemisphere."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.tropico",
+      "conceptId": "es-b2-tropico",
+      "word": "trópico",
+      "vi": "chí tuyến, nhiệt đới",
+      "en": "tropic",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Crece en los trópicos.",
+          "vi": "Mọc ở vùng nhiệt đới.",
+          "en": "It grows in the tropics."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.punto-cardinal",
+      "conceptId": "es-b2-punto-cardinal",
+      "word": "punto cardinal",
+      "vi": "phương hướng chính",
+      "en": "cardinal point",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay cuatro puntos cardinales.",
+          "vi": "Có bốn phương chính.",
+          "en": "There are four cardinal points."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.noreste",
+      "conceptId": "es-b2-noreste",
+      "word": "noreste",
+      "vi": "đông bắc",
+      "en": "north-east",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El viento viene del noreste.",
+          "vi": "Gió từ đông bắc.",
+          "en": "The wind comes from the north-east."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.litoral",
+      "conceptId": "es-b2-litoral",
+      "word": "litoral",
+      "vi": "dải ven biển",
+      "en": "coastline",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El litoral es muy turístico.",
+          "vi": "Ven biển đông du khách.",
+          "en": "The coastline is very touristy."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.interior",
+      "conceptId": "es-b2-interior",
+      "word": "interior",
+      "vi": "vùng nội địa; bên trong",
+      "en": "interior, inland",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Vivo en el interior.",
+          "vi": "Tôi sống ở nội địa.",
+          "en": "I live inland."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.comarca",
+      "conceptId": "es-b2-comarca",
+      "word": "comarca",
+      "vi": "tiểu vùng, huyện",
+      "en": "district, area",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es la fiesta de la comarca.",
+          "vi": "Lễ hội của cả vùng.",
+          "en": "It's the district's festival."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.provincia",
+      "conceptId": "es-b2-provincia",
+      "word": "provincia",
+      "vi": "tỉnh",
+      "en": "province",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Nació en la provincia de León.",
+          "vi": "Anh sinh ở tỉnh León.",
+          "en": "He was born in León province."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.comunidad-autonoma",
+      "conceptId": "es-b2-comunidad-autonoma",
+      "word": "comunidad autónoma",
+      "vi": "vùng tự trị",
+      "en": "autonomous community",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Galicia es una comunidad autónoma.",
+          "vi": "Galicia là vùng tự trị.",
+          "en": "Galicia is an autonomous community."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.extension",
+      "conceptId": "es-b2-extension",
+      "word": "extensión",
+      "vi": "diện tích; máy nhánh",
+      "en": "area, extent",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tiene gran extensión.",
+          "vi": "Diện tích rộng.",
+          "en": "It covers a large area."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.densidad",
+      "conceptId": "es-b2-densidad",
+      "word": "densidad",
+      "vi": "mật độ",
+      "en": "density",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La densidad de población es baja.",
+          "vi": "Mật độ dân thấp.",
+          "en": "Population density is low."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.fluvial",
+      "conceptId": "es-b2-fluvial",
+      "word": "fluvial",
+      "vi": "thuộc sông",
+      "en": "river (adj.)",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un puerto fluvial.",
+          "vi": "Cảng sông.",
+          "en": "It is a river port."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.montanyoso",
+      "conceptId": "es-b2-montanyoso",
+      "word": "montañoso",
+      "vi": "nhiều núi",
+      "en": "mountainous",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es una región montañosa.",
+          "vi": "Vùng nhiều núi.",
+          "en": "It is a mountainous region."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.arido",
+      "conceptId": "es-b2-arido",
+      "word": "árido",
+      "vi": "khô cằn",
+      "en": "arid",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El paisaje es árido.",
+          "vi": "Cảnh khô cằn.",
+          "en": "The landscape is arid."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.fertil",
+      "conceptId": "es-b2-fertil",
+      "word": "fértil",
+      "vi": "màu mỡ",
+      "en": "fertile",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es una vega fértil.",
+          "vi": "Đồng bãi màu mỡ.",
+          "en": "It is a fertile plain."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.escarpado",
+      "conceptId": "es-b2-escarpado",
+      "word": "escarpado",
+      "vi": "dốc đứng",
+      "en": "steep, craggy",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La costa es escarpada.",
+          "vi": "Bờ biển dốc đứng.",
+          "en": "The coast is rugged."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.caudaloso",
+      "conceptId": "es-b2-caudaloso",
+      "word": "caudaloso",
+      "vi": "nhiều nước (sông)",
+      "en": "fast-flowing, large (river)",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un río caudaloso.",
+          "vi": "Con sông nhiều nước.",
+          "en": "It is a mighty river."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.limitrofe",
+      "conceptId": "es-b2-limitrofe",
+      "word": "limítrofe",
+      "vi": "giáp ranh",
+      "en": "neighbouring, bordering",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Son provincias limítrofes.",
+          "vi": "Các tỉnh giáp nhau.",
+          "en": "They are neighbouring provinces."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.desembocar",
+      "conceptId": "es-b2-desembocar",
+      "word": "desembocar",
+      "vi": "đổ ra (sông)",
+      "en": "to flow into",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El Ebro desemboca en el Mediterráneo.",
+          "vi": "Sông Ebro đổ ra Địa Trung Hải.",
+          "en": "The Ebro flows into the Mediterranean."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "desemboco",
+          "desembocas",
+          "desemboca",
+          "desembocamos",
+          "desembocáis",
+          "desembocan"
+        ],
+        "indefinido": [
+          "desemboqué",
+          "desembocaste",
+          "desembocó",
+          "desembocamos",
+          "desembocasteis",
+          "desembocaron"
+        ],
+        "imperfecto": [
+          "desembocaba",
+          "desembocabas",
+          "desembocaba",
+          "desembocábamos",
+          "desembocabais",
+          "desembocaban"
+        ],
+        "perfecto": [
+          "he desembocado",
+          "has desembocado",
+          "ha desembocado",
+          "hemos desembocado",
+          "habéis desembocado",
+          "han desembocado"
+        ],
+        "futuro": [
+          "desembocaré",
+          "desembocarás",
+          "desembocará",
+          "desembocaremos",
+          "desembocaréis",
+          "desembocarán"
+        ],
+        "condicional": [
+          "desembocaría",
+          "desembocarías",
+          "desembocaría",
+          "desembocaríamos",
+          "desembocaríais",
+          "desembocarían"
+        ],
+        "subjuntivo": [
+          "desemboque",
+          "desemboques",
+          "desemboque",
+          "desemboquemos",
+          "desemboquéis",
+          "desemboquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "desembocara",
+          "desembocaras",
+          "desembocara",
+          "desembocáramos",
+          "desembocarais",
+          "desembocaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera desembocado",
+          "hubieras desembocado",
+          "hubiera desembocado",
+          "hubiéramos desembocado",
+          "hubierais desembocado",
+          "hubieran desembocado"
+        ],
+        "condicional compuesto": [
+          "habría desembocado",
+          "habrías desembocado",
+          "habría desembocado",
+          "habríamos desembocado",
+          "habríais desembocado",
+          "habrían desembocado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.atravesar",
+      "conceptId": "es-b2-atravesar",
+      "word": "atravesar",
+      "vi": "băng qua",
+      "en": "to cross",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La ruta atraviesa el desierto.",
+          "vi": "Tuyến băng qua sa mạc.",
+          "en": "The route crosses the desert."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "atravieso",
+          "atraviesas",
+          "atraviesa",
+          "atravesamos",
+          "atravesáis",
+          "atraviesan"
+        ],
+        "indefinido": [
+          "atravesé",
+          "atravesaste",
+          "atravesó",
+          "atravesamos",
+          "atravesasteis",
+          "atravesaron"
+        ],
+        "imperfecto": [
+          "atravesaba",
+          "atravesabas",
+          "atravesaba",
+          "atravesábamos",
+          "atravesabais",
+          "atravesaban"
+        ],
+        "perfecto": [
+          "he atravesado",
+          "has atravesado",
+          "ha atravesado",
+          "hemos atravesado",
+          "habéis atravesado",
+          "han atravesado"
+        ],
+        "futuro": [
+          "atravesaré",
+          "atravesarás",
+          "atravesará",
+          "atravesaremos",
+          "atravesaréis",
+          "atravesarán"
+        ],
+        "condicional": [
+          "atravesaría",
+          "atravesarías",
+          "atravesaría",
+          "atravesaríamos",
+          "atravesaríais",
+          "atravesarían"
+        ],
+        "subjuntivo": [
+          "atraviese",
+          "atravieses",
+          "atraviese",
+          "atravesemos",
+          "atraveséis",
+          "atraviesen"
+        ],
+        "imperfecto de subjuntivo": [
+          "atravesara",
+          "atravesaras",
+          "atravesara",
+          "atravesáramos",
+          "atravesarais",
+          "atravesaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera atravesado",
+          "hubieras atravesado",
+          "hubiera atravesado",
+          "hubiéramos atravesado",
+          "hubierais atravesado",
+          "hubieran atravesado"
+        ],
+        "condicional compuesto": [
+          "habría atravesado",
+          "habrías atravesado",
+          "habría atravesado",
+          "habríamos atravesado",
+          "habríais atravesado",
+          "habrían atravesado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.bordear",
+      "conceptId": "es-b2-bordear",
+      "word": "bordear",
+      "vi": "chạy dọc theo rìa",
+      "en": "to skirt",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El camino bordea el lago.",
+          "vi": "Đường men theo hồ.",
+          "en": "The path skirts the lake."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "bordeo",
+          "bordeas",
+          "bordea",
+          "bordeamos",
+          "bordeáis",
+          "bordean"
+        ],
+        "indefinido": [
+          "bordeé",
+          "bordeaste",
+          "bordeó",
+          "bordeamos",
+          "bordeasteis",
+          "bordearon"
+        ],
+        "imperfecto": [
+          "bordeaba",
+          "bordeabas",
+          "bordeaba",
+          "bordeábamos",
+          "bordeabais",
+          "bordeaban"
+        ],
+        "perfecto": [
+          "he bordeado",
+          "has bordeado",
+          "ha bordeado",
+          "hemos bordeado",
+          "habéis bordeado",
+          "han bordeado"
+        ],
+        "futuro": [
+          "bordearé",
+          "bordearás",
+          "bordeará",
+          "bordearemos",
+          "bordearéis",
+          "bordearán"
+        ],
+        "condicional": [
+          "bordearía",
+          "bordearías",
+          "bordearía",
+          "bordearíamos",
+          "bordearíais",
+          "bordearían"
+        ],
+        "subjuntivo": [
+          "bordee",
+          "bordees",
+          "bordee",
+          "bordeemos",
+          "bordeéis",
+          "bordeen"
+        ],
+        "imperfecto de subjuntivo": [
+          "bordeara",
+          "bordearas",
+          "bordeara",
+          "bordeáramos",
+          "bordearais",
+          "bordearan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera bordeado",
+          "hubieras bordeado",
+          "hubiera bordeado",
+          "hubiéramos bordeado",
+          "hubierais bordeado",
+          "hubieran bordeado"
+        ],
+        "condicional compuesto": [
+          "habría bordeado",
+          "habrías bordeado",
+          "habría bordeado",
+          "habríamos bordeado",
+          "habríais bordeado",
+          "habrían bordeado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.limitar",
+      "conceptId": "es-b2-limitar",
+      "word": "limitar",
+      "vi": "giáp; hạn chế",
+      "en": "to border; to limit",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "España limita con Francia.",
+          "vi": "Tây Ban Nha giáp Pháp.",
+          "en": "Spain borders France."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "limito",
+          "limitas",
+          "limita",
+          "limitamos",
+          "limitáis",
+          "limitan"
+        ],
+        "indefinido": [
+          "limité",
+          "limitaste",
+          "limitó",
+          "limitamos",
+          "limitasteis",
+          "limitaron"
+        ],
+        "imperfecto": [
+          "limitaba",
+          "limitabas",
+          "limitaba",
+          "limitábamos",
+          "limitabais",
+          "limitaban"
+        ],
+        "perfecto": [
+          "he limitado",
+          "has limitado",
+          "ha limitado",
+          "hemos limitado",
+          "habéis limitado",
+          "han limitado"
+        ],
+        "futuro": [
+          "limitaré",
+          "limitarás",
+          "limitará",
+          "limitaremos",
+          "limitaréis",
+          "limitarán"
+        ],
+        "condicional": [
+          "limitaría",
+          "limitarías",
+          "limitaría",
+          "limitaríamos",
+          "limitaríais",
+          "limitarían"
+        ],
+        "subjuntivo": [
+          "limite",
+          "limites",
+          "limite",
+          "limitemos",
+          "limitéis",
+          "limiten"
+        ],
+        "imperfecto de subjuntivo": [
+          "limitara",
+          "limitaras",
+          "limitara",
+          "limitáramos",
+          "limitarais",
+          "limitaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera limitado",
+          "hubieras limitado",
+          "hubiera limitado",
+          "hubiéramos limitado",
+          "hubierais limitado",
+          "hubieran limitado"
+        ],
+        "condicional compuesto": [
+          "habría limitado",
+          "habrías limitado",
+          "habría limitado",
+          "habríamos limitado",
+          "habríais limitado",
+          "habrían limitado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.ubicar",
+      "conceptId": "es-b2-ubicar",
+      "word": "ubicar",
+      "vi": "định vị, đặt",
+      "en": "to locate",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Ubicaron el hotel junto al mar.",
+          "vi": "Họ đặt khách sạn sát biển.",
+          "en": "They sited the hotel by the sea."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "ubico",
+          "ubicas",
+          "ubica",
+          "ubicamos",
+          "ubicáis",
+          "ubican"
+        ],
+        "indefinido": [
+          "ubiqué",
+          "ubicaste",
+          "ubicó",
+          "ubicamos",
+          "ubicasteis",
+          "ubicaron"
+        ],
+        "imperfecto": [
+          "ubicaba",
+          "ubicabas",
+          "ubicaba",
+          "ubicábamos",
+          "ubicabais",
+          "ubicaban"
+        ],
+        "perfecto": [
+          "he ubicado",
+          "has ubicado",
+          "ha ubicado",
+          "hemos ubicado",
+          "habéis ubicado",
+          "han ubicado"
+        ],
+        "futuro": [
+          "ubicaré",
+          "ubicarás",
+          "ubicará",
+          "ubicaremos",
+          "ubicaréis",
+          "ubicarán"
+        ],
+        "condicional": [
+          "ubicaría",
+          "ubicarías",
+          "ubicaría",
+          "ubicaríamos",
+          "ubicaríais",
+          "ubicarían"
+        ],
+        "subjuntivo": [
+          "ubique",
+          "ubiques",
+          "ubique",
+          "ubiquemos",
+          "ubiquéis",
+          "ubiquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "ubicara",
+          "ubicaras",
+          "ubicara",
+          "ubicáramos",
+          "ubicarais",
+          "ubicaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera ubicado",
+          "hubieras ubicado",
+          "hubiera ubicado",
+          "hubiéramos ubicado",
+          "hubierais ubicado",
+          "hubieran ubicado"
+        ],
+        "condicional compuesto": [
+          "habría ubicado",
+          "habrías ubicado",
+          "habría ubicado",
+          "habríamos ubicado",
+          "habríais ubicado",
+          "habrían ubicado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.abarcar",
+      "conceptId": "es-b2-abarcar",
+      "word": "abarcar",
+      "vi": "bao gồm, trải rộng",
+      "en": "to cover, span",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El parque abarca tres comarcas.",
+          "vi": "Công viên trải ba huyện.",
+          "en": "The park spans three districts."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "abarco",
+          "abarcas",
+          "abarca",
+          "abarcamos",
+          "abarcáis",
+          "abarcan"
+        ],
+        "indefinido": [
+          "abarqué",
+          "abarcaste",
+          "abarcó",
+          "abarcamos",
+          "abarcasteis",
+          "abarcaron"
+        ],
+        "imperfecto": [
+          "abarcaba",
+          "abarcabas",
+          "abarcaba",
+          "abarcábamos",
+          "abarcabais",
+          "abarcaban"
+        ],
+        "perfecto": [
+          "he abarcado",
+          "has abarcado",
+          "ha abarcado",
+          "hemos abarcado",
+          "habéis abarcado",
+          "han abarcado"
+        ],
+        "futuro": [
+          "abarcaré",
+          "abarcarás",
+          "abarcará",
+          "abarcaremos",
+          "abarcaréis",
+          "abarcarán"
+        ],
+        "condicional": [
+          "abarcaría",
+          "abarcarías",
+          "abarcaría",
+          "abarcaríamos",
+          "abarcaríais",
+          "abarcarían"
+        ],
+        "subjuntivo": [
+          "abarque",
+          "abarques",
+          "abarque",
+          "abarquemos",
+          "abarquéis",
+          "abarquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "abarcara",
+          "abarcaras",
+          "abarcara",
+          "abarcáramos",
+          "abarcarais",
+          "abarcaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera abarcado",
+          "hubieras abarcado",
+          "hubiera abarcado",
+          "hubiéramos abarcado",
+          "hubierais abarcado",
+          "hubieran abarcado"
+        ],
+        "condicional compuesto": [
+          "habría abarcado",
+          "habrías abarcado",
+          "habría abarcado",
+          "habríamos abarcado",
+          "habríais abarcado",
+          "habrían abarcado"
+        ]
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b2.g.definir",
+      "title": {
+        "vi": "Định nghĩa và mô tả địa lý",
+        "en": "Defining and describing"
+      },
+      "pattern": "se trata de, consiste en, se conoce como, está situado",
+      "explain": {
+        "vi": "Mẫu câu dùng khi viết đoạn mô tả khách quan.",
+        "en": "Frames for factual description."
+      },
+      "examples": [
+        {
+          "text": "Un delta consiste en una acumulación de sedimentos.",
+          "vi": "Châu thổ là sự bồi tụ phù sa.",
+          "en": "A delta consists of a build-up of sediment."
+        },
+        {
+          "text": "La zona se conoce como La Mancha.",
+          "vi": "Vùng này gọi là La Mancha.",
+          "en": "The area is known as La Mancha."
+        },
+        {
+          "text": "El parque está situado al noreste.",
+          "vi": "Công viên ở phía đông bắc.",
+          "en": "The park is situated in the north-east."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Se",
+          "after": "de un valle muy fértil.",
+          "answer": "trata",
+          "options": [
+            "trata",
+            "conoce",
+            "llama"
+          ],
+          "vi": "Đó là một thung lũng màu mỡ.",
+          "en": "It is a very fertile valley."
+        },
+        {
+          "type": "cloze",
+          "before": "El istmo consiste",
+          "after": "una franja estrecha de tierra.",
+          "answer": "en",
+          "options": [
+            "de",
+            "en",
+            "a"
+          ],
+          "vi": "Eo đất là dải đất hẹp.",
+          "en": "An isthmus consists of a narrow strip of land."
+        },
+        {
+          "type": "cloze",
+          "before": "Esta comarca se conoce",
+          "after": "la huerta de Europa.",
+          "answer": "como",
+          "options": [
+            "como",
+            "por que",
+            "de"
+          ],
+          "vi": "Vùng này được gọi là vườn rau châu Âu.",
+          "en": "This district is known as Europe's market garden."
+        },
+        {
+          "type": "order",
+          "text": "El pueblo está situado a mil metros de altitud.",
+          "vi": "Làng nằm ở độ cao nghìn mét.",
+          "en": "The village is at an altitude of a thousand metres."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.comparar-datos",
+      "title": {
+        "vi": "So sánh số liệu",
+        "en": "Comparing figures"
+      },
+      "pattern": "más de / menos de + số; más … de lo que; el doble de",
+      "explain": {
+        "vi": "Trước số dùng \"de\". So với mệnh đề dùng de lo que.",
+        "en": "Use de before numbers and de lo que before a clause."
+      },
+      "examples": [
+        {
+          "text": "Mide más de mil kilómetros.",
+          "vi": "Dài hơn nghìn cây.",
+          "en": "It's over a thousand kilometres long."
+        },
+        {
+          "text": "Es más grande de lo que parece.",
+          "vi": "To hơn vẻ ngoài.",
+          "en": "It's bigger than it looks."
+        },
+        {
+          "text": "Tiene el doble de habitantes.",
+          "vi": "Dân gấp đôi.",
+          "en": "It has twice the population."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "El río tiene más",
+          "after": "cien afluentes.",
+          "answer": "de",
+          "options": [
+            "que",
+            "de",
+            "como"
+          ],
+          "vi": "Sông có hơn trăm phụ lưu.",
+          "en": "The river has more than a hundred tributaries."
+        },
+        {
+          "type": "cloze",
+          "before": "Llueve menos de lo",
+          "after": "creía.",
+          "answer": "que",
+          "options": [
+            "que",
+            "de",
+            "cual"
+          ],
+          "vi": "Mưa ít hơn tôi tưởng.",
+          "en": "It rains less than I thought."
+        },
+        {
+          "type": "cloze",
+          "before": "Es",
+          "after": "triple de extenso.",
+          "answer": "el",
+          "options": [
+            "el",
+            "un",
+            "lo"
+          ],
+          "vi": "Rộng gấp ba.",
+          "en": "It is three times as large."
+        },
+        {
+          "type": "order",
+          "text": "La isla es mucho más pequeña de lo que imaginaba.",
+          "vi": "Đảo nhỏ hơn tôi hình dung nhiều.",
+          "en": "The island is much smaller than I imagined."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.articulo-geografia",
+      "title": {
+        "vi": "Mạo từ với địa danh",
+        "en": "Articles with place names"
+      },
+      "pattern": "sông, núi, biển có mạo từ: el Ebro, los Pirineos",
+      "explain": {
+        "vi": "Sông, biển, dãy núi cần mạo từ; đa số nước và thành phố thì không.",
+        "en": "Rivers, seas and ranges take an article; most countries and cities do not."
+      },
+      "examples": [
+        {
+          "text": "El Tajo atraviesa Toledo.",
+          "vi": "Sông Tajo chảy qua Toledo.",
+          "en": "The Tagus runs through Toledo."
+        },
+        {
+          "text": "Los Pirineos separan España y Francia.",
+          "vi": "Dãy Pyrenees ngăn Tây Ban Nha và Pháp.",
+          "en": "The Pyrenees separate Spain and France."
+        },
+        {
+          "text": "Vivo en Andalucía.",
+          "vi": "Tôi sống ở Andalusia.",
+          "en": "I live in Andalusia."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "Amazonas es muy caudaloso.",
+          "answer": "El",
+          "options": [
+            "El",
+            "La",
+            "—"
+          ],
+          "vi": "Sông Amazon nhiều nước.",
+          "en": "The Amazon carries a huge volume of water."
+        },
+        {
+          "type": "cloze",
+          "before": "Esquiamos en",
+          "after": "Alpes.",
+          "answer": "los",
+          "options": [
+            "el",
+            "los",
+            "las"
+          ],
+          "vi": "Chúng tôi trượt tuyết ở Alps.",
+          "en": "We ski in the Alps."
+        },
+        {
+          "type": "cloze",
+          "before": "Las islas",
+          "after": "están en el Mediterráneo.",
+          "answer": "Baleares",
+          "options": [
+            "Baleares",
+            "de las Baleares",
+            "del Balear"
+          ],
+          "vi": "Quần đảo Baleares ở Địa Trung Hải.",
+          "en": "The Balearic Islands are in the Mediterranean."
+        },
+        {
+          "type": "order",
+          "text": "El Mediterráneo baña toda la costa este.",
+          "vi": "Địa Trung Hải ôm cả bờ đông.",
+          "en": "The Mediterranean washes the whole east coast."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b2.r.donana",
+      "title": {
+        "vi": "Một vùng đất ngập nước",
+        "en": "A wetland at risk"
+      },
+      "lines": [
+        {
+          "text": "En el suroeste de la península hay un gran humedal donde descansan millones de aves.",
+          "vi": "Tây nam bán đảo có vùng đất ngập nước lớn, nơi hàng triệu chim dừng chân.",
+          "en": "In the south-west of the peninsula lies a great wetland where millions of birds rest."
+        },
+        {
+          "text": "El parque abarca marismas, dunas y bosques.",
+          "vi": "Công viên gồm đầm lầy, cồn cát và rừng.",
+          "en": "The park covers marshes, dunes and woodland."
+        },
+        {
+          "text": "La extracción de agua para el regadío ha reducido el nivel de los acuíferos.",
+          "vi": "Việc hút nước tưới làm hạ mực nước ngầm.",
+          "en": "Pumping water for irrigation has lowered the aquifers."
+        },
+        {
+          "text": "Los científicos advierten de que, si no se actúa, las marismas podrían desaparecer.",
+          "vi": "Giới khoa học cảnh báo nếu không hành động, đầm lầy có thể biến mất.",
+          "en": "Scientists warn that unless action is taken, the marshes could disappear."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Ai nghỉ chân ở đó?",
+            "en": "Who rests there?"
+          },
+          "options": [
+            {
+              "vi": "Hàng triệu chim",
+              "en": "Millions of birds"
+            },
+            {
+              "vi": "Du khách",
+              "en": "Tourists"
+            },
+            {
+              "vi": "Gia súc",
+              "en": "Cattle"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Mối đe dọa nào được nêu?",
+            "en": "What is the threat?"
+          },
+          "options": [
+            {
+              "vi": "Hút nước để tưới",
+              "en": "Water extraction for irrigation"
+            },
+            {
+              "vi": "Cháy rừng",
+              "en": "Forest fires"
+            },
+            {
+              "vi": "Săn bắn",
+              "en": "Hunting"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

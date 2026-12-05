@@ -1,0 +1,2109 @@
+{
+  "id": "es.b2.u21",
+  "lang": "es",
+  "level": "B2",
+  "unit": 21,
+  "title": {
+    "vi": "Lịch sử",
+    "en": "History"
+  },
+  "words": [
+    {
+      "id": "es.b2.imperio",
+      "conceptId": "es-b2-imperio",
+      "word": "imperio",
+      "vi": "đế chế",
+      "en": "empire",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El imperio duró tres siglos.",
+          "vi": "Đế chế tồn tại ba thế kỷ.",
+          "en": "The empire lasted three centuries."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.reino",
+      "conceptId": "es-b2-reino",
+      "word": "reino",
+      "vi": "vương quốc",
+      "en": "kingdom",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Era un reino pequeño.",
+          "vi": "Vương quốc nhỏ.",
+          "en": "It was a small kingdom."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.rey",
+      "conceptId": "es-b2-rey",
+      "word": "rey",
+      "vi": "vua",
+      "en": "king",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El rey firmó la paz.",
+          "vi": "Vua ký hòa ước.",
+          "en": "The king signed the peace."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.reina",
+      "conceptId": "es-b2-reina",
+      "word": "reina",
+      "vi": "hoàng hậu, nữ vương",
+      "en": "queen",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La reina gobernó sola.",
+          "vi": "Nữ vương trị vì một mình.",
+          "en": "The queen ruled alone."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.trono",
+      "conceptId": "es-b2-trono",
+      "word": "trono",
+      "vi": "ngai vàng",
+      "en": "throne",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Heredó el trono.",
+          "vi": "Ông kế thừa ngai.",
+          "en": "He inherited the throne."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.corona",
+      "conceptId": "es-b2-corona",
+      "word": "corona",
+      "vi": "vương miện; hoàng gia",
+      "en": "crown",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La corona es de oro.",
+          "vi": "Vương miện vàng.",
+          "en": "The crown is gold."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.noble",
+      "conceptId": "es-b2-noble",
+      "word": "noble",
+      "vi": "quý tộc",
+      "en": "nobleman",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los nobles tenían tierras.",
+          "vi": "Quý tộc có đất.",
+          "en": "The nobles owned land."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.campesino",
+      "conceptId": "es-b2-campesino",
+      "word": "campesino",
+      "vi": "nông dân",
+      "en": "peasant, farmer",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los campesinos se rebelaron.",
+          "vi": "Nông dân nổi dậy.",
+          "en": "The peasants rebelled."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.esclavo",
+      "conceptId": "es-b2-esclavo",
+      "word": "esclavo",
+      "vi": "nô lệ",
+      "en": "slave",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los esclavos fueron liberados.",
+          "vi": "Nô lệ được giải phóng.",
+          "en": "The slaves were freed."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.conquista",
+      "conceptId": "es-b2-conquista",
+      "word": "conquista",
+      "vi": "cuộc chinh phục",
+      "en": "conquest",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La conquista cambió el continente.",
+          "vi": "Cuộc chinh phục đổi thay lục địa.",
+          "en": "The conquest changed the continent."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.colonia",
+      "conceptId": "es-b2-colonia",
+      "word": "colonia",
+      "vi": "thuộc địa; nước hoa nhẹ",
+      "en": "colony; cologne",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Fue colonia española.",
+          "vi": "Từng là thuộc địa Tây Ban Nha.",
+          "en": "It was a Spanish colony."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.independencia",
+      "conceptId": "es-b2-independencia",
+      "word": "independencia",
+      "vi": "độc lập",
+      "en": "independence",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Declararon la independencia.",
+          "vi": "Họ tuyên bố độc lập.",
+          "en": "They declared independence."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.revolucion",
+      "conceptId": "es-b2-revolucion",
+      "word": "revolución",
+      "vi": "cách mạng",
+      "en": "revolution",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La revolución estalló en 1789.",
+          "vi": "Cách mạng nổ ra năm 1789.",
+          "en": "The revolution broke out in 1789."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.guerra-civil",
+      "conceptId": "es-b2-guerra-civil",
+      "word": "guerra civil",
+      "vi": "nội chiến",
+      "en": "civil war",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La guerra civil duró tres años.",
+          "vi": "Nội chiến kéo dài ba năm.",
+          "en": "The civil war lasted three years."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.batalla",
+      "conceptId": "es-b2-batalla",
+      "word": "batalla",
+      "vi": "trận đánh",
+      "en": "battle",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Ganaron la batalla.",
+          "vi": "Họ thắng trận.",
+          "en": "They won the battle."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.ejercito",
+      "conceptId": "es-b2-ejercito",
+      "word": "ejército",
+      "vi": "quân đội",
+      "en": "army",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El ejército avanzó.",
+          "vi": "Quân đội tiến lên.",
+          "en": "The army advanced."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.soldado",
+      "conceptId": "es-b2-soldado",
+      "word": "soldado",
+      "vi": "người lính",
+      "en": "soldier",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Su abuelo fue soldado.",
+          "vi": "Ông anh từng đi lính.",
+          "en": "His grandfather was a soldier."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.tregua",
+      "conceptId": "es-b2-tregua",
+      "word": "tregua",
+      "vi": "ngừng bắn",
+      "en": "truce",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Pactaron una tregua.",
+          "vi": "Họ thỏa thuận đình chiến.",
+          "en": "They agreed a truce."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.invasion",
+      "conceptId": "es-b2-invasion",
+      "word": "invasión",
+      "vi": "cuộc xâm lược",
+      "en": "invasion",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La invasión empezó de noche.",
+          "vi": "Cuộc xâm lược bắt đầu ban đêm.",
+          "en": "The invasion began at night."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.rebelion",
+      "conceptId": "es-b2-rebelion",
+      "word": "rebelión",
+      "vi": "cuộc nổi loạn",
+      "en": "rebellion",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hubo una rebelión popular.",
+          "vi": "Dân chúng nổi dậy.",
+          "en": "There was a popular uprising."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.golpe-de-estado",
+      "conceptId": "es-b2-golpe-de-estado",
+      "word": "golpe de Estado",
+      "vi": "đảo chính",
+      "en": "coup d'état",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El golpe de Estado fracasó.",
+          "vi": "Đảo chính thất bại.",
+          "en": "The coup failed."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.posguerra",
+      "conceptId": "es-b2-posguerra",
+      "word": "posguerra",
+      "vi": "thời hậu chiến",
+      "en": "post-war period",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La posguerra fue durísima.",
+          "vi": "Hậu chiến cực khổ.",
+          "en": "The post-war years were very hard."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.descendiente",
+      "conceptId": "es-b2-descendiente",
+      "word": "descendiente",
+      "vi": "hậu duệ",
+      "en": "descendant",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es descendiente de emigrantes.",
+          "vi": "Cô là hậu duệ người di cư.",
+          "en": "She is descended from emigrants."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.legado",
+      "conceptId": "es-b2-legado",
+      "word": "legado",
+      "vi": "di sản để lại",
+      "en": "legacy",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Su legado sigue vivo.",
+          "vi": "Di sản của ông còn sống mãi.",
+          "en": "His legacy lives on."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.hito",
+      "conceptId": "es-b2-hito",
+      "word": "hito",
+      "vi": "cột mốc",
+      "en": "milestone",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Fue un hito histórico.",
+          "vi": "Một cột mốc lịch sử.",
+          "en": "It was a historic milestone."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.historiador",
+      "conceptId": "es-b2-historiador",
+      "word": "historiador",
+      "vi": "sử gia",
+      "en": "historian",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La historiadora consultó archivos.",
+          "vi": "Nữ sử gia tra văn khố.",
+          "en": "The historian consulted archives."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.prehistoria",
+      "conceptId": "es-b2-prehistoria",
+      "word": "prehistoria",
+      "vi": "tiền sử",
+      "en": "prehistory",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Las pinturas son de la prehistoria.",
+          "vi": "Tranh có từ thời tiền sử.",
+          "en": "The paintings are prehistoric."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.edad-media",
+      "conceptId": "es-b2-edad-media",
+      "word": "Edad Media",
+      "vi": "thời Trung cổ",
+      "en": "Middle Ages",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El castillo es de la Edad Media.",
+          "vi": "Lâu đài thời Trung cổ.",
+          "en": "The castle dates from the Middle Ages."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.conquistar",
+      "conceptId": "es-b2-conquistar",
+      "word": "conquistar",
+      "vi": "chinh phục",
+      "en": "to conquer",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Conquistaron la ciudad.",
+          "vi": "Họ chiếm thành.",
+          "en": "They conquered the city."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "conquisto",
+          "conquistas",
+          "conquista",
+          "conquistamos",
+          "conquistáis",
+          "conquistan"
+        ],
+        "indefinido": [
+          "conquisté",
+          "conquistaste",
+          "conquistó",
+          "conquistamos",
+          "conquistasteis",
+          "conquistaron"
+        ],
+        "imperfecto": [
+          "conquistaba",
+          "conquistabas",
+          "conquistaba",
+          "conquistábamos",
+          "conquistabais",
+          "conquistaban"
+        ],
+        "perfecto": [
+          "he conquistado",
+          "has conquistado",
+          "ha conquistado",
+          "hemos conquistado",
+          "habéis conquistado",
+          "han conquistado"
+        ],
+        "futuro": [
+          "conquistaré",
+          "conquistarás",
+          "conquistará",
+          "conquistaremos",
+          "conquistaréis",
+          "conquistarán"
+        ],
+        "condicional": [
+          "conquistaría",
+          "conquistarías",
+          "conquistaría",
+          "conquistaríamos",
+          "conquistaríais",
+          "conquistarían"
+        ],
+        "subjuntivo": [
+          "conquiste",
+          "conquistes",
+          "conquiste",
+          "conquistemos",
+          "conquistéis",
+          "conquisten"
+        ],
+        "imperfecto de subjuntivo": [
+          "conquistara",
+          "conquistaras",
+          "conquistara",
+          "conquistáramos",
+          "conquistarais",
+          "conquistaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera conquistado",
+          "hubieras conquistado",
+          "hubiera conquistado",
+          "hubiéramos conquistado",
+          "hubierais conquistado",
+          "hubieran conquistado"
+        ],
+        "condicional compuesto": [
+          "habría conquistado",
+          "habrías conquistado",
+          "habría conquistado",
+          "habríamos conquistado",
+          "habríais conquistado",
+          "habrían conquistado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.invadir",
+      "conceptId": "es-b2-invadir",
+      "word": "invadir",
+      "vi": "xâm lược",
+      "en": "to invade",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Invadieron el territorio.",
+          "vi": "Họ xâm chiếm lãnh thổ.",
+          "en": "They invaded the territory."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "invado",
+          "invades",
+          "invade",
+          "invadimos",
+          "invadís",
+          "invaden"
+        ],
+        "indefinido": [
+          "invadí",
+          "invadiste",
+          "invadió",
+          "invadimos",
+          "invadisteis",
+          "invadieron"
+        ],
+        "imperfecto": [
+          "invadía",
+          "invadías",
+          "invadía",
+          "invadíamos",
+          "invadíais",
+          "invadían"
+        ],
+        "perfecto": [
+          "he invadido",
+          "has invadido",
+          "ha invadido",
+          "hemos invadido",
+          "habéis invadido",
+          "han invadido"
+        ],
+        "futuro": [
+          "invadiré",
+          "invadirás",
+          "invadirá",
+          "invadiremos",
+          "invadiréis",
+          "invadirán"
+        ],
+        "condicional": [
+          "invadiría",
+          "invadirías",
+          "invadiría",
+          "invadiríamos",
+          "invadiríais",
+          "invadirían"
+        ],
+        "subjuntivo": [
+          "invada",
+          "invadas",
+          "invada",
+          "invadamos",
+          "invadáis",
+          "invadan"
+        ],
+        "imperfecto de subjuntivo": [
+          "invadiera",
+          "invadieras",
+          "invadiera",
+          "invadiéramos",
+          "invadierais",
+          "invadieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera invadido",
+          "hubieras invadido",
+          "hubiera invadido",
+          "hubiéramos invadido",
+          "hubierais invadido",
+          "hubieran invadido"
+        ],
+        "condicional compuesto": [
+          "habría invadido",
+          "habrías invadido",
+          "habría invadido",
+          "habríamos invadido",
+          "habríais invadido",
+          "habrían invadido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.rebelarse",
+      "conceptId": "es-b2-rebelarse",
+      "word": "rebelarse",
+      "vi": "nổi dậy",
+      "en": "to rebel",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El pueblo se rebeló.",
+          "vi": "Dân nổi dậy.",
+          "en": "The people rebelled."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me rebelo",
+          "te rebelas",
+          "se rebela",
+          "nos rebelamos",
+          "os rebeláis",
+          "se rebelan"
+        ],
+        "indefinido": [
+          "me rebelé",
+          "te rebelaste",
+          "se rebeló",
+          "nos rebelamos",
+          "os rebelasteis",
+          "se rebelaron"
+        ],
+        "imperfecto": [
+          "me rebelaba",
+          "te rebelabas",
+          "se rebelaba",
+          "nos rebelábamos",
+          "os rebelabais",
+          "se rebelaban"
+        ],
+        "perfecto": [
+          "me he rebelado",
+          "te has rebelado",
+          "se ha rebelado",
+          "nos hemos rebelado",
+          "os habéis rebelado",
+          "se han rebelado"
+        ],
+        "futuro": [
+          "me rebelaré",
+          "te rebelarás",
+          "se rebelará",
+          "nos rebelaremos",
+          "os rebelaréis",
+          "se rebelarán"
+        ],
+        "condicional": [
+          "me rebelaría",
+          "te rebelarías",
+          "se rebelaría",
+          "nos rebelaríamos",
+          "os rebelaríais",
+          "se rebelarían"
+        ],
+        "subjuntivo": [
+          "me rebele",
+          "te rebeles",
+          "se rebele",
+          "nos rebelemos",
+          "os rebeléis",
+          "se rebelen"
+        ],
+        "imperfecto de subjuntivo": [
+          "me rebelara",
+          "te rebelaras",
+          "se rebelara",
+          "nos rebeláramos",
+          "os rebelarais",
+          "se rebelaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera rebelado",
+          "te hubieras rebelado",
+          "se hubiera rebelado",
+          "nos hubiéramos rebelado",
+          "os hubierais rebelado",
+          "se hubieran rebelado"
+        ],
+        "condicional compuesto": [
+          "me habría rebelado",
+          "te habrías rebelado",
+          "se habría rebelado",
+          "nos habríamos rebelado",
+          "os habríais rebelado",
+          "se habrían rebelado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.derrocar",
+      "conceptId": "es-b2-derrocar",
+      "word": "derrocar",
+      "vi": "lật đổ",
+      "en": "to overthrow",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Derrocaron al dictador.",
+          "vi": "Họ lật đổ nhà độc tài.",
+          "en": "They overthrew the dictator."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "derroco",
+          "derrocas",
+          "derroca",
+          "derrocamos",
+          "derrocáis",
+          "derrocan"
+        ],
+        "indefinido": [
+          "derroqué",
+          "derrocaste",
+          "derrocó",
+          "derrocamos",
+          "derrocasteis",
+          "derrocaron"
+        ],
+        "imperfecto": [
+          "derrocaba",
+          "derrocabas",
+          "derrocaba",
+          "derrocábamos",
+          "derrocabais",
+          "derrocaban"
+        ],
+        "perfecto": [
+          "he derrocado",
+          "has derrocado",
+          "ha derrocado",
+          "hemos derrocado",
+          "habéis derrocado",
+          "han derrocado"
+        ],
+        "futuro": [
+          "derrocaré",
+          "derrocarás",
+          "derrocará",
+          "derrocaremos",
+          "derrocaréis",
+          "derrocarán"
+        ],
+        "condicional": [
+          "derrocaría",
+          "derrocarías",
+          "derrocaría",
+          "derrocaríamos",
+          "derrocaríais",
+          "derrocarían"
+        ],
+        "subjuntivo": [
+          "derroque",
+          "derroques",
+          "derroque",
+          "derroquemos",
+          "derroquéis",
+          "derroquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "derrocara",
+          "derrocaras",
+          "derrocara",
+          "derrocáramos",
+          "derrocarais",
+          "derrocaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera derrocado",
+          "hubieras derrocado",
+          "hubiera derrocado",
+          "hubiéramos derrocado",
+          "hubierais derrocado",
+          "hubieran derrocado"
+        ],
+        "condicional compuesto": [
+          "habría derrocado",
+          "habrías derrocado",
+          "habría derrocado",
+          "habríamos derrocado",
+          "habríais derrocado",
+          "habrían derrocado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.abdicar",
+      "conceptId": "es-b2-abdicar",
+      "word": "abdicar",
+      "vi": "thoái vị",
+      "en": "to abdicate",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El rey abdicó.",
+          "vi": "Vua thoái vị.",
+          "en": "The king abdicated."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "abdico",
+          "abdicas",
+          "abdica",
+          "abdicamos",
+          "abdicáis",
+          "abdican"
+        ],
+        "indefinido": [
+          "abdiqué",
+          "abdicaste",
+          "abdicó",
+          "abdicamos",
+          "abdicasteis",
+          "abdicaron"
+        ],
+        "imperfecto": [
+          "abdicaba",
+          "abdicabas",
+          "abdicaba",
+          "abdicábamos",
+          "abdicabais",
+          "abdicaban"
+        ],
+        "perfecto": [
+          "he abdicado",
+          "has abdicado",
+          "ha abdicado",
+          "hemos abdicado",
+          "habéis abdicado",
+          "han abdicado"
+        ],
+        "futuro": [
+          "abdicaré",
+          "abdicarás",
+          "abdicará",
+          "abdicaremos",
+          "abdicaréis",
+          "abdicarán"
+        ],
+        "condicional": [
+          "abdicaría",
+          "abdicarías",
+          "abdicaría",
+          "abdicaríamos",
+          "abdicaríais",
+          "abdicarían"
+        ],
+        "subjuntivo": [
+          "abdique",
+          "abdiques",
+          "abdique",
+          "abdiquemos",
+          "abdiquéis",
+          "abdiquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "abdicara",
+          "abdicaras",
+          "abdicara",
+          "abdicáramos",
+          "abdicarais",
+          "abdicaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera abdicado",
+          "hubieras abdicado",
+          "hubiera abdicado",
+          "hubiéramos abdicado",
+          "hubierais abdicado",
+          "hubieran abdicado"
+        ],
+        "condicional compuesto": [
+          "habría abdicado",
+          "habrías abdicado",
+          "habría abdicado",
+          "habríamos abdicado",
+          "habríais abdicado",
+          "habrían abdicado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.reinar",
+      "conceptId": "es-b2-reinar",
+      "word": "reinar",
+      "vi": "trị vì",
+      "en": "to reign",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Reinó cuarenta años.",
+          "vi": "Ông trị vì bốn mươi năm.",
+          "en": "He reigned for forty years."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "reino",
+          "reinas",
+          "reina",
+          "reinamos",
+          "reináis",
+          "reinan"
+        ],
+        "indefinido": [
+          "reiné",
+          "reinaste",
+          "reinó",
+          "reinamos",
+          "reinasteis",
+          "reinaron"
+        ],
+        "imperfecto": [
+          "reinaba",
+          "reinabas",
+          "reinaba",
+          "reinábamos",
+          "reinabais",
+          "reinaban"
+        ],
+        "perfecto": [
+          "he reinado",
+          "has reinado",
+          "ha reinado",
+          "hemos reinado",
+          "habéis reinado",
+          "han reinado"
+        ],
+        "futuro": [
+          "reinaré",
+          "reinarás",
+          "reinará",
+          "reinaremos",
+          "reinaréis",
+          "reinarán"
+        ],
+        "condicional": [
+          "reinaría",
+          "reinarías",
+          "reinaría",
+          "reinaríamos",
+          "reinaríais",
+          "reinarían"
+        ],
+        "subjuntivo": [
+          "reine",
+          "reines",
+          "reine",
+          "reinemos",
+          "reinéis",
+          "reinen"
+        ],
+        "imperfecto de subjuntivo": [
+          "reinara",
+          "reinaras",
+          "reinara",
+          "reináramos",
+          "reinarais",
+          "reinaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera reinado",
+          "hubieras reinado",
+          "hubiera reinado",
+          "hubiéramos reinado",
+          "hubierais reinado",
+          "hubieran reinado"
+        ],
+        "condicional compuesto": [
+          "habría reinado",
+          "habrías reinado",
+          "habría reinado",
+          "habríamos reinado",
+          "habríais reinado",
+          "habrían reinado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.estallar",
+      "conceptId": "es-b2-estallar",
+      "word": "estallar",
+      "vi": "bùng nổ",
+      "en": "to break out, explode",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La guerra estalló en verano.",
+          "vi": "Chiến tranh bùng nổ mùa hè.",
+          "en": "War broke out in summer."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "estallo",
+          "estallas",
+          "estalla",
+          "estallamos",
+          "estalláis",
+          "estallan"
+        ],
+        "indefinido": [
+          "estallé",
+          "estallaste",
+          "estalló",
+          "estallamos",
+          "estallasteis",
+          "estallaron"
+        ],
+        "imperfecto": [
+          "estallaba",
+          "estallabas",
+          "estallaba",
+          "estallábamos",
+          "estallabais",
+          "estallaban"
+        ],
+        "perfecto": [
+          "he estallado",
+          "has estallado",
+          "ha estallado",
+          "hemos estallado",
+          "habéis estallado",
+          "han estallado"
+        ],
+        "futuro": [
+          "estallaré",
+          "estallarás",
+          "estallará",
+          "estallaremos",
+          "estallaréis",
+          "estallarán"
+        ],
+        "condicional": [
+          "estallaría",
+          "estallarías",
+          "estallaría",
+          "estallaríamos",
+          "estallaríais",
+          "estallarían"
+        ],
+        "subjuntivo": [
+          "estalle",
+          "estalles",
+          "estalle",
+          "estallemos",
+          "estalléis",
+          "estallen"
+        ],
+        "imperfecto de subjuntivo": [
+          "estallara",
+          "estallaras",
+          "estallara",
+          "estalláramos",
+          "estallarais",
+          "estallaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera estallado",
+          "hubieras estallado",
+          "hubiera estallado",
+          "hubiéramos estallado",
+          "hubierais estallado",
+          "hubieran estallado"
+        ],
+        "condicional compuesto": [
+          "habría estallado",
+          "habrías estallado",
+          "habría estallado",
+          "habríamos estallado",
+          "habríais estallado",
+          "habrían estallado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.expulsar",
+      "conceptId": "es-b2-expulsar",
+      "word": "expulsar",
+      "vi": "trục xuất, đuổi",
+      "en": "to expel",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los expulsaron del país.",
+          "vi": "Họ bị đuổi khỏi nước.",
+          "en": "They were expelled from the country."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "expulso",
+          "expulsas",
+          "expulsa",
+          "expulsamos",
+          "expulsáis",
+          "expulsan"
+        ],
+        "indefinido": [
+          "expulsé",
+          "expulsaste",
+          "expulsó",
+          "expulsamos",
+          "expulsasteis",
+          "expulsaron"
+        ],
+        "imperfecto": [
+          "expulsaba",
+          "expulsabas",
+          "expulsaba",
+          "expulsábamos",
+          "expulsabais",
+          "expulsaban"
+        ],
+        "perfecto": [
+          "he expulsado",
+          "has expulsado",
+          "ha expulsado",
+          "hemos expulsado",
+          "habéis expulsado",
+          "han expulsado"
+        ],
+        "futuro": [
+          "expulsaré",
+          "expulsarás",
+          "expulsará",
+          "expulsaremos",
+          "expulsaréis",
+          "expulsarán"
+        ],
+        "condicional": [
+          "expulsaría",
+          "expulsarías",
+          "expulsaría",
+          "expulsaríamos",
+          "expulsaríais",
+          "expulsarían"
+        ],
+        "subjuntivo": [
+          "expulse",
+          "expulses",
+          "expulse",
+          "expulsemos",
+          "expulséis",
+          "expulsen"
+        ],
+        "imperfecto de subjuntivo": [
+          "expulsara",
+          "expulsaras",
+          "expulsara",
+          "expulsáramos",
+          "expulsarais",
+          "expulsaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera expulsado",
+          "hubieras expulsado",
+          "hubiera expulsado",
+          "hubiéramos expulsado",
+          "hubierais expulsado",
+          "hubieran expulsado"
+        ],
+        "condicional compuesto": [
+          "habría expulsado",
+          "habrías expulsado",
+          "habría expulsado",
+          "habríamos expulsado",
+          "habríais expulsado",
+          "habrían expulsado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.resistir",
+      "conceptId": "es-b2-resistir",
+      "word": "resistir",
+      "vi": "kháng cự, chịu đựng",
+      "en": "to resist, endure",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La ciudad resistió un año.",
+          "vi": "Thành cầm cự một năm.",
+          "en": "The city held out for a year."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "resisto",
+          "resistes",
+          "resiste",
+          "resistimos",
+          "resistís",
+          "resisten"
+        ],
+        "indefinido": [
+          "resistí",
+          "resististe",
+          "resistió",
+          "resistimos",
+          "resististeis",
+          "resistieron"
+        ],
+        "imperfecto": [
+          "resistía",
+          "resistías",
+          "resistía",
+          "resistíamos",
+          "resistíais",
+          "resistían"
+        ],
+        "perfecto": [
+          "he resistido",
+          "has resistido",
+          "ha resistido",
+          "hemos resistido",
+          "habéis resistido",
+          "han resistido"
+        ],
+        "futuro": [
+          "resistiré",
+          "resistirás",
+          "resistirá",
+          "resistiremos",
+          "resistiréis",
+          "resistirán"
+        ],
+        "condicional": [
+          "resistiría",
+          "resistirías",
+          "resistiría",
+          "resistiríamos",
+          "resistiríais",
+          "resistirían"
+        ],
+        "subjuntivo": [
+          "resista",
+          "resistas",
+          "resista",
+          "resistamos",
+          "resistáis",
+          "resistan"
+        ],
+        "imperfecto de subjuntivo": [
+          "resistiera",
+          "resistieras",
+          "resistiera",
+          "resistiéramos",
+          "resistierais",
+          "resistieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera resistido",
+          "hubieras resistido",
+          "hubiera resistido",
+          "hubiéramos resistido",
+          "hubierais resistido",
+          "hubieran resistido"
+        ],
+        "condicional compuesto": [
+          "habría resistido",
+          "habrías resistido",
+          "habría resistido",
+          "habríamos resistido",
+          "habríais resistido",
+          "habrían resistido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.remontarse",
+      "conceptId": "es-b2-remontarse",
+      "word": "remontarse",
+      "vi": "bắt nguồn từ (thời)",
+      "en": "to date back",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La tradición se remonta al siglo XV.",
+          "vi": "Tục có từ thế kỷ XV.",
+          "en": "The tradition dates back to the fifteenth century."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me remonto",
+          "te remontas",
+          "se remonta",
+          "nos remontamos",
+          "os remontáis",
+          "se remontan"
+        ],
+        "indefinido": [
+          "me remonté",
+          "te remontaste",
+          "se remontó",
+          "nos remontamos",
+          "os remontasteis",
+          "se remontaron"
+        ],
+        "imperfecto": [
+          "me remontaba",
+          "te remontabas",
+          "se remontaba",
+          "nos remontábamos",
+          "os remontabais",
+          "se remontaban"
+        ],
+        "perfecto": [
+          "me he remontado",
+          "te has remontado",
+          "se ha remontado",
+          "nos hemos remontado",
+          "os habéis remontado",
+          "se han remontado"
+        ],
+        "futuro": [
+          "me remontaré",
+          "te remontarás",
+          "se remontará",
+          "nos remontaremos",
+          "os remontaréis",
+          "se remontarán"
+        ],
+        "condicional": [
+          "me remontaría",
+          "te remontarías",
+          "se remontaría",
+          "nos remontaríamos",
+          "os remontaríais",
+          "se remontarían"
+        ],
+        "subjuntivo": [
+          "me remonte",
+          "te remontes",
+          "se remonte",
+          "nos remontemos",
+          "os remontéis",
+          "se remonten"
+        ],
+        "imperfecto de subjuntivo": [
+          "me remontara",
+          "te remontaras",
+          "se remontara",
+          "nos remontáramos",
+          "os remontarais",
+          "se remontaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera remontado",
+          "te hubieras remontado",
+          "se hubiera remontado",
+          "nos hubiéramos remontado",
+          "os hubierais remontado",
+          "se hubieran remontado"
+        ],
+        "condicional compuesto": [
+          "me habría remontado",
+          "te habrías remontado",
+          "se habría remontado",
+          "nos habríamos remontado",
+          "os habríais remontado",
+          "se habrían remontado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.perdurar",
+      "conceptId": "es-b2-perdurar",
+      "word": "perdurar",
+      "vi": "trường tồn",
+      "en": "to endure, last",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Su influencia perdura.",
+          "vi": "Ảnh hưởng còn mãi.",
+          "en": "Its influence endures."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "perduro",
+          "perduras",
+          "perdura",
+          "perduramos",
+          "perduráis",
+          "perduran"
+        ],
+        "indefinido": [
+          "perduré",
+          "perduraste",
+          "perduró",
+          "perduramos",
+          "perdurasteis",
+          "perduraron"
+        ],
+        "imperfecto": [
+          "perduraba",
+          "perdurabas",
+          "perduraba",
+          "perdurábamos",
+          "perdurabais",
+          "perduraban"
+        ],
+        "perfecto": [
+          "he perdurado",
+          "has perdurado",
+          "ha perdurado",
+          "hemos perdurado",
+          "habéis perdurado",
+          "han perdurado"
+        ],
+        "futuro": [
+          "perduraré",
+          "perdurarás",
+          "perdurará",
+          "perduraremos",
+          "perduraréis",
+          "perdurarán"
+        ],
+        "condicional": [
+          "perduraría",
+          "perdurarías",
+          "perduraría",
+          "perduraríamos",
+          "perduraríais",
+          "perdurarían"
+        ],
+        "subjuntivo": [
+          "perdure",
+          "perdures",
+          "perdure",
+          "perduremos",
+          "perduréis",
+          "perduren"
+        ],
+        "imperfecto de subjuntivo": [
+          "perdurara",
+          "perduraras",
+          "perdurara",
+          "perduráramos",
+          "perdurarais",
+          "perduraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera perdurado",
+          "hubieras perdurado",
+          "hubiera perdurado",
+          "hubiéramos perdurado",
+          "hubierais perdurado",
+          "hubieran perdurado"
+        ],
+        "condicional compuesto": [
+          "habría perdurado",
+          "habrías perdurado",
+          "habría perdurado",
+          "habríamos perdurado",
+          "habríais perdurado",
+          "habrían perdurado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.conmemorar",
+      "conceptId": "es-b2-conmemorar",
+      "word": "conmemorar",
+      "vi": "kỷ niệm, tưởng niệm",
+      "en": "to commemorate",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Conmemoran la victoria.",
+          "vi": "Họ kỷ niệm chiến thắng.",
+          "en": "They commemorate the victory."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "conmemoro",
+          "conmemoras",
+          "conmemora",
+          "conmemoramos",
+          "conmemoráis",
+          "conmemoran"
+        ],
+        "indefinido": [
+          "conmemoré",
+          "conmemoraste",
+          "conmemoró",
+          "conmemoramos",
+          "conmemorasteis",
+          "conmemoraron"
+        ],
+        "imperfecto": [
+          "conmemoraba",
+          "conmemorabas",
+          "conmemoraba",
+          "conmemorábamos",
+          "conmemorabais",
+          "conmemoraban"
+        ],
+        "perfecto": [
+          "he conmemorado",
+          "has conmemorado",
+          "ha conmemorado",
+          "hemos conmemorado",
+          "habéis conmemorado",
+          "han conmemorado"
+        ],
+        "futuro": [
+          "conmemoraré",
+          "conmemorarás",
+          "conmemorará",
+          "conmemoraremos",
+          "conmemoraréis",
+          "conmemorarán"
+        ],
+        "condicional": [
+          "conmemoraría",
+          "conmemorarías",
+          "conmemoraría",
+          "conmemoraríamos",
+          "conmemoraríais",
+          "conmemorarían"
+        ],
+        "subjuntivo": [
+          "conmemore",
+          "conmemores",
+          "conmemore",
+          "conmemoremos",
+          "conmemoréis",
+          "conmemoren"
+        ],
+        "imperfecto de subjuntivo": [
+          "conmemorara",
+          "conmemoraras",
+          "conmemorara",
+          "conmemoráramos",
+          "conmemorarais",
+          "conmemoraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera conmemorado",
+          "hubieras conmemorado",
+          "hubiera conmemorado",
+          "hubiéramos conmemorado",
+          "hubierais conmemorado",
+          "hubieran conmemorado"
+        ],
+        "condicional compuesto": [
+          "habría conmemorado",
+          "habrías conmemorado",
+          "habría conmemorado",
+          "habríamos conmemorado",
+          "habríais conmemorado",
+          "habrían conmemorado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.medieval",
+      "conceptId": "es-b2-medieval",
+      "word": "medieval",
+      "vi": "thuộc Trung cổ",
+      "en": "medieval",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un puente medieval.",
+          "vi": "Cầu thời Trung cổ.",
+          "en": "It's a medieval bridge."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.ancestral",
+      "conceptId": "es-b2-ancestral",
+      "word": "ancestral",
+      "vi": "từ tổ tiên xa xưa",
+      "en": "ancestral",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un rito ancestral.",
+          "vi": "Nghi lễ cổ truyền.",
+          "en": "It is an ancient rite."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.belico",
+      "conceptId": "es-b2-belico",
+      "word": "bélico",
+      "vi": "thuộc chiến tranh",
+      "en": "war (adj.)",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un conflicto bélico.",
+          "vi": "Xung đột vũ trang.",
+          "en": "It's an armed conflict."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.cronologia",
+      "conceptId": "es-b2-cronologia",
+      "word": "cronología",
+      "vi": "niên biểu",
+      "en": "chronology",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Mira la cronología.",
+          "vi": "Xem niên biểu.",
+          "en": "Look at the timeline."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.antiguedad",
+      "conceptId": "es-b2-antiguedad",
+      "word": "antigüedad",
+      "vi": "thời cổ đại; thâm niên",
+      "en": "antiquity; seniority",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los griegos de la antigüedad.",
+          "vi": "Người Hy Lạp thời cổ.",
+          "en": "The Greeks of antiquity."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b2.g.presente-historico",
+      "title": {
+        "vi": "Hiện tại lịch sử và tương lai trong quá khứ",
+        "en": "Historical present and future"
+      },
+      "pattern": "presente / futuro / condicional khi kể sử",
+      "explain": {
+        "vi": "Sách sử có thể dùng hiện tại cho sinh động; \"sería, llegaría\" nói việc xảy ra sau mốc đang kể.",
+        "en": "History writing uses the present for vividness and the conditional for later events."
+      },
+      "examples": [
+        {
+          "text": "En 1492 Colón llega a América.",
+          "vi": "Năm 1492 Colón đến châu Mỹ.",
+          "en": "In 1492 Columbus reaches America."
+        },
+        {
+          "text": "Años después se convertiría en rey.",
+          "vi": "Nhiều năm sau ông sẽ thành vua.",
+          "en": "Years later he would become king."
+        },
+        {
+          "text": "Aquel pacto marcaría el siglo.",
+          "vi": "Hiệp ước ấy về sau định hình cả thế kỷ.",
+          "en": "That pact would shape the century."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Nació pobre y llegaría a",
+          "after": "presidente.",
+          "answer": "ser",
+          "options": [
+            "ser",
+            "sido",
+            "sea"
+          ],
+          "vi": "Sinh nghèo, sau thành tổng thống.",
+          "en": "Born poor, he would become president."
+        },
+        {
+          "type": "cloze",
+          "before": "En 1936",
+          "after": "la guerra civil española.",
+          "answer": "estalla",
+          "options": [
+            "estalla",
+            "estalle",
+            "estallaría que"
+          ],
+          "vi": "Năm 1936 nội chiến nổ ra.",
+          "en": "In 1936 the Spanish Civil War breaks out."
+        },
+        {
+          "type": "cloze",
+          "before": "Nadie sabía que aquella derrota",
+          "after": "todo.",
+          "answer": "cambiaría",
+          "options": [
+            "cambia",
+            "cambiaría",
+            "cambie"
+          ],
+          "vi": "Không ai biết trận thua ấy sẽ đổi hết.",
+          "en": "No one knew that defeat would change everything."
+        },
+        {
+          "type": "order",
+          "text": "El rey abdicaría dos años más tarde.",
+          "vi": "Hai năm sau nhà vua thoái vị.",
+          "en": "The king would abdicate two years later."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.desde-hace",
+      "title": {
+        "vi": "desde, desde hacía, llevaba",
+        "en": "Duration in the past"
+      },
+      "pattern": "hacía … que / desde hacía + imperfecto",
+      "explain": {
+        "vi": "Khoảng thời gian tính đến một mốc quá khứ dùng imperfecto.",
+        "en": "Duration up to a past point uses the imperfect."
+      },
+      "examples": [
+        {
+          "text": "Hacía diez años que reinaba.",
+          "vi": "Ông đã trị vì mười năm.",
+          "en": "He had been reigning for ten years."
+        },
+        {
+          "text": "Vivían allí desde hacía siglos.",
+          "vi": "Họ sống đó từ hàng thế kỷ.",
+          "en": "They had lived there for centuries."
+        },
+        {
+          "text": "Llevaban un año resistiendo.",
+          "vi": "Họ đã cầm cự một năm.",
+          "en": "They had been holding out for a year."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Hacía un mes que",
+          "after": "la tregua.",
+          "answer": "duraba",
+          "options": [
+            "dura",
+            "duraba",
+            "duró"
+          ],
+          "vi": "Ngừng bắn đã được một tháng.",
+          "en": "The truce had lasted a month."
+        },
+        {
+          "type": "cloze",
+          "before": "No se veían desde",
+          "after": "años.",
+          "answer": "hacía",
+          "options": [
+            "hace",
+            "hacía",
+            "hizo"
+          ],
+          "vi": "Đã nhiều năm họ không gặp.",
+          "en": "They hadn't seen each other for years."
+        },
+        {
+          "type": "cloze",
+          "before": "Llevaban meses",
+          "after": ".",
+          "answer": "luchando",
+          "options": [
+            "luchar",
+            "luchando",
+            "luchado"
+          ],
+          "vi": "Họ đã chiến đấu nhiều tháng.",
+          "en": "They had been fighting for months."
+        },
+        {
+          "type": "order",
+          "text": "El país llevaba décadas esperando la democracia.",
+          "vi": "Đất nước chờ dân chủ hàng chục năm.",
+          "en": "The country had been waiting for democracy for decades."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.a-partir-de",
+      "title": {
+        "vi": "Mốc thời gian trong văn sử",
+        "en": "Time markers"
+      },
+      "pattern": "a partir de, a raíz de, a lo largo de, al cabo de",
+      "explain": {
+        "vi": "a raíz de = sau và do; al cabo de = sau (một khoảng).",
+        "en": "a raíz de = as a result of; al cabo de = after a period."
+      },
+      "examples": [
+        {
+          "text": "A raíz de la crisis, cayó el gobierno.",
+          "vi": "Sau khủng hoảng, chính phủ đổ.",
+          "en": "Following the crisis, the government fell."
+        },
+        {
+          "text": "A lo largo del siglo hubo tres guerras.",
+          "vi": "Suốt thế kỷ có ba cuộc chiến.",
+          "en": "Over the century there were three wars."
+        },
+        {
+          "text": "Al cabo de un año firmaron la paz.",
+          "vi": "Sau một năm họ ký hòa ước.",
+          "en": "After a year they signed the peace."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "A",
+          "after": "del golpe, muchos huyeron.",
+          "answer": "raíz",
+          "options": [
+            "raíz",
+            "rato",
+            "razón"
+          ],
+          "vi": "Sau đảo chính, nhiều người trốn.",
+          "en": "Following the coup, many fled."
+        },
+        {
+          "type": "cloze",
+          "before": "Al",
+          "after": "de dos años volvieron.",
+          "answer": "cabo",
+          "options": [
+            "fin",
+            "cabo",
+            "rato"
+          ],
+          "vi": "Hai năm sau họ về.",
+          "en": "Two years later they returned."
+        },
+        {
+          "type": "cloze",
+          "before": "A",
+          "after": "de 1978 hubo constitución.",
+          "answer": "partir",
+          "options": [
+            "partir",
+            "parte",
+            "pesar"
+          ],
+          "vi": "Từ 1978 có hiến pháp.",
+          "en": "From 1978 there was a constitution."
+        },
+        {
+          "type": "order",
+          "text": "A lo largo de la historia ha habido muchas migraciones.",
+          "vi": "Suốt lịch sử có nhiều cuộc di cư.",
+          "en": "There have been many migrations throughout history."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b2.r.castillo",
+      "title": {
+        "vi": "Lâu đài trên đồi",
+        "en": "The castle on the hill"
+      },
+      "lines": [
+        {
+          "text": "El castillo que domina el pueblo se levantó en el siglo XII para vigilar la frontera.",
+          "vi": "Lâu đài nhìn xuống làng dựng ở thế kỷ XII để canh biên giới.",
+          "en": "The castle overlooking the village was built in the twelfth century to guard the border."
+        },
+        {
+          "text": "Pasó de mano en mano y llegaría a servir de cárcel.",
+          "vi": "Nó qua tay nhiều chủ và về sau còn làm nhà tù.",
+          "en": "It changed hands many times and would later serve as a prison."
+        },
+        {
+          "text": "A raíz de un incendio quedó abandonado durante más de cien años.",
+          "vi": "Sau một vụ cháy, nó bị bỏ hoang hơn trăm năm.",
+          "en": "Following a fire it stood abandoned for over a century."
+        },
+        {
+          "text": "Hoy los vecinos conmemoran cada verano la historia del lugar.",
+          "vi": "Nay mỗi hè dân làng kỷ niệm lịch sử nơi này.",
+          "en": "Today locals commemorate the site's history every summer."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Lâu đài được xây để làm gì?",
+            "en": "Why was it built?"
+          },
+          "options": [
+            {
+              "vi": "Canh biên giới",
+              "en": "To guard the border"
+            },
+            {
+              "vi": "Làm cung điện",
+              "en": "As a palace"
+            },
+            {
+              "vi": "Làm nhà thờ",
+              "en": "As a church"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Vì sao bị bỏ hoang?",
+            "en": "Why was it abandoned?"
+          },
+          "options": [
+            {
+              "vi": "Một vụ cháy",
+              "en": "A fire"
+            },
+            {
+              "vi": "Chiến tranh",
+              "en": "A war"
+            },
+            {
+              "vi": "Động đất",
+              "en": "An earthquake"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
