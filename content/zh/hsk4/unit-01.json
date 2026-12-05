@@ -1,0 +1,1171 @@
+{
+  "id": "zh.hsk4.u01",
+  "lang": "zh",
+  "level": 4,
+  "unit": 1,
+  "title": {
+    "vi": "Gia đình và tình cảm",
+    "en": "Family and feelings"
+  },
+  "words": [
+    {
+      "id": "zh.hsk4.fumu",
+      "conceptId": "zh-fumu",
+      "hanzi": "父母",
+      "pinyin": "fùmǔ",
+      "hanViet": "phụ mẫu",
+      "vi": "bố mẹ",
+      "en": "parents",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的父母都很健康。",
+          "pinyin": "Wǒ de fùmǔ dōu hěn jiànkāng.",
+          "vi": "Bố mẹ tôi đều khỏe mạnh.",
+          "en": "My parents are both healthy."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.fuqin",
+      "conceptId": "zh-fuqin",
+      "hanzi": "父亲",
+      "pinyin": "fùqīn",
+      "hanViet": "phụ thân",
+      "vi": "bố, cha (trang trọng)",
+      "en": "father",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他父亲是一位医生。",
+          "pinyin": "Tā fùqīn shì yí wèi yīshēng.",
+          "vi": "Bố anh ấy là bác sĩ.",
+          "en": "His father is a doctor."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.muqin",
+      "conceptId": "zh-muqin",
+      "hanzi": "母亲",
+      "pinyin": "mǔqīn",
+      "hanViet": "mẫu thân",
+      "vi": "mẹ (trang trọng)",
+      "en": "mother",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天是母亲的生日。",
+          "pinyin": "Jīntiān shì mǔqīn de shēngrì.",
+          "vi": "Hôm nay là sinh nhật mẹ.",
+          "en": "Today is Mother's birthday."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.fuzi",
+      "conceptId": "zh-fuzi",
+      "hanzi": "父子",
+      "pinyin": "fùzǐ",
+      "hanViet": "phụ tử",
+      "vi": "hai bố con (trai)",
+      "en": "father and son",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们父子两个很像。",
+          "pinyin": "Tāmen fùzǐ liǎng gè hěn xiàng.",
+          "vi": "Hai bố con họ rất giống nhau.",
+          "en": "Father and son look very alike."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.funu",
+      "conceptId": "zh-funu",
+      "hanzi": "父女",
+      "pinyin": "fùnǚ",
+      "hanViet": "phụ nữ",
+      "vi": "hai bố con (gái)",
+      "en": "father and daughter",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们父女的关系很好。",
+          "pinyin": "Tāmen fùnǚ de guānxi hěn hǎo.",
+          "vi": "Quan hệ hai bố con họ rất tốt.",
+          "en": "Father and daughter get on very well."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.muzi",
+      "conceptId": "zh-muzi",
+      "hanzi": "母子",
+      "pinyin": "mǔzǐ",
+      "hanViet": "mẫu tử",
+      "vi": "hai mẹ con (trai)",
+      "en": "mother and son",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "母子两个人一起去旅游了。",
+          "pinyin": "Mǔzǐ liǎng gè rén yìqǐ qù lǚyóu le.",
+          "vi": "Hai mẹ con cùng đi du lịch rồi.",
+          "en": "Mother and son went travelling together."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.munu",
+      "conceptId": "zh-munu",
+      "hanzi": "母女",
+      "pinyin": "mǔnǚ",
+      "hanViet": "mẫu nữ",
+      "vi": "hai mẹ con (gái)",
+      "en": "mother and daughter",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她们母女正在商店买衣服。",
+          "pinyin": "Tāmen mǔnǚ zhèngzài shāngdiàn mǎi yīfu.",
+          "vi": "Hai mẹ con đang mua quần áo ở cửa hàng.",
+          "en": "Mother and daughter are shopping for clothes."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.xiongdi",
+      "conceptId": "zh-xiongdi",
+      "hanzi": "兄弟",
+      "pinyin": "xiōngdì",
+      "hanViet": "huynh đệ",
+      "vi": "anh em trai",
+      "en": "brothers",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们兄弟三个都喜欢运动。",
+          "pinyin": "Tāmen xiōngdì sān gè dōu xǐhuan yùndòng.",
+          "vi": "Ba anh em họ đều thích thể thao.",
+          "en": "All three brothers like sport."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.sunzi",
+      "conceptId": "zh-sunzi",
+      "hanzi": "孙子",
+      "pinyin": "sūnzi",
+      "hanViet": "tôn tử",
+      "vi": "cháu trai (nội)",
+      "en": "grandson",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "爷爷很爱他的孙子。",
+          "pinyin": "Yéye hěn ài tā de sūnzi.",
+          "vi": "Ông rất thương cháu trai.",
+          "en": "Grandpa loves his grandson."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.sunnu",
+      "conceptId": "zh-sunnu",
+      "hanzi": "孙女",
+      "pinyin": "sūnnǚ",
+      "hanViet": "tôn nữ",
+      "vi": "cháu gái (nội)",
+      "en": "granddaughter",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "奶奶带孙女去公园玩儿。",
+          "pinyin": "Nǎinai dài sūnnǚ qù gōngyuán wánr.",
+          "vi": "Bà dẫn cháu gái đi công viên chơi.",
+          "en": "Grandma takes her granddaughter to the park."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.qinqi",
+      "conceptId": "zh-qinqi",
+      "hanzi": "亲戚",
+      "pinyin": "qīnqi",
+      "hanViet": "thân thích",
+      "vi": "họ hàng",
+      "en": "relative",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "过年的时候，亲戚都来我家。",
+          "pinyin": "Guònián de shíhou, qīnqi dōu lái wǒ jiā.",
+          "vi": "Tết họ hàng đều đến nhà tôi.",
+          "en": "At New Year all the relatives come over."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jiating",
+      "conceptId": "zh-jiating",
+      "hanzi": "家庭",
+      "pinyin": "jiātíng",
+      "hanViet": "gia đình",
+      "vi": "gia đình",
+      "en": "family; household",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "每个家庭都有自己的习惯。",
+          "pinyin": "Měi gè jiātíng dōu yǒu zìjǐ de xíguàn.",
+          "vi": "Mỗi gia đình đều có thói quen riêng.",
+          "en": "Every family has its own habits."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jiazhang",
+      "conceptId": "zh-jiazhang",
+      "hanzi": "家长",
+      "pinyin": "jiāzhǎng",
+      "hanViet": "gia trưởng",
+      "vi": "phụ huynh",
+      "en": "parent (of a student)",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "老师请家长星期五来学校。",
+          "pinyin": "Lǎoshī qǐng jiāzhǎng xīngqīwǔ lái xuéxiào.",
+          "vi": "Thầy mời phụ huynh thứ Sáu đến trường.",
+          "en": "The teacher asked parents to come on Friday."
+        }
+      ],
+      "bridge": {
+        "vi": "家长 là phụ huynh, không mang nghĩa \"gia trưởng\" như tiếng Việt.",
+        "en": "Means parent or guardian, not \"patriarchal\"."
+      }
+    },
+    {
+      "id": "zh.hsk4.ganqing",
+      "conceptId": "zh-ganqing",
+      "hanzi": "感情",
+      "pinyin": "gǎnqíng",
+      "hanViet": "cảm tình",
+      "vi": "tình cảm",
+      "en": "feelings; affection",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们两个人的感情很好。",
+          "pinyin": "Tāmen liǎng gè rén de gǎnqíng hěn hǎo.",
+          "vi": "Tình cảm của hai người họ rất tốt.",
+          "en": "The two of them are very close."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.aiqing",
+      "conceptId": "zh-aiqing",
+      "hanzi": "爱情",
+      "pinyin": "àiqíng",
+      "hanViet": "ái tình",
+      "vi": "tình yêu (đôi lứa)",
+      "en": "romantic love",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是一个关于爱情的电影。",
+          "pinyin": "Zhè shì yí gè guānyú àiqíng de diànyǐng.",
+          "vi": "Đây là phim về tình yêu.",
+          "en": "This is a film about love."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.aixin",
+      "conceptId": "zh-aixin",
+      "hanzi": "爱心",
+      "pinyin": "àixīn",
+      "hanViet": "ái tâm",
+      "vi": "lòng nhân ái",
+      "en": "compassion",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她是一个很有爱心的人。",
+          "pinyin": "Tā shì yí gè hěn yǒu àixīn de rén.",
+          "vi": "Cô ấy là người rất giàu lòng nhân ái.",
+          "en": "She is a very compassionate person."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.youqing",
+      "conceptId": "zh-youqing",
+      "hanzi": "友情",
+      "pinyin": "yǒuqíng",
+      "hanViet": "hữu tình",
+      "vi": "tình bạn",
+      "en": "friendship",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "友情对每个人都很重要。",
+          "pinyin": "Yǒuqíng duì měi gè rén dōu hěn zhòngyào.",
+          "vi": "Tình bạn quan trọng với mỗi người.",
+          "en": "Friendship matters to everyone."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.youyi",
+      "conceptId": "zh-youyi",
+      "hanzi": "友谊",
+      "pinyin": "yǒuyì",
+      "hanViet": "hữu nghị",
+      "vi": "tình hữu nghị",
+      "en": "friendship (formal)",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "希望我们的友谊越来越深。",
+          "pinyin": "Xīwàng wǒmen de yǒuyì yuè lái yuè shēn.",
+          "vi": "Mong tình bạn của chúng ta ngày càng bền chặt.",
+          "en": "May our friendship grow ever deeper."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shen",
+      "conceptId": "zh-shen",
+      "hanzi": "深",
+      "pinyin": "shēn",
+      "hanViet": "thâm",
+      "vi": "sâu; đậm",
+      "en": "deep",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这里的水很深。",
+          "pinyin": "Zhèlǐ de shuǐ hěn shēn.",
+          "vi": "Nước ở đây rất sâu.",
+          "en": "The water here is deep."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.youhao",
+      "conceptId": "zh-youhao",
+      "hanzi": "友好",
+      "pinyin": "yǒuhǎo",
+      "hanViet": "hữu hảo",
+      "vi": "thân thiện",
+      "en": "friendly",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这里的人对我们很友好。",
+          "pinyin": "Zhèlǐ de rén duì wǒmen hěn yǒuhǎo.",
+          "vi": "Người ở đây rất thân thiện với chúng tôi.",
+          "en": "People here are very friendly to us."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.ganjue",
+      "conceptId": "zh-ganjue",
+      "hanzi": "感觉",
+      "pinyin": "gǎnjué",
+      "hanViet": "cảm giác",
+      "vi": "cảm giác; cảm thấy",
+      "en": "feeling; to feel",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我感觉今天有点儿冷。",
+          "pinyin": "Wǒ gǎnjué jīntiān yǒudiǎnr lěng.",
+          "vi": "Tôi thấy hôm nay hơi lạnh.",
+          "en": "It feels a bit cold today."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.ganshou",
+      "conceptId": "zh-ganshou",
+      "hanzi": "感受",
+      "pinyin": "gǎnshòu",
+      "hanViet": "cảm thụ",
+      "vi": "cảm nhận",
+      "en": "to feel; impression",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请说说你的感受。",
+          "pinyin": "Qǐng shuōshuo nǐ de gǎnshòu.",
+          "vi": "Hãy nói về cảm nhận của bạn.",
+          "en": "Please tell us how you felt."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.gandong",
+      "conceptId": "zh-gandong",
+      "hanzi": "感动",
+      "pinyin": "gǎndòng",
+      "hanViet": "cảm động",
+      "vi": "cảm động",
+      "en": "to move; moved",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "听了她的话，我很感动。",
+          "pinyin": "Tīng le tā de huà, wǒ hěn gǎndòng.",
+          "vi": "Nghe cô ấy nói, tôi rất cảm động.",
+          "en": "Her words really moved me."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.ganren",
+      "conceptId": "zh-ganren",
+      "hanzi": "感人",
+      "pinyin": "gǎnrén",
+      "hanViet": "cảm nhân",
+      "vi": "làm người ta xúc động",
+      "en": "touching",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个故事非常感人。",
+          "pinyin": "Zhège gùshi fēicháng gǎnrén.",
+          "vi": "Câu chuyện này rất cảm động.",
+          "en": "This story is very touching."
+        }
+      ],
+      "bridge": {
+        "vi": "感动 là mình xúc động; 感人 là chuyện làm người ta xúc động.",
+        "en": "感动 is how you feel; 感人 describes what moves you."
+      }
+    },
+    {
+      "id": "zh.hsk4.xingfu",
+      "conceptId": "zh-xingfu",
+      "hanzi": "幸福",
+      "pinyin": "xìngfú",
+      "hanViet": "hạnh phúc",
+      "vi": "hạnh phúc",
+      "en": "happy; happiness",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们生活得很幸福。",
+          "pinyin": "Tāmen shēnghuó de hěn xìngfú.",
+          "vi": "Họ sống rất hạnh phúc.",
+          "en": "They live very happily."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.langman",
+      "conceptId": "zh-langman",
+      "hanzi": "浪漫",
+      "pinyin": "làngmàn",
+      "hanViet": "lãng mạn",
+      "vi": "lãng mạn",
+      "en": "romantic",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这家饭馆很浪漫。",
+          "pinyin": "Zhè jiā fànguǎn hěn làngmàn.",
+          "vi": "Quán này rất lãng mạn.",
+          "en": "This restaurant is very romantic."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.yuehui",
+      "conceptId": "zh-yuehui",
+      "hanzi": "约会",
+      "pinyin": "yuēhuì",
+      "hanViet": "ước hội",
+      "vi": "hẹn hò; cuộc hẹn",
+      "en": "date; appointment",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他今天晚上有一个约会。",
+          "pinyin": "Tā jīntiān wǎnshang yǒu yí gè yuēhuì.",
+          "vi": "Tối nay anh ấy có hẹn.",
+          "en": "He has a date tonight."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.pei",
+      "conceptId": "zh-pei",
+      "hanzi": "陪",
+      "pinyin": "péi",
+      "hanViet": "bồi",
+      "vi": "đi cùng, ở bên",
+      "en": "to keep company",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "周末我想陪父母吃饭。",
+          "pinyin": "Zhōumò wǒ xiǎng péi fùmǔ chī fàn.",
+          "vi": "Cuối tuần tôi muốn ăn cơm với bố mẹ.",
+          "en": "I want to have a meal with my parents at the weekend."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shangxin",
+      "conceptId": "zh-shangxin",
+      "hanzi": "伤心",
+      "pinyin": "shāngxīn",
+      "hanViet": "thương tâm",
+      "vi": "đau lòng, buồn",
+      "en": "sad; heartbroken",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "别伤心了，我们陪你。",
+          "pinyin": "Bié shāngxīn le, wǒmen péi nǐ.",
+          "vi": "Đừng buồn nữa, bọn mình ở bên bạn.",
+          "en": "Don't be sad; we're here with you."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.xingge",
+      "conceptId": "zh-xingge",
+      "hanzi": "性格",
+      "pinyin": "xìnggé",
+      "hanViet": "tính cách",
+      "vi": "tính cách",
+      "en": "personality",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的性格很好。",
+          "pinyin": "Tā de xìnggé hěn hǎo.",
+          "vi": "Tính anh ấy rất tốt.",
+          "en": "He has a lovely nature."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.piqi",
+      "conceptId": "zh-piqi",
+      "hanzi": "脾气",
+      "pinyin": "píqi",
+      "hanViet": "tì khí",
+      "vi": "tính khí; tính nóng",
+      "en": "temper",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "爷爷的脾气不太好。",
+          "pinyin": "Yéye de píqi bú tài hǎo.",
+          "vi": "Ông nội hơi nóng tính.",
+          "en": "Grandpa has a bit of a temper."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.xiangfa",
+      "conceptId": "zh-xiangfa",
+      "hanzi": "想法",
+      "pinyin": "xiǎngfǎ",
+      "hanViet": "tưởng pháp",
+      "vi": "suy nghĩ, ý nghĩ",
+      "en": "idea; opinion",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我想听听你的想法。",
+          "pinyin": "Wǒ xiǎng tīngting nǐ de xiǎngfǎ.",
+          "vi": "Tôi muốn nghe suy nghĩ của bạn.",
+          "en": "I'd like to hear what you think."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.lijie",
+      "conceptId": "zh-lijie",
+      "hanzi": "理解",
+      "pinyin": "lǐjiě",
+      "hanViet": "lý giải",
+      "vi": "hiểu, thông cảm",
+      "en": "to understand",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我能理解你的感受。",
+          "pinyin": "Wǒ néng lǐjiě nǐ de gǎnshòu.",
+          "vi": "Mình hiểu cảm giác của bạn.",
+          "en": "I understand how you feel."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zunzhong",
+      "conceptId": "zh-zunzhong",
+      "hanzi": "尊重",
+      "pinyin": "zūnzhòng",
+      "hanViet": "tôn trọng",
+      "vi": "tôn trọng",
+      "en": "to respect",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们应该尊重别人。",
+          "pinyin": "Wǒmen yīnggāi zūnzhòng biérén.",
+          "vi": "Chúng ta nên tôn trọng người khác.",
+          "en": "We should respect others."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zhichi",
+      "conceptId": "zh-zhichi",
+      "hanzi": "支持",
+      "pinyin": "zhīchí",
+      "hanViet": "chi trì",
+      "vi": "ủng hộ",
+      "en": "to support",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "父母很支持我的想法。",
+          "pinyin": "Fùmǔ hěn zhīchí wǒ de xiǎngfǎ.",
+          "vi": "Bố mẹ rất ủng hộ ý của tôi.",
+          "en": "My parents really support my idea."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.yuanliang",
+      "conceptId": "zh-yuanliang",
+      "hanzi": "原谅",
+      "pinyin": "yuánliàng",
+      "hanViet": "nguyên lượng",
+      "vi": "tha thứ",
+      "en": "to forgive",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请原谅我这一次。",
+          "pinyin": "Qǐng yuánliàng wǒ zhè yí cì.",
+          "vi": "Tha cho mình lần này nhé.",
+          "en": "Please forgive me this once."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.wuhui",
+      "conceptId": "zh-wuhui",
+      "hanzi": "误会",
+      "pinyin": "wùhuì",
+      "hanViet": "ngộ hội",
+      "vi": "hiểu lầm",
+      "en": "to misunderstand",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "对不起，我误会你了。",
+          "pinyin": "Duìbuqǐ, wǒ wùhuì nǐ le.",
+          "vi": "Xin lỗi, mình hiểu lầm bạn rồi.",
+          "en": "Sorry, I misunderstood you."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.daoqian",
+      "conceptId": "zh-daoqian",
+      "hanzi": "道歉",
+      "pinyin": "dàoqiàn",
+      "hanViet": "đạo khiểm",
+      "vi": "xin lỗi",
+      "en": "to apologise",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你应该向她道歉。",
+          "pinyin": "Nǐ yīnggāi xiàng tā dàoqiàn.",
+          "vi": "Bạn nên xin lỗi cô ấy.",
+          "en": "You should apologise to her."
+        }
+      ],
+      "bridge": {
+        "vi": "Cấu trúc 向 ai 道歉; không nói 道歉他.",
+        "en": "Say 向 someone 道歉."
+      }
+    },
+    {
+      "id": "zh.hsk4.baoqian",
+      "conceptId": "zh-baoqian",
+      "hanzi": "抱歉",
+      "pinyin": "bàoqiàn",
+      "hanViet": "bão khiểm",
+      "vi": "lấy làm tiếc, xin lỗi",
+      "en": "sorry",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "很抱歉，我来晚了。",
+          "pinyin": "Hěn bàoqiàn, wǒ lái wǎn le.",
+          "vi": "Rất xin lỗi, tôi đến muộn.",
+          "en": "I'm very sorry I'm late."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.huxiang",
+      "conceptId": "zh-huxiang",
+      "hanzi": "互相",
+      "pinyin": "hùxiāng",
+      "hanViet": "hỗ tương",
+      "vi": "lẫn nhau",
+      "en": "each other",
+      "pos": "adverb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "朋友应该互相帮助。",
+          "pinyin": "Péngyou yīnggāi hùxiāng bāngzhù.",
+          "vi": "Bạn bè nên giúp đỡ lẫn nhau.",
+          "en": "Friends should help each other."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.xianghu",
+      "conceptId": "zh-xianghu",
+      "hanzi": "相互",
+      "pinyin": "xiānghù",
+      "hanViet": "tương hỗ",
+      "vi": "lẫn nhau (văn viết)",
+      "en": "mutual",
+      "pos": "adverb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们要相互理解。",
+          "pinyin": "Wǒmen yào xiānghù lǐjiě.",
+          "vi": "Chúng ta cần hiểu nhau.",
+          "en": "We need to understand one another."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.bujin",
+      "conceptId": "zh-bujin",
+      "hanzi": "不仅",
+      "pinyin": "bùjǐn",
+      "hanViet": "bất cận",
+      "vi": "không chỉ",
+      "en": "not only",
+      "pos": "other",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她不仅漂亮，也很聪明。",
+          "pinyin": "Tā bùjǐn piàoliang, yě hěn cōngmíng.",
+          "vi": "Cô ấy không chỉ xinh mà còn thông minh.",
+          "en": "She is not only pretty but also clever."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jinguan",
+      "conceptId": "zh-jinguan",
+      "hanzi": "尽管",
+      "pinyin": "jǐnguǎn",
+      "hanViet": "tận quản",
+      "vi": "mặc dù",
+      "en": "although",
+      "pos": "other",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "尽管很忙，他还是每天陪孩子。",
+          "pinyin": "Jǐnguǎn hěn máng, tā háishi měi tiān péi háizi.",
+          "vi": "Dù rất bận, anh ấy vẫn chơi với con mỗi ngày.",
+          "en": "Busy as he is, he spends time with his child every day."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk4.g.bujin",
+      "title": {
+        "vi": "Không chỉ … mà còn: 不仅 … 而且/也/还",
+        "en": "Not only … but also"
+      },
+      "pattern": "不仅 A，而且/也/还 B",
+      "explain": {
+        "vi": "Nêu hai ý, ý sau tiến thêm một bậc. Cùng chủ ngữ thì 不仅 đứng sau chủ ngữ: 他不仅会唱歌，还会跳舞. Khác chủ ngữ thì 不仅 đứng trước chủ ngữ.",
+        "en": "Add a stronger second point."
+      },
+      "examples": [
+        {
+          "text": "他不仅喜欢唱歌，而且喜欢跳舞。",
+          "pinyin": "Tā bùjǐn xǐhuan chànggē, érqiě xǐhuan tiàowǔ.",
+          "vi": "Anh ấy không chỉ thích hát mà còn thích nhảy.",
+          "en": "He likes not only singing but dancing too."
+        },
+        {
+          "text": "不仅我支持你，父母也支持你。",
+          "pinyin": "Bùjǐn wǒ zhīchí nǐ, fùmǔ yě zhīchí nǐ.",
+          "vi": "Không chỉ mình ủng hộ bạn, bố mẹ cũng ủng hộ.",
+          "en": "Not only do I support you, your parents do too."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "她",
+          "after": "很聪明，而且很努力。",
+          "answer": "不仅",
+          "options": [
+            "不仅",
+            "尽管",
+            "因为"
+          ],
+          "vi": "Cô ấy không chỉ thông minh mà còn chăm chỉ.",
+          "en": "She is not only clever but hard-working."
+        },
+        {
+          "type": "order",
+          "text": "他不仅会做饭，还做得很好。",
+          "vi": "Anh ấy không chỉ biết nấu mà còn nấu rất ngon.",
+          "en": "He can not only cook but cooks well."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk4.g.jinguan",
+      "title": {
+        "vi": "Mặc dù … vẫn …: 尽管 … 还是/但是",
+        "en": "Although … still"
+      },
+      "pattern": "尽管 + sự thật，(但是) + chủ ngữ + 还是/也 + động từ",
+      "explain": {
+        "vi": "尽管 giới thiệu một sự thật đã có; vế sau nói kết quả không đổi, hay đi với 还是. Gần nghĩa 虽然 nhưng nhấn mạnh hơn.",
+        "en": "Concede a fact; the result holds anyway."
+      },
+      "examples": [
+        {
+          "text": "尽管下雨了，他们还是去爬山了。",
+          "pinyin": "Jǐnguǎn xià yǔ le, tāmen háishi qù páshān le.",
+          "vi": "Dù trời mưa, họ vẫn đi leo núi.",
+          "en": "Although it rained, they still went hiking."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "很累，她还是陪我聊天儿。",
+          "answer": "尽管",
+          "options": [
+            "尽管",
+            "不仅",
+            "如果"
+          ],
+          "vi": "Dù mệt, cô ấy vẫn trò chuyện với tôi.",
+          "en": "Tired as she was, she still chatted with me."
+        },
+        {
+          "type": "order",
+          "text": "尽管父母不让他去，他还是去了。",
+          "vi": "Dù bố mẹ không cho đi, anh ấy vẫn đi.",
+          "en": "He went even though his parents would not let him."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk4.g.huxiang",
+      "title": {
+        "vi": "Lẫn nhau: 互相 và 相互",
+        "en": "Each other: 互相 / 相互"
+      },
+      "pattern": "Chủ ngữ số nhiều + 互相/相互 + động từ (hai chữ)",
+      "explain": {
+        "vi": "Đứng trước động từ, không có tân ngữ phía sau: 互相帮助, không nói 互相帮助他. 相互 trang trọng hơn và còn đứng được trước danh từ: 相互关系.",
+        "en": "Place before the verb; no object follows."
+      },
+      "examples": [
+        {
+          "text": "夫妻应该互相尊重。",
+          "pinyin": "Fūqī yīnggāi hùxiāng zūnzhòng.",
+          "vi": "Vợ chồng nên tôn trọng nhau.",
+          "en": "Husband and wife should respect each other."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "同学们要",
+          "after": "帮助。",
+          "answer": "互相",
+          "options": [
+            "互相",
+            "一样",
+            "自己"
+          ],
+          "vi": "Các bạn cùng lớp cần giúp đỡ nhau.",
+          "en": "Classmates should help each other."
+        },
+        {
+          "type": "order",
+          "text": "我们应该互相理解。",
+          "vi": "Chúng ta nên hiểu nhau.",
+          "en": "We should understand each other."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk4.r.daoqian",
+      "title": {
+        "vi": "Hội thoại: Làm lành",
+        "en": "Dialogue: Making up"
+      },
+      "lines": [
+        {
+          "text": "你怎么看起来这么伤心？",
+          "pinyin": "Nǐ zěnme kàn qǐlai zhème shāngxīn?",
+          "vi": "Sao trông bạn buồn thế?",
+          "en": "Why do you look so sad?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "我和母亲生气了。她不理解我的想法。",
+          "pinyin": "Wǒ hé mǔqīn shēngqì le. Tā bù lǐjiě wǒ de xiǎngfǎ.",
+          "vi": "Mình và mẹ giận nhau. Mẹ không hiểu suy nghĩ của mình.",
+          "en": "My mum and I fell out. She does not understand me.",
+          "speaker": "Mai"
+        },
+        {
+          "text": "父母也是第一次做父母，我们要互相理解。",
+          "pinyin": "Fùmǔ yě shì dì yī cì zuò fùmǔ, wǒmen yào hùxiāng lǐjiě.",
+          "vi": "Bố mẹ cũng là lần đầu làm bố mẹ, hai bên cần hiểu nhau.",
+          "en": "It is their first time being parents too; you need to understand each other.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "尽管我还有点儿生气，可是我也做得不对。",
+          "pinyin": "Jǐnguǎn wǒ hái yǒudiǎnr shēngqì, kěshì wǒ yě zuò de bú duì.",
+          "vi": "Dù vẫn hơi giận, nhưng mình cũng sai.",
+          "en": "I'm still a bit cross, but I was wrong too.",
+          "speaker": "Mai"
+        },
+        {
+          "text": "那你回家向她道歉吧，她一定会原谅你的。",
+          "pinyin": "Nà nǐ huí jiā xiàng tā dàoqiàn ba, tā yídìng huì yuánliàng nǐ de.",
+          "vi": "Vậy về nhà xin lỗi mẹ đi, mẹ chắc chắn tha cho bạn.",
+          "en": "Then go home and apologise; she's sure to forgive you.",
+          "speaker": "Lan"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Vì sao Mai buồn?",
+            "en": "Why is Mai sad?"
+          },
+          "options": [
+            {
+              "vi": "Giận nhau với mẹ",
+              "en": "She fell out with her mum"
+            },
+            {
+              "vi": "Thi trượt",
+              "en": "She failed a test"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Lan khuyên gì?",
+            "en": "What does Lan advise?"
+          },
+          "options": [
+            {
+              "vi": "Về xin lỗi mẹ",
+              "en": "Go home and apologise"
+            },
+            {
+              "vi": "Ở lại nhà bạn",
+              "en": "Stay over"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk4.r.jiating",
+      "title": {
+        "vi": "Bài đọc: Gia đình tôi",
+        "en": "Reading: My family"
+      },
+      "lines": [
+        {
+          "text": "我的家庭很大，爷爷奶奶和我们住在一起。",
+          "pinyin": "Wǒ de jiātíng hěn dà, yéye nǎinai hé wǒmen zhù zài yìqǐ.",
+          "vi": "Gia đình tôi đông người, ông bà ở cùng chúng tôi.",
+          "en": "We are a big family; my grandparents live with us."
+        },
+        {
+          "text": "爷爷脾气很好，每天陪孙女玩儿。",
+          "pinyin": "Yéye píqi hěn hǎo, měi tiān péi sūnnǚ wánr.",
+          "vi": "Ông rất hiền, ngày nào cũng chơi với cháu gái.",
+          "en": "Grandpa is easy-going and plays with his granddaughter every day."
+        },
+        {
+          "text": "父亲工作很忙，尽管这样，他周末还是陪我们。",
+          "pinyin": "Fùqīn gōngzuò hěn máng, jǐnguǎn zhèyàng, tā zhōumò háishi péi wǒmen.",
+          "vi": "Bố rất bận, dù vậy cuối tuần bố vẫn ở bên chúng tôi.",
+          "en": "Dad is busy, yet he still spends weekends with us."
+        },
+        {
+          "text": "我觉得能和家里人在一起就是幸福。",
+          "pinyin": "Wǒ juéde néng hé jiālǐ rén zài yìqǐ jiù shì xìngfú.",
+          "vi": "Tôi nghĩ được ở bên người nhà chính là hạnh phúc.",
+          "en": "I think happiness is simply being with your family."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Ai sống cùng gia đình?",
+            "en": "Who lives with the family?"
+          },
+          "options": [
+            {
+              "vi": "Ông bà",
+              "en": "The grandparents"
+            },
+            {
+              "vi": "Cô chú",
+              "en": "An aunt and uncle"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Người viết nghĩ hạnh phúc là gì?",
+            "en": "What is happiness to the writer?"
+          },
+          "options": [
+            {
+              "vi": "Được ở bên người nhà",
+              "en": "Being with family"
+            },
+            {
+              "vi": "Có nhiều tiền",
+              "en": "Having money"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

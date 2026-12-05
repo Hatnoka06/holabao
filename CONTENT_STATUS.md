@@ -32,3 +32,4 @@
 - HSK 3 Unit 10 (gia đình, quan hệ) soạn 05/12/2026: 41 từ, 3 điểm ngữ pháp (是…的, 跟 + người + 见面/结婚, 对 + người), 1 bài đọc.
 - HSK 3 Unit 11 (thay đổi, sự việc) soạn 05/12/2026: 30 từ, 3 điểm ngữ pháp (câu 被, 变/变成, 听说/发现), 1 bài đọc.
 - HSK 3 Unit 12 (cách nói thường dùng) soạn 05/12/2026: 25 từ, 3 điểm ngữ pháp (一边…一边, 挺…的/可…了, 向/为). HSK 3 đủ 487/487 từ chuẩn 2026.
+- HSK 4 Unit 1 (gia đình, tình cảm): 43 từ, 3 ngữ pháp, 2 bài đọc; needsReview.
