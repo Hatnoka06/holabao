@@ -1,0 +1,1114 @@
+{
+  "id": "zh.hsk5.u20",
+  "lang": "zh",
+  "level": 5,
+  "unit": 20,
+  "title": {
+    "vi": "Giáo dục và học thuật",
+    "en": "Education and scholarship"
+  },
+  "words": [
+    {
+      "id": "zh.hsk5.jiaocai",
+      "conceptId": "zh-jiaocai",
+      "hanzi": "教材",
+      "pinyin": "jiàocái",
+      "hanViet": "giáo tài",
+      "vi": "giáo trình",
+      "en": "teaching material",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这本教材很实用。",
+          "pinyin": "Zhè běn jiàocái hěn shíyòng.",
+          "vi": "Giáo trình này thiết thực.",
+          "en": "This textbook is practical."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.lunwen",
+      "conceptId": "zh-lunwen",
+      "hanzi": "论文",
+      "pinyin": "lùnwén",
+      "hanViet": "luận văn",
+      "vi": "luận văn",
+      "en": "thesis, paper",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他正在写毕业论文。",
+          "pinyin": "Tā zhèngzài xiě bìyè lùnwén.",
+          "vi": "Anh đang viết luận văn.",
+          "en": "He is writing his thesis."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xuefen",
+      "conceptId": "zh-xuefen",
+      "hanzi": "学分",
+      "pinyin": "xuéfēn",
+      "hanViet": "học phân",
+      "vi": "tín chỉ",
+      "en": "credit",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这门课有两个学分。",
+          "pinyin": "Zhè mén kè yǒu liǎng gè xuéfēn.",
+          "vi": "Môn này hai tín chỉ.",
+          "en": "The course carries two credits."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xueke",
+      "conceptId": "zh-xueke",
+      "hanzi": "学科",
+      "pinyin": "xuékē",
+      "hanViet": "học khoa",
+      "vi": "môn, ngành",
+      "en": "discipline",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "心理学是一门重要的学科。",
+          "pinyin": "Xīnlǐxué shì yì mén zhòngyào de xuékē.",
+          "vi": "Tâm lý học là ngành quan trọng.",
+          "en": "Psychology is an important discipline."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xueli",
+      "conceptId": "zh-xueli",
+      "hanzi": "学历",
+      "pinyin": "xuélì",
+      "hanViet": "học lịch",
+      "vi": "bằng cấp",
+      "en": "educational background",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的学历很高。",
+          "pinyin": "Tā de xuélì hěn gāo.",
+          "vi": "Học vị anh cao.",
+          "en": "He is highly qualified."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xuenian",
+      "conceptId": "zh-xuenian",
+      "hanzi": "学年",
+      "pinyin": "xuénián",
+      "hanViet": "học niên",
+      "vi": "năm học",
+      "en": "academic year",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "新学年开始了。",
+          "pinyin": "Xīn xuénián kāishǐ le.",
+          "vi": "Năm học mới bắt đầu.",
+          "en": "A new academic year has begun."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xueshu",
+      "conceptId": "zh-xueshu",
+      "hanzi": "学术",
+      "pinyin": "xuéshù",
+      "hanViet": "học thuật",
+      "vi": "học thuật",
+      "en": "academic",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他参加了一个学术会议。",
+          "pinyin": "Tā cānjiā le yí gè xuéshù huìyì.",
+          "vi": "Anh dự hội nghị học thuật.",
+          "en": "He attended an academic conference."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xuezhe",
+      "conceptId": "zh-xuezhe",
+      "hanzi": "学者",
+      "pinyin": "xuézhě",
+      "hanViet": "học giả",
+      "vi": "học giả",
+      "en": "scholar",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这位学者很有名。",
+          "pinyin": "Zhè wèi xuézhě hěn yǒumíng.",
+          "vi": "Học giả này nổi tiếng.",
+          "en": "This scholar is renowned."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhuanjia",
+      "conceptId": "zh-zhuanjia",
+      "hanzi": "专家",
+      "pinyin": "zhuānjiā",
+      "hanViet": "chuyên gia",
+      "vi": "chuyên gia",
+      "en": "expert",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "专家给了我们很多建议。",
+          "pinyin": "Zhuānjiā gěi le wǒmen hěn duō jiànyì.",
+          "vi": "Chuyên gia khuyên nhiều điều.",
+          "en": "The expert gave plenty of advice."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jiangzuo",
+      "conceptId": "zh-jiangzuo",
+      "hanzi": "讲座",
+      "pinyin": "jiǎngzuò",
+      "hanViet": "giảng tọa",
+      "vi": "buổi thuyết giảng",
+      "en": "lecture",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "下午有一个环保讲座。",
+          "pinyin": "Xiàwǔ yǒu yí gè huánbǎo jiǎngzuò.",
+          "vi": "Chiều có buổi nói chuyện về môi trường.",
+          "en": "There is an environment lecture this afternoon."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.keti",
+      "conceptId": "zh-keti",
+      "hanzi": "课题",
+      "pinyin": "kètí",
+      "hanViet": "khóa đề",
+      "vi": "đề tài nghiên cứu",
+      "en": "research topic",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他在研究一个新课题。",
+          "pinyin": "Tā zài yánjiū yí gè xīn kètí.",
+          "vi": "Anh nghiên cứu đề tài mới.",
+          "en": "He is on a new research topic."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.diaoyan",
+      "conceptId": "zh-diaoyan",
+      "hanzi": "调研",
+      "pinyin": "diàoyán",
+      "hanViet": "điều nghiên",
+      "vi": "khảo sát nghiên cứu",
+      "en": "to investigate",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们去农村做调研。",
+          "pinyin": "Wǒmen qù nóngcūn zuò diàoyán.",
+          "vi": "Chúng tôi về quê khảo sát.",
+          "en": "We did field research in the countryside."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tongji",
+      "conceptId": "zh-tongji",
+      "hanzi": "统计",
+      "pinyin": "tǒngjì",
+      "hanViet": "thống kê",
+      "vi": "thống kê",
+      "en": "statistics; to count",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "据统计，参加人数增加了。",
+          "pinyin": "Jù tǒngjì, cānjiā rénshù zēngjiā le.",
+          "vi": "Theo thống kê, số người dự tăng.",
+          "en": "Figures show attendance has risen."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.wenjuan",
+      "conceptId": "zh-wenjuan",
+      "hanzi": "问卷",
+      "pinyin": "wènjuàn",
+      "hanViet": "vấn quyển",
+      "vi": "bảng hỏi",
+      "en": "questionnaire",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请填写这份问卷。",
+          "pinyin": "Qǐng tiánxiě zhè fèn wènjuàn.",
+          "vi": "Xin điền bảng hỏi.",
+          "en": "Please fill in this questionnaire."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shijuan",
+      "conceptId": "zh-shijuan",
+      "hanzi": "试卷",
+      "pinyin": "shìjuàn",
+      "hanViet": "thí quyển",
+      "vi": "đề thi, bài thi",
+      "en": "exam paper",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "考完试要交试卷。",
+          "pinyin": "Kǎo wán shì yào jiāo shìjuàn.",
+          "vi": "Thi xong nộp bài.",
+          "en": "Hand in your paper after the exam."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.timu",
+      "conceptId": "zh-timu",
+      "hanzi": "题目",
+      "pinyin": "tímù",
+      "hanViet": "đề mục",
+      "vi": "đề bài",
+      "en": "title, question",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "作文的题目是《我的家》。",
+          "pinyin": "Zuòwén de tímù shì \"wǒ de jiā\".",
+          "vi": "Đề văn là \"Nhà tôi\".",
+          "en": "The essay title is \"My Home\"."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jige",
+      "conceptId": "zh-jige",
+      "hanzi": "及格",
+      "pinyin": "jígé",
+      "hanViet": "cập cách",
+      "vi": "đạt (thi)",
+      "en": "to pass",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这次考试我及格了。",
+          "pinyin": "Zhè cì kǎoshì wǒ jígé le.",
+          "vi": "Lần này tôi qua.",
+          "en": "I passed this time."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chuji",
+      "conceptId": "zh-chuji",
+      "hanzi": "初级",
+      "pinyin": "chūjí",
+      "hanViet": "sơ cấp",
+      "vi": "sơ cấp",
+      "en": "elementary",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我在初级班学习。",
+          "pinyin": "Wǒ zài chūjí bān xuéxí.",
+          "vi": "Tôi học lớp sơ cấp.",
+          "en": "I'm in the beginners' class."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhongji",
+      "conceptId": "zh-zhongji",
+      "hanzi": "中级",
+      "pinyin": "zhōngjí",
+      "hanViet": "trung cấp",
+      "vi": "trung cấp",
+      "en": "intermediate",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她通过了中级考试。",
+          "pinyin": "Tā tōngguò le zhōngjí kǎoshì.",
+          "vi": "Cô qua kỳ thi trung cấp.",
+          "en": "She passed the intermediate exam."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.gaoji",
+      "conceptId": "zh-gaoji",
+      "hanzi": "高级",
+      "pinyin": "gāojí",
+      "hanViet": "cao cấp",
+      "vi": "cao cấp",
+      "en": "advanced",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是一门高级课程。",
+          "pinyin": "Zhè shì yì mén gāojí kèchéng.",
+          "vi": "Đây là khóa nâng cao.",
+          "en": "This is an advanced course."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chengdu",
+      "conceptId": "zh-chengdu",
+      "hanzi": "程度",
+      "pinyin": "chéngdù",
+      "hanViet": "trình độ",
+      "vi": "mức độ, trình độ",
+      "en": "level, degree",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的汉语程度很高。",
+          "pinyin": "Tā de Hànyǔ chéngdù hěn gāo.",
+          "vi": "Trình độ tiếng Hán của anh cao.",
+          "en": "His Chinese is advanced."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jieduan",
+      "conceptId": "zh-jieduan",
+      "hanzi": "阶段",
+      "pinyin": "jiēduàn",
+      "hanViet": "giai đoạn",
+      "vi": "giai đoạn",
+      "en": "stage",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学习分为三个阶段。",
+          "pinyin": "Xuéxí fēnwéi sān gè jiēduàn.",
+          "vi": "Việc học chia ba giai đoạn.",
+          "en": "Study falls into three stages."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.you-eryuan",
+      "conceptId": "zh-you-eryuan",
+      "hanzi": "幼儿园",
+      "pinyin": "yòu’éryuán",
+      "hanViet": "ấu nhi viên",
+      "vi": "nhà trẻ",
+      "en": "kindergarten",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "弟弟上幼儿园了。",
+          "pinyin": "Dìdi shàng yòu’éryuán le.",
+          "vi": "Em trai đi mẫu giáo.",
+          "en": "My brother has started nursery."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chu-2",
+      "conceptId": "zh-chu-2",
+      "hanzi": "初",
+      "pinyin": "chū",
+      "hanViet": "sơ",
+      "vi": "đầu, ban đầu",
+      "en": "beginning",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "下个月初开学。",
+          "pinyin": "Xiàgèyuè chū kāixué.",
+          "vi": "Đầu tháng sau khai giảng.",
+          "en": "Term starts early next month."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.wuli",
+      "conceptId": "zh-wuli",
+      "hanzi": "物理",
+      "pinyin": "wùlǐ",
+      "hanViet": "vật lý",
+      "vi": "vật lý",
+      "en": "physics",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我最喜欢物理课。",
+          "pinyin": "Wǒ zuì xǐhuan wùlǐ kè.",
+          "vi": "Tôi thích nhất môn lý.",
+          "en": "Physics is my favourite."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.huaxue",
+      "conceptId": "zh-huaxue",
+      "hanzi": "化学",
+      "pinyin": "huàxué",
+      "hanViet": "hóa học",
+      "vi": "hóa học",
+      "en": "chemistry",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "化学实验很有趣。",
+          "pinyin": "Huàxué shíyàn hěn yǒuqù.",
+          "vi": "Thí nghiệm hóa thú vị.",
+          "en": "Chemistry experiments are fun."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhexue",
+      "conceptId": "zh-zhexue",
+      "hanzi": "哲学",
+      "pinyin": "zhéxué",
+      "hanViet": "triết học",
+      "vi": "triết học",
+      "en": "philosophy",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他在大学学哲学。",
+          "pinyin": "Tā zài dàxué xué zhéxué.",
+          "vi": "Anh học triết ở đại học.",
+          "en": "He studies philosophy."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xinlixue",
+      "conceptId": "zh-xinlixue",
+      "hanzi": "心理学",
+      "pinyin": "xīnlǐxué",
+      "hanViet": "tâm lý học",
+      "vi": "tâm lý học",
+      "en": "psychology",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她对心理学很感兴趣。",
+          "pinyin": "Tā duì xīnlǐxué hěn gǎnxìngqù.",
+          "vi": "Cô quan tâm tâm lý học.",
+          "en": "She is interested in psychology."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shiyan",
+      "conceptId": "zh-shiyan",
+      "hanzi": "实验",
+      "pinyin": "shíyàn",
+      "hanViet": "thực nghiệm",
+      "vi": "thí nghiệm",
+      "en": "experiment",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学生们在做实验。",
+          "pinyin": "Xuésheng men zài zuò shíyàn.",
+          "vi": "Học sinh đang làm thí nghiệm.",
+          "en": "The pupils are doing an experiment."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shiyanshi",
+      "conceptId": "zh-shiyanshi",
+      "hanzi": "实验室",
+      "pinyin": "shíyànshì",
+      "hanViet": "thực nghiệm thất",
+      "vi": "phòng thí nghiệm",
+      "en": "laboratory",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他整天在实验室里。",
+          "pinyin": "Tā zhěngtiān zài shíyànshì lǐ.",
+          "vi": "Anh ở phòng thí nghiệm cả ngày.",
+          "en": "He spends all day in the lab."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shiyan-2",
+      "conceptId": "zh-shiyan-2",
+      "hanzi": "试验",
+      "pinyin": "shìyàn",
+      "hanViet": "thí nghiệm",
+      "vi": "thử nghiệm",
+      "en": "trial",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "新产品正在试验中。",
+          "pinyin": "Xīn chǎnpǐn zhèngzài shìyàn zhōng.",
+          "vi": "Sản phẩm mới đang thử nghiệm.",
+          "en": "The product is on trial."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shijian-3",
+      "conceptId": "zh-shijian-3",
+      "hanzi": "实践",
+      "pinyin": "shíjiàn",
+      "hanViet": "thực tiễn",
+      "vi": "thực hành",
+      "en": "practice",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "知识要在实践中检验。",
+          "pinyin": "Zhīshi yào zài shíjiàn zhōng jiǎnyàn.",
+          "vi": "Kiến thức phải kiểm trong thực tế.",
+          "en": "Knowledge is tested in practice."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shixi",
+      "conceptId": "zh-shixi",
+      "hanzi": "实习",
+      "pinyin": "shíxí",
+      "hanViet": "thực tập",
+      "vi": "thực tập",
+      "en": "internship",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她在公司实习。",
+          "pinyin": "Tā zài gōngsī shíxí.",
+          "vi": "Cô thực tập ở công ty.",
+          "en": "She is interning at a firm."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jiaodao",
+      "conceptId": "zh-jiaodao",
+      "hanzi": "教导",
+      "pinyin": "jiàodǎo",
+      "hanViet": "giáo đạo",
+      "vi": "dạy bảo",
+      "en": "to instruct",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "老师的教导我记得很清楚。",
+          "pinyin": "Lǎoshī de jiàodǎo wǒ jìde hěn qīngchu.",
+          "vi": "Lời thầy dạy tôi nhớ rõ.",
+          "en": "I remember my teacher's guidance well."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jiangjie",
+      "conceptId": "zh-jiangjie",
+      "hanzi": "讲解",
+      "pinyin": "jiǎngjiě",
+      "hanViet": "giảng giải",
+      "vi": "giảng giải",
+      "en": "to explain",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "老师耐心地讲解语法。",
+          "pinyin": "Lǎoshī nàixīn dì jiǎngjiě yǔfǎ.",
+          "vi": "Thầy kiên nhẫn giảng ngữ pháp.",
+          "en": "The teacher patiently explains grammar."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhidao-3",
+      "conceptId": "zh-zhidao-3",
+      "hanzi": "指导",
+      "pinyin": "zhǐdǎo",
+      "hanViet": "chỉ đạo",
+      "vi": "hướng dẫn",
+      "en": "to guide",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "教授指导我写论文。",
+          "pinyin": "Jiàoshòu zhǐdǎo wǒ xiě lùnwén.",
+          "vi": "Giáo sư hướng dẫn tôi viết luận.",
+          "en": "The professor supervised my thesis."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jiangli",
+      "conceptId": "zh-jiangli",
+      "hanzi": "奖励",
+      "pinyin": "jiǎnglì",
+      "hanViet": "tưởng lệ",
+      "vi": "khen thưởng",
+      "en": "to reward",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学校奖励了优秀学生。",
+          "pinyin": "Xuéxiào jiǎnglì le yōuxiù xuésheng.",
+          "vi": "Trường thưởng học sinh giỏi.",
+          "en": "The school rewarded top pupils."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jiashen",
+      "conceptId": "zh-jiashen",
+      "hanzi": "加深",
+      "pinyin": "jiāshēn",
+      "hanViet": "gia thâm",
+      "vi": "làm sâu thêm",
+      "en": "to deepen",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "复习可以加深记忆。",
+          "pinyin": "Fùxí kěyǐ jiāshēn jìyì.",
+          "vi": "Ôn tập giúp nhớ sâu.",
+          "en": "Revision deepens memory."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhangwo",
+      "conceptId": "zh-zhangwo",
+      "hanzi": "掌握",
+      "pinyin": "zhǎngwò",
+      "hanViet": "chưởng ác",
+      "vi": "nắm vững",
+      "en": "to master",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他掌握了两门外语。",
+          "pinyin": "Tā zhǎngwò le liǎng mén wàiyǔ.",
+          "vi": "Anh thạo hai ngoại ngữ.",
+          "en": "He has mastered two languages."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk5.g.ju-tongji",
+      "title": {
+        "vi": "据 + 统计/说/了解",
+        "en": "according to"
+      },
+      "pattern": "据 + 统计/报道/了解，…",
+      "explain": {
+        "vi": "\"Theo (thống kê, báo cáo)…\".",
+        "en": "Citing a source."
+      },
+      "examples": [
+        {
+          "text": "据统计，学生人数增加了。",
+          "pinyin": "Jù tǒngjì, xuésheng rénshù zēngjiā le.",
+          "vi": "Theo thống kê, số học sinh tăng.",
+          "en": "Figures show pupil numbers are up."
+        },
+        {
+          "text": "据专家说，睡眠对记忆很重要。",
+          "pinyin": "Jù zhuānjiā shuō, shuìmián duì jìyì hěn zhòngyào.",
+          "vi": "Theo chuyên gia, ngủ rất quan trọng cho trí nhớ.",
+          "en": "Experts say sleep matters for memory."
+        },
+        {
+          "text": "据了解，他已经毕业了。",
+          "pinyin": "Jù liǎojiě, tā yǐjīng bìyè le.",
+          "vi": "Được biết anh đã tốt nghiệp.",
+          "en": "We understand he has graduated."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "调查，很多学生睡得太晚。",
+          "answer": "据",
+          "options": [
+            "据",
+            "凭着是",
+            "对"
+          ],
+          "vi": "Theo điều tra, nhiều học sinh ngủ muộn.",
+          "en": "A survey finds many pupils sleep late."
+        },
+        {
+          "type": "cloze",
+          "before": "据",
+          "after": "，这所大学成立了新学院。",
+          "answer": "报道",
+          "options": [
+            "报道",
+            "报到处",
+            "报名"
+          ],
+          "vi": "Theo báo đưa, đại học lập khoa mới.",
+          "en": "The university has reportedly opened a new school."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "这次考试很难。",
+          "answer": "据说",
+          "options": [
+            "据说",
+            "根本上",
+            "按说是"
+          ],
+          "vi": "Nghe nói kỳ thi này khó.",
+          "en": "The exam is said to be hard."
+        },
+        {
+          "type": "order",
+          "text": "据统计，参加讲座的人超过一百。",
+          "vi": "Theo thống kê, hơn trăm người dự.",
+          "en": "Over a hundred attended, by the count."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.jiashang",
+      "title": {
+        "vi": "再说 / 加上",
+        "en": "besides"
+      },
+      "pattern": "…，加上/再说…",
+      "explain": {
+        "vi": "Bổ sung thêm lý do.",
+        "en": "Adding a further reason."
+      },
+      "examples": [
+        {
+          "text": "课很难，加上我身体不好，成绩下降了。",
+          "pinyin": "Kè hěn nán, jiāshàng wǒ shēntǐ bù hǎo, chéngjì xiàjiàng le.",
+          "vi": "Môn khó, thêm sức khỏe kém, điểm giảm.",
+          "en": "The course was hard and I was ill, so my marks fell."
+        },
+        {
+          "text": "别去了，太远了，再说天也黑了。",
+          "pinyin": "Bié qù le, tài yuǎn le, zàishuō tiān yě hēi le.",
+          "vi": "Đừng đi, xa quá, vả lại trời tối.",
+          "en": "Don't go: it's far, and besides it's dark."
+        },
+        {
+          "text": "他很努力，加上方法好，进步很快。",
+          "pinyin": "Tā hěn nǔlì, jiāshàng fāngfǎ hǎo, jìnbù hěn kuài.",
+          "vi": "Anh chăm, lại có phương pháp, tiến nhanh.",
+          "en": "Hard work plus good method brought fast progress."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "工作忙，",
+          "after": "要照顾孩子，她很累。",
+          "answer": "加上",
+          "options": [
+            "加上",
+            "加深",
+            "上面"
+          ],
+          "vi": "Bận việc lại chăm con, cô mệt.",
+          "en": "Work plus childcare tired her out."
+        },
+        {
+          "type": "cloze",
+          "before": "我不想去，",
+          "after": "我也没时间。",
+          "answer": "再说",
+          "options": [
+            "再说",
+            "再见",
+            "说法是"
+          ],
+          "vi": "Tôi không muốn đi, vả lại không rảnh.",
+          "en": "I don't want to go; anyway I've no time."
+        },
+        {
+          "type": "cloze",
+          "before": "这本书便宜，",
+          "after": "很实用。",
+          "answer": "再说",
+          "options": [
+            "再说",
+            "虽然是",
+            "但是"
+          ],
+          "vi": "Sách rẻ, hơn nữa thiết thực.",
+          "en": "The book's cheap, and useful too."
+        },
+        {
+          "type": "order",
+          "text": "天气不好，加上路远，我们没去。",
+          "vi": "Trời xấu thêm đường xa, chúng tôi không đi.",
+          "en": "Bad weather and distance kept us away."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.fenwei",
+      "title": {
+        "vi": "分为",
+        "en": "to be divided into"
+      },
+      "pattern": "N + 分为 + 数量 + 部分/阶段",
+      "explain": {
+        "vi": "\"Chia làm\".",
+        "en": "Divides into."
+      },
+      "examples": [
+        {
+          "text": "这本教材分为十课。",
+          "pinyin": "Zhè běn jiàocái fēnwéi shí kè.",
+          "vi": "Giáo trình chia mười bài.",
+          "en": "The textbook has ten lessons."
+        },
+        {
+          "text": "考试分为听力和阅读。",
+          "pinyin": "Kǎoshì fēnwéi tīnglì hé yuèdú.",
+          "vi": "Bài thi gồm nghe và đọc.",
+          "en": "The exam splits into listening and reading."
+        },
+        {
+          "text": "研究分为三个阶段。",
+          "pinyin": "Yánjiū fēnwéi sān gè jiēduàn.",
+          "vi": "Nghiên cứu chia ba giai đoạn.",
+          "en": "The research has three stages."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "课程",
+          "after": "初级和高级。",
+          "answer": "分为",
+          "options": [
+            "分为",
+            "分别",
+            "分手"
+          ],
+          "vi": "Khóa học chia sơ cấp và cao cấp.",
+          "en": "Courses are elementary or advanced."
+        },
+        {
+          "type": "cloze",
+          "before": "一个学年分为两个",
+          "after": "。",
+          "answer": "学期",
+          "options": [
+            "学期",
+            "学分制",
+            "学历"
+          ],
+          "vi": "Một năm học chia hai kỳ.",
+          "en": "The year has two terms."
+        },
+        {
+          "type": "cloze",
+          "before": "学生被",
+          "after": "四个小组。",
+          "answer": "分成",
+          "options": [
+            "分成",
+            "成分",
+            "成为是"
+          ],
+          "vi": "Học sinh chia bốn nhóm.",
+          "en": "The pupils were split into four groups."
+        },
+        {
+          "type": "order",
+          "text": "这篇论文分为三个部分。",
+          "vi": "Luận văn chia ba phần.",
+          "en": "The thesis is in three parts."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk5.r.biye",
+      "title": {
+        "vi": "写毕业论文",
+        "en": "Writing a thesis"
+      },
+      "lines": [
+        {
+          "text": "我现在在写毕业论文，课题是大学生的睡眠问题。",
+          "pinyin": "Wǒ xiànzài zài xiě bìyè lùnwén, kètí shì dàxuéshēng de shuìmián wèntí.",
+          "vi": "Tôi đang viết luận văn về giấc ngủ của sinh viên.",
+          "en": "I am writing my thesis on students' sleep."
+        },
+        {
+          "text": "我先做问卷调查，然后统计数据。",
+          "pinyin": "Wǒ xiān zuò wènjuàn diàochá, ránhòu tǒngjì shùjù.",
+          "vi": "Tôi làm bảng hỏi trước, rồi thống kê số liệu.",
+          "en": "First I ran a questionnaire, then compiled the figures."
+        },
+        {
+          "text": "据统计，很多学生每天睡不到七个小时。",
+          "pinyin": "Jù tǒngjì, hěn duō xuésheng měi tiān shuì bú dào qī gè xiǎoshí.",
+          "vi": "Theo thống kê, nhiều sinh viên ngủ chưa đến bảy tiếng.",
+          "en": "Many students, it turns out, sleep under seven hours."
+        },
+        {
+          "text": "教授指导我分析原因，让我对心理学有了更深的认识。",
+          "pinyin": "Jiàoshòu zhǐdǎo wǒ fēnxī yuányīn, ràng wǒ duì xīnlǐxué yǒu le gèng shēn de rènshi.",
+          "vi": "Giáo sư hướng dẫn phân tích nguyên nhân, giúp tôi hiểu tâm lý học sâu hơn.",
+          "en": "My professor guided the analysis and deepened my grasp of psychology."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Đề tài là gì?",
+            "en": "The topic?"
+          },
+          "options": [
+            {
+              "vi": "Giấc ngủ sinh viên",
+              "en": "Students' sleep"
+            },
+            {
+              "vi": "Giao thông",
+              "en": "Traffic"
+            },
+            {
+              "vi": "Ẩm thực",
+              "en": "Food"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Bước đầu tiên?",
+            "en": "The first step?"
+          },
+          "options": [
+            {
+              "vi": "Làm bảng hỏi",
+              "en": "A questionnaire"
+            },
+            {
+              "vi": "Thí nghiệm hóa",
+              "en": "A chemistry experiment"
+            },
+            {
+              "vi": "Phỏng vấn trên TV",
+              "en": "A TV interview"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
