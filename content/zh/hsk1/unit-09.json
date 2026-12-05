@@ -1,0 +1,800 @@
+{
+  "id": "zh.hsk1.u09",
+  "lang": "zh",
+  "level": 1,
+  "unit": 9,
+  "title": {
+    "vi": "Thời gian và giờ giấc",
+    "en": "Time and dates"
+  },
+  "words": [
+    {
+      "id": "zh.hsk1.fen",
+      "conceptId": "minute",
+      "hanzi": "分",
+      "pinyin": "fēn",
+      "hanViet": "phân",
+      "vi": "phút",
+      "en": "minute",
+      "pos": "measure",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "现在八点十分。",
+          "pinyin": "Xiànzài bā diǎn shí fēn.",
+          "vi": "Bây giờ là tám giờ mười phút.",
+          "en": "It's ten past eight."
+        }
+      ],
+      "bridge": {
+        "vi": "Giờ + 点 + phút + 分: 八点十分 = 8 giờ 10.",
+        "en": "Hour 点 minute 分."
+      }
+    },
+    {
+      "id": "zh.hsk1.ban",
+      "conceptId": "half",
+      "hanzi": "半",
+      "pinyin": "bàn",
+      "hanViet": "bán",
+      "vi": "rưỡi, một nửa",
+      "en": "half",
+      "pos": "number",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我七点半起床。",
+          "pinyin": "Wǒ qī diǎn bàn qǐchuáng.",
+          "vi": "Tôi dậy lúc bảy rưỡi.",
+          "en": "I get up at half past seven."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"bán\" như bán cầu. 七点半 = bảy giờ rưỡi.",
+        "en": "Like \"bán cầu\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.xianzai",
+      "conceptId": "now",
+      "hanzi": "现在",
+      "pinyin": "xiànzài",
+      "hanViet": "hiện tại",
+      "vi": "bây giờ",
+      "en": "now",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "现在几点？",
+          "pinyin": "Xiànzài jǐ diǎn?",
+          "vi": "Bây giờ mấy giờ?",
+          "en": "What time is it now?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"hiện tại\".",
+        "en": "Sino-Vietnamese \"hiện tại\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.tian",
+      "conceptId": "day-unit",
+      "hanzi": "天",
+      "pinyin": "tiān",
+      "hanViet": "thiên",
+      "vi": "ngày; trời",
+      "en": "day; sky",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我在北京住三天。",
+          "pinyin": "Wǒ zài Běijīng zhù sān tiān.",
+          "vi": "Tôi ở Bắc Kinh ba ngày.",
+          "en": "I'm staying in Beijing for three days."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.jintian",
+      "conceptId": "today",
+      "hanzi": "今天",
+      "pinyin": "jīntiān",
+      "hanViet": "kim thiên",
+      "vi": "hôm nay",
+      "en": "today",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天我很忙。",
+          "pinyin": "Jīntiān wǒ hěn máng.",
+          "vi": "Hôm nay tôi rất bận.",
+          "en": "I'm busy today."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"kim\" như kim cổ (nay và xưa).",
+        "en": "今 = now."
+      }
+    },
+    {
+      "id": "zh.hsk1.mingtian",
+      "conceptId": "tomorrow",
+      "hanzi": "明天",
+      "pinyin": "míngtiān",
+      "hanViet": "minh thiên",
+      "vi": "ngày mai",
+      "en": "tomorrow",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "明天见！",
+          "pinyin": "Míngtiān jiàn!",
+          "vi": "Mai gặp nhé!",
+          "en": "See you tomorrow!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.zuotian",
+      "conceptId": "yesterday",
+      "hanzi": "昨天",
+      "pinyin": "zuótiān",
+      "hanViet": "tạc thiên",
+      "vi": "hôm qua",
+      "en": "yesterday",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "昨天是星期天。",
+          "pinyin": "Zuótiān shì xīngqītiān.",
+          "vi": "Hôm qua là Chủ nhật.",
+          "en": "Yesterday was Sunday."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.xingqi",
+      "conceptId": "week",
+      "hanzi": "星期",
+      "pinyin": "xīngqī",
+      "hanViet": "tinh kỳ",
+      "vi": "tuần; thứ",
+      "en": "week; day of the week",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天星期几？",
+          "pinyin": "Jīntiān xīngqī jǐ?",
+          "vi": "Hôm nay thứ mấy?",
+          "en": "What day is it today?"
+        }
+      ],
+      "bridge": {
+        "vi": "星期一 là thứ Hai, 星期二 thứ Ba... đến 星期六 thứ Bảy. Chủ nhật là 星期天. Tiếng Trung đếm lệch tiếng Việt một số!",
+        "en": "星期一 = Monday ... 星期天 = Sunday."
+      }
+    },
+    {
+      "id": "zh.hsk1.yue",
+      "conceptId": "month",
+      "hanzi": "月",
+      "pinyin": "yuè",
+      "hanViet": "nguyệt",
+      "vi": "tháng; mặt trăng",
+      "en": "month; moon",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的生日是五月。",
+          "pinyin": "Wǒ de shēngrì shì wǔ yuè.",
+          "vi": "Sinh nhật tôi vào tháng năm.",
+          "en": "My birthday is in May."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"nguyệt\". Số + 月 = tháng mấy: 一月 = tháng một.",
+        "en": "Number + 月 = month."
+      }
+    },
+    {
+      "id": "zh.hsk1.hao-date",
+      "conceptId": "date-day",
+      "hanzi": "号",
+      "pinyin": "hào",
+      "hanViet": "hiệu",
+      "vi": "ngày (trong tháng)",
+      "en": "date",
+      "pos": "measure",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天几月几号？",
+          "pinyin": "Jīntiān jǐ yuè jǐ hào?",
+          "vi": "Hôm nay ngày mấy tháng mấy?",
+          "en": "What's the date today?"
+        }
+      ],
+      "bridge": {
+        "vi": "Nói ngày tháng theo thứ tự lớn đến nhỏ: năm, tháng, ngày, ngược tiếng Việt.",
+        "en": "Big to small: year, month, day."
+      }
+    },
+    {
+      "id": "zh.hsk1.nian",
+      "conceptId": "year-n",
+      "hanzi": "年",
+      "pinyin": "nián",
+      "hanViet": "niên",
+      "vi": "năm",
+      "en": "year",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我在中国住了两年。",
+          "pinyin": "Wǒ zài Zhōngguó zhù le liǎng nián.",
+          "vi": "Tôi đã sống ở Trung Quốc hai năm.",
+          "en": "I lived in China for two years."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"niên\" như thanh niên.",
+        "en": "Like \"thanh niên\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.shengri",
+      "conceptId": "birthday",
+      "hanzi": "生日",
+      "pinyin": "shēngrì",
+      "hanViet": "sinh nhật",
+      "vi": "sinh nhật",
+      "en": "birthday",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你的生日是几月几号？",
+          "pinyin": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+          "vi": "Sinh nhật bạn ngày mấy tháng mấy?",
+          "en": "When's your birthday?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt: \"sinh nhật\".",
+        "en": "Identical to \"sinh nhật\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.shihou",
+      "conceptId": "when",
+      "hanzi": "时候",
+      "pinyin": "shíhou",
+      "hanViet": "thời hậu",
+      "vi": "lúc, khi",
+      "en": "time, when",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你什么时候回家？",
+          "pinyin": "Nǐ shénme shíhou huí jiā?",
+          "vi": "Khi nào bạn về nhà?",
+          "en": "When are you going home?"
+        }
+      ],
+      "bridge": {
+        "vi": "什么时候 = khi nào. Đứng trước động từ.",
+        "en": "什么时候 = when."
+      }
+    },
+    {
+      "id": "zh.hsk1.shangwu",
+      "conceptId": "forenoon",
+      "hanzi": "上午",
+      "pinyin": "shàngwǔ",
+      "hanViet": "thượng ngọ",
+      "vi": "buổi sáng (trước trưa)",
+      "en": "morning (before noon)",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我上午学习，下午工作。",
+          "pinyin": "Wǒ shàngwǔ xuéxí, xiàwǔ gōngzuò.",
+          "vi": "Buổi sáng tôi học, buổi chiều đi làm.",
+          "en": "I study in the morning and work in the afternoon."
+        }
+      ],
+      "bridge": {
+        "vi": "上午 (trước trưa) đối với 下午 (sau trưa).",
+        "en": "Before noon vs 下午."
+      }
+    },
+    {
+      "id": "zh.hsk1.xiaoshi",
+      "conceptId": "hour",
+      "hanzi": "小时",
+      "pinyin": "xiǎoshí",
+      "hanViet": "tiểu thời",
+      "vi": "tiếng (đồng hồ)",
+      "en": "hour",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我每天学习两个小时。",
+          "pinyin": "Wǒ měitiān xuéxí liǎng gè xiǎoshí.",
+          "vi": "Mỗi ngày tôi học hai tiếng.",
+          "en": "I study two hours a day."
+        }
+      ],
+      "bridge": {
+        "vi": "点 là thời điểm (lúc mấy giờ), 小时 là khoảng thời gian (bao nhiêu tiếng).",
+        "en": "点 = point in time, 小时 = duration."
+      }
+    },
+    {
+      "id": "zh.hsk1.jian-see",
+      "conceptId": "see",
+      "hanzi": "见",
+      "pinyin": "jiàn",
+      "hanViet": "kiến",
+      "vi": "gặp, thấy",
+      "en": "to see, meet",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "明天见。",
+          "pinyin": "Míngtiān jiàn.",
+          "vi": "Mai gặp.",
+          "en": "See you tomorrow."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"kiến\" như kiến thức. 再见 = gặp lại.",
+        "en": "As in 再见."
+      }
+    },
+    {
+      "id": "zh.hsk1.kaishi",
+      "conceptId": "start",
+      "hanzi": "开始",
+      "pinyin": "kāishǐ",
+      "hanViet": "khai thủy",
+      "vi": "bắt đầu",
+      "en": "to start",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们九点开始上课。",
+          "pinyin": "Wǒmen jiǔ diǎn kāishǐ shàngkè.",
+          "vi": "Chúng tôi bắt đầu vào học lúc chín giờ.",
+          "en": "Class starts at nine."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"khai thủy\" (mở đầu).",
+        "en": "\"Open\" + \"begin\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.shangke",
+      "conceptId": "start",
+      "hanzi": "上课",
+      "pinyin": "shàngkè",
+      "hanViet": "thượng khóa",
+      "vi": "lên lớp, vào học",
+      "en": "to attend class",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你几点上课？",
+          "pinyin": "Nǐ jǐ diǎn shàngkè?",
+          "vi": "Mấy giờ bạn vào học?",
+          "en": "What time is your class?"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk1.g.ji-dian",
+      "title": {
+        "vi": "Nói giờ: 点, 分, 半",
+        "en": "Telling the time: 点, 分, 半"
+      },
+      "pattern": "số + 点 (+ số + 分 / 半) · 现在几点？",
+      "explain": {
+        "vi": "Giờ + 点, phút + 分: 九点二十分 = chín giờ hai mươi. Rưỡi là 半: 三点半. Hỏi giờ: 现在几点？ Nói 2 giờ là 两点, không nói 二点.",
+        "en": "Hour 点, minute 分, half 半. 2 o'clock is 两点."
+      },
+      "examples": [
+        {
+          "text": "现在几点？",
+          "pinyin": "Xiànzài jǐ diǎn?",
+          "vi": "Bây giờ mấy giờ?",
+          "en": "What time is it?"
+        },
+        {
+          "text": "现在两点半。",
+          "pinyin": "Xiànzài liǎng diǎn bàn.",
+          "vi": "Bây giờ là hai giờ rưỡi.",
+          "en": "It's half past two."
+        },
+        {
+          "text": "我们九点十分上课。",
+          "pinyin": "Wǒmen jiǔ diǎn shí fēn shàngkè.",
+          "vi": "Chúng tôi vào học lúc chín giờ mười.",
+          "en": "Our class starts at 9:10."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "现在八点",
+          "after": "。",
+          "answer": "半",
+          "options": [
+            "半",
+            "分",
+            "个"
+          ],
+          "vi": "Bây giờ là tám rưỡi.",
+          "en": "It's half past eight."
+        },
+        {
+          "type": "cloze",
+          "before": "现在",
+          "after": "点。",
+          "answer": "两",
+          "options": [
+            "两",
+            "二"
+          ],
+          "vi": "Bây giờ là hai giờ.",
+          "en": "It's two o'clock."
+        },
+        {
+          "type": "order",
+          "text": "现在几点？",
+          "vi": "Bây giờ mấy giờ?",
+          "en": "What time is it?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.riqi",
+      "title": {
+        "vi": "Ngày tháng và thứ",
+        "en": "Dates and days of the week"
+      },
+      "pattern": "năm + 年 + tháng + 月 + ngày + 号 + 星期 + số · 星期天",
+      "explain": {
+        "vi": "Nói ngày theo thứ tự từ lớn đến nhỏ: 五月十号 = ngày 10 tháng 5. Thứ: 星期 + số, 星期一 là thứ Hai (lệch tiếng Việt một số), Chủ nhật là 星期天. Không cần 是: 今天星期三.",
+        "en": "Big to small. 星期一 = Monday; 星期天 = Sunday. 是 is optional."
+      },
+      "examples": [
+        {
+          "text": "今天几月几号？",
+          "pinyin": "Jīntiān jǐ yuè jǐ hào?",
+          "vi": "Hôm nay ngày mấy tháng mấy?",
+          "en": "What's the date?"
+        },
+        {
+          "text": "今天十二月五号，星期六。",
+          "pinyin": "Jīntiān shí'èr yuè wǔ hào, xīngqīliù.",
+          "vi": "Hôm nay ngày 5 tháng 12, thứ Bảy.",
+          "en": "It's Saturday, the fifth of December."
+        },
+        {
+          "text": "明天星期天。",
+          "pinyin": "Míngtiān xīngqītiān.",
+          "vi": "Ngày mai là Chủ nhật.",
+          "en": "Tomorrow is Sunday."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "今天星期",
+          "after": "？",
+          "answer": "几",
+          "options": [
+            "几",
+            "多少",
+            "什么"
+          ],
+          "vi": "Hôm nay thứ mấy?",
+          "en": "What day is it?"
+        },
+        {
+          "type": "cloze",
+          "before": "我的生日是三月八",
+          "after": "。",
+          "answer": "号",
+          "options": [
+            "号",
+            "点",
+            "天"
+          ],
+          "vi": "Sinh nhật tôi ngày 8 tháng 3.",
+          "en": "My birthday is March 8."
+        },
+        {
+          "type": "order",
+          "text": "明天是星期一。",
+          "vi": "Ngày mai là thứ Hai.",
+          "en": "Tomorrow is Monday."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.shihou",
+      "title": {
+        "vi": "Khi nào: 什么时候 · bao lâu: 小时",
+        "en": "When: 什么时候 · how long: 小时"
+      },
+      "pattern": "Chủ ngữ + 什么时候 + động từ？ · động từ + số + 个小时",
+      "explain": {
+        "vi": "什么时候 (khi nào) đứng TRƯỚC động từ như mọi từ chỉ thời gian. Còn khoảng thời gian (bao lâu) đứng SAU động từ: 学习两个小时 = học hai tiếng.",
+        "en": "When-words go before the verb; durations go after it."
+      },
+      "examples": [
+        {
+          "text": "你什么时候去北京？",
+          "pinyin": "Nǐ shénme shíhou qù Běijīng?",
+          "vi": "Khi nào bạn đi Bắc Kinh?",
+          "en": "When are you going to Beijing?"
+        },
+        {
+          "text": "我明天去。",
+          "pinyin": "Wǒ míngtiān qù.",
+          "vi": "Mai tôi đi.",
+          "en": "I'm going tomorrow."
+        },
+        {
+          "text": "他每天工作八个小时。",
+          "pinyin": "Tā měitiān gōngzuò bā gè xiǎoshí.",
+          "vi": "Mỗi ngày anh ấy làm tám tiếng.",
+          "en": "He works eight hours a day."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "你",
+          "after": "回家？",
+          "answer": "什么时候",
+          "options": [
+            "什么时候",
+            "小时",
+            "几点了"
+          ],
+          "vi": "Khi nào bạn về nhà?",
+          "en": "When are you going home?"
+        },
+        {
+          "type": "cloze",
+          "before": "我学习三个",
+          "after": "。",
+          "answer": "小时",
+          "options": [
+            "小时",
+            "点",
+            "分"
+          ],
+          "vi": "Tôi học ba tiếng.",
+          "en": "I study for three hours."
+        },
+        {
+          "type": "order",
+          "text": "我们明天上午见。",
+          "vi": "Sáng mai mình gặp nhau.",
+          "en": "Let's meet tomorrow morning."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk1.r.ji-dian-jian",
+      "title": {
+        "vi": "Hội thoại: Mấy giờ gặp nhau?",
+        "en": "Dialogue: What time shall we meet?"
+      },
+      "lines": [
+        {
+          "text": "明天你忙吗？",
+          "pinyin": "Míngtiān nǐ máng ma?",
+          "vi": "Mai bạn có bận không?",
+          "en": "Are you busy tomorrow?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "上午我上课，下午不忙。",
+          "pinyin": "Shàngwǔ wǒ shàngkè, xiàwǔ bù máng.",
+          "vi": "Buổi sáng mình đi học, buổi chiều thì rảnh.",
+          "en": "I have class in the morning, free in the afternoon.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "我们一起去公园吧。",
+          "pinyin": "Wǒmen yìqǐ qù gōngyuán ba.",
+          "vi": "Mình cùng đi công viên nhé.",
+          "en": "Let's go to the park.",
+          "speaker": "Minh"
+        },
+        {
+          "text": "好！几点？",
+          "pinyin": "Hǎo! Jǐ diǎn?",
+          "vi": "Được đấy! Mấy giờ?",
+          "en": "Great! What time?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "下午三点半，怎么样？",
+          "pinyin": "Xiàwǔ sān diǎn bàn, zěnmeyàng?",
+          "vi": "Ba rưỡi chiều, được không?",
+          "en": "Half past three?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "好，明天见！",
+          "pinyin": "Hǎo, míngtiān jiàn!",
+          "vi": "Được, mai gặp nhé!",
+          "en": "OK, see you tomorrow!",
+          "speaker": "Lan"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Buổi sáng Lan làm gì?",
+            "en": "What does Lan do in the morning?"
+          },
+          "options": [
+            {
+              "vi": "Đi học",
+              "en": "Class"
+            },
+            {
+              "vi": "Đi làm",
+              "en": "Work"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Họ gặp nhau lúc mấy giờ?",
+            "en": "What time will they meet?"
+          },
+          "options": [
+            {
+              "vi": "3:00",
+              "en": "3:00"
+            },
+            {
+              "vi": "3:30",
+              "en": "3:30"
+            },
+            {
+              "vi": "5:30",
+              "en": "5:30"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.r.shengri",
+      "title": {
+        "vi": "Sinh nhật của mẹ",
+        "en": "Mum's birthday"
+      },
+      "lines": [
+        {
+          "text": "今天是十月二十号，星期五。",
+          "pinyin": "Jīntiān shì shí yuè èrshí hào, xīngqīwǔ.",
+          "vi": "Hôm nay là ngày 20 tháng 10, thứ Sáu.",
+          "en": "Today is Friday, October 20."
+        },
+        {
+          "text": "明天是我妈妈的生日。",
+          "pinyin": "Míngtiān shì wǒ māma de shēngrì.",
+          "vi": "Ngày mai là sinh nhật mẹ tôi.",
+          "en": "Tomorrow is my mum's birthday."
+        },
+        {
+          "text": "上午我去商店买东西。",
+          "pinyin": "Shàngwǔ wǒ qù shāngdiàn mǎi dōngxi.",
+          "vi": "Buổi sáng tôi đi cửa hàng mua đồ.",
+          "en": "In the morning I go shopping."
+        },
+        {
+          "text": "晚上七点，我们一家人一起吃饭。",
+          "pinyin": "Wǎnshang qī diǎn, wǒmen yì jiā rén yìqǐ chī fàn.",
+          "vi": "Bảy giờ tối, cả nhà cùng ăn cơm.",
+          "en": "At seven pm the whole family eats together."
+        },
+        {
+          "text": "妈妈非常高兴。",
+          "pinyin": "Māma fēicháng gāoxìng.",
+          "vi": "Mẹ rất vui.",
+          "en": "Mum is very happy."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Sinh nhật mẹ là ngày nào?",
+            "en": "When is mum's birthday?"
+          },
+          "options": [
+            {
+              "vi": "20 tháng 10",
+              "en": "October 20"
+            },
+            {
+              "vi": "21 tháng 10",
+              "en": "October 21"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Cả nhà ăn cơm lúc mấy giờ?",
+            "en": "What time does the family eat?"
+          },
+          "options": [
+            {
+              "vi": "7 giờ",
+              "en": "Seven"
+            },
+            {
+              "vi": "6 giờ",
+              "en": "Six"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

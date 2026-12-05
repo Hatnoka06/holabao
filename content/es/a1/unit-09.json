@@ -1,0 +1,792 @@
+{
+  "id": "es.a1.u09",
+  "lang": "es",
+  "level": "A1",
+  "unit": 9,
+  "title": {
+    "vi": "Thời gian và giờ giấc",
+    "en": "Time and dates"
+  },
+  "words": [
+    {
+      "id": "es.a1.hora",
+      "conceptId": "hour",
+      "word": "hora",
+      "vi": "giờ, tiếng đồng hồ",
+      "en": "hour, time",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Estudio dos horas al día.",
+          "vi": "Mỗi ngày tôi học hai tiếng.",
+          "en": "I study two hours a day."
+        }
+      ],
+      "article": "la"
+    },
+    {
+      "id": "es.a1.que-hora-es",
+      "conceptId": "what-time",
+      "word": "¿Qué hora es?",
+      "vi": "Mấy giờ rồi?",
+      "en": "What time is it?",
+      "pos": "phrase",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿Qué hora es? Son las tres.",
+          "vi": "Mấy giờ rồi? Ba giờ.",
+          "en": "What time is it? It's three."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.a-que-hora",
+      "conceptId": "at-what-time",
+      "word": "¿A qué hora...?",
+      "vi": "Lúc mấy giờ ...?",
+      "en": "At what time ...?",
+      "pos": "phrase",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿A qué hora empieza la clase?",
+          "vi": "Lớp bắt đầu lúc mấy giờ?",
+          "en": "What time does the class start?"
+        }
+      ]
+    },
+    {
+      "id": "es.a1.y-media",
+      "conceptId": "half",
+      "word": "y media",
+      "vi": "rưỡi",
+      "en": "half past",
+      "pos": "phrase",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Son las cuatro y media.",
+          "vi": "Bốn giờ rưỡi.",
+          "en": "It's half past four."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.y-cuarto",
+      "conceptId": "quarter",
+      "word": "y cuarto",
+      "vi": "mười lăm (phút)",
+      "en": "quarter past",
+      "pos": "phrase",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Son las ocho y cuarto.",
+          "vi": "Tám giờ mười lăm.",
+          "en": "It's quarter past eight."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.menos",
+      "conceptId": "minus",
+      "word": "menos",
+      "vi": "kém",
+      "en": "to (time), minus",
+      "pos": "other",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Son las diez menos cinco.",
+          "vi": "Mười giờ kém năm.",
+          "en": "It's five to ten."
+        }
+      ],
+      "bridge": {
+        "vi": "Giống \"kém\" trong tiếng Việt: diez menos cinco = mười giờ kém năm.",
+        "en": "Like Vietnamese \"kém\"."
+      }
+    },
+    {
+      "id": "es.a1.lunes",
+      "conceptId": "monday",
+      "word": "lunes",
+      "vi": "thứ Hai",
+      "en": "Monday",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "El lunes empiezo a trabajar.",
+          "vi": "Thứ Hai tôi bắt đầu đi làm.",
+          "en": "On Monday I start work."
+        }
+      ],
+      "article": "el",
+      "gender": "m",
+      "bridge": {
+        "vi": "Thứ trong tuần viết thường và là giống đực. el lunes = vào thứ Hai này; los lunes = các thứ Hai.",
+        "en": "Lowercase, masculine. los lunes = every Monday."
+      }
+    },
+    {
+      "id": "es.a1.martes",
+      "conceptId": "tuesday",
+      "word": "martes",
+      "vi": "thứ Ba",
+      "en": "Tuesday",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Los martes tengo clase de español.",
+          "vi": "Thứ Ba nào tôi cũng có lớp tiếng Tây Ban Nha.",
+          "en": "On Tuesdays I have Spanish class."
+        }
+      ],
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.miercoles",
+      "conceptId": "wednesday",
+      "word": "miércoles",
+      "vi": "thứ Tư",
+      "en": "Wednesday",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Hoy es miércoles.",
+          "vi": "Hôm nay là thứ Tư.",
+          "en": "Today is Wednesday."
+        }
+      ],
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.jueves",
+      "conceptId": "thursday",
+      "word": "jueves",
+      "vi": "thứ Năm",
+      "en": "Thursday",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "El jueves voy al médico.",
+          "vi": "Thứ Năm tôi đi khám bác sĩ.",
+          "en": "On Thursday I'm going to the doctor."
+        }
+      ],
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.viernes",
+      "conceptId": "friday",
+      "word": "viernes",
+      "vi": "thứ Sáu",
+      "en": "Friday",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Los viernes ceno con mis amigos.",
+          "vi": "Tối thứ Sáu nào tôi cũng ăn với bạn bè.",
+          "en": "On Fridays I have dinner with friends."
+        }
+      ],
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.sabado",
+      "conceptId": "saturday",
+      "word": "sábado",
+      "vi": "thứ Bảy",
+      "en": "Saturday",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "El sábado no trabajo.",
+          "vi": "Thứ Bảy tôi không làm việc.",
+          "en": "I don't work on Saturday."
+        }
+      ],
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.domingo",
+      "conceptId": "sunday",
+      "word": "domingo",
+      "vi": "Chủ nhật",
+      "en": "Sunday",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Los domingos como con mi familia.",
+          "vi": "Chủ nhật nào tôi cũng ăn trưa với gia đình.",
+          "en": "On Sundays I have lunch with my family."
+        }
+      ],
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.hoy",
+      "conceptId": "today",
+      "word": "hoy",
+      "vi": "hôm nay",
+      "en": "today",
+      "pos": "adverb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Hoy es lunes.",
+          "vi": "Hôm nay là thứ Hai.",
+          "en": "Today is Monday."
+        }
+      ],
+      "bridge": {
+        "vi": "h không đọc: \"ôi\".",
+        "en": "Silent h."
+      }
+    },
+    {
+      "id": "es.a1.manana-tomorrow",
+      "conceptId": "tomorrow",
+      "word": "mañana",
+      "vi": "ngày mai",
+      "en": "tomorrow",
+      "pos": "adverb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mañana no trabajo.",
+          "vi": "Ngày mai tôi không làm.",
+          "en": "I'm not working tomorrow."
+        }
+      ],
+      "bridge": {
+        "vi": "Không mạo từ là ngày mai; la mañana là buổi sáng. mañana por la mañana = sáng mai.",
+        "en": "Without article = tomorrow."
+      }
+    },
+    {
+      "id": "es.a1.ayer",
+      "conceptId": "yesterday",
+      "word": "ayer",
+      "vi": "hôm qua",
+      "en": "yesterday",
+      "pos": "adverb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Ayer fue domingo.",
+          "vi": "Hôm qua là Chủ nhật.",
+          "en": "Yesterday was Sunday."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.mes",
+      "conceptId": "month",
+      "word": "mes",
+      "vi": "tháng",
+      "en": "month",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi cumpleaños es este mes.",
+          "vi": "Sinh nhật tôi vào tháng này.",
+          "en": "My birthday is this month."
+        }
+      ],
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.cumpleanos",
+      "conceptId": "birthday",
+      "word": "cumpleaños",
+      "vi": "sinh nhật",
+      "en": "birthday",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¡Feliz cumpleaños!",
+          "vi": "Chúc mừng sinh nhật!",
+          "en": "Happy birthday!"
+        }
+      ],
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.empezar",
+      "conceptId": "start",
+      "word": "empezar",
+      "vi": "bắt đầu",
+      "en": "to start",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "La clase empieza a las nueve.",
+          "vi": "Lớp bắt đầu lúc chín giờ.",
+          "en": "Class starts at nine."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "empiezo",
+          "empiezas",
+          "empieza",
+          "empezamos",
+          "empezáis",
+          "empiezan"
+        ]
+      },
+      "bridge": {
+        "vi": "e đổi thành ie như querer.",
+        "en": "e → ie like querer."
+      }
+    },
+    {
+      "id": "es.a1.terminar",
+      "conceptId": "finish",
+      "word": "terminar",
+      "vi": "kết thúc",
+      "en": "to finish",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Termino de trabajar a las cinco.",
+          "vi": "Tôi làm xong lúc năm giờ.",
+          "en": "I finish work at five."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "termino",
+          "terminas",
+          "termina",
+          "terminamos",
+          "termináis",
+          "terminan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.minuto",
+      "conceptId": "minute",
+      "word": "minuto",
+      "vi": "phút",
+      "en": "minute",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Espera cinco minutos.",
+          "vi": "Đợi năm phút nhé.",
+          "en": "Wait five minutes."
+        }
+      ],
+      "article": "el"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.a1.g.la-hora",
+      "title": {
+        "vi": "Nói giờ: Es la una / Son las ...",
+        "en": "Telling the time"
+      },
+      "pattern": "Es la una · Son las + số · y cuarto / y media / menos cuarto",
+      "explain": {
+        "vi": "1 giờ dùng es la una; từ 2 giờ trở đi dùng son las + số (vì là nhiều giờ). Phút sau giờ thêm y + phút, trước giờ thì menos: las tres menos diez = ba giờ kém mười.",
+        "en": "Es la una; son las + number. y for past, menos for to."
+      },
+      "examples": [
+        {
+          "text": "Es la una y media.",
+          "vi": "Một giờ rưỡi.",
+          "en": "It's half past one."
+        },
+        {
+          "text": "Son las siete y cuarto.",
+          "vi": "Bảy giờ mười lăm.",
+          "en": "It's quarter past seven."
+        },
+        {
+          "text": "Son las nueve menos diez.",
+          "vi": "Chín giờ kém mười.",
+          "en": "It's ten to nine."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": " la una.",
+          "answer": "Es",
+          "options": [
+            "Es",
+            "Son"
+          ],
+          "vi": "Một giờ.",
+          "en": "It's one o'clock."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": " las cinco y media.",
+          "answer": "Son",
+          "options": [
+            "Son",
+            "Es"
+          ],
+          "vi": "Năm giờ rưỡi.",
+          "en": "It's half past five."
+        },
+        {
+          "type": "cloze",
+          "before": "Son las tres ",
+          "after": " cuarto.",
+          "answer": "menos",
+          "options": [
+            "menos",
+            "y"
+          ],
+          "vi": "Ba giờ kém mười lăm.",
+          "en": "It's quarter to three."
+        },
+        {
+          "type": "order",
+          "text": "Son las ocho y cuarto.",
+          "vi": "Tám giờ mười lăm.",
+          "en": "It's quarter past eight."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.a-las",
+      "title": {
+        "vi": "Lúc mấy giờ: a la una, a las ...",
+        "en": "At what time: a la una, a las ..."
+      },
+      "pattern": "¿A qué hora + động từ? → a la una / a las + số",
+      "explain": {
+        "vi": "Nói việc xảy ra lúc mấy giờ thì thêm a: a las ocho = lúc tám giờ. Câu hỏi: ¿A qué hora ...? Phân biệt: Son las ocho (bây giờ là 8 giờ) và a las ocho (lúc 8 giờ).",
+        "en": "a las + time for \"at\". Son las = it is."
+      },
+      "examples": [
+        {
+          "text": "¿A qué hora empieza la clase?",
+          "vi": "Lớp bắt đầu lúc mấy giờ?",
+          "en": "What time does class start?"
+        },
+        {
+          "text": "Empieza a las diez.",
+          "vi": "Bắt đầu lúc mười giờ.",
+          "en": "It starts at ten."
+        },
+        {
+          "text": "Como a la una y media.",
+          "vi": "Tôi ăn trưa lúc một rưỡi.",
+          "en": "I have lunch at half past one."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Me levanto ",
+          "after": " siete.",
+          "answer": "a las",
+          "options": [
+            "a las",
+            "son las",
+            "es la"
+          ],
+          "vi": "Tôi dậy lúc bảy giờ.",
+          "en": "I get up at seven."
+        },
+        {
+          "type": "cloze",
+          "before": "¿A qué hora ",
+          "after": "?",
+          "answer": "terminas",
+          "options": [
+            "terminas",
+            "termino"
+          ],
+          "vi": "Bạn xong lúc mấy giờ?",
+          "en": "What time do you finish?"
+        },
+        {
+          "type": "order",
+          "text": "La clase empieza a las nueve.",
+          "vi": "Lớp bắt đầu lúc chín giờ.",
+          "en": "Class starts at nine."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.dias",
+      "title": {
+        "vi": "Thứ trong tuần: el lunes / los lunes",
+        "en": "Days: el lunes / los lunes"
+      },
+      "pattern": "el + thứ (một lần, gần nhất) · los + thứ (mỗi tuần) · Hoy es + thứ",
+      "explain": {
+        "vi": "Không dùng giới từ trước thứ: el lunes = vào thứ Hai (tới). los lunes = thứ Hai nào cũng vậy. Nói hôm nay là thứ mấy thì không cần mạo từ: hoy es martes.",
+        "en": "No preposition: el lunes (this Monday), los lunes (every Monday)."
+      },
+      "examples": [
+        {
+          "text": "El viernes voy al cine.",
+          "vi": "Thứ Sáu này tôi đi xem phim.",
+          "en": "I'm going to the cinema on Friday."
+        },
+        {
+          "text": "Los domingos no trabajo.",
+          "vi": "Chủ nhật tôi không làm việc.",
+          "en": "I don't work on Sundays."
+        },
+        {
+          "text": "Hoy es jueves.",
+          "vi": "Hôm nay là thứ Năm.",
+          "en": "Today is Thursday."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": " sábados duermo mucho.",
+          "answer": "Los",
+          "options": [
+            "Los",
+            "El",
+            "En"
+          ],
+          "vi": "Thứ Bảy nào tôi cũng ngủ nhiều.",
+          "en": "I sleep a lot on Saturdays."
+        },
+        {
+          "type": "cloze",
+          "before": "Mañana es ",
+          "after": ".",
+          "answer": "domingo",
+          "options": [
+            "domingo",
+            "Domingo"
+          ],
+          "vi": "Ngày mai là Chủ nhật.",
+          "en": "Tomorrow is Sunday."
+        },
+        {
+          "type": "order",
+          "text": "El lunes empiezo a trabajar.",
+          "vi": "Thứ Hai tôi bắt đầu đi làm.",
+          "en": "I start work on Monday."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.a1.r.que-hora",
+      "title": {
+        "vi": "Hội thoại: Hẹn giờ",
+        "en": "Dialogue: Making a plan"
+      },
+      "lines": [
+        {
+          "text": "Lan, ¿qué hora es?",
+          "vi": "Lan ơi, mấy giờ rồi?",
+          "en": "Lan, what time is it?",
+          "speaker": "Pablo"
+        },
+        {
+          "text": "Son las once y cuarto.",
+          "vi": "Mười một giờ mười lăm.",
+          "en": "It's quarter past eleven.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "¡Uf! La clase empieza a las once y media.",
+          "vi": "Ôi! Lớp bắt đầu lúc mười một rưỡi.",
+          "en": "Oh! Class starts at half past eleven.",
+          "speaker": "Pablo"
+        },
+        {
+          "text": "¿Qué día es el examen?",
+          "vi": "Bài thi vào thứ mấy?",
+          "en": "What day is the exam?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "El jueves, a las diez.",
+          "vi": "Thứ Năm, lúc mười giờ.",
+          "en": "Thursday at ten.",
+          "speaker": "Pablo"
+        },
+        {
+          "text": "¿Estudiamos juntos el miércoles por la tarde?",
+          "vi": "Chiều thứ Tư mình học cùng nhau nhé?",
+          "en": "Shall we study together on Wednesday afternoon?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "Vale, a las cuatro en la biblioteca.",
+          "vi": "Được, bốn giờ ở thư viện.",
+          "en": "OK, at four in the library.",
+          "speaker": "Pablo"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Lớp bắt đầu lúc mấy giờ?",
+            "en": "When does the class start?"
+          },
+          "options": [
+            {
+              "vi": "11:15",
+              "en": "11:15"
+            },
+            {
+              "vi": "11:30",
+              "en": "11:30"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Bài thi vào thứ mấy?",
+            "en": "What day is the exam?"
+          },
+          "options": [
+            {
+              "vi": "Thứ Tư",
+              "en": "Wednesday"
+            },
+            {
+              "vi": "Thứ Năm",
+              "en": "Thursday"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.r.semana-lan",
+      "title": {
+        "vi": "Tuần của Lan",
+        "en": "Lan's week"
+      },
+      "lines": [
+        {
+          "text": "De lunes a viernes, Lan estudia en la universidad.",
+          "vi": "Từ thứ Hai đến thứ Sáu, Lan học ở trường đại học.",
+          "en": "Monday to Friday, Lan studies at university."
+        },
+        {
+          "text": "Las clases empiezan a las nueve y terminan a las dos.",
+          "vi": "Các lớp bắt đầu lúc chín giờ và kết thúc lúc hai giờ.",
+          "en": "Classes start at nine and finish at two."
+        },
+        {
+          "text": "Los martes y los jueves trabaja en una tienda por la tarde.",
+          "vi": "Chiều thứ Ba và thứ Năm, Lan làm ở một cửa hàng.",
+          "en": "On Tuesday and Thursday afternoons she works in a shop."
+        },
+        {
+          "text": "El sábado es su cumpleaños.",
+          "vi": "Thứ Bảy này là sinh nhật Lan.",
+          "en": "Saturday is her birthday."
+        },
+        {
+          "text": "El domingo descansa con su familia.",
+          "vi": "Chủ nhật Lan nghỉ ngơi với gia đình.",
+          "en": "On Sunday she rests with her family."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Các lớp kết thúc lúc mấy giờ?",
+            "en": "When do classes finish?"
+          },
+          "options": [
+            {
+              "vi": "9 giờ",
+              "en": "Nine"
+            },
+            {
+              "vi": "2 giờ",
+              "en": "Two"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Sinh nhật Lan vào thứ mấy?",
+            "en": "What day is Lan's birthday?"
+          },
+          "options": [
+            {
+              "vi": "Thứ Bảy",
+              "en": "Saturday"
+            },
+            {
+              "vi": "Chủ nhật",
+              "en": "Sunday"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
