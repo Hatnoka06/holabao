@@ -46,3 +46,4 @@
 - HSK 4 Unit 12 (thể thao, giải trí): 54 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
 - HSK 4 Unit 13 (từ nối, trạng từ): 55 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
 - HSK 4 Unit 14 (số lượng, thời gian, phương vị): 53 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
+- HSK 4 Unit 15 (hành động hằng ngày): 57 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
