@@ -30,6 +30,9 @@ export default defineConfig({
       },
       workbox: {
         cleanupOutdatedCaches: true,
+        // Bản mới tự kích hoạt ngay: bản cũ (không có nút cập nhật) từng làm máy kẹt ở bản cũ mãi
+        skipWaiting: true,
+        clientsClaim: true,
         // Lưu sẵn vỏ app; font chữ Hán nhiều mảnh nên chỉ lưu khi dùng tới
         globIgnores: ['brand/{icons,mascots,scenes}/**'],
         globPatterns: ['**/*.{js,css,html,svg,png}', 'hanzi/*.json', '**/nunito-{latin,latin-ext,vietnamese}-*.woff2', '**/fredoka-latin*.woff2'],

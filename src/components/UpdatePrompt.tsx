@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react'
 import { useRegisterSW } from 'virtual:pwa-register/react'
 import { useSettings } from '../settings'
 import { primary } from './button'
@@ -18,10 +19,19 @@ export default function UpdatePrompt() {
     needRefresh: [needRefresh],
     updateServiceWorker,
   } = useRegisterSW({ onRegisteredSW: watch })
-  if (!needRefresh) return null
+  // Bản mới tự kích hoạt (skipWaiting): trang đang mở vẫn chạy mã cũ, mời tải lại
+  const [replaced, setReplaced] = useState(false)
+  useEffect(() => {
+    const sw = navigator.serviceWorker
+    if (!sw?.controller) return
+    const on = () => setReplaced(true)
+    sw.addEventListener('controllerchange', on)
+    return () => sw.removeEventListener('controllerchange', on)
+  }, [])
+  if (!needRefresh && !replaced) return null
   return (
     <div role="status" className="rise fixed inset-x-0 bottom-20 z-20 flex justify-center px-4 lg:bottom-6">
-      <button type="button" className={`${primary} shadow-lg`} onClick={() => updateServiceWorker(true)}>
+      <button type="button" className={`${primary} shadow-lg`} onClick={() => (replaced ? location.reload() : updateServiceWorker(true))}>
         {t('updateReload')}
       </button>
     </div>
