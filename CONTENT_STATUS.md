@@ -44,3 +44,4 @@
 - HSK 4 Unit 10 (cảm xúc, tính cách): 49 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
 - HSK 4 Unit 11 (môi trường, xã hội): 54 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
 - HSK 4 Unit 12 (thể thao, giải trí): 54 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
+- HSK 4 Unit 13 (từ nối, trạng từ): 55 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
