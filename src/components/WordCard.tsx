@@ -32,6 +32,32 @@ export function EsPron({ text, small }: { text: string; small?: boolean }) {
   )
 }
 
+/** Thì đầu tiên (presente) hiện sẵn; các thì quá khứ (từ A2) bấm mới mở để thẻ không quá dài */
+function Conjugation({ tenses }: { tenses: Record<string, string[]> }) {
+  const [[, first], ...more] = Object.entries(tenses)
+  return (
+    <div className="flex flex-col items-center gap-2">
+      <Forms forms={first} />
+      {more.map(([name, forms]) => (
+        <details key={name} className="text-center">
+          <summary className="min-h-11 cursor-pointer content-center font-bold" lang="es">{name}</summary>
+          <Forms forms={forms} />
+        </details>
+      ))}
+    </div>
+  )
+}
+
+function Forms({ forms }: { forms: string[] }) {
+  return (
+    <ul className="grid grid-cols-2 gap-x-4 text-left" lang="es">
+      {forms.map((form, i) => (
+        <li key={i}>{['yo', 'tú', 'él', 'nosotros', 'vosotros', 'ellos'][i]}: <b>{form}</b></li>
+      ))}
+    </ul>
+  )
+}
+
 export default function WordCard({ entry }: { entry: Entry }) {
   const { show, t, lang } = useSettings()
   const meaning = useMeaning()
@@ -48,13 +74,7 @@ export default function WordCard({ entry }: { entry: Entry }) {
       <Speak text={entry.display} lang={entry.lang} />
       <p className="text-xl font-bold">{meaning(entry)}</p>
       {'hanViet' in word && show.hanViet && <p>Hán Việt: {word.hanViet}</p>}
-      {'conjugation' in word && word.conjugation && (
-        <ul className="grid grid-cols-2 gap-x-4" lang="es">
-          {Object.values(word.conjugation)[0].map((form, i) => (
-            <li key={i}>{['yo', 'tú', 'él', 'nosotros', 'vosotros', 'ellos'][i]}: <b>{form}</b></li>
-          ))}
-        </ul>
-      )}
+      {'conjugation' in word && word.conjugation && <Conjugation tenses={word.conjugation} />}
       {word.examples.slice(0, 1).map((example) => (
         <div key={example.text} className="flex w-full flex-col items-center gap-1 rounded-2xl border-2 border-line p-3">
           <p lang={htmlLang(entry.lang)} className="text-lg">{example.text}</p>
