@@ -1,0 +1,2309 @@
+{
+  "id": "es.b1.u06",
+  "lang": "es",
+  "level": "B1",
+  "unit": 6,
+  "title": {
+    "vi": "Cảm xúc",
+    "en": "Feelings"
+  },
+  "words": [
+    {
+      "id": "es.b1.emocion",
+      "conceptId": "es-b1-emocion",
+      "word": "emoción",
+      "vi": "cảm xúc",
+      "en": "emotion",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No puedo ocultar la emoción.",
+          "vi": "Tôi không giấu được xúc động.",
+          "en": "I cannot hide my emotion."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.sentimiento",
+      "conceptId": "es-b1-sentimiento",
+      "word": "sentimiento",
+      "vi": "tình cảm",
+      "en": "feeling",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es un sentimiento extraño.",
+          "vi": "Đó là cảm giác lạ.",
+          "en": "It is a strange feeling."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.estado-de-animo",
+      "conceptId": "zh-xinqing",
+      "word": "estado de ánimo",
+      "vi": "tâm trạng",
+      "en": "mood",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Hoy mi estado de ánimo es bueno.",
+          "vi": "Hôm nay tâm trạng tôi tốt.",
+          "en": "I am in a good mood today."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.humor",
+      "conceptId": "es-b1-humor",
+      "word": "humor",
+      "vi": "tính khí, óc hài hước",
+      "en": "mood, humour",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Está de mal humor.",
+          "vi": "Anh đang bực.",
+          "en": "He is in a bad mood."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.alegria",
+      "conceptId": "es-b1-alegria",
+      "word": "alegría",
+      "vi": "niềm vui",
+      "en": "joy",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "¡Qué alegría verte!",
+          "vi": "Gặp bạn vui quá!",
+          "en": "How lovely to see you!"
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.tristeza",
+      "conceptId": "es-b1-tristeza",
+      "word": "tristeza",
+      "vi": "nỗi buồn",
+      "en": "sadness",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Sentí una gran tristeza.",
+          "vi": "Tôi thấy buồn vô cùng.",
+          "en": "I felt great sadness."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.enfado",
+      "conceptId": "es-b1-enfado",
+      "word": "enfado",
+      "vi": "cơn giận",
+      "en": "anger",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Se le pasó el enfado.",
+          "vi": "Cơn giận của anh qua rồi.",
+          "en": "His anger passed."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.rabia",
+      "conceptId": "es-b1-rabia",
+      "word": "rabia",
+      "vi": "cơn phẫn nộ",
+      "en": "rage",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me da rabia que mientan.",
+          "vi": "Tôi tức khi họ nói dối.",
+          "en": "It infuriates me that they lie."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.verguenza",
+      "conceptId": "es-b1-verguenza",
+      "word": "vergüenza",
+      "vi": "sự xấu hổ",
+      "en": "shame, embarrassment",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me da vergüenza cantar.",
+          "vi": "Tôi ngại hát.",
+          "en": "I am embarrassed to sing."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.sorprendido",
+      "conceptId": "zh-chijing",
+      "word": "sorprendido",
+      "vi": "ngạc nhiên",
+      "en": "surprised",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Estoy muy sorprendido.",
+          "vi": "Tôi rất ngạc nhiên.",
+          "en": "I am very surprised."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.decepcion",
+      "conceptId": "es-b1-decepcion",
+      "word": "decepción",
+      "vi": "sự thất vọng",
+      "en": "disappointment",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Fue una gran decepción.",
+          "vi": "Thật đáng thất vọng.",
+          "en": "It was a big disappointment."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.decepcionado",
+      "conceptId": "zh-shiwang",
+      "word": "decepcionado",
+      "vi": "thất vọng",
+      "en": "disappointed",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Estoy decepcionado contigo.",
+          "vi": "Mình thất vọng về bạn.",
+          "en": "I am disappointed in you."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.decepcionar",
+      "conceptId": "es-b1-decepcionar",
+      "word": "decepcionar",
+      "vi": "làm thất vọng",
+      "en": "to disappoint",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No quiero decepcionarte.",
+          "vi": "Mình không muốn làm bạn thất vọng.",
+          "en": "I do not want to let you down."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "decepciono",
+          "decepcionas",
+          "decepciona",
+          "decepcionamos",
+          "decepcionáis",
+          "decepcionan"
+        ],
+        "indefinido": [
+          "decepcioné",
+          "decepcionaste",
+          "decepcionó",
+          "decepcionamos",
+          "decepcionasteis",
+          "decepcionaron"
+        ],
+        "imperfecto": [
+          "decepcionaba",
+          "decepcionabas",
+          "decepcionaba",
+          "decepcionábamos",
+          "decepcionabais",
+          "decepcionaban"
+        ],
+        "perfecto": [
+          "he decepcionado",
+          "has decepcionado",
+          "ha decepcionado",
+          "hemos decepcionado",
+          "habéis decepcionado",
+          "han decepcionado"
+        ],
+        "futuro": [
+          "decepcionaré",
+          "decepcionarás",
+          "decepcionará",
+          "decepcionaremos",
+          "decepcionaréis",
+          "decepcionarán"
+        ],
+        "condicional": [
+          "decepcionaría",
+          "decepcionarías",
+          "decepcionaría",
+          "decepcionaríamos",
+          "decepcionaríais",
+          "decepcionarían"
+        ],
+        "subjuntivo": [
+          "decepcione",
+          "decepciones",
+          "decepcione",
+          "decepcionemos",
+          "decepcionéis",
+          "decepcionen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.esperanza",
+      "conceptId": "es-b1-esperanza",
+      "word": "esperanza",
+      "vi": "hy vọng",
+      "en": "hope",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No pierdas la esperanza.",
+          "vi": "Đừng mất hy vọng.",
+          "en": "Do not lose hope."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.ansiedad",
+      "conceptId": "es-b1-ansiedad",
+      "word": "ansiedad",
+      "vi": "sự lo âu",
+      "en": "anxiety",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Sufre de ansiedad.",
+          "vi": "Cô bị lo âu.",
+          "en": "She suffers from anxiety."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.agobiado",
+      "conceptId": "es-b1-agobiado",
+      "word": "agobiado",
+      "vi": "bị ngợp, quá tải",
+      "en": "overwhelmed",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Estoy agobiado de trabajo.",
+          "vi": "Tôi ngợp việc.",
+          "en": "I am swamped with work."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.agobiar",
+      "conceptId": "es-b1-agobiar",
+      "word": "agobiar",
+      "vi": "làm ngột ngạt",
+      "en": "to overwhelm",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me agobian las prisas.",
+          "vi": "Vội vàng làm tôi ngột.",
+          "en": "Rushing overwhelms me."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "agobio",
+          "agobias",
+          "agobia",
+          "agobiamos",
+          "agobiáis",
+          "agobian"
+        ],
+        "indefinido": [
+          "agobié",
+          "agobiaste",
+          "agobió",
+          "agobiamos",
+          "agobiasteis",
+          "agobiaron"
+        ],
+        "imperfecto": [
+          "agobiaba",
+          "agobiabas",
+          "agobiaba",
+          "agobiábamos",
+          "agobiabais",
+          "agobiaban"
+        ],
+        "perfecto": [
+          "he agobiado",
+          "has agobiado",
+          "ha agobiado",
+          "hemos agobiado",
+          "habéis agobiado",
+          "han agobiado"
+        ],
+        "futuro": [
+          "agobiaré",
+          "agobiarás",
+          "agobiará",
+          "agobiaremos",
+          "agobiaréis",
+          "agobiarán"
+        ],
+        "condicional": [
+          "agobiaría",
+          "agobiarías",
+          "agobiaría",
+          "agobiaríamos",
+          "agobiaríais",
+          "agobiarían"
+        ],
+        "subjuntivo": [
+          "agobie",
+          "agobies",
+          "agobie",
+          "agobiemos",
+          "agobiéis",
+          "agobien"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.harto",
+      "conceptId": "es-b1-harto",
+      "word": "harto",
+      "vi": "chán ngấy",
+      "en": "fed up",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Estoy harto del ruido.",
+          "vi": "Tôi chán ngấy tiếng ồn.",
+          "en": "I am fed up with the noise."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.asustado",
+      "conceptId": "es-b1-asustado",
+      "word": "asustado",
+      "vi": "sợ hãi",
+      "en": "frightened",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El gato está asustado.",
+          "vi": "Mèo đang sợ.",
+          "en": "The cat is frightened."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.emocionado",
+      "conceptId": "es-b1-emocionado",
+      "word": "emocionado",
+      "vi": "xúc động, háo hức",
+      "en": "excited, moved",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Está emocionada con el viaje.",
+          "vi": "Cô háo hức về chuyến đi.",
+          "en": "She is excited about the trip."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.satisfecho",
+      "conceptId": "zh-manyi",
+      "word": "satisfecho",
+      "vi": "hài lòng",
+      "en": "satisfied",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Estoy satisfecho con el resultado.",
+          "vi": "Tôi hài lòng với kết quả.",
+          "en": "I am satisfied with the result."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.relajado",
+      "conceptId": "zh-qingsong",
+      "word": "relajado",
+      "vi": "thư thái",
+      "en": "relaxed",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Hoy me siento relajado.",
+          "vi": "Hôm nay tôi thư thái.",
+          "en": "I feel relaxed today."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.deprimido",
+      "conceptId": "es-b1-deprimido",
+      "word": "deprimido",
+      "vi": "suy sụp",
+      "en": "depressed",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Estuvo deprimido un tiempo.",
+          "vi": "Anh suy sụp một thời gian.",
+          "en": "He was depressed for a while."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.confuso",
+      "conceptId": "es-b1-confuso",
+      "word": "confuso",
+      "vi": "bối rối",
+      "en": "confused",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Estoy un poco confuso.",
+          "vi": "Tôi hơi bối rối.",
+          "en": "I am a bit confused."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.avergonzado",
+      "conceptId": "es-b1-avergonzado",
+      "word": "avergonzado",
+      "vi": "ngượng",
+      "en": "ashamed",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El niño está avergonzado.",
+          "vi": "Cậu bé ngượng.",
+          "en": "The boy is ashamed."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.animado",
+      "conceptId": "es-b1-animado",
+      "word": "animado",
+      "vi": "phấn chấn, sôi nổi",
+      "en": "cheerful, lively",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La fiesta estuvo animada.",
+          "vi": "Tiệc rất sôi nổi.",
+          "en": "The party was lively."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.desanimado",
+      "conceptId": "es-b1-desanimado",
+      "word": "desanimado",
+      "vi": "nản",
+      "en": "discouraged",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No estés desanimado.",
+          "vi": "Đừng nản.",
+          "en": "Do not be downhearted."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.animar",
+      "conceptId": "es-b1-animar",
+      "word": "animar",
+      "vi": "cổ vũ, động viên",
+      "en": "to cheer up, to encourage",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mis amigos me animan.",
+          "vi": "Bạn bè động viên tôi.",
+          "en": "My friends cheer me up."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "animo",
+          "animas",
+          "anima",
+          "animamos",
+          "animáis",
+          "animan"
+        ],
+        "indefinido": [
+          "animé",
+          "animaste",
+          "animó",
+          "animamos",
+          "animasteis",
+          "animaron"
+        ],
+        "imperfecto": [
+          "animaba",
+          "animabas",
+          "animaba",
+          "animábamos",
+          "animabais",
+          "animaban"
+        ],
+        "perfecto": [
+          "he animado",
+          "has animado",
+          "ha animado",
+          "hemos animado",
+          "habéis animado",
+          "han animado"
+        ],
+        "futuro": [
+          "animaré",
+          "animarás",
+          "animará",
+          "animaremos",
+          "animaréis",
+          "animarán"
+        ],
+        "condicional": [
+          "animaría",
+          "animarías",
+          "animaría",
+          "animaríamos",
+          "animaríais",
+          "animarían"
+        ],
+        "subjuntivo": [
+          "anime",
+          "animes",
+          "anime",
+          "animemos",
+          "animéis",
+          "animen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.preocupar",
+      "conceptId": "es-b1-preocupar",
+      "word": "preocupar",
+      "vi": "làm lo lắng",
+      "en": "to worry (someone)",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me preocupa que no llame.",
+          "vi": "Tôi lo vì nó không gọi.",
+          "en": "It worries me that he does not call."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "preocupo",
+          "preocupas",
+          "preocupa",
+          "preocupamos",
+          "preocupáis",
+          "preocupan"
+        ],
+        "indefinido": [
+          "preocupé",
+          "preocupaste",
+          "preocupó",
+          "preocupamos",
+          "preocupasteis",
+          "preocuparon"
+        ],
+        "imperfecto": [
+          "preocupaba",
+          "preocupabas",
+          "preocupaba",
+          "preocupábamos",
+          "preocupabais",
+          "preocupaban"
+        ],
+        "perfecto": [
+          "he preocupado",
+          "has preocupado",
+          "ha preocupado",
+          "hemos preocupado",
+          "habéis preocupado",
+          "han preocupado"
+        ],
+        "futuro": [
+          "preocuparé",
+          "preocuparás",
+          "preocupará",
+          "preocuparemos",
+          "preocuparéis",
+          "preocuparán"
+        ],
+        "condicional": [
+          "preocuparía",
+          "preocuparías",
+          "preocuparía",
+          "preocuparíamos",
+          "preocuparíais",
+          "preocuparían"
+        ],
+        "subjuntivo": [
+          "preocupe",
+          "preocupes",
+          "preocupe",
+          "preocupemos",
+          "preocupéis",
+          "preocupen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.molestar",
+      "conceptId": "es-b1-molestar",
+      "word": "molestar",
+      "vi": "làm phiền, khó chịu",
+      "en": "to bother",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "¿Te molesta que fume?",
+          "vi": "Mình hút thuốc bạn có phiền không?",
+          "en": "Does it bother you if I smoke?"
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "molesto",
+          "molestas",
+          "molesta",
+          "molestamos",
+          "molestáis",
+          "molestan"
+        ],
+        "indefinido": [
+          "molesté",
+          "molestaste",
+          "molestó",
+          "molestamos",
+          "molestasteis",
+          "molestaron"
+        ],
+        "imperfecto": [
+          "molestaba",
+          "molestabas",
+          "molestaba",
+          "molestábamos",
+          "molestabais",
+          "molestaban"
+        ],
+        "perfecto": [
+          "he molestado",
+          "has molestado",
+          "ha molestado",
+          "hemos molestado",
+          "habéis molestado",
+          "han molestado"
+        ],
+        "futuro": [
+          "molestaré",
+          "molestarás",
+          "molestará",
+          "molestaremos",
+          "molestaréis",
+          "molestarán"
+        ],
+        "condicional": [
+          "molestaría",
+          "molestarías",
+          "molestaría",
+          "molestaríamos",
+          "molestaríais",
+          "molestarían"
+        ],
+        "subjuntivo": [
+          "moleste",
+          "molestes",
+          "moleste",
+          "molestemos",
+          "molestéis",
+          "molesten"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.fastidiar",
+      "conceptId": "es-b1-fastidiar",
+      "word": "fastidiar",
+      "vi": "làm bực",
+      "en": "to annoy",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me fastidia que llegue tarde.",
+          "vi": "Tôi bực vì anh ấy trễ.",
+          "en": "It annoys me that he is late."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "fastidio",
+          "fastidias",
+          "fastidia",
+          "fastidiamos",
+          "fastidiáis",
+          "fastidian"
+        ],
+        "indefinido": [
+          "fastidié",
+          "fastidiaste",
+          "fastidió",
+          "fastidiamos",
+          "fastidiasteis",
+          "fastidiaron"
+        ],
+        "imperfecto": [
+          "fastidiaba",
+          "fastidiabas",
+          "fastidiaba",
+          "fastidiábamos",
+          "fastidiabais",
+          "fastidiaban"
+        ],
+        "perfecto": [
+          "he fastidiado",
+          "has fastidiado",
+          "ha fastidiado",
+          "hemos fastidiado",
+          "habéis fastidiado",
+          "han fastidiado"
+        ],
+        "futuro": [
+          "fastidiaré",
+          "fastidiarás",
+          "fastidiará",
+          "fastidiaremos",
+          "fastidiaréis",
+          "fastidiarán"
+        ],
+        "condicional": [
+          "fastidiaría",
+          "fastidiarías",
+          "fastidiaría",
+          "fastidiaríamos",
+          "fastidiaríais",
+          "fastidiarían"
+        ],
+        "subjuntivo": [
+          "fastidie",
+          "fastidies",
+          "fastidie",
+          "fastidiemos",
+          "fastidiéis",
+          "fastidien"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.irritar",
+      "conceptId": "es-b1-irritar",
+      "word": "irritar",
+      "vi": "chọc tức",
+      "en": "to irritate",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Su tono me irrita.",
+          "vi": "Giọng điệu anh ta làm tôi cáu.",
+          "en": "His tone irritates me."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "irrito",
+          "irritas",
+          "irrita",
+          "irritamos",
+          "irritáis",
+          "irritan"
+        ],
+        "indefinido": [
+          "irrité",
+          "irritaste",
+          "irritó",
+          "irritamos",
+          "irritasteis",
+          "irritaron"
+        ],
+        "imperfecto": [
+          "irritaba",
+          "irritabas",
+          "irritaba",
+          "irritábamos",
+          "irritabais",
+          "irritaban"
+        ],
+        "perfecto": [
+          "he irritado",
+          "has irritado",
+          "ha irritado",
+          "hemos irritado",
+          "habéis irritado",
+          "han irritado"
+        ],
+        "futuro": [
+          "irritaré",
+          "irritarás",
+          "irritará",
+          "irritaremos",
+          "irritaréis",
+          "irritarán"
+        ],
+        "condicional": [
+          "irritaría",
+          "irritarías",
+          "irritaría",
+          "irritaríamos",
+          "irritaríais",
+          "irritarían"
+        ],
+        "subjuntivo": [
+          "irrite",
+          "irrites",
+          "irrite",
+          "irritemos",
+          "irritéis",
+          "irriten"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.fascinar",
+      "conceptId": "es-b1-fascinar",
+      "word": "fascinar",
+      "vi": "làm mê mẩn",
+      "en": "to fascinate",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me fascina el mar.",
+          "vi": "Biển làm tôi mê.",
+          "en": "The sea fascinates me."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "fascino",
+          "fascinas",
+          "fascina",
+          "fascinamos",
+          "fascináis",
+          "fascinan"
+        ],
+        "indefinido": [
+          "fasciné",
+          "fascinaste",
+          "fascinó",
+          "fascinamos",
+          "fascinasteis",
+          "fascinaron"
+        ],
+        "imperfecto": [
+          "fascinaba",
+          "fascinabas",
+          "fascinaba",
+          "fascinábamos",
+          "fascinabais",
+          "fascinaban"
+        ],
+        "perfecto": [
+          "he fascinado",
+          "has fascinado",
+          "ha fascinado",
+          "hemos fascinado",
+          "habéis fascinado",
+          "han fascinado"
+        ],
+        "futuro": [
+          "fascinaré",
+          "fascinarás",
+          "fascinará",
+          "fascinaremos",
+          "fascinaréis",
+          "fascinarán"
+        ],
+        "condicional": [
+          "fascinaría",
+          "fascinarías",
+          "fascinaría",
+          "fascinaríamos",
+          "fascinaríais",
+          "fascinarían"
+        ],
+        "subjuntivo": [
+          "fascine",
+          "fascines",
+          "fascine",
+          "fascinemos",
+          "fascinéis",
+          "fascinen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.apasionar",
+      "conceptId": "es-b1-apasionar",
+      "word": "apasionar",
+      "vi": "làm say mê",
+      "en": "to be passionate about",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me apasiona la música.",
+          "vi": "Tôi đam mê âm nhạc.",
+          "en": "I am passionate about music."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "apasiono",
+          "apasionas",
+          "apasiona",
+          "apasionamos",
+          "apasionáis",
+          "apasionan"
+        ],
+        "indefinido": [
+          "apasioné",
+          "apasionaste",
+          "apasionó",
+          "apasionamos",
+          "apasionasteis",
+          "apasionaron"
+        ],
+        "imperfecto": [
+          "apasionaba",
+          "apasionabas",
+          "apasionaba",
+          "apasionábamos",
+          "apasionabais",
+          "apasionaban"
+        ],
+        "perfecto": [
+          "he apasionado",
+          "has apasionado",
+          "ha apasionado",
+          "hemos apasionado",
+          "habéis apasionado",
+          "han apasionado"
+        ],
+        "futuro": [
+          "apasionaré",
+          "apasionarás",
+          "apasionará",
+          "apasionaremos",
+          "apasionaréis",
+          "apasionarán"
+        ],
+        "condicional": [
+          "apasionaría",
+          "apasionarías",
+          "apasionaría",
+          "apasionaríamos",
+          "apasionaríais",
+          "apasionarían"
+        ],
+        "subjuntivo": [
+          "apasione",
+          "apasiones",
+          "apasione",
+          "apasionemos",
+          "apasionéis",
+          "apasionen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.sorprenderse",
+      "conceptId": "es-b1-sorprenderse",
+      "word": "sorprenderse",
+      "vi": "lấy làm ngạc nhiên",
+      "en": "to be surprised",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me sorprendo de lo bien que cocina.",
+          "vi": "Tôi bất ngờ vì anh nấu ngon.",
+          "en": "I am surprised how well he cooks."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me sorprendo",
+          "te sorprendes",
+          "se sorprende",
+          "nos sorprendemos",
+          "os sorprendéis",
+          "se sorprenden"
+        ],
+        "indefinido": [
+          "me sorprendí",
+          "te sorprendiste",
+          "se sorprendió",
+          "nos sorprendimos",
+          "os sorprendisteis",
+          "se sorprendieron"
+        ],
+        "imperfecto": [
+          "me sorprendía",
+          "te sorprendías",
+          "se sorprendía",
+          "nos sorprendíamos",
+          "os sorprendíais",
+          "se sorprendían"
+        ],
+        "perfecto": [
+          "me he sorprendido",
+          "te has sorprendido",
+          "se ha sorprendido",
+          "nos hemos sorprendido",
+          "os habéis sorprendido",
+          "se han sorprendido"
+        ],
+        "futuro": [
+          "me sorprenderé",
+          "te sorprenderás",
+          "se sorprenderá",
+          "nos sorprenderemos",
+          "os sorprenderéis",
+          "se sorprenderán"
+        ],
+        "condicional": [
+          "me sorprendería",
+          "te sorprenderías",
+          "se sorprendería",
+          "nos sorprenderíamos",
+          "os sorprenderíais",
+          "se sorprenderían"
+        ],
+        "subjuntivo": [
+          "me sorprenda",
+          "te sorprendas",
+          "se sorprenda",
+          "nos sorprendamos",
+          "os sorprendáis",
+          "se sorprendan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.entristecer",
+      "conceptId": "es-b1-entristecer",
+      "word": "entristecer",
+      "vi": "làm buồn",
+      "en": "to sadden",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me entristece que te vayas.",
+          "vi": "Buồn là bạn đi.",
+          "en": "It saddens me that you are leaving."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "entristezco",
+          "entristeces",
+          "entristece",
+          "entristecemos",
+          "entristecéis",
+          "entristecen"
+        ],
+        "indefinido": [
+          "entristecí",
+          "entristeciste",
+          "entristeció",
+          "entristecimos",
+          "entristecisteis",
+          "entristecieron"
+        ],
+        "imperfecto": [
+          "entristecía",
+          "entristecías",
+          "entristecía",
+          "entristecíamos",
+          "entristecíais",
+          "entristecían"
+        ],
+        "perfecto": [
+          "he entristecido",
+          "has entristecido",
+          "ha entristecido",
+          "hemos entristecido",
+          "habéis entristecido",
+          "han entristecido"
+        ],
+        "futuro": [
+          "entristeceré",
+          "entristecerás",
+          "entristecerá",
+          "entristeceremos",
+          "entristeceréis",
+          "entristecerán"
+        ],
+        "condicional": [
+          "entristecería",
+          "entristecerías",
+          "entristecería",
+          "entristeceríamos",
+          "entristeceríais",
+          "entristecerían"
+        ],
+        "subjuntivo": [
+          "entristezca",
+          "entristezcas",
+          "entristezca",
+          "entristezcamos",
+          "entristezcáis",
+          "entristezcan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.emocionar",
+      "conceptId": "es-b1-emocionar",
+      "word": "emocionar",
+      "vi": "làm xúc động",
+      "en": "to move, to excite",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La canción me emociona.",
+          "vi": "Bài hát làm tôi xúc động.",
+          "en": "The song moves me."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "emociono",
+          "emocionas",
+          "emociona",
+          "emocionamos",
+          "emocionáis",
+          "emocionan"
+        ],
+        "indefinido": [
+          "emocioné",
+          "emocionaste",
+          "emocionó",
+          "emocionamos",
+          "emocionasteis",
+          "emocionaron"
+        ],
+        "imperfecto": [
+          "emocionaba",
+          "emocionabas",
+          "emocionaba",
+          "emocionábamos",
+          "emocionabais",
+          "emocionaban"
+        ],
+        "perfecto": [
+          "he emocionado",
+          "has emocionado",
+          "ha emocionado",
+          "hemos emocionado",
+          "habéis emocionado",
+          "han emocionado"
+        ],
+        "futuro": [
+          "emocionaré",
+          "emocionarás",
+          "emocionará",
+          "emocionaremos",
+          "emocionaréis",
+          "emocionarán"
+        ],
+        "condicional": [
+          "emocionaría",
+          "emocionarías",
+          "emocionaría",
+          "emocionaríamos",
+          "emocionaríais",
+          "emocionarían"
+        ],
+        "subjuntivo": [
+          "emocione",
+          "emociones",
+          "emocione",
+          "emocionemos",
+          "emocionéis",
+          "emocionen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.tranquilizar",
+      "conceptId": "es-b1-tranquilizar",
+      "word": "tranquilizar",
+      "vi": "trấn an",
+      "en": "to calm down",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Intenté tranquilizarla.",
+          "vi": "Tôi cố trấn an cô ấy.",
+          "en": "I tried to calm her."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "tranquilizo",
+          "tranquilizas",
+          "tranquiliza",
+          "tranquilizamos",
+          "tranquilizáis",
+          "tranquilizan"
+        ],
+        "indefinido": [
+          "tranquilicé",
+          "tranquilizaste",
+          "tranquilizó",
+          "tranquilizamos",
+          "tranquilizasteis",
+          "tranquilizaron"
+        ],
+        "imperfecto": [
+          "tranquilizaba",
+          "tranquilizabas",
+          "tranquilizaba",
+          "tranquilizábamos",
+          "tranquilizabais",
+          "tranquilizaban"
+        ],
+        "perfecto": [
+          "he tranquilizado",
+          "has tranquilizado",
+          "ha tranquilizado",
+          "hemos tranquilizado",
+          "habéis tranquilizado",
+          "han tranquilizado"
+        ],
+        "futuro": [
+          "tranquilizaré",
+          "tranquilizarás",
+          "tranquilizará",
+          "tranquilizaremos",
+          "tranquilizaréis",
+          "tranquilizarán"
+        ],
+        "condicional": [
+          "tranquilizaría",
+          "tranquilizarías",
+          "tranquilizaría",
+          "tranquilizaríamos",
+          "tranquilizaríais",
+          "tranquilizarían"
+        ],
+        "subjuntivo": [
+          "tranquilice",
+          "tranquilices",
+          "tranquilice",
+          "tranquilicemos",
+          "tranquilicéis",
+          "tranquilicen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.tranquilizarse",
+      "conceptId": "es-b1-tranquilizarse",
+      "word": "tranquilizarse",
+      "vi": "bình tĩnh lại",
+      "en": "to calm oneself",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tranquilízate, por favor.",
+          "vi": "Bình tĩnh lại đi.",
+          "en": "Please calm down."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me tranquilizo",
+          "te tranquilizas",
+          "se tranquiliza",
+          "nos tranquilizamos",
+          "os tranquilizáis",
+          "se tranquilizan"
+        ],
+        "indefinido": [
+          "me tranquilicé",
+          "te tranquilizaste",
+          "se tranquilizó",
+          "nos tranquilizamos",
+          "os tranquilizasteis",
+          "se tranquilizaron"
+        ],
+        "imperfecto": [
+          "me tranquilizaba",
+          "te tranquilizabas",
+          "se tranquilizaba",
+          "nos tranquilizábamos",
+          "os tranquilizabais",
+          "se tranquilizaban"
+        ],
+        "perfecto": [
+          "me he tranquilizado",
+          "te has tranquilizado",
+          "se ha tranquilizado",
+          "nos hemos tranquilizado",
+          "os habéis tranquilizado",
+          "se han tranquilizado"
+        ],
+        "futuro": [
+          "me tranquilizaré",
+          "te tranquilizarás",
+          "se tranquilizará",
+          "nos tranquilizaremos",
+          "os tranquilizaréis",
+          "se tranquilizarán"
+        ],
+        "condicional": [
+          "me tranquilizaría",
+          "te tranquilizarías",
+          "se tranquilizaría",
+          "nos tranquilizaríamos",
+          "os tranquilizaríais",
+          "se tranquilizarían"
+        ],
+        "subjuntivo": [
+          "me tranquilice",
+          "te tranquilices",
+          "se tranquilice",
+          "nos tranquilicemos",
+          "os tranquilicéis",
+          "se tranquilicen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.ponerse-nervioso",
+      "conceptId": "es-b1-ponerse-nervioso",
+      "word": "ponerse nervioso",
+      "vi": "trở nên hồi hộp",
+      "en": "to get nervous",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me pongo nervioso en los exámenes.",
+          "vi": "Thi là tôi run.",
+          "en": "I get nervous in exams."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.ponerse-triste",
+      "conceptId": "es-b1-ponerse-triste",
+      "word": "ponerse triste",
+      "vi": "buồn đi",
+      "en": "to become sad",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Se puso triste al oírlo.",
+          "vi": "Nghe xong cô buồn.",
+          "en": "She became sad on hearing it."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.volverse-loco",
+      "conceptId": "es-b1-volverse-loco",
+      "word": "volverse loco",
+      "vi": "phát điên",
+      "en": "to go mad",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Voy a volverme loco.",
+          "vi": "Tôi điên mất.",
+          "en": "I am going to go mad."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.quedarse-de-piedra",
+      "conceptId": "es-b1-quedarse-de-piedra",
+      "word": "quedarse de piedra",
+      "vi": "đứng hình",
+      "en": "to be stunned",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me quedé de piedra.",
+          "vi": "Tôi đứng hình.",
+          "en": "I was stunned."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.dar-miedo",
+      "conceptId": "es-b1-dar-miedo",
+      "word": "dar miedo",
+      "vi": "gây sợ",
+      "en": "to frighten",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me dan miedo las alturas.",
+          "vi": "Độ cao làm tôi sợ.",
+          "en": "Heights frighten me."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.dar-pena",
+      "conceptId": "es-b1-dar-pena",
+      "word": "dar pena",
+      "vi": "gây thương cảm",
+      "en": "to make one feel sorry",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me da pena que no venga.",
+          "vi": "Tiếc là anh ấy không đến.",
+          "en": "It is a pity he is not coming."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.dar-igual",
+      "conceptId": "es-b1-dar-igual",
+      "word": "dar igual",
+      "vi": "không quan trọng",
+      "en": "to be all the same",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me da igual el color.",
+          "vi": "Màu nào cũng được.",
+          "en": "I do not mind which colour."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.echarse-a-llorar",
+      "conceptId": "es-b1-echarse-a-llorar",
+      "word": "echarse a llorar",
+      "vi": "òa khóc",
+      "en": "to burst into tears",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Se echó a llorar.",
+          "vi": "Cô òa khóc.",
+          "en": "She burst into tears."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.reirse-a-carcajadas",
+      "conceptId": "es-b1-reirse-a-carcajadas",
+      "word": "reírse a carcajadas",
+      "vi": "cười phá lên",
+      "en": "to roar with laughter",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Nos reímos a carcajadas.",
+          "vi": "Chúng tôi cười phá lên.",
+          "en": "We roared with laughter."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.carcajada",
+      "conceptId": "es-b1-carcajada",
+      "word": "carcajada",
+      "vi": "tràng cười to",
+      "en": "burst of laughter",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Soltó una carcajada.",
+          "vi": "Anh bật cười to.",
+          "en": "He burst out laughing."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.sonrisa",
+      "conceptId": "es-b1-sonrisa",
+      "word": "sonrisa",
+      "vi": "nụ cười",
+      "en": "smile",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tiene una sonrisa bonita.",
+          "vi": "Cô cười đẹp.",
+          "en": "She has a lovely smile."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.sonreir",
+      "conceptId": "es-b1-sonreir",
+      "word": "sonreír",
+      "vi": "mỉm cười",
+      "en": "to smile",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El bebé sonríe.",
+          "vi": "Em bé mỉm cười.",
+          "en": "The baby is smiling."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "sonrío",
+          "sonríes",
+          "sonríe",
+          "sonreímos",
+          "sonreís",
+          "sonríen"
+        ],
+        "indefinido": [
+          "sonreí",
+          "sonreíste",
+          "sonrió",
+          "sonreímos",
+          "sonreísteis",
+          "sonrieron"
+        ],
+        "imperfecto": [
+          "sonreía",
+          "sonreías",
+          "sonreía",
+          "sonreíamos",
+          "sonreíais",
+          "sonreían"
+        ],
+        "perfecto": [
+          "he sonreído",
+          "has sonreído",
+          "ha sonreído",
+          "hemos sonreído",
+          "habéis sonreído",
+          "han sonreído"
+        ],
+        "futuro": [
+          "sonreiré",
+          "sonreirás",
+          "sonreirá",
+          "sonreiremos",
+          "sonreiréis",
+          "sonreirán"
+        ],
+        "condicional": [
+          "sonreiría",
+          "sonreirías",
+          "sonreiría",
+          "sonreiríamos",
+          "sonreiríais",
+          "sonreirían"
+        ],
+        "subjuntivo": [
+          "sonría",
+          "sonrías",
+          "sonría",
+          "sonriamos",
+          "sonriáis",
+          "sonrían"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.lagrima",
+      "conceptId": "es-b1-lagrima",
+      "word": "lágrima",
+      "vi": "giọt nước mắt",
+      "en": "tear",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Se le cayó una lágrima.",
+          "vi": "Một giọt lệ rơi.",
+          "en": "A tear fell."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.suspirar",
+      "conceptId": "es-b1-suspirar",
+      "word": "suspirar",
+      "vi": "thở dài",
+      "en": "to sigh",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Suspiró con alivio.",
+          "vi": "Anh thở phào.",
+          "en": "He sighed with relief."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "suspiro",
+          "suspiras",
+          "suspira",
+          "suspiramos",
+          "suspiráis",
+          "suspiran"
+        ],
+        "indefinido": [
+          "suspiré",
+          "suspiraste",
+          "suspiró",
+          "suspiramos",
+          "suspirasteis",
+          "suspiraron"
+        ],
+        "imperfecto": [
+          "suspiraba",
+          "suspirabas",
+          "suspiraba",
+          "suspirábamos",
+          "suspirabais",
+          "suspiraban"
+        ],
+        "perfecto": [
+          "he suspirado",
+          "has suspirado",
+          "ha suspirado",
+          "hemos suspirado",
+          "habéis suspirado",
+          "han suspirado"
+        ],
+        "futuro": [
+          "suspiraré",
+          "suspirarás",
+          "suspirará",
+          "suspiraremos",
+          "suspiraréis",
+          "suspirarán"
+        ],
+        "condicional": [
+          "suspiraría",
+          "suspirarías",
+          "suspiraría",
+          "suspiraríamos",
+          "suspiraríais",
+          "suspirarían"
+        ],
+        "subjuntivo": [
+          "suspire",
+          "suspires",
+          "suspire",
+          "suspiremos",
+          "suspiréis",
+          "suspiren"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.alivio",
+      "conceptId": "es-b1-alivio",
+      "word": "alivio",
+      "vi": "sự nhẹ nhõm",
+      "en": "relief",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "¡Qué alivio!",
+          "vi": "Nhẹ cả người!",
+          "en": "What a relief!"
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.animo",
+      "conceptId": "es-b1-animo",
+      "word": "ánimo",
+      "vi": "sự phấn chấn; cố lên",
+      "en": "spirit; cheer up",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "¡Ánimo, tú puedes!",
+          "vi": "Cố lên, bạn làm được!",
+          "en": "Come on, you can do it!"
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.desahogarse",
+      "conceptId": "es-b1-desahogarse",
+      "word": "desahogarse",
+      "vi": "trút bầu tâm sự",
+      "en": "to let off steam",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Necesito desahogarme.",
+          "vi": "Tôi cần trút bầu tâm sự.",
+          "en": "I need to get it off my chest."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me desahogo",
+          "te desahogas",
+          "se desahoga",
+          "nos desahogamos",
+          "os desahogáis",
+          "se desahogan"
+        ],
+        "indefinido": [
+          "me desahogué",
+          "te desahogaste",
+          "se desahogó",
+          "nos desahogamos",
+          "os desahogasteis",
+          "se desahogaron"
+        ],
+        "imperfecto": [
+          "me desahogaba",
+          "te desahogabas",
+          "se desahogaba",
+          "nos desahogábamos",
+          "os desahogabais",
+          "se desahogaban"
+        ],
+        "perfecto": [
+          "me he desahogado",
+          "te has desahogado",
+          "se ha desahogado",
+          "nos hemos desahogado",
+          "os habéis desahogado",
+          "se han desahogado"
+        ],
+        "futuro": [
+          "me desahogaré",
+          "te desahogarás",
+          "se desahogará",
+          "nos desahogaremos",
+          "os desahogaréis",
+          "se desahogarán"
+        ],
+        "condicional": [
+          "me desahogaría",
+          "te desahogarías",
+          "se desahogaría",
+          "nos desahogaríamos",
+          "os desahogaríais",
+          "se desahogarían"
+        ],
+        "subjuntivo": [
+          "me desahogue",
+          "te desahogues",
+          "se desahogue",
+          "nos desahoguemos",
+          "os desahoguéis",
+          "se desahoguen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.agotado",
+      "conceptId": "es-b1-agotado",
+      "word": "agotado",
+      "vi": "kiệt sức",
+      "en": "exhausted",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Estoy agotado.",
+          "vi": "Tôi kiệt sức.",
+          "en": "I am exhausted."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.inquieto",
+      "conceptId": "es-b1-inquieto",
+      "word": "inquieto",
+      "vi": "bồn chồn",
+      "en": "restless, uneasy",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Está inquieto por las notas.",
+          "vi": "Cậu bồn chồn vì điểm.",
+          "en": "He is uneasy about his marks."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.seguro-de-si-mismo",
+      "conceptId": "es-b1-seguro-de-si-mismo",
+      "word": "seguro de sí mismo",
+      "vi": "tự tin",
+      "en": "self-confident",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Parece seguro de sí mismo.",
+          "vi": "Anh có vẻ tự tin.",
+          "en": "He seems self-confident."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.autoestima",
+      "conceptId": "es-b1-autoestima",
+      "word": "autoestima",
+      "vi": "lòng tự trọng, tự tin",
+      "en": "self-esteem",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El deporte mejora la autoestima.",
+          "vi": "Thể thao tăng sự tự tin.",
+          "en": "Sport improves self-esteem."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.terapia",
+      "conceptId": "es-b1-terapia",
+      "word": "terapia",
+      "vi": "trị liệu",
+      "en": "therapy",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Va a terapia.",
+          "vi": "Cô đi trị liệu tâm lý.",
+          "en": "She goes to therapy."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.psicologo",
+      "conceptId": "es-b1-psicologo",
+      "word": "psicólogo",
+      "vi": "nhà tâm lý học",
+      "en": "psychologist",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El psicólogo me escuchó.",
+          "vi": "Chuyên gia tâm lý lắng nghe tôi.",
+          "en": "The psychologist listened to me."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.bienestar",
+      "conceptId": "es-b1-bienestar",
+      "word": "bienestar",
+      "vi": "sự khỏe mạnh, an lạc",
+      "en": "well-being",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El sueño ayuda al bienestar.",
+          "vi": "Giấc ngủ giúp khỏe khoắn.",
+          "en": "Sleep helps well-being."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b1.g.emocion-subj",
+      "title": {
+        "vi": "Cảm xúc + que + subjuntivo",
+        "en": "Feelings take the subjunctive"
+      },
+      "pattern": "me alegra / me molesta / me preocupa / siento / me da pena + que + subjuntivo",
+      "explain": {
+        "vi": "Khi cảm xúc của tôi hướng vào việc của người khác, vế sau dùng subjuntivo. Cùng chủ ngữ thì dùng nguyên mẫu.",
+        "en": "Reactions to what others do."
+      },
+      "examples": [
+        {
+          "text": "Me alegra que estés mejor.",
+          "vi": "Mừng là bạn đỡ hơn.",
+          "en": "I am glad you are better."
+        },
+        {
+          "text": "Me molesta que griten.",
+          "vi": "Tôi khó chịu khi họ la.",
+          "en": "It bothers me that they shout."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Siento que no ",
+          "after": " venir.",
+          "answer": "puedas",
+          "options": [
+            "puedas",
+            "puedes",
+            "podrás"
+          ],
+          "vi": "Tiếc là bạn không đến được.",
+          "en": "I am sorry you cannot come."
+        },
+        {
+          "type": "cloze",
+          "before": "Me preocupa que mi hijo no ",
+          "after": ".",
+          "answer": "coma",
+          "options": [
+            "coma",
+            "come",
+            "comer"
+          ],
+          "vi": "Tôi lo vì con không ăn.",
+          "en": "I worry that my son does not eat."
+        },
+        {
+          "type": "order",
+          "text": "Me encanta que me escribas.",
+          "vi": "Mình thích khi bạn viết cho mình.",
+          "en": "I love it that you write to me."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.cambios",
+      "title": {
+        "vi": "Trở nên: ponerse, quedarse, volverse",
+        "en": "Verbs of becoming"
+      },
+      "pattern": "ponerse + trạng thái tạm thời · volverse + thay đổi lâu dài · quedarse + kết quả sau sự việc",
+      "explain": {
+        "vi": "ponerse rojo (đỏ mặt), volverse desconfiado (đâm ra đa nghi), quedarse sordo (bị điếc).",
+        "en": "Three ways of saying become."
+      },
+      "examples": [
+        {
+          "text": "Se puso rojo y luego se quedó callado.",
+          "vi": "Anh đỏ mặt rồi im bặt.",
+          "en": "He blushed and then fell silent."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Al verla, ",
+          "after": " nervioso.",
+          "answer": "me puse",
+          "options": [
+            "me puse",
+            "me volví a ser",
+            "me hice"
+          ],
+          "vi": "Thấy cô ấy tôi run.",
+          "en": "I got nervous when I saw her."
+        },
+        {
+          "type": "order",
+          "text": "Con los años se ha vuelto más tranquilo.",
+          "vi": "Theo năm tháng anh điềm tĩnh hơn.",
+          "en": "Over the years he has become calmer."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.gustar-subj",
+      "title": {
+        "vi": "Que + subjuntivo sau gustar và các động từ cùng loại",
+        "en": "Gustar-type verbs with que"
+      },
+      "pattern": "me gusta / me encanta / me fastidia + que + subjuntivo",
+      "explain": {
+        "vi": "\"Me gusta cocinar\" (tôi làm) nhưng \"Me gusta que cocines\" (bạn làm).",
+        "en": "Infinitive for yourself, subjunctive for others."
+      },
+      "examples": [
+        {
+          "text": "Me gusta leer, pero no me gusta que me interrumpan.",
+          "vi": "Tôi thích đọc nhưng không thích bị cắt ngang.",
+          "en": "I like reading, but I do not like being interrupted."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Nos encanta que ",
+          "after": " aquí.",
+          "answer": "estéis",
+          "options": [
+            "estéis",
+            "estáis",
+            "estar"
+          ],
+          "vi": "Rất vui vì các bạn ở đây.",
+          "en": "We love having you here."
+        },
+        {
+          "type": "order",
+          "text": "No me gusta que lleguen tarde.",
+          "vi": "Tôi không thích họ đến trễ.",
+          "en": "I do not like them arriving late."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b1.r.nervios",
+      "title": {
+        "vi": "Hội thoại: Trước ngày thi",
+        "en": "Dialogue: Before the exam"
+      },
+      "lines": [
+        {
+          "text": "Estoy agobiado. Mañana es el examen.",
+          "vi": "Mình ngợp quá. Mai thi rồi.",
+          "en": "I am overwhelmed. The exam is tomorrow.",
+          "speaker": "Khoa"
+        },
+        {
+          "text": "Es normal que estés nervioso. ¿Has dormido?",
+          "vi": "Hồi hộp là bình thường. Bạn ngủ chưa?",
+          "en": "It is normal to be nervous. Have you slept?",
+          "speaker": "Eva"
+        },
+        {
+          "text": "Poco. Me preocupa que no me acuerde de nada.",
+          "vi": "Ít lắm. Mình lo chẳng nhớ gì.",
+          "en": "Not much. I am worried I will not remember anything.",
+          "speaker": "Khoa"
+        },
+        {
+          "text": "Tranquilízate. Me alegra que me lo cuentes. ¡Ánimo!",
+          "vi": "Bình tĩnh nào. Mừng là bạn kể mình nghe. Cố lên!",
+          "en": "Calm down. I am glad you are telling me. Come on!",
+          "speaker": "Eva"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Vì sao Khoa lo?",
+            "en": "Why is Khoa worried?"
+          },
+          "options": [
+            {
+              "vi": "Sợ không nhớ gì",
+              "en": "Afraid of forgetting"
+            },
+            {
+              "vi": "Sợ đến trễ",
+              "en": "Afraid of being late"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Eva khuyên gì?",
+            "en": "What does Eva say?"
+          },
+          "options": [
+            {
+              "vi": "Bình tĩnh",
+              "en": "To calm down"
+            },
+            {
+              "vi": "Học thâu đêm",
+              "en": "To study all night"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

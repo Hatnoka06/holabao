@@ -1,0 +1,2291 @@
+{
+  "id": "es.b1.u05",
+  "lang": "es",
+  "level": "B1",
+  "unit": 5,
+  "title": {
+    "vi": "Mong ước và các mối quan hệ",
+    "en": "Wishes and relationships"
+  },
+  "words": [
+    {
+      "id": "es.b1.relacion",
+      "conceptId": "zh-guanxi",
+      "word": "relación",
+      "vi": "mối quan hệ",
+      "en": "relationship",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Espero que tengan una buena relación.",
+          "vi": "Mong họ có quan hệ tốt.",
+          "en": "I hope they get on well."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.conocido",
+      "conceptId": "es-b1-conocido",
+      "word": "conocido",
+      "vi": "người quen",
+      "en": "acquaintance",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es solo un conocido.",
+          "vi": "Chỉ là người quen thôi.",
+          "en": "He is just an acquaintance."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.matrimonio",
+      "conceptId": "es-b1-matrimonio",
+      "word": "matrimonio",
+      "vi": "hôn nhân",
+      "en": "marriage",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El matrimonio no es fácil.",
+          "vi": "Hôn nhân không dễ.",
+          "en": "Marriage is not easy."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.noviazgo",
+      "conceptId": "es-b1-noviazgo",
+      "word": "noviazgo",
+      "vi": "thời yêu nhau",
+      "en": "courtship",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El noviazgo duró tres años.",
+          "vi": "Họ yêu nhau ba năm.",
+          "en": "They were going out for three years."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.convivencia",
+      "conceptId": "es-b1-convivencia",
+      "word": "convivencia",
+      "vi": "sự chung sống",
+      "en": "living together",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La convivencia requiere paciencia.",
+          "vi": "Sống chung cần kiên nhẫn.",
+          "en": "Living together takes patience."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.convivir",
+      "conceptId": "es-b1-convivir",
+      "word": "convivir",
+      "vi": "chung sống",
+      "en": "to live together",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es difícil convivir con él.",
+          "vi": "Khó sống chung với anh ấy.",
+          "en": "It is hard to live with him."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "convivo",
+          "convives",
+          "convive",
+          "convivimos",
+          "convivís",
+          "conviven"
+        ],
+        "indefinido": [
+          "conviví",
+          "conviviste",
+          "convivió",
+          "convivimos",
+          "convivisteis",
+          "convivieron"
+        ],
+        "imperfecto": [
+          "convivía",
+          "convivías",
+          "convivía",
+          "convivíamos",
+          "convivíais",
+          "convivían"
+        ],
+        "perfecto": [
+          "he convivido",
+          "has convivido",
+          "ha convivido",
+          "hemos convivido",
+          "habéis convivido",
+          "han convivido"
+        ],
+        "futuro": [
+          "conviviré",
+          "convivirás",
+          "convivirá",
+          "conviviremos",
+          "conviviréis",
+          "convivirán"
+        ],
+        "condicional": [
+          "conviviría",
+          "convivirías",
+          "conviviría",
+          "conviviríamos",
+          "conviviríais",
+          "convivirían"
+        ],
+        "subjuntivo": [
+          "conviva",
+          "convivas",
+          "conviva",
+          "convivamos",
+          "conviváis",
+          "convivan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.paciencia",
+      "conceptId": "es-b1-paciencia",
+      "word": "paciencia",
+      "vi": "sự kiên nhẫn",
+      "en": "patience",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Ten un poco de paciencia.",
+          "vi": "Kiên nhẫn chút đi.",
+          "en": "Have a bit of patience."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.respeto",
+      "conceptId": "es-b1-respeto",
+      "word": "respeto",
+      "vi": "sự tôn trọng",
+      "en": "respect",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Ojalá haya más respeto.",
+          "vi": "Mong có thêm tôn trọng.",
+          "en": "I wish there were more respect."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.carinyo",
+      "conceptId": "es-b1-carinyo",
+      "word": "cariño",
+      "vi": "tình thương mến",
+      "en": "affection",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Te mando mucho cariño.",
+          "vi": "Gửi bạn nhiều thương mến.",
+          "en": "I send you much love."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.comprension",
+      "conceptId": "es-b1-comprension",
+      "word": "comprensión",
+      "vi": "sự thấu hiểu",
+      "en": "understanding",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Necesito comprensión.",
+          "vi": "Tôi cần được thấu hiểu.",
+          "en": "I need understanding."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.comprensivo",
+      "conceptId": "es-b1-comprensivo",
+      "word": "comprensivo",
+      "vi": "biết thông cảm",
+      "en": "understanding",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mi jefa es comprensiva.",
+          "vi": "Sếp tôi biết thông cảm.",
+          "en": "My boss is understanding."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.fiel",
+      "conceptId": "es-b1-fiel",
+      "word": "fiel",
+      "vi": "chung thủy",
+      "en": "faithful",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es un amigo fiel.",
+          "vi": "Đó là người bạn trung thành.",
+          "en": "He is a faithful friend."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.leal",
+      "conceptId": "es-b1-leal",
+      "word": "leal",
+      "vi": "trung thành",
+      "en": "loyal",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Los perros son muy leales.",
+          "vi": "Chó rất trung thành.",
+          "en": "Dogs are very loyal."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.celos",
+      "conceptId": "es-b1-celos",
+      "word": "celos",
+      "vi": "sự ghen",
+      "en": "jealousy",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tiene celos de su hermano.",
+          "vi": "Cậu ghen với em.",
+          "en": "He is jealous of his brother."
+        }
+      ],
+      "needsReview": true,
+      "article": "los",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.celoso",
+      "conceptId": "es-b1-celoso",
+      "word": "celoso",
+      "vi": "hay ghen",
+      "en": "jealous",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No seas celoso.",
+          "vi": "Đừng ghen.",
+          "en": "Do not be jealous."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.envidia",
+      "conceptId": "es-b1-envidia",
+      "word": "envidia",
+      "vi": "sự đố kỵ",
+      "en": "envy",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "¡Qué envidia me das!",
+          "vi": "Ghen tị với bạn quá!",
+          "en": "How I envy you!"
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.discusion",
+      "conceptId": "es-b1-discusion",
+      "word": "discusión",
+      "vi": "cuộc cãi vã, tranh luận",
+      "en": "argument",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tuvieron una discusión fuerte.",
+          "vi": "Họ cãi nhau to.",
+          "en": "They had a big argument."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.discutir",
+      "conceptId": "es-b1-discutir",
+      "word": "discutir",
+      "vi": "cãi nhau, bàn cãi",
+      "en": "to argue, to discuss",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No quiero que discutáis.",
+          "vi": "Tôi không muốn các bạn cãi nhau.",
+          "en": "I do not want you to argue."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "discuto",
+          "discutes",
+          "discute",
+          "discutimos",
+          "discutís",
+          "discuten"
+        ],
+        "indefinido": [
+          "discutí",
+          "discutiste",
+          "discutió",
+          "discutimos",
+          "discutisteis",
+          "discutieron"
+        ],
+        "imperfecto": [
+          "discutía",
+          "discutías",
+          "discutía",
+          "discutíamos",
+          "discutíais",
+          "discutían"
+        ],
+        "perfecto": [
+          "he discutido",
+          "has discutido",
+          "ha discutido",
+          "hemos discutido",
+          "habéis discutido",
+          "han discutido"
+        ],
+        "futuro": [
+          "discutiré",
+          "discutirás",
+          "discutirá",
+          "discutiremos",
+          "discutiréis",
+          "discutirán"
+        ],
+        "condicional": [
+          "discutiría",
+          "discutirías",
+          "discutiría",
+          "discutiríamos",
+          "discutiríais",
+          "discutirían"
+        ],
+        "subjuntivo": [
+          "discuta",
+          "discutas",
+          "discuta",
+          "discutamos",
+          "discutáis",
+          "discutan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.pelearse",
+      "conceptId": "es-b1-pelearse",
+      "word": "pelearse",
+      "vi": "cãi cọ, đánh nhau",
+      "en": "to fall out, to fight",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Se pelearon por una tontería.",
+          "vi": "Họ cãi nhau vì chuyện vặt.",
+          "en": "They fell out over nothing."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me peleo",
+          "te peleas",
+          "se pelea",
+          "nos peleamos",
+          "os peleáis",
+          "se pelean"
+        ],
+        "indefinido": [
+          "me peleé",
+          "te peleaste",
+          "se peleó",
+          "nos peleamos",
+          "os peleasteis",
+          "se pelearon"
+        ],
+        "imperfecto": [
+          "me peleaba",
+          "te peleabas",
+          "se peleaba",
+          "nos peleábamos",
+          "os peleabais",
+          "se peleaban"
+        ],
+        "perfecto": [
+          "me he peleado",
+          "te has peleado",
+          "se ha peleado",
+          "nos hemos peleado",
+          "os habéis peleado",
+          "se han peleado"
+        ],
+        "futuro": [
+          "me pelearé",
+          "te pelearás",
+          "se peleará",
+          "nos pelearemos",
+          "os pelearéis",
+          "se pelearán"
+        ],
+        "condicional": [
+          "me pelearía",
+          "te pelearías",
+          "se pelearía",
+          "nos pelearíamos",
+          "os pelearíais",
+          "se pelearían"
+        ],
+        "subjuntivo": [
+          "me pelee",
+          "te pelees",
+          "se pelee",
+          "nos peleemos",
+          "os peleéis",
+          "se peleen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.reconciliarse",
+      "conceptId": "es-b1-reconciliarse",
+      "word": "reconciliarse",
+      "vi": "làm hòa",
+      "en": "to make up",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Ojalá se reconcilien.",
+          "vi": "Mong họ làm hòa.",
+          "en": "I hope they make up."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me reconcilio",
+          "te reconcilias",
+          "se reconcilia",
+          "nos reconciliamos",
+          "os reconciliáis",
+          "se reconcilian"
+        ],
+        "indefinido": [
+          "me reconcilié",
+          "te reconciliaste",
+          "se reconcilió",
+          "nos reconciliamos",
+          "os reconciliasteis",
+          "se reconciliaron"
+        ],
+        "imperfecto": [
+          "me reconciliaba",
+          "te reconciliabas",
+          "se reconciliaba",
+          "nos reconciliábamos",
+          "os reconciliabais",
+          "se reconciliaban"
+        ],
+        "perfecto": [
+          "me he reconciliado",
+          "te has reconciliado",
+          "se ha reconciliado",
+          "nos hemos reconciliado",
+          "os habéis reconciliado",
+          "se han reconciliado"
+        ],
+        "futuro": [
+          "me reconciliaré",
+          "te reconciliarás",
+          "se reconciliará",
+          "nos reconciliaremos",
+          "os reconciliaréis",
+          "se reconciliarán"
+        ],
+        "condicional": [
+          "me reconciliaría",
+          "te reconciliarías",
+          "se reconciliaría",
+          "nos reconciliaríamos",
+          "os reconciliaríais",
+          "se reconciliarían"
+        ],
+        "subjuntivo": [
+          "me reconcilie",
+          "te reconcilies",
+          "se reconcilie",
+          "nos reconciliemos",
+          "os reconciliéis",
+          "se reconcilien"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.enfadarse",
+      "conceptId": "zh-shengqi",
+      "word": "enfadarse",
+      "vi": "nổi giận",
+      "en": "to get angry",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No te enfades conmigo.",
+          "vi": "Đừng giận mình.",
+          "en": "Do not get angry with me."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me enfado",
+          "te enfadas",
+          "se enfada",
+          "nos enfadamos",
+          "os enfadáis",
+          "se enfadan"
+        ],
+        "indefinido": [
+          "me enfadé",
+          "te enfadaste",
+          "se enfadó",
+          "nos enfadamos",
+          "os enfadasteis",
+          "se enfadaron"
+        ],
+        "imperfecto": [
+          "me enfadaba",
+          "te enfadabas",
+          "se enfadaba",
+          "nos enfadábamos",
+          "os enfadabais",
+          "se enfadaban"
+        ],
+        "perfecto": [
+          "me he enfadado",
+          "te has enfadado",
+          "se ha enfadado",
+          "nos hemos enfadado",
+          "os habéis enfadado",
+          "se han enfadado"
+        ],
+        "futuro": [
+          "me enfadaré",
+          "te enfadarás",
+          "se enfadará",
+          "nos enfadaremos",
+          "os enfadaréis",
+          "se enfadarán"
+        ],
+        "condicional": [
+          "me enfadaría",
+          "te enfadarías",
+          "se enfadaría",
+          "nos enfadaríamos",
+          "os enfadaríais",
+          "se enfadarían"
+        ],
+        "subjuntivo": [
+          "me enfade",
+          "te enfades",
+          "se enfade",
+          "nos enfademos",
+          "os enfadéis",
+          "se enfaden"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.llevarse-bien",
+      "conceptId": "es-b1-llevarse-bien",
+      "word": "llevarse bien",
+      "vi": "hợp nhau",
+      "en": "to get on well",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Espero que os llevéis bien.",
+          "vi": "Mong các bạn hợp nhau.",
+          "en": "I hope you get on well."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.llevarse-mal",
+      "conceptId": "es-b1-llevarse-mal",
+      "word": "llevarse mal",
+      "vi": "không hợp nhau",
+      "en": "to get on badly",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Se llevan mal desde niños.",
+          "vi": "Họ khắc nhau từ nhỏ.",
+          "en": "They have not got on since childhood."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.romper-con",
+      "conceptId": "es-b1-romper-con",
+      "word": "romper con",
+      "vi": "chia tay với",
+      "en": "to break up with",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Rompió con su novio.",
+          "vi": "Cô chia tay bạn trai.",
+          "en": "She broke up with her boyfriend."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.separarse",
+      "conceptId": "zh-fenkai",
+      "word": "separarse",
+      "vi": "ly thân, tách ra",
+      "en": "to separate",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Decidieron separarse.",
+          "vi": "Họ quyết định chia tay.",
+          "en": "They decided to separate."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me separo",
+          "te separas",
+          "se separa",
+          "nos separamos",
+          "os separáis",
+          "se separan"
+        ],
+        "indefinido": [
+          "me separé",
+          "te separaste",
+          "se separó",
+          "nos separamos",
+          "os separasteis",
+          "se separaron"
+        ],
+        "imperfecto": [
+          "me separaba",
+          "te separabas",
+          "se separaba",
+          "nos separábamos",
+          "os separabais",
+          "se separaban"
+        ],
+        "perfecto": [
+          "me he separado",
+          "te has separado",
+          "se ha separado",
+          "nos hemos separado",
+          "os habéis separado",
+          "se han separado"
+        ],
+        "futuro": [
+          "me separaré",
+          "te separarás",
+          "se separará",
+          "nos separaremos",
+          "os separaréis",
+          "se separarán"
+        ],
+        "condicional": [
+          "me separaría",
+          "te separarías",
+          "se separaría",
+          "nos separaríamos",
+          "os separaríais",
+          "se separarían"
+        ],
+        "subjuntivo": [
+          "me separe",
+          "te separes",
+          "se separe",
+          "nos separemos",
+          "os separéis",
+          "se separen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.cortar-con",
+      "conceptId": "es-b1-cortar-con",
+      "word": "cortar con",
+      "vi": "cắt đứt, chia tay",
+      "en": "to split up with",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Ha cortado con ella.",
+          "vi": "Anh đã chia tay cô ấy.",
+          "en": "He has split up with her."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.ligar",
+      "conceptId": "es-b1-ligar",
+      "word": "ligar",
+      "vi": "tán tỉnh",
+      "en": "to flirt, to pick up",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Intenta ligar con ella.",
+          "vi": "Anh ta cố tán cô ấy.",
+          "en": "He is trying to chat her up."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "ligo",
+          "ligas",
+          "liga",
+          "ligamos",
+          "ligáis",
+          "ligan"
+        ],
+        "indefinido": [
+          "ligué",
+          "ligaste",
+          "ligó",
+          "ligamos",
+          "ligasteis",
+          "ligaron"
+        ],
+        "imperfecto": [
+          "ligaba",
+          "ligabas",
+          "ligaba",
+          "ligábamos",
+          "ligabais",
+          "ligaban"
+        ],
+        "perfecto": [
+          "he ligado",
+          "has ligado",
+          "ha ligado",
+          "hemos ligado",
+          "habéis ligado",
+          "han ligado"
+        ],
+        "futuro": [
+          "ligaré",
+          "ligarás",
+          "ligará",
+          "ligaremos",
+          "ligaréis",
+          "ligarán"
+        ],
+        "condicional": [
+          "ligaría",
+          "ligarías",
+          "ligaría",
+          "ligaríamos",
+          "ligaríais",
+          "ligarían"
+        ],
+        "subjuntivo": [
+          "ligue",
+          "ligues",
+          "ligue",
+          "liguemos",
+          "liguéis",
+          "liguen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.salir-con",
+      "conceptId": "es-b1-salir-con",
+      "word": "salir con",
+      "vi": "hẹn hò với",
+      "en": "to go out with",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Sale con un compañero.",
+          "vi": "Cô hẹn hò với đồng nghiệp.",
+          "en": "She is going out with a colleague."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.cita-a-ciegas",
+      "conceptId": "es-b1-cita-a-ciegas",
+      "word": "cita a ciegas",
+      "vi": "hẹn hò giấu mặt",
+      "en": "blind date",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tuve una cita a ciegas.",
+          "vi": "Tôi đi xem mặt.",
+          "en": "I had a blind date."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.compromiso",
+      "conceptId": "es-b1-compromiso",
+      "word": "compromiso",
+      "vi": "sự cam kết, đính hôn",
+      "en": "commitment, engagement",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No quiere compromisos.",
+          "vi": "Anh không muốn ràng buộc.",
+          "en": "He does not want commitments."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.comprometerse",
+      "conceptId": "es-b1-comprometerse",
+      "word": "comprometerse",
+      "vi": "đính hôn, cam kết",
+      "en": "to get engaged, to commit",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Se han comprometido.",
+          "vi": "Họ đã đính hôn.",
+          "en": "They have got engaged."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me comprometo",
+          "te comprometes",
+          "se compromete",
+          "nos comprometemos",
+          "os comprometéis",
+          "se comprometen"
+        ],
+        "indefinido": [
+          "me comprometí",
+          "te comprometiste",
+          "se comprometió",
+          "nos comprometimos",
+          "os comprometisteis",
+          "se comprometieron"
+        ],
+        "imperfecto": [
+          "me comprometía",
+          "te comprometías",
+          "se comprometía",
+          "nos comprometíamos",
+          "os comprometíais",
+          "se comprometían"
+        ],
+        "perfecto": [
+          "me he comprometido",
+          "te has comprometido",
+          "se ha comprometido",
+          "nos hemos comprometido",
+          "os habéis comprometido",
+          "se han comprometido"
+        ],
+        "futuro": [
+          "me comprometeré",
+          "te comprometerás",
+          "se comprometerá",
+          "nos comprometeremos",
+          "os comprometeréis",
+          "se comprometerán"
+        ],
+        "condicional": [
+          "me comprometería",
+          "te comprometerías",
+          "se comprometería",
+          "nos comprometeríamos",
+          "os comprometeríais",
+          "se comprometerían"
+        ],
+        "subjuntivo": [
+          "me comprometa",
+          "te comprometas",
+          "se comprometa",
+          "nos comprometamos",
+          "os comprometáis",
+          "se comprometan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.ceremonia",
+      "conceptId": "es-b1-ceremonia",
+      "word": "ceremonia",
+      "vi": "buổi lễ",
+      "en": "ceremony",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La ceremonia fue breve.",
+          "vi": "Buổi lễ ngắn.",
+          "en": "The ceremony was short."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.luna-de-miel",
+      "conceptId": "es-b1-luna-de-miel",
+      "word": "luna de miel",
+      "vi": "tuần trăng mật",
+      "en": "honeymoon",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Quieren ir de luna de miel a Cuba.",
+          "vi": "Họ muốn trăng mật ở Cuba.",
+          "en": "They want to honeymoon in Cuba."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.suegro",
+      "conceptId": "es-b1-suegro",
+      "word": "suegro",
+      "vi": "bố chồng, bố vợ",
+      "en": "father-in-law",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mi suegro cocina bien.",
+          "vi": "Bố vợ tôi nấu ngon.",
+          "en": "My father-in-law cooks well."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.cunyado",
+      "conceptId": "es-b1-cunyado",
+      "word": "cuñado",
+      "vi": "anh/em rể, anh/em chồng",
+      "en": "brother-in-law",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mi cuñado es simpático.",
+          "vi": "Anh rể tôi dễ mến.",
+          "en": "My brother-in-law is nice."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.yerno",
+      "conceptId": "es-b1-yerno",
+      "word": "yerno",
+      "vi": "con rể",
+      "en": "son-in-law",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tiene un yerno italiano.",
+          "vi": "Bà có con rể người Ý.",
+          "en": "She has an Italian son-in-law."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.nuera",
+      "conceptId": "es-b1-nuera",
+      "word": "nuera",
+      "vi": "con dâu",
+      "en": "daughter-in-law",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Su nuera es maestra.",
+          "vi": "Con dâu bà là giáo viên.",
+          "en": "Her daughter-in-law is a teacher."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.parentesco",
+      "conceptId": "es-b1-parentesco",
+      "word": "parentesco",
+      "vi": "quan hệ họ hàng",
+      "en": "kinship",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No hay parentesco entre nosotros.",
+          "vi": "Chúng tôi không có họ hàng.",
+          "en": "We are not related."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.adoptar",
+      "conceptId": "es-b1-adoptar",
+      "word": "adoptar",
+      "vi": "nhận nuôi",
+      "en": "to adopt",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Quieren adoptar un niño.",
+          "vi": "Họ muốn nhận con nuôi.",
+          "en": "They want to adopt a child."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "adopto",
+          "adoptas",
+          "adopta",
+          "adoptamos",
+          "adoptáis",
+          "adoptan"
+        ],
+        "indefinido": [
+          "adopté",
+          "adoptaste",
+          "adoptó",
+          "adoptamos",
+          "adoptasteis",
+          "adoptaron"
+        ],
+        "imperfecto": [
+          "adoptaba",
+          "adoptabas",
+          "adoptaba",
+          "adoptábamos",
+          "adoptabais",
+          "adoptaban"
+        ],
+        "perfecto": [
+          "he adoptado",
+          "has adoptado",
+          "ha adoptado",
+          "hemos adoptado",
+          "habéis adoptado",
+          "han adoptado"
+        ],
+        "futuro": [
+          "adoptaré",
+          "adoptarás",
+          "adoptará",
+          "adoptaremos",
+          "adoptaréis",
+          "adoptarán"
+        ],
+        "condicional": [
+          "adoptaría",
+          "adoptarías",
+          "adoptaría",
+          "adoptaríamos",
+          "adoptaríais",
+          "adoptarían"
+        ],
+        "subjuntivo": [
+          "adopte",
+          "adoptes",
+          "adopte",
+          "adoptemos",
+          "adoptéis",
+          "adopten"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.cuidar-de",
+      "conceptId": "es-b1-cuidar-de",
+      "word": "cuidar de",
+      "vi": "chăm sóc ai",
+      "en": "to look after",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Quiero que cuides de él.",
+          "vi": "Mình muốn bạn chăm nó.",
+          "en": "I want you to look after him."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.mimar",
+      "conceptId": "es-b1-mimar",
+      "word": "mimar",
+      "vi": "nuông chiều",
+      "en": "to spoil, to pamper",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No mimes tanto al niño.",
+          "vi": "Đừng chiều con quá.",
+          "en": "Do not spoil the child so much."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "mimo",
+          "mimas",
+          "mima",
+          "mimamos",
+          "mimáis",
+          "miman"
+        ],
+        "indefinido": [
+          "mimé",
+          "mimaste",
+          "mimó",
+          "mimamos",
+          "mimasteis",
+          "mimaron"
+        ],
+        "imperfecto": [
+          "mimaba",
+          "mimabas",
+          "mimaba",
+          "mimábamos",
+          "mimabais",
+          "mimaban"
+        ],
+        "perfecto": [
+          "he mimado",
+          "has mimado",
+          "ha mimado",
+          "hemos mimado",
+          "habéis mimado",
+          "han mimado"
+        ],
+        "futuro": [
+          "mimaré",
+          "mimarás",
+          "mimará",
+          "mimaremos",
+          "mimaréis",
+          "mimarán"
+        ],
+        "condicional": [
+          "mimaría",
+          "mimarías",
+          "mimaría",
+          "mimaríamos",
+          "mimaríais",
+          "mimarían"
+        ],
+        "subjuntivo": [
+          "mime",
+          "mimes",
+          "mime",
+          "mimemos",
+          "miméis",
+          "mimen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.reganyar",
+      "conceptId": "es-b1-reganyar",
+      "word": "regañar",
+      "vi": "la mắng",
+      "en": "to tell off",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Su madre le regañó.",
+          "vi": "Mẹ mắng cậu.",
+          "en": "His mother told him off."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "regaño",
+          "regañas",
+          "regaña",
+          "regañamos",
+          "regañáis",
+          "regañan"
+        ],
+        "indefinido": [
+          "regañé",
+          "regañaste",
+          "regañó",
+          "regañamos",
+          "regañasteis",
+          "regañaron"
+        ],
+        "imperfecto": [
+          "regañaba",
+          "regañabas",
+          "regañaba",
+          "regañábamos",
+          "regañabais",
+          "regañaban"
+        ],
+        "perfecto": [
+          "he regañado",
+          "has regañado",
+          "ha regañado",
+          "hemos regañado",
+          "habéis regañado",
+          "han regañado"
+        ],
+        "futuro": [
+          "regañaré",
+          "regañarás",
+          "regañará",
+          "regañaremos",
+          "regañaréis",
+          "regañarán"
+        ],
+        "condicional": [
+          "regañaría",
+          "regañarías",
+          "regañaría",
+          "regañaríamos",
+          "regañaríais",
+          "regañarían"
+        ],
+        "subjuntivo": [
+          "regañe",
+          "regañes",
+          "regañe",
+          "regañemos",
+          "regañéis",
+          "regañen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.obedecer",
+      "conceptId": "es-b1-obedecer",
+      "word": "obedecer",
+      "vi": "vâng lời",
+      "en": "to obey",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El perro no obedece.",
+          "vi": "Chó không nghe lời.",
+          "en": "The dog does not obey."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "obedezco",
+          "obedeces",
+          "obedece",
+          "obedecemos",
+          "obedecéis",
+          "obedecen"
+        ],
+        "indefinido": [
+          "obedecí",
+          "obedeciste",
+          "obedeció",
+          "obedecimos",
+          "obedecisteis",
+          "obedecieron"
+        ],
+        "imperfecto": [
+          "obedecía",
+          "obedecías",
+          "obedecía",
+          "obedecíamos",
+          "obedecíais",
+          "obedecían"
+        ],
+        "perfecto": [
+          "he obedecido",
+          "has obedecido",
+          "ha obedecido",
+          "hemos obedecido",
+          "habéis obedecido",
+          "han obedecido"
+        ],
+        "futuro": [
+          "obedeceré",
+          "obedecerás",
+          "obedecerá",
+          "obedeceremos",
+          "obedeceréis",
+          "obedecerán"
+        ],
+        "condicional": [
+          "obedecería",
+          "obedecerías",
+          "obedecería",
+          "obedeceríamos",
+          "obedeceríais",
+          "obedecerían"
+        ],
+        "subjuntivo": [
+          "obedezca",
+          "obedezcas",
+          "obedezca",
+          "obedezcamos",
+          "obedezcáis",
+          "obedezcan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.confiar-en",
+      "conceptId": "es-b1-confiar-en",
+      "word": "confiar en",
+      "vi": "tin cậy vào",
+      "en": "to trust in",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Quiero que confíes en mí.",
+          "vi": "Mình muốn bạn tin mình.",
+          "en": "I want you to trust me."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.contar-con",
+      "conceptId": "es-b1-contar-con",
+      "word": "contar con",
+      "vi": "trông cậy vào",
+      "en": "to count on",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Puedes contar con nosotros.",
+          "vi": "Bạn cứ trông cậy bọn mình.",
+          "en": "You can count on us."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.desear",
+      "conceptId": "zh-zhu-2",
+      "word": "desear",
+      "vi": "mong muốn",
+      "en": "to wish",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Te deseo mucha felicidad.",
+          "vi": "Chúc bạn nhiều hạnh phúc.",
+          "en": "I wish you much happiness."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "deseo",
+          "deseas",
+          "desea",
+          "deseamos",
+          "deseáis",
+          "desean"
+        ],
+        "indefinido": [
+          "deseé",
+          "deseaste",
+          "deseó",
+          "deseamos",
+          "deseasteis",
+          "desearon"
+        ],
+        "imperfecto": [
+          "deseaba",
+          "deseabas",
+          "deseaba",
+          "deseábamos",
+          "deseabais",
+          "deseaban"
+        ],
+        "perfecto": [
+          "he deseado",
+          "has deseado",
+          "ha deseado",
+          "hemos deseado",
+          "habéis deseado",
+          "han deseado"
+        ],
+        "futuro": [
+          "desearé",
+          "desearás",
+          "deseará",
+          "desearemos",
+          "desearéis",
+          "desearán"
+        ],
+        "condicional": [
+          "desearía",
+          "desearías",
+          "desearía",
+          "desearíamos",
+          "desearíais",
+          "desearían"
+        ],
+        "subjuntivo": [
+          "desee",
+          "desees",
+          "desee",
+          "deseemos",
+          "deseéis",
+          "deseen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.deseo",
+      "conceptId": "es-b1-deseo",
+      "word": "deseo",
+      "vi": "điều ước",
+      "en": "wish",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Pide un deseo.",
+          "vi": "Ước một điều đi.",
+          "en": "Make a wish."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.felicidad",
+      "conceptId": "es-b1-felicidad",
+      "word": "felicidad",
+      "vi": "hạnh phúc",
+      "en": "happiness",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La felicidad está cerca.",
+          "vi": "Hạnh phúc ở gần thôi.",
+          "en": "Happiness is near."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.alegrarse",
+      "conceptId": "es-b1-alegrarse",
+      "word": "alegrarse",
+      "vi": "vui mừng",
+      "en": "to be glad",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me alegro de que estés aquí.",
+          "vi": "Mừng là bạn ở đây.",
+          "en": "I am glad you are here."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me alegro",
+          "te alegras",
+          "se alegra",
+          "nos alegramos",
+          "os alegráis",
+          "se alegran"
+        ],
+        "indefinido": [
+          "me alegré",
+          "te alegraste",
+          "se alegró",
+          "nos alegramos",
+          "os alegrasteis",
+          "se alegraron"
+        ],
+        "imperfecto": [
+          "me alegraba",
+          "te alegrabas",
+          "se alegraba",
+          "nos alegrábamos",
+          "os alegrabais",
+          "se alegraban"
+        ],
+        "perfecto": [
+          "me he alegrado",
+          "te has alegrado",
+          "se ha alegrado",
+          "nos hemos alegrado",
+          "os habéis alegrado",
+          "se han alegrado"
+        ],
+        "futuro": [
+          "me alegraré",
+          "te alegrarás",
+          "se alegrará",
+          "nos alegraremos",
+          "os alegraréis",
+          "se alegrarán"
+        ],
+        "condicional": [
+          "me alegraría",
+          "te alegrarías",
+          "se alegraría",
+          "nos alegraríamos",
+          "os alegraríais",
+          "se alegrarían"
+        ],
+        "subjuntivo": [
+          "me alegre",
+          "te alegres",
+          "se alegre",
+          "nos alegremos",
+          "os alegréis",
+          "se alegren"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.solteria",
+      "conceptId": "es-b1-solteria",
+      "word": "soltería",
+      "vi": "sự độc thân",
+      "en": "being single",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Disfruta de su soltería.",
+          "vi": "Anh tận hưởng độc thân.",
+          "en": "He enjoys being single."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.solitario",
+      "conceptId": "es-b1-solitario",
+      "word": "solitario",
+      "vi": "cô độc, lẻ loi",
+      "en": "solitary",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es un hombre solitario.",
+          "vi": "Ông là người cô độc.",
+          "en": "He is a solitary man."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.soledad",
+      "conceptId": "es-b1-soledad",
+      "word": "soledad",
+      "vi": "sự cô đơn",
+      "en": "loneliness",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La soledad le pesa.",
+          "vi": "Nỗi cô đơn đè nặng.",
+          "en": "Loneliness weighs on her."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.companyia",
+      "conceptId": "es-b1-companyia",
+      "word": "compañía",
+      "vi": "sự bầu bạn; công ty",
+      "en": "company",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Gracias por tu compañía.",
+          "vi": "Cảm ơn đã bầu bạn.",
+          "en": "Thanks for your company."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.vinculo",
+      "conceptId": "es-b1-vinculo",
+      "word": "vínculo",
+      "vi": "mối gắn kết",
+      "en": "bond",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tienen un vínculo fuerte.",
+          "vi": "Họ gắn bó chặt chẽ.",
+          "en": "They have a strong bond."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.mantener-el-contacto",
+      "conceptId": "es-b1-mantener-el-contacto",
+      "word": "mantener el contacto",
+      "vi": "giữ liên lạc",
+      "en": "to keep in touch",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Espero que mantengamos el contacto.",
+          "vi": "Mong ta giữ liên lạc.",
+          "en": "I hope we keep in touch."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.perder-el-contacto",
+      "conceptId": "es-b1-perder-el-contacto",
+      "word": "perder el contacto",
+      "vi": "mất liên lạc",
+      "en": "to lose touch",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Perdimos el contacto hace años.",
+          "vi": "Chúng tôi mất liên lạc nhiều năm.",
+          "en": "We lost touch years ago."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.caer-bien",
+      "conceptId": "es-b1-caer-bien",
+      "word": "caer bien",
+      "vi": "khiến ai có cảm tình",
+      "en": "to be liked",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tu primo me cae muy bien.",
+          "vi": "Mình có cảm tình với anh họ bạn.",
+          "en": "I really like your cousin."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.caer-mal",
+      "conceptId": "es-b1-caer-mal",
+      "word": "caer mal",
+      "vi": "khiến ai khó ưa",
+      "en": "to be disliked",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Ese chico me cae mal.",
+          "vi": "Mình không ưa cậu đó.",
+          "en": "I do not like that boy."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.a-primera-vista",
+      "conceptId": "es-b1-a-primera-vista",
+      "word": "a primera vista",
+      "vi": "từ cái nhìn đầu tiên",
+      "en": "at first sight",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Fue amor a primera vista.",
+          "vi": "Đó là tình yêu sét đánh.",
+          "en": "It was love at first sight."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.apariencia",
+      "conceptId": "zh-yangzi",
+      "word": "apariencia",
+      "vi": "vẻ ngoài",
+      "en": "appearance",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La apariencia engaña.",
+          "vi": "Vẻ ngoài đánh lừa.",
+          "en": "Appearances deceive."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.personalidad",
+      "conceptId": "zh-xingge",
+      "word": "personalidad",
+      "vi": "tính cách",
+      "en": "personality",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tiene una personalidad fuerte.",
+          "vi": "Cô cá tính mạnh.",
+          "en": "She has a strong personality."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.caracter",
+      "conceptId": "es-b1-caracter",
+      "word": "carácter",
+      "vi": "tính khí",
+      "en": "character, temperament",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tiene muy buen carácter.",
+          "vi": "Anh ấy dễ tính.",
+          "en": "He is very good-natured."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.sincero",
+      "conceptId": "es-b1-sincero",
+      "word": "sincero",
+      "vi": "chân thành",
+      "en": "sincere",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Quiero que seas sincero.",
+          "vi": "Mình muốn bạn thật lòng.",
+          "en": "I want you to be honest."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.extrovertido",
+      "conceptId": "es-b1-extrovertido",
+      "word": "extrovertido",
+      "vi": "hướng ngoại",
+      "en": "outgoing",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mi hermana es extrovertida.",
+          "vi": "Chị tôi hướng ngoại.",
+          "en": "My sister is outgoing."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.introvertido",
+      "conceptId": "es-b1-introvertido",
+      "word": "introvertido",
+      "vi": "hướng nội",
+      "en": "introverted",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Soy bastante introvertido.",
+          "vi": "Tôi khá hướng nội.",
+          "en": "I am rather introverted."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.egoista",
+      "conceptId": "es-b1-egoista",
+      "word": "egoísta",
+      "vi": "ích kỷ",
+      "en": "selfish",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No seas egoísta.",
+          "vi": "Đừng ích kỷ.",
+          "en": "Do not be selfish."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.orgulloso",
+      "conceptId": "zh-jiao-ao",
+      "word": "orgulloso",
+      "vi": "tự hào, kiêu",
+      "en": "proud",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Estoy orgulloso de ti.",
+          "vi": "Tôi tự hào về bạn.",
+          "en": "I am proud of you."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.tolerante",
+      "conceptId": "es-b1-tolerante",
+      "word": "tolerante",
+      "vi": "khoan dung",
+      "en": "tolerant",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Hay que ser tolerante.",
+          "vi": "Cần khoan dung.",
+          "en": "One must be tolerant."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.terco",
+      "conceptId": "es-b1-terco",
+      "word": "terco",
+      "vi": "cứng đầu",
+      "en": "stubborn",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mi padre es muy terco.",
+          "vi": "Bố tôi rất bướng.",
+          "en": "My dad is very stubborn."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.maduro",
+      "conceptId": "es-b1-maduro",
+      "word": "maduro",
+      "vi": "chín chắn, chín",
+      "en": "mature, ripe",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es muy maduro para su edad.",
+          "vi": "Cậu chín chắn so với tuổi.",
+          "en": "He is very mature for his age."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.detallista",
+      "conceptId": "es-b1-detallista",
+      "word": "detallista",
+      "vi": "chu đáo, để ý chi tiết",
+      "en": "thoughtful",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mi novio es muy detallista.",
+          "vi": "Bạn trai tôi rất chu đáo.",
+          "en": "My boyfriend is very thoughtful."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b1.g.subj-forma",
+      "title": {
+        "vi": "Presente de subjuntivo: cách chia",
+        "en": "Forming the present subjunctive"
+      },
+      "pattern": "lấy ngôi yo hiện tại bỏ -o · -ar: -e, -es, -e, -emos, -éis, -en · -er/-ir: -a, -as, -a, -amos, -áis, -an",
+      "explain": {
+        "vi": "Đổi \"nguyên âm đối\": -ar nhận đuôi e, -er/-ir nhận đuôi a. tengo → tenga; conozco → conozca. Bất quy tắc: sea, esté, vaya, sepa, dé, haya.",
+        "en": "Start from the yo form and swap the vowel."
+      },
+      "examples": [
+        {
+          "text": "Quiero que vengas.",
+          "vi": "Mình muốn bạn đến.",
+          "en": "I want you to come."
+        },
+        {
+          "text": "Espero que estéis bien.",
+          "vi": "Mong các bạn khỏe.",
+          "en": "I hope you are well."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Quiero que me ",
+          "after": ".",
+          "answer": "llames",
+          "options": [
+            "llames",
+            "llamas",
+            "llamar"
+          ],
+          "vi": "Mình muốn bạn gọi mình.",
+          "en": "I want you to call me."
+        },
+        {
+          "type": "cloze",
+          "before": "Espero que ",
+          "after": " suerte.",
+          "answer": "tengas",
+          "options": [
+            "tengas",
+            "tienes",
+            "tendrás"
+          ],
+          "vi": "Chúc bạn may mắn.",
+          "en": "I hope you are lucky."
+        },
+        {
+          "type": "order",
+          "text": "Ojalá sea un buen día.",
+          "vi": "Mong là một ngày đẹp.",
+          "en": "I hope it is a good day."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.deseos",
+      "title": {
+        "vi": "Diễn tả mong muốn",
+        "en": "Expressing wishes"
+      },
+      "pattern": "querer / esperar / desear que + subjuntivo · ojalá + subjuntivo",
+      "explain": {
+        "vi": "Khi chủ ngữ hai vế khác nhau thì dùng \"que + subjuntivo\". Cùng chủ ngữ thì dùng nguyên mẫu: Quiero ir.",
+        "en": "Different subjects need que plus subjunctive."
+      },
+      "examples": [
+        {
+          "text": "Quiero dormir. Quiero que duermas.",
+          "vi": "Tôi muốn ngủ. Tôi muốn bạn ngủ.",
+          "en": "I want to sleep. I want you to sleep."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Mis padres quieren que yo ",
+          "after": " medicina.",
+          "answer": "estudie",
+          "options": [
+            "estudie",
+            "estudio",
+            "estudiar"
+          ],
+          "vi": "Bố mẹ muốn tôi học y.",
+          "en": "My parents want me to study medicine."
+        },
+        {
+          "type": "cloze",
+          "before": "Quiero ",
+          "after": " contigo.",
+          "answer": "viajar",
+          "options": [
+            "viajar",
+            "que viaje",
+            "viaje"
+          ],
+          "vi": "Mình muốn đi du lịch cùng bạn.",
+          "en": "I want to travel with you."
+        },
+        {
+          "type": "order",
+          "text": "Esperamos que os guste la casa.",
+          "vi": "Mong các bạn thích ngôi nhà.",
+          "en": "We hope you like the house."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.formulas",
+      "title": {
+        "vi": "Lời chúc",
+        "en": "Set good wishes"
+      },
+      "pattern": "Que + subjuntivo: ¡Que te mejores! ¡Que aproveche! ¡Que lo pases bien!",
+      "explain": {
+        "vi": "Bắt đầu bằng \"Que\" để chúc nhanh trong đời thường.",
+        "en": "Short wishes starting with que."
+      },
+      "examples": [
+        {
+          "text": "¡Que tengas un buen fin de semana!",
+          "vi": "Chúc cuối tuần vui!",
+          "en": "Have a nice weekend!"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "¿Estás enfermo? ¡Que te ",
+          "after": "!",
+          "answer": "mejores",
+          "options": [
+            "mejores",
+            "mejoras",
+            "mejorar"
+          ],
+          "vi": "Bạn ốm à? Mau khỏe nhé!",
+          "en": "Are you ill? Get well soon!"
+        },
+        {
+          "type": "order",
+          "text": "¡Que lo pases muy bien!",
+          "vi": "Chúc vui vẻ nhé!",
+          "en": "Have a great time!"
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b1.r.carta",
+      "title": {
+        "vi": "Bài đọc: Thư gửi người bạn sắp cưới",
+        "en": "Reading: A letter before a wedding"
+      },
+      "lines": [
+        {
+          "text": "Querida Inés: me alegro mucho de que te cases.",
+          "vi": "Inés thân mến: mừng là bạn sắp cưới.",
+          "en": "Dear Inés, I am so glad you are getting married."
+        },
+        {
+          "text": "Espero que seáis muy felices y que os respetéis siempre.",
+          "vi": "Mong hai bạn hạnh phúc và luôn tôn trọng nhau.",
+          "en": "I hope you will be very happy and always respect each other."
+        },
+        {
+          "text": "Ojalá tengáis paciencia en los días difíciles.",
+          "vi": "Mong hai bạn kiên nhẫn những ngày khó.",
+          "en": "I hope you will be patient on hard days."
+        },
+        {
+          "text": "Quiero que sepas que puedes contar conmigo.",
+          "vi": "Mình muốn bạn biết là có thể trông cậy ở mình.",
+          "en": "I want you to know you can count on me."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Người viết mong điều gì?",
+            "en": "What does the writer hope?"
+          },
+          "options": [
+            {
+              "vi": "Họ hạnh phúc",
+              "en": "That they are happy"
+            },
+            {
+              "vi": "Họ chuyển nhà",
+              "en": "That they move"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Người viết muốn Inés biết gì?",
+            "en": "What should Inés know?"
+          },
+          "options": [
+            {
+              "vi": "Có thể trông cậy bạn",
+              "en": "She can count on the writer"
+            },
+            {
+              "vi": "Bạn không đến được",
+              "en": "The writer cannot come"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

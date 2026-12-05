@@ -162,7 +162,7 @@
       "word": "averiarse",
       "vi": "bị hỏng máy",
       "en": "to break down",
-      "pos": "phrase",
+      "pos": "verb",
       "level": "B1",
       "examples": [
         {
@@ -171,7 +171,65 @@
           "en": "The car broke down on the motorway."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me averío",
+          "te averías",
+          "se avería",
+          "nos averiamos",
+          "os averiáis",
+          "se averían"
+        ],
+        "indefinido": [
+          "me averié",
+          "te averiaste",
+          "se averió",
+          "nos averiamos",
+          "os averiasteis",
+          "se averiaron"
+        ],
+        "imperfecto": [
+          "me averiaba",
+          "te averiabas",
+          "se averiaba",
+          "nos averiábamos",
+          "os averiabais",
+          "se averiaban"
+        ],
+        "perfecto": [
+          "me he averiado",
+          "te has averiado",
+          "se ha averiado",
+          "nos hemos averiado",
+          "os habéis averiado",
+          "se han averiado"
+        ],
+        "futuro": [
+          "me averiaré",
+          "te averiarás",
+          "se averiará",
+          "nos averiaremos",
+          "os averiaréis",
+          "se averiarán"
+        ],
+        "condicional": [
+          "me averiaría",
+          "te averiarías",
+          "se averiaría",
+          "nos averiaríamos",
+          "os averiaríais",
+          "se averiarían"
+        ],
+        "subjuntivo": [
+          "me averíe",
+          "te averíes",
+          "se averíe",
+          "nos averiemos",
+          "os averiéis",
+          "se averíen"
+        ]
+      }
     },
     {
       "id": "es.b1.averia",
@@ -363,7 +421,7 @@
       "word": "pincharse",
       "vi": "bị thủng lốp",
       "en": "to get punctured",
-      "pos": "phrase",
+      "pos": "verb",
       "level": "B1",
       "examples": [
         {
@@ -372,7 +430,65 @@
           "en": "We got a flat tyre."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me pincho",
+          "te pinchas",
+          "se pincha",
+          "nos pinchamos",
+          "os pincháis",
+          "se pinchan"
+        ],
+        "indefinido": [
+          "me pinché",
+          "te pinchaste",
+          "se pinchó",
+          "nos pinchamos",
+          "os pinchasteis",
+          "se pincharon"
+        ],
+        "imperfecto": [
+          "me pinchaba",
+          "te pinchabas",
+          "se pinchaba",
+          "nos pinchábamos",
+          "os pinchabais",
+          "se pinchaban"
+        ],
+        "perfecto": [
+          "me he pinchado",
+          "te has pinchado",
+          "se ha pinchado",
+          "nos hemos pinchado",
+          "os habéis pinchado",
+          "se han pinchado"
+        ],
+        "futuro": [
+          "me pincharé",
+          "te pincharás",
+          "se pinchará",
+          "nos pincharemos",
+          "os pincharéis",
+          "se pincharán"
+        ],
+        "condicional": [
+          "me pincharía",
+          "te pincharías",
+          "se pincharía",
+          "nos pincharíamos",
+          "os pincharíais",
+          "se pincharían"
+        ],
+        "subjuntivo": [
+          "me pinche",
+          "te pinches",
+          "se pinche",
+          "nos pinchemos",
+          "os pinchéis",
+          "se pinchen"
+        ]
+      }
     },
     {
       "id": "es.b1.grua",
@@ -1695,7 +1811,7 @@
       "word": "orientarse",
       "vi": "định hướng",
       "en": "to find one's way",
-      "pos": "phrase",
+      "pos": "verb",
       "level": "B1",
       "examples": [
         {
@@ -1704,7 +1820,65 @@
           "en": "I could not find my way there."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me oriento",
+          "te orientas",
+          "se orienta",
+          "nos orientamos",
+          "os orientáis",
+          "se orientan"
+        ],
+        "indefinido": [
+          "me orienté",
+          "te orientaste",
+          "se orientó",
+          "nos orientamos",
+          "os orientasteis",
+          "se orientaron"
+        ],
+        "imperfecto": [
+          "me orientaba",
+          "te orientabas",
+          "se orientaba",
+          "nos orientábamos",
+          "os orientabais",
+          "se orientaban"
+        ],
+        "perfecto": [
+          "me he orientado",
+          "te has orientado",
+          "se ha orientado",
+          "nos hemos orientado",
+          "os habéis orientado",
+          "se han orientado"
+        ],
+        "futuro": [
+          "me orientaré",
+          "te orientarás",
+          "se orientará",
+          "nos orientaremos",
+          "os orientaréis",
+          "se orientarán"
+        ],
+        "condicional": [
+          "me orientaría",
+          "te orientarías",
+          "se orientaría",
+          "nos orientaríamos",
+          "os orientaríais",
+          "se orientarían"
+        ],
+        "subjuntivo": [
+          "me oriente",
+          "te orientes",
+          "se oriente",
+          "nos orientemos",
+          "os orientéis",
+          "se orienten"
+        ]
+      }
     },
     {
       "id": "es.b1.desconocido",
@@ -1776,7 +1950,7 @@
     },
     {
       "id": "es.b1.nada-mas",
-      "conceptId": "es-b1-nada-mas",
+      "conceptId": "es-b1-en-cuanto",
       "word": "nada más",
       "vi": "vừa ... xong",
       "en": "as soon as",
@@ -2344,7 +2518,7 @@
       "word": "descuidarse",
       "vi": "lơ là",
       "en": "to be careless",
-      "pos": "phrase",
+      "pos": "verb",
       "level": "B1",
       "examples": [
         {
@@ -2353,7 +2527,65 @@
           "en": "I let my guard down for a moment."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me descuido",
+          "te descuidas",
+          "se descuida",
+          "nos descuidamos",
+          "os descuidáis",
+          "se descuidan"
+        ],
+        "indefinido": [
+          "me descuidé",
+          "te descuidaste",
+          "se descuidó",
+          "nos descuidamos",
+          "os descuidasteis",
+          "se descuidaron"
+        ],
+        "imperfecto": [
+          "me descuidaba",
+          "te descuidabas",
+          "se descuidaba",
+          "nos descuidábamos",
+          "os descuidabais",
+          "se descuidaban"
+        ],
+        "perfecto": [
+          "me he descuidado",
+          "te has descuidado",
+          "se ha descuidado",
+          "nos hemos descuidado",
+          "os habéis descuidado",
+          "se han descuidado"
+        ],
+        "futuro": [
+          "me descuidaré",
+          "te descuidarás",
+          "se descuidará",
+          "nos descuidaremos",
+          "os descuidaréis",
+          "se descuidarán"
+        ],
+        "condicional": [
+          "me descuidaría",
+          "te descuidarías",
+          "se descuidaría",
+          "nos descuidaríamos",
+          "os descuidaríais",
+          "se descuidarían"
+        ],
+        "subjuntivo": [
+          "me descuide",
+          "te descuides",
+          "se descuide",
+          "nos descuidemos",
+          "os descuidéis",
+          "se descuiden"
+        ]
+      }
     },
     {
       "id": "es.b1.arruinar",

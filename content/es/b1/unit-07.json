@@ -1,0 +1,2476 @@
+{
+  "id": "es.b1.u07",
+  "lang": "es",
+  "level": "B1",
+  "unit": 7,
+  "title": {
+    "vi": "Sống khỏe",
+    "en": "Living well"
+  },
+  "words": [
+    {
+      "id": "es.b1.habito",
+      "conceptId": "es-b1-habito",
+      "word": "hábito",
+      "vi": "thói quen",
+      "en": "habit",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es importante que tengas buenos hábitos.",
+          "vi": "Quan trọng là bạn có thói quen tốt.",
+          "en": "It is important to have good habits."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.alimentacion",
+      "conceptId": "es-b1-alimentacion",
+      "word": "alimentación",
+      "vi": "sự ăn uống",
+      "en": "diet, nutrition",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Cuida tu alimentación.",
+          "vi": "Chú ý ăn uống.",
+          "en": "Watch your diet."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.alimento",
+      "conceptId": "es-b1-alimento",
+      "word": "alimento",
+      "vi": "thực phẩm",
+      "en": "food item",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Son alimentos naturales.",
+          "vi": "Đó là thực phẩm tự nhiên.",
+          "en": "They are natural foods."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.alimentarse",
+      "conceptId": "es-b1-alimentarse",
+      "word": "alimentarse",
+      "vi": "ăn uống nuôi cơ thể",
+      "en": "to feed oneself",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Debes alimentarte mejor.",
+          "vi": "Bạn nên ăn uống tốt hơn.",
+          "en": "You should eat better."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me alimento",
+          "te alimentas",
+          "se alimenta",
+          "nos alimentamos",
+          "os alimentáis",
+          "se alimentan"
+        ],
+        "indefinido": [
+          "me alimenté",
+          "te alimentaste",
+          "se alimentó",
+          "nos alimentamos",
+          "os alimentasteis",
+          "se alimentaron"
+        ],
+        "imperfecto": [
+          "me alimentaba",
+          "te alimentabas",
+          "se alimentaba",
+          "nos alimentábamos",
+          "os alimentabais",
+          "se alimentaban"
+        ],
+        "perfecto": [
+          "me he alimentado",
+          "te has alimentado",
+          "se ha alimentado",
+          "nos hemos alimentado",
+          "os habéis alimentado",
+          "se han alimentado"
+        ],
+        "futuro": [
+          "me alimentaré",
+          "te alimentarás",
+          "se alimentará",
+          "nos alimentaremos",
+          "os alimentaréis",
+          "se alimentarán"
+        ],
+        "condicional": [
+          "me alimentaría",
+          "te alimentarías",
+          "se alimentaría",
+          "nos alimentaríamos",
+          "os alimentaríais",
+          "se alimentarían"
+        ],
+        "subjuntivo": [
+          "me alimente",
+          "te alimentes",
+          "se alimente",
+          "nos alimentemos",
+          "os alimentéis",
+          "se alimenten"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.nutritivo",
+      "conceptId": "es-b1-nutritivo",
+      "word": "nutritivo",
+      "vi": "bổ dưỡng",
+      "en": "nutritious",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Las lentejas son nutritivas.",
+          "vi": "Đậu lăng bổ.",
+          "en": "Lentils are nutritious."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.saludable",
+      "conceptId": "es-b1-saludable",
+      "word": "saludable",
+      "vi": "lành mạnh",
+      "en": "healthy",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Llevo una vida saludable.",
+          "vi": "Tôi sống lành mạnh.",
+          "en": "I lead a healthy life."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.perjudicial",
+      "conceptId": "es-b1-perjudicial",
+      "word": "perjudicial",
+      "vi": "có hại",
+      "en": "harmful",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Fumar es perjudicial.",
+          "vi": "Hút thuốc có hại.",
+          "en": "Smoking is harmful."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.perjudicar",
+      "conceptId": "es-b1-perjudicar",
+      "word": "perjudicar",
+      "vi": "gây hại",
+      "en": "to harm",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El estrés perjudica la salud.",
+          "vi": "Căng thẳng hại sức khỏe.",
+          "en": "Stress harms your health."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "perjudico",
+          "perjudicas",
+          "perjudica",
+          "perjudicamos",
+          "perjudicáis",
+          "perjudican"
+        ],
+        "indefinido": [
+          "perjudiqué",
+          "perjudicaste",
+          "perjudicó",
+          "perjudicamos",
+          "perjudicasteis",
+          "perjudicaron"
+        ],
+        "imperfecto": [
+          "perjudicaba",
+          "perjudicabas",
+          "perjudicaba",
+          "perjudicábamos",
+          "perjudicabais",
+          "perjudicaban"
+        ],
+        "perfecto": [
+          "he perjudicado",
+          "has perjudicado",
+          "ha perjudicado",
+          "hemos perjudicado",
+          "habéis perjudicado",
+          "han perjudicado"
+        ],
+        "futuro": [
+          "perjudicaré",
+          "perjudicarás",
+          "perjudicará",
+          "perjudicaremos",
+          "perjudicaréis",
+          "perjudicarán"
+        ],
+        "condicional": [
+          "perjudicaría",
+          "perjudicarías",
+          "perjudicaría",
+          "perjudicaríamos",
+          "perjudicaríais",
+          "perjudicarían"
+        ],
+        "subjuntivo": [
+          "perjudique",
+          "perjudiques",
+          "perjudique",
+          "perjudiquemos",
+          "perjudiquéis",
+          "perjudiquen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.beneficiar",
+      "conceptId": "es-b1-beneficiar",
+      "word": "beneficiar",
+      "vi": "có lợi cho",
+      "en": "to benefit",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Caminar beneficia al corazón.",
+          "vi": "Đi bộ tốt cho tim.",
+          "en": "Walking benefits the heart."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "beneficio",
+          "beneficias",
+          "beneficia",
+          "beneficiamos",
+          "beneficiáis",
+          "benefician"
+        ],
+        "indefinido": [
+          "beneficié",
+          "beneficiaste",
+          "benefició",
+          "beneficiamos",
+          "beneficiasteis",
+          "beneficiaron"
+        ],
+        "imperfecto": [
+          "beneficiaba",
+          "beneficiabas",
+          "beneficiaba",
+          "beneficiábamos",
+          "beneficiabais",
+          "beneficiaban"
+        ],
+        "perfecto": [
+          "he beneficiado",
+          "has beneficiado",
+          "ha beneficiado",
+          "hemos beneficiado",
+          "habéis beneficiado",
+          "han beneficiado"
+        ],
+        "futuro": [
+          "beneficiaré",
+          "beneficiarás",
+          "beneficiará",
+          "beneficiaremos",
+          "beneficiaréis",
+          "beneficiarán"
+        ],
+        "condicional": [
+          "beneficiaría",
+          "beneficiarías",
+          "beneficiaría",
+          "beneficiaríamos",
+          "beneficiaríais",
+          "beneficiarían"
+        ],
+        "subjuntivo": [
+          "beneficie",
+          "beneficies",
+          "beneficie",
+          "beneficiemos",
+          "beneficiéis",
+          "beneficien"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.vitamina",
+      "conceptId": "es-b1-vitamina",
+      "word": "vitamina",
+      "vi": "vitamin",
+      "en": "vitamin",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La fruta tiene vitaminas.",
+          "vi": "Trái cây có vitamin.",
+          "en": "Fruit has vitamins."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.proteina",
+      "conceptId": "es-b1-proteina",
+      "word": "proteína",
+      "vi": "chất đạm",
+      "en": "protein",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El huevo tiene proteínas.",
+          "vi": "Trứng có đạm.",
+          "en": "Eggs contain protein."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.grasa",
+      "conceptId": "es-b1-grasa",
+      "word": "grasa",
+      "vi": "chất béo",
+      "en": "fat",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Evita la grasa.",
+          "vi": "Tránh chất béo.",
+          "en": "Avoid fat."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.fibra",
+      "conceptId": "es-b1-fibra",
+      "word": "fibra",
+      "vi": "chất xơ",
+      "en": "fibre",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La verdura aporta fibra.",
+          "vi": "Rau cung cấp chất xơ.",
+          "en": "Vegetables provide fibre."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.legumbre",
+      "conceptId": "es-b1-legumbre",
+      "word": "legumbre",
+      "vi": "các loại đậu",
+      "en": "pulse, legume",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Come legumbres dos veces por semana.",
+          "vi": "Ăn đậu hai lần một tuần.",
+          "en": "Eat pulses twice a week."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.cereal",
+      "conceptId": "es-b1-cereal",
+      "word": "cereal",
+      "vi": "ngũ cốc",
+      "en": "cereal, grain",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Desayuno cereales.",
+          "vi": "Tôi ăn ngũ cốc buổi sáng.",
+          "en": "I have cereal for breakfast."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.vegetariano",
+      "conceptId": "es-b1-vegetariano",
+      "word": "vegetariano",
+      "vi": "ăn chay",
+      "en": "vegetarian",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Soy vegetariano.",
+          "vi": "Tôi ăn chay.",
+          "en": "I am vegetarian."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.apetito",
+      "conceptId": "es-b1-apetito",
+      "word": "apetito",
+      "vi": "sự thèm ăn",
+      "en": "appetite",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No tengo apetito.",
+          "vi": "Tôi không thèm ăn.",
+          "en": "I have no appetite."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.peso",
+      "conceptId": "es-b1-peso",
+      "word": "peso",
+      "vi": "cân nặng; đồng peso",
+      "en": "weight; peso",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "He perdido peso.",
+          "vi": "Tôi sụt cân.",
+          "en": "I have lost weight."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.obesidad",
+      "conceptId": "es-b1-obesidad",
+      "word": "obesidad",
+      "vi": "béo phì",
+      "en": "obesity",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La obesidad aumenta.",
+          "vi": "Béo phì gia tăng.",
+          "en": "Obesity is rising."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.sedentario",
+      "conceptId": "es-b1-sedentario",
+      "word": "sedentario",
+      "vi": "ít vận động",
+      "en": "sedentary",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mi vida es muy sedentaria.",
+          "vi": "Tôi ít vận động.",
+          "en": "My life is very sedentary."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.ejercicio",
+      "conceptId": "es-b1-ejercicio",
+      "word": "ejercicio",
+      "vi": "bài tập, sự tập luyện",
+      "en": "exercise",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Te aconsejo que hagas ejercicio.",
+          "vi": "Mình khuyên bạn tập thể dục.",
+          "en": "I advise you to exercise."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.entrenar",
+      "conceptId": "es-b1-entrenar",
+      "word": "entrenar",
+      "vi": "tập luyện",
+      "en": "to train",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Entreno tres días a la semana.",
+          "vi": "Tôi tập ba ngày một tuần.",
+          "en": "I train three days a week."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "entreno",
+          "entrenas",
+          "entrena",
+          "entrenamos",
+          "entrenáis",
+          "entrenan"
+        ],
+        "indefinido": [
+          "entrené",
+          "entrenaste",
+          "entrenó",
+          "entrenamos",
+          "entrenasteis",
+          "entrenaron"
+        ],
+        "imperfecto": [
+          "entrenaba",
+          "entrenabas",
+          "entrenaba",
+          "entrenábamos",
+          "entrenabais",
+          "entrenaban"
+        ],
+        "perfecto": [
+          "he entrenado",
+          "has entrenado",
+          "ha entrenado",
+          "hemos entrenado",
+          "habéis entrenado",
+          "han entrenado"
+        ],
+        "futuro": [
+          "entrenaré",
+          "entrenarás",
+          "entrenará",
+          "entrenaremos",
+          "entrenaréis",
+          "entrenarán"
+        ],
+        "condicional": [
+          "entrenaría",
+          "entrenarías",
+          "entrenaría",
+          "entrenaríamos",
+          "entrenaríais",
+          "entrenarían"
+        ],
+        "subjuntivo": [
+          "entrene",
+          "entrenes",
+          "entrene",
+          "entrenemos",
+          "entrenéis",
+          "entrenen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.entrenamiento",
+      "conceptId": "es-b1-entrenamiento",
+      "word": "entrenamiento",
+      "vi": "buổi tập",
+      "en": "training session",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El entrenamiento fue duro.",
+          "vi": "Buổi tập nặng.",
+          "en": "The training was hard."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.entrenador",
+      "conceptId": "zh-jiaolian",
+      "word": "entrenador",
+      "vi": "huấn luyện viên",
+      "en": "coach",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El entrenador nos exige mucho.",
+          "vi": "Huấn luyện viên đòi hỏi cao.",
+          "en": "The coach demands a lot."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.calentamiento",
+      "conceptId": "es-b1-calentamiento",
+      "word": "calentamiento",
+      "vi": "khởi động; sự nóng lên",
+      "en": "warm-up; warming",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Haz un calentamiento antes.",
+          "vi": "Khởi động trước đã.",
+          "en": "Do a warm-up first."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.estirar",
+      "conceptId": "es-b1-estirar",
+      "word": "estirar",
+      "vi": "kéo giãn",
+      "en": "to stretch",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Estira las piernas.",
+          "vi": "Giãn chân ra.",
+          "en": "Stretch your legs."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "estiro",
+          "estiras",
+          "estira",
+          "estiramos",
+          "estiráis",
+          "estiran"
+        ],
+        "indefinido": [
+          "estiré",
+          "estiraste",
+          "estiró",
+          "estiramos",
+          "estirasteis",
+          "estiraron"
+        ],
+        "imperfecto": [
+          "estiraba",
+          "estirabas",
+          "estiraba",
+          "estirábamos",
+          "estirabais",
+          "estiraban"
+        ],
+        "perfecto": [
+          "he estirado",
+          "has estirado",
+          "ha estirado",
+          "hemos estirado",
+          "habéis estirado",
+          "han estirado"
+        ],
+        "futuro": [
+          "estiraré",
+          "estirarás",
+          "estirará",
+          "estiraremos",
+          "estiraréis",
+          "estirarán"
+        ],
+        "condicional": [
+          "estiraría",
+          "estirarías",
+          "estiraría",
+          "estiraríamos",
+          "estiraríais",
+          "estirarían"
+        ],
+        "subjuntivo": [
+          "estire",
+          "estires",
+          "estire",
+          "estiremos",
+          "estiréis",
+          "estiren"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.respirar",
+      "conceptId": "es-b1-respirar",
+      "word": "respirar",
+      "vi": "thở",
+      "en": "to breathe",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Respira hondo.",
+          "vi": "Hít thở sâu.",
+          "en": "Breathe deeply."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "respiro",
+          "respiras",
+          "respira",
+          "respiramos",
+          "respiráis",
+          "respiran"
+        ],
+        "indefinido": [
+          "respiré",
+          "respiraste",
+          "respiró",
+          "respiramos",
+          "respirasteis",
+          "respiraron"
+        ],
+        "imperfecto": [
+          "respiraba",
+          "respirabas",
+          "respiraba",
+          "respirábamos",
+          "respirabais",
+          "respiraban"
+        ],
+        "perfecto": [
+          "he respirado",
+          "has respirado",
+          "ha respirado",
+          "hemos respirado",
+          "habéis respirado",
+          "han respirado"
+        ],
+        "futuro": [
+          "respiraré",
+          "respirarás",
+          "respirará",
+          "respiraremos",
+          "respiraréis",
+          "respirarán"
+        ],
+        "condicional": [
+          "respiraría",
+          "respirarías",
+          "respiraría",
+          "respiraríamos",
+          "respiraríais",
+          "respirarían"
+        ],
+        "subjuntivo": [
+          "respire",
+          "respires",
+          "respire",
+          "respiremos",
+          "respiréis",
+          "respiren"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.respiracion",
+      "conceptId": "es-b1-respiracion",
+      "word": "respiración",
+      "vi": "hơi thở",
+      "en": "breathing",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Controla la respiración.",
+          "vi": "Điều hòa hơi thở.",
+          "en": "Control your breathing."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.relajarse",
+      "conceptId": "zh-fangsong",
+      "word": "relajarse",
+      "vi": "thư giãn",
+      "en": "to relax",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Te recomiendo que te relajes.",
+          "vi": "Mình khuyên bạn thư giãn.",
+          "en": "I recommend you relax."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me relajo",
+          "te relajas",
+          "se relaja",
+          "nos relajamos",
+          "os relajáis",
+          "se relajan"
+        ],
+        "indefinido": [
+          "me relajé",
+          "te relajaste",
+          "se relajó",
+          "nos relajamos",
+          "os relajasteis",
+          "se relajaron"
+        ],
+        "imperfecto": [
+          "me relajaba",
+          "te relajabas",
+          "se relajaba",
+          "nos relajábamos",
+          "os relajabais",
+          "se relajaban"
+        ],
+        "perfecto": [
+          "me he relajado",
+          "te has relajado",
+          "se ha relajado",
+          "nos hemos relajado",
+          "os habéis relajado",
+          "se han relajado"
+        ],
+        "futuro": [
+          "me relajaré",
+          "te relajarás",
+          "se relajará",
+          "nos relajaremos",
+          "os relajaréis",
+          "se relajarán"
+        ],
+        "condicional": [
+          "me relajaría",
+          "te relajarías",
+          "se relajaría",
+          "nos relajaríamos",
+          "os relajaríais",
+          "se relajarían"
+        ],
+        "subjuntivo": [
+          "me relaje",
+          "te relajes",
+          "se relaje",
+          "nos relajemos",
+          "os relajéis",
+          "se relajen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.meditar",
+      "conceptId": "es-b1-meditar",
+      "word": "meditar",
+      "vi": "thiền",
+      "en": "to meditate",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Medito cada mañana.",
+          "vi": "Sáng nào tôi cũng thiền.",
+          "en": "I meditate every morning."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "medito",
+          "meditas",
+          "medita",
+          "meditamos",
+          "meditáis",
+          "meditan"
+        ],
+        "indefinido": [
+          "medité",
+          "meditaste",
+          "meditó",
+          "meditamos",
+          "meditasteis",
+          "meditaron"
+        ],
+        "imperfecto": [
+          "meditaba",
+          "meditabas",
+          "meditaba",
+          "meditábamos",
+          "meditabais",
+          "meditaban"
+        ],
+        "perfecto": [
+          "he meditado",
+          "has meditado",
+          "ha meditado",
+          "hemos meditado",
+          "habéis meditado",
+          "han meditado"
+        ],
+        "futuro": [
+          "meditaré",
+          "meditarás",
+          "meditará",
+          "meditaremos",
+          "meditaréis",
+          "meditarán"
+        ],
+        "condicional": [
+          "meditaría",
+          "meditarías",
+          "meditaría",
+          "meditaríamos",
+          "meditaríais",
+          "meditarían"
+        ],
+        "subjuntivo": [
+          "medite",
+          "medites",
+          "medite",
+          "meditemos",
+          "meditéis",
+          "mediten"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.suenyo-reparador",
+      "conceptId": "es-b1-suenyo-reparador",
+      "word": "sueño reparador",
+      "vi": "giấc ngủ phục hồi",
+      "en": "restful sleep",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Necesitas un sueño reparador.",
+          "vi": "Bạn cần ngủ cho lại sức.",
+          "en": "You need restful sleep."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.insomnio",
+      "conceptId": "es-b1-insomnio",
+      "word": "insomnio",
+      "vi": "chứng mất ngủ",
+      "en": "insomnia",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Padezco insomnio.",
+          "vi": "Tôi bị mất ngủ.",
+          "en": "I suffer from insomnia."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.trasnochar",
+      "conceptId": "es-b1-trasnochar",
+      "word": "trasnochar",
+      "vi": "thức khuya",
+      "en": "to stay up late",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No conviene trasnochar.",
+          "vi": "Không nên thức khuya.",
+          "en": "It is not a good idea to stay up late."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "trasnocho",
+          "trasnochas",
+          "trasnocha",
+          "trasnochamos",
+          "trasnocháis",
+          "trasnochan"
+        ],
+        "indefinido": [
+          "trasnoché",
+          "trasnochaste",
+          "trasnochó",
+          "trasnochamos",
+          "trasnochasteis",
+          "trasnocharon"
+        ],
+        "imperfecto": [
+          "trasnochaba",
+          "trasnochabas",
+          "trasnochaba",
+          "trasnochábamos",
+          "trasnochabais",
+          "trasnochaban"
+        ],
+        "perfecto": [
+          "he trasnochado",
+          "has trasnochado",
+          "ha trasnochado",
+          "hemos trasnochado",
+          "habéis trasnochado",
+          "han trasnochado"
+        ],
+        "futuro": [
+          "trasnocharé",
+          "trasnocharás",
+          "trasnochará",
+          "trasnocharemos",
+          "trasnocharéis",
+          "trasnocharán"
+        ],
+        "condicional": [
+          "trasnocharía",
+          "trasnocharías",
+          "trasnocharía",
+          "trasnocharíamos",
+          "trasnocharíais",
+          "trasnocharían"
+        ],
+        "subjuntivo": [
+          "trasnoche",
+          "trasnoches",
+          "trasnoche",
+          "trasnochemos",
+          "trasnochéis",
+          "trasnochen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.madrugar",
+      "conceptId": "es-b1-madrugar",
+      "word": "madrugar",
+      "vi": "dậy sớm",
+      "en": "to get up early",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Odio madrugar.",
+          "vi": "Tôi ghét dậy sớm.",
+          "en": "I hate getting up early."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "madrugo",
+          "madrugas",
+          "madruga",
+          "madrugamos",
+          "madrugáis",
+          "madrugan"
+        ],
+        "indefinido": [
+          "madrugué",
+          "madrugaste",
+          "madrugó",
+          "madrugamos",
+          "madrugasteis",
+          "madrugaron"
+        ],
+        "imperfecto": [
+          "madrugaba",
+          "madrugabas",
+          "madrugaba",
+          "madrugábamos",
+          "madrugabais",
+          "madrugaban"
+        ],
+        "perfecto": [
+          "he madrugado",
+          "has madrugado",
+          "ha madrugado",
+          "hemos madrugado",
+          "habéis madrugado",
+          "han madrugado"
+        ],
+        "futuro": [
+          "madrugaré",
+          "madrugarás",
+          "madrugará",
+          "madrugaremos",
+          "madrugaréis",
+          "madrugarán"
+        ],
+        "condicional": [
+          "madrugaría",
+          "madrugarías",
+          "madrugaría",
+          "madrugaríamos",
+          "madrugaríais",
+          "madrugarían"
+        ],
+        "subjuntivo": [
+          "madrugue",
+          "madrugues",
+          "madrugue",
+          "madruguemos",
+          "madruguéis",
+          "madruguen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.agujetas",
+      "conceptId": "es-b1-agujetas",
+      "word": "agujetas",
+      "vi": "đau cơ sau tập",
+      "en": "muscle soreness",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tengo agujetas.",
+          "vi": "Tôi đau cơ.",
+          "en": "My muscles are sore."
+        }
+      ],
+      "needsReview": true,
+      "article": "las",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.lesion",
+      "conceptId": "es-b1-lesion",
+      "word": "lesión",
+      "vi": "chấn thương",
+      "en": "injury",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Sufrió una lesión.",
+          "vi": "Anh bị chấn thương.",
+          "en": "He suffered an injury."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.lesionarse",
+      "conceptId": "es-b1-lesionarse",
+      "word": "lesionarse",
+      "vi": "bị chấn thương",
+      "en": "to get injured",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Se lesionó jugando.",
+          "vi": "Cậu chấn thương khi chơi.",
+          "en": "He got injured playing."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me lesiono",
+          "te lesionas",
+          "se lesiona",
+          "nos lesionamos",
+          "os lesionáis",
+          "se lesionan"
+        ],
+        "indefinido": [
+          "me lesioné",
+          "te lesionaste",
+          "se lesionó",
+          "nos lesionamos",
+          "os lesionasteis",
+          "se lesionaron"
+        ],
+        "imperfecto": [
+          "me lesionaba",
+          "te lesionabas",
+          "se lesionaba",
+          "nos lesionábamos",
+          "os lesionabais",
+          "se lesionaban"
+        ],
+        "perfecto": [
+          "me he lesionado",
+          "te has lesionado",
+          "se ha lesionado",
+          "nos hemos lesionado",
+          "os habéis lesionado",
+          "se han lesionado"
+        ],
+        "futuro": [
+          "me lesionaré",
+          "te lesionarás",
+          "se lesionará",
+          "nos lesionaremos",
+          "os lesionaréis",
+          "se lesionarán"
+        ],
+        "condicional": [
+          "me lesionaría",
+          "te lesionarías",
+          "se lesionaría",
+          "nos lesionaríamos",
+          "os lesionaríais",
+          "se lesionarían"
+        ],
+        "subjuntivo": [
+          "me lesione",
+          "te lesiones",
+          "se lesione",
+          "nos lesionemos",
+          "os lesionéis",
+          "se lesionen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.padecer",
+      "conceptId": "es-b1-padecer",
+      "word": "padecer",
+      "vi": "mắc, chịu (bệnh)",
+      "en": "to suffer from",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Padece asma.",
+          "vi": "Anh bị hen.",
+          "en": "He suffers from asthma."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "padezco",
+          "padeces",
+          "padece",
+          "padecemos",
+          "padecéis",
+          "padecen"
+        ],
+        "indefinido": [
+          "padecí",
+          "padeciste",
+          "padeció",
+          "padecimos",
+          "padecisteis",
+          "padecieron"
+        ],
+        "imperfecto": [
+          "padecía",
+          "padecías",
+          "padecía",
+          "padecíamos",
+          "padecíais",
+          "padecían"
+        ],
+        "perfecto": [
+          "he padecido",
+          "has padecido",
+          "ha padecido",
+          "hemos padecido",
+          "habéis padecido",
+          "han padecido"
+        ],
+        "futuro": [
+          "padeceré",
+          "padecerás",
+          "padecerá",
+          "padeceremos",
+          "padeceréis",
+          "padecerán"
+        ],
+        "condicional": [
+          "padecería",
+          "padecerías",
+          "padecería",
+          "padeceríamos",
+          "padeceríais",
+          "padecerían"
+        ],
+        "subjuntivo": [
+          "padezca",
+          "padezcas",
+          "padezca",
+          "padezcamos",
+          "padezcáis",
+          "padezcan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.sufrir",
+      "conceptId": "es-b1-sufrir",
+      "word": "sufrir",
+      "vi": "chịu đựng, đau khổ",
+      "en": "to suffer",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Sufrió mucho.",
+          "vi": "Bà đau khổ nhiều.",
+          "en": "She suffered a lot."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "sufro",
+          "sufres",
+          "sufre",
+          "sufrimos",
+          "sufrís",
+          "sufren"
+        ],
+        "indefinido": [
+          "sufrí",
+          "sufriste",
+          "sufrió",
+          "sufrimos",
+          "sufristeis",
+          "sufrieron"
+        ],
+        "imperfecto": [
+          "sufría",
+          "sufrías",
+          "sufría",
+          "sufríamos",
+          "sufríais",
+          "sufrían"
+        ],
+        "perfecto": [
+          "he sufrido",
+          "has sufrido",
+          "ha sufrido",
+          "hemos sufrido",
+          "habéis sufrido",
+          "han sufrido"
+        ],
+        "futuro": [
+          "sufriré",
+          "sufrirás",
+          "sufrirá",
+          "sufriremos",
+          "sufriréis",
+          "sufrirán"
+        ],
+        "condicional": [
+          "sufriría",
+          "sufrirías",
+          "sufriría",
+          "sufriríamos",
+          "sufriríais",
+          "sufrirían"
+        ],
+        "subjuntivo": [
+          "sufra",
+          "sufras",
+          "sufra",
+          "suframos",
+          "sufráis",
+          "sufran"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.enfermedad",
+      "conceptId": "es-b1-enfermedad",
+      "word": "enfermedad",
+      "vi": "bệnh tật",
+      "en": "illness",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es una enfermedad común.",
+          "vi": "Đó là bệnh phổ biến.",
+          "en": "It is a common illness."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.contagiar",
+      "conceptId": "es-b1-contagiar",
+      "word": "contagiar",
+      "vi": "lây (bệnh)",
+      "en": "to infect",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No quiero contagiarte.",
+          "vi": "Mình không muốn lây cho bạn.",
+          "en": "I do not want to infect you."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "contagio",
+          "contagias",
+          "contagia",
+          "contagiamos",
+          "contagiáis",
+          "contagian"
+        ],
+        "indefinido": [
+          "contagié",
+          "contagiaste",
+          "contagió",
+          "contagiamos",
+          "contagiasteis",
+          "contagiaron"
+        ],
+        "imperfecto": [
+          "contagiaba",
+          "contagiabas",
+          "contagiaba",
+          "contagiábamos",
+          "contagiabais",
+          "contagiaban"
+        ],
+        "perfecto": [
+          "he contagiado",
+          "has contagiado",
+          "ha contagiado",
+          "hemos contagiado",
+          "habéis contagiado",
+          "han contagiado"
+        ],
+        "futuro": [
+          "contagiaré",
+          "contagiarás",
+          "contagiará",
+          "contagiaremos",
+          "contagiaréis",
+          "contagiarán"
+        ],
+        "condicional": [
+          "contagiaría",
+          "contagiarías",
+          "contagiaría",
+          "contagiaríamos",
+          "contagiaríais",
+          "contagiarían"
+        ],
+        "subjuntivo": [
+          "contagie",
+          "contagies",
+          "contagie",
+          "contagiemos",
+          "contagiéis",
+          "contagien"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.contagio",
+      "conceptId": "es-b1-contagio",
+      "word": "contagio",
+      "vi": "sự lây nhiễm",
+      "en": "contagion",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Evita el contagio.",
+          "vi": "Tránh lây nhiễm.",
+          "en": "Avoid contagion."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.prevenir",
+      "conceptId": "es-b1-prevenir",
+      "word": "prevenir",
+      "vi": "phòng ngừa",
+      "en": "to prevent",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es mejor prevenir que curar.",
+          "vi": "Phòng hơn chữa.",
+          "en": "Prevention is better than cure."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "prevengo",
+          "previenes",
+          "previene",
+          "prevenimos",
+          "prevenís",
+          "previenen"
+        ],
+        "indefinido": [
+          "previne",
+          "previniste",
+          "previno",
+          "previnimos",
+          "previnisteis",
+          "previnieron"
+        ],
+        "imperfecto": [
+          "prevenía",
+          "prevenías",
+          "prevenía",
+          "preveníamos",
+          "preveníais",
+          "prevenían"
+        ],
+        "perfecto": [
+          "he prevenido",
+          "has prevenido",
+          "ha prevenido",
+          "hemos prevenido",
+          "habéis prevenido",
+          "han prevenido"
+        ],
+        "futuro": [
+          "prevendré",
+          "prevendrás",
+          "prevendrá",
+          "prevendremos",
+          "prevendréis",
+          "prevendrán"
+        ],
+        "condicional": [
+          "prevendría",
+          "prevendrías",
+          "prevendría",
+          "prevendríamos",
+          "prevendríais",
+          "prevendrían"
+        ],
+        "subjuntivo": [
+          "prevenga",
+          "prevengas",
+          "prevenga",
+          "prevengamos",
+          "prevengáis",
+          "prevengan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.prevencion",
+      "conceptId": "es-b1-prevencion",
+      "word": "prevención",
+      "vi": "sự phòng ngừa",
+      "en": "prevention",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La prevención salva vidas.",
+          "vi": "Phòng ngừa cứu người.",
+          "en": "Prevention saves lives."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.curar",
+      "conceptId": "es-b1-curar",
+      "word": "curar",
+      "vi": "chữa khỏi",
+      "en": "to cure",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El médico me curó.",
+          "vi": "Bác sĩ chữa khỏi cho tôi.",
+          "en": "The doctor cured me."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "curo",
+          "curas",
+          "cura",
+          "curamos",
+          "curáis",
+          "curan"
+        ],
+        "indefinido": [
+          "curé",
+          "curaste",
+          "curó",
+          "curamos",
+          "curasteis",
+          "curaron"
+        ],
+        "imperfecto": [
+          "curaba",
+          "curabas",
+          "curaba",
+          "curábamos",
+          "curabais",
+          "curaban"
+        ],
+        "perfecto": [
+          "he curado",
+          "has curado",
+          "ha curado",
+          "hemos curado",
+          "habéis curado",
+          "han curado"
+        ],
+        "futuro": [
+          "curaré",
+          "curarás",
+          "curará",
+          "curaremos",
+          "curaréis",
+          "curarán"
+        ],
+        "condicional": [
+          "curaría",
+          "curarías",
+          "curaría",
+          "curaríamos",
+          "curaríais",
+          "curarían"
+        ],
+        "subjuntivo": [
+          "cure",
+          "cures",
+          "cure",
+          "curemos",
+          "curéis",
+          "curen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.tratamiento",
+      "conceptId": "es-b1-tratamiento",
+      "word": "tratamiento",
+      "vi": "phác đồ điều trị",
+      "en": "treatment",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Sigue el tratamiento.",
+          "vi": "Theo điều trị nhé.",
+          "en": "Follow the treatment."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.tratar",
+      "conceptId": "es-b1-tratar",
+      "word": "tratar",
+      "vi": "điều trị; đối xử; cố gắng",
+      "en": "to treat; to try",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Trato de comer bien.",
+          "vi": "Tôi cố ăn uống tốt.",
+          "en": "I try to eat well."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "trato",
+          "tratas",
+          "trata",
+          "tratamos",
+          "tratáis",
+          "tratan"
+        ],
+        "indefinido": [
+          "traté",
+          "trataste",
+          "trató",
+          "tratamos",
+          "tratasteis",
+          "trataron"
+        ],
+        "imperfecto": [
+          "trataba",
+          "tratabas",
+          "trataba",
+          "tratábamos",
+          "tratabais",
+          "trataban"
+        ],
+        "perfecto": [
+          "he tratado",
+          "has tratado",
+          "ha tratado",
+          "hemos tratado",
+          "habéis tratado",
+          "han tratado"
+        ],
+        "futuro": [
+          "trataré",
+          "tratarás",
+          "tratará",
+          "trataremos",
+          "trataréis",
+          "tratarán"
+        ],
+        "condicional": [
+          "trataría",
+          "tratarías",
+          "trataría",
+          "trataríamos",
+          "trataríais",
+          "tratarían"
+        ],
+        "subjuntivo": [
+          "trate",
+          "trates",
+          "trate",
+          "tratemos",
+          "tratéis",
+          "traten"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.sintoma",
+      "conceptId": "es-b1-sintoma",
+      "word": "síntoma",
+      "vi": "triệu chứng",
+      "en": "symptom",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "¿Qué síntomas tiene?",
+          "vi": "Có triệu chứng gì?",
+          "en": "What symptoms do you have?"
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.diagnostico",
+      "conceptId": "es-b1-diagnostico",
+      "word": "diagnóstico",
+      "vi": "chẩn đoán",
+      "en": "diagnosis",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Espero que el diagnóstico sea bueno.",
+          "vi": "Mong chẩn đoán tốt.",
+          "en": "I hope the diagnosis is good."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.operacion",
+      "conceptId": "es-b1-operacion",
+      "word": "operación",
+      "vi": "ca phẫu thuật",
+      "en": "operation",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La operación salió bien.",
+          "vi": "Ca mổ thành công.",
+          "en": "The operation went well."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.operar",
+      "conceptId": "es-b1-operar",
+      "word": "operar",
+      "vi": "phẫu thuật",
+      "en": "to operate",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Lo van a operar mañana.",
+          "vi": "Mai người ta mổ cho anh.",
+          "en": "They are going to operate on him tomorrow."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "opero",
+          "operas",
+          "opera",
+          "operamos",
+          "operáis",
+          "operan"
+        ],
+        "indefinido": [
+          "operé",
+          "operaste",
+          "operó",
+          "operamos",
+          "operasteis",
+          "operaron"
+        ],
+        "imperfecto": [
+          "operaba",
+          "operabas",
+          "operaba",
+          "operábamos",
+          "operabais",
+          "operaban"
+        ],
+        "perfecto": [
+          "he operado",
+          "has operado",
+          "ha operado",
+          "hemos operado",
+          "habéis operado",
+          "han operado"
+        ],
+        "futuro": [
+          "operaré",
+          "operarás",
+          "operará",
+          "operaremos",
+          "operaréis",
+          "operarán"
+        ],
+        "condicional": [
+          "operaría",
+          "operarías",
+          "operaría",
+          "operaríamos",
+          "operaríais",
+          "operarían"
+        ],
+        "subjuntivo": [
+          "opere",
+          "operes",
+          "opere",
+          "operemos",
+          "operéis",
+          "operen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.cirujano",
+      "conceptId": "es-b1-cirujano",
+      "word": "cirujano",
+      "vi": "bác sĩ phẫu thuật",
+      "en": "surgeon",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El cirujano es excelente.",
+          "vi": "Bác sĩ mổ rất giỏi.",
+          "en": "The surgeon is excellent."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.especialista",
+      "conceptId": "es-b1-especialista",
+      "word": "especialista",
+      "vi": "bác sĩ chuyên khoa",
+      "en": "specialist",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Te recomiendo que veas a un especialista.",
+          "vi": "Mình khuyên bạn gặp chuyên khoa.",
+          "en": "I recommend you see a specialist."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.seguro-medico",
+      "conceptId": "es-b1-seguro-medico",
+      "word": "seguro médico",
+      "vi": "bảo hiểm y tế",
+      "en": "health insurance",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tengo seguro médico.",
+          "vi": "Tôi có bảo hiểm y tế.",
+          "en": "I have health insurance."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.sanidad",
+      "conceptId": "es-b1-sanidad",
+      "word": "sanidad",
+      "vi": "y tế (hệ thống)",
+      "en": "health service",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La sanidad pública es buena.",
+          "vi": "Y tế công tốt.",
+          "en": "Public healthcare is good."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.cuidado",
+      "conceptId": "es-b1-cuidado",
+      "word": "cuidado",
+      "vi": "sự chăm sóc, cẩn thận",
+      "en": "care",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Necesita muchos cuidados.",
+          "vi": "Cụ cần được chăm nhiều.",
+          "en": "She needs a lot of care."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.vicio",
+      "conceptId": "es-b1-vicio",
+      "word": "vicio",
+      "vi": "tật xấu",
+      "en": "vice, bad habit",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Su único vicio es el café.",
+          "vi": "Tật duy nhất là cà phê.",
+          "en": "His only vice is coffee."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.adiccion",
+      "conceptId": "es-b1-adiccion",
+      "word": "adicción",
+      "vi": "sự nghiện",
+      "en": "addiction",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es una adicción peligrosa.",
+          "vi": "Đó là chứng nghiện nguy hiểm.",
+          "en": "It is a dangerous addiction."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.alcohol",
+      "conceptId": "zh-jiu-4",
+      "word": "alcohol",
+      "vi": "rượu bia",
+      "en": "alcohol",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No bebo alcohol.",
+          "vi": "Tôi không uống rượu.",
+          "en": "I do not drink alcohol."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.tabaco",
+      "conceptId": "es-b1-tabaco",
+      "word": "tabaco",
+      "vi": "thuốc lá",
+      "en": "tobacco",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El tabaco daña los pulmones.",
+          "vi": "Thuốc lá hại phổi.",
+          "en": "Tobacco damages the lungs."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.pulmon",
+      "conceptId": "es-b1-pulmon",
+      "word": "pulmón",
+      "vi": "lá phổi",
+      "en": "lung",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El pulmón izquierdo es más pequeño.",
+          "vi": "Phổi trái nhỏ hơn.",
+          "en": "The left lung is smaller."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.hueso",
+      "conceptId": "es-b1-hueso",
+      "word": "hueso",
+      "vi": "xương; hạt (quả)",
+      "en": "bone; stone",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Se rompió un hueso.",
+          "vi": "Anh gãy xương.",
+          "en": "He broke a bone."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.musculo",
+      "conceptId": "es-b1-musculo",
+      "word": "músculo",
+      "vi": "cơ bắp",
+      "en": "muscle",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Este ejercicio fortalece los músculos.",
+          "vi": "Bài này làm khỏe cơ.",
+          "en": "This exercise strengthens the muscles."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.fortalecer",
+      "conceptId": "zh-jiaqiang",
+      "word": "fortalecer",
+      "vi": "làm khỏe thêm",
+      "en": "to strengthen",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Nadar fortalece la espalda.",
+          "vi": "Bơi làm lưng khỏe.",
+          "en": "Swimming strengthens the back."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "fortalezco",
+          "fortaleces",
+          "fortalece",
+          "fortalecemos",
+          "fortalecéis",
+          "fortalecen"
+        ],
+        "indefinido": [
+          "fortalecí",
+          "fortaleciste",
+          "fortaleció",
+          "fortalecimos",
+          "fortalecisteis",
+          "fortalecieron"
+        ],
+        "imperfecto": [
+          "fortalecía",
+          "fortalecías",
+          "fortalecía",
+          "fortalecíamos",
+          "fortalecíais",
+          "fortalecían"
+        ],
+        "perfecto": [
+          "he fortalecido",
+          "has fortalecido",
+          "ha fortalecido",
+          "hemos fortalecido",
+          "habéis fortalecido",
+          "han fortalecido"
+        ],
+        "futuro": [
+          "fortaleceré",
+          "fortalecerás",
+          "fortalecerá",
+          "fortaleceremos",
+          "fortaleceréis",
+          "fortalecerán"
+        ],
+        "condicional": [
+          "fortalecería",
+          "fortalecerías",
+          "fortalecería",
+          "fortaleceríamos",
+          "fortaleceríais",
+          "fortalecerían"
+        ],
+        "subjuntivo": [
+          "fortalezca",
+          "fortalezcas",
+          "fortalezca",
+          "fortalezcamos",
+          "fortalezcáis",
+          "fortalezcan"
+        ]
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b1.g.consejo-subj",
+      "title": {
+        "vi": "Khuyên nhủ với subjuntivo",
+        "en": "Advising with the subjunctive"
+      },
+      "pattern": "te aconsejo / te recomiendo / te pido / te sugiero + que + subjuntivo",
+      "explain": {
+        "vi": "Động từ tác động lên người khác thì vế sau dùng subjuntivo.",
+        "en": "Verbs of influence take the subjunctive."
+      },
+      "examples": [
+        {
+          "text": "Te recomiendo que duermas ocho horas.",
+          "vi": "Mình khuyên bạn ngủ tám tiếng.",
+          "en": "I recommend you sleep eight hours."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "El médico me aconseja que ",
+          "after": " de fumar.",
+          "answer": "deje",
+          "options": [
+            "deje",
+            "dejo",
+            "dejar"
+          ],
+          "vi": "Bác sĩ khuyên tôi bỏ thuốc.",
+          "en": "The doctor advises me to stop smoking."
+        },
+        {
+          "type": "cloze",
+          "before": "Te pido que ",
+          "after": " hoy.",
+          "answer": "descanses",
+          "options": [
+            "descanses",
+            "descansas",
+            "descansar"
+          ],
+          "vi": "Mình xin bạn nghỉ hôm nay.",
+          "en": "I ask you to rest today."
+        },
+        {
+          "type": "order",
+          "text": "Te sugiero que comas más fruta.",
+          "vi": "Mình gợi ý bạn ăn thêm trái cây.",
+          "en": "I suggest you eat more fruit."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.impersonal-subj",
+      "title": {
+        "vi": "Es importante que...",
+        "en": "Impersonal expressions"
+      },
+      "pattern": "es importante / necesario / mejor / posible + que + subjuntivo · không có người cụ thể: + infinitivo",
+      "explain": {
+        "vi": "\"Es bueno hacer deporte\" (chung chung) và \"Es bueno que hagas deporte\" (nói với bạn).",
+        "en": "General with the infinitive, specific with the subjunctive."
+      },
+      "examples": [
+        {
+          "text": "Es necesario que bebas agua.",
+          "vi": "Bạn cần uống nước.",
+          "en": "You need to drink water."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Es mejor que no ",
+          "after": ".",
+          "answer": "trasnoches",
+          "options": [
+            "trasnoches",
+            "trasnochas",
+            "trasnochar"
+          ],
+          "vi": "Bạn đừng thức khuya thì hơn.",
+          "en": "You had better not stay up late."
+        },
+        {
+          "type": "cloze",
+          "before": "Es importante ",
+          "after": " bien.",
+          "answer": "dormir",
+          "options": [
+            "dormir",
+            "que duerme",
+            "duerma"
+          ],
+          "vi": "Ngủ đủ là quan trọng.",
+          "en": "It is important to sleep well."
+        },
+        {
+          "type": "order",
+          "text": "Es posible que sea una alergia.",
+          "vi": "Có thể đó là dị ứng.",
+          "en": "It may be an allergy."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.para-que",
+      "title": {
+        "vi": "Para que + subjuntivo: để cho ai ...",
+        "en": "Para que for purpose"
+      },
+      "pattern": "para + infinitivo (cùng chủ ngữ) · para que + subjuntivo (khác chủ ngữ)",
+      "explain": {
+        "vi": "\"Corro para adelgazar\" / \"Te lo digo para que lo sepas\".",
+        "en": "Purpose with a different subject."
+      },
+      "examples": [
+        {
+          "text": "Te llamo para que no te olvides de la cita.",
+          "vi": "Mình gọi để bạn không quên hẹn.",
+          "en": "I am calling so you do not forget the appointment."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Abro la ventana para que ",
+          "after": " aire.",
+          "answer": "entre",
+          "options": [
+            "entre",
+            "entra",
+            "entrar"
+          ],
+          "vi": "Mở cửa cho thoáng.",
+          "en": "I open the window to let air in."
+        },
+        {
+          "type": "order",
+          "text": "Hago yoga para relajarme.",
+          "vi": "Tôi tập yoga để thư giãn.",
+          "en": "I do yoga to relax."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b1.r.insomnio",
+      "title": {
+        "vi": "Bài đọc: Lời khuyên cho người mất ngủ",
+        "en": "Reading: Advice for insomnia"
+      },
+      "lines": [
+        {
+          "text": "Si no puedes dormir, es importante que tengas un horario fijo.",
+          "vi": "Nếu mất ngủ, quan trọng là giữ giờ giấc cố định.",
+          "en": "If you cannot sleep, it is important to keep a fixed schedule."
+        },
+        {
+          "text": "Te recomendamos que apagues las pantallas una hora antes.",
+          "vi": "Khuyên bạn tắt màn hình trước một tiếng.",
+          "en": "We recommend you switch off screens an hour before."
+        },
+        {
+          "text": "No conviene que bebas café por la tarde.",
+          "vi": "Không nên uống cà phê buổi chiều.",
+          "en": "You should not drink coffee in the afternoon."
+        },
+        {
+          "text": "Y si el problema sigue, es mejor que consultes a un especialista.",
+          "vi": "Nếu vẫn không đỡ, nên gặp chuyên khoa.",
+          "en": "And if the problem goes on, see a specialist."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Nên tắt màn hình khi nào?",
+            "en": "When should screens go off?"
+          },
+          "options": [
+            {
+              "vi": "Một tiếng trước khi ngủ",
+              "en": "An hour before"
+            },
+            {
+              "vi": "Buổi chiều",
+              "en": "In the afternoon"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Nếu không đỡ thì sao?",
+            "en": "What if it continues?"
+          },
+          "options": [
+            {
+              "vi": "Gặp chuyên khoa",
+              "en": "See a specialist"
+            },
+            {
+              "vi": "Uống cà phê",
+              "en": "Drink coffee"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

@@ -122,7 +122,7 @@ casualidad|la|sự tình cờ|coincidence|n|¡Qué casualidad verte aquí!|Tình
 malentendido|el|sự hiểu lầm|misunderstanding|n|Todo fue un malentendido.|Mọi chuyện chỉ là hiểu lầm.|It was all a misunderstanding.
 imprevisto|el|chuyện bất ngờ ngoài ý muốn|unforeseen event|n|Surgió un imprevisto.|Có việc đột xuất.|Something unexpected came up.
 surgir||nảy sinh|to arise|v|Surgió un problema nuevo.|Nảy sinh vấn đề mới.|A new problem arose.
-averiarse||bị hỏng máy|to break down|p|El coche se averió en la autopista.|Xe hỏng trên cao tốc.|The car broke down on the motorway.
+averiarse||bị hỏng máy|to break down|v|El coche se averió en la autopista.|Xe hỏng trên cao tốc.|The car broke down on the motorway.
 avería|la|sự cố hỏng hóc|breakdown, fault|n|Hubo una avería en el metro.|Tàu điện ngầm bị sự cố.|There was a fault on the underground.
 autopista|la|đường cao tốc|motorway|n|La autopista estaba cortada.|Cao tốc bị chặn.|The motorway was closed.
 carretera|la|quốc lộ|road|n|La carretera tiene muchas curvas.|Đường nhiều khúc cua.|The road has many bends.
@@ -130,7 +130,7 @@ peaje|el|phí cầu đường|toll|n|Pagamos el peaje.|Chúng tôi trả phí đ
 gasolinera|la|trạm xăng|petrol station|n|Paramos en una gasolinera.|Chúng tôi dừng ở trạm xăng.|We stopped at a petrol station.
 repostar||đổ xăng|to refuel|v|Habíamos olvidado repostar.|Chúng tôi đã quên đổ xăng.|We had forgotten to refuel.
 rueda|la|bánh xe|wheel, tyre|n|Se pinchó una rueda.|Một bánh bị thủng.|A tyre got punctured.
-pincharse||bị thủng lốp|to get punctured|p|Se nos pinchó la rueda.|Chúng tôi bị thủng lốp.|We got a flat tyre.
+pincharse||bị thủng lốp|to get punctured|v|Se nos pinchó la rueda.|Chúng tôi bị thủng lốp.|We got a flat tyre.
 grúa|la|xe cứu hộ, cần cẩu|tow truck, crane|n|Llamamos a la grúa.|Chúng tôi gọi xe cứu hộ.|We called the tow truck.
 mecánico|el|thợ máy|mechanic|n|El mecánico lo arregló rápido.|Thợ sửa nhanh.|The mechanic fixed it quickly.
 taller|el|xưởng sửa chữa|workshop, garage|n|El coche está en el taller.|Xe đang ở xưởng.|The car is at the garage.
@@ -171,7 +171,7 @@ céntrico||ở trung tâm|central|a|Buscamos un piso céntrico.|Chúng tôi tìm
 apuro|el|tình thế khó xử|tight spot|n|Me vi en un apuro.|Tôi rơi vào thế kẹt.|I found myself in a tight spot.
 solucionar||giải quyết|to solve|v|Lo solucionamos pronto.|Chúng tôi xử lý nhanh.|We solved it quickly.
 apañárselas||tự xoay xở|to manage, to get by|p|Nos las apañamos sin mapa.|Chúng tôi tự xoay không cần bản đồ.|We managed without a map.
-orientarse||định hướng|to find one's way|p|No sabía orientarme allí.|Tôi không biết đường ở đó.|I could not find my way there.
+orientarse||định hướng|to find one's way|v|No sabía orientarme allí.|Tôi không biết đường ở đó.|I could not find my way there.
 desconocido||xa lạ; người lạ|unknown; stranger|a|Era una ciudad desconocida.|Đó là thành phố lạ.|It was an unknown city.
 amablemente||một cách tử tế|kindly|adv|Un señor nos ayudó amablemente.|Một ông tử tế giúp chúng tôi.|A man kindly helped us.
 afortunadamente||may mắn thay|fortunately|adv|Afortunadamente, nadie se hizo daño.|May là không ai bị thương.|Fortunately, nobody was hurt.
@@ -192,7 +192,7 @@ total que||tóm lại là|so, in short|p|Total que volvimos a pie.|Tóm lại l�
 de todas formas||dù sao đi nữa|anyway|p|De todas formas, lo pasamos bien.|Dù sao vẫn vui.|Anyway, we had a good time.
 por si acaso||phòng khi|just in case|p|Llevé un abrigo por si acaso.|Tôi mang áo phòng khi lạnh.|I took a coat just in case.
 precaución|la|sự cẩn trọng|caution|n|Conduce con precaución.|Lái cẩn thận.|Drive with caution.
-descuidarse||lơ là|to be careless|p|Me descuidé un momento.|Tôi lơ là một chút.|I let my guard down for a moment.
+descuidarse||lơ là|to be careless|v|Me descuidé un momento.|Tôi lơ là một chút.|I let my guard down for a moment.
 arruinar||làm hỏng|to ruin|v|La lluvia arruinó la excursión.|Mưa làm hỏng chuyến đi.|The rain ruined the trip.
 """, [
     ('pluscuamperfecto', 'Pretérito pluscuamperfecto: đã ... trước đó', 'The past perfect',
@@ -384,7 +384,7 @@ malgastar||tiêu hoang|to waste|v|No deberías malgastar el dinero.|Bạn không
 administrar||quản lý|to manage|v|Administra bien su sueldo.|Cô quản lương giỏi.|She manages her salary well.
 apretarse el cinturón||thắt lưng buộc bụng|to tighten one's belt|p|Tendríamos que apretarnos el cinturón.|Ta sẽ phải thắt lưng buộc bụng.|We would have to tighten our belts.
 llegar a fin de mes||đủ sống tới cuối tháng|to make ends meet|p|Cuesta llegar a fin de mes.|Khó sống đủ tới cuối tháng.|It is hard to make ends meet.
-independizarse||ra ở riêng, tự lập|to become independent|p|Me gustaría independizarme.|Tôi muốn ra ở riêng.|I would like to move out.
+independizarse||ra ở riêng, tự lập|to become independent|v|Me gustaría independizarme.|Tôi muốn ra ở riêng.|I would like to move out.
 mantenerse||tự nuôi sống|to support oneself|v|No podría mantenerme solo.|Tôi không tự nuôi mình nổi.|I could not support myself alone.
 compartir piso||ở ghép|to share a flat|p|Yo compartiría piso.|Tôi thì sẽ ở ghép.|I would share a flat.
 consumidor|el|người tiêu dùng|consumer|n|El consumidor tiene derechos.|Người tiêu dùng có quyền.|Consumers have rights.

@@ -58,3 +58,4 @@
 - Tiếng TBN A2 Unit 4–7 (ngày xưa, kể chuyện, so sánh, sức khỏe): needsReview.
 - Tiếng TBN A2 Unit 8–12 (mệnh lệnh, đại từ tân ngữ, công việc, môi trường, dự định): A2 = 593 từ, A1+A2 = 1.196. Danh sách từ tự chọn, chưa đối chiếu PCIC/DELE; bảng chia động từ sinh tự động bằng scripts/gen/esconj.py; needsReview.
 - Tiếng TBN B1 Unit 1–4 (thì quá khứ, pluscuamperfecto, futuro, condicional): 299 từ, needsReview.
+- Tiếng TBN B1 Unit 5–8 (subjuntivo: mong ước, cảm xúc, lời khuyên, ý kiến): needsReview.

@@ -26,6 +26,7 @@ IRR_PRESENT = {
     'ampliar': 'amplío amplías amplía ampliamos ampliáis amplían', 'guiar': 'guío guías guía guiamos guiáis guían',
     'vaciar': 'vacío vacías vacía vaciamos vaciáis vacían', 'continuar': 'continúo continúas continúa continuamos continuáis continúan',
     'actuar': 'actúo actúas actúa actuamos actuáis actúan', 'graduar': 'gradúo gradúas gradúa graduamos graduáis gradúan',
+    'averiar': 'averío averías avería averiamos averiáis averían',
     'reunirse': 'reúno reúnes reúne reunimos reunís reúnen', 'reunir': 'reúno reúnes reúne reunimos reunís reúnen',
 }
 IRR_PAST = {
@@ -56,6 +57,7 @@ SUBJUNCTIVE = {
     'freír': 'fría frías fría friamos friáis frían', 'oler': 'huela huelas huela olamos oláis huelan',
     'jugar': 'juegue juegues juegue juguemos juguéis jueguen', 'torcer': 'tuerza tuerzas tuerza torzamos torzáis tuerzan',
     'prohibir': 'prohíba prohíbas prohíba prohibamos prohibáis prohíban', 'reunir': 'reúna reúnas reúna reunamos reunáis reúnan',
+    'averiar': 'averíe averíes averíe averiemos averiéis averíen',
     'enviar': 'envíe envíes envíe enviemos enviéis envíen', 'esquiar': 'esquíe esquíes esquíe esquiemos esquiéis esquíen',
     'enfriar': 'enfríe enfríes enfríe enfriemos enfriéis enfríen', 'confiar': 'confíe confíes confíe confiemos confiéis confíen',
     'criar': 'críe críes críe criemos criéis críen', 'ampliar': 'amplíe amplíes amplíe ampliemos ampliéis amplíen',

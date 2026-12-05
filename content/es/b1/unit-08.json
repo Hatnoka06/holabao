@@ -1,0 +1,2219 @@
+{
+  "id": "es.b1.u08",
+  "lang": "es",
+  "level": "B1",
+  "unit": 8,
+  "title": {
+    "vi": "Truyền thông và ý kiến",
+    "en": "Media and opinions"
+  },
+  "words": [
+    {
+      "id": "es.b1.opinion",
+      "conceptId": "zh-yijian",
+      "word": "opinión",
+      "vi": "ý kiến",
+      "en": "opinion",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "En mi opinión, es injusto.",
+          "vi": "Theo tôi, thế là bất công.",
+          "en": "In my opinion, it is unfair."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.opinar",
+      "conceptId": "es-b1-opinar",
+      "word": "opinar",
+      "vi": "nêu ý kiến",
+      "en": "to think, to give an opinion",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "¿Qué opinas tú?",
+          "vi": "Bạn nghĩ sao?",
+          "en": "What do you think?"
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "opino",
+          "opinas",
+          "opina",
+          "opinamos",
+          "opináis",
+          "opinan"
+        ],
+        "indefinido": [
+          "opiné",
+          "opinaste",
+          "opinó",
+          "opinamos",
+          "opinasteis",
+          "opinaron"
+        ],
+        "imperfecto": [
+          "opinaba",
+          "opinabas",
+          "opinaba",
+          "opinábamos",
+          "opinabais",
+          "opinaban"
+        ],
+        "perfecto": [
+          "he opinado",
+          "has opinado",
+          "ha opinado",
+          "hemos opinado",
+          "habéis opinado",
+          "han opinado"
+        ],
+        "futuro": [
+          "opinaré",
+          "opinarás",
+          "opinará",
+          "opinaremos",
+          "opinaréis",
+          "opinarán"
+        ],
+        "condicional": [
+          "opinaría",
+          "opinarías",
+          "opinaría",
+          "opinaríamos",
+          "opinaríais",
+          "opinarían"
+        ],
+        "subjuntivo": [
+          "opine",
+          "opines",
+          "opine",
+          "opinemos",
+          "opinéis",
+          "opinen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.punto-de-vista",
+      "conceptId": "es-b1-punto-de-vista",
+      "word": "punto de vista",
+      "vi": "góc nhìn",
+      "en": "point of view",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Respeto tu punto de vista.",
+          "vi": "Mình tôn trọng góc nhìn của bạn.",
+          "en": "I respect your point of view."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.postura",
+      "conceptId": "es-b1-postura",
+      "word": "postura",
+      "vi": "lập trường, tư thế",
+      "en": "stance, posture",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Su postura es clara.",
+          "vi": "Lập trường của ông rõ ràng.",
+          "en": "His stance is clear."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.argumento",
+      "conceptId": "es-b1-argumento",
+      "word": "argumento",
+      "vi": "lý lẽ; cốt truyện",
+      "en": "argument; plot",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es un buen argumento.",
+          "vi": "Lý lẽ hay.",
+          "en": "It is a good argument."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.razon",
+      "conceptId": "zh-yuanyin",
+      "word": "razón",
+      "vi": "lý do, lẽ phải",
+      "en": "reason",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tienes razón.",
+          "vi": "Bạn nói đúng.",
+          "en": "You are right."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.debate",
+      "conceptId": "es-b1-debate",
+      "word": "debate",
+      "vi": "cuộc tranh luận",
+      "en": "debate",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Hubo un debate en la tele.",
+          "vi": "Ti vi có tranh luận.",
+          "en": "There was a debate on TV."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.debatir",
+      "conceptId": "es-b1-debatir",
+      "word": "debatir",
+      "vi": "tranh luận",
+      "en": "to debate",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Debatieron toda la noche.",
+          "vi": "Họ tranh luận cả đêm.",
+          "en": "They debated all night."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "debato",
+          "debates",
+          "debate",
+          "debatimos",
+          "debatís",
+          "debaten"
+        ],
+        "indefinido": [
+          "debatí",
+          "debatiste",
+          "debatió",
+          "debatimos",
+          "debatisteis",
+          "debatieron"
+        ],
+        "imperfecto": [
+          "debatía",
+          "debatías",
+          "debatía",
+          "debatíamos",
+          "debatíais",
+          "debatían"
+        ],
+        "perfecto": [
+          "he debatido",
+          "has debatido",
+          "ha debatido",
+          "hemos debatido",
+          "habéis debatido",
+          "han debatido"
+        ],
+        "futuro": [
+          "debatiré",
+          "debatirás",
+          "debatirá",
+          "debatiremos",
+          "debatiréis",
+          "debatirán"
+        ],
+        "condicional": [
+          "debatiría",
+          "debatirías",
+          "debatiría",
+          "debatiríamos",
+          "debatiríais",
+          "debatirían"
+        ],
+        "subjuntivo": [
+          "debata",
+          "debatas",
+          "debata",
+          "debatamos",
+          "debatáis",
+          "debatan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.tema",
+      "conceptId": "es-b1-tema",
+      "word": "tema",
+      "vi": "chủ đề",
+      "en": "topic",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Cambiemos de tema.",
+          "vi": "Đổi chủ đề đi.",
+          "en": "Let us change the subject."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.estar-a-favor",
+      "conceptId": "es-b1-estar-a-favor",
+      "word": "estar a favor",
+      "vi": "ủng hộ",
+      "en": "to be in favour",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Estoy a favor de la ley.",
+          "vi": "Tôi ủng hộ luật này.",
+          "en": "I am in favour of the law."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.estar-en-contra",
+      "conceptId": "es-b1-estar-en-contra",
+      "word": "estar en contra",
+      "vi": "phản đối",
+      "en": "to be against",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Estoy en contra de la guerra.",
+          "vi": "Tôi phản đối chiến tranh.",
+          "en": "I am against war."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.acuerdo",
+      "conceptId": "es-b1-acuerdo",
+      "word": "acuerdo",
+      "vi": "sự đồng thuận, thỏa thuận",
+      "en": "agreement",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No llegaron a un acuerdo.",
+          "vi": "Họ không đạt thỏa thuận.",
+          "en": "They did not reach an agreement."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.desacuerdo",
+      "conceptId": "es-b1-desacuerdo",
+      "word": "desacuerdo",
+      "vi": "sự bất đồng",
+      "en": "disagreement",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Hay mucho desacuerdo.",
+          "vi": "Bất đồng nhiều.",
+          "en": "There is a lot of disagreement."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.dudar",
+      "conceptId": "zh-huaiyi",
+      "word": "dudar",
+      "vi": "nghi ngờ, do dự",
+      "en": "to doubt",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Dudo que sea verdad.",
+          "vi": "Tôi ngờ rằng không thật.",
+          "en": "I doubt it is true."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "dudo",
+          "dudas",
+          "duda",
+          "dudamos",
+          "dudáis",
+          "dudan"
+        ],
+        "indefinido": [
+          "dudé",
+          "dudaste",
+          "dudó",
+          "dudamos",
+          "dudasteis",
+          "dudaron"
+        ],
+        "imperfecto": [
+          "dudaba",
+          "dudabas",
+          "dudaba",
+          "dudábamos",
+          "dudabais",
+          "dudaban"
+        ],
+        "perfecto": [
+          "he dudado",
+          "has dudado",
+          "ha dudado",
+          "hemos dudado",
+          "habéis dudado",
+          "han dudado"
+        ],
+        "futuro": [
+          "dudaré",
+          "dudarás",
+          "dudará",
+          "dudaremos",
+          "dudaréis",
+          "dudarán"
+        ],
+        "condicional": [
+          "dudaría",
+          "dudarías",
+          "dudaría",
+          "dudaríamos",
+          "dudaríais",
+          "dudarían"
+        ],
+        "subjuntivo": [
+          "dude",
+          "dudes",
+          "dude",
+          "dudemos",
+          "dudéis",
+          "duden"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.duda",
+      "conceptId": "es-b1-duda",
+      "word": "duda",
+      "vi": "sự nghi ngờ, thắc mắc",
+      "en": "doubt",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tengo una duda.",
+          "vi": "Tôi có thắc mắc.",
+          "en": "I have a question."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.sin-duda",
+      "conceptId": "es-b1-sin-duda",
+      "word": "sin duda",
+      "vi": "không nghi ngờ gì",
+      "en": "without a doubt",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Sin duda es la mejor.",
+          "vi": "Chắc chắn là hay nhất.",
+          "en": "It is without a doubt the best."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.evidente",
+      "conceptId": "es-b1-evidente",
+      "word": "evidente",
+      "vi": "hiển nhiên",
+      "en": "obvious",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es evidente que miente.",
+          "vi": "Rõ là anh ta nói dối.",
+          "en": "It is obvious he is lying."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.cierto",
+      "conceptId": "es-b1-cierto",
+      "word": "cierto",
+      "vi": "đúng, chắc chắn",
+      "en": "true, certain",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No es cierto que sea fácil.",
+          "vi": "Không đúng là dễ.",
+          "en": "It is not true that it is easy."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.falso",
+      "conceptId": "es-b1-falso",
+      "word": "falso",
+      "vi": "sai, giả",
+      "en": "false",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La noticia era falsa.",
+          "vi": "Tin đó giả.",
+          "en": "The news was false."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.objetivo",
+      "conceptId": "es-b1-objetivo",
+      "word": "objetivo",
+      "vi": "khách quan; mục tiêu",
+      "en": "objective",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Un periodista debe ser objetivo.",
+          "vi": "Nhà báo phải khách quan.",
+          "en": "A journalist must be objective."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.subjetivo",
+      "conceptId": "es-b1-subjetivo",
+      "word": "subjetivo",
+      "vi": "chủ quan",
+      "en": "subjective",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El gusto es subjetivo.",
+          "vi": "Sở thích là chủ quan.",
+          "en": "Taste is subjective."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.polemico",
+      "conceptId": "es-b1-polemico",
+      "word": "polémico",
+      "vi": "gây tranh cãi",
+      "en": "controversial",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es un tema polémico.",
+          "vi": "Đề tài gây tranh cãi.",
+          "en": "It is a controversial topic."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.polemica",
+      "conceptId": "es-b1-polemica",
+      "word": "polémica",
+      "vi": "sự tranh cãi",
+      "en": "controversy",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La película creó polémica.",
+          "vi": "Phim gây tranh cãi.",
+          "en": "The film caused controversy."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.medios-de-comunicacion",
+      "conceptId": "es-b1-medios-de-comunicacion",
+      "word": "medios de comunicación",
+      "vi": "phương tiện truyền thông",
+      "en": "the media",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Los medios de comunicación influyen.",
+          "vi": "Truyền thông có ảnh hưởng.",
+          "en": "The media have influence."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.prensa",
+      "conceptId": "es-b1-prensa",
+      "word": "prensa",
+      "vi": "báo chí",
+      "en": "press",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Lo leí en la prensa.",
+          "vi": "Tôi đọc trên báo.",
+          "en": "I read it in the press."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.revista",
+      "conceptId": "zh-zazhi",
+      "word": "revista",
+      "vi": "tạp chí",
+      "en": "magazine",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Compro una revista de viajes.",
+          "vi": "Tôi mua tạp chí du lịch.",
+          "en": "I buy a travel magazine."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.periodista",
+      "conceptId": "zh-jizhe",
+      "word": "periodista",
+      "vi": "nhà báo",
+      "en": "journalist",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El periodista hizo preguntas.",
+          "vi": "Nhà báo đặt câu hỏi.",
+          "en": "The journalist asked questions."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.reportaje",
+      "conceptId": "es-b1-reportaje",
+      "word": "reportaje",
+      "vi": "phóng sự",
+      "en": "report, feature",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Vi un reportaje sobre Perú.",
+          "vi": "Tôi xem phóng sự về Peru.",
+          "en": "I saw a report on Peru."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.articulo",
+      "conceptId": "zh-wenzhang",
+      "word": "artículo",
+      "vi": "bài báo; mạo từ",
+      "en": "article",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Escribió un artículo.",
+          "vi": "Anh viết bài báo.",
+          "en": "He wrote an article."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.titular",
+      "conceptId": "es-b1-titular",
+      "word": "titular",
+      "vi": "tít báo",
+      "en": "headline",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El titular exagera.",
+          "vi": "Tít báo phóng đại.",
+          "en": "The headline exaggerates."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.portada",
+      "conceptId": "es-b1-portada",
+      "word": "portada",
+      "vi": "trang bìa",
+      "en": "front page, cover",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Salió en portada.",
+          "vi": "Nó lên trang nhất.",
+          "en": "It made the front page."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.columna",
+      "conceptId": "es-b1-columna",
+      "word": "columna",
+      "vi": "cột báo; cột sống",
+      "en": "column",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tiene una columna semanal.",
+          "vi": "Ông có cột hàng tuần.",
+          "en": "He has a weekly column."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.informar",
+      "conceptId": "es-b1-informar",
+      "word": "informar",
+      "vi": "thông tin, báo tin",
+      "en": "to inform",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Informaron de un accidente.",
+          "vi": "Họ đưa tin tai nạn.",
+          "en": "They reported an accident."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "informo",
+          "informas",
+          "informa",
+          "informamos",
+          "informáis",
+          "informan"
+        ],
+        "indefinido": [
+          "informé",
+          "informaste",
+          "informó",
+          "informamos",
+          "informasteis",
+          "informaron"
+        ],
+        "imperfecto": [
+          "informaba",
+          "informabas",
+          "informaba",
+          "informábamos",
+          "informabais",
+          "informaban"
+        ],
+        "perfecto": [
+          "he informado",
+          "has informado",
+          "ha informado",
+          "hemos informado",
+          "habéis informado",
+          "han informado"
+        ],
+        "futuro": [
+          "informaré",
+          "informarás",
+          "informará",
+          "informaremos",
+          "informaréis",
+          "informarán"
+        ],
+        "condicional": [
+          "informaría",
+          "informarías",
+          "informaría",
+          "informaríamos",
+          "informaríais",
+          "informarían"
+        ],
+        "subjuntivo": [
+          "informe",
+          "informes",
+          "informe",
+          "informemos",
+          "informéis",
+          "informen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.informativo",
+      "conceptId": "es-b1-informativo",
+      "word": "informativo",
+      "vi": "bản tin thời sự",
+      "en": "news bulletin",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Veo el informativo de las nueve.",
+          "vi": "Tôi xem thời sự chín giờ.",
+          "en": "I watch the nine o'clock news."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.emisora",
+      "conceptId": "es-b1-emisora",
+      "word": "emisora",
+      "vi": "đài phát",
+      "en": "radio station",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mi emisora favorita.",
+          "vi": "Đài yêu thích của tôi.",
+          "en": "My favourite station."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.cadena",
+      "conceptId": "es-b1-cadena",
+      "word": "cadena",
+      "vi": "kênh truyền hình; dây xích",
+      "en": "TV channel; chain",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Cambia de cadena.",
+          "vi": "Chuyển kênh đi.",
+          "en": "Change the channel."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.audiencia",
+      "conceptId": "zh-guanzhong",
+      "word": "audiencia",
+      "vi": "khán thính giả",
+      "en": "audience",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El programa tiene mucha audiencia.",
+          "vi": "Chương trình đông người xem.",
+          "en": "The show has a big audience."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.espectador",
+      "conceptId": "es-b1-espectador",
+      "word": "espectador",
+      "vi": "khán giả",
+      "en": "viewer, spectator",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El espectador decide.",
+          "vi": "Khán giả quyết định.",
+          "en": "The viewer decides."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.oyente",
+      "conceptId": "es-b1-oyente",
+      "word": "oyente",
+      "vi": "thính giả",
+      "en": "listener",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Llamó un oyente.",
+          "vi": "Một thính giả gọi đến.",
+          "en": "A listener phoned in."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.lector",
+      "conceptId": "zh-duzhe",
+      "word": "lector",
+      "vi": "độc giả",
+      "en": "reader",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es un gran lector.",
+          "vi": "Anh đọc rất nhiều.",
+          "en": "He is a great reader."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.suscribirse",
+      "conceptId": "es-b1-suscribirse",
+      "word": "suscribirse",
+      "vi": "đăng ký (báo, kênh)",
+      "en": "to subscribe",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Quiero suscribirme.",
+          "vi": "Tôi muốn đăng ký.",
+          "en": "I want to subscribe."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.difundir",
+      "conceptId": "es-b1-difundir",
+      "word": "difundir",
+      "vi": "phổ biến, lan truyền",
+      "en": "to spread, to broadcast",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No difundas rumores.",
+          "vi": "Đừng lan tin đồn.",
+          "en": "Do not spread rumours."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "difundo",
+          "difundes",
+          "difunde",
+          "difundimos",
+          "difundís",
+          "difunden"
+        ],
+        "indefinido": [
+          "difundí",
+          "difundiste",
+          "difundió",
+          "difundimos",
+          "difundisteis",
+          "difundieron"
+        ],
+        "imperfecto": [
+          "difundía",
+          "difundías",
+          "difundía",
+          "difundíamos",
+          "difundíais",
+          "difundían"
+        ],
+        "perfecto": [
+          "he difundido",
+          "has difundido",
+          "ha difundido",
+          "hemos difundido",
+          "habéis difundido",
+          "han difundido"
+        ],
+        "futuro": [
+          "difundiré",
+          "difundirás",
+          "difundirá",
+          "difundiremos",
+          "difundiréis",
+          "difundirán"
+        ],
+        "condicional": [
+          "difundiría",
+          "difundirías",
+          "difundiría",
+          "difundiríamos",
+          "difundiríais",
+          "difundirían"
+        ],
+        "subjuntivo": [
+          "difunda",
+          "difundas",
+          "difunda",
+          "difundamos",
+          "difundáis",
+          "difundan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.rumor",
+      "conceptId": "es-b1-rumor",
+      "word": "rumor",
+      "vi": "tin đồn",
+      "en": "rumour",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es solo un rumor.",
+          "vi": "Chỉ là tin đồn.",
+          "en": "It is only a rumour."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.bulo",
+      "conceptId": "es-b1-bulo",
+      "word": "bulo",
+      "vi": "tin giả",
+      "en": "hoax",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Ese mensaje es un bulo.",
+          "vi": "Tin nhắn đó là giả.",
+          "en": "That message is a hoax."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.fuente",
+      "conceptId": "es-b1-fuente",
+      "word": "fuente",
+      "vi": "nguồn tin; đài phun nước",
+      "en": "source; fountain",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Comprueba la fuente.",
+          "vi": "Kiểm tra nguồn.",
+          "en": "Check the source."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.comprobar",
+      "conceptId": "zh-chakan",
+      "word": "comprobar",
+      "vi": "kiểm chứng",
+      "en": "to check",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Compruébalo antes de compartir.",
+          "vi": "Kiểm tra trước khi chia sẻ.",
+          "en": "Check it before sharing."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "compruebo",
+          "compruebas",
+          "comprueba",
+          "comprobamos",
+          "comprobáis",
+          "comprueban"
+        ],
+        "indefinido": [
+          "comprobé",
+          "comprobaste",
+          "comprobó",
+          "comprobamos",
+          "comprobasteis",
+          "comprobaron"
+        ],
+        "imperfecto": [
+          "comprobaba",
+          "comprobabas",
+          "comprobaba",
+          "comprobábamos",
+          "comprobabais",
+          "comprobaban"
+        ],
+        "perfecto": [
+          "he comprobado",
+          "has comprobado",
+          "ha comprobado",
+          "hemos comprobado",
+          "habéis comprobado",
+          "han comprobado"
+        ],
+        "futuro": [
+          "comprobaré",
+          "comprobarás",
+          "comprobará",
+          "comprobaremos",
+          "comprobaréis",
+          "comprobarán"
+        ],
+        "condicional": [
+          "comprobaría",
+          "comprobarías",
+          "comprobaría",
+          "comprobaríamos",
+          "comprobaríais",
+          "comprobarían"
+        ],
+        "subjuntivo": [
+          "compruebe",
+          "compruebes",
+          "compruebe",
+          "comprobemos",
+          "comprobéis",
+          "comprueben"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.manipular",
+      "conceptId": "es-b1-manipular",
+      "word": "manipular",
+      "vi": "thao túng",
+      "en": "to manipulate",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Intentan manipular a la gente.",
+          "vi": "Họ tìm cách dắt mũi người ta.",
+          "en": "They try to manipulate people."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "manipulo",
+          "manipulas",
+          "manipula",
+          "manipulamos",
+          "manipuláis",
+          "manipulan"
+        ],
+        "indefinido": [
+          "manipulé",
+          "manipulaste",
+          "manipuló",
+          "manipulamos",
+          "manipulasteis",
+          "manipularon"
+        ],
+        "imperfecto": [
+          "manipulaba",
+          "manipulabas",
+          "manipulaba",
+          "manipulábamos",
+          "manipulabais",
+          "manipulaban"
+        ],
+        "perfecto": [
+          "he manipulado",
+          "has manipulado",
+          "ha manipulado",
+          "hemos manipulado",
+          "habéis manipulado",
+          "han manipulado"
+        ],
+        "futuro": [
+          "manipularé",
+          "manipularás",
+          "manipulará",
+          "manipularemos",
+          "manipularéis",
+          "manipularán"
+        ],
+        "condicional": [
+          "manipularía",
+          "manipularías",
+          "manipularía",
+          "manipularíamos",
+          "manipularíais",
+          "manipularían"
+        ],
+        "subjuntivo": [
+          "manipule",
+          "manipules",
+          "manipule",
+          "manipulemos",
+          "manipuléis",
+          "manipulen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.censura",
+      "conceptId": "es-b1-censura",
+      "word": "censura",
+      "vi": "kiểm duyệt",
+      "en": "censorship",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Hubo censura.",
+          "vi": "Từng có kiểm duyệt.",
+          "en": "There was censorship."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.libertad",
+      "conceptId": "es-b1-libertad",
+      "word": "libertad",
+      "vi": "tự do",
+      "en": "freedom",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La libertad de prensa importa.",
+          "vi": "Tự do báo chí quan trọng.",
+          "en": "Press freedom matters."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.afirmar",
+      "conceptId": "es-b1-afirmar",
+      "word": "afirmar",
+      "vi": "khẳng định",
+      "en": "to state",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Afirma que no estaba allí.",
+          "vi": "Anh khẳng định không ở đó.",
+          "en": "He states he was not there."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "afirmo",
+          "afirmas",
+          "afirma",
+          "afirmamos",
+          "afirmáis",
+          "afirman"
+        ],
+        "indefinido": [
+          "afirmé",
+          "afirmaste",
+          "afirmó",
+          "afirmamos",
+          "afirmasteis",
+          "afirmaron"
+        ],
+        "imperfecto": [
+          "afirmaba",
+          "afirmabas",
+          "afirmaba",
+          "afirmábamos",
+          "afirmabais",
+          "afirmaban"
+        ],
+        "perfecto": [
+          "he afirmado",
+          "has afirmado",
+          "ha afirmado",
+          "hemos afirmado",
+          "habéis afirmado",
+          "han afirmado"
+        ],
+        "futuro": [
+          "afirmaré",
+          "afirmarás",
+          "afirmará",
+          "afirmaremos",
+          "afirmaréis",
+          "afirmarán"
+        ],
+        "condicional": [
+          "afirmaría",
+          "afirmarías",
+          "afirmaría",
+          "afirmaríamos",
+          "afirmaríais",
+          "afirmarían"
+        ],
+        "subjuntivo": [
+          "afirme",
+          "afirmes",
+          "afirme",
+          "afirmemos",
+          "afirméis",
+          "afirmen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.negar",
+      "conceptId": "es-b1-negar",
+      "word": "negar",
+      "vi": "phủ nhận",
+      "en": "to deny",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Niega que sea culpa suya.",
+          "vi": "Anh chối không phải lỗi mình.",
+          "en": "He denies it is his fault."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "niego",
+          "niegas",
+          "niega",
+          "negamos",
+          "negáis",
+          "niegan"
+        ],
+        "indefinido": [
+          "negué",
+          "negaste",
+          "negó",
+          "negamos",
+          "negasteis",
+          "negaron"
+        ],
+        "imperfecto": [
+          "negaba",
+          "negabas",
+          "negaba",
+          "negábamos",
+          "negabais",
+          "negaban"
+        ],
+        "perfecto": [
+          "he negado",
+          "has negado",
+          "ha negado",
+          "hemos negado",
+          "habéis negado",
+          "han negado"
+        ],
+        "futuro": [
+          "negaré",
+          "negarás",
+          "negará",
+          "negaremos",
+          "negaréis",
+          "negarán"
+        ],
+        "condicional": [
+          "negaría",
+          "negarías",
+          "negaría",
+          "negaríamos",
+          "negaríais",
+          "negarían"
+        ],
+        "subjuntivo": [
+          "niegue",
+          "niegues",
+          "niegue",
+          "nieguemos",
+          "nieguéis",
+          "nieguen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.suponer",
+      "conceptId": "es-b1-suponer",
+      "word": "suponer",
+      "vi": "giả sử, cho là",
+      "en": "to suppose",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Supongo que tienes razón.",
+          "vi": "Chắc là bạn đúng.",
+          "en": "I suppose you are right."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "supongo",
+          "supones",
+          "supone",
+          "suponemos",
+          "suponéis",
+          "suponen"
+        ],
+        "indefinido": [
+          "supuse",
+          "supusiste",
+          "supuso",
+          "supusimos",
+          "supusisteis",
+          "supusieron"
+        ],
+        "imperfecto": [
+          "suponía",
+          "suponías",
+          "suponía",
+          "suponíamos",
+          "suponíais",
+          "suponían"
+        ],
+        "perfecto": [
+          "he supuesto",
+          "has supuesto",
+          "ha supuesto",
+          "hemos supuesto",
+          "habéis supuesto",
+          "han supuesto"
+        ],
+        "futuro": [
+          "supondré",
+          "supondrás",
+          "supondrá",
+          "supondremos",
+          "supondréis",
+          "supondrán"
+        ],
+        "condicional": [
+          "supondría",
+          "supondrías",
+          "supondría",
+          "supondríamos",
+          "supondríais",
+          "supondrían"
+        ],
+        "subjuntivo": [
+          "suponga",
+          "supongas",
+          "suponga",
+          "supongamos",
+          "supongáis",
+          "supongan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.considerar",
+      "conceptId": "zh-kaolu",
+      "word": "considerar",
+      "vi": "cho rằng, cân nhắc",
+      "en": "to consider",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Considero que es necesario.",
+          "vi": "Tôi cho là cần thiết.",
+          "en": "I consider it necessary."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "considero",
+          "consideras",
+          "considera",
+          "consideramos",
+          "consideráis",
+          "consideran"
+        ],
+        "indefinido": [
+          "consideré",
+          "consideraste",
+          "consideró",
+          "consideramos",
+          "considerasteis",
+          "consideraron"
+        ],
+        "imperfecto": [
+          "consideraba",
+          "considerabas",
+          "consideraba",
+          "considerábamos",
+          "considerabais",
+          "consideraban"
+        ],
+        "perfecto": [
+          "he considerado",
+          "has considerado",
+          "ha considerado",
+          "hemos considerado",
+          "habéis considerado",
+          "han considerado"
+        ],
+        "futuro": [
+          "consideraré",
+          "considerarás",
+          "considerará",
+          "consideraremos",
+          "consideraréis",
+          "considerarán"
+        ],
+        "condicional": [
+          "consideraría",
+          "considerarías",
+          "consideraría",
+          "consideraríamos",
+          "consideraríais",
+          "considerarían"
+        ],
+        "subjuntivo": [
+          "considere",
+          "consideres",
+          "considere",
+          "consideremos",
+          "consideréis",
+          "consideren"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.convencer",
+      "conceptId": "es-b1-convencer",
+      "word": "convencer",
+      "vi": "thuyết phục",
+      "en": "to convince",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No me vas a convencer.",
+          "vi": "Bạn không thuyết phục được mình đâu.",
+          "en": "You are not going to convince me."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "convenzo",
+          "convences",
+          "convence",
+          "convencemos",
+          "convencéis",
+          "convencen"
+        ],
+        "indefinido": [
+          "convencí",
+          "convenciste",
+          "convenció",
+          "convencimos",
+          "convencisteis",
+          "convencieron"
+        ],
+        "imperfecto": [
+          "convencía",
+          "convencías",
+          "convencía",
+          "convencíamos",
+          "convencíais",
+          "convencían"
+        ],
+        "perfecto": [
+          "he convencido",
+          "has convencido",
+          "ha convencido",
+          "hemos convencido",
+          "habéis convencido",
+          "han convencido"
+        ],
+        "futuro": [
+          "convenceré",
+          "convencerás",
+          "convencerá",
+          "convenceremos",
+          "convenceréis",
+          "convencerán"
+        ],
+        "condicional": [
+          "convencería",
+          "convencerías",
+          "convencería",
+          "convenceríamos",
+          "convenceríais",
+          "convencerían"
+        ],
+        "subjuntivo": [
+          "convenza",
+          "convenzas",
+          "convenza",
+          "convenzamos",
+          "convenzáis",
+          "convenzan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.criticar",
+      "conceptId": "zh-piping",
+      "word": "criticar",
+      "vi": "phê bình",
+      "en": "to criticise",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Critican al gobierno.",
+          "vi": "Họ chỉ trích chính phủ.",
+          "en": "They criticise the government."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "critico",
+          "criticas",
+          "critica",
+          "criticamos",
+          "criticáis",
+          "critican"
+        ],
+        "indefinido": [
+          "critiqué",
+          "criticaste",
+          "criticó",
+          "criticamos",
+          "criticasteis",
+          "criticaron"
+        ],
+        "imperfecto": [
+          "criticaba",
+          "criticabas",
+          "criticaba",
+          "criticábamos",
+          "criticabais",
+          "criticaban"
+        ],
+        "perfecto": [
+          "he criticado",
+          "has criticado",
+          "ha criticado",
+          "hemos criticado",
+          "habéis criticado",
+          "han criticado"
+        ],
+        "futuro": [
+          "criticaré",
+          "criticarás",
+          "criticará",
+          "criticaremos",
+          "criticaréis",
+          "criticarán"
+        ],
+        "condicional": [
+          "criticaría",
+          "criticarías",
+          "criticaría",
+          "criticaríamos",
+          "criticaríais",
+          "criticarían"
+        ],
+        "subjuntivo": [
+          "critique",
+          "critiques",
+          "critique",
+          "critiquemos",
+          "critiquéis",
+          "critiquen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.defender",
+      "conceptId": "es-b1-defender",
+      "word": "defender",
+      "vi": "bảo vệ",
+      "en": "to defend",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Defiendo tu derecho a opinar.",
+          "vi": "Tôi bảo vệ quyền nêu ý kiến của bạn.",
+          "en": "I defend your right to an opinion."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "defiendo",
+          "defiendes",
+          "defiende",
+          "defendemos",
+          "defendéis",
+          "defienden"
+        ],
+        "indefinido": [
+          "defendí",
+          "defendiste",
+          "defendió",
+          "defendimos",
+          "defendisteis",
+          "defendieron"
+        ],
+        "imperfecto": [
+          "defendía",
+          "defendías",
+          "defendía",
+          "defendíamos",
+          "defendíais",
+          "defendían"
+        ],
+        "perfecto": [
+          "he defendido",
+          "has defendido",
+          "ha defendido",
+          "hemos defendido",
+          "habéis defendido",
+          "han defendido"
+        ],
+        "futuro": [
+          "defenderé",
+          "defenderás",
+          "defenderá",
+          "defenderemos",
+          "defenderéis",
+          "defenderán"
+        ],
+        "condicional": [
+          "defendería",
+          "defenderías",
+          "defendería",
+          "defenderíamos",
+          "defenderíais",
+          "defenderían"
+        ],
+        "subjuntivo": [
+          "defienda",
+          "defiendas",
+          "defienda",
+          "defendamos",
+          "defendáis",
+          "defiendan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.destacable",
+      "conceptId": "es-b1-destacable",
+      "word": "destacable",
+      "vi": "đáng chú ý",
+      "en": "notable",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No hay nada destacable.",
+          "vi": "Không có gì đáng nói.",
+          "en": "There is nothing of note."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.actual",
+      "conceptId": "es-b1-actual",
+      "word": "actual",
+      "vi": "hiện thời",
+      "en": "current",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es un problema actual.",
+          "vi": "Đó là vấn đề thời sự.",
+          "en": "It is a current problem."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.anunciar",
+      "conceptId": "es-b1-anunciar",
+      "word": "anunciar",
+      "vi": "thông báo",
+      "en": "to announce",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Anunciaron las elecciones.",
+          "vi": "Họ công bố bầu cử.",
+          "en": "They announced the elections."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "anuncio",
+          "anuncias",
+          "anuncia",
+          "anunciamos",
+          "anunciáis",
+          "anuncian"
+        ],
+        "indefinido": [
+          "anuncié",
+          "anunciaste",
+          "anunció",
+          "anunciamos",
+          "anunciasteis",
+          "anunciaron"
+        ],
+        "imperfecto": [
+          "anunciaba",
+          "anunciabas",
+          "anunciaba",
+          "anunciábamos",
+          "anunciabais",
+          "anunciaban"
+        ],
+        "perfecto": [
+          "he anunciado",
+          "has anunciado",
+          "ha anunciado",
+          "hemos anunciado",
+          "habéis anunciado",
+          "han anunciado"
+        ],
+        "futuro": [
+          "anunciaré",
+          "anunciarás",
+          "anunciará",
+          "anunciaremos",
+          "anunciaréis",
+          "anunciarán"
+        ],
+        "condicional": [
+          "anunciaría",
+          "anunciarías",
+          "anunciaría",
+          "anunciaríamos",
+          "anunciaríais",
+          "anunciarían"
+        ],
+        "subjuntivo": [
+          "anuncie",
+          "anuncies",
+          "anuncie",
+          "anunciemos",
+          "anunciéis",
+          "anuncien"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.entrevistar",
+      "conceptId": "es-b1-entrevistar",
+      "word": "entrevistar",
+      "vi": "phỏng vấn",
+      "en": "to interview",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Entrevistaron al alcalde.",
+          "vi": "Họ phỏng vấn thị trưởng.",
+          "en": "They interviewed the mayor."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "entrevisto",
+          "entrevistas",
+          "entrevista",
+          "entrevistamos",
+          "entrevistáis",
+          "entrevistan"
+        ],
+        "indefinido": [
+          "entrevisté",
+          "entrevistaste",
+          "entrevistó",
+          "entrevistamos",
+          "entrevistasteis",
+          "entrevistaron"
+        ],
+        "imperfecto": [
+          "entrevistaba",
+          "entrevistabas",
+          "entrevistaba",
+          "entrevistábamos",
+          "entrevistabais",
+          "entrevistaban"
+        ],
+        "perfecto": [
+          "he entrevistado",
+          "has entrevistado",
+          "ha entrevistado",
+          "hemos entrevistado",
+          "habéis entrevistado",
+          "han entrevistado"
+        ],
+        "futuro": [
+          "entrevistaré",
+          "entrevistarás",
+          "entrevistará",
+          "entrevistaremos",
+          "entrevistaréis",
+          "entrevistarán"
+        ],
+        "condicional": [
+          "entrevistaría",
+          "entrevistarías",
+          "entrevistaría",
+          "entrevistaríamos",
+          "entrevistaríais",
+          "entrevistarían"
+        ],
+        "subjuntivo": [
+          "entreviste",
+          "entrevistes",
+          "entreviste",
+          "entrevistemos",
+          "entrevistéis",
+          "entrevisten"
+        ]
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b1.g.creo-no-creo",
+      "title": {
+        "vi": "Creo que + indicativo, no creo que + subjuntivo",
+        "en": "Opinions: indicative or subjunctive"
+      },
+      "pattern": "creo/pienso/me parece que + indicativo · no creo/no pienso/no me parece que + subjuntivo",
+      "explain": {
+        "vi": "Khẳng định ý kiến thì dùng indicativo; phủ định hoặc nghi ngờ thì subjuntivo.",
+        "en": "Affirmative opinions take the indicative, negative ones the subjunctive."
+      },
+      "examples": [
+        {
+          "text": "Creo que es verdad. No creo que sea verdad.",
+          "vi": "Tôi nghĩ đúng. Tôi không nghĩ là đúng.",
+          "en": "I think it is true. I do not think it is true."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "No creo que ",
+          "after": " razón.",
+          "answer": "tengas",
+          "options": [
+            "tengas",
+            "tienes",
+            "tendrás"
+          ],
+          "vi": "Mình không nghĩ bạn đúng.",
+          "en": "I do not think you are right."
+        },
+        {
+          "type": "cloze",
+          "before": "Pienso que la prensa ",
+          "after": " importante.",
+          "answer": "es",
+          "options": [
+            "es",
+            "sea",
+            "ser"
+          ],
+          "vi": "Tôi nghĩ báo chí quan trọng.",
+          "en": "I think the press matters."
+        },
+        {
+          "type": "order",
+          "text": "Dudo que la noticia sea falsa.",
+          "vi": "Tôi ngờ rằng tin đó không giả.",
+          "en": "I doubt the news is false."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.es-cierto",
+      "title": {
+        "vi": "Es verdad que / no es verdad que",
+        "en": "Certainty and doubt"
+      },
+      "pattern": "es verdad/evidente/obvio que + indicativo · no es verdad que, es posible que, es probable que + subjuntivo",
+      "explain": {
+        "vi": "Chắc chắn thì indicativo; còn ngờ thì subjuntivo.",
+        "en": "Certainty versus possibility."
+      },
+      "examples": [
+        {
+          "text": "Es evidente que miente, pero no es seguro que lo sepa todo.",
+          "vi": "Rõ anh ta nói dối, nhưng chưa chắc biết hết.",
+          "en": "He is clearly lying, but it is not sure he knows everything."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Es probable que ",
+          "after": " elecciones pronto.",
+          "answer": "haya",
+          "options": [
+            "haya",
+            "hay",
+            "habrá de"
+          ],
+          "vi": "Có lẽ sắp có bầu cử.",
+          "en": "There will probably be elections soon."
+        },
+        {
+          "type": "order",
+          "text": "Es verdad que leo poco.",
+          "vi": "Đúng là tôi đọc ít.",
+          "en": "It is true that I read little."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.debatir",
+      "title": {
+        "vi": "Cụm từ khi tranh luận",
+        "en": "Debating phrases"
+      },
+      "pattern": "En mi opinión · Desde mi punto de vista · (No) estoy de acuerdo · Por un lado..., por otro...",
+      "explain": {
+        "vi": "Dùng để mở ý, đồng ý và phản đối lịch sự.",
+        "en": "Phrases for giving and answering opinions."
+      },
+      "examples": [
+        {
+          "text": "Por un lado informa; por otro, también manipula.",
+          "vi": "Một mặt nó đưa tin, mặt khác cũng dắt mũi.",
+          "en": "On the one hand it informs; on the other it manipulates."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Estoy ",
+          "after": " acuerdo contigo.",
+          "answer": "de",
+          "options": [
+            "de",
+            "a",
+            "en"
+          ],
+          "vi": "Mình đồng ý với bạn.",
+          "en": "I agree with you."
+        },
+        {
+          "type": "order",
+          "text": "Desde mi punto de vista, es un error.",
+          "vi": "Theo tôi đó là sai lầm.",
+          "en": "From my point of view it is a mistake."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b1.r.redes",
+      "title": {
+        "vi": "Hội thoại: Tin trên mạng",
+        "en": "Dialogue: News online"
+      },
+      "lines": [
+        {
+          "text": "¿Has visto la noticia sobre el parque?",
+          "vi": "Bạn xem tin về công viên chưa?",
+          "en": "Have you seen the news about the park?",
+          "speaker": "Linh"
+        },
+        {
+          "text": "Sí, pero no creo que sea verdad.",
+          "vi": "Rồi, nhưng mình không nghĩ là thật.",
+          "en": "Yes, but I do not think it is true.",
+          "speaker": "Marco"
+        },
+        {
+          "text": "La han compartido miles de personas.",
+          "vi": "Hàng nghìn người chia sẻ rồi.",
+          "en": "Thousands of people have shared it.",
+          "speaker": "Linh"
+        },
+        {
+          "text": "Eso no demuestra nada. Es importante que comprobemos la fuente.",
+          "vi": "Thế chẳng chứng minh gì. Cần kiểm tra nguồn.",
+          "en": "That proves nothing. We need to check the source.",
+          "speaker": "Marco"
+        },
+        {
+          "text": "En eso estoy de acuerdo.",
+          "vi": "Điểm đó mình đồng ý.",
+          "en": "I agree with you there.",
+          "speaker": "Linh"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Marco nghĩ gì về tin?",
+            "en": "What does Marco think?"
+          },
+          "options": [
+            {
+              "vi": "Không tin",
+              "en": "He doubts it"
+            },
+            {
+              "vi": "Tin hoàn toàn",
+              "en": "He believes it"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Họ cần làm gì?",
+            "en": "What should they do?"
+          },
+          "options": [
+            {
+              "vi": "Kiểm tra nguồn",
+              "en": "Check the source"
+            },
+            {
+              "vi": "Chia sẻ tiếp",
+              "en": "Share it"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
