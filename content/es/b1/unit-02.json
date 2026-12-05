@@ -1556,7 +1556,7 @@
       "word": "agotarse",
       "vi": "hết sạch, cạn",
       "en": "to sell out, to run out",
-      "pos": "phrase",
+      "pos": "verb",
       "level": "B1",
       "examples": [
         {
@@ -1565,7 +1565,65 @@
           "en": "The tickets had sold out."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me agoto",
+          "te agotas",
+          "se agota",
+          "nos agotamos",
+          "os agotáis",
+          "se agotan"
+        ],
+        "indefinido": [
+          "me agoté",
+          "te agotaste",
+          "se agotó",
+          "nos agotamos",
+          "os agotasteis",
+          "se agotaron"
+        ],
+        "imperfecto": [
+          "me agotaba",
+          "te agotabas",
+          "se agotaba",
+          "nos agotábamos",
+          "os agotabais",
+          "se agotaban"
+        ],
+        "perfecto": [
+          "me he agotado",
+          "te has agotado",
+          "se ha agotado",
+          "nos hemos agotado",
+          "os habéis agotado",
+          "se han agotado"
+        ],
+        "futuro": [
+          "me agotaré",
+          "te agotarás",
+          "se agotará",
+          "nos agotaremos",
+          "os agotaréis",
+          "se agotarán"
+        ],
+        "condicional": [
+          "me agotaría",
+          "te agotarías",
+          "se agotaría",
+          "nos agotaríamos",
+          "os agotaríais",
+          "se agotarían"
+        ],
+        "subjuntivo": [
+          "me agote",
+          "te agotes",
+          "se agote",
+          "nos agotemos",
+          "os agotéis",
+          "se agoten"
+        ]
+      }
     },
     {
       "id": "es.b1.completo",
@@ -1950,7 +2008,7 @@
     },
     {
       "id": "es.b1.nada-mas",
-      "conceptId": "es-b1-en-cuanto",
+      "conceptId": "es-b1-nada-mas",
       "word": "nada más",
       "vi": "vừa ... xong",
       "en": "as soon as",

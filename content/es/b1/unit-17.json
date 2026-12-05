@@ -1,0 +1,2052 @@
+{
+  "id": "es.b1.u17",
+  "lang": "es",
+  "level": "B1",
+  "unit": 17,
+  "title": {
+    "vi": "Ẩm thực và lễ hội",
+    "en": "Food and festivals"
+  },
+  "words": [
+    {
+      "id": "es.b1.gastronomia",
+      "conceptId": "es-b1-gastronomia",
+      "word": "gastronomía",
+      "vi": "ẩm thực",
+      "en": "gastronomy",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La gastronomía vasca es famosa.",
+          "vi": "Ẩm thực xứ Basque nổi tiếng.",
+          "en": "Basque cuisine is famous."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.cocina-casera",
+      "conceptId": "es-b1-cocina-casera",
+      "word": "cocina casera",
+      "vi": "món nhà làm",
+      "en": "home cooking",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Echo de menos la cocina casera.",
+          "vi": "Tôi nhớ cơm nhà.",
+          "en": "I miss home cooking."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.especialidad",
+      "conceptId": "es-b1-especialidad",
+      "word": "especialidad",
+      "vi": "đặc sản, món tủ",
+      "en": "speciality",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La paella es la especialidad de la casa.",
+          "vi": "Paella là món tủ của quán.",
+          "en": "Paella is the house speciality."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.tapa",
+      "conceptId": "es-b1-tapa",
+      "word": "tapa",
+      "vi": "món nhắm nhỏ; nắp",
+      "en": "tapa; lid",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Pedimos unas tapas.",
+          "vi": "Chúng tôi gọi vài đĩa tapas.",
+          "en": "We ordered some tapas."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.racion",
+      "conceptId": "es-b1-racion",
+      "word": "ración",
+      "vi": "đĩa, khẩu phần",
+      "en": "portion",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Una ración de calamares, por favor.",
+          "vi": "Cho một đĩa mực.",
+          "en": "A portion of squid, please."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.pincho",
+      "conceptId": "es-b1-pincho",
+      "word": "pincho",
+      "vi": "món xiên nhỏ trên bánh",
+      "en": "small snack on bread",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "En el norte comen pinchos.",
+          "vi": "Miền bắc ăn pincho.",
+          "en": "In the north they eat pinchos."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.entrante",
+      "conceptId": "es-b1-entrante",
+      "word": "entrante",
+      "vi": "món khai vị",
+      "en": "starter",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "De entrante, ensalada.",
+          "vi": "Khai vị là xa-lát.",
+          "en": "Salad as a starter."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.guarnicion",
+      "conceptId": "es-b1-guarnicion",
+      "word": "guarnición",
+      "vi": "món ăn kèm",
+      "en": "side dish",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Lleva guarnición de patatas.",
+          "vi": "Ăn kèm khoai.",
+          "en": "It comes with potatoes."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.aperitivo",
+      "conceptId": "es-b1-aperitivo",
+      "word": "aperitivo",
+      "vi": "đồ khai vị, nhâm nhi",
+      "en": "aperitif, appetiser",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tomamos el aperitivo a la una.",
+          "vi": "Một giờ chúng tôi nhâm nhi.",
+          "en": "We have an aperitif at one."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.sobremesa",
+      "conceptId": "es-b1-sobremesa",
+      "word": "sobremesa",
+      "vi": "lúc ngồi nói chuyện sau ăn",
+      "en": "after-meal chat",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La sobremesa duró dos horas.",
+          "vi": "Ngồi chuyện sau ăn hai tiếng.",
+          "en": "The after-lunch chat lasted two hours."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.embutido",
+      "conceptId": "es-b1-embutido",
+      "word": "embutido",
+      "vi": "thịt nguội, xúc xích khô",
+      "en": "cold cuts",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Hay una tabla de embutidos.",
+          "vi": "Có đĩa thịt nguội.",
+          "en": "There is a platter of cold cuts."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.chorizo",
+      "conceptId": "es-b1-chorizo",
+      "word": "chorizo",
+      "vi": "xúc xích chorizo",
+      "en": "chorizo",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El chorizo pica un poco.",
+          "vi": "Chorizo hơi cay.",
+          "en": "The chorizo is a bit spicy."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.marisco",
+      "conceptId": "es-b1-marisco",
+      "word": "marisco",
+      "vi": "hải sản",
+      "en": "seafood",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "En Galicia hay buen marisco.",
+          "vi": "Galicia hải sản ngon.",
+          "en": "Galicia has great seafood."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.gamba",
+      "conceptId": "es-b1-gamba",
+      "word": "gamba",
+      "vi": "con tôm",
+      "en": "prawn",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Las gambas están frescas.",
+          "vi": "Tôm tươi.",
+          "en": "The prawns are fresh."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.calamar",
+      "conceptId": "es-b1-calamar",
+      "word": "calamar",
+      "vi": "con mực",
+      "en": "squid",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me gustan los calamares fritos.",
+          "vi": "Tôi thích mực chiên.",
+          "en": "I like fried squid."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.pulpo",
+      "conceptId": "es-b1-pulpo",
+      "word": "pulpo",
+      "vi": "bạch tuộc",
+      "en": "octopus",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El pulpo está tierno.",
+          "vi": "Bạch tuộc mềm.",
+          "en": "The octopus is tender."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.mejillon",
+      "conceptId": "es-b1-mejillon",
+      "word": "mejillón",
+      "vi": "con vẹm",
+      "en": "mussel",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Compramos un kilo de mejillones.",
+          "vi": "Chúng tôi mua một cân vẹm.",
+          "en": "We bought a kilo of mussels."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.cordero",
+      "conceptId": "es-b1-cordero",
+      "word": "cordero",
+      "vi": "thịt cừu",
+      "en": "lamb",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El cordero asado es típico.",
+          "vi": "Cừu nướng là món đặc trưng.",
+          "en": "Roast lamb is typical."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.ternera",
+      "conceptId": "es-b1-ternera",
+      "word": "ternera",
+      "vi": "thịt bê, bò",
+      "en": "veal, beef",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Un filete de ternera.",
+          "vi": "Một miếng thăn bò.",
+          "en": "A beef steak."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.filete",
+      "conceptId": "es-b1-filete",
+      "word": "filete",
+      "vi": "miếng phi lê",
+      "en": "fillet, steak",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El filete está poco hecho.",
+          "vi": "Miếng bò còn tái.",
+          "en": "The steak is rare."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.tierno",
+      "conceptId": "es-b1-tierno",
+      "word": "tierno",
+      "vi": "mềm",
+      "en": "tender",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La carne está muy tierna.",
+          "vi": "Thịt rất mềm.",
+          "en": "The meat is very tender."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.jugoso",
+      "conceptId": "es-b1-jugoso",
+      "word": "jugoso",
+      "vi": "mọng nước",
+      "en": "juicy",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El melocotón está jugoso.",
+          "vi": "Đào mọng nước.",
+          "en": "The peach is juicy."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.crujiente",
+      "conceptId": "es-b1-crujiente",
+      "word": "crujiente",
+      "vi": "giòn",
+      "en": "crispy",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El pan está crujiente.",
+          "vi": "Bánh giòn.",
+          "en": "The bread is crispy."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.cremoso",
+      "conceptId": "es-b1-cremoso",
+      "word": "cremoso",
+      "vi": "béo mịn",
+      "en": "creamy",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La salsa es cremosa.",
+          "vi": "Sốt mịn béo.",
+          "en": "The sauce is creamy."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.delicioso",
+      "conceptId": "es-b1-delicioso",
+      "word": "delicioso",
+      "vi": "ngon tuyệt",
+      "en": "delicious",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Está delicioso.",
+          "vi": "Ngon tuyệt.",
+          "en": "It is delicious."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.rancio",
+      "conceptId": "es-b1-rancio",
+      "word": "rancio",
+      "vi": "ôi, cũ",
+      "en": "stale, rancid",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El aceite está rancio.",
+          "vi": "Dầu bị ôi.",
+          "en": "The oil is rancid."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.estropearse",
+      "conceptId": "es-b1-estropearse",
+      "word": "estropearse",
+      "vi": "bị hỏng",
+      "en": "to go off, to break",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La leche se ha estropeado.",
+          "vi": "Sữa hỏng rồi.",
+          "en": "The milk has gone off."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me estropeo",
+          "te estropeas",
+          "se estropea",
+          "nos estropeamos",
+          "os estropeáis",
+          "se estropean"
+        ],
+        "indefinido": [
+          "me estropeé",
+          "te estropeaste",
+          "se estropeó",
+          "nos estropeamos",
+          "os estropeasteis",
+          "se estropearon"
+        ],
+        "imperfecto": [
+          "me estropeaba",
+          "te estropeabas",
+          "se estropeaba",
+          "nos estropeábamos",
+          "os estropeabais",
+          "se estropeaban"
+        ],
+        "perfecto": [
+          "me he estropeado",
+          "te has estropeado",
+          "se ha estropeado",
+          "nos hemos estropeado",
+          "os habéis estropeado",
+          "se han estropeado"
+        ],
+        "futuro": [
+          "me estropearé",
+          "te estropearás",
+          "se estropeará",
+          "nos estropearemos",
+          "os estropearéis",
+          "se estropearán"
+        ],
+        "condicional": [
+          "me estropearía",
+          "te estropearías",
+          "se estropearía",
+          "nos estropearíamos",
+          "os estropearíais",
+          "se estropearían"
+        ],
+        "subjuntivo": [
+          "me estropee",
+          "te estropees",
+          "se estropee",
+          "nos estropeemos",
+          "os estropeéis",
+          "se estropeen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.caducidad",
+      "conceptId": "es-b1-caducidad",
+      "word": "caducidad",
+      "vi": "hạn sử dụng",
+      "en": "expiry",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mira la fecha de caducidad.",
+          "vi": "Xem hạn dùng.",
+          "en": "Check the use-by date."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.conserva",
+      "conceptId": "es-b1-conserva",
+      "word": "conserva",
+      "vi": "đồ hộp",
+      "en": "preserved food",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Compra conservas de pescado.",
+          "vi": "Mua cá hộp.",
+          "en": "Buy tinned fish."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.congelar",
+      "conceptId": "es-b1-congelar",
+      "word": "congelar",
+      "vi": "đông lạnh",
+      "en": "to freeze",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Congela el pan que sobre.",
+          "vi": "Bánh thừa thì cấp đông.",
+          "en": "Freeze any leftover bread."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "congelo",
+          "congelas",
+          "congela",
+          "congelamos",
+          "congeláis",
+          "congelan"
+        ],
+        "indefinido": [
+          "congelé",
+          "congelaste",
+          "congeló",
+          "congelamos",
+          "congelasteis",
+          "congelaron"
+        ],
+        "imperfecto": [
+          "congelaba",
+          "congelabas",
+          "congelaba",
+          "congelábamos",
+          "congelabais",
+          "congelaban"
+        ],
+        "perfecto": [
+          "he congelado",
+          "has congelado",
+          "ha congelado",
+          "hemos congelado",
+          "habéis congelado",
+          "han congelado"
+        ],
+        "futuro": [
+          "congelaré",
+          "congelarás",
+          "congelará",
+          "congelaremos",
+          "congelaréis",
+          "congelarán"
+        ],
+        "condicional": [
+          "congelaría",
+          "congelarías",
+          "congelaría",
+          "congelaríamos",
+          "congelaríais",
+          "congelarían"
+        ],
+        "subjuntivo": [
+          "congele",
+          "congeles",
+          "congele",
+          "congelemos",
+          "congeléis",
+          "congelen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.descongelar",
+      "conceptId": "es-b1-descongelar",
+      "word": "descongelar",
+      "vi": "rã đông",
+      "en": "to defrost",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Descongela la carne.",
+          "vi": "Rã đông thịt đi.",
+          "en": "Defrost the meat."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "descongelo",
+          "descongelas",
+          "descongela",
+          "descongelamos",
+          "descongeláis",
+          "descongelan"
+        ],
+        "indefinido": [
+          "descongelé",
+          "descongelaste",
+          "descongeló",
+          "descongelamos",
+          "descongelasteis",
+          "descongelaron"
+        ],
+        "imperfecto": [
+          "descongelaba",
+          "descongelabas",
+          "descongelaba",
+          "descongelábamos",
+          "descongelabais",
+          "descongelaban"
+        ],
+        "perfecto": [
+          "he descongelado",
+          "has descongelado",
+          "ha descongelado",
+          "hemos descongelado",
+          "habéis descongelado",
+          "han descongelado"
+        ],
+        "futuro": [
+          "descongelaré",
+          "descongelarás",
+          "descongelará",
+          "descongelaremos",
+          "descongelaréis",
+          "descongelarán"
+        ],
+        "condicional": [
+          "descongelaría",
+          "descongelarías",
+          "descongelaría",
+          "descongelaríamos",
+          "descongelaríais",
+          "descongelarían"
+        ],
+        "subjuntivo": [
+          "descongele",
+          "descongeles",
+          "descongele",
+          "descongelemos",
+          "descongeléis",
+          "descongelen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.sobrar",
+      "conceptId": "zh-sheng-2",
+      "word": "sobrar",
+      "vi": "thừa ra",
+      "en": "to be left over",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Ha sobrado mucha comida.",
+          "vi": "Thừa nhiều đồ ăn.",
+          "en": "A lot of food is left over."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "sobro",
+          "sobras",
+          "sobra",
+          "sobramos",
+          "sobráis",
+          "sobran"
+        ],
+        "indefinido": [
+          "sobré",
+          "sobraste",
+          "sobró",
+          "sobramos",
+          "sobrasteis",
+          "sobraron"
+        ],
+        "imperfecto": [
+          "sobraba",
+          "sobrabas",
+          "sobraba",
+          "sobrábamos",
+          "sobrabais",
+          "sobraban"
+        ],
+        "perfecto": [
+          "he sobrado",
+          "has sobrado",
+          "ha sobrado",
+          "hemos sobrado",
+          "habéis sobrado",
+          "han sobrado"
+        ],
+        "futuro": [
+          "sobraré",
+          "sobrarás",
+          "sobrará",
+          "sobraremos",
+          "sobraréis",
+          "sobrarán"
+        ],
+        "condicional": [
+          "sobraría",
+          "sobrarías",
+          "sobraría",
+          "sobraríamos",
+          "sobraríais",
+          "sobrarían"
+        ],
+        "subjuntivo": [
+          "sobre",
+          "sobres",
+          "sobre",
+          "sobremos",
+          "sobréis",
+          "sobren"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.sobras",
+      "conceptId": "es-b1-sobras",
+      "word": "sobras",
+      "vi": "đồ ăn thừa",
+      "en": "leftovers",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Cenamos las sobras.",
+          "vi": "Tối ăn đồ thừa.",
+          "en": "We had leftovers for dinner."
+        }
+      ],
+      "needsReview": true,
+      "article": "las",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.alinyar",
+      "conceptId": "es-b1-alinyar",
+      "word": "aliñar",
+      "vi": "nêm trộn (xa-lát)",
+      "en": "to dress (salad)",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Aliña la ensalada.",
+          "vi": "Trộn xa-lát đi.",
+          "en": "Dress the salad."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "aliño",
+          "aliñas",
+          "aliña",
+          "aliñamos",
+          "aliñáis",
+          "aliñan"
+        ],
+        "indefinido": [
+          "aliñé",
+          "aliñaste",
+          "aliñó",
+          "aliñamos",
+          "aliñasteis",
+          "aliñaron"
+        ],
+        "imperfecto": [
+          "aliñaba",
+          "aliñabas",
+          "aliñaba",
+          "aliñábamos",
+          "aliñabais",
+          "aliñaban"
+        ],
+        "perfecto": [
+          "he aliñado",
+          "has aliñado",
+          "ha aliñado",
+          "hemos aliñado",
+          "habéis aliñado",
+          "han aliñado"
+        ],
+        "futuro": [
+          "aliñaré",
+          "aliñarás",
+          "aliñará",
+          "aliñaremos",
+          "aliñaréis",
+          "aliñarán"
+        ],
+        "condicional": [
+          "aliñaría",
+          "aliñarías",
+          "aliñaría",
+          "aliñaríamos",
+          "aliñaríais",
+          "aliñarían"
+        ],
+        "subjuntivo": [
+          "aliñe",
+          "aliñes",
+          "aliñe",
+          "aliñemos",
+          "aliñéis",
+          "aliñen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.batir",
+      "conceptId": "es-b1-batir",
+      "word": "batir",
+      "vi": "đánh (trứng)",
+      "en": "to beat, to whisk",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Bate dos huevos.",
+          "vi": "Đánh hai quả trứng.",
+          "en": "Beat two eggs."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "bato",
+          "bates",
+          "bate",
+          "batimos",
+          "batís",
+          "baten"
+        ],
+        "indefinido": [
+          "batí",
+          "batiste",
+          "batió",
+          "batimos",
+          "batisteis",
+          "batieron"
+        ],
+        "imperfecto": [
+          "batía",
+          "batías",
+          "batía",
+          "batíamos",
+          "batíais",
+          "batían"
+        ],
+        "perfecto": [
+          "he batido",
+          "has batido",
+          "ha batido",
+          "hemos batido",
+          "habéis batido",
+          "han batido"
+        ],
+        "futuro": [
+          "batiré",
+          "batirás",
+          "batirá",
+          "batiremos",
+          "batiréis",
+          "batirán"
+        ],
+        "condicional": [
+          "batiría",
+          "batirías",
+          "batiría",
+          "batiríamos",
+          "batiríais",
+          "batirían"
+        ],
+        "subjuntivo": [
+          "bata",
+          "batas",
+          "bata",
+          "batamos",
+          "batáis",
+          "batan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.amasar",
+      "conceptId": "es-b1-amasar",
+      "word": "amasar",
+      "vi": "nhào bột",
+      "en": "to knead",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mi abuela amasaba el pan.",
+          "vi": "Bà tôi tự nhào bánh.",
+          "en": "My gran used to knead bread."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "amaso",
+          "amasas",
+          "amasa",
+          "amasamos",
+          "amasáis",
+          "amasan"
+        ],
+        "indefinido": [
+          "amasé",
+          "amasaste",
+          "amasó",
+          "amasamos",
+          "amasasteis",
+          "amasaron"
+        ],
+        "imperfecto": [
+          "amasaba",
+          "amasabas",
+          "amasaba",
+          "amasábamos",
+          "amasabais",
+          "amasaban"
+        ],
+        "perfecto": [
+          "he amasado",
+          "has amasado",
+          "ha amasado",
+          "hemos amasado",
+          "habéis amasado",
+          "han amasado"
+        ],
+        "futuro": [
+          "amasaré",
+          "amasarás",
+          "amasará",
+          "amasaremos",
+          "amasaréis",
+          "amasarán"
+        ],
+        "condicional": [
+          "amasaría",
+          "amasarías",
+          "amasaría",
+          "amasaríamos",
+          "amasaríais",
+          "amasarían"
+        ],
+        "subjuntivo": [
+          "amase",
+          "amases",
+          "amase",
+          "amasemos",
+          "amaséis",
+          "amasen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.rallar",
+      "conceptId": "es-b1-rallar",
+      "word": "rallar",
+      "vi": "bào, nạo",
+      "en": "to grate",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Ralla el queso.",
+          "vi": "Bào phô mai.",
+          "en": "Grate the cheese."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "rallo",
+          "rallas",
+          "ralla",
+          "rallamos",
+          "ralláis",
+          "rallan"
+        ],
+        "indefinido": [
+          "rallé",
+          "rallaste",
+          "ralló",
+          "rallamos",
+          "rallasteis",
+          "rallaron"
+        ],
+        "imperfecto": [
+          "rallaba",
+          "rallabas",
+          "rallaba",
+          "rallábamos",
+          "rallabais",
+          "rallaban"
+        ],
+        "perfecto": [
+          "he rallado",
+          "has rallado",
+          "ha rallado",
+          "hemos rallado",
+          "habéis rallado",
+          "han rallado"
+        ],
+        "futuro": [
+          "rallaré",
+          "rallarás",
+          "rallará",
+          "rallaremos",
+          "rallaréis",
+          "rallarán"
+        ],
+        "condicional": [
+          "rallaría",
+          "rallarías",
+          "rallaría",
+          "rallaríamos",
+          "rallaríais",
+          "rallarían"
+        ],
+        "subjuntivo": [
+          "ralle",
+          "ralles",
+          "ralle",
+          "rallemos",
+          "ralléis",
+          "rallen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.escurrir",
+      "conceptId": "es-b1-escurrir",
+      "word": "escurrir",
+      "vi": "để ráo",
+      "en": "to drain",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Escurre la pasta.",
+          "vi": "Để ráo mì.",
+          "en": "Drain the pasta."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "escurro",
+          "escurres",
+          "escurre",
+          "escurrimos",
+          "escurrís",
+          "escurren"
+        ],
+        "indefinido": [
+          "escurrí",
+          "escurriste",
+          "escurrió",
+          "escurrimos",
+          "escurristeis",
+          "escurrieron"
+        ],
+        "imperfecto": [
+          "escurría",
+          "escurrías",
+          "escurría",
+          "escurríamos",
+          "escurríais",
+          "escurrían"
+        ],
+        "perfecto": [
+          "he escurrido",
+          "has escurrido",
+          "ha escurrido",
+          "hemos escurrido",
+          "habéis escurrido",
+          "han escurrido"
+        ],
+        "futuro": [
+          "escurriré",
+          "escurrirás",
+          "escurrirá",
+          "escurriremos",
+          "escurriréis",
+          "escurrirán"
+        ],
+        "condicional": [
+          "escurriría",
+          "escurrirías",
+          "escurriría",
+          "escurriríamos",
+          "escurriríais",
+          "escurrirían"
+        ],
+        "subjuntivo": [
+          "escurra",
+          "escurras",
+          "escurra",
+          "escurramos",
+          "escurráis",
+          "escurran"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.sazonar",
+      "conceptId": "es-b1-sazonar",
+      "word": "sazonar",
+      "vi": "nêm gia vị",
+      "en": "to season",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Sazona al gusto.",
+          "vi": "Nêm vừa ăn.",
+          "en": "Season to taste."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "sazono",
+          "sazonas",
+          "sazona",
+          "sazonamos",
+          "sazonáis",
+          "sazonan"
+        ],
+        "indefinido": [
+          "sazoné",
+          "sazonaste",
+          "sazonó",
+          "sazonamos",
+          "sazonasteis",
+          "sazonaron"
+        ],
+        "imperfecto": [
+          "sazonaba",
+          "sazonabas",
+          "sazonaba",
+          "sazonábamos",
+          "sazonabais",
+          "sazonaban"
+        ],
+        "perfecto": [
+          "he sazonado",
+          "has sazonado",
+          "ha sazonado",
+          "hemos sazonado",
+          "habéis sazonado",
+          "han sazonado"
+        ],
+        "futuro": [
+          "sazonaré",
+          "sazonarás",
+          "sazonará",
+          "sazonaremos",
+          "sazonaréis",
+          "sazonarán"
+        ],
+        "condicional": [
+          "sazonaría",
+          "sazonarías",
+          "sazonaría",
+          "sazonaríamos",
+          "sazonaríais",
+          "sazonarían"
+        ],
+        "subjuntivo": [
+          "sazone",
+          "sazones",
+          "sazone",
+          "sazonemos",
+          "sazonéis",
+          "sazonen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.especia",
+      "conceptId": "es-b1-especia",
+      "word": "especia",
+      "vi": "gia vị",
+      "en": "spice",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Usan muchas especias.",
+          "vi": "Họ dùng nhiều gia vị.",
+          "en": "They use a lot of spices."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.azafran",
+      "conceptId": "es-b1-azafran",
+      "word": "azafrán",
+      "vi": "nhụy nghệ tây",
+      "en": "saffron",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El azafrán es caro.",
+          "vi": "Saffron đắt.",
+          "en": "Saffron is expensive."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.perejil",
+      "conceptId": "es-b1-perejil",
+      "word": "perejil",
+      "vi": "rau mùi tây",
+      "en": "parsley",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Añade perejil picado.",
+          "vi": "Cho mùi tây băm.",
+          "en": "Add chopped parsley."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.oregano",
+      "conceptId": "es-b1-oregano",
+      "word": "orégano",
+      "vi": "lá oregano",
+      "en": "oregano",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La pizza lleva orégano.",
+          "vi": "Pizza có oregano.",
+          "en": "The pizza has oregano."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.canela",
+      "conceptId": "es-b1-canela",
+      "word": "canela",
+      "vi": "quế",
+      "en": "cinnamon",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Arroz con leche y canela.",
+          "vi": "Chè gạo sữa rắc quế.",
+          "en": "Rice pudding with cinnamon."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.vainilla",
+      "conceptId": "es-b1-vainilla",
+      "word": "vainilla",
+      "vi": "vani",
+      "en": "vanilla",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Un helado de vainilla.",
+          "vi": "Kem vani.",
+          "en": "A vanilla ice cream."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.turron",
+      "conceptId": "es-b1-turron",
+      "word": "turrón",
+      "vi": "kẹo nuga Giáng sinh",
+      "en": "nougat sweet",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "En Navidad comemos turrón.",
+          "vi": "Giáng sinh ăn turrón.",
+          "en": "At Christmas we eat turrón."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.uvas-de-la-suerte",
+      "conceptId": "es-b1-uvas-de-la-suerte",
+      "word": "uvas de la suerte",
+      "vi": "mười hai quả nho may mắn",
+      "en": "lucky grapes",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "A medianoche tomamos las uvas de la suerte.",
+          "vi": "Nửa đêm ăn nho cầu may.",
+          "en": "At midnight we eat the lucky grapes."
+        }
+      ],
+      "needsReview": true,
+      "article": "las",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.nochevieja",
+      "conceptId": "es-b1-nochevieja",
+      "word": "Nochevieja",
+      "vi": "đêm giao thừa dương lịch",
+      "en": "New Year's Eve",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "En Nochevieja no se duerme.",
+          "vi": "Đêm giao thừa không ai ngủ.",
+          "en": "Nobody sleeps on New Year's Eve."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.nochebuena",
+      "conceptId": "es-b1-nochebuena",
+      "word": "Nochebuena",
+      "vi": "đêm Giáng sinh",
+      "en": "Christmas Eve",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "En Nochebuena cenamos en familia.",
+          "vi": "Đêm Giáng sinh cả nhà ăn tối.",
+          "en": "On Christmas Eve we dine with family."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.semana-santa",
+      "conceptId": "es-b1-semana-santa",
+      "word": "Semana Santa",
+      "vi": "Tuần Thánh",
+      "en": "Holy Week",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "En Semana Santa hay procesiones.",
+          "vi": "Tuần Thánh có rước lễ.",
+          "en": "There are processions in Holy Week."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.procesion",
+      "conceptId": "es-b1-procesion",
+      "word": "procesión",
+      "vi": "đám rước",
+      "en": "procession",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La procesión pasa por mi calle.",
+          "vi": "Đám rước đi qua phố tôi.",
+          "en": "The procession goes down my street."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.carnaval",
+      "conceptId": "es-b1-carnaval",
+      "word": "carnaval",
+      "vi": "lễ hội hóa trang",
+      "en": "carnival",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El carnaval de Cádiz es famoso.",
+          "vi": "Carnaval ở Cádiz nổi tiếng.",
+          "en": "Cádiz carnival is famous."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.disfraz",
+      "conceptId": "es-b1-disfraz",
+      "word": "disfraz",
+      "vi": "bộ hóa trang",
+      "en": "costume",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mi disfraz es de pirata.",
+          "vi": "Tôi hóa trang cướp biển.",
+          "en": "My costume is a pirate."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.disfrazarse",
+      "conceptId": "es-b1-disfrazarse",
+      "word": "disfrazarse",
+      "vi": "hóa trang",
+      "en": "to dress up",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Nos disfrazamos todos.",
+          "vi": "Ai cũng hóa trang.",
+          "en": "We all dress up."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me disfrazo",
+          "te disfrazas",
+          "se disfraza",
+          "nos disfrazamos",
+          "os disfrazáis",
+          "se disfrazan"
+        ],
+        "indefinido": [
+          "me disfracé",
+          "te disfrazaste",
+          "se disfrazó",
+          "nos disfrazamos",
+          "os disfrazasteis",
+          "se disfrazaron"
+        ],
+        "imperfecto": [
+          "me disfrazaba",
+          "te disfrazabas",
+          "se disfrazaba",
+          "nos disfrazábamos",
+          "os disfrazabais",
+          "se disfrazaban"
+        ],
+        "perfecto": [
+          "me he disfrazado",
+          "te has disfrazado",
+          "se ha disfrazado",
+          "nos hemos disfrazado",
+          "os habéis disfrazado",
+          "se han disfrazado"
+        ],
+        "futuro": [
+          "me disfrazaré",
+          "te disfrazarás",
+          "se disfrazará",
+          "nos disfrazaremos",
+          "os disfrazaréis",
+          "se disfrazarán"
+        ],
+        "condicional": [
+          "me disfrazaría",
+          "te disfrazarías",
+          "se disfrazaría",
+          "nos disfrazaríamos",
+          "os disfrazaríais",
+          "se disfrazarían"
+        ],
+        "subjuntivo": [
+          "me disfrace",
+          "te disfraces",
+          "se disfrace",
+          "nos disfracemos",
+          "os disfracéis",
+          "se disfracen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.mascara",
+      "conceptId": "es-b1-mascara",
+      "word": "máscara",
+      "vi": "mặt nạ",
+      "en": "mask",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Lleva una máscara dorada.",
+          "vi": "Cô đeo mặt nạ vàng.",
+          "en": "She wears a golden mask."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.hoguera",
+      "conceptId": "es-b1-hoguera",
+      "word": "hoguera",
+      "vi": "đống lửa",
+      "en": "bonfire",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "En San Juan encienden hogueras.",
+          "vi": "Lễ San Juan đốt lửa trại.",
+          "en": "They light bonfires on St John's Eve."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.cohete",
+      "conceptId": "es-b1-cohete",
+      "word": "cohete",
+      "vi": "pháo, tên lửa",
+      "en": "rocket, firework",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tiraron cohetes.",
+          "vi": "Người ta đốt pháo.",
+          "en": "They set off rockets."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.patron",
+      "conceptId": "es-b1-patron",
+      "word": "patrón",
+      "vi": "thánh bảo trợ; ông chủ",
+      "en": "patron saint; boss",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Hoy es la fiesta del patrón.",
+          "vi": "Hôm nay lễ thánh bảo trợ.",
+          "en": "Today is the patron saint's day."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.festivo",
+      "conceptId": "es-b1-festivo",
+      "word": "festivo",
+      "vi": "ngày lễ nghỉ",
+      "en": "public holiday",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El lunes es festivo.",
+          "vi": "Thứ Hai là ngày lễ.",
+          "en": "Monday is a public holiday."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.vispera",
+      "conceptId": "es-b1-vispera",
+      "word": "víspera",
+      "vi": "ngày hôm trước",
+      "en": "eve, day before",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La víspera no dormí.",
+          "vi": "Đêm trước tôi không ngủ.",
+          "en": "I did not sleep the night before."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.reunion-familiar",
+      "conceptId": "es-b1-reunion-familiar",
+      "word": "reunión familiar",
+      "vi": "họp mặt gia đình",
+      "en": "family gathering",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Hay reunión familiar el domingo.",
+          "vi": "Chủ nhật họp mặt gia đình.",
+          "en": "There is a family gathering on Sunday."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.anfitrion",
+      "conceptId": "es-b1-anfitrion",
+      "word": "anfitrión",
+      "vi": "chủ nhà đãi khách",
+      "en": "host",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El anfitrión sirvió el vino.",
+          "vi": "Chủ nhà rót vang.",
+          "en": "The host served the wine."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.invitado",
+      "conceptId": "zh-keren",
+      "word": "invitado",
+      "vi": "khách mời",
+      "en": "guest",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Somos doce invitados.",
+          "vi": "Chúng tôi mười hai khách.",
+          "en": "There are twelve guests."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.agasajar",
+      "conceptId": "es-b1-agasajar",
+      "word": "agasajar",
+      "vi": "thết đãi",
+      "en": "to entertain lavishly",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Nos agasajaron con una cena.",
+          "vi": "Họ thết chúng tôi bữa tối.",
+          "en": "They treated us to a dinner."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "agasajo",
+          "agasajas",
+          "agasaja",
+          "agasajamos",
+          "agasajáis",
+          "agasajan"
+        ],
+        "indefinido": [
+          "agasajé",
+          "agasajaste",
+          "agasajó",
+          "agasajamos",
+          "agasajasteis",
+          "agasajaron"
+        ],
+        "imperfecto": [
+          "agasajaba",
+          "agasajabas",
+          "agasajaba",
+          "agasajábamos",
+          "agasajabais",
+          "agasajaban"
+        ],
+        "perfecto": [
+          "he agasajado",
+          "has agasajado",
+          "ha agasajado",
+          "hemos agasajado",
+          "habéis agasajado",
+          "han agasajado"
+        ],
+        "futuro": [
+          "agasajaré",
+          "agasajarás",
+          "agasajará",
+          "agasajaremos",
+          "agasajaréis",
+          "agasajarán"
+        ],
+        "condicional": [
+          "agasajaría",
+          "agasajarías",
+          "agasajaría",
+          "agasajaríamos",
+          "agasajaríais",
+          "agasajarían"
+        ],
+        "subjuntivo": [
+          "agasaje",
+          "agasajes",
+          "agasaje",
+          "agasajemos",
+          "agasajéis",
+          "agasajen"
+        ]
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b1.g.diminutivos",
+      "title": {
+        "vi": "Từ giảm nhẹ -ito, -illo",
+        "en": "Diminutives"
+      },
+      "pattern": "danh từ/tính từ + -ito/-ita: casa → casita · poco → poquito · café → cafecito",
+      "explain": {
+        "vi": "Không chỉ là \"nhỏ\" mà còn thân mật, nhẹ nhàng: ¿Un cafecito?",
+        "en": "Smallness and warmth."
+      },
+      "examples": [
+        {
+          "text": "¿Quieres un poquito de pan?",
+          "vi": "Ăn chút bánh nhé?",
+          "en": "Would you like a little bread?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Espera un ",
+          "after": ", por favor.",
+          "answer": "momentito",
+          "options": [
+            "momentito",
+            "momentazo",
+            "momentón"
+          ],
+          "vi": "Chờ một xíu nhé.",
+          "en": "Wait just a moment, please."
+        },
+        {
+          "type": "order",
+          "text": "Mi abuelita hace una sopa riquísima.",
+          "vi": "Bà nấu súp ngon tuyệt.",
+          "en": "My granny makes a delicious soup."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.exclamar",
+      "title": {
+        "vi": "Câu cảm thán",
+        "en": "Exclamations"
+      },
+      "pattern": "¡Qué + tính từ! · ¡Qué + danh từ + tan/más + tính từ! · ¡Cuánto + danh từ!",
+      "explain": {
+        "vi": "Dùng khi khen món ăn, bày tỏ ngạc nhiên.",
+        "en": "How... ! What a... !"
+      },
+      "examples": [
+        {
+          "text": "¡Qué paella tan buena! ¡Cuánta comida!",
+          "vi": "Paella ngon quá! Nhiều đồ ăn quá!",
+          "en": "What a good paella! So much food!"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "¡Qué postre ",
+          "after": " rico!",
+          "answer": "tan",
+          "options": [
+            "tan",
+            "tanto",
+            "muy"
+          ],
+          "vi": "Món tráng miệng ngon quá!",
+          "en": "What a tasty dessert!"
+        },
+        {
+          "type": "order",
+          "text": "¡Cuánta gente hay en la fiesta!",
+          "vi": "Lễ hội đông quá!",
+          "en": "What a lot of people at the festival!"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.estar-sabor",
+      "title": {
+        "vi": "Ser hay estar khi tả món ăn",
+        "en": "Ser or estar with food"
+      },
+      "pattern": "ser = bản chất (el limón es ácido) · estar = lúc này (la sopa está fría)",
+      "explain": {
+        "vi": "Nếm và thấy thế nào thì dùng estar.",
+        "en": "Estar for how it tastes now."
+      },
+      "examples": [
+        {
+          "text": "El café es amargo, pero este está muy suave.",
+          "vi": "Cà phê vốn đắng, nhưng tách này rất êm.",
+          "en": "Coffee is bitter, but this one is very smooth."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Hoy la paella ",
+          "after": " un poco salada.",
+          "answer": "está",
+          "options": [
+            "está",
+            "es",
+            "hay"
+          ],
+          "vi": "Hôm nay paella hơi mặn.",
+          "en": "The paella is a bit salty today."
+        },
+        {
+          "type": "order",
+          "text": "El chocolate es dulce por naturaleza.",
+          "vi": "Sô-cô-la vốn ngọt.",
+          "en": "Chocolate is sweet by nature."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b1.r.nochevieja",
+      "title": {
+        "vi": "Bài đọc: Đêm giao thừa ở Tây Ban Nha",
+        "en": "Reading: New Year's Eve in Spain"
+      },
+      "lines": [
+        {
+          "text": "En Nochevieja muchas familias cenan juntas y hacen una larga sobremesa.",
+          "vi": "Đêm giao thừa nhiều gia đình ăn tối cùng nhau rồi ngồi chuyện lâu.",
+          "en": "On New Year's Eve many families dine together and chat at length."
+        },
+        {
+          "text": "A medianoche se toman doce uvas, una con cada campanada.",
+          "vi": "Nửa đêm ăn mười hai quả nho, mỗi tiếng chuông một quả.",
+          "en": "At midnight they eat twelve grapes, one with each chime."
+        },
+        {
+          "text": "Se dice que traen suerte durante todo el año.",
+          "vi": "Người ta bảo nho mang may mắn cả năm.",
+          "en": "They are said to bring luck all year."
+        },
+        {
+          "text": "Después los jóvenes salen y no vuelven hasta que amanece.",
+          "vi": "Sau đó người trẻ đi chơi tới sáng.",
+          "en": "Afterwards young people go out and do not return until dawn."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Nửa đêm ăn gì?",
+            "en": "What do they eat at midnight?"
+          },
+          "options": [
+            {
+              "vi": "Mười hai quả nho",
+              "en": "Twelve grapes"
+            },
+            {
+              "vi": "Bánh kem",
+              "en": "Cake"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Nho mang lại điều gì?",
+            "en": "What do the grapes bring?"
+          },
+          "options": [
+            {
+              "vi": "May mắn",
+              "en": "Luck"
+            },
+            {
+              "vi": "Sức khỏe",
+              "en": "Health"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

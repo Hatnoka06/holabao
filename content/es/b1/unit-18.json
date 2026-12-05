@@ -1,0 +1,1805 @@
+{
+  "id": "es.b1.u18",
+  "lang": "es",
+  "level": "B1",
+  "unit": 18,
+  "title": {
+    "vi": "Thiên nhiên và phiêu lưu",
+    "en": "Nature and adventure"
+  },
+  "words": [
+    {
+      "id": "es.b1.senderismo",
+      "conceptId": "es-b1-senderismo",
+      "word": "senderismo",
+      "vi": "đi bộ đường mòn",
+      "en": "hiking",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Hacemos senderismo los domingos.",
+          "vi": "Chủ nhật chúng tôi đi bộ đường mòn.",
+          "en": "We go hiking on Sundays."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.excursionista",
+      "conceptId": "es-b1-excursionista",
+      "word": "excursionista",
+      "vi": "người đi dã ngoại",
+      "en": "hiker",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El excursionista se perdió.",
+          "vi": "Người đi bộ bị lạc.",
+          "en": "The hiker got lost."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.escalar",
+      "conceptId": "es-b1-escalar",
+      "word": "escalar",
+      "vi": "leo (núi)",
+      "en": "to climb",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Quieren escalar esa pared.",
+          "vi": "Họ muốn leo vách đó.",
+          "en": "They want to climb that wall."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "escalo",
+          "escalas",
+          "escala",
+          "escalamos",
+          "escaláis",
+          "escalan"
+        ],
+        "indefinido": [
+          "escalé",
+          "escalaste",
+          "escaló",
+          "escalamos",
+          "escalasteis",
+          "escalaron"
+        ],
+        "imperfecto": [
+          "escalaba",
+          "escalabas",
+          "escalaba",
+          "escalábamos",
+          "escalabais",
+          "escalaban"
+        ],
+        "perfecto": [
+          "he escalado",
+          "has escalado",
+          "ha escalado",
+          "hemos escalado",
+          "habéis escalado",
+          "han escalado"
+        ],
+        "futuro": [
+          "escalaré",
+          "escalarás",
+          "escalará",
+          "escalaremos",
+          "escalaréis",
+          "escalarán"
+        ],
+        "condicional": [
+          "escalaría",
+          "escalarías",
+          "escalaría",
+          "escalaríamos",
+          "escalaríais",
+          "escalarían"
+        ],
+        "subjuntivo": [
+          "escale",
+          "escales",
+          "escale",
+          "escalemos",
+          "escaléis",
+          "escalen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.escalada",
+      "conceptId": "es-b1-escalada",
+      "word": "escalada",
+      "vi": "môn leo núi",
+      "en": "climbing",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La escalada exige fuerza.",
+          "vi": "Leo núi đòi sức.",
+          "en": "Climbing demands strength."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.cumbre",
+      "conceptId": "es-b1-cumbre",
+      "word": "cumbre",
+      "vi": "đỉnh núi",
+      "en": "summit",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Llegamos a la cumbre al mediodía.",
+          "vi": "Trưa thì tới đỉnh.",
+          "en": "We reached the summit at midday."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.cima",
+      "conceptId": "es-b1-cima",
+      "word": "cima",
+      "vi": "chóp, đỉnh",
+      "en": "top, peak",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Desde la cima se ve el valle.",
+          "vi": "Từ đỉnh thấy thung lũng.",
+          "en": "From the top you can see the valley."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.valle",
+      "conceptId": "es-b1-valle",
+      "word": "valle",
+      "vi": "thung lũng",
+      "en": "valley",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El valle está verde.",
+          "vi": "Thung lũng xanh.",
+          "en": "The valley is green."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.cordillera",
+      "conceptId": "es-b1-cordillera",
+      "word": "cordillera",
+      "vi": "dãy núi",
+      "en": "mountain range",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La cordillera de los Andes es larguísima.",
+          "vi": "Dãy Andes rất dài.",
+          "en": "The Andes range is very long."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.sierra",
+      "conceptId": "es-b1-sierra",
+      "word": "sierra",
+      "vi": "dãy núi (răng cưa); cái cưa",
+      "en": "mountain range; saw",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Pasamos el fin de semana en la sierra.",
+          "vi": "Cuối tuần ở trên núi.",
+          "en": "We spent the weekend in the mountains."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.ladera",
+      "conceptId": "es-b1-ladera",
+      "word": "ladera",
+      "vi": "sườn núi",
+      "en": "hillside",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El pueblo está en la ladera.",
+          "vi": "Làng nằm ở sườn núi.",
+          "en": "The village is on the hillside."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.acantilado",
+      "conceptId": "es-b1-acantilado",
+      "word": "acantilado",
+      "vi": "vách đá ven biển",
+      "en": "cliff",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No te acerques al acantilado.",
+          "vi": "Đừng lại gần vách đá.",
+          "en": "Do not go near the cliff."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.cueva",
+      "conceptId": "es-b1-cueva",
+      "word": "cueva",
+      "vi": "hang động",
+      "en": "cave",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Entramos en una cueva.",
+          "vi": "Chúng tôi vào hang.",
+          "en": "We went into a cave."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.roca",
+      "conceptId": "es-b1-roca",
+      "word": "roca",
+      "vi": "tảng đá",
+      "en": "rock",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Nos sentamos en una roca.",
+          "vi": "Chúng tôi ngồi lên tảng đá.",
+          "en": "We sat on a rock."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.piedra",
+      "conceptId": "es-b1-piedra",
+      "word": "piedra",
+      "vi": "hòn đá",
+      "en": "stone",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tiró una piedra al lago.",
+          "vi": "Cậu ném đá xuống hồ.",
+          "en": "He threw a stone into the lake."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.barro",
+      "conceptId": "es-b1-barro",
+      "word": "barro",
+      "vi": "bùn",
+      "en": "mud",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Las botas tienen barro.",
+          "vi": "Ủng dính bùn.",
+          "en": "The boots are muddy."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.botas",
+      "conceptId": "es-b1-botas",
+      "word": "botas",
+      "vi": "đôi ủng, giày cổ cao",
+      "en": "boots",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Ponte las botas de montaña.",
+          "vi": "Mang giày leo núi vào.",
+          "en": "Put on your hiking boots."
+        }
+      ],
+      "needsReview": true,
+      "article": "las",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.mochila-de-acampada",
+      "conceptId": "es-b1-mochila-de-acampada",
+      "word": "mochila de acampada",
+      "vi": "ba lô cắm trại",
+      "en": "camping rucksack",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La mochila de acampada pesa mucho.",
+          "vi": "Ba lô cắm trại nặng.",
+          "en": "The rucksack is heavy."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.brujula",
+      "conceptId": "es-b1-brujula",
+      "word": "brújula",
+      "vi": "la bàn",
+      "en": "compass",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Sin brújula nos perderemos.",
+          "vi": "Không la bàn ta sẽ lạc.",
+          "en": "Without a compass we will get lost."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.cantimplora",
+      "conceptId": "es-b1-cantimplora",
+      "word": "cantimplora",
+      "vi": "bi đông nước",
+      "en": "water bottle",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Llena la cantimplora.",
+          "vi": "Đổ đầy bi đông.",
+          "en": "Fill your water bottle."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.cuerda",
+      "conceptId": "es-b1-cuerda",
+      "word": "cuerda",
+      "vi": "dây thừng",
+      "en": "rope",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Ata la cuerda bien.",
+          "vi": "Buộc dây cho chắc.",
+          "en": "Tie the rope well."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.atar",
+      "conceptId": "es-b1-atar",
+      "word": "atar",
+      "vi": "buộc",
+      "en": "to tie",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Átate los cordones.",
+          "vi": "Buộc dây giày đi.",
+          "en": "Tie your laces."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "ato",
+          "atas",
+          "ata",
+          "atamos",
+          "atáis",
+          "atan"
+        ],
+        "indefinido": [
+          "até",
+          "ataste",
+          "ató",
+          "atamos",
+          "atasteis",
+          "ataron"
+        ],
+        "imperfecto": [
+          "ataba",
+          "atabas",
+          "ataba",
+          "atábamos",
+          "atabais",
+          "ataban"
+        ],
+        "perfecto": [
+          "he atado",
+          "has atado",
+          "ha atado",
+          "hemos atado",
+          "habéis atado",
+          "han atado"
+        ],
+        "futuro": [
+          "ataré",
+          "atarás",
+          "atará",
+          "ataremos",
+          "ataréis",
+          "atarán"
+        ],
+        "condicional": [
+          "ataría",
+          "atarías",
+          "ataría",
+          "ataríamos",
+          "ataríais",
+          "atarían"
+        ],
+        "subjuntivo": [
+          "ate",
+          "ates",
+          "ate",
+          "atemos",
+          "atéis",
+          "aten"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.cordones",
+      "conceptId": "es-b1-cordones",
+      "word": "cordones",
+      "vi": "dây giày",
+      "en": "laces",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Llevas los cordones sueltos.",
+          "vi": "Dây giày bạn tuột.",
+          "en": "Your laces are undone."
+        }
+      ],
+      "needsReview": true,
+      "article": "los",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.suelto",
+      "conceptId": "es-b1-suelto",
+      "word": "suelto",
+      "vi": "lỏng, tuột; tiền lẻ",
+      "en": "loose",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El perro va suelto.",
+          "vi": "Chó thả rông.",
+          "en": "The dog is off the lead."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.navaja",
+      "conceptId": "es-b1-navaja",
+      "word": "navaja",
+      "vi": "dao xếp",
+      "en": "penknife",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Llevo una navaja pequeña.",
+          "vi": "Tôi mang dao xếp nhỏ.",
+          "en": "I carry a small penknife."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.cerilla",
+      "conceptId": "es-b1-cerilla",
+      "word": "cerilla",
+      "vi": "que diêm",
+      "en": "match",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "¿Tienes cerillas?",
+          "vi": "Có diêm không?",
+          "en": "Do you have any matches?"
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.refugio",
+      "conceptId": "es-b1-refugio",
+      "word": "refugio",
+      "vi": "chỗ trú, nhà nghỉ núi",
+      "en": "shelter, mountain hut",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Dormimos en un refugio.",
+          "vi": "Chúng tôi ngủ ở nhà trú.",
+          "en": "We slept in a mountain hut."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.amanecer",
+      "conceptId": "es-b1-amanecer",
+      "word": "amanecer",
+      "vi": "bình minh",
+      "en": "dawn",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Vimos el amanecer.",
+          "vi": "Chúng tôi ngắm bình minh.",
+          "en": "We watched the sunrise."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.atardecer",
+      "conceptId": "es-b1-atardecer",
+      "word": "atardecer",
+      "vi": "hoàng hôn",
+      "en": "dusk",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El atardecer fue precioso.",
+          "vi": "Hoàng hôn tuyệt đẹp.",
+          "en": "The sunset was gorgeous."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.anochecer",
+      "conceptId": "es-b1-anochecer",
+      "word": "anochecer",
+      "vi": "trời tối dần",
+      "en": "to get dark",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "En invierno anochece pronto.",
+          "vi": "Mùa đông tối sớm.",
+          "en": "It gets dark early in winter."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "anochezco",
+          "anocheces",
+          "anochece",
+          "anochecemos",
+          "anochecéis",
+          "anochecen"
+        ],
+        "indefinido": [
+          "anochecí",
+          "anocheciste",
+          "anocheció",
+          "anochecimos",
+          "anochecisteis",
+          "anochecieron"
+        ],
+        "imperfecto": [
+          "anochecía",
+          "anochecías",
+          "anochecía",
+          "anochecíamos",
+          "anochecíais",
+          "anochecían"
+        ],
+        "perfecto": [
+          "he anochecido",
+          "has anochecido",
+          "ha anochecido",
+          "hemos anochecido",
+          "habéis anochecido",
+          "han anochecido"
+        ],
+        "futuro": [
+          "anocheceré",
+          "anochecerás",
+          "anochecerá",
+          "anocheceremos",
+          "anocheceréis",
+          "anochecerán"
+        ],
+        "condicional": [
+          "anochecería",
+          "anochecerías",
+          "anochecería",
+          "anocheceríamos",
+          "anocheceríais",
+          "anochecerían"
+        ],
+        "subjuntivo": [
+          "anochezca",
+          "anochezcas",
+          "anochezca",
+          "anochezcamos",
+          "anochezcáis",
+          "anochezcan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.horizonte",
+      "conceptId": "es-b1-horizonte",
+      "word": "horizonte",
+      "vi": "chân trời",
+      "en": "horizon",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El barco desaparece en el horizonte.",
+          "vi": "Con thuyền khuất chân trời.",
+          "en": "The boat vanishes on the horizon."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.rocio",
+      "conceptId": "es-b1-rocio",
+      "word": "rocío",
+      "vi": "giọt sương",
+      "en": "dew",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La hierba tiene rocío.",
+          "vi": "Cỏ đọng sương.",
+          "en": "There is dew on the grass."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.granizo",
+      "conceptId": "es-b1-granizo",
+      "word": "granizo",
+      "vi": "mưa đá",
+      "en": "hail",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Cayó granizo.",
+          "vi": "Trời mưa đá.",
+          "en": "It hailed."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.trueno",
+      "conceptId": "es-b1-trueno",
+      "word": "trueno",
+      "vi": "tiếng sấm",
+      "en": "thunder",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El perro teme los truenos.",
+          "vi": "Chó sợ sấm.",
+          "en": "The dog is afraid of thunder."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.relampago",
+      "conceptId": "es-b1-relampago",
+      "word": "relámpago",
+      "vi": "tia chớp",
+      "en": "lightning flash",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Vi un relámpago.",
+          "vi": "Tôi thấy chớp.",
+          "en": "I saw a flash of lightning."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.huracan",
+      "conceptId": "es-b1-huracan",
+      "word": "huracán",
+      "vi": "bão lớn",
+      "en": "hurricane",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El huracán llegó a la costa.",
+          "vi": "Bão đổ vào bờ.",
+          "en": "The hurricane reached the coast."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.volcan",
+      "conceptId": "es-b1-volcan",
+      "word": "volcán",
+      "vi": "núi lửa",
+      "en": "volcano",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El volcán está activo.",
+          "vi": "Núi lửa đang hoạt động.",
+          "en": "The volcano is active."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.erupcion",
+      "conceptId": "es-b1-erupcion",
+      "word": "erupción",
+      "vi": "sự phun trào",
+      "en": "eruption",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La erupción duró semanas.",
+          "vi": "Phun trào mấy tuần.",
+          "en": "The eruption lasted weeks."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.marea",
+      "conceptId": "es-b1-marea",
+      "word": "marea",
+      "vi": "thủy triều",
+      "en": "tide",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La marea está subiendo.",
+          "vi": "Triều đang lên.",
+          "en": "The tide is coming in."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.corriente",
+      "conceptId": "es-b1-corriente",
+      "word": "corriente",
+      "vi": "dòng chảy; dòng điện",
+      "en": "current",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La corriente es fuerte.",
+          "vi": "Dòng chảy mạnh.",
+          "en": "The current is strong."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.orilla-del-mar",
+      "conceptId": "es-b1-orilla-del-mar",
+      "word": "orilla del mar",
+      "vi": "mép biển",
+      "en": "seashore",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Caminamos por la orilla del mar.",
+          "vi": "Chúng tôi đi dọc mép biển.",
+          "en": "We walked along the seashore."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.cala",
+      "conceptId": "es-b1-cala",
+      "word": "cala",
+      "vi": "vịnh nhỏ",
+      "en": "cove",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Hay una cala escondida.",
+          "vi": "Có một vịnh nhỏ khuất.",
+          "en": "There is a hidden cove."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.bahia",
+      "conceptId": "es-b1-bahia",
+      "word": "bahía",
+      "vi": "vịnh",
+      "en": "bay",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La bahía está tranquila.",
+          "vi": "Vịnh êm.",
+          "en": "The bay is calm."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.peninsula",
+      "conceptId": "es-b1-peninsula",
+      "word": "península",
+      "vi": "bán đảo",
+      "en": "peninsula",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "España está en la península ibérica.",
+          "vi": "TBN nằm trên bán đảo Iberia.",
+          "en": "Spain is on the Iberian Peninsula."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.islenyo",
+      "conceptId": "es-b1-islenyo",
+      "word": "isleño",
+      "vi": "dân đảo",
+      "en": "islander",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Los isleños son hospitalarios.",
+          "vi": "Dân đảo hiếu khách.",
+          "en": "The islanders are hospitable."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.bucear",
+      "conceptId": "es-b1-bucear",
+      "word": "bucear",
+      "vi": "lặn",
+      "en": "to dive",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Quiero aprender a bucear.",
+          "vi": "Tôi muốn học lặn.",
+          "en": "I want to learn to dive."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "buceo",
+          "buceas",
+          "bucea",
+          "buceamos",
+          "buceáis",
+          "bucean"
+        ],
+        "indefinido": [
+          "buceé",
+          "buceaste",
+          "buceó",
+          "buceamos",
+          "buceasteis",
+          "bucearon"
+        ],
+        "imperfecto": [
+          "buceaba",
+          "buceabas",
+          "buceaba",
+          "buceábamos",
+          "buceabais",
+          "buceaban"
+        ],
+        "perfecto": [
+          "he buceado",
+          "has buceado",
+          "ha buceado",
+          "hemos buceado",
+          "habéis buceado",
+          "han buceado"
+        ],
+        "futuro": [
+          "bucearé",
+          "bucearás",
+          "buceará",
+          "bucearemos",
+          "bucearéis",
+          "bucearán"
+        ],
+        "condicional": [
+          "bucearía",
+          "bucearías",
+          "bucearía",
+          "bucearíamos",
+          "bucearíais",
+          "bucearían"
+        ],
+        "subjuntivo": [
+          "bucee",
+          "bucees",
+          "bucee",
+          "buceemos",
+          "buceéis",
+          "buceen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.navegar-a-vela",
+      "conceptId": "es-b1-navegar-a-vela",
+      "word": "navegar a vela",
+      "vi": "đi thuyền buồm",
+      "en": "to sail",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Aprendió a navegar a vela.",
+          "vi": "Anh học lái thuyền buồm.",
+          "en": "He learned to sail."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.remar",
+      "conceptId": "es-b1-remar",
+      "word": "remar",
+      "vi": "chèo thuyền",
+      "en": "to row",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Remamos hasta la isla.",
+          "vi": "Chúng tôi chèo ra đảo.",
+          "en": "We rowed to the island."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "remo",
+          "remas",
+          "rema",
+          "remamos",
+          "remáis",
+          "reman"
+        ],
+        "indefinido": [
+          "remé",
+          "remaste",
+          "remó",
+          "remamos",
+          "remasteis",
+          "remaron"
+        ],
+        "imperfecto": [
+          "remaba",
+          "remabas",
+          "remaba",
+          "remábamos",
+          "remabais",
+          "remaban"
+        ],
+        "perfecto": [
+          "he remado",
+          "has remado",
+          "ha remado",
+          "hemos remado",
+          "habéis remado",
+          "han remado"
+        ],
+        "futuro": [
+          "remaré",
+          "remarás",
+          "remará",
+          "remaremos",
+          "remaréis",
+          "remarán"
+        ],
+        "condicional": [
+          "remaría",
+          "remarías",
+          "remaría",
+          "remaríamos",
+          "remaríais",
+          "remarían"
+        ],
+        "subjuntivo": [
+          "reme",
+          "remes",
+          "reme",
+          "rememos",
+          "reméis",
+          "remen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.flotar",
+      "conceptId": "es-b1-flotar",
+      "word": "flotar",
+      "vi": "nổi",
+      "en": "to float",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La madera flota.",
+          "vi": "Gỗ nổi.",
+          "en": "Wood floats."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "floto",
+          "flotas",
+          "flota",
+          "flotamos",
+          "flotáis",
+          "flotan"
+        ],
+        "indefinido": [
+          "floté",
+          "flotaste",
+          "flotó",
+          "flotamos",
+          "flotasteis",
+          "flotaron"
+        ],
+        "imperfecto": [
+          "flotaba",
+          "flotabas",
+          "flotaba",
+          "flotábamos",
+          "flotabais",
+          "flotaban"
+        ],
+        "perfecto": [
+          "he flotado",
+          "has flotado",
+          "ha flotado",
+          "hemos flotado",
+          "habéis flotado",
+          "han flotado"
+        ],
+        "futuro": [
+          "flotaré",
+          "flotarás",
+          "flotará",
+          "flotaremos",
+          "flotaréis",
+          "flotarán"
+        ],
+        "condicional": [
+          "flotaría",
+          "flotarías",
+          "flotaría",
+          "flotaríamos",
+          "flotaríais",
+          "flotarían"
+        ],
+        "subjuntivo": [
+          "flote",
+          "flotes",
+          "flote",
+          "flotemos",
+          "flotéis",
+          "floten"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.hundirse",
+      "conceptId": "es-b1-hundirse",
+      "word": "hundirse",
+      "vi": "chìm",
+      "en": "to sink",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El barco se hundió.",
+          "vi": "Con tàu chìm.",
+          "en": "The boat sank."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me hundo",
+          "te hundes",
+          "se hunde",
+          "nos hundimos",
+          "os hundís",
+          "se hunden"
+        ],
+        "indefinido": [
+          "me hundí",
+          "te hundiste",
+          "se hundió",
+          "nos hundimos",
+          "os hundisteis",
+          "se hundieron"
+        ],
+        "imperfecto": [
+          "me hundía",
+          "te hundías",
+          "se hundía",
+          "nos hundíamos",
+          "os hundíais",
+          "se hundían"
+        ],
+        "perfecto": [
+          "me he hundido",
+          "te has hundido",
+          "se ha hundido",
+          "nos hemos hundido",
+          "os habéis hundido",
+          "se han hundido"
+        ],
+        "futuro": [
+          "me hundiré",
+          "te hundirás",
+          "se hundirá",
+          "nos hundiremos",
+          "os hundiréis",
+          "se hundirán"
+        ],
+        "condicional": [
+          "me hundiría",
+          "te hundirías",
+          "se hundiría",
+          "nos hundiríamos",
+          "os hundiríais",
+          "se hundirían"
+        ],
+        "subjuntivo": [
+          "me hunda",
+          "te hundas",
+          "se hunda",
+          "nos hundamos",
+          "os hundáis",
+          "se hundan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.ahogarse",
+      "conceptId": "es-b1-ahogarse",
+      "word": "ahogarse",
+      "vi": "chết đuối, ngạt",
+      "en": "to drown, to choke",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Sin chaleco puedes ahogarte.",
+          "vi": "Không áo phao có thể đuối nước.",
+          "en": "Without a life jacket you could drown."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me ahogo",
+          "te ahogas",
+          "se ahoga",
+          "nos ahogamos",
+          "os ahogáis",
+          "se ahogan"
+        ],
+        "indefinido": [
+          "me ahogué",
+          "te ahogaste",
+          "se ahogó",
+          "nos ahogamos",
+          "os ahogasteis",
+          "se ahogaron"
+        ],
+        "imperfecto": [
+          "me ahogaba",
+          "te ahogabas",
+          "se ahogaba",
+          "nos ahogábamos",
+          "os ahogabais",
+          "se ahogaban"
+        ],
+        "perfecto": [
+          "me he ahogado",
+          "te has ahogado",
+          "se ha ahogado",
+          "nos hemos ahogado",
+          "os habéis ahogado",
+          "se han ahogado"
+        ],
+        "futuro": [
+          "me ahogaré",
+          "te ahogarás",
+          "se ahogará",
+          "nos ahogaremos",
+          "os ahogaréis",
+          "se ahogarán"
+        ],
+        "condicional": [
+          "me ahogaría",
+          "te ahogarías",
+          "se ahogaría",
+          "nos ahogaríamos",
+          "os ahogaríais",
+          "se ahogarían"
+        ],
+        "subjuntivo": [
+          "me ahogue",
+          "te ahogues",
+          "se ahogue",
+          "nos ahoguemos",
+          "os ahoguéis",
+          "se ahoguen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.chaleco-salvavidas",
+      "conceptId": "es-b1-chaleco-salvavidas",
+      "word": "chaleco salvavidas",
+      "vi": "áo phao",
+      "en": "life jacket",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Ponte el chaleco salvavidas.",
+          "vi": "Mặc áo phao vào.",
+          "en": "Put on the life jacket."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.picadura",
+      "conceptId": "es-b1-picadura",
+      "word": "picadura",
+      "vi": "vết đốt, cắn",
+      "en": "bite, sting",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tengo una picadura de mosquito.",
+          "vi": "Tôi bị muỗi đốt.",
+          "en": "I have a mosquito bite."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.mosquito",
+      "conceptId": "es-b1-mosquito",
+      "word": "mosquito",
+      "vi": "con muỗi",
+      "en": "mosquito",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Aquí hay muchos mosquitos.",
+          "vi": "Ở đây nhiều muỗi.",
+          "en": "There are lots of mosquitoes here."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.serpiente",
+      "conceptId": "es-b1-serpiente",
+      "word": "serpiente",
+      "vi": "con rắn",
+      "en": "snake",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Vimos una serpiente.",
+          "vi": "Chúng tôi thấy rắn.",
+          "en": "We saw a snake."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.aranya",
+      "conceptId": "es-b1-aranya",
+      "word": "araña",
+      "vi": "con nhện",
+      "en": "spider",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me dan miedo las arañas.",
+          "vi": "Tôi sợ nhện.",
+          "en": "I am scared of spiders."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.aguila",
+      "conceptId": "es-b1-aguila",
+      "word": "águila",
+      "vi": "chim đại bàng",
+      "en": "eagle",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El águila vuela muy alto.",
+          "vi": "Đại bàng bay rất cao.",
+          "en": "The eagle flies very high."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.ciervo",
+      "conceptId": "es-b1-ciervo",
+      "word": "ciervo",
+      "vi": "con hươu",
+      "en": "deer",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Un ciervo cruzó el camino.",
+          "vi": "Một con hươu băng qua đường.",
+          "en": "A deer crossed the path."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.zorro",
+      "conceptId": "es-b1-zorro",
+      "word": "zorro",
+      "vi": "con cáo",
+      "en": "fox",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El zorro sale de noche.",
+          "vi": "Cáo ra ban đêm.",
+          "en": "The fox comes out at night."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.huella",
+      "conceptId": "es-b1-huella",
+      "word": "huella",
+      "vi": "dấu chân, dấu vết",
+      "en": "footprint, trace",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Seguimos las huellas.",
+          "vi": "Chúng tôi lần theo dấu.",
+          "en": "We followed the footprints."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.rastro",
+      "conceptId": "es-b1-rastro",
+      "word": "rastro",
+      "vi": "vết tích; chợ đồ cũ",
+      "en": "trail, trace",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No dejes rastro de basura.",
+          "vi": "Đừng để lại rác.",
+          "en": "Leave no trace of litter."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.arriesgado",
+      "conceptId": "es-b1-arriesgado",
+      "word": "arriesgado",
+      "vi": "mạo hiểm",
+      "en": "risky",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es un deporte arriesgado.",
+          "vi": "Đó là môn mạo hiểm.",
+          "en": "It is a risky sport."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.salvaje",
+      "conceptId": "es-b1-salvaje",
+      "word": "salvaje",
+      "vi": "hoang dã",
+      "en": "wild",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Hay caballos salvajes.",
+          "vi": "Có ngựa hoang.",
+          "en": "There are wild horses."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.inmenso",
+      "conceptId": "es-b1-inmenso",
+      "word": "inmenso",
+      "vi": "mênh mông",
+      "en": "immense",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El cielo era inmenso.",
+          "vi": "Bầu trời mênh mông.",
+          "en": "The sky was immense."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b1.g.al-infinitivo",
+      "title": {
+        "vi": "Al, de, sin + nguyên mẫu",
+        "en": "Infinitive constructions"
+      },
+      "pattern": "al + inf (khi...) · de + inf (nếu...) · sin + inf (mà không...)",
+      "explain": {
+        "vi": "\"Al llegar a la cima, descansamos\" = khi tới đỉnh.",
+        "en": "When..., without..."
+      },
+      "examples": [
+        {
+          "text": "Al amanecer salimos sin hacer ruido.",
+          "vi": "Khi hửng sáng, chúng tôi đi không gây tiếng động.",
+          "en": "At dawn we left without making a noise."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": " llegar a la cima, hicimos fotos.",
+          "answer": "Al",
+          "options": [
+            "Al",
+            "En",
+            "Por"
+          ],
+          "vi": "Tới đỉnh, chúng tôi chụp ảnh.",
+          "en": "On reaching the summit, we took photos."
+        },
+        {
+          "type": "order",
+          "text": "No salgas sin avisar a nadie.",
+          "vi": "Đừng đi mà không báo ai.",
+          "en": "Do not leave without telling anyone."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.indefinidos",
+      "title": {
+        "vi": "Algo, alguien, nada, nadie, ningún",
+        "en": "Indefinite words"
+      },
+      "pattern": "algo/alguien/alguno ↔ nada/nadie/ninguno · no + động từ + nada",
+      "explain": {
+        "vi": "Phủ định kép là đúng trong tiếng Tây Ban Nha: No vi nada.",
+        "en": "Double negatives are correct."
+      },
+      "examples": [
+        {
+          "text": "No había nadie en el refugio ni nada para comer.",
+          "vi": "Nhà trú không có ai, cũng chẳng có gì ăn.",
+          "en": "There was nobody in the hut and nothing to eat."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "No se oye ",
+          "after": ".",
+          "answer": "nada",
+          "options": [
+            "nada",
+            "algo",
+            "alguien"
+          ],
+          "vi": "Không nghe thấy gì.",
+          "en": "You cannot hear anything."
+        },
+        {
+          "type": "order",
+          "text": "Nadie ha escalado esa pared.",
+          "vi": "Chưa ai leo vách đó.",
+          "en": "Nobody has climbed that wall."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.impersonal-tiempo",
+      "title": {
+        "vi": "Nói về thời tiết",
+        "en": "Weather verbs"
+      },
+      "pattern": "llueve · nieva · graniza · hace + danh từ · hay niebla",
+      "explain": {
+        "vi": "Động từ thời tiết chỉ dùng ngôi ba số ít.",
+        "en": "Third person singular only."
+      },
+      "examples": [
+        {
+          "text": "Hacía sol, pero de repente empezó a granizar.",
+          "vi": "Đang nắng thì bỗng mưa đá.",
+          "en": "It was sunny, but suddenly it started to hail."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "En la sierra ",
+          "after": " mucha niebla.",
+          "answer": "hay",
+          "options": [
+            "hay",
+            "hace",
+            "está"
+          ],
+          "vi": "Trên núi nhiều sương mù.",
+          "en": "There is a lot of fog in the mountains."
+        },
+        {
+          "type": "order",
+          "text": "Cuando anochece hace más frío.",
+          "vi": "Khi trời tối thì lạnh hơn.",
+          "en": "When it gets dark it is colder."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b1.r.cima",
+      "title": {
+        "vi": "Hội thoại: Lên đỉnh núi",
+        "en": "Dialogue: Up to the summit"
+      },
+      "lines": [
+        {
+          "text": "Antes de salir, revisad las botas y llenad las cantimploras.",
+          "vi": "Trước khi đi, kiểm tra giày và đổ đầy nước.",
+          "en": "Before leaving, check your boots and fill your bottles.",
+          "speaker": "Guía"
+        },
+        {
+          "text": "¿Cuánto tardaremos en llegar a la cumbre?",
+          "vi": "Bao lâu thì tới đỉnh?",
+          "en": "How long will it take to reach the summit?",
+          "speaker": "Tam"
+        },
+        {
+          "text": "Unas cuatro horas. Si hay niebla, volveremos al refugio.",
+          "vi": "Khoảng bốn tiếng. Nếu có sương mù thì quay về nhà trú.",
+          "en": "About four hours. If there is fog, we will go back to the hut.",
+          "speaker": "Guía"
+        },
+        {
+          "text": "De acuerdo. No me separaré del grupo.",
+          "vi": "Vâng. Em sẽ không tách đoàn.",
+          "en": "Agreed. I will not leave the group.",
+          "speaker": "Tam"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Mất bao lâu để lên đỉnh?",
+            "en": "How long to the top?"
+          },
+          "options": [
+            {
+              "vi": "Khoảng bốn tiếng",
+              "en": "About four hours"
+            },
+            {
+              "vi": "Một tiếng",
+              "en": "One hour"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Nếu có sương mù thì sao?",
+            "en": "What if there is fog?"
+          },
+          "options": [
+            {
+              "vi": "Quay về nhà trú",
+              "en": "Return to the hut"
+            },
+            {
+              "vi": "Đi tiếp",
+              "en": "Carry on"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

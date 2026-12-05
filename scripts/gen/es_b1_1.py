@@ -162,7 +162,7 @@ embajada|la|đại sứ quán|embassy|n|Fuimos a la embajada.|Chúng tôi đến
 trámite|el|thủ tục|procedure, paperwork|n|Es un trámite largo.|Thủ tục lâu.|It is a long procedure.
 cola|la|hàng người chờ|queue|n|Había una cola enorme.|Hàng chờ dài kinh khủng.|There was a huge queue.
 hacer cola||xếp hàng|to queue|p|Hicimos cola dos horas.|Chúng tôi xếp hàng hai tiếng.|We queued for two hours.
-agotarse||hết sạch, cạn|to sell out, to run out|p|Las entradas se habían agotado.|Vé đã bán hết.|The tickets had sold out.
+agotarse||hết sạch, cạn|to sell out, to run out|v|Las entradas se habían agotado.|Vé đã bán hết.|The tickets had sold out.
 completo||đầy, trọn vẹn|full, complete|a|El hotel estaba completo.|Khách sạn kín phòng.|The hotel was full.
 alojarse||trọ lại|to stay (at a hotel)|v|Nos alojamos en un hostal.|Chúng tôi trọ ở nhà nghỉ.|We stayed at a hostel.
 alojamiento|el|chỗ ở|accommodation|n|El alojamiento fue barato.|Chỗ ở rẻ.|The accommodation was cheap.
