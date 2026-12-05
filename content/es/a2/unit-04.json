@@ -1,0 +1,1357 @@
+{
+  "id": "es.a2.u04",
+  "lang": "es",
+  "level": "A2",
+  "unit": 4,
+  "title": {
+    "vi": "Ngày xưa",
+    "en": "When I was a child"
+  },
+  "words": [
+    {
+      "id": "es.a2.infancia",
+      "conceptId": "zh-tongnian",
+      "word": "infancia",
+      "vi": "tuổi thơ",
+      "en": "childhood",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tuve una infancia feliz.",
+          "vi": "Tuổi thơ tôi hạnh phúc.",
+          "en": "I had a happy childhood."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.juventud",
+      "conceptId": "es-a2-juventud",
+      "word": "juventud",
+      "vi": "tuổi trẻ",
+      "en": "youth",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "En mi juventud viajaba poco.",
+          "vi": "Hồi trẻ tôi ít đi.",
+          "en": "In my youth I travelled little."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.de-pequenyo",
+      "conceptId": "es-a2-de-pequenyo",
+      "word": "de pequeño",
+      "vi": "hồi nhỏ",
+      "en": "as a child",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "De pequeño jugaba en la calle.",
+          "vi": "Hồi nhỏ tôi chơi ngoài đường.",
+          "en": "As a child I played in the street."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.de-vez-en-cuando",
+      "conceptId": "es-a2-de-vez-en-cuando",
+      "word": "de vez en cuando",
+      "vi": "thỉnh thoảng",
+      "en": "from time to time",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "De vez en cuando íbamos al cine.",
+          "vi": "Thỉnh thoảng chúng tôi đi xem phim.",
+          "en": "We went to the cinema now and then."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.a-menudo",
+      "conceptId": "zh-chang-3",
+      "word": "a menudo",
+      "vi": "thường xuyên",
+      "en": "often",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Visitaba a mis abuelos a menudo.",
+          "vi": "Tôi hay thăm ông bà.",
+          "en": "I often visited my grandparents."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.juguete",
+      "conceptId": "es-a2-juguete",
+      "word": "juguete",
+      "vi": "đồ chơi",
+      "en": "toy",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi juguete favorito era un tren.",
+          "vi": "Đồ chơi thích nhất là tàu hỏa.",
+          "en": "My favourite toy was a train."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.munyeca",
+      "conceptId": "es-a2-munyeca",
+      "word": "muñeca",
+      "vi": "búp bê; cổ tay",
+      "en": "doll; wrist",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi hermana tenía una muñeca.",
+          "vi": "Chị tôi có búp bê.",
+          "en": "My sister had a doll."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.cometa",
+      "conceptId": "es-a2-cometa",
+      "word": "cometa",
+      "vi": "con diều",
+      "en": "kite",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Volábamos cometas en verano.",
+          "vi": "Hè chúng tôi thả diều.",
+          "en": "We flew kites in summer."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.escondite",
+      "conceptId": "es-a2-escondite",
+      "word": "escondite",
+      "vi": "trò trốn tìm",
+      "en": "hide-and-seek",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Jugábamos al escondite.",
+          "vi": "Chúng tôi chơi trốn tìm.",
+          "en": "We played hide-and-seek."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.cuento",
+      "conceptId": "es-a2-cuento",
+      "word": "cuento",
+      "vi": "truyện kể",
+      "en": "story, tale",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi madre me contaba cuentos.",
+          "vi": "Mẹ kể truyện cho tôi.",
+          "en": "My mum told me stories."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.contar",
+      "conceptId": "es-a2-contar",
+      "word": "contar",
+      "vi": "kể; đếm",
+      "en": "to tell; to count",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi abuelo contaba historias.",
+          "vi": "Ông tôi hay kể chuyện.",
+          "en": "My grandad told stories."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "cuento",
+          "cuentas",
+          "cuenta",
+          "contamos",
+          "contáis",
+          "cuentan"
+        ],
+        "indefinido": [
+          "conté",
+          "contaste",
+          "contó",
+          "contamos",
+          "contasteis",
+          "contaron"
+        ],
+        "imperfecto": [
+          "contaba",
+          "contabas",
+          "contaba",
+          "contábamos",
+          "contabais",
+          "contaban"
+        ],
+        "perfecto": [
+          "he contado",
+          "has contado",
+          "ha contado",
+          "hemos contado",
+          "habéis contado",
+          "han contado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.travieso",
+      "conceptId": "es-a2-travieso",
+      "word": "travieso",
+      "vi": "nghịch ngợm",
+      "en": "naughty",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Yo era un niño travieso.",
+          "vi": "Tôi là đứa trẻ nghịch.",
+          "en": "I was a naughty child."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.obediente",
+      "conceptId": "es-a2-obediente",
+      "word": "obediente",
+      "vi": "vâng lời",
+      "en": "obedient",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi primo era muy obediente.",
+          "vi": "Anh họ tôi rất ngoan.",
+          "en": "My cousin was very obedient."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.curioso",
+      "conceptId": "es-a2-curioso",
+      "word": "curioso",
+      "vi": "tò mò",
+      "en": "curious",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Era una niña curiosa.",
+          "vi": "Cô bé rất tò mò.",
+          "en": "She was a curious girl."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.moreno",
+      "conceptId": "es-a2-moreno",
+      "word": "moreno",
+      "vi": "da ngăm, tóc đen",
+      "en": "dark-haired, tanned",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi padre es moreno.",
+          "vi": "Bố tôi tóc đen.",
+          "en": "My dad is dark-haired."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.nacer",
+      "conceptId": "zh-chusheng",
+      "word": "nacer",
+      "vi": "sinh ra",
+      "en": "to be born",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Nací en un pueblo pequeño.",
+          "vi": "Tôi sinh ở một làng nhỏ.",
+          "en": "I was born in a small village."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "nazco",
+          "naces",
+          "nace",
+          "nacemos",
+          "nacéis",
+          "nacen"
+        ],
+        "indefinido": [
+          "nací",
+          "naciste",
+          "nació",
+          "nacimos",
+          "nacisteis",
+          "nacieron"
+        ],
+        "imperfecto": [
+          "nacía",
+          "nacías",
+          "nacía",
+          "nacíamos",
+          "nacíais",
+          "nacían"
+        ],
+        "perfecto": [
+          "he nacido",
+          "has nacido",
+          "ha nacido",
+          "hemos nacido",
+          "habéis nacido",
+          "han nacido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.crecer",
+      "conceptId": "es-a2-crecer",
+      "word": "crecer",
+      "vi": "lớn lên",
+      "en": "to grow up",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Crecí junto al mar.",
+          "vi": "Tôi lớn lên bên biển.",
+          "en": "I grew up by the sea."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "crezco",
+          "creces",
+          "crece",
+          "crecemos",
+          "crecéis",
+          "crecen"
+        ],
+        "indefinido": [
+          "crecí",
+          "creciste",
+          "creció",
+          "crecimos",
+          "crecisteis",
+          "crecieron"
+        ],
+        "imperfecto": [
+          "crecía",
+          "crecías",
+          "crecía",
+          "crecíamos",
+          "crecíais",
+          "crecían"
+        ],
+        "perfecto": [
+          "he crecido",
+          "has crecido",
+          "ha crecido",
+          "hemos crecido",
+          "habéis crecido",
+          "han crecido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.mudarse",
+      "conceptId": "zh-banjia",
+      "word": "mudarse",
+      "vi": "chuyển nhà",
+      "en": "to move house",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Nos mudamos a la ciudad.",
+          "vi": "Chúng tôi chuyển lên phố.",
+          "en": "We moved to the city."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me mudo",
+          "te mudas",
+          "se muda",
+          "nos mudamos",
+          "os mudáis",
+          "se mudan"
+        ],
+        "indefinido": [
+          "me mudé",
+          "te mudaste",
+          "se mudó",
+          "nos mudamos",
+          "os mudasteis",
+          "se mudaron"
+        ],
+        "imperfecto": [
+          "me mudaba",
+          "te mudabas",
+          "se mudaba",
+          "nos mudábamos",
+          "os mudabais",
+          "se mudaban"
+        ],
+        "perfecto": [
+          "me he mudado",
+          "te has mudado",
+          "se ha mudado",
+          "nos hemos mudado",
+          "os habéis mudado",
+          "se han mudado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.recordar",
+      "conceptId": "zh-jide",
+      "word": "recordar",
+      "vi": "nhớ lại",
+      "en": "to remember",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Recuerdo mi primera escuela.",
+          "vi": "Tôi nhớ trường đầu tiên.",
+          "en": "I remember my first school."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "recuerdo",
+          "recuerdas",
+          "recuerda",
+          "recordamos",
+          "recordáis",
+          "recuerdan"
+        ],
+        "indefinido": [
+          "recordé",
+          "recordaste",
+          "recordó",
+          "recordamos",
+          "recordasteis",
+          "recordaron"
+        ],
+        "imperfecto": [
+          "recordaba",
+          "recordabas",
+          "recordaba",
+          "recordábamos",
+          "recordabais",
+          "recordaban"
+        ],
+        "perfecto": [
+          "he recordado",
+          "has recordado",
+          "ha recordado",
+          "hemos recordado",
+          "habéis recordado",
+          "han recordado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.colegio",
+      "conceptId": "es-a2-colegio",
+      "word": "colegio",
+      "vi": "trường phổ thông",
+      "en": "school",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El colegio estaba cerca.",
+          "vi": "Trường ở gần.",
+          "en": "The school was nearby."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.recreo",
+      "conceptId": "es-a2-recreo",
+      "word": "recreo",
+      "vi": "giờ ra chơi",
+      "en": "break (at school)",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "En el recreo jugábamos al fútbol.",
+          "vi": "Giờ ra chơi chúng tôi đá bóng.",
+          "en": "We played football at break."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.asignatura",
+      "conceptId": "es-a2-asignatura",
+      "word": "asignatura",
+      "vi": "môn học",
+      "en": "school subject",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi asignatura favorita era el dibujo.",
+          "vi": "Môn tôi thích là vẽ.",
+          "en": "My favourite subject was art."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.matematicas",
+      "conceptId": "es-a2-matematicas",
+      "word": "matemáticas",
+      "vi": "toán",
+      "en": "maths",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Las matemáticas me costaban.",
+          "vi": "Toán khó với tôi.",
+          "en": "Maths was hard for me."
+        }
+      ],
+      "needsReview": true,
+      "article": "las",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.historia",
+      "conceptId": "es-a2-historia",
+      "word": "historia",
+      "vi": "lịch sử; câu chuyện",
+      "en": "history; story",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me gustaba la historia.",
+          "vi": "Tôi thích môn sử.",
+          "en": "I liked history."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.nota",
+      "conceptId": "es-a2-nota",
+      "word": "nota",
+      "vi": "điểm số; ghi chú",
+      "en": "mark, grade; note",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Sacaba buenas notas.",
+          "vi": "Tôi được điểm cao.",
+          "en": "I got good marks."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.suspender",
+      "conceptId": "es-a2-suspender",
+      "word": "suspender",
+      "vi": "trượt (môn), đình chỉ",
+      "en": "to fail (an exam)",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Nunca suspendí un examen.",
+          "vi": "Tôi chưa trượt bao giờ.",
+          "en": "I never failed an exam."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "suspendo",
+          "suspendes",
+          "suspende",
+          "suspendemos",
+          "suspendéis",
+          "suspenden"
+        ],
+        "indefinido": [
+          "suspendí",
+          "suspendiste",
+          "suspendió",
+          "suspendimos",
+          "suspendisteis",
+          "suspendieron"
+        ],
+        "imperfecto": [
+          "suspendía",
+          "suspendías",
+          "suspendía",
+          "suspendíamos",
+          "suspendíais",
+          "suspendían"
+        ],
+        "perfecto": [
+          "he suspendido",
+          "has suspendido",
+          "ha suspendido",
+          "hemos suspendido",
+          "habéis suspendido",
+          "han suspendido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.aprobar",
+      "conceptId": "es-a2-aprobar",
+      "word": "aprobar",
+      "vi": "đỗ, đạt",
+      "en": "to pass (an exam)",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Aprobé todas las asignaturas.",
+          "vi": "Tôi qua hết các môn.",
+          "en": "I passed every subject."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "apruebo",
+          "apruebas",
+          "aprueba",
+          "aprobamos",
+          "aprobáis",
+          "aprueban"
+        ],
+        "indefinido": [
+          "aprobé",
+          "aprobaste",
+          "aprobó",
+          "aprobamos",
+          "aprobasteis",
+          "aprobaron"
+        ],
+        "imperfecto": [
+          "aprobaba",
+          "aprobabas",
+          "aprobaba",
+          "aprobábamos",
+          "aprobabais",
+          "aprobaban"
+        ],
+        "perfecto": [
+          "he aprobado",
+          "has aprobado",
+          "ha aprobado",
+          "hemos aprobado",
+          "habéis aprobado",
+          "han aprobado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.castigar",
+      "conceptId": "es-a2-castigar",
+      "word": "castigar",
+      "vi": "phạt",
+      "en": "to punish",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi profesor nos castigaba poco.",
+          "vi": "Thầy ít phạt.",
+          "en": "My teacher rarely punished us."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "castigo",
+          "castigas",
+          "castiga",
+          "castigamos",
+          "castigáis",
+          "castigan"
+        ],
+        "indefinido": [
+          "castigué",
+          "castigaste",
+          "castigó",
+          "castigamos",
+          "castigasteis",
+          "castigaron"
+        ],
+        "imperfecto": [
+          "castigaba",
+          "castigabas",
+          "castigaba",
+          "castigábamos",
+          "castigabais",
+          "castigaban"
+        ],
+        "perfecto": [
+          "he castigado",
+          "has castigado",
+          "ha castigado",
+          "hemos castigado",
+          "habéis castigado",
+          "han castigado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.tortuga",
+      "conceptId": "es-a2-tortuga",
+      "word": "tortuga",
+      "vi": "con rùa",
+      "en": "tortoise, turtle",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi tortuga era muy lenta.",
+          "vi": "Con rùa của tôi rất chậm.",
+          "en": "My tortoise was very slow."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.conejo",
+      "conceptId": "es-a2-conejo",
+      "word": "conejo",
+      "vi": "con thỏ",
+      "en": "rabbit",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El conejo comía zanahorias.",
+          "vi": "Thỏ ăn cà rốt.",
+          "en": "The rabbit ate carrots."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.huerto",
+      "conceptId": "es-a2-huerto",
+      "word": "huerto",
+      "vi": "vườn rau",
+      "en": "vegetable garden",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi abuela tenía un huerto.",
+          "vi": "Bà tôi có vườn rau.",
+          "en": "My gran had a vegetable garden."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.granja",
+      "conceptId": "es-a2-granja",
+      "word": "granja",
+      "vi": "trang trại",
+      "en": "farm",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Había una granja cerca.",
+          "vi": "Gần đó có trang trại.",
+          "en": "There was a farm nearby."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.soler",
+      "conceptId": "es-a2-soler",
+      "word": "soler",
+      "vi": "thường (có thói quen)",
+      "en": "to usually do",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Solíamos cenar juntos.",
+          "vi": "Chúng tôi thường ăn tối chung.",
+          "en": "We used to have dinner together."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "suelo",
+          "sueles",
+          "suele",
+          "solemos",
+          "soléis",
+          "suelen"
+        ],
+        "indefinido": [
+          "solí",
+          "soliste",
+          "solió",
+          "solimos",
+          "solisteis",
+          "solieron"
+        ],
+        "imperfecto": [
+          "solía",
+          "solías",
+          "solía",
+          "solíamos",
+          "solíais",
+          "solían"
+        ],
+        "perfecto": [
+          "he solido",
+          "has solido",
+          "ha solido",
+          "hemos solido",
+          "habéis solido",
+          "han solido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.merienda",
+      "conceptId": "es-a2-merienda",
+      "word": "merienda",
+      "vi": "bữa xế",
+      "en": "afternoon snack",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La merienda era pan con chocolate.",
+          "vi": "Bữa xế là bánh mì sô-cô-la.",
+          "en": "Our snack was bread and chocolate."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.costumbre",
+      "conceptId": "es-a2-costumbre",
+      "word": "costumbre",
+      "vi": "thói quen, phong tục",
+      "en": "habit, custom",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Teníamos la costumbre de leer.",
+          "vi": "Chúng tôi có thói quen đọc.",
+          "en": "We had the habit of reading."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.vecindario",
+      "conceptId": "es-a2-vecindario",
+      "word": "vecindario",
+      "vi": "khu xóm",
+      "en": "neighbourhood",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Conocía a todo el vecindario.",
+          "vi": "Tôi quen cả xóm.",
+          "en": "I knew the whole neighbourhood."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.peligroso",
+      "conceptId": "zh-weixian",
+      "word": "peligroso",
+      "vi": "nguy hiểm",
+      "en": "dangerous",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La calle no era peligrosa.",
+          "vi": "Đường không nguy hiểm.",
+          "en": "The street was not dangerous."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.moderno",
+      "conceptId": "es-a2-moderno",
+      "word": "moderno",
+      "vi": "hiện đại",
+      "en": "modern",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Ahora la ciudad es más moderna.",
+          "vi": "Giờ phố hiện đại hơn.",
+          "en": "The city is more modern now."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.television",
+      "conceptId": "tv",
+      "word": "televisión",
+      "vi": "truyền hình, ti vi",
+      "en": "television",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Veíamos poca televisión.",
+          "vi": "Chúng tôi ít xem ti vi.",
+          "en": "We watched little television."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.dibujos-animados",
+      "conceptId": "es-a2-dibujos-animados",
+      "word": "dibujos animados",
+      "vi": "phim hoạt hình",
+      "en": "cartoons",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me encantaban los dibujos animados.",
+          "vi": "Tôi mê hoạt hình.",
+          "en": "I loved cartoons."
+        }
+      ],
+      "needsReview": true,
+      "article": "los",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.miedo",
+      "conceptId": "es-a2-miedo",
+      "word": "miedo",
+      "vi": "nỗi sợ",
+      "en": "fear",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tenía miedo de los perros.",
+          "vi": "Tôi từng sợ chó.",
+          "en": "I was afraid of dogs."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.oscuridad",
+      "conceptId": "es-a2-oscuridad",
+      "word": "oscuridad",
+      "vi": "bóng tối",
+      "en": "darkness",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "No me gustaba la oscuridad.",
+          "vi": "Tôi không thích bóng tối.",
+          "en": "I did not like the dark."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.sonyar",
+      "conceptId": "zh-zuomeng",
+      "word": "soñar",
+      "vi": "mơ",
+      "en": "to dream",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Soñaba con ser piloto.",
+          "vi": "Tôi mơ làm phi công.",
+          "en": "I dreamed of being a pilot."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "sueño",
+          "sueñas",
+          "sueña",
+          "soñamos",
+          "soñáis",
+          "sueñan"
+        ],
+        "indefinido": [
+          "soñé",
+          "soñaste",
+          "soñó",
+          "soñamos",
+          "soñasteis",
+          "soñaron"
+        ],
+        "imperfecto": [
+          "soñaba",
+          "soñabas",
+          "soñaba",
+          "soñábamos",
+          "soñabais",
+          "soñaban"
+        ],
+        "perfecto": [
+          "he soñado",
+          "has soñado",
+          "ha soñado",
+          "hemos soñado",
+          "habéis soñado",
+          "han soñado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.piloto",
+      "conceptId": "es-a2-piloto",
+      "word": "piloto",
+      "vi": "phi công",
+      "en": "pilot",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi tío era piloto.",
+          "vi": "Chú tôi là phi công.",
+          "en": "My uncle was a pilot."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.a2.g.imperfecto-ar",
+      "title": {
+        "vi": "Pretérito imperfecto: -ar",
+        "en": "The imperfect: -ar verbs"
+      },
+      "pattern": "-aba · -abas · -aba · -ábamos · -abais · -aban",
+      "explain": {
+        "vi": "Tả thói quen, bối cảnh trong quá khứ (\"hồi đó thường…\"). Yo và él giống nhau. Chỉ nosotros có dấu: jugábamos.",
+        "en": "Habits and background in the past."
+      },
+      "examples": [
+        {
+          "text": "De pequeño jugaba en la calle.",
+          "vi": "Hồi nhỏ tôi hay chơi ngoài đường.",
+          "en": "As a child I used to play in the street."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Mis abuelos ",
+          "after": " en una granja.",
+          "answer": "trabajaban",
+          "options": [
+            "trabajaban",
+            "trabajaron",
+            "trabajan"
+          ],
+          "vi": "Ông bà tôi (hồi đó) làm ở trang trại.",
+          "en": "My grandparents used to work on a farm."
+        },
+        {
+          "type": "cloze",
+          "before": "Nosotros ",
+          "after": " al escondite.",
+          "answer": "jugábamos",
+          "options": [
+            "jugábamos",
+            "jugamos",
+            "jugaban"
+          ],
+          "vi": "Chúng tôi hay chơi trốn tìm.",
+          "en": "We used to play hide-and-seek."
+        },
+        {
+          "type": "order",
+          "text": "Antes yo estudiaba por la noche.",
+          "vi": "Trước đây tôi học buổi tối.",
+          "en": "I used to study at night."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.g.imperfecto-er-ir",
+      "title": {
+        "vi": "Imperfecto: -er, -ir và ba động từ bất quy tắc",
+        "en": "The imperfect: -er, -ir and the three irregulars"
+      },
+      "pattern": "-ía · -ías · -ía · -íamos · -íais · -ían  ·  ser: era · ir: iba · ver: veía",
+      "explain": {
+        "vi": "Chỉ có ba động từ bất quy tắc: ser (era), ir (iba), ver (veía).",
+        "en": "Only ser, ir and ver are irregular."
+      },
+      "examples": [
+        {
+          "text": "Vivíamos en el campo y era muy tranquilo.",
+          "vi": "Chúng tôi sống ở quê, rất yên bình.",
+          "en": "We lived in the country and it was very quiet."
+        },
+        {
+          "text": "Los domingos íbamos al río.",
+          "vi": "Chủ nhật chúng tôi hay ra sông.",
+          "en": "On Sundays we used to go to the river."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Yo ",
+          "after": " muy tímido.",
+          "answer": "era",
+          "options": [
+            "era",
+            "fui",
+            "estaba siendo"
+          ],
+          "vi": "Hồi đó tôi rất nhút nhát.",
+          "en": "I was very shy."
+        },
+        {
+          "type": "cloze",
+          "before": "Ella siempre ",
+          "after": " a pie.",
+          "answer": "iba",
+          "options": [
+            "iba",
+            "ía",
+            "va"
+          ],
+          "vi": "Cô ấy luôn đi bộ.",
+          "en": "She always went on foot."
+        },
+        {
+          "type": "order",
+          "text": "En mi casa había un huerto.",
+          "vi": "Nhà tôi có vườn rau.",
+          "en": "There was a vegetable garden at home."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.g.soler",
+      "title": {
+        "vi": "Soler + động từ nguyên mẫu",
+        "en": "Soler + infinitive"
+      },
+      "pattern": "suelo (hiện tại) · solía (quá khứ) + infinitive",
+      "explain": {
+        "vi": "Diễn tả thói quen. \"Solía leer\" = hồi đó tôi thường đọc.",
+        "en": "Used to / usually."
+      },
+      "examples": [
+        {
+          "text": "Solíamos merendar en el jardín.",
+          "vi": "Chúng tôi thường ăn xế ngoài vườn.",
+          "en": "We used to have snacks in the garden."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Mi padre ",
+          "after": " cocinar los domingos.",
+          "answer": "solía",
+          "options": [
+            "solía",
+            "solió",
+            "soler"
+          ],
+          "vi": "Bố tôi thường nấu ăn chủ nhật.",
+          "en": "My dad used to cook on Sundays."
+        },
+        {
+          "type": "order",
+          "text": "Normalmente suelo levantarme temprano.",
+          "vi": "Tôi thường dậy sớm.",
+          "en": "I usually get up early."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.a2.r.abuela",
+      "title": {
+        "vi": "Bài đọc: Tuổi thơ của bà",
+        "en": "Reading: Grandma's childhood"
+      },
+      "lines": [
+        {
+          "text": "Cuando mi abuela era pequeña, vivía en un pueblo.",
+          "vi": "Khi bà còn nhỏ, bà sống ở làng.",
+          "en": "When my gran was little, she lived in a village."
+        },
+        {
+          "text": "No había televisión y los niños jugaban en la calle.",
+          "vi": "Không có ti vi, trẻ con chơi ngoài đường.",
+          "en": "There was no TV and children played in the street."
+        },
+        {
+          "text": "Por la tarde ayudaba en el huerto de su padre.",
+          "vi": "Buổi chiều bà giúp ở vườn rau của bố.",
+          "en": "In the afternoons she helped in her father's garden."
+        },
+        {
+          "text": "Dice que era una vida sencilla, pero feliz.",
+          "vi": "Bà bảo đời đơn giản nhưng vui.",
+          "en": "She says it was a simple but happy life."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Bà sống ở đâu hồi nhỏ?",
+            "en": "Where did she live?"
+          },
+          "options": [
+            {
+              "vi": "Ở làng",
+              "en": "In a village"
+            },
+            {
+              "vi": "Ở thành phố",
+              "en": "In a city"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Buổi chiều bà làm gì?",
+            "en": "What did she do in the afternoons?"
+          },
+          "options": [
+            {
+              "vi": "Giúp ở vườn rau",
+              "en": "Helped in the garden"
+            },
+            {
+              "vi": "Xem ti vi",
+              "en": "Watched TV"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

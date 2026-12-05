@@ -1,0 +1,1408 @@
+{
+  "id": "es.a2.u05",
+  "lang": "es",
+  "level": "A2",
+  "unit": 5,
+  "title": {
+    "vi": "Kể lại một chuyện",
+    "en": "Telling a story"
+  },
+  "words": [
+    {
+      "id": "es.a2.de-repente",
+      "conceptId": "zh-huran",
+      "word": "de repente",
+      "vi": "đột nhiên",
+      "en": "suddenly",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "De repente se apagó la luz.",
+          "vi": "Đột nhiên đèn tắt.",
+          "en": "Suddenly the light went out."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.mientras",
+      "conceptId": "es-a2-mientras",
+      "word": "mientras",
+      "vi": "trong khi",
+      "en": "while",
+      "pos": "other",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Leía mientras él cocinaba.",
+          "vi": "Tôi đọc trong khi anh ấy nấu.",
+          "en": "I read while he cooked."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.al-principio",
+      "conceptId": "es-a2-al-principio",
+      "word": "al principio",
+      "vi": "lúc đầu",
+      "en": "at first",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Al principio no entendía nada.",
+          "vi": "Lúc đầu tôi chẳng hiểu gì.",
+          "en": "At first I understood nothing."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.al-final",
+      "conceptId": "es-a2-al-final",
+      "word": "al final",
+      "vi": "cuối cùng",
+      "en": "in the end",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Al final todo salió bien.",
+          "vi": "Cuối cùng mọi việc ổn.",
+          "en": "In the end everything went well."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.despues-de",
+      "conceptId": "zh-zhihou",
+      "word": "después de",
+      "vi": "sau khi",
+      "en": "after",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Después de cenar salimos.",
+          "vi": "Ăn tối xong chúng tôi ra ngoài.",
+          "en": "After dinner we went out."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.antes-de",
+      "conceptId": "es-a2-antes-de",
+      "word": "antes de",
+      "vi": "trước khi",
+      "en": "before (doing)",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Antes de salir cerré la puerta.",
+          "vi": "Trước khi đi tôi khóa cửa.",
+          "en": "Before leaving I closed the door."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.en-ese-momento",
+      "conceptId": "es-a2-en-ese-momento",
+      "word": "en ese momento",
+      "vi": "đúng lúc đó",
+      "en": "at that moment",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "En ese momento sonó el teléfono.",
+          "vi": "Đúng lúc đó điện thoại reo.",
+          "en": "At that moment the phone rang."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.sin-embargo",
+      "conceptId": "es-a2-sin-embargo",
+      "word": "sin embargo",
+      "vi": "tuy nhiên",
+      "en": "however",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Sin embargo, no tenía miedo.",
+          "vi": "Tuy nhiên tôi không sợ.",
+          "en": "However, I was not afraid."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.asi-que",
+      "conceptId": "es-a2-asi-que",
+      "word": "así que",
+      "vi": "vì thế",
+      "en": "so (therefore)",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Llovía, así que cogí un taxi.",
+          "vi": "Trời mưa nên tôi bắt taxi.",
+          "en": "It was raining, so I took a taxi."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.aunque",
+      "conceptId": "zh-jinguan",
+      "word": "aunque",
+      "vi": "mặc dù",
+      "en": "although",
+      "pos": "other",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Salí aunque hacía frío.",
+          "vi": "Tôi ra ngoài dù lạnh.",
+          "en": "I went out although it was cold."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.sonar",
+      "conceptId": "es-a2-sonar",
+      "word": "sonar",
+      "vi": "reo, kêu",
+      "en": "to ring, to sound",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El despertador sonó tarde.",
+          "vi": "Chuông báo thức reo muộn.",
+          "en": "The alarm rang late."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "sueno",
+          "suenas",
+          "suena",
+          "sonamos",
+          "sonáis",
+          "suenan"
+        ],
+        "indefinido": [
+          "soné",
+          "sonaste",
+          "sonó",
+          "sonamos",
+          "sonasteis",
+          "sonaron"
+        ],
+        "imperfecto": [
+          "sonaba",
+          "sonabas",
+          "sonaba",
+          "sonábamos",
+          "sonabais",
+          "sonaban"
+        ],
+        "perfecto": [
+          "he sonado",
+          "has sonado",
+          "ha sonado",
+          "hemos sonado",
+          "habéis sonado",
+          "han sonado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.despertador",
+      "conceptId": "es-a2-despertador",
+      "word": "despertador",
+      "vi": "đồng hồ báo thức",
+      "en": "alarm clock",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Apagué el despertador.",
+          "vi": "Tôi tắt báo thức.",
+          "en": "I switched off the alarm."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.ocurrir",
+      "conceptId": "zh-fasheng",
+      "word": "ocurrir",
+      "vi": "xảy ra",
+      "en": "to happen",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¿Qué ocurrió?",
+          "vi": "Chuyện gì đã xảy ra?",
+          "en": "What happened?"
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "ocurro",
+          "ocurres",
+          "ocurre",
+          "ocurrimos",
+          "ocurrís",
+          "ocurren"
+        ],
+        "indefinido": [
+          "ocurrí",
+          "ocurriste",
+          "ocurrió",
+          "ocurrimos",
+          "ocurristeis",
+          "ocurrieron"
+        ],
+        "imperfecto": [
+          "ocurría",
+          "ocurrías",
+          "ocurría",
+          "ocurríamos",
+          "ocurríais",
+          "ocurrían"
+        ],
+        "perfecto": [
+          "he ocurrido",
+          "has ocurrido",
+          "ha ocurrido",
+          "hemos ocurrido",
+          "habéis ocurrido",
+          "han ocurrido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.pasar-miedo",
+      "conceptId": "es-a2-pasar-miedo",
+      "word": "pasar miedo",
+      "vi": "bị hoảng sợ",
+      "en": "to be frightened",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Pasamos mucho miedo.",
+          "vi": "Chúng tôi sợ lắm.",
+          "en": "We were very frightened."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.susto",
+      "conceptId": "es-a2-susto",
+      "word": "susto",
+      "vi": "cú giật mình",
+      "en": "fright, scare",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¡Qué susto me diste!",
+          "vi": "Bạn làm tôi giật mình!",
+          "en": "What a fright you gave me!"
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.asustarse",
+      "conceptId": "es-a2-asustarse",
+      "word": "asustarse",
+      "vi": "hoảng sợ",
+      "en": "to get scared",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El niño se asustó.",
+          "vi": "Đứa bé sợ.",
+          "en": "The child got scared."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me asusto",
+          "te asustas",
+          "se asusta",
+          "nos asustamos",
+          "os asustáis",
+          "se asustan"
+        ],
+        "indefinido": [
+          "me asusté",
+          "te asustaste",
+          "se asustó",
+          "nos asustamos",
+          "os asustasteis",
+          "se asustaron"
+        ],
+        "imperfecto": [
+          "me asustaba",
+          "te asustabas",
+          "se asustaba",
+          "nos asustábamos",
+          "os asustabais",
+          "se asustaban"
+        ],
+        "perfecto": [
+          "me he asustado",
+          "te has asustado",
+          "se ha asustado",
+          "nos hemos asustado",
+          "os habéis asustado",
+          "se han asustado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.sorpresa",
+      "conceptId": "es-a2-sorpresa",
+      "word": "sorpresa",
+      "vi": "bất ngờ",
+      "en": "surprise",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Fue una sorpresa.",
+          "vi": "Thật bất ngờ.",
+          "en": "It was a surprise."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.ruido",
+      "conceptId": "es-a2-ruido",
+      "word": "ruido",
+      "vi": "tiếng ồn",
+      "en": "noise",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Oí un ruido extraño.",
+          "vi": "Tôi nghe tiếng lạ.",
+          "en": "I heard a strange noise."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.extranyo",
+      "conceptId": "zh-qiguai",
+      "word": "extraño",
+      "vi": "lạ lùng",
+      "en": "strange",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Vi algo extraño.",
+          "vi": "Tôi thấy thứ lạ.",
+          "en": "I saw something strange."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.gritar",
+      "conceptId": "zh-han-2",
+      "word": "gritar",
+      "vi": "hét",
+      "en": "to shout",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Alguien gritó en la calle.",
+          "vi": "Có người hét ngoài đường.",
+          "en": "Someone shouted in the street."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "grito",
+          "gritas",
+          "grita",
+          "gritamos",
+          "gritáis",
+          "gritan"
+        ],
+        "indefinido": [
+          "grité",
+          "gritaste",
+          "gritó",
+          "gritamos",
+          "gritasteis",
+          "gritaron"
+        ],
+        "imperfecto": [
+          "gritaba",
+          "gritabas",
+          "gritaba",
+          "gritábamos",
+          "gritabais",
+          "gritaban"
+        ],
+        "perfecto": [
+          "he gritado",
+          "has gritado",
+          "ha gritado",
+          "hemos gritado",
+          "habéis gritado",
+          "han gritado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.llorar",
+      "conceptId": "zh-ku",
+      "word": "llorar",
+      "vi": "khóc",
+      "en": "to cry",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La niña lloraba.",
+          "vi": "Bé gái đang khóc.",
+          "en": "The girl was crying."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "lloro",
+          "lloras",
+          "llora",
+          "lloramos",
+          "lloráis",
+          "lloran"
+        ],
+        "indefinido": [
+          "lloré",
+          "lloraste",
+          "lloró",
+          "lloramos",
+          "llorasteis",
+          "lloraron"
+        ],
+        "imperfecto": [
+          "lloraba",
+          "llorabas",
+          "lloraba",
+          "llorábamos",
+          "llorabais",
+          "lloraban"
+        ],
+        "perfecto": [
+          "he llorado",
+          "has llorado",
+          "ha llorado",
+          "hemos llorado",
+          "habéis llorado",
+          "han llorado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.caerse",
+      "conceptId": "es-a2-caerse",
+      "word": "caerse",
+      "vi": "bị ngã",
+      "en": "to fall down",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me caí de la bicicleta.",
+          "vi": "Tôi ngã xe đạp.",
+          "en": "I fell off my bike."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me caigo",
+          "te caes",
+          "se cae",
+          "nos caemos",
+          "os caéis",
+          "se caen"
+        ],
+        "indefinido": [
+          "me caí",
+          "te caíste",
+          "se cayó",
+          "nos caímos",
+          "os caísteis",
+          "se cayeron"
+        ],
+        "imperfecto": [
+          "me caía",
+          "te caías",
+          "se caía",
+          "nos caíamos",
+          "os caíais",
+          "se caían"
+        ],
+        "perfecto": [
+          "me he caído",
+          "te has caído",
+          "se ha caído",
+          "nos hemos caído",
+          "os habéis caído",
+          "se han caído"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.chocar",
+      "conceptId": "es-a2-chocar",
+      "word": "chocar",
+      "vi": "va chạm",
+      "en": "to crash",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Dos coches chocaron.",
+          "vi": "Hai ô tô đâm nhau.",
+          "en": "Two cars crashed."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "choco",
+          "chocas",
+          "choca",
+          "chocamos",
+          "chocáis",
+          "chocan"
+        ],
+        "indefinido": [
+          "choqué",
+          "chocaste",
+          "chocó",
+          "chocamos",
+          "chocasteis",
+          "chocaron"
+        ],
+        "imperfecto": [
+          "chocaba",
+          "chocabas",
+          "chocaba",
+          "chocábamos",
+          "chocabais",
+          "chocaban"
+        ],
+        "perfecto": [
+          "he chocado",
+          "has chocado",
+          "ha chocado",
+          "hemos chocado",
+          "habéis chocado",
+          "han chocado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.accidente",
+      "conceptId": "es-a2-accidente",
+      "word": "accidente",
+      "vi": "tai nạn",
+      "en": "accident",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Vi un accidente.",
+          "vi": "Tôi thấy tai nạn.",
+          "en": "I saw an accident."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.ambulancia",
+      "conceptId": "es-a2-ambulancia",
+      "word": "ambulancia",
+      "vi": "xe cứu thương",
+      "en": "ambulance",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Llegó una ambulancia.",
+          "vi": "Xe cứu thương đến.",
+          "en": "An ambulance arrived."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.policia",
+      "conceptId": "zh-jingcha",
+      "word": "policía",
+      "vi": "cảnh sát",
+      "en": "police",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La policía hizo preguntas.",
+          "vi": "Cảnh sát hỏi chuyện.",
+          "en": "The police asked questions."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.bombero",
+      "conceptId": "es-a2-bombero",
+      "word": "bombero",
+      "vi": "lính cứu hỏa",
+      "en": "firefighter",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Los bomberos llegaron pronto.",
+          "vi": "Lính cứu hỏa đến sớm.",
+          "en": "The firefighters arrived quickly."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.incendio",
+      "conceptId": "zh-huo-3",
+      "word": "incendio",
+      "vi": "đám cháy",
+      "en": "fire",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Hubo un incendio en el edificio.",
+          "vi": "Tòa nhà bị cháy.",
+          "en": "There was a fire in the building."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.ladron",
+      "conceptId": "es-a2-ladron",
+      "word": "ladrón",
+      "vi": "kẻ trộm",
+      "en": "thief",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El ladrón escapó por la ventana.",
+          "vi": "Tên trộm thoát qua cửa sổ.",
+          "en": "The thief escaped through the window."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.robar",
+      "conceptId": "es-a2-robar",
+      "word": "robar",
+      "vi": "ăn cắp",
+      "en": "to steal, to rob",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me robaron la cartera.",
+          "vi": "Tôi bị móc ví.",
+          "en": "My wallet was stolen."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "robo",
+          "robas",
+          "roba",
+          "robamos",
+          "robáis",
+          "roban"
+        ],
+        "indefinido": [
+          "robé",
+          "robaste",
+          "robó",
+          "robamos",
+          "robasteis",
+          "robaron"
+        ],
+        "imperfecto": [
+          "robaba",
+          "robabas",
+          "robaba",
+          "robábamos",
+          "robabais",
+          "robaban"
+        ],
+        "perfecto": [
+          "he robado",
+          "has robado",
+          "ha robado",
+          "hemos robado",
+          "habéis robado",
+          "han robado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.escapar",
+      "conceptId": "es-a2-escapar",
+      "word": "escapar",
+      "vi": "trốn thoát",
+      "en": "to escape",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El perro escapó del jardín.",
+          "vi": "Chó trốn khỏi vườn.",
+          "en": "The dog escaped from the garden."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "escapo",
+          "escapas",
+          "escapa",
+          "escapamos",
+          "escapáis",
+          "escapan"
+        ],
+        "indefinido": [
+          "escapé",
+          "escapaste",
+          "escapó",
+          "escapamos",
+          "escapasteis",
+          "escaparon"
+        ],
+        "imperfecto": [
+          "escapaba",
+          "escapabas",
+          "escapaba",
+          "escapábamos",
+          "escapabais",
+          "escapaban"
+        ],
+        "perfecto": [
+          "he escapado",
+          "has escapado",
+          "ha escapado",
+          "hemos escapado",
+          "habéis escapado",
+          "han escapado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.buscar-ayuda",
+      "conceptId": "es-a2-buscar-ayuda",
+      "word": "buscar ayuda",
+      "vi": "tìm người giúp",
+      "en": "to look for help",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Salimos a buscar ayuda.",
+          "vi": "Chúng tôi đi tìm người giúp.",
+          "en": "We went to look for help."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.darse-cuenta",
+      "conceptId": "es-a2-darse-cuenta",
+      "word": "darse cuenta",
+      "vi": "nhận ra",
+      "en": "to realise",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me di cuenta tarde.",
+          "vi": "Tôi nhận ra muộn.",
+          "en": "I realised too late."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.dar-las-gracias",
+      "conceptId": "es-a2-dar-las-gracias",
+      "word": "dar las gracias",
+      "vi": "cảm ơn",
+      "en": "to say thank you",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Le di las gracias.",
+          "vi": "Tôi cảm ơn người ấy.",
+          "en": "I thanked them."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.devolver",
+      "conceptId": "es-a2-devolver",
+      "word": "devolver",
+      "vi": "trả lại",
+      "en": "to give back",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El chico me devolvió el móvil.",
+          "vi": "Cậu ấy trả lại điện thoại.",
+          "en": "The boy gave my phone back."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "devuelvo",
+          "devuelves",
+          "devuelve",
+          "devolvemos",
+          "devolvéis",
+          "devuelven"
+        ],
+        "indefinido": [
+          "devolví",
+          "devolviste",
+          "devolvió",
+          "devolvimos",
+          "devolvisteis",
+          "devolvieron"
+        ],
+        "imperfecto": [
+          "devolvía",
+          "devolvías",
+          "devolvía",
+          "devolvíamos",
+          "devolvíais",
+          "devolvían"
+        ],
+        "perfecto": [
+          "he devuelto",
+          "has devuelto",
+          "ha devuelto",
+          "hemos devuelto",
+          "habéis devuelto",
+          "han devuelto"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.cartera",
+      "conceptId": "es-a2-cartera",
+      "word": "cartera",
+      "vi": "cái ví",
+      "en": "wallet",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Perdí la cartera.",
+          "vi": "Tôi mất ví.",
+          "en": "I lost my wallet."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.vecino-que-ayuda",
+      "conceptId": "es-a2-vecino-que-ayuda",
+      "word": "vecino que ayuda",
+      "vi": "người hàng xóm tốt bụng",
+      "en": "helpful neighbour",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Un vecino que ayuda es un tesoro.",
+          "vi": "Hàng xóm tốt là báu vật.",
+          "en": "A helpful neighbour is a treasure."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.tesoro",
+      "conceptId": "es-a2-tesoro",
+      "word": "tesoro",
+      "vi": "kho báu",
+      "en": "treasure",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Los niños buscaban un tesoro.",
+          "vi": "Bọn trẻ tìm kho báu.",
+          "en": "The children were looking for treasure."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.suerte",
+      "conceptId": "es-a2-suerte",
+      "word": "suerte",
+      "vi": "vận may",
+      "en": "luck",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¡Qué buena suerte!",
+          "vi": "May quá!",
+          "en": "What good luck!"
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.por-suerte",
+      "conceptId": "es-a2-por-suerte",
+      "word": "por suerte",
+      "vi": "may thay",
+      "en": "luckily",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Por suerte no pasó nada.",
+          "vi": "May là không sao.",
+          "en": "Luckily nothing happened."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.desgraciadamente",
+      "conceptId": "es-a2-desgraciadamente",
+      "word": "desgraciadamente",
+      "vi": "không may",
+      "en": "unfortunately",
+      "pos": "adverb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Desgraciadamente, llegamos tarde.",
+          "vi": "Không may là chúng tôi trễ.",
+          "en": "Unfortunately we were late."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.verdad",
+      "conceptId": "es-a2-verdad",
+      "word": "verdad",
+      "vi": "sự thật",
+      "en": "truth",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Dijo la verdad.",
+          "vi": "Anh ấy nói thật.",
+          "en": "He told the truth."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.mentira",
+      "conceptId": "es-a2-mentira",
+      "word": "mentira",
+      "vi": "lời nói dối",
+      "en": "lie",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Eso es mentira.",
+          "vi": "Đó là nói dối.",
+          "en": "That is a lie."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.explicar",
+      "conceptId": "zh-jieshi",
+      "word": "explicar",
+      "vi": "giải thích",
+      "en": "to explain",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me explicó lo que pasó.",
+          "vi": "Anh ấy giải thích chuyện đã xảy ra.",
+          "en": "He explained what happened."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "explico",
+          "explicas",
+          "explica",
+          "explicamos",
+          "explicáis",
+          "explican"
+        ],
+        "indefinido": [
+          "expliqué",
+          "explicaste",
+          "explicó",
+          "explicamos",
+          "explicasteis",
+          "explicaron"
+        ],
+        "imperfecto": [
+          "explicaba",
+          "explicabas",
+          "explicaba",
+          "explicábamos",
+          "explicabais",
+          "explicaban"
+        ],
+        "perfecto": [
+          "he explicado",
+          "has explicado",
+          "ha explicado",
+          "hemos explicado",
+          "habéis explicado",
+          "han explicado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.noticia",
+      "conceptId": "es-a2-noticia",
+      "word": "noticia",
+      "vi": "tin tức",
+      "en": "piece of news",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tengo una buena noticia.",
+          "vi": "Tôi có tin vui.",
+          "en": "I have good news."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.periodico",
+      "conceptId": "zh-baozhi",
+      "word": "periódico",
+      "vi": "tờ báo",
+      "en": "newspaper",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La noticia salió en el periódico.",
+          "vi": "Tin lên báo.",
+          "en": "The story was in the paper."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.a2.g.indef-vs-imperf",
+      "title": {
+        "vi": "Indefinido hay imperfecto?",
+        "en": "Preterite or imperfect?"
+      },
+      "pattern": "imperfecto = bối cảnh, đang diễn ra · indefinido = sự việc xảy ra, đã xong",
+      "explain": {
+        "vi": "Khi kể chuyện: \"Hacía frío (bối cảnh) y salí (sự việc)\". Câu hỏi để chọn: đang tả cảnh hay kể một việc xảy ra?",
+        "en": "Background vs events."
+      },
+      "examples": [
+        {
+          "text": "Llovía cuando salí de casa.",
+          "vi": "Trời đang mưa khi tôi ra khỏi nhà.",
+          "en": "It was raining when I left home."
+        },
+        {
+          "text": "Eran las diez y todos dormían.",
+          "vi": "Lúc đó mười giờ, mọi người đang ngủ.",
+          "en": "It was ten and everyone was asleep."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Mientras yo ",
+          "after": ", sonó el teléfono.",
+          "answer": "cocinaba",
+          "options": [
+            "cocinaba",
+            "cociné",
+            "cocino"
+          ],
+          "vi": "Tôi đang nấu thì điện thoại reo.",
+          "en": "While I was cooking, the phone rang."
+        },
+        {
+          "type": "cloze",
+          "before": "Ayer ",
+          "after": " un móvil nuevo.",
+          "answer": "compré",
+          "options": [
+            "compré",
+            "compraba",
+            "compro"
+          ],
+          "vi": "Hôm qua tôi mua điện thoại.",
+          "en": "Yesterday I bought a new phone."
+        },
+        {
+          "type": "order",
+          "text": "Cuando era niño, vi un incendio.",
+          "vi": "Hồi nhỏ tôi từng thấy đám cháy.",
+          "en": "When I was a child, I saw a fire."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.g.cuando-mientras",
+      "title": {
+        "vi": "Cuando, mientras: nối hai hành động",
+        "en": "Cuando and mientras"
+      },
+      "pattern": "imperfecto + cuando + indefinido · mientras + imperfecto, imperfecto",
+      "explain": {
+        "vi": "Việc đang diễn ra dùng imperfecto, việc chen ngang dùng indefinido. Hai việc song song: cả hai imperfecto.",
+        "en": "Interrupted and parallel actions."
+      },
+      "examples": [
+        {
+          "text": "Estudiaba cuando llegaste.",
+          "vi": "Tôi đang học thì bạn đến.",
+          "en": "I was studying when you arrived."
+        },
+        {
+          "text": "Mientras él leía, ella dibujaba.",
+          "vi": "Anh đọc trong lúc cô vẽ.",
+          "en": "While he read, she drew."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Caminaba por el parque cuando ",
+          "after": " a Juan.",
+          "answer": "vi",
+          "options": [
+            "vi",
+            "veía",
+            "veo"
+          ],
+          "vi": "Tôi đang đi thì thấy Juan.",
+          "en": "I was walking when I saw Juan."
+        },
+        {
+          "type": "order",
+          "text": "Mientras comíamos, hablábamos del viaje.",
+          "vi": "Vừa ăn chúng tôi vừa nói về chuyến đi.",
+          "en": "As we ate, we talked about the trip."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.g.conectores",
+      "title": {
+        "vi": "Từ nối khi kể chuyện",
+        "en": "Story connectors"
+      },
+      "pattern": "primero · después · de repente · al final · así que · sin embargo",
+      "explain": {
+        "vi": "Dùng để câu chuyện mạch lạc. \"así que\" = vì thế; \"sin embargo\" = tuy nhiên.",
+        "en": "Linking words for narratives."
+      },
+      "examples": [
+        {
+          "text": "Primero grité; después llamé a la policía.",
+          "vi": "Trước tiên tôi hét, sau đó gọi cảnh sát.",
+          "en": "First I shouted; then I called the police."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "No tenía dinero, ",
+          "after": " volví a pie.",
+          "answer": "así que",
+          "options": [
+            "así que",
+            "aunque",
+            "mientras"
+          ],
+          "vi": "Không có tiền nên tôi đi bộ về.",
+          "en": "I had no money, so I walked back."
+        },
+        {
+          "type": "order",
+          "text": "De repente se abrió la puerta.",
+          "vi": "Đột nhiên cửa mở.",
+          "en": "Suddenly the door opened."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.a2.r.ruido",
+      "title": {
+        "vi": "Bài đọc: Tiếng động trong đêm",
+        "en": "Reading: A noise in the night"
+      },
+      "lines": [
+        {
+          "text": "Era muy tarde y yo leía en la cama.",
+          "vi": "Đã khuya, tôi đang đọc trên giường.",
+          "en": "It was very late and I was reading in bed."
+        },
+        {
+          "text": "De repente oí un ruido en la cocina.",
+          "vi": "Đột nhiên tôi nghe tiếng động trong bếp.",
+          "en": "Suddenly I heard a noise in the kitchen."
+        },
+        {
+          "text": "Tenía miedo, pero bajé la escalera.",
+          "vi": "Tôi sợ nhưng vẫn xuống cầu thang.",
+          "en": "I was scared, but I went downstairs."
+        },
+        {
+          "text": "Al final vi a mi gato: había roto un vaso.",
+          "vi": "Cuối cùng thấy con mèo: nó làm vỡ cốc.",
+          "en": "In the end I saw my cat: it had broken a glass."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Tiếng động ở đâu?",
+            "en": "Where was the noise?"
+          },
+          "options": [
+            {
+              "vi": "Trong bếp",
+              "en": "In the kitchen"
+            },
+            {
+              "vi": "Ngoài vườn",
+              "en": "In the garden"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Thủ phạm là ai?",
+            "en": "Who did it?"
+          },
+          "options": [
+            {
+              "vi": "Con mèo",
+              "en": "The cat"
+            },
+            {
+              "vi": "Tên trộm",
+              "en": "A thief"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

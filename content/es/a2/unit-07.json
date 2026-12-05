@@ -1,0 +1,1536 @@
+{
+  "id": "es.a2.u07",
+  "lang": "es",
+  "level": "A2",
+  "unit": 7,
+  "title": {
+    "vi": "Sức khỏe",
+    "en": "Health"
+  },
+  "words": [
+    {
+      "id": "es.a2.garganta",
+      "conceptId": "es-a2-garganta",
+      "word": "garganta",
+      "vi": "cổ họng",
+      "en": "throat",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me duele la garganta.",
+          "vi": "Tôi đau họng.",
+          "en": "I have a sore throat."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.oido",
+      "conceptId": "es-a2-oido",
+      "word": "oído",
+      "vi": "tai (trong), thính giác",
+      "en": "ear (inner), hearing",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me duele el oído.",
+          "vi": "Tôi đau tai.",
+          "en": "My ear hurts."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.cuello",
+      "conceptId": "es-a2-cuello",
+      "word": "cuello",
+      "vi": "cổ",
+      "en": "neck",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tengo dolor de cuello.",
+          "vi": "Tôi đau cổ.",
+          "en": "I have neck pain."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.hombro",
+      "conceptId": "es-a2-hombro",
+      "word": "hombro",
+      "vi": "vai",
+      "en": "shoulder",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me hice daño en el hombro.",
+          "vi": "Tôi bị đau vai.",
+          "en": "I hurt my shoulder."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.codo",
+      "conceptId": "es-a2-codo",
+      "word": "codo",
+      "vi": "khuỷu tay",
+      "en": "elbow",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Se golpeó el codo.",
+          "vi": "Anh ấy đập khuỷu tay.",
+          "en": "He banged his elbow."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.rodilla",
+      "conceptId": "es-a2-rodilla",
+      "word": "rodilla",
+      "vi": "đầu gối",
+      "en": "knee",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me duelen las rodillas.",
+          "vi": "Tôi đau đầu gối.",
+          "en": "My knees hurt."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.tobillo",
+      "conceptId": "es-a2-tobillo",
+      "word": "tobillo",
+      "vi": "cổ chân, mắt cá",
+      "en": "ankle",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me torcí el tobillo.",
+          "vi": "Tôi trẹo cổ chân.",
+          "en": "I twisted my ankle."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.torcerse",
+      "conceptId": "es-a2-torcerse",
+      "word": "torcerse",
+      "vi": "bị trẹo",
+      "en": "to twist, to sprain",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Cuidado, puedes torcerte el pie.",
+          "vi": "Cẩn thận kẻo trẹo chân.",
+          "en": "Careful, you could twist your foot."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me tuerco",
+          "te tuerces",
+          "se tuerce",
+          "nos torcemos",
+          "os torcéis",
+          "se tuercen"
+        ],
+        "indefinido": [
+          "me torcí",
+          "te torciste",
+          "se torció",
+          "nos torcimos",
+          "os torcisteis",
+          "se torcieron"
+        ],
+        "imperfecto": [
+          "me torcía",
+          "te torcías",
+          "se torcía",
+          "nos torcíamos",
+          "os torcíais",
+          "se torcían"
+        ],
+        "perfecto": [
+          "me he torcido",
+          "te has torcido",
+          "se ha torcido",
+          "nos hemos torcido",
+          "os habéis torcido",
+          "se han torcido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.muela",
+      "conceptId": "es-a2-muela",
+      "word": "muela",
+      "vi": "răng hàm",
+      "en": "molar, back tooth",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tengo dolor de muelas.",
+          "vi": "Tôi đau răng.",
+          "en": "I have toothache."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.pecho",
+      "conceptId": "es-a2-pecho",
+      "word": "pecho",
+      "vi": "ngực",
+      "en": "chest",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Siento dolor en el pecho.",
+          "vi": "Tôi thấy đau ngực.",
+          "en": "I feel pain in my chest."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.corazon",
+      "conceptId": "es-a2-corazon",
+      "word": "corazón",
+      "vi": "trái tim",
+      "en": "heart",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El corazón late rápido.",
+          "vi": "Tim đập nhanh.",
+          "en": "The heart beats fast."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.sangre",
+      "conceptId": "zh-xie-4",
+      "word": "sangre",
+      "vi": "máu",
+      "en": "blood",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me hicieron un análisis de sangre.",
+          "vi": "Tôi được xét nghiệm máu.",
+          "en": "I had a blood test."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.analisis",
+      "conceptId": "es-a2-analisis",
+      "word": "análisis",
+      "vi": "xét nghiệm",
+      "en": "test, analysis",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El análisis salió bien.",
+          "vi": "Xét nghiệm tốt.",
+          "en": "The test was fine."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.herida",
+      "conceptId": "es-a2-herida",
+      "word": "herida",
+      "vi": "vết thương",
+      "en": "wound",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Lava bien la herida.",
+          "vi": "Rửa kỹ vết thương.",
+          "en": "Wash the wound well."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.tirita",
+      "conceptId": "es-a2-tirita",
+      "word": "tirita",
+      "vi": "băng cá nhân",
+      "en": "plaster",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¿Tienes una tirita?",
+          "vi": "Có băng cá nhân không?",
+          "en": "Do you have a plaster?"
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.venda",
+      "conceptId": "es-a2-venda",
+      "word": "venda",
+      "vi": "băng gạc",
+      "en": "bandage",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me pusieron una venda.",
+          "vi": "Tôi được quấn băng.",
+          "en": "They bandaged me."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.tos",
+      "conceptId": "es-a2-tos",
+      "word": "tos",
+      "vi": "cơn ho",
+      "en": "cough",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tengo mucha tos.",
+          "vi": "Tôi ho nhiều.",
+          "en": "I have a bad cough."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.toser",
+      "conceptId": "zh-ke-6",
+      "word": "toser",
+      "vi": "ho",
+      "en": "to cough",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El niño tose por la noche.",
+          "vi": "Bé ho ban đêm.",
+          "en": "The child coughs at night."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "toso",
+          "toses",
+          "tose",
+          "tosemos",
+          "toséis",
+          "tosen"
+        ],
+        "indefinido": [
+          "tosí",
+          "tosiste",
+          "tosió",
+          "tosimos",
+          "tosisteis",
+          "tosieron"
+        ],
+        "imperfecto": [
+          "tosía",
+          "tosías",
+          "tosía",
+          "tosíamos",
+          "tosíais",
+          "tosían"
+        ],
+        "perfecto": [
+          "he tosido",
+          "has tosido",
+          "ha tosido",
+          "hemos tosido",
+          "habéis tosido",
+          "han tosido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.estornudar",
+      "conceptId": "es-a2-estornudar",
+      "word": "estornudar",
+      "vi": "hắt hơi",
+      "en": "to sneeze",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Estornudo en primavera.",
+          "vi": "Mùa xuân tôi hay hắt hơi.",
+          "en": "I sneeze in spring."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "estornudo",
+          "estornudas",
+          "estornuda",
+          "estornudamos",
+          "estornudáis",
+          "estornudan"
+        ],
+        "indefinido": [
+          "estornudé",
+          "estornudaste",
+          "estornudó",
+          "estornudamos",
+          "estornudasteis",
+          "estornudaron"
+        ],
+        "imperfecto": [
+          "estornudaba",
+          "estornudabas",
+          "estornudaba",
+          "estornudábamos",
+          "estornudabais",
+          "estornudaban"
+        ],
+        "perfecto": [
+          "he estornudado",
+          "has estornudado",
+          "ha estornudado",
+          "hemos estornudado",
+          "habéis estornudado",
+          "han estornudado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.resfriado",
+      "conceptId": "es-a2-resfriado",
+      "word": "resfriado",
+      "vi": "cảm lạnh",
+      "en": "a cold",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tengo un resfriado.",
+          "vi": "Tôi bị cảm.",
+          "en": "I have a cold."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.gripe",
+      "conceptId": "es-a2-gripe",
+      "word": "gripe",
+      "vi": "bệnh cúm",
+      "en": "flu",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Estuve en cama con gripe.",
+          "vi": "Tôi nằm giường vì cúm.",
+          "en": "I was in bed with flu."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.alergia",
+      "conceptId": "es-a2-alergia",
+      "word": "alergia",
+      "vi": "dị ứng",
+      "en": "allergy",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tengo alergia al polvo.",
+          "vi": "Tôi dị ứng bụi.",
+          "en": "I am allergic to dust."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.polvo",
+      "conceptId": "es-a2-polvo",
+      "word": "polvo",
+      "vi": "bụi",
+      "en": "dust",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Hay mucho polvo.",
+          "vi": "Nhiều bụi quá.",
+          "en": "There is a lot of dust."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.mareado",
+      "conceptId": "es-a2-mareado",
+      "word": "mareado",
+      "vi": "chóng mặt",
+      "en": "dizzy",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Estoy un poco mareado.",
+          "vi": "Tôi hơi chóng mặt.",
+          "en": "I feel a bit dizzy."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.cansancio",
+      "conceptId": "es-a2-cansancio",
+      "word": "cansancio",
+      "vi": "sự mệt mỏi",
+      "en": "tiredness",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Siento mucho cansancio.",
+          "vi": "Tôi thấy rất mệt.",
+          "en": "I feel very tired."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.estres",
+      "conceptId": "es-a2-estres",
+      "word": "estrés",
+      "vi": "căng thẳng",
+      "en": "stress",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El estrés no ayuda.",
+          "vi": "Căng thẳng chẳng giúp gì.",
+          "en": "Stress does not help."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.doler",
+      "conceptId": "zh-teng",
+      "word": "doler",
+      "vi": "đau",
+      "en": "to hurt",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me duele la cabeza.",
+          "vi": "Tôi đau đầu.",
+          "en": "My head hurts."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "duelo",
+          "dueles",
+          "duele",
+          "dolemos",
+          "doléis",
+          "duelen"
+        ],
+        "indefinido": [
+          "dolí",
+          "doliste",
+          "dolió",
+          "dolimos",
+          "dolisteis",
+          "dolieron"
+        ],
+        "imperfecto": [
+          "dolía",
+          "dolías",
+          "dolía",
+          "dolíamos",
+          "dolíais",
+          "dolían"
+        ],
+        "perfecto": [
+          "he dolido",
+          "has dolido",
+          "ha dolido",
+          "hemos dolido",
+          "habéis dolido",
+          "han dolido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.sentirse",
+      "conceptId": "zh-gandao",
+      "word": "sentirse",
+      "vi": "cảm thấy",
+      "en": "to feel",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Hoy me siento mejor.",
+          "vi": "Hôm nay tôi thấy khỏe hơn.",
+          "en": "I feel better today."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me siento",
+          "te sientes",
+          "se siente",
+          "nos sentimos",
+          "os sentís",
+          "se sienten"
+        ],
+        "indefinido": [
+          "me sentí",
+          "te sentiste",
+          "se sintió",
+          "nos sentimos",
+          "os sentisteis",
+          "se sintieron"
+        ],
+        "imperfecto": [
+          "me sentía",
+          "te sentías",
+          "se sentía",
+          "nos sentíamos",
+          "os sentíais",
+          "se sentían"
+        ],
+        "perfecto": [
+          "me he sentido",
+          "te has sentido",
+          "se ha sentido",
+          "nos hemos sentido",
+          "os habéis sentido",
+          "se han sentido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.empeorar",
+      "conceptId": "es-a2-empeorar",
+      "word": "empeorar",
+      "vi": "nặng thêm",
+      "en": "to get worse",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El dolor empeoró.",
+          "vi": "Cơn đau nặng hơn.",
+          "en": "The pain got worse."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "empeoro",
+          "empeoras",
+          "empeora",
+          "empeoramos",
+          "empeoráis",
+          "empeoran"
+        ],
+        "indefinido": [
+          "empeoré",
+          "empeoraste",
+          "empeoró",
+          "empeoramos",
+          "empeorasteis",
+          "empeoraron"
+        ],
+        "imperfecto": [
+          "empeoraba",
+          "empeorabas",
+          "empeoraba",
+          "empeorábamos",
+          "empeorabais",
+          "empeoraban"
+        ],
+        "perfecto": [
+          "he empeorado",
+          "has empeorado",
+          "ha empeorado",
+          "hemos empeorado",
+          "habéis empeorado",
+          "han empeorado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.mejorar",
+      "conceptId": "es-a2-mejorar",
+      "word": "mejorar",
+      "vi": "đỡ, cải thiện",
+      "en": "to get better, to improve",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Ya he mejorado.",
+          "vi": "Tôi đỡ rồi.",
+          "en": "I am better now."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "mejoro",
+          "mejoras",
+          "mejora",
+          "mejoramos",
+          "mejoráis",
+          "mejoran"
+        ],
+        "indefinido": [
+          "mejoré",
+          "mejoraste",
+          "mejoró",
+          "mejoramos",
+          "mejorasteis",
+          "mejoraron"
+        ],
+        "imperfecto": [
+          "mejoraba",
+          "mejorabas",
+          "mejoraba",
+          "mejorábamos",
+          "mejorabais",
+          "mejoraban"
+        ],
+        "perfecto": [
+          "he mejorado",
+          "has mejorado",
+          "ha mejorado",
+          "hemos mejorado",
+          "habéis mejorado",
+          "han mejorado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.recuperarse",
+      "conceptId": "es-a2-recuperarse",
+      "word": "recuperarse",
+      "vi": "hồi phục",
+      "en": "to recover",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Se recuperó pronto.",
+          "vi": "Anh ấy hồi phục nhanh.",
+          "en": "He recovered quickly."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me recupero",
+          "te recuperas",
+          "se recupera",
+          "nos recuperamos",
+          "os recuperáis",
+          "se recuperan"
+        ],
+        "indefinido": [
+          "me recuperé",
+          "te recuperaste",
+          "se recuperó",
+          "nos recuperamos",
+          "os recuperasteis",
+          "se recuperaron"
+        ],
+        "imperfecto": [
+          "me recuperaba",
+          "te recuperabas",
+          "se recuperaba",
+          "nos recuperábamos",
+          "os recuperabais",
+          "se recuperaban"
+        ],
+        "perfecto": [
+          "me he recuperado",
+          "te has recuperado",
+          "se ha recuperado",
+          "nos hemos recuperado",
+          "os habéis recuperado",
+          "se han recuperado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.cuidarse",
+      "conceptId": "es-a2-cuidarse",
+      "word": "cuidarse",
+      "vi": "giữ gìn sức khỏe",
+      "en": "to take care of oneself",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tienes que cuidarte.",
+          "vi": "Bạn phải giữ sức khỏe.",
+          "en": "You have to look after yourself."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me cuido",
+          "te cuidas",
+          "se cuida",
+          "nos cuidamos",
+          "os cuidáis",
+          "se cuidan"
+        ],
+        "indefinido": [
+          "me cuidé",
+          "te cuidaste",
+          "se cuidó",
+          "nos cuidamos",
+          "os cuidasteis",
+          "se cuidaron"
+        ],
+        "imperfecto": [
+          "me cuidaba",
+          "te cuidabas",
+          "se cuidaba",
+          "nos cuidábamos",
+          "os cuidabais",
+          "se cuidaban"
+        ],
+        "perfecto": [
+          "me he cuidado",
+          "te has cuidado",
+          "se ha cuidado",
+          "nos hemos cuidado",
+          "os habéis cuidado",
+          "se han cuidado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.descansar-bien",
+      "conceptId": "es-a2-descansar-bien",
+      "word": "descansar bien",
+      "vi": "nghỉ ngơi đầy đủ",
+      "en": "to rest well",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Es importante descansar bien.",
+          "vi": "Nghỉ đủ là quan trọng.",
+          "en": "It is important to rest well."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.dieta",
+      "conceptId": "es-a2-dieta",
+      "word": "dieta",
+      "vi": "chế độ ăn",
+      "en": "diet",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Sigo una dieta sana.",
+          "vi": "Tôi ăn uống lành mạnh.",
+          "en": "I follow a healthy diet."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.sano",
+      "conceptId": "es-a2-sano",
+      "word": "sano",
+      "vi": "khỏe mạnh, lành mạnh",
+      "en": "healthy",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La fruta es muy sana.",
+          "vi": "Trái cây rất tốt.",
+          "en": "Fruit is very healthy."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.adelgazar",
+      "conceptId": "es-a2-adelgazar",
+      "word": "adelgazar",
+      "vi": "giảm cân",
+      "en": "to lose weight",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Quiero adelgazar un poco.",
+          "vi": "Tôi muốn giảm chút cân.",
+          "en": "I want to lose a little weight."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "adelgazo",
+          "adelgazas",
+          "adelgaza",
+          "adelgazamos",
+          "adelgazáis",
+          "adelgazan"
+        ],
+        "indefinido": [
+          "adelgacé",
+          "adelgazaste",
+          "adelgazó",
+          "adelgazamos",
+          "adelgazasteis",
+          "adelgazaron"
+        ],
+        "imperfecto": [
+          "adelgazaba",
+          "adelgazabas",
+          "adelgazaba",
+          "adelgazábamos",
+          "adelgazabais",
+          "adelgazaban"
+        ],
+        "perfecto": [
+          "he adelgazado",
+          "has adelgazado",
+          "ha adelgazado",
+          "hemos adelgazado",
+          "habéis adelgazado",
+          "han adelgazado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.engordar",
+      "conceptId": "es-a2-engordar",
+      "word": "engordar",
+      "vi": "tăng cân",
+      "en": "to put on weight",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "He engordado en vacaciones.",
+          "vi": "Tôi tăng cân kỳ nghỉ.",
+          "en": "I put on weight on holiday."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "engordo",
+          "engordas",
+          "engorda",
+          "engordamos",
+          "engordáis",
+          "engordan"
+        ],
+        "indefinido": [
+          "engordé",
+          "engordaste",
+          "engordó",
+          "engordamos",
+          "engordasteis",
+          "engordaron"
+        ],
+        "imperfecto": [
+          "engordaba",
+          "engordabas",
+          "engordaba",
+          "engordábamos",
+          "engordabais",
+          "engordaban"
+        ],
+        "perfecto": [
+          "he engordado",
+          "has engordado",
+          "ha engordado",
+          "hemos engordado",
+          "habéis engordado",
+          "han engordado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.fumar",
+      "conceptId": "es-a2-fumar",
+      "word": "fumar",
+      "vi": "hút thuốc",
+      "en": "to smoke",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Dejé de fumar.",
+          "vi": "Tôi bỏ thuốc rồi.",
+          "en": "I gave up smoking."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "fumo",
+          "fumas",
+          "fuma",
+          "fumamos",
+          "fumáis",
+          "fuman"
+        ],
+        "indefinido": [
+          "fumé",
+          "fumaste",
+          "fumó",
+          "fumamos",
+          "fumasteis",
+          "fumaron"
+        ],
+        "imperfecto": [
+          "fumaba",
+          "fumabas",
+          "fumaba",
+          "fumábamos",
+          "fumabais",
+          "fumaban"
+        ],
+        "perfecto": [
+          "he fumado",
+          "has fumado",
+          "ha fumado",
+          "hemos fumado",
+          "habéis fumado",
+          "han fumado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.dejar-de",
+      "conceptId": "es-a2-dejar-de",
+      "word": "dejar de",
+      "vi": "ngừng, bỏ",
+      "en": "to stop (doing)",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tienes que dejar de fumar.",
+          "vi": "Bạn phải bỏ thuốc.",
+          "en": "You must stop smoking."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.pastilla",
+      "conceptId": "es-a2-pastilla",
+      "word": "pastilla",
+      "vi": "viên thuốc",
+      "en": "pill, tablet",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tomo una pastilla al día.",
+          "vi": "Tôi uống một viên mỗi ngày.",
+          "en": "I take one pill a day."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.jarabe",
+      "conceptId": "es-a2-jarabe",
+      "word": "jarabe",
+      "vi": "si-rô",
+      "en": "syrup",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El jarabe es para la tos.",
+          "vi": "Si-rô trị ho.",
+          "en": "The syrup is for the cough."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.crema",
+      "conceptId": "es-a2-crema",
+      "word": "crema",
+      "vi": "kem bôi",
+      "en": "cream",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Ponte crema en la piel.",
+          "vi": "Bôi kem lên da.",
+          "en": "Put cream on your skin."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.piel",
+      "conceptId": "zh-pifu",
+      "word": "piel",
+      "vi": "da",
+      "en": "skin",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tengo la piel seca.",
+          "vi": "Da tôi khô.",
+          "en": "My skin is dry."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.inyeccion",
+      "conceptId": "es-a2-inyeccion",
+      "word": "inyección",
+      "vi": "mũi tiêm",
+      "en": "injection",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me pusieron una inyección.",
+          "vi": "Tôi bị tiêm.",
+          "en": "I had an injection."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.vacuna",
+      "conceptId": "es-a2-vacuna",
+      "word": "vacuna",
+      "vi": "vắc-xin",
+      "en": "vaccine",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La vacuna es gratis.",
+          "vi": "Vắc-xin miễn phí.",
+          "en": "The vaccine is free."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.urgencias",
+      "conceptId": "es-a2-urgencias",
+      "word": "urgencias",
+      "vi": "phòng cấp cứu",
+      "en": "A&E, emergency room",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Fuimos a urgencias.",
+          "vi": "Chúng tôi vào cấp cứu.",
+          "en": "We went to A&E."
+        }
+      ],
+      "needsReview": true,
+      "article": "las",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.dentista",
+      "conceptId": "es-a2-dentista",
+      "word": "dentista",
+      "vi": "nha sĩ",
+      "en": "dentist",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mañana voy al dentista.",
+          "vi": "Mai tôi đi nha sĩ.",
+          "en": "I'm going to the dentist tomorrow."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.consulta",
+      "conceptId": "es-a2-consulta",
+      "word": "consulta",
+      "vi": "phòng khám",
+      "en": "doctor's office",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Esperé en la consulta.",
+          "vi": "Tôi chờ ở phòng khám.",
+          "en": "I waited at the surgery."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.baja-medica",
+      "conceptId": "es-a2-baja-medica",
+      "word": "baja médica",
+      "vi": "giấy nghỉ ốm",
+      "en": "sick leave",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El médico me dio la baja médica.",
+          "vi": "Bác sĩ cho nghỉ ốm.",
+          "en": "The doctor signed me off sick."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.a2.g.doler",
+      "title": {
+        "vi": "Doler: nói chỗ đau",
+        "en": "Saying what hurts with doler"
+      },
+      "pattern": "me/te/le/nos/os/les + duele (số ít) · duelen (số nhiều) + el/la…",
+      "explain": {
+        "vi": "Giống gustar: chủ ngữ là bộ phận đau. Dùng \"la cabeza\", không dùng \"mi cabeza\".",
+        "en": "Works like gustar."
+      },
+      "examples": [
+        {
+          "text": "Me duele la garganta.",
+          "vi": "Tôi đau họng.",
+          "en": "My throat hurts."
+        },
+        {
+          "text": "Le duelen los pies.",
+          "vi": "Anh ấy đau chân.",
+          "en": "His feet hurt."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Me ",
+          "after": " las muelas.",
+          "answer": "duelen",
+          "options": [
+            "duelen",
+            "duele",
+            "duelo"
+          ],
+          "vi": "Tôi đau răng.",
+          "en": "My back teeth hurt."
+        },
+        {
+          "type": "cloze",
+          "before": "¿Te ",
+          "after": " la espalda?",
+          "answer": "duele",
+          "options": [
+            "duele",
+            "duelen",
+            "dueles"
+          ],
+          "vi": "Bạn đau lưng à?",
+          "en": "Does your back hurt?"
+        },
+        {
+          "type": "order",
+          "text": "A mi madre le duele el cuello.",
+          "vi": "Mẹ tôi đau cổ.",
+          "en": "My mum's neck hurts."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.g.consejos",
+      "title": {
+        "vi": "Khuyên nhủ: tener que, deber, ¿por qué no...?",
+        "en": "Giving advice"
+      },
+      "pattern": "tienes que + inf · debes + inf · ¿Por qué no + hiện tại? · lo mejor es + inf",
+      "explain": {
+        "vi": "\"deber\" nhẹ nhàng hơn \"tener que\" một chút. Sau chúng luôn là nguyên mẫu.",
+        "en": "Advice phrases."
+      },
+      "examples": [
+        {
+          "text": "Debes descansar y beber agua.",
+          "vi": "Bạn nên nghỉ và uống nước.",
+          "en": "You should rest and drink water."
+        },
+        {
+          "text": "¿Por qué no vas al médico?",
+          "vi": "Sao bạn không đi khám?",
+          "en": "Why don't you see a doctor?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Tienes ",
+          "after": " dormir más.",
+          "answer": "que",
+          "options": [
+            "que",
+            "de",
+            "a"
+          ],
+          "vi": "Bạn phải ngủ nhiều hơn.",
+          "en": "You have to sleep more."
+        },
+        {
+          "type": "order",
+          "text": "Lo mejor es quedarse en casa.",
+          "vi": "Tốt nhất là ở nhà.",
+          "en": "The best thing is to stay at home."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.g.estar-tener",
+      "title": {
+        "vi": "Estar hay tener khi nói bệnh?",
+        "en": "Estar or tener for symptoms"
+      },
+      "pattern": "estar + tính từ (enfermo, mareado, resfriado) · tener + danh từ (fiebre, tos, gripe)",
+      "explain": {
+        "vi": "Nói trạng thái dùng estar; nói \"bị có\" triệu chứng dùng tener.",
+        "en": "Adjectives with estar, nouns with tener."
+      },
+      "examples": [
+        {
+          "text": "Estoy resfriado y tengo tos.",
+          "vi": "Tôi bị cảm và ho.",
+          "en": "I have a cold and a cough."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "El niño ",
+          "after": " fiebre.",
+          "answer": "tiene",
+          "options": [
+            "tiene",
+            "está",
+            "es"
+          ],
+          "vi": "Bé bị sốt.",
+          "en": "The child has a temperature."
+        },
+        {
+          "type": "cloze",
+          "before": "Hoy ",
+          "after": " mareado.",
+          "answer": "estoy",
+          "options": [
+            "estoy",
+            "tengo",
+            "soy"
+          ],
+          "vi": "Hôm nay tôi chóng mặt.",
+          "en": "Today I feel dizzy."
+        },
+        {
+          "type": "order",
+          "text": "Mi padre está mucho mejor.",
+          "vi": "Bố tôi đỡ nhiều.",
+          "en": "My father is much better."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.a2.r.consulta",
+      "title": {
+        "vi": "Hội thoại: Ở phòng khám",
+        "en": "Dialogue: At the doctor's"
+      },
+      "lines": [
+        {
+          "text": "¿Qué le pasa?",
+          "vi": "Anh bị sao?",
+          "en": "What is the matter?",
+          "speaker": "Médico"
+        },
+        {
+          "text": "Me duele la garganta y tengo tos desde el lunes.",
+          "vi": "Tôi đau họng và ho từ thứ Hai.",
+          "en": "My throat hurts and I have had a cough since Monday.",
+          "speaker": "Minh"
+        },
+        {
+          "text": "¿Tiene fiebre?",
+          "vi": "Có sốt không?",
+          "en": "Do you have a temperature?",
+          "speaker": "Médico"
+        },
+        {
+          "text": "Anoche sí. Hoy me siento un poco mejor.",
+          "vi": "Tối qua có. Hôm nay đỡ hơn.",
+          "en": "Last night, yes. Today I feel a bit better.",
+          "speaker": "Minh"
+        },
+        {
+          "text": "Debe descansar y tomar este jarabe.",
+          "vi": "Anh nên nghỉ và uống si-rô này.",
+          "en": "You should rest and take this syrup.",
+          "speaker": "Médico"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Minh bị gì?",
+            "en": "What is wrong with Minh?"
+          },
+          "options": [
+            {
+              "vi": "Đau họng và ho",
+              "en": "Sore throat and cough"
+            },
+            {
+              "vi": "Đau bụng",
+              "en": "Stomach ache"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Bác sĩ khuyên gì?",
+            "en": "What does the doctor advise?"
+          },
+          "options": [
+            {
+              "vi": "Nghỉ và uống si-rô",
+              "en": "Rest and take syrup"
+            },
+            {
+              "vi": "Tiêm",
+              "en": "An injection"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
