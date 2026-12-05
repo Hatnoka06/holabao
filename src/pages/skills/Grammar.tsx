@@ -3,7 +3,7 @@ import { primary } from '../../components/button'
 import { ChoiceQuestion, OrderQuestion } from '../../components/Question'
 import { Card } from '../../components/Page'
 import Sentence, { usePick } from '../../components/Sentence'
-import Series from '../../components/Series'
+import Series, { seriesKey, seriesPlace } from '../../components/Series'
 import { htmlLang } from '../../components/WordCard'
 import { zhWords } from '../../content'
 import type { Unit } from '../../content/schema'
@@ -14,11 +14,16 @@ export default function Grammar({ unit }: { unit: Unit }) {
   const { t, lang: ui, goal } = useSettings()
   const pick = usePick()
   const [practising, setPractising] = useState(false)
+  const place = seriesPlace(seriesKey(unit.id, 'grammar'))
+  const start = () => {
+    setPractising(true)
+    window.scrollTo?.(0, 0)
+  }
   const items = unit.grammar.flatMap((point) => point.exercises.map((exercise) => ({ point, exercise })))
 
   if (practising)
     return (
-      <Series unitId={unit.id} lang={unit.lang} skill="grammar" items={items}>
+      <Series unitId={unit.id} lang={unit.lang} skill="grammar" items={items} onClose={() => setPractising(false)}>
         {({ point, exercise }, answer, next) => {
           const record = (ok: boolean) => {
             answer(ok)
@@ -46,6 +51,7 @@ export default function Grammar({ unit }: { unit: Unit }) {
 
   return (
     <>
+      <button type="button" className={`${primary} self-start`} onClick={start}>{place ? `${t('resume')} ${place}` : t('practise')}</button>
       {unit.grammar.map((point) => (
         <Card key={point.id}>
           <div className="flex flex-col gap-3">
@@ -57,10 +63,7 @@ export default function Grammar({ unit }: { unit: Unit }) {
           </div>
         </Card>
       ))}
-      <button type="button" className={`${primary} sticky bottom-20 lg:bottom-4`} onClick={() => {
-        setPractising(true)
-        window.scrollTo?.(0, 0)
-      }}>{t('practise')}</button>
+      <button type="button" className={primary} onClick={start}>{place ? `${t('resume')} ${place}` : t('practise')}</button>
     </>
   )
 }

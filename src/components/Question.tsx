@@ -18,7 +18,12 @@ export function ChoiceQuestion({ lang, prompt, options, correct, optionLang, ans
         setResult(ok)
         answer(ok)
       }} />
-      {result !== undefined && <Verdict lang={lang} correct={result} onNext={next}>{children}</Verdict>}
+      {result !== undefined && (
+        <Verdict lang={lang} correct={result} onNext={next}>
+          {!result && <p lang={optionLang} className="rounded-xl bg-correct/20 px-3 py-2 text-xl font-bold">{correct}</p>}
+          {children}
+        </Verdict>
+      )}
     </div>
   )
 }

@@ -4,7 +4,7 @@ import { Card } from '../../components/Page'
 import Pinyin from '../../components/Pinyin'
 import { ChoiceQuestion, OrderQuestion } from '../../components/Question'
 import { usePick } from '../../components/Sentence'
-import Series from '../../components/Series'
+import Series, { seriesKey, seriesPlace } from '../../components/Series'
 import Speak, { voiceLang } from '../../components/Speak'
 import { htmlLang, useMeaning } from '../../components/WordCard'
 import { entries, zhWords, type Entry } from '../../content'
@@ -34,6 +34,7 @@ export default function Reading({ unit }: { unit: Unit }) {
   const [word, setWord] = useState<Entry>()
   const [which, setWhich] = useState(0)
   const reading = unit.readings[which] ?? unit.readings[0]
+  const place = seriesPlace(seriesKey(unit.id, 'reading'))
   const lookup = (token: string) => entries.find((e) => e.lang === unit.lang && fold(e.term) === fold(token))
 
   if (practising) {
@@ -43,7 +44,7 @@ export default function Reading({ unit }: { unit: Unit }) {
       ...reading.lines.filter((l) => tokens(unit.lang, l.text, zhWords).length > 2).slice(0, 4).map((line) => ({ kind: 'translate' as const, line })),
     ]
     return (
-      <Series unitId={unit.id} lang={unit.lang} skill="reading" items={items}>
+      <Series unitId={unit.id} lang={unit.lang} skill="reading" items={items} onClose={() => setPractising(false)}>
         {(item, answer, next) => {
           const record = (ok: boolean) => {
             answer(ok)
@@ -127,7 +128,7 @@ export default function Reading({ unit }: { unit: Unit }) {
         </div>
       </Card>
       {word && (
-        <div role="status" className="rise sticky bottom-36 z-10 flex items-center gap-3 rounded-card border-2 border-accent bg-card p-3 shadow-lg lg:bottom-20">
+        <div role="status" className="rise sticky bottom-20 z-10 flex items-center gap-3 rounded-card border-2 border-accent bg-card p-3 shadow-lg lg:bottom-4">
           <Speak text={word.display} lang={word.lang} />
           <p className="flex-1">
             <b lang={htmlLang(word.lang)} className="text-xl">{word.display}</b>{' '}
@@ -138,10 +139,10 @@ export default function Reading({ unit }: { unit: Unit }) {
           <button type="button" className="min-h-11 min-w-11 rounded-button border-2 border-line font-bold" aria-label={t('close')} onClick={() => setWord(undefined)}>×</button>
         </div>
       )}
-      <button type="button" className={`${primary} sticky bottom-20 lg:bottom-4`} onClick={() => {
+      <button type="button" className={primary} onClick={() => {
         setPractising(true)
         window.scrollTo?.(0, 0)
-      }}>{t('practise')}</button>
+      }}>{place ? `${t('resume')} ${place}` : t('practise')}</button>
     </>
   )
 }

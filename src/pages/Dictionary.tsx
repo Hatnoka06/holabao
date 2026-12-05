@@ -25,6 +25,7 @@ export default function Dictionary() {
   const [lang, setLang] = useState('')
   const [pos, setPos] = useState('')
   const [status, setStatus] = useState('')
+  const [limit, setLimit] = useState(60)
   const learned = useLiveQuery(async () => new Set((await db.reviewStates.toArray()).map((s) => s.wordId)))
   const favorites = useLiveQuery(async () => new Set((await db.favorites.toArray()).map((f) => f.wordId)))
   const needle = fold(query.trim())
@@ -62,7 +63,7 @@ export default function Dictionary() {
       {matched.length === 0 && <Empty art={<Scene name="read-together" size={240} />} text={t('noResult')} />}
       {matched.length > 0 && (
         <ul className="rise overflow-hidden rounded-card border border-line bg-card">
-          {matched.slice(0, 60).map(({ entry }) => (
+          {matched.slice(0, limit).map(({ entry }) => (
             <li key={entry.id} className="border-b border-line last:border-b-0">
               <details className="group">
                 <summary className="flex min-h-14 cursor-pointer list-none items-center gap-3 px-4 py-2 hover:bg-accent/5 [&::-webkit-details-marker]:hidden">
@@ -84,6 +85,9 @@ export default function Dictionary() {
             </li>
           ))}
         </ul>
+      )}
+      {matched.length > limit && (
+        <button type="button" className={outline} onClick={() => setLimit(limit + 60)}>{t('showMore')} ({matched.length - limit})</button>
       )}
     </Page>
   )

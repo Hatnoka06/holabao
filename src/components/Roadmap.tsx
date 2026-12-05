@@ -1,6 +1,8 @@
 import { useLiveQuery } from 'dexie-react-hooks'
+import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { entries, units } from '../content'
+import type { Unit } from '../content/schema'
 import { db } from '../lib/db'
 import { dayKey } from '../lib/progress'
 import { useSettings } from '../settings'
@@ -11,7 +13,9 @@ import { useUnits } from '../lib/useCurrentUnit'
 export default function Roadmap({ detail }: { detail?: boolean }) {
   const { t, study, lang } = useSettings()
   const learned = useLiveQuery(async () => new Set((await db.reviewStates.toArray()).map((s) => s.wordId)))
-  const { unlocked, passed } = useUnits()
+  const { unlocked, passed, current } = useUnits()
+  const counts = new Map<string, number>()
+  for (const e of entries) if (learned?.has(e.id)) counts.set(e.unitId, (counts.get(e.unitId) ?? 0) + 1)
   const levels = study === 'es' ? ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] : [1, 2, 3, 4, 5, 6].map((n) => `HSK ${n}`)
   const steps = [
     { label: t('howToLearn'), icon: 'memory-tips', level: '', to: '/intro/how', id: 'how' },
@@ -37,38 +41,19 @@ export default function Roadmap({ detail }: { detail?: boolean }) {
               {passed.has(step.id) ? <span className="ml-auto rounded-button bg-correct/25 px-2 py-0.5 text-xs font-bold">{t('introDone')}</span> : <span className="ml-auto"><Chevron /></span>}
             </Link>
           ) : (
-            <div className="flex min-h-11 items-center gap-3">
-              <Icon name={step.icon} size={36} className={step.own.length ? '' : '[&>*]:opacity-50'} />
-              <span className={`font-bold ${step.own.length ? '' : 'text-text-muted'}`}>{step.label}</span>
-              {!step.own.length && <Soon />}
-            </div>
-          )}
-          {step.own.map((unit) => {
-            const done = entries.filter((e) => e.unitId === unit.id && learned?.has(e.id)).length
-            const open = unlocked.has(unit.id)
-            const body = (
+            // Mỗi cấp thu gọn được; mở sẵn cấp đang học
+            <Fold open={step.own.some((u) => u.id === current?.id)} summary={
               <>
-                <span className={`num flex size-11 shrink-0 items-center justify-center rounded-2xl text-lg font-bold ${open ? 'bg-accent text-on-accent' : 'bg-line'}`}>{unit.unit}</span>
-                <span className="min-w-0 flex-1">
-                  <span className="block leading-tight font-extrabold">{unit.title[lang]}</span>
-                  {open ? <Progress done={done} total={unit.words.length} /> : <span className="text-xs">{t(unit === units.find((u) => u.lang === unit.lang) ? (unit.lang === 'zh' ? 'introNeeded' : 'introNeededEs') : 'lockedHelp')}</span>}
-                </span>
-                {passed.has(unit.id) ? <span className="rounded-button bg-correct/25 px-2 py-0.5 text-xs font-bold">{t('testDone')}</span> : open ? <Chevron /> : <Lock />}
+                <Icon name={step.icon} size={36} />
+                <span className="font-bold">{step.label}</span>
+                <span className="num ml-auto text-sm text-text-muted">{step.own.filter((u) => passed.has(u.id)).length}/{step.own.length} {t('units')}</span>
               </>
-            )
-            return (
-              <div key={unit.id} className="mt-2 mb-1 flex flex-col gap-2">
-                {open ? (
-                  <Link to={`/lesson/${unit.id}`} className="flex items-center gap-3 rounded-tile border-2 border-accent bg-accent/10 p-3">{body}</Link>
-                ) : unit === units.find((u) => u.lang === unit.lang) ? (
-                  <Link to={unit.lang === 'zh' ? '/intro/pinyin' : '/intro/sounds'} className="flex items-center gap-3 rounded-tile border-2 border-dashed border-line p-3 text-text-muted">{body}</Link>
-                ) : (
-                  <div aria-label={`${t('unitLocked')}: ${unit.title[lang]}`} className="flex items-center gap-3 rounded-tile border-2 border-dashed border-line p-3 text-text-muted">{body}</div>
-                )}
-                {detail && open && <Skills unitId={unit.id} />}
-              </div>
-            )
-          })}
+            }>
+              {step.own.map((unit) => (
+                <UnitRow key={unit.id} unit={unit} done={counts.get(unit.id) ?? 0} detail={detail} current={unit.id === current?.id} open={unlocked.has(unit.id)} passed={passed.has(unit.id)} />
+              ))}
+            </Fold>
+          )}
         </li>
       ))}
       {later.length > 0 && (
@@ -82,6 +67,57 @@ export default function Roadmap({ detail }: { detail?: boolean }) {
         </li>
       )}
     </ol>
+  )
+}
+
+/** Khối đóng mở; nội dung chỉ dựng khi mở cho nhẹ máy */
+export function Fold({ open, summary, children }: { open: boolean; summary: ReactNode; children: ReactNode }) {
+  const [shown, setShown] = useState<boolean>()
+  const isOpen = shown ?? open
+  return (
+    <div>
+      <button type="button" aria-expanded={isOpen} className="flex min-h-11 w-full items-center gap-3 rounded-xl text-left hover:bg-accent/5" onClick={() => setShown(!isOpen)}>
+        {summary}
+        <span className={`shrink-0 transition-transform ${isOpen ? 'rotate-90' : ''}`}><Chevron /></span>
+      </button>
+      {isOpen && children}
+    </div>
+  )
+}
+
+function UnitRow({ unit, done, detail, current, open, passed }: { unit: Unit; done: number; detail?: boolean; current: boolean; open: boolean; passed: boolean }) {
+  const { t, lang } = useSettings()
+  const [more, setMore] = useState<boolean>()
+  const skills = more ?? current
+  const first = unit === units.find((u) => u.lang === unit.lang)
+  const body = (
+    <>
+      <span className={`num flex size-11 shrink-0 items-center justify-center rounded-2xl text-lg font-bold ${open ? 'bg-accent text-on-accent' : 'bg-line'}`}>{unit.unit}</span>
+      <span className="min-w-0 flex-1">
+        <span className="block leading-tight font-extrabold">{unit.title[lang]}</span>
+        {open ? <Progress done={done} total={unit.words.length} /> : <span className="text-xs">{t(first ? (unit.lang === 'zh' ? 'introNeeded' : 'introNeededEs') : 'lockedHelp')}</span>}
+      </span>
+      {passed ? <span className="rounded-button bg-correct/25 px-2 py-0.5 text-xs font-bold">{t('testDone')}</span> : open ? <Chevron /> : <Lock />}
+    </>
+  )
+  return (
+    <div className="mt-2 mb-1 flex flex-col gap-2">
+      <div className="flex items-stretch gap-2">
+        {open ? (
+          <Link to={`/lesson/${unit.id}`} className="flex min-w-0 flex-1 items-center gap-3 rounded-tile border-2 border-accent bg-accent/10 p-3">{body}</Link>
+        ) : first ? (
+          <Link to={unit.lang === 'zh' ? '/intro/pinyin' : '/intro/sounds'} className="flex min-w-0 flex-1 items-center gap-3 rounded-tile border-2 border-dashed border-line p-3 text-text-muted">{body}</Link>
+        ) : (
+          <div aria-label={`${t('unitLocked')}: ${unit.title[lang]}`} className="flex min-w-0 flex-1 items-center gap-3 rounded-tile border-2 border-dashed border-line p-3 text-text-muted">{body}</div>
+        )}
+        {detail && open && (
+          <button type="button" aria-expanded={skills} aria-label={`${t('showSkills')}: ${unit.title[lang]}`} className="flex w-11 shrink-0 items-center justify-center rounded-tile border-2 border-line" onClick={() => setMore(!skills)}>
+            <span className={`transition-transform ${skills ? '-rotate-90' : 'rotate-90'}`}><Chevron /></span>
+          </button>
+        )}
+      </div>
+      {detail && open && skills && <Skills unitId={unit.id} />}
+    </div>
   )
 }
 

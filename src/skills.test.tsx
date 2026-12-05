@@ -39,7 +39,7 @@ test('cả hai Unit đều có ngữ pháp và bài đọc', async () => {
 test('ngữ pháp: xem bài giảng rồi trả lời câu điền chỗ trống', async () => {
   await open('/unit/zh.hsk1.u01/grammar')
   expect(screen.getByText('Chủ ngữ + 是 + Danh từ')).toBeTruthy()
-  fireEvent.click(screen.getByRole('button', { name: 'Luyện tập' }))
+  fireEvent.click(screen.getAllByRole('button', { name: 'Luyện tập' })[0])
   fireEvent.click(screen.getByRole('button', { name: '是' }))
   expect(screen.getByText('Đúng rồi!')).toBeTruthy()
 })

@@ -4,7 +4,7 @@ import { primary } from '../../components/button'
 import { Card } from '../../components/Page'
 import { ChoiceQuestion, OrderQuestion } from '../../components/Question'
 import { usePick } from '../../components/Sentence'
-import Series from '../../components/Series'
+import Series, { seriesKey, seriesPlace } from '../../components/Series'
 import { htmlLang } from '../../components/WordCard'
 import WordQuestion from '../../components/WordQuestion'
 import { entries, zhWords } from '../../content'
@@ -22,18 +22,19 @@ export default function Test({ unit }: { unit: Unit }) {
   const [started, setStarted] = useState(false)
   const [items] = useState(() => testItems(unit, entries.filter((e) => e.unitId === unit.id), entries, zhWords))
 
+  const place = seriesPlace(seriesKey(unit.id, 'test'))
   if (!started)
     return (
       <Card className="flex flex-col items-center gap-3 text-center">
         <Scene name="cheer" size={220} />
         <p className="max-w-md">{t('testIntro')}</p>
         {passed?.has(unit.id) && <p className="rounded-button bg-correct/20 px-3 py-1 font-bold">{t('testDone')}</p>}
-        <button type="button" className={`${primary} w-full max-w-xs`} onClick={() => setStarted(true)}>{t('testStart')}</button>
+        <button type="button" className={`${primary} w-full max-w-xs`} onClick={() => setStarted(true)}>{place ? `${t('resume')} ${place}` : t('testStart')}</button>
       </Card>
     )
 
   return (
-    <Series unitId={unit.id} lang={unit.lang} skill="test" items={items} pass={PASS}>
+    <Series unitId={unit.id} lang={unit.lang} skill="test" items={items} pass={PASS} onClose={() => setStarted(false)}>
       {(item, answer, next) => {
         const practice = (ok: boolean) => {
           answer(ok)

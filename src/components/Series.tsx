@@ -1,6 +1,7 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useRef, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { addStudyTime, finishSkill } from '../lib/db'
+import { loadResume, useResumable } from '../lib/resume'
 import { useSettings } from '../settings'
 import { Mascot, Scene } from './Art'
 import { outline, primary } from './button'
@@ -11,8 +12,12 @@ type Props<T> = {
   lang: 'es' | 'zh'
   skill: string
   items: T[]
+  /** Khóa ghi nhớ chỗ đang làm; mặc định theo Unit và kỹ năng */
+  save?: string
   /** Nút Đóng về đâu */
   exit?: string
+  /** Đóng ngay tại trang (quay về bài giảng) thay vì sang trang khác */
+  onClose?: () => void
   /** Bài kiểm tra: tỷ lệ đúng tối thiểu để tính là xong */
   pass?: number
   /** answer(đúng?) báo kết quả; next() sang câu sau */
@@ -20,10 +25,26 @@ type Props<T> = {
 }
 
 /** Chuỗi câu luyện: thanh tiến độ, tính giờ học, màn kết quả */
-export default function Series<T>({ unitId, lang, skill, items, exit = '/path', pass, children }: Props<T>) {
+type Run<T> = { items: T[]; index: number; right: number; total: number }
+
+export const seriesKey = (unitId: string, skill: string) => `series.${unitId}.${skill}`
+
+/** Đang làm dở câu thứ mấy (để nút ghi "Làm tiếp") */
+export function seriesPlace(key: string) {
+  const run = loadResume<Run<unknown>>(key)
+  return run ? `${run.index + 1}/${run.items.length}` : undefined
+}
+
+export default function Series<T>({ unitId, lang, skill, items: fresh, save, exit = '/path', onClose, pass, children }: Props<T>) {
   const { t, goal } = useSettings()
-  const [index, setIndex] = useState(0)
-  const [score, setScore] = useState({ right: 0, total: 0 })
+  // Chỉ nhớ khi đã làm ít nhất một câu và chưa xong
+  const [run, setRun] = useResumable<Run<T>>(
+    save ?? seriesKey(unitId, skill),
+    () => ({ items: fresh, index: 0, right: 0, total: 0 }),
+    (r) => r.index > 0 && r.index < r.items.length,
+  )
+  const { items, index } = run
+  const score = { right: run.right, total: run.total }
   const since = useRef(Date.now())
   const finished = index >= items.length
 
@@ -35,9 +56,9 @@ export default function Series<T>({ unitId, lang, skill, items, exit = '/path', 
   const next = () => {
     void addStudyTime(Math.min((Date.now() - since.current) / 1000, 60), goal)
     since.current = Date.now()
-    setIndex((i) => i + 1)
+    setRun((r) => ({ ...r, index: r.index + 1 }))
   }
-  const answer = (correct: boolean) => setScore((s) => ({ right: s.right + Number(correct), total: s.total + 1 }))
+  const answer = (correct: boolean) => setRun((r) => ({ ...r, right: r.right + Number(correct), total: r.total + 1 }))
 
   if (finished)
     return (
@@ -46,10 +67,7 @@ export default function Series<T>({ unitId, lang, skill, items, exit = '/path', 
           {!passed ? <Scene name="comfort" size={240} /> : score.total === 0 || score.right / score.total >= 0.9 ? <Scene name="celebrate-together" size={240} /> : <Mascot lang={lang} mood="celebrate" size={128} />}
           <p className="text-xl font-extrabold">{t(pass === undefined ? 'lessonDone' : passed ? 'testPassed' : 'testFailed')}</p>
           {score.total > 0 && <p className="num text-2xl font-bold">{score.right}/{score.total}</p>}
-          <button type="button" className={outline} onClick={() => {
-            setIndex(0)
-            setScore({ right: 0, total: 0 })
-          }}>{t('redo')}</button>
+          <button type="button" className={outline} onClick={() => setRun((r) => ({ ...r, index: 0, right: 0, total: 0 }))}>{t('redo')}</button>
           <Link to="/" className={primary}>{t('backHome')}</Link>
         </div>
       </Card>
@@ -61,9 +79,13 @@ export default function Series<T>({ unitId, lang, skill, items, exit = '/path', 
         <div role="progressbar" aria-valuenow={index} aria-valuemin={0} aria-valuemax={items.length} className="h-3 flex-1 overflow-hidden rounded-full bg-line">
           <div className="h-full bg-accent transition-[width] duration-300" style={{ width: `${(100 * index) / items.length}%` }} />
         </div>
-        <Link to={exit} className={outline}>{t('close')}</Link>
+        {onClose ? (
+          <button type="button" className={outline} onClick={onClose}>{t('close')}</button>
+        ) : (
+          <Link to={exit} className={outline}>{t('close')}</Link>
+        )}
       </div>
-      <Card key={index}>{children(items[index], answer, next)}</Card>
+      <Card key={`${index}-${items.length}`}>{children(items[index], answer, next)}</Card>
     </>
   )
 }

@@ -14,6 +14,7 @@ import type { Unit } from '../../content/schema'
 import { addStudyTime, db, finishSkill, recordPractice } from '../../lib/db'
 import { shuffle } from '../../lib/exercises'
 import { dayKey } from '../../lib/progress'
+import { useResumable } from '../../lib/resume'
 import { checkTyped } from '../../lib/text'
 import { useSettings } from '../../settings'
 
@@ -30,7 +31,8 @@ const MODES = [
 function Hanzi({ unit }: { unit: Unit & { lang: 'zh' } }) {
   const { t, goal } = useSettings()
   const chars = [...new Set(unit.words.flatMap((w) => [...w.hanzi]))]
-  const [index, setIndex] = useState(0)
+  const [saved, setIndex] = useResumable(`write.${unit.id}`, () => 0)
+  const index = saved < chars.length ? saved : 0
   const [mode, setMode] = useState<PadMode>('watch')
   const [mistakes, setMistakes] = useState<number>()
   const [round, setRound] = useState(0)

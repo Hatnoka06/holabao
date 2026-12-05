@@ -9,16 +9,21 @@ import Loading from '../components/Loading'
 import { Card, Page } from '../components/Page'
 import Pinyin from '../components/Pinyin'
 import Speak from '../components/Speak'
+import UnitNav from '../components/UnitNav'
 import WordCard, { htmlLang, Term, useMeaning } from '../components/WordCard'
 import { entries, units, type Entry } from '../content'
 import { addStudyTime, db, learnWord, recordAttempt } from '../lib/db'
 import { buildSteps, shuffle, type Step } from '../lib/exercises'
 import { dayKey, newWordLimits } from '../lib/progress'
+import { loadResume, useResumable } from '../lib/resume'
 import { checkTyped, numberedToMarks } from '../lib/text'
 import { useShortcuts } from '../lib/useShortcuts'
 import { useSettings } from '../settings'
 
 const BATCH = 5
+
+type Saved = { words: Entry[]; practice: boolean; steps: Step[]; index: number; missed: string[] }
+const lessonKey = (unitId: string) => `lesson.${unitId}`
 
 export default function Lesson() {
   const { unitId } = useParams()
@@ -32,6 +37,9 @@ export default function Lesson() {
     let cancelled = false
     setWords(undefined)
     if (!unit) return
+    // Đang học dở thì vào lại đúng những từ đó
+    const saved = loadResume<Saved>(lessonKey(unit.id))
+    if (saved) return setWords({ list: saved.words, practice: saved.practice })
     void (async () => {
       const all = entries.filter((e) => e.unitId === unit.id)
       const learned = new Set((await db.reviewStates.toArray()).map((s) => s.wordId))
@@ -53,18 +61,23 @@ export default function Lesson() {
     <div data-study={unit.lang}>
       <Page title={t('vocabulary')} aside={<Mascot lang={unit.lang} mood="hello" size={64} />}>
         <p className="-mt-2 text-text-muted">{unit.title[ui]}</p>
+        <UnitNav unitId={unit.id} />
         {words.practice && <p>{t('limitReached')}</p>}
-        <Session words={words.list} />
+        <Session key={unit.id} unitId={unit.id} words={words.list} practice={words.practice} />
       </Page>
     </div>
   )
 }
 
-function Session({ words }: { words: Entry[] }) {
+function Session({ unitId, words, practice }: { unitId: string; words: Entry[]; practice: boolean }) {
   const { t, goal } = useSettings()
-  const [steps, setSteps] = useState<Step[]>(() => buildSteps(words, entries))
-  const [index, setIndex] = useState(0)
-  const [missed, setMissed] = useState<Set<string>>(new Set())
+  const [saved, setSaved] = useResumable<Saved>(
+    lessonKey(unitId),
+    () => ({ words, practice, steps: buildSteps(words, entries), index: 0, missed: [] }),
+    (s) => s.index > 0 && s.index < s.steps.length,
+  )
+  const { steps, index } = saved
+  const missed = new Set(saved.missed)
   const since = useRef(Date.now())
   const wrongOnce = useRef(new Set<string>())
   const wrongRow = useRef(0)
@@ -78,7 +91,7 @@ function Session({ words }: { words: Entry[] }) {
     void addStudyTime(Math.min((Date.now() - since.current) / 1000, 60), goal)
     since.current = Date.now()
     if (index + 1 === steps.length) for (const word of words) void learnWord(word.id, word.lang, goal)
-    setIndex(index + 1)
+    setSaved((s) => ({ ...s, index: s.index + 1 }))
   }
 
   const answered = (entry: Entry, correct: boolean) => {
@@ -88,9 +101,9 @@ function Session({ words }: { words: Entry[] }) {
     setReaction({ shy: !correct && wrongOnce.current.has(key), comfort: wrongRow.current >= 3 })
     if (!correct) wrongOnce.current.add(key)
     if (correct) return
-    setMissed((set) => new Set(set).add(entry.id))
+    setSaved((s) => ({ ...s, missed: [...new Set([...s.missed, entry.id])] }))
     // Hỏi lại câu sai ở cuối bài (một lần cho mỗi từ và dạng)
-    if (steps.filter((s) => s.kind === step.kind && 'entry' in s && s.entry.id === entry.id).length < 2) setSteps([...steps, step])
+    if (steps.filter((s) => s.kind === step.kind && 'entry' in s && s.entry.id === entry.id).length < 2) setSaved((s) => ({ ...s, steps: [...s.steps, step] }))
   }
 
   if (!step)
@@ -149,7 +162,8 @@ function Feedback({ entry, correct, onNext, reaction }: { entry: Entry; correct:
         )}
         <p className="font-bold">{t(correct ? 'correct' : 'wrong')}</p>
       </div>
-      <p>
+      {!correct && <p className="text-sm font-bold text-text-muted">{t('rightAnswer')}:</p>}
+      <p className={correct ? '' : 'rounded-xl bg-correct/20 px-3 py-2'}>
         <Term entry={entry} small /> {'pinyin' in entry.word && <Pinyin text={entry.word.pinyin} />}: {meaning(entry)}
       </p>
       {show.bridge && entry.word.bridge?.[lang] && (
@@ -281,6 +295,11 @@ function Match({ words, onNext }: { words: Entry[]; onNext: () => void }) {
           ))}
         </div>
       </div>
+      {wrong && picked && (
+        <p role="status" className="rounded-xl bg-correct/20 px-3 py-2">
+          {t('wrong')} {t('rightAnswer')}: <b lang={htmlLang(words[0].lang)}>{words.find((e) => e.id === picked)!.display}</b> = {meaning(words.find((e) => e.id === picked)!)}
+        </p>
+      )}
       <button type="button" data-enter className={primary} disabled={done.size < words.length} onClick={onNext}>{t('next')}</button>
     </div>
   )

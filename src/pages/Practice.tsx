@@ -4,15 +4,17 @@ import { Link } from 'react-router'
 import { Icon } from '../components/Art'
 import Loading from '../components/Loading'
 import { Card, Page } from '../components/Page'
-import { Skills } from '../components/Roadmap'
+import { Fold, Skills } from '../components/Roadmap'
 import StudySwitch from '../components/StudySwitch'
 import { byId, units } from '../content'
 import { db } from '../lib/db'
 import { useSettings } from '../settings'
+import { useCurrentUnit } from '../lib/useCurrentUnit'
 
 /** Mọi cách luyện ở một chỗ: ôn thẻ, kiểm tra nhanh, lỗi sai, rồi từng kỹ năng của từng Unit */
 export default function Practice() {
   const { t, study, lang } = useSettings()
+  const current = useCurrentUnit()
   const data = useLiveQuery(async () => ({
     due: (await db.reviewStates.where('due').belowOrEqual(Date.now()).toArray()).filter((s) => byId.get(s.wordId)?.lang === study).length,
     mistakes: (await db.mistakes.toArray()).filter((m) => byId.get(m.wordId)?.lang === study).length,
@@ -29,12 +31,18 @@ export default function Practice() {
         </div>
         <h2 className="mt-2 text-xl font-semibold">{t('byUnit')}</h2>
         {own.map((unit) => (
-          <Card key={unit.id}>
-            <p className="mb-3 flex items-center gap-3">
-              <span className="num flex size-10 shrink-0 items-center justify-center rounded-2xl bg-accent text-lg font-bold text-on-accent">{unit.unit}</span>
-              <span className="font-extrabold">{unit.title[lang]}</span>
-            </p>
-            <Skills unitId={unit.id} />
+          <Card key={unit.id} className="!py-3">
+            <Fold open={unit.id === current?.id} summary={
+              <>
+                <span className="num flex size-10 shrink-0 items-center justify-center rounded-2xl bg-accent text-lg font-bold text-on-accent">{unit.unit}</span>
+                <span className="min-w-0 flex-1">
+                  <span className="block font-extrabold">{unit.title[lang]}</span>
+                  <span className="text-xs text-text-muted">{unit.lang === 'es' ? unit.level : `HSK ${unit.level}`}</span>
+                </span>
+              </>
+            }>
+              <div className="pt-3"><Skills unitId={unit.id} /></div>
+            </Fold>
           </Card>
         ))}
       </Page>

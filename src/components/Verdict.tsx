@@ -12,6 +12,7 @@ export default function Verdict({ lang, correct, onNext, children }: { lang: 'es
         <Mascot lang={lang} mood={correct ? 'happy' : 'sad'} size={64} />
         <p className="font-bold">{t(correct ? 'correct' : 'wrong')}</p>
       </div>
+      {!correct && children && <p className="text-sm font-bold text-text-muted">{t('rightAnswer')}:</p>}
       {children}
       <button type="button" data-enter autoFocus className={primary} onClick={onNext}>{t('next')}</button>
     </div>

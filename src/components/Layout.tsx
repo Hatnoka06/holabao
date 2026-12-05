@@ -70,7 +70,7 @@ export default function Layout() {
             </li>
           ))}
         </ul>
-        <div className="fixed inset-y-0 left-0 z-10 hidden w-64 flex-col gap-1 overflow-y-auto border-r border-line bg-card px-3 py-4 lg:flex">
+        <div className="fixed top-0 left-0 z-10 hidden h-lvh w-64 flex-col gap-1 overflow-y-auto border-r border-line bg-card px-3 py-4 lg:flex">
           <Link to="/" className="mb-3 block px-2 pt-1" aria-label="Holabao">
             <Art name="logo/holabao-lockup" size={170} />
           </Link>
@@ -78,7 +78,7 @@ export default function Layout() {
             <ul key={i} className={`flex flex-col gap-0.5 ${i ? 'mt-2 border-t border-line pt-2' : ''}`}>
               {group.map((item) => (
                 <li key={item.key}>
-                  <Link to={item.to} aria-current={active(item) ? 'page' : undefined} className="navlink flex min-h-11 items-center gap-3 rounded-2xl px-2 text-[0.95rem] font-bold">
+                  <Link to={item.to} aria-current={active(item) ? 'page' : undefined} className="navlink flex min-h-10 items-center gap-3 rounded-2xl px-2 text-[0.95rem] font-bold">
                     <Icon name={item.icon} size={32} />
                     {t(item.key as 'today')}
                   </Link>
@@ -93,7 +93,7 @@ export default function Layout() {
   )
 }
 
-/** Thẻ nhỏ cuối thanh bên: chuỗi ngày, XP, Cài đặt */
+/** Dòng nhỏ cuối thanh bên: chuỗi ngày, XP, Cài đặt (gọn để không phải cuộn trên iPad) */
 function Me() {
   const { t, study } = useSettings()
   const logs = useLiveQuery(() => db.dailyLog.toArray())
@@ -101,24 +101,21 @@ function Me() {
   const days = streak(new Set((logs ?? []).filter((l) => l.checkedIn).map((l) => l.date)), today)
   const xp = (logs ?? []).reduce((sum, l) => sum + l.xp, 0)
   return (
-    <div className="mt-auto rounded-tile border border-line p-3">
-      <div className="mb-2 flex items-center gap-2">
-        <Mascot lang={study} mood="happy" size={40} />
-        <Link to="/profile" className="flex min-h-11 min-w-0 flex-1 items-center truncate font-extrabold">{t('profile')}</Link>
-        <Link to="/settings" aria-label={t('settings')} className="flex size-11 items-center justify-center rounded-2xl hover:bg-line">
-          <Icon name="settings" size={28} />
-        </Link>
-      </div>
-      <dl className="grid grid-cols-2 gap-2 text-center">
-        <div className="flex flex-col-reverse rounded-xl bg-tint-peach py-1 text-[var(--c-text-light)] dark:bg-tint-peach/15 dark:text-text">
-          <dt className="text-xs">{t('dayStreak')}</dt>
-          <dd className="num text-lg font-bold">{days}</dd>
+    <div className="mt-auto flex shrink-0 items-center gap-2 rounded-tile border border-line p-1.5">
+      <Mascot lang={study} mood="happy" size={36} />
+      <dl className="grid min-w-0 flex-1 grid-cols-2 gap-1 text-center">
+        <div className="flex flex-col-reverse rounded-xl bg-tint-peach py-0.5 text-[var(--c-text-light)] dark:bg-tint-peach/15 dark:text-text">
+          <dt className="text-[0.65rem] leading-tight">{t('dayStreak')}</dt>
+          <dd className="num leading-tight font-bold">{days}</dd>
         </div>
-        <div className="flex flex-col-reverse rounded-xl bg-tint-butter py-1 text-[var(--c-text-light)] dark:bg-tint-butter/15 dark:text-text">
-          <dt className="text-xs">XP</dt>
-          <dd className="num text-lg font-bold">{xp}</dd>
+        <div className="flex flex-col-reverse rounded-xl bg-tint-butter py-0.5 text-[var(--c-text-light)] dark:bg-tint-butter/15 dark:text-text">
+          <dt className="text-[0.65rem] leading-tight">XP</dt>
+          <dd className="num leading-tight font-bold">{xp}</dd>
         </div>
       </dl>
+      <Link to="/settings" aria-label={t('settings')} className="flex size-11 shrink-0 items-center justify-center rounded-2xl hover:bg-line">
+        <Icon name="settings" size={28} />
+      </Link>
     </div>
   )
 }

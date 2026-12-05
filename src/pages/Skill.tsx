@@ -11,6 +11,7 @@ import Writing from './skills/Writing'
 import Test from './skills/Test'
 import Locked from '../components/Locked'
 import Loading from '../components/Loading'
+import UnitNav from '../components/UnitNav'
 import { useUnits } from '../lib/useCurrentUnit'
 
 const SKILLS = { grammar: Grammar, reading: Reading, writing: Writing, listening: Listening, test: Test }
@@ -29,6 +30,7 @@ export default function Skill() {
     <div data-study={unit.lang}>
       <Page title={t(skill === 'test' ? 'unitTest' : (skill as keyof typeof SKILLS))} aside={<Mascot lang={unit.lang} mood="hello" size={56} />}>
         <p className="-mt-2 text-text-muted">{unit.title[lang]}</p>
+        <UnitNav unitId={unit.id} />
         <View key={`${unit.id}-${skill}`} unit={unit} />
       </Page>
     </div>

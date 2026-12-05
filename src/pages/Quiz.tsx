@@ -43,7 +43,7 @@ function Run({ words, unitId, mode }: { words: Entry[]; unitId: string; mode: 'a
   const { goal, study } = useSettings()
   const [items] = useState(() => quizItems(words, entries))
   return (
-    <Series unitId={unitId} lang={study} skill="quiz" items={items} exit="/practice">
+    <Series unitId={unitId} lang={study} skill="quiz" items={items} save={`series.quiz.${study}.${mode}`} exit="/practice">
       {(item: QuizItem, answer, next) => (
         <WordQuestion key={item.entry.id} item={item} next={next} answer={(ok) => {
           answer(ok)
