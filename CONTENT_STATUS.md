@@ -40,3 +40,4 @@
 - HSK 4 Unit 6 (sức khỏe, cơ thể): 49 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
 - HSK 4 Unit 7 (ăn uống, tụ họp): 47 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
 - HSK 4 Unit 8 (nhà ở, đồ dùng): 45 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
+- HSK 4 Unit 9 (truyền thông, công nghệ): 47 từ, 3 ngữ pháp, 1 bài đọc; needsReview.

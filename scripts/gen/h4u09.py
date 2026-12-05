@@ -1,0 +1,91 @@
+import lib
+lib.LEVEL = 4
+lib.EXCLUDE = 'hsk4/unit-09.json'
+from lib import *
+
+zh_words = [
+    W('互联网', 'hỗ liên võng', 'mạng internet', 'the Internet', 'noun', S('互联网改变了我们的生活。', 'Hùliánwǎng gǎibiàn le wǒmen de shēnghuó.', 'Internet đã thay đổi cuộc sống.', 'The Internet has changed our lives.')),
+    W('改变', 'cải biến', 'thay đổi', 'to change', 'verb', S('这件事改变了他的想法。', 'Zhè jiàn shì gǎibiàn le tā de xiǎngfǎ.', 'Chuyện này làm anh ấy đổi ý.', 'This changed his mind.')),
+    W('网页', 'võng hiệt', 'trang web', 'web page', 'noun', S('这个网页打不开。', 'Zhège wǎngyè dǎ bù kāi.', 'Trang này không mở được.', "This page won't open.")),
+    W('网址', 'võng chỉ', 'địa chỉ web', 'web address', 'noun', S('请把网址发给我。', 'Qǐng bǎ wǎngzhǐ fā gěi wǒ.', 'Gửi mình địa chỉ trang web.', 'Send me the link, please.')),
+    W('网友', 'võng hữu', 'bạn trên mạng', 'online friend', 'noun', S('很多网友喜欢这个视频。', 'Hěn duō wǎngyǒu xǐhuan zhège shìpín.', 'Nhiều cư dân mạng thích video này.', 'Many netizens like this video.')),
+    W('视频', 'thị tần', 'video', 'video', 'noun', S('我晚上和父母视频。', 'Wǒ wǎnshang hé fùmǔ shìpín.', 'Tối tôi gọi video với bố mẹ.', 'I video-call my parents in the evening.')),
+    W('图片', 'đồ phiến', 'hình ảnh', 'picture', 'noun', S('请看这张图片。', 'Qǐng kàn zhè zhāng túpiàn.', 'Xem bức ảnh này.', 'Look at this picture.')),
+    W('图', 'đồ', 'hình vẽ, sơ đồ', 'diagram; drawing', 'noun', S('书里有很多图。', 'Shū lǐ yǒu hěn duō tú.', 'Sách có nhiều hình.', 'The book has lots of diagrams.'), py='tú'),
+    W('文字', 'văn tự', 'chữ viết', 'writing; text', 'noun', S('图片下面有文字说明。', 'Túpiàn xiàmiàn yǒu wénzì shuōmíng.', 'Dưới ảnh có chú thích.', 'There is a caption under the picture.')),
+    W('说明', 'thuyết minh', 'giải thích; chú giải', 'to explain; explanation', 'verb', S('请说明一下原因。', 'Qǐng shuōmíng yíxià yuányīn.', 'Hãy giải thích lý do.', 'Please explain why.')),
+    W('原因', 'nguyên nhân', 'nguyên nhân', 'reason', 'noun', S('我不知道他迟到的原因。', 'Wǒ bù zhīdào tā chídào de yuányīn.', 'Không biết vì sao anh ấy đến muộn.', "I don't know why he was late.")),
+    W('说明书', 'thuyết minh thư', 'sách hướng dẫn', 'instruction manual', 'noun', S('用以前请看说明书。', 'Yòng yǐqián qǐng kàn shuōmíngshū.', 'Đọc hướng dẫn trước khi dùng.', 'Read the manual before use.')),
+    W('文件', 'văn kiện', 'tài liệu, tệp', 'document; file', 'noun', S('这个文件很重要。', 'Zhège wénjiàn hěn zhòngyào.', 'Tài liệu này quan trọng.', 'This file is important.')),
+    W('资料', 'tư liệu', 'tư liệu', 'materials; data', 'noun', S('我在网上查资料。', 'Wǒ zài wǎngshàng chá zīliào.', 'Tôi tra tư liệu trên mạng.', "I'm looking up material online.")),
+    W('材料', 'tài liệu (vật liệu)', 'vật liệu; hồ sơ', 'material', 'noun', S('申请的材料都准备好了。', 'Shēnqǐng de cáiliào dōu zhǔnbèi hǎo le.', 'Hồ sơ xin đã chuẩn bị xong.', 'The application materials are ready.')),
+    W('打印', 'đả ấn', 'in (ra giấy)', 'to print', 'verb', S('请帮我打印这个文件。', 'Qǐng bāng wǒ dǎyìn zhège wénjiàn.', 'In giúp tôi tệp này.', 'Please print this file for me.')),
+    W('打印机', 'đả ấn cơ', 'máy in', 'printer', 'noun', S('打印机没有纸了。', 'Dǎyìnjī méiyǒu zhǐ le.', 'Máy in hết giấy.', 'The printer is out of paper.')),
+    W('复印', 'phục ấn', 'photocopy', 'to photocopy', 'verb', S('请复印两份。', 'Qǐng fùyìn liǎng fèn.', 'Photo hai bản.', 'Two copies, please.')),
+    W('发送', 'phát tống', 'gửi đi', 'to send', 'verb', S('文件已经发送了。', 'Wénjiàn yǐjīng fāsòng le.', 'Tệp đã gửi rồi.', 'The file has been sent.')),
+    W('发出', 'phát xuất', 'phát ra, gửi ra', 'to issue; to send out', 'verb', S('手机发出很大的声音。', 'Shǒujī fāchū hěn dà de shēngyīn.', 'Điện thoại phát ra tiếng to.', 'The phone made a loud noise.')),
+    W('回复', 'hồi phục (trả lời)', 'trả lời (thư)', 'to reply', 'verb', S('收到请回复。', 'Shōu dào qǐng huífù.', 'Nhận được xin trả lời.', 'Please reply on receipt.')),
+    W('回信', 'hồi tín', 'thư trả lời; hồi âm', 'to write back', 'verb', S('他还没有给我回信。', 'Tā hái méiyǒu gěi wǒ huíxìn.', 'Anh ấy chưa hồi âm.', "He hasn't written back yet.")),
+    W('寄', 'ký', 'gửi (bưu điện)', 'to post', 'verb', S('我给家里寄了一些东西。', 'Wǒ gěi jiālǐ jì le yìxiē dōngxi.', 'Tôi gửi ít đồ về nhà.', 'I posted some things home.'), py='jì'),
+    W('快递', 'khoái đệ', 'chuyển phát nhanh', 'express delivery', 'noun', S('我的快递到了吗？', 'Wǒ de kuàidì dào le ma?', 'Bưu phẩm của tôi đến chưa?', 'Has my parcel arrived?')),
+    W('短信', 'đoản tín', 'tin nhắn', 'text message', 'noun', S('我给你发了一条短信。', 'Wǒ gěi nǐ fā le yì tiáo duǎnxìn.', 'Mình nhắn bạn một tin.', 'I sent you a text.')),
+    W('信息', 'tín tức', 'thông tin', 'information', 'noun', S('网上的信息很多。', 'Wǎngshàng de xìnxī hěn duō.', 'Trên mạng nhiều thông tin.', 'There is lots of information online.')),
+    W('消息', 'tiêu tức', 'tin tức', 'news', 'noun', S('告诉你一个好消息。', 'Gàosu nǐ yí gè hǎo xiāoxi.', 'Báo bạn một tin vui.', 'I have good news for you.'), py='xiāoxi'),
+    W('信号', 'tín hiệu', 'sóng, tín hiệu', 'signal', 'noun', S('这里手机信号不好。', 'Zhèlǐ shǒujī xìnhào bù hǎo.', 'Ở đây sóng yếu.', 'The signal is poor here.')),
+    W('通知', 'thông tri', 'thông báo', 'to notify; notice', 'verb', S('老师通知我们明天不上课。', 'Lǎoshī tōngzhī wǒmen míngtiān bú shàngkè.', 'Thầy báo mai nghỉ học.', 'The teacher told us there is no class tomorrow.')),
+    W('广播', 'quảng bá', 'phát thanh', 'broadcast', 'noun', S('车站的广播太小了。', 'Chēzhàn de guǎngbō tài xiǎo le.', 'Loa ga nhỏ quá.', 'The station announcements are too quiet.')),
+    W('播放', 'bá phóng', 'phát (nhạc, phim)', 'to play; to broadcast', 'verb', S('电视正在播放新闻。', 'Diànshì zhèngzài bōfàng xīnwén.', 'Tivi đang chiếu thời sự.', 'The news is on TV.')),
+    W('收听', 'thu thính', 'nghe (đài)', 'to listen in', 'verb', S('他每天早上收听新闻。', 'Tā měi tiān zǎoshang shōutīng xīnwén.', 'Sáng nào anh ấy cũng nghe thời sự.', 'He listens to the news every morning.')),
+    W('观看', 'quan khán', 'xem (trang trọng)', 'to watch', 'verb', S('很多人在网上观看比赛。', 'Hěn duō rén zài wǎngshàng guānkàn bǐsài.', 'Nhiều người xem trận đấu trên mạng.', 'Many people watch the match online.')),
+    W('观众', 'quan chúng', 'khán giả', 'audience', 'noun', S('观众们都很喜欢这个节目。', 'Guānzhòngmen dōu hěn xǐhuan zhège jiémù.', 'Khán giả rất thích tiết mục này.', 'The audience loves this programme.')),
+    W('听众', 'thính chúng', 'thính giả', 'listeners', 'noun', S('各位听众，大家好。', 'Gè wèi tīngzhòng, dàjiā hǎo.', 'Xin chào quý thính giả.', 'Good day, listeners.')),
+    W('各位', 'các vị', 'quý vị', 'everyone (polite)', 'other', S('欢迎各位。', 'Huānyíng gè wèi.', 'Chào mừng quý vị.', 'Welcome, everyone.')),
+    W('读者', 'độc giả', 'độc giả', 'reader', 'noun', S('这本杂志的读者很多。', 'Zhè běn zázhì de dúzhě hěn duō.', 'Tạp chí này nhiều độc giả.', 'This magazine has many readers.')),
+    W('杂志', 'tạp chí', 'tạp chí', 'magazine', 'noun', S('她喜欢看杂志。', 'Tā xǐhuan kàn zázhì.', 'Cô ấy thích đọc tạp chí.', 'She likes reading magazines.')),
+    W('广告', 'quảng cáo', 'quảng cáo', 'advertisement', 'noun', S('电视广告太多了。', 'Diànshì guǎnggào tài duō le.', 'Quảng cáo tivi nhiều quá.', 'There are too many TV adverts.')),
+    W('调查', 'điều tra', 'điều tra, khảo sát', 'to investigate; survey', 'verb', S('他们在调查大家的看法。', 'Tāmen zài diàochá dàjiā de kànfǎ.', 'Họ đang khảo sát ý kiến mọi người.', "They are surveying people's views.")),
+    W('科技', 'khoa kỹ', 'khoa học công nghệ', 'science and technology', 'noun', S('科技发展得很快。', 'Kējì fāzhǎn de hěn kuài.', 'Công nghệ phát triển nhanh.', 'Technology is moving fast.')),
+    W('技术', 'kỹ thuật', 'kỹ thuật', 'technology; skill', 'noun', S('他的开车技术很好。', 'Tā de kāichē jìshù hěn hǎo.', 'Tay lái anh ấy rất giỏi.', 'He is a skilled driver.')),
+    W('科学', 'khoa học', 'khoa học', 'science', 'noun', S('我对科学很感兴趣。', 'Wǒ duì kēxué hěn gǎn xìngqù.', 'Tôi rất thích khoa học.', "I'm very interested in science.")),
+    W('使用', 'sử dụng', 'sử dụng', 'to use', 'verb', S('很多老人不会使用电脑。', 'Hěn duō lǎorén bú huì shǐyòng diànnǎo.', 'Nhiều người già không biết dùng máy tính.', 'Many elderly people cannot use a computer.')),
+    W('不论', 'bất luận', 'bất luận', 'regardless', 'other', S('不论在哪儿，都能上网。', 'Búlùn zài nǎr, dōu néng shàngwǎng.', 'Ở đâu cũng lên mạng được.', 'You can get online anywhere.'), py='búlùn'),
+    W('随着', 'tùy trước', 'cùng với (sự thay đổi)', 'along with', 'other', S('随着年龄增加，他的想法变了。', 'Suízhe niánlíng zēngjiā, tā de xiǎngfǎ biàn le.', 'Tuổi càng cao, suy nghĩ càng đổi.', 'His views changed as he grew older.')),
+    W('普遍', 'phổ biến', 'phổ biến', 'widespread', 'adjective', S('用手机上网很普遍。', 'Yòng shǒujī shàngwǎng hěn pǔbiàn.', 'Lên mạng bằng điện thoại rất phổ biến.', 'Going online by phone is common.')),
+]
+
+zh_grammar = [
+    G('zh.hsk4.g.suizhe', 'Cùng với …: 随着', 'Along with: 随着',
+      '随着 + sự thay đổi，chủ ngữ + thay đổi theo',
+      '随着 đi với một quá trình (增加, 发展, 变化), vế sau là thay đổi kéo theo. Thường đặt đầu câu.',
+      'As something changes, so does something else.',
+      [S('随着科技的发展，生活越来越方便。', 'Suízhe kējì de fāzhǎn, shēnghuó yuè lái yuè fāngbiàn.', 'Công nghệ phát triển, cuộc sống ngày càng tiện.', 'As technology advances, life gets easier.')],
+      [('c', '', '随着', '天气变热，来游玩的人多了。', ['随着', '按照', '对于'], 'Trời nóng dần, người đến chơi đông hơn.', 'As it warmed up, more visitors came.'),
+       ('o', '随着收入增加他们的生活变好了。', 'Thu nhập tăng, cuộc sống họ khá lên.', 'Their life improved as their income rose.')]),
+    G('zh.hsk4.g.bulun', 'Bất luận …: 不论 … 都', 'Regardless: 不论 … 都',
+      '不论 + câu hỏi / A还是B，… 都 …',
+      'Cùng nghĩa 无论, khẩu ngữ hơn một chút. Vế sau bắt buộc có 都 hoặc 也.',
+      'Same pattern as 无论 … 都.',
+      [S('不论大人还是儿童，都喜欢这个节目。', 'Búlùn dàren háishi értóng, dōu xǐhuan zhège jiémù.', 'Người lớn hay trẻ em đều thích tiết mục này.', 'Adults and children alike love this programme.')],
+      [('c', '不论多忙，他', '都', '给父母打电话。', ['都', '就', '才'], 'Bận mấy anh ấy cũng gọi cho bố mẹ.', 'However busy, he rings his parents.'),
+       ('o', '不论天气好不好我们都去。', 'Thời tiết thế nào chúng tôi cũng đi.', "We'll go whatever the weather.")]),
+    G('zh.hsk4.g.gewei', 'Cách nói lịch sự khi thông báo', 'Polite notices',
+      '请 + động từ · 各位 + người nghe，… · 收到请回复',
+      'Thông báo công cộng hay mở bằng 各位 (quý vị) rồi 请. 收到请回复 là câu quen thuộc trong tin nhắn công việc.',
+      'Common formulas in announcements.',
+      [S('各位乘客请注意，列车就要进站了。', 'Gè wèi chéngkè qǐng zhùyì, lièchē jiù yào jìn zhàn le.', 'Xin hành khách chú ý, tàu sắp vào ga.', 'Passengers please note, the train is arriving.')],
+      [('c', '请', '各位', '听我说一下。', ['各位', '各种', '这位'], 'Xin quý vị nghe tôi nói.', 'Please listen, everyone.'),
+       ('o', '收到通知请回复。', 'Nhận thông báo xin trả lời.', 'Please reply when you receive the notice.')]),
+]
+zh_grammar[2]['examples'] = [{'text': '各位同学请注意，考试时间改变了。', 'pinyin': 'Gè wèi tóngxué qǐng zhùyì, kǎoshì shíjiān gǎibiàn le.', 'vi': 'Các bạn chú ý, giờ thi đã đổi.', 'en': 'Attention all students: the exam time has changed.'}]
+
+zh_readings = [
+    R('zh.hsk4.r.hulianwang', 'Bài đọc: Internet quanh ta', 'Reading: Life online', [
+        (None, '随着互联网的发展，我们的生活改变了很多。', 'Suízhe hùliánwǎng de fāzhǎn, wǒmen de shēnghuó gǎibiàn le hěn duō.', 'Internet phát triển, cuộc sống ta thay đổi nhiều.', 'As the Internet has grown, our lives have changed a lot.'),
+        (None, '以前人们常常写信，现在发短信或者视频就可以了。', 'Yǐqián rénmen chángcháng xiě xìn, xiànzài fā duǎnxìn huòzhě shìpín jiù kěyǐ le.', 'Trước kia hay viết thư, giờ nhắn tin hoặc gọi video là xong.', 'People used to write letters; now a text or video call will do.'),
+        (None, '不论在哪儿，都能上网查资料、看新闻。', 'Búlùn zài nǎr, dōu néng shàngwǎng chá zīliào, kàn xīnwén.', 'Ở đâu cũng lên mạng tra tư liệu, đọc tin được.', 'Anywhere, you can look things up and read the news.'),
+        (None, '但是网上的信息不一定都是对的，我们要注意。', 'Dànshì wǎngshàng de xìnxī bù yídìng dōu shì duì de, wǒmen yào zhùyì.', 'Nhưng thông tin trên mạng chưa chắc đúng, cần chú ý.', 'But not everything online is true, so take care.'),
+    ], [('Trước kia người ta hay làm gì?', 'What did people use to do?', [('Viết thư', 'Write letters'), ('Gọi video', 'Video-call')], 0),
+        ('Bài nhắc ta chú ý điều gì?', 'What warning is given?', [('Thông tin mạng chưa chắc đúng', 'Online information may be wrong'), ('Điện thoại đắt', 'Phones are expensive')], 0)]),
+]
+
+write(9, 'Truyền thông và công nghệ', 'Media and technology', zh_words, zh_grammar, zh_readings)
