@@ -1,0 +1,1776 @@
+{
+  "id": "es.a2.u09",
+  "lang": "es",
+  "level": "A2",
+  "unit": 9,
+  "title": {
+    "vi": "Quà tặng và nhờ giúp",
+    "en": "Gifts and favours"
+  },
+  "words": [
+    {
+      "id": "es.a2.favor",
+      "conceptId": "es-a2-favor",
+      "word": "favor",
+      "vi": "việc giúp, ân huệ",
+      "en": "favour",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¿Me haces un favor?",
+          "vi": "Giúp mình một việc nhé?",
+          "en": "Can you do me a favour?"
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.pedir-prestado",
+      "conceptId": "es-a2-pedir-prestado",
+      "word": "pedir prestado",
+      "vi": "mượn",
+      "en": "to borrow",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Quiero pedir prestado tu paraguas.",
+          "vi": "Mình muốn mượn ô.",
+          "en": "I want to borrow your umbrella."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.prestar",
+      "conceptId": "es-a2-prestar",
+      "word": "prestar",
+      "vi": "cho mượn",
+      "en": "to lend",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¿Me prestas un bolígrafo?",
+          "vi": "Cho mượn bút nhé?",
+          "en": "Will you lend me a pen?"
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "presto",
+          "prestas",
+          "presta",
+          "prestamos",
+          "prestáis",
+          "prestan"
+        ],
+        "indefinido": [
+          "presté",
+          "prestaste",
+          "prestó",
+          "prestamos",
+          "prestasteis",
+          "prestaron"
+        ],
+        "imperfecto": [
+          "prestaba",
+          "prestabas",
+          "prestaba",
+          "prestábamos",
+          "prestabais",
+          "prestaban"
+        ],
+        "perfecto": [
+          "he prestado",
+          "has prestado",
+          "ha prestado",
+          "hemos prestado",
+          "habéis prestado",
+          "han prestado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.entregar",
+      "conceptId": "es-a2-entregar",
+      "word": "entregar",
+      "vi": "trao, nộp",
+      "en": "to hand over",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Le entregué las llaves.",
+          "vi": "Tôi đưa chìa khóa.",
+          "en": "I handed over the keys."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "entrego",
+          "entregas",
+          "entrega",
+          "entregamos",
+          "entregáis",
+          "entregan"
+        ],
+        "indefinido": [
+          "entregué",
+          "entregaste",
+          "entregó",
+          "entregamos",
+          "entregasteis",
+          "entregaron"
+        ],
+        "imperfecto": [
+          "entregaba",
+          "entregabas",
+          "entregaba",
+          "entregábamos",
+          "entregabais",
+          "entregaban"
+        ],
+        "perfecto": [
+          "he entregado",
+          "has entregado",
+          "ha entregado",
+          "hemos entregado",
+          "habéis entregado",
+          "han entregado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.mostrar",
+      "conceptId": "es-a2-mostrar",
+      "word": "mostrar",
+      "vi": "cho xem",
+      "en": "to show",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Te muestro las fotos.",
+          "vi": "Cho bạn xem ảnh.",
+          "en": "I will show you the photos."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "muestro",
+          "muestras",
+          "muestra",
+          "mostramos",
+          "mostráis",
+          "muestran"
+        ],
+        "indefinido": [
+          "mostré",
+          "mostraste",
+          "mostró",
+          "mostramos",
+          "mostrasteis",
+          "mostraron"
+        ],
+        "imperfecto": [
+          "mostraba",
+          "mostrabas",
+          "mostraba",
+          "mostrábamos",
+          "mostrabais",
+          "mostraban"
+        ],
+        "perfecto": [
+          "he mostrado",
+          "has mostrado",
+          "ha mostrado",
+          "hemos mostrado",
+          "habéis mostrado",
+          "han mostrado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.ensenyar",
+      "conceptId": "es-a2-ensenyar",
+      "word": "enseñar",
+      "vi": "dạy; cho xem",
+      "en": "to teach; to show",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi tía me enseñó a coser.",
+          "vi": "Dì dạy tôi may.",
+          "en": "My aunt taught me to sew."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "enseño",
+          "enseñas",
+          "enseña",
+          "enseñamos",
+          "enseñáis",
+          "enseñan"
+        ],
+        "indefinido": [
+          "enseñé",
+          "enseñaste",
+          "enseñó",
+          "enseñamos",
+          "enseñasteis",
+          "enseñaron"
+        ],
+        "imperfecto": [
+          "enseñaba",
+          "enseñabas",
+          "enseñaba",
+          "enseñábamos",
+          "enseñabais",
+          "enseñaban"
+        ],
+        "perfecto": [
+          "he enseñado",
+          "has enseñado",
+          "ha enseñado",
+          "hemos enseñado",
+          "habéis enseñado",
+          "han enseñado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.coser",
+      "conceptId": "es-a2-coser",
+      "word": "coser",
+      "vi": "may vá",
+      "en": "to sew",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Sé coser botones.",
+          "vi": "Tôi biết đính khuy.",
+          "en": "I can sew on buttons."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "coso",
+          "coses",
+          "cose",
+          "cosemos",
+          "coséis",
+          "cosen"
+        ],
+        "indefinido": [
+          "cosí",
+          "cosiste",
+          "cosió",
+          "cosimos",
+          "cosisteis",
+          "cosieron"
+        ],
+        "imperfecto": [
+          "cosía",
+          "cosías",
+          "cosía",
+          "cosíamos",
+          "cosíais",
+          "cosían"
+        ],
+        "perfecto": [
+          "he cosido",
+          "has cosido",
+          "ha cosido",
+          "hemos cosido",
+          "habéis cosido",
+          "han cosido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.llevar-un-regalo",
+      "conceptId": "es-a2-llevar-un-regalo",
+      "word": "llevar un regalo",
+      "vi": "mang quà",
+      "en": "to bring a present",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Siempre llevo un regalo.",
+          "vi": "Tôi luôn mang quà.",
+          "en": "I always take a present."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.envolver",
+      "conceptId": "es-a2-envolver",
+      "word": "envolver",
+      "vi": "gói lại",
+      "en": "to wrap",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¿Me lo puede envolver?",
+          "vi": "Gói giúp tôi được không?",
+          "en": "Could you wrap it for me?"
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "envuelvo",
+          "envuelves",
+          "envuelve",
+          "envolvemos",
+          "envolvéis",
+          "envuelven"
+        ],
+        "indefinido": [
+          "envolví",
+          "envolviste",
+          "envolvió",
+          "envolvimos",
+          "envolvisteis",
+          "envolvieron"
+        ],
+        "imperfecto": [
+          "envolvía",
+          "envolvías",
+          "envolvía",
+          "envolvíamos",
+          "envolvíais",
+          "envolvían"
+        ],
+        "perfecto": [
+          "he envuelto",
+          "has envuelto",
+          "ha envuelto",
+          "hemos envuelto",
+          "habéis envuelto",
+          "han envuelto"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.papel-de-regalo",
+      "conceptId": "es-a2-papel-de-regalo",
+      "word": "papel de regalo",
+      "vi": "giấy gói quà",
+      "en": "wrapping paper",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Compra papel de regalo.",
+          "vi": "Mua giấy gói đi.",
+          "en": "Buy wrapping paper."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.lazo",
+      "conceptId": "es-a2-lazo",
+      "word": "lazo",
+      "vi": "nơ",
+      "en": "bow, ribbon",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Ponle un lazo rojo.",
+          "vi": "Thắt nơ đỏ nhé.",
+          "en": "Put a red bow on it."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.sorprender",
+      "conceptId": "es-a2-sorprender",
+      "word": "sorprender",
+      "vi": "làm ngạc nhiên",
+      "en": "to surprise",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Quiero sorprender a mi madre.",
+          "vi": "Tôi muốn làm mẹ bất ngờ.",
+          "en": "I want to surprise my mum."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "sorprendo",
+          "sorprendes",
+          "sorprende",
+          "sorprendemos",
+          "sorprendéis",
+          "sorprenden"
+        ],
+        "indefinido": [
+          "sorprendí",
+          "sorprendiste",
+          "sorprendió",
+          "sorprendimos",
+          "sorprendisteis",
+          "sorprendieron"
+        ],
+        "imperfecto": [
+          "sorprendía",
+          "sorprendías",
+          "sorprendía",
+          "sorprendíamos",
+          "sorprendíais",
+          "sorprendían"
+        ],
+        "perfecto": [
+          "he sorprendido",
+          "has sorprendido",
+          "ha sorprendido",
+          "hemos sorprendido",
+          "habéis sorprendido",
+          "han sorprendido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.agradecer",
+      "conceptId": "es-a2-agradecer",
+      "word": "agradecer",
+      "vi": "biết ơn, cảm ơn",
+      "en": "to thank, to be grateful for",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Te agradezco tu ayuda.",
+          "vi": "Cảm ơn bạn đã giúp.",
+          "en": "I am grateful for your help."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "agradezco",
+          "agradeces",
+          "agradece",
+          "agradecemos",
+          "agradecéis",
+          "agradecen"
+        ],
+        "indefinido": [
+          "agradecí",
+          "agradeciste",
+          "agradeció",
+          "agradecimos",
+          "agradecisteis",
+          "agradecieron"
+        ],
+        "imperfecto": [
+          "agradecía",
+          "agradecías",
+          "agradecía",
+          "agradecíamos",
+          "agradecíais",
+          "agradecían"
+        ],
+        "perfecto": [
+          "he agradecido",
+          "has agradecido",
+          "ha agradecido",
+          "hemos agradecido",
+          "habéis agradecido",
+          "han agradecido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.perdonar",
+      "conceptId": "zh-yuanliang",
+      "word": "perdonar",
+      "vi": "tha thứ",
+      "en": "to forgive",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Perdóname, llegué tarde.",
+          "vi": "Xin lỗi, tôi đến muộn.",
+          "en": "Forgive me, I was late."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "perdono",
+          "perdonas",
+          "perdona",
+          "perdonamos",
+          "perdonáis",
+          "perdonan"
+        ],
+        "indefinido": [
+          "perdoné",
+          "perdonaste",
+          "perdonó",
+          "perdonamos",
+          "perdonasteis",
+          "perdonaron"
+        ],
+        "imperfecto": [
+          "perdonaba",
+          "perdonabas",
+          "perdonaba",
+          "perdonábamos",
+          "perdonabais",
+          "perdonaban"
+        ],
+        "perfecto": [
+          "he perdonado",
+          "has perdonado",
+          "ha perdonado",
+          "hemos perdonado",
+          "habéis perdonado",
+          "han perdonado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.disculparse",
+      "conceptId": "zh-daoqian",
+      "word": "disculparse",
+      "vi": "xin lỗi",
+      "en": "to apologise",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Se disculpó por el ruido.",
+          "vi": "Anh ấy xin lỗi vì ồn.",
+          "en": "He apologised for the noise."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me disculpo",
+          "te disculpas",
+          "se disculpa",
+          "nos disculpamos",
+          "os disculpáis",
+          "se disculpan"
+        ],
+        "indefinido": [
+          "me disculpé",
+          "te disculpaste",
+          "se disculpó",
+          "nos disculpamos",
+          "os disculpasteis",
+          "se disculparon"
+        ],
+        "imperfecto": [
+          "me disculpaba",
+          "te disculpabas",
+          "se disculpaba",
+          "nos disculpábamos",
+          "os disculpabais",
+          "se disculpaban"
+        ],
+        "perfecto": [
+          "me he disculpado",
+          "te has disculpado",
+          "se ha disculpado",
+          "nos hemos disculpado",
+          "os habéis disculpado",
+          "se han disculpado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.felicitar",
+      "conceptId": "zh-zhuhe",
+      "word": "felicitar",
+      "vi": "chúc mừng",
+      "en": "to congratulate",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Llamé para felicitarla.",
+          "vi": "Tôi gọi chúc mừng cô ấy.",
+          "en": "I phoned to congratulate her."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "felicito",
+          "felicitas",
+          "felicita",
+          "felicitamos",
+          "felicitáis",
+          "felicitan"
+        ],
+        "indefinido": [
+          "felicité",
+          "felicitaste",
+          "felicitó",
+          "felicitamos",
+          "felicitasteis",
+          "felicitaron"
+        ],
+        "imperfecto": [
+          "felicitaba",
+          "felicitabas",
+          "felicitaba",
+          "felicitábamos",
+          "felicitabais",
+          "felicitaban"
+        ],
+        "perfecto": [
+          "he felicitado",
+          "has felicitado",
+          "ha felicitado",
+          "hemos felicitado",
+          "habéis felicitado",
+          "han felicitado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.enhorabuena",
+      "conceptId": "es-a2-enhorabuena",
+      "word": "enhorabuena",
+      "vi": "lời chúc mừng",
+      "en": "congratulations",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¡Enhorabuena por el trabajo!",
+          "vi": "Chúc mừng công việc mới!",
+          "en": "Congratulations on the job!"
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.aniversario",
+      "conceptId": "es-a2-aniversario",
+      "word": "aniversario",
+      "vi": "ngày kỷ niệm",
+      "en": "anniversary",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Hoy es su aniversario.",
+          "vi": "Hôm nay là kỷ niệm của họ.",
+          "en": "Today is their anniversary."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.navidad",
+      "conceptId": "es-a2-navidad",
+      "word": "Navidad",
+      "vi": "Giáng sinh",
+      "en": "Christmas",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "En Navidad cenamos juntos.",
+          "vi": "Giáng sinh cả nhà ăn tối.",
+          "en": "At Christmas we eat together."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.anyo-nuevo",
+      "conceptId": "zh-xinnian",
+      "word": "Año Nuevo",
+      "vi": "năm mới",
+      "en": "New Year",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¡Feliz Año Nuevo!",
+          "vi": "Chúc mừng năm mới!",
+          "en": "Happy New Year!"
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.vela",
+      "conceptId": "es-a2-vela",
+      "word": "vela",
+      "vi": "nến",
+      "en": "candle",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Sopló las velas.",
+          "vi": "Bé thổi nến.",
+          "en": "He blew out the candles."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.globo",
+      "conceptId": "es-a2-globo",
+      "word": "globo",
+      "vi": "bóng bay",
+      "en": "balloon",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Hay globos de colores.",
+          "vi": "Có bóng bay nhiều màu.",
+          "en": "There are coloured balloons."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.brindar",
+      "conceptId": "es-a2-brindar",
+      "word": "brindar",
+      "vi": "nâng ly chúc mừng",
+      "en": "to toast",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Brindamos por los novios.",
+          "vi": "Chúng tôi nâng ly chúc đôi trẻ.",
+          "en": "We drank to the couple."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "brindo",
+          "brindas",
+          "brinda",
+          "brindamos",
+          "brindáis",
+          "brindan"
+        ],
+        "indefinido": [
+          "brindé",
+          "brindaste",
+          "brindó",
+          "brindamos",
+          "brindasteis",
+          "brindaron"
+        ],
+        "imperfecto": [
+          "brindaba",
+          "brindabas",
+          "brindaba",
+          "brindábamos",
+          "brindabais",
+          "brindaban"
+        ],
+        "perfecto": [
+          "he brindado",
+          "has brindado",
+          "ha brindado",
+          "hemos brindado",
+          "habéis brindado",
+          "han brindado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.novios",
+      "conceptId": "es-a2-novios",
+      "word": "novios",
+      "vi": "cô dâu chú rể; người yêu",
+      "en": "bride and groom; couple",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Los novios están felices.",
+          "vi": "Cô dâu chú rể hạnh phúc.",
+          "en": "The couple are happy."
+        }
+      ],
+      "needsReview": true,
+      "article": "los",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.joya",
+      "conceptId": "es-a2-joya",
+      "word": "joya",
+      "vi": "đồ trang sức",
+      "en": "piece of jewellery",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Le regaló una joya.",
+          "vi": "Anh tặng cô món trang sức.",
+          "en": "He gave her some jewellery."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.anillo",
+      "conceptId": "es-a2-anillo",
+      "word": "anillo",
+      "vi": "chiếc nhẫn",
+      "en": "ring",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El anillo es de oro.",
+          "vi": "Nhẫn vàng.",
+          "en": "The ring is gold."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.collar",
+      "conceptId": "es-a2-collar",
+      "word": "collar",
+      "vi": "dây chuyền",
+      "en": "necklace",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Lleva un collar de perlas.",
+          "vi": "Cô đeo chuỗi ngọc trai.",
+          "en": "She wears a pearl necklace."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.pendientes",
+      "conceptId": "es-a2-pendientes",
+      "word": "pendientes",
+      "vi": "hoa tai",
+      "en": "earrings",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me gustan tus pendientes.",
+          "vi": "Mình thích hoa tai bạn.",
+          "en": "I like your earrings."
+        }
+      ],
+      "needsReview": true,
+      "article": "los",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.oro",
+      "conceptId": "es-a2-oro",
+      "word": "oro",
+      "vi": "vàng",
+      "en": "gold",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El oro es caro.",
+          "vi": "Vàng đắt.",
+          "en": "Gold is expensive."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.plata",
+      "conceptId": "es-a2-plata",
+      "word": "plata",
+      "vi": "bạc; (Mỹ Latinh) tiền",
+      "en": "silver; (Latin America) money",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Compré un anillo de plata.",
+          "vi": "Tôi mua nhẫn bạc.",
+          "en": "I bought a silver ring."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.perfume",
+      "conceptId": "es-a2-perfume",
+      "word": "perfume",
+      "vi": "nước hoa",
+      "en": "perfume",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El perfume huele bien.",
+          "vi": "Nước hoa thơm.",
+          "en": "The perfume smells nice."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.bombones",
+      "conceptId": "es-a2-bombones",
+      "word": "bombones",
+      "vi": "sô-cô-la viên",
+      "en": "chocolates",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Les llevamos bombones.",
+          "vi": "Chúng tôi mang sô-cô-la.",
+          "en": "We took them chocolates."
+        }
+      ],
+      "needsReview": true,
+      "article": "los",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.ramo",
+      "conceptId": "es-a2-ramo",
+      "word": "ramo",
+      "vi": "bó (hoa)",
+      "en": "bunch, bouquet",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Un ramo de flores.",
+          "vi": "Một bó hoa.",
+          "en": "A bunch of flowers."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.tarjeta-de-felicitacion",
+      "conceptId": "es-a2-tarjeta-de-felicitacion",
+      "word": "tarjeta de felicitación",
+      "vi": "thiệp chúc mừng",
+      "en": "greetings card",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Escribí una tarjeta de felicitación.",
+          "vi": "Tôi viết thiệp chúc.",
+          "en": "I wrote a greetings card."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.ocasion",
+      "conceptId": "es-a2-ocasion",
+      "word": "ocasión",
+      "vi": "dịp",
+      "en": "occasion",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Es una ocasión especial.",
+          "vi": "Đó là dịp đặc biệt.",
+          "en": "It is a special occasion."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.especial",
+      "conceptId": "es-a2-especial",
+      "word": "especial",
+      "vi": "đặc biệt",
+      "en": "special",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Quiero algo especial.",
+          "vi": "Tôi muốn thứ đặc biệt.",
+          "en": "I want something special."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.util",
+      "conceptId": "zh-youyong-2",
+      "word": "útil",
+      "vi": "hữu ích",
+      "en": "useful",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Es un regalo útil.",
+          "vi": "Món quà hữu ích.",
+          "en": "It is a useful present."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.inutil",
+      "conceptId": "es-a2-inutil",
+      "word": "inútil",
+      "vi": "vô ích",
+      "en": "useless",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Fue un viaje inútil.",
+          "vi": "Chuyến đi vô ích.",
+          "en": "It was a pointless trip."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.original",
+      "conceptId": "es-a2-original",
+      "word": "original",
+      "vi": "độc đáo",
+      "en": "original",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tu idea es muy original.",
+          "vi": "Ý bạn độc đáo.",
+          "en": "Your idea is very original."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.generoso",
+      "conceptId": "es-a2-generoso",
+      "word": "generoso",
+      "vi": "hào phóng",
+      "en": "generous",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi abuelo era generoso.",
+          "vi": "Ông tôi hào phóng.",
+          "en": "My grandad was generous."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.agradecido",
+      "conceptId": "es-a2-agradecido",
+      "word": "agradecido",
+      "vi": "biết ơn",
+      "en": "grateful",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Estoy muy agradecido.",
+          "vi": "Tôi rất biết ơn.",
+          "en": "I am very grateful."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.amistad",
+      "conceptId": "zh-youqing",
+      "word": "amistad",
+      "vi": "tình bạn",
+      "en": "friendship",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Nuestra amistad es antigua.",
+          "vi": "Tình bạn của ta đã lâu.",
+          "en": "Our friendship goes back a long way."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.confianza",
+      "conceptId": "es-a2-confianza",
+      "word": "confianza",
+      "vi": "niềm tin",
+      "en": "trust, confidence",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tengo confianza en ti.",
+          "vi": "Tôi tin bạn.",
+          "en": "I trust you."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.conocer-en-persona",
+      "conceptId": "es-a2-conocer-en-persona",
+      "word": "conocer en persona",
+      "vi": "gặp trực tiếp",
+      "en": "to meet in person",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Quiero conocer en persona a su familia.",
+          "vi": "Tôi muốn gặp gia đình họ.",
+          "en": "I want to meet their family."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.presentar",
+      "conceptId": "zh-jieshao",
+      "word": "presentar",
+      "vi": "giới thiệu",
+      "en": "to introduce",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Te presento a mi primo.",
+          "vi": "Giới thiệu em họ mình.",
+          "en": "Let me introduce my cousin."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "presento",
+          "presentas",
+          "presenta",
+          "presentamos",
+          "presentáis",
+          "presentan"
+        ],
+        "indefinido": [
+          "presenté",
+          "presentaste",
+          "presentó",
+          "presentamos",
+          "presentasteis",
+          "presentaron"
+        ],
+        "imperfecto": [
+          "presentaba",
+          "presentabas",
+          "presentaba",
+          "presentábamos",
+          "presentabais",
+          "presentaban"
+        ],
+        "perfecto": [
+          "he presentado",
+          "has presentado",
+          "ha presentado",
+          "hemos presentado",
+          "habéis presentado",
+          "han presentado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.saludar",
+      "conceptId": "zh-da-zhaohu",
+      "word": "saludar",
+      "vi": "chào",
+      "en": "to greet",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Saludó a todos.",
+          "vi": "Anh chào mọi người.",
+          "en": "He greeted everyone."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "saludo",
+          "saludas",
+          "saluda",
+          "saludamos",
+          "saludáis",
+          "saludan"
+        ],
+        "indefinido": [
+          "saludé",
+          "saludaste",
+          "saludó",
+          "saludamos",
+          "saludasteis",
+          "saludaron"
+        ],
+        "imperfecto": [
+          "saludaba",
+          "saludabas",
+          "saludaba",
+          "saludábamos",
+          "saludabais",
+          "saludaban"
+        ],
+        "perfecto": [
+          "he saludado",
+          "has saludado",
+          "ha saludado",
+          "hemos saludado",
+          "habéis saludado",
+          "han saludado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.despedirse",
+      "conceptId": "es-a2-despedirse",
+      "word": "despedirse",
+      "vi": "chào tạm biệt",
+      "en": "to say goodbye",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Nos despedimos en la puerta.",
+          "vi": "Chúng tôi chia tay ở cửa.",
+          "en": "We said goodbye at the door."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me despido",
+          "te despides",
+          "se despide",
+          "nos despedimos",
+          "os despedís",
+          "se despiden"
+        ],
+        "indefinido": [
+          "me despedí",
+          "te despediste",
+          "se despidió",
+          "nos despedimos",
+          "os despedisteis",
+          "se despidieron"
+        ],
+        "imperfecto": [
+          "me despedía",
+          "te despedías",
+          "se despedía",
+          "nos despedíamos",
+          "os despedíais",
+          "se despedían"
+        ],
+        "perfecto": [
+          "me he despedido",
+          "te has despedido",
+          "se ha despedido",
+          "nos hemos despedido",
+          "os habéis despedido",
+          "se han despedido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.abrazar",
+      "conceptId": "es-a2-abrazar",
+      "word": "abrazar",
+      "vi": "ôm",
+      "en": "to hug",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La abracé fuerte.",
+          "vi": "Tôi ôm chặt cô ấy.",
+          "en": "I hugged her tight."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "abrazo",
+          "abrazas",
+          "abraza",
+          "abrazamos",
+          "abrazáis",
+          "abrazan"
+        ],
+        "indefinido": [
+          "abracé",
+          "abrazaste",
+          "abrazó",
+          "abrazamos",
+          "abrazasteis",
+          "abrazaron"
+        ],
+        "imperfecto": [
+          "abrazaba",
+          "abrazabas",
+          "abrazaba",
+          "abrazábamos",
+          "abrazabais",
+          "abrazaban"
+        ],
+        "perfecto": [
+          "he abrazado",
+          "has abrazado",
+          "ha abrazado",
+          "hemos abrazado",
+          "habéis abrazado",
+          "han abrazado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.besar",
+      "conceptId": "es-a2-besar",
+      "word": "besar",
+      "vi": "hôn",
+      "en": "to kiss",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Besó a su hijo.",
+          "vi": "Mẹ hôn con.",
+          "en": "She kissed her son."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "beso",
+          "besas",
+          "besa",
+          "besamos",
+          "besáis",
+          "besan"
+        ],
+        "indefinido": [
+          "besé",
+          "besaste",
+          "besó",
+          "besamos",
+          "besasteis",
+          "besaron"
+        ],
+        "imperfecto": [
+          "besaba",
+          "besabas",
+          "besaba",
+          "besábamos",
+          "besabais",
+          "besaban"
+        ],
+        "perfecto": [
+          "he besado",
+          "has besado",
+          "ha besado",
+          "hemos besado",
+          "habéis besado",
+          "han besado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.prometer",
+      "conceptId": "es-a2-prometer",
+      "word": "prometer",
+      "vi": "hứa",
+      "en": "to promise",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Te prometo que iré.",
+          "vi": "Mình hứa sẽ đến.",
+          "en": "I promise I will go."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "prometo",
+          "prometes",
+          "promete",
+          "prometemos",
+          "prometéis",
+          "prometen"
+        ],
+        "indefinido": [
+          "prometí",
+          "prometiste",
+          "prometió",
+          "prometimos",
+          "prometisteis",
+          "prometieron"
+        ],
+        "imperfecto": [
+          "prometía",
+          "prometías",
+          "prometía",
+          "prometíamos",
+          "prometíais",
+          "prometían"
+        ],
+        "perfecto": [
+          "he prometido",
+          "has prometido",
+          "ha prometido",
+          "hemos prometido",
+          "habéis prometido",
+          "han prometido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.devolver-el-favor",
+      "conceptId": "es-a2-devolver-el-favor",
+      "word": "devolver el favor",
+      "vi": "trả ơn",
+      "en": "to return the favour",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Un día te devolveré el favor.",
+          "vi": "Có ngày mình sẽ trả ơn.",
+          "en": "One day I will return the favour."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.regalo-de-boda",
+      "conceptId": "es-a2-regalo-de-boda",
+      "word": "regalo de boda",
+      "vi": "quà cưới",
+      "en": "wedding present",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Buscamos un regalo de boda.",
+          "vi": "Chúng tôi tìm quà cưới.",
+          "en": "We are looking for a wedding present."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.hacer-ilusion",
+      "conceptId": "es-a2-hacer-ilusion",
+      "word": "hacer ilusión",
+      "vi": "làm ai vui sướng",
+      "en": "to thrill (someone)",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me hace ilusión verte.",
+          "vi": "Mình háo hức được gặp bạn.",
+          "en": "I am thrilled to see you."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.a2.g.od",
+      "title": {
+        "vi": "Đại từ tân ngữ trực tiếp: lo, la, los, las",
+        "en": "Direct object pronouns"
+      },
+      "pattern": "lo/la/los/las + động từ chia · động từ nguyên mẫu + lo/la",
+      "explain": {
+        "vi": "Thay cho vật/người đã nhắc: \"¿El libro? Lo tengo\". Đứng trước động từ chia, hoặc dính sau nguyên mẫu và mệnh lệnh khẳng định.",
+        "en": "lo, la, los, las replace the object."
+      },
+      "examples": [
+        {
+          "text": "¿Las flores? Las compré ayer.",
+          "vi": "Hoa à? Tôi mua hôm qua.",
+          "en": "The flowers? I bought them yesterday."
+        },
+        {
+          "text": "Quiero verlo.",
+          "vi": "Tôi muốn xem nó.",
+          "en": "I want to see it."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "¿El paraguas? Te ",
+          "after": " presto.",
+          "answer": "lo",
+          "options": [
+            "lo",
+            "la",
+            "le"
+          ],
+          "vi": "Cái ô à? Mình cho bạn mượn.",
+          "en": "The umbrella? I will lend it to you."
+        },
+        {
+          "type": "cloze",
+          "before": "¿Las llaves? ",
+          "after": " tengo yo.",
+          "answer": "Las",
+          "options": [
+            "Las",
+            "Los",
+            "Les"
+          ],
+          "vi": "Chìa khóa à? Tôi cầm.",
+          "en": "The keys? I have them."
+        },
+        {
+          "type": "order",
+          "text": "A Marta la vi ayer.",
+          "vi": "Hôm qua tôi gặp Marta.",
+          "en": "I saw Marta yesterday."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.g.oi",
+      "title": {
+        "vi": "Đại từ tân ngữ gián tiếp: me, te, le, nos, os, les",
+        "en": "Indirect object pronouns"
+      },
+      "pattern": "le/les = cho ai · thường lặp lại với \"a + người\"",
+      "explain": {
+        "vi": "\"Le regalo un libro a Ana\": le và a Ana cùng chỉ một người.",
+        "en": "le/les mark the recipient."
+      },
+      "examples": [
+        {
+          "text": "Le envié un mensaje a mi jefe.",
+          "vi": "Tôi gửi tin cho sếp.",
+          "en": "I sent my boss a message."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "A mis padres ",
+          "after": " compré bombones.",
+          "answer": "les",
+          "options": [
+            "les",
+            "los",
+            "le"
+          ],
+          "vi": "Tôi mua sô-cô-la cho bố mẹ.",
+          "en": "I bought my parents chocolates."
+        },
+        {
+          "type": "order",
+          "text": "¿Me puedes hacer un favor?",
+          "vi": "Bạn giúp mình một việc được không?",
+          "en": "Can you do me a favour?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.g.se-lo",
+      "title": {
+        "vi": "Hai đại từ liền nhau: se lo, me la",
+        "en": "Two pronouns together"
+      },
+      "pattern": "gián tiếp + trực tiếp · le/les + lo/la → se lo / se la",
+      "explain": {
+        "vi": "Thứ tự: người trước, vật sau. \"le lo\" đổi thành \"se lo\".",
+        "en": "Indirect before direct; le becomes se."
+      },
+      "examples": [
+        {
+          "text": "¿El anillo? Se lo di a mi madre.",
+          "vi": "Cái nhẫn à? Tôi đưa cho mẹ rồi.",
+          "en": "The ring? I gave it to my mum."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "¿La carta? ",
+          "after": " envié a Juan.",
+          "answer": "Se la",
+          "options": [
+            "Se la",
+            "Le la",
+            "La se"
+          ],
+          "vi": "Lá thư à? Tôi gửi cho Juan rồi.",
+          "en": "The letter? I sent it to Juan."
+        },
+        {
+          "type": "order",
+          "text": "¿Me lo puede envolver?",
+          "vi": "Gói cái đó giúp tôi được không?",
+          "en": "Could you wrap it for me?"
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.a2.r.regalo",
+      "title": {
+        "vi": "Hội thoại: Mua quà cho mẹ",
+        "en": "Dialogue: A present for mum"
+      },
+      "lines": [
+        {
+          "text": "El cumpleaños de mi madre es el viernes.",
+          "vi": "Sinh nhật mẹ mình vào thứ Sáu.",
+          "en": "My mum's birthday is on Friday.",
+          "speaker": "Thu"
+        },
+        {
+          "text": "¿Qué le vas a regalar?",
+          "vi": "Bạn định tặng gì?",
+          "en": "What are you going to give her?",
+          "speaker": "Javi"
+        },
+        {
+          "text": "He pensado en unos pendientes.",
+          "vi": "Mình nghĩ tới đôi hoa tai.",
+          "en": "I have thought of some earrings.",
+          "speaker": "Thu"
+        },
+        {
+          "text": "Yo los compraría de plata. Son bonitos y no son muy caros.",
+          "vi": "Mình thì mua loại bạc. Đẹp mà không đắt.",
+          "en": "I would buy silver ones. They are pretty and not too dear.",
+          "speaker": "Javi"
+        },
+        {
+          "text": "Buena idea. Y se los envuelvo con un lazo.",
+          "vi": "Hay đấy. Mình gói thắt nơ nữa.",
+          "en": "Good idea. And I will wrap them with a bow.",
+          "speaker": "Thu"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Thu định tặng gì?",
+            "en": "What is Thu thinking of giving?"
+          },
+          "options": [
+            {
+              "vi": "Hoa tai",
+              "en": "Earrings"
+            },
+            {
+              "vi": "Nước hoa",
+              "en": "Perfume"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Javi gợi ý loại nào?",
+            "en": "What does Javi suggest?"
+          },
+          "options": [
+            {
+              "vi": "Bạc",
+              "en": "Silver"
+            },
+            {
+              "vi": "Vàng",
+              "en": "Gold"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

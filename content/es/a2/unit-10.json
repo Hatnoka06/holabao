@@ -1,0 +1,1715 @@
+{
+  "id": "es.a2.u10",
+  "lang": "es",
+  "level": "A2",
+  "unit": 10,
+  "title": {
+    "vi": "Công việc và học tập",
+    "en": "Work and study"
+  },
+  "words": [
+    {
+      "id": "es.a2.empleo",
+      "conceptId": "es-a2-empleo",
+      "word": "empleo",
+      "vi": "việc làm",
+      "en": "job, employment",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Busco empleo.",
+          "vi": "Tôi tìm việc.",
+          "en": "I am looking for work."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.empleado",
+      "conceptId": "es-a2-empleado",
+      "word": "empleado",
+      "vi": "nhân viên",
+      "en": "employee",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La empresa tiene cien empleados.",
+          "vi": "Công ty có trăm nhân viên.",
+          "en": "The company has a hundred employees."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.jefe",
+      "conceptId": "es-a2-jefe",
+      "word": "jefe",
+      "vi": "sếp",
+      "en": "boss",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi jefe es justo.",
+          "vi": "Sếp tôi công bằng.",
+          "en": "My boss is fair."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.companyero-de-trabajo",
+      "conceptId": "zh-tongshi",
+      "word": "compañero de trabajo",
+      "vi": "đồng nghiệp",
+      "en": "colleague",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Como con un compañero de trabajo.",
+          "vi": "Tôi ăn với đồng nghiệp.",
+          "en": "I eat with a colleague."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.sueldo",
+      "conceptId": "es-a2-sueldo",
+      "word": "sueldo",
+      "vi": "lương",
+      "en": "salary",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El sueldo es bajo.",
+          "vi": "Lương thấp.",
+          "en": "The salary is low."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.flexible",
+      "conceptId": "es-a2-flexible",
+      "word": "flexible",
+      "vi": "linh hoạt",
+      "en": "flexible",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi horario es flexible.",
+          "vi": "Giờ làm linh hoạt.",
+          "en": "My hours are flexible."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.contrato",
+      "conceptId": "es-a2-contrato",
+      "word": "contrato",
+      "vi": "hợp đồng",
+      "en": "contract",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Firmé el contrato.",
+          "vi": "Tôi ký hợp đồng.",
+          "en": "I signed the contract."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.firmar",
+      "conceptId": "es-a2-firmar",
+      "word": "firmar",
+      "vi": "ký tên",
+      "en": "to sign",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Firme aquí, por favor.",
+          "vi": "Xin ký ở đây.",
+          "en": "Please sign here."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "firmo",
+          "firmas",
+          "firma",
+          "firmamos",
+          "firmáis",
+          "firman"
+        ],
+        "indefinido": [
+          "firmé",
+          "firmaste",
+          "firmó",
+          "firmamos",
+          "firmasteis",
+          "firmaron"
+        ],
+        "imperfecto": [
+          "firmaba",
+          "firmabas",
+          "firmaba",
+          "firmábamos",
+          "firmabais",
+          "firmaban"
+        ],
+        "perfecto": [
+          "he firmado",
+          "has firmado",
+          "ha firmado",
+          "hemos firmado",
+          "habéis firmado",
+          "han firmado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.entrevista",
+      "conceptId": "zh-mianshi",
+      "word": "entrevista",
+      "vi": "phỏng vấn",
+      "en": "interview",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mañana tengo una entrevista.",
+          "vi": "Mai tôi phỏng vấn.",
+          "en": "I have an interview tomorrow."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.curriculum",
+      "conceptId": "es-a2-curriculum",
+      "word": "currículum",
+      "vi": "sơ yếu lý lịch",
+      "en": "CV",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Envié mi currículum.",
+          "vi": "Tôi gửi CV.",
+          "en": "I sent my CV."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.solicitar",
+      "conceptId": "es-a2-solicitar",
+      "word": "solicitar",
+      "vi": "nộp đơn, yêu cầu",
+      "en": "to apply for, to request",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Voy a solicitar el puesto.",
+          "vi": "Tôi sẽ ứng tuyển.",
+          "en": "I am going to apply for the post."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "solicito",
+          "solicitas",
+          "solicita",
+          "solicitamos",
+          "solicitáis",
+          "solicitan"
+        ],
+        "indefinido": [
+          "solicité",
+          "solicitaste",
+          "solicitó",
+          "solicitamos",
+          "solicitasteis",
+          "solicitaron"
+        ],
+        "imperfecto": [
+          "solicitaba",
+          "solicitabas",
+          "solicitaba",
+          "solicitábamos",
+          "solicitabais",
+          "solicitaban"
+        ],
+        "perfecto": [
+          "he solicitado",
+          "has solicitado",
+          "ha solicitado",
+          "hemos solicitado",
+          "habéis solicitado",
+          "han solicitado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.puesto",
+      "conceptId": "es-a2-puesto",
+      "word": "puesto",
+      "vi": "vị trí công việc",
+      "en": "post, position",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Es un buen puesto.",
+          "vi": "Đó là vị trí tốt.",
+          "en": "It is a good position."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.experiencia-laboral",
+      "conceptId": "es-a2-experiencia-laboral",
+      "word": "experiencia laboral",
+      "vi": "kinh nghiệm làm việc",
+      "en": "work experience",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "No tengo experiencia laboral.",
+          "vi": "Tôi chưa có kinh nghiệm.",
+          "en": "I have no work experience."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.formacion",
+      "conceptId": "es-a2-formacion",
+      "word": "formación",
+      "vi": "đào tạo",
+      "en": "training",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Hice un curso de formación.",
+          "vi": "Tôi học khóa đào tạo.",
+          "en": "I did a training course."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.curso",
+      "conceptId": "zh-kecheng",
+      "word": "curso",
+      "vi": "khóa học",
+      "en": "course",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El curso dura un mes.",
+          "vi": "Khóa học một tháng.",
+          "en": "The course lasts a month."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.titulo",
+      "conceptId": "es-a2-titulo",
+      "word": "título",
+      "vi": "bằng cấp; tiêu đề",
+      "en": "degree; title",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tiene un título universitario.",
+          "vi": "Cô có bằng đại học.",
+          "en": "She has a university degree."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.carrera",
+      "conceptId": "es-a2-carrera",
+      "word": "carrera",
+      "vi": "ngành học đại học; sự nghiệp",
+      "en": "degree course; career",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Estudio la carrera de Derecho.",
+          "vi": "Tôi học ngành Luật.",
+          "en": "I am studying Law."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.beca",
+      "conceptId": "zh-jiangxuejin",
+      "word": "beca",
+      "vi": "học bổng",
+      "en": "scholarship",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me dieron una beca.",
+          "vi": "Tôi được học bổng.",
+          "en": "I got a scholarship."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.apuntes",
+      "conceptId": "es-a2-apuntes",
+      "word": "apuntes",
+      "vi": "ghi chép bài học",
+      "en": "notes (class)",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Te presto mis apuntes.",
+          "vi": "Cho mượn vở ghi.",
+          "en": "I will lend you my notes."
+        }
+      ],
+      "needsReview": true,
+      "article": "los",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.subrayar",
+      "conceptId": "es-a2-subrayar",
+      "word": "subrayar",
+      "vi": "gạch chân",
+      "en": "to underline",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Subraya las palabras nuevas.",
+          "vi": "Gạch chân từ mới.",
+          "en": "Underline the new words."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "subrayo",
+          "subrayas",
+          "subraya",
+          "subrayamos",
+          "subrayáis",
+          "subrayan"
+        ],
+        "indefinido": [
+          "subrayé",
+          "subrayaste",
+          "subrayó",
+          "subrayamos",
+          "subrayasteis",
+          "subrayaron"
+        ],
+        "imperfecto": [
+          "subrayaba",
+          "subrayabas",
+          "subrayaba",
+          "subrayábamos",
+          "subrayabais",
+          "subrayaban"
+        ],
+        "perfecto": [
+          "he subrayado",
+          "has subrayado",
+          "ha subrayado",
+          "hemos subrayado",
+          "habéis subrayado",
+          "han subrayado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.repasar",
+      "conceptId": "es-a2-repasar",
+      "word": "repasar",
+      "vi": "ôn lại",
+      "en": "to revise",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Repaso antes del examen.",
+          "vi": "Tôi ôn trước khi thi.",
+          "en": "I revise before the exam."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "repaso",
+          "repasas",
+          "repasa",
+          "repasamos",
+          "repasáis",
+          "repasan"
+        ],
+        "indefinido": [
+          "repasé",
+          "repasaste",
+          "repasó",
+          "repasamos",
+          "repasasteis",
+          "repasaron"
+        ],
+        "imperfecto": [
+          "repasaba",
+          "repasabas",
+          "repasaba",
+          "repasábamos",
+          "repasabais",
+          "repasaban"
+        ],
+        "perfecto": [
+          "he repasado",
+          "has repasado",
+          "ha repasado",
+          "hemos repasado",
+          "habéis repasado",
+          "han repasado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.memorizar",
+      "conceptId": "es-a2-memorizar",
+      "word": "memorizar",
+      "vi": "học thuộc",
+      "en": "to memorise",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Memorizo diez palabras al día.",
+          "vi": "Mỗi ngày thuộc mười từ.",
+          "en": "I memorise ten words a day."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "memorizo",
+          "memorizas",
+          "memoriza",
+          "memorizamos",
+          "memorizáis",
+          "memorizan"
+        ],
+        "indefinido": [
+          "memoricé",
+          "memorizaste",
+          "memorizó",
+          "memorizamos",
+          "memorizasteis",
+          "memorizaron"
+        ],
+        "imperfecto": [
+          "memorizaba",
+          "memorizabas",
+          "memorizaba",
+          "memorizábamos",
+          "memorizabais",
+          "memorizaban"
+        ],
+        "perfecto": [
+          "he memorizado",
+          "has memorizado",
+          "ha memorizado",
+          "hemos memorizado",
+          "habéis memorizado",
+          "han memorizado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.traducir",
+      "conceptId": "zh-fanyi",
+      "word": "traducir",
+      "vi": "dịch",
+      "en": "to translate",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Estoy traduciendo un texto.",
+          "vi": "Tôi đang dịch một bài.",
+          "en": "I am translating a text."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "traduzco",
+          "traduces",
+          "traduce",
+          "traducimos",
+          "traducís",
+          "traducen"
+        ],
+        "indefinido": [
+          "traduje",
+          "tradujiste",
+          "tradujo",
+          "tradujimos",
+          "tradujisteis",
+          "tradujeron"
+        ],
+        "imperfecto": [
+          "traducía",
+          "traducías",
+          "traducía",
+          "traducíamos",
+          "traducíais",
+          "traducían"
+        ],
+        "perfecto": [
+          "he traducido",
+          "has traducido",
+          "ha traducido",
+          "hemos traducido",
+          "habéis traducido",
+          "han traducido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.texto",
+      "conceptId": "es-a2-texto",
+      "word": "texto",
+      "vi": "văn bản",
+      "en": "text",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El texto es corto.",
+          "vi": "Văn bản ngắn.",
+          "en": "The text is short."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.parrafo",
+      "conceptId": "es-a2-parrafo",
+      "word": "párrafo",
+      "vi": "đoạn văn",
+      "en": "paragraph",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Lee el primer párrafo.",
+          "vi": "Đọc đoạn đầu.",
+          "en": "Read the first paragraph."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.resumen",
+      "conceptId": "es-a2-resumen",
+      "word": "resumen",
+      "vi": "bản tóm tắt",
+      "en": "summary",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Escribe un resumen.",
+          "vi": "Viết tóm tắt đi.",
+          "en": "Write a summary."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.presentacion",
+      "conceptId": "es-a2-presentacion",
+      "word": "presentación",
+      "vi": "bài thuyết trình",
+      "en": "presentation",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Preparo una presentación.",
+          "vi": "Tôi chuẩn bị thuyết trình.",
+          "en": "I am preparing a presentation."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.proyecto",
+      "conceptId": "es-a2-proyecto",
+      "word": "proyecto",
+      "vi": "dự án",
+      "en": "project",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Trabajamos en un proyecto.",
+          "vi": "Chúng tôi làm dự án.",
+          "en": "We are working on a project."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.equipo-de-trabajo",
+      "conceptId": "es-a2-equipo-de-trabajo",
+      "word": "equipo de trabajo",
+      "vi": "nhóm làm việc",
+      "en": "work team",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi equipo de trabajo es joven.",
+          "vi": "Nhóm tôi trẻ.",
+          "en": "My team is young."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.organizar",
+      "conceptId": "es-a2-organizar",
+      "word": "organizar",
+      "vi": "tổ chức, sắp xếp",
+      "en": "to organise",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Organizo mi agenda.",
+          "vi": "Tôi sắp xếp lịch.",
+          "en": "I organise my diary."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "organizo",
+          "organizas",
+          "organiza",
+          "organizamos",
+          "organizáis",
+          "organizan"
+        ],
+        "indefinido": [
+          "organicé",
+          "organizaste",
+          "organizó",
+          "organizamos",
+          "organizasteis",
+          "organizaron"
+        ],
+        "imperfecto": [
+          "organizaba",
+          "organizabas",
+          "organizaba",
+          "organizábamos",
+          "organizabais",
+          "organizaban"
+        ],
+        "perfecto": [
+          "he organizado",
+          "has organizado",
+          "ha organizado",
+          "hemos organizado",
+          "habéis organizado",
+          "han organizado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.agenda",
+      "conceptId": "es-a2-agenda",
+      "word": "agenda",
+      "vi": "sổ lịch",
+      "en": "diary, planner",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Lo apunto en la agenda.",
+          "vi": "Tôi ghi vào sổ lịch.",
+          "en": "I write it in my diary."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.apuntar",
+      "conceptId": "es-a2-apuntar",
+      "word": "apuntar",
+      "vi": "ghi lại",
+      "en": "to note down",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Apunta mi número.",
+          "vi": "Ghi số của tôi.",
+          "en": "Note down my number."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "apunto",
+          "apuntas",
+          "apunta",
+          "apuntamos",
+          "apuntáis",
+          "apuntan"
+        ],
+        "indefinido": [
+          "apunté",
+          "apuntaste",
+          "apuntó",
+          "apuntamos",
+          "apuntasteis",
+          "apuntaron"
+        ],
+        "imperfecto": [
+          "apuntaba",
+          "apuntabas",
+          "apuntaba",
+          "apuntábamos",
+          "apuntabais",
+          "apuntaban"
+        ],
+        "perfecto": [
+          "he apuntado",
+          "has apuntado",
+          "ha apuntado",
+          "hemos apuntado",
+          "habéis apuntado",
+          "han apuntado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.apuntarse",
+      "conceptId": "zh-baoming",
+      "word": "apuntarse",
+      "vi": "đăng ký tham gia",
+      "en": "to sign up",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me apunté a un curso.",
+          "vi": "Tôi đăng ký khóa học.",
+          "en": "I signed up for a course."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me apunto",
+          "te apuntas",
+          "se apunta",
+          "nos apuntamos",
+          "os apuntáis",
+          "se apuntan"
+        ],
+        "indefinido": [
+          "me apunté",
+          "te apuntaste",
+          "se apuntó",
+          "nos apuntamos",
+          "os apuntasteis",
+          "se apuntaron"
+        ],
+        "imperfecto": [
+          "me apuntaba",
+          "te apuntabas",
+          "se apuntaba",
+          "nos apuntábamos",
+          "os apuntabais",
+          "se apuntaban"
+        ],
+        "perfecto": [
+          "me he apuntado",
+          "te has apuntado",
+          "se ha apuntado",
+          "nos hemos apuntado",
+          "os habéis apuntado",
+          "se han apuntado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.imprimir",
+      "conceptId": "zh-dayin",
+      "word": "imprimir",
+      "vi": "in ra",
+      "en": "to print",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Imprime el documento.",
+          "vi": "In tài liệu đi.",
+          "en": "Print the document."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "imprimo",
+          "imprimes",
+          "imprime",
+          "imprimimos",
+          "imprimís",
+          "imprimen"
+        ],
+        "indefinido": [
+          "imprimí",
+          "imprimiste",
+          "imprimió",
+          "imprimimos",
+          "imprimisteis",
+          "imprimieron"
+        ],
+        "imperfecto": [
+          "imprimía",
+          "imprimías",
+          "imprimía",
+          "imprimíamos",
+          "imprimíais",
+          "imprimían"
+        ],
+        "perfecto": [
+          "he imprimido",
+          "has imprimido",
+          "ha imprimido",
+          "hemos imprimido",
+          "habéis imprimido",
+          "han imprimido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.impresora",
+      "conceptId": "zh-dayinji",
+      "word": "impresora",
+      "vi": "máy in",
+      "en": "printer",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La impresora no funciona.",
+          "vi": "Máy in hỏng.",
+          "en": "The printer is not working."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.documento",
+      "conceptId": "es-a2-documento",
+      "word": "documento",
+      "vi": "tài liệu, giấy tờ",
+      "en": "document",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Guarda el documento.",
+          "vi": "Lưu tài liệu.",
+          "en": "Save the document."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.archivo",
+      "conceptId": "es-a2-archivo",
+      "word": "archivo",
+      "vi": "tệp tin",
+      "en": "file",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "No encuentro el archivo.",
+          "vi": "Tôi không thấy tệp.",
+          "en": "I cannot find the file."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.adjuntar",
+      "conceptId": "es-a2-adjuntar",
+      "word": "adjuntar",
+      "vi": "đính kèm",
+      "en": "to attach",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Adjunto mi currículum.",
+          "vi": "Tôi đính kèm CV.",
+          "en": "I attach my CV."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "adjunto",
+          "adjuntas",
+          "adjunta",
+          "adjuntamos",
+          "adjuntáis",
+          "adjuntan"
+        ],
+        "indefinido": [
+          "adjunté",
+          "adjuntaste",
+          "adjuntó",
+          "adjuntamos",
+          "adjuntasteis",
+          "adjuntaron"
+        ],
+        "imperfecto": [
+          "adjuntaba",
+          "adjuntabas",
+          "adjuntaba",
+          "adjuntábamos",
+          "adjuntabais",
+          "adjuntaban"
+        ],
+        "perfecto": [
+          "he adjuntado",
+          "has adjuntado",
+          "ha adjuntado",
+          "hemos adjuntado",
+          "habéis adjuntado",
+          "han adjuntado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.descargar",
+      "conceptId": "es-a2-descargar",
+      "word": "descargar",
+      "vi": "tải xuống",
+      "en": "to download",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Descarga el archivo.",
+          "vi": "Tải tệp về.",
+          "en": "Download the file."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "descargo",
+          "descargas",
+          "descarga",
+          "descargamos",
+          "descargáis",
+          "descargan"
+        ],
+        "indefinido": [
+          "descargué",
+          "descargaste",
+          "descargó",
+          "descargamos",
+          "descargasteis",
+          "descargaron"
+        ],
+        "imperfecto": [
+          "descargaba",
+          "descargabas",
+          "descargaba",
+          "descargábamos",
+          "descargabais",
+          "descargaban"
+        ],
+        "perfecto": [
+          "he descargado",
+          "has descargado",
+          "ha descargado",
+          "hemos descargado",
+          "habéis descargado",
+          "han descargado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.contrasenya",
+      "conceptId": "zh-mima",
+      "word": "contraseña",
+      "vi": "mật khẩu",
+      "en": "password",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Olvidé la contraseña.",
+          "vi": "Tôi quên mật khẩu.",
+          "en": "I forgot the password."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.red",
+      "conceptId": "es-a2-red",
+      "word": "red",
+      "vi": "mạng; lưới",
+      "en": "network; net",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La red va lenta.",
+          "vi": "Mạng chậm.",
+          "en": "The network is slow."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.videollamada",
+      "conceptId": "es-a2-videollamada",
+      "word": "videollamada",
+      "vi": "cuộc gọi video",
+      "en": "video call",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tenemos una videollamada.",
+          "vi": "Chúng tôi có cuộc gọi video.",
+          "en": "We have a video call."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.teletrabajar",
+      "conceptId": "es-a2-teletrabajar",
+      "word": "teletrabajar",
+      "vi": "làm việc từ xa",
+      "en": "to work from home",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Los viernes teletrabajo.",
+          "vi": "Thứ Sáu tôi làm ở nhà.",
+          "en": "I work from home on Fridays."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "teletrabajo",
+          "teletrabajas",
+          "teletrabaja",
+          "teletrabajamos",
+          "teletrabajáis",
+          "teletrabajan"
+        ],
+        "indefinido": [
+          "teletrabajé",
+          "teletrabajaste",
+          "teletrabajó",
+          "teletrabajamos",
+          "teletrabajasteis",
+          "teletrabajaron"
+        ],
+        "imperfecto": [
+          "teletrabajaba",
+          "teletrabajabas",
+          "teletrabajaba",
+          "teletrabajábamos",
+          "teletrabajabais",
+          "teletrabajaban"
+        ],
+        "perfecto": [
+          "he teletrabajado",
+          "has teletrabajado",
+          "ha teletrabajado",
+          "hemos teletrabajado",
+          "habéis teletrabajado",
+          "han teletrabajado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.urgente",
+      "conceptId": "zh-ji-5",
+      "word": "urgente",
+      "vi": "khẩn cấp",
+      "en": "urgent",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Es un asunto urgente.",
+          "vi": "Việc khẩn.",
+          "en": "It is an urgent matter."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.asunto",
+      "conceptId": "es-a2-asunto",
+      "word": "asunto",
+      "vi": "vấn đề; tiêu đề thư",
+      "en": "matter; subject line",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Escribe el asunto del correo.",
+          "vi": "Ghi tiêu đề thư.",
+          "en": "Write the email subject."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.plazo",
+      "conceptId": "es-a2-plazo",
+      "word": "plazo",
+      "vi": "thời hạn",
+      "en": "deadline",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El plazo termina hoy.",
+          "vi": "Hạn hết hôm nay.",
+          "en": "The deadline is today."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.entregar-a-tiempo",
+      "conceptId": "es-a2-entregar-a-tiempo",
+      "word": "entregar a tiempo",
+      "vi": "nộp đúng hạn",
+      "en": "to hand in on time",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Hay que entregar a tiempo.",
+          "vi": "Phải nộp đúng hạn.",
+          "en": "One must hand in on time."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.ascender",
+      "conceptId": "es-a2-ascender",
+      "word": "ascender",
+      "vi": "thăng chức; đi lên",
+      "en": "to be promoted; to go up",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Quiere ascender.",
+          "vi": "Anh ấy muốn được thăng chức.",
+          "en": "He wants to be promoted."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "asciendo",
+          "asciendes",
+          "asciende",
+          "ascendemos",
+          "ascendéis",
+          "ascienden"
+        ],
+        "indefinido": [
+          "ascendí",
+          "ascendiste",
+          "ascendió",
+          "ascendimos",
+          "ascendisteis",
+          "ascendieron"
+        ],
+        "imperfecto": [
+          "ascendía",
+          "ascendías",
+          "ascendía",
+          "ascendíamos",
+          "ascendíais",
+          "ascendían"
+        ],
+        "perfecto": [
+          "he ascendido",
+          "has ascendido",
+          "ha ascendido",
+          "hemos ascendido",
+          "habéis ascendido",
+          "han ascendido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.despedir",
+      "conceptId": "es-a2-despedir",
+      "word": "despedir",
+      "vi": "sa thải; tiễn",
+      "en": "to dismiss; to see off",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La empresa no quiere despedir a nadie.",
+          "vi": "Công ty không muốn sa thải ai.",
+          "en": "The company does not want to sack anyone."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "despido",
+          "despides",
+          "despide",
+          "despedimos",
+          "despedís",
+          "despiden"
+        ],
+        "indefinido": [
+          "despedí",
+          "despediste",
+          "despidió",
+          "despedimos",
+          "despedisteis",
+          "despidieron"
+        ],
+        "imperfecto": [
+          "despedía",
+          "despedías",
+          "despedía",
+          "despedíamos",
+          "despedíais",
+          "despedían"
+        ],
+        "perfecto": [
+          "he despedido",
+          "has despedido",
+          "ha despedido",
+          "hemos despedido",
+          "habéis despedido",
+          "han despedido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.jubilarse",
+      "conceptId": "es-a2-jubilarse",
+      "word": "jubilarse",
+      "vi": "nghỉ hưu",
+      "en": "to retire",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi padre se jubila en junio.",
+          "vi": "Bố tôi nghỉ hưu tháng Sáu.",
+          "en": "My dad retires in June."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me jubilo",
+          "te jubilas",
+          "se jubila",
+          "nos jubilamos",
+          "os jubiláis",
+          "se jubilan"
+        ],
+        "indefinido": [
+          "me jubilé",
+          "te jubilaste",
+          "se jubiló",
+          "nos jubilamos",
+          "os jubilasteis",
+          "se jubilaron"
+        ],
+        "imperfecto": [
+          "me jubilaba",
+          "te jubilabas",
+          "se jubilaba",
+          "nos jubilábamos",
+          "os jubilabais",
+          "se jubilaban"
+        ],
+        "perfecto": [
+          "me he jubilado",
+          "te has jubilado",
+          "se ha jubilado",
+          "nos hemos jubilado",
+          "os habéis jubilado",
+          "se han jubilado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.paro",
+      "conceptId": "es-a2-paro",
+      "word": "paro",
+      "vi": "thất nghiệp",
+      "en": "unemployment",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Estuvo en paro un año.",
+          "vi": "Anh thất nghiệp một năm.",
+          "en": "He was unemployed for a year."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.huelga",
+      "conceptId": "es-a2-huelga",
+      "word": "huelga",
+      "vi": "đình công",
+      "en": "strike",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Hoy hay huelga de trenes.",
+          "vi": "Hôm nay tàu đình công.",
+          "en": "There is a train strike today."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.exigente",
+      "conceptId": "es-a2-exigente",
+      "word": "exigente",
+      "vi": "đòi hỏi cao",
+      "en": "demanding",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi profesora es exigente.",
+          "vi": "Cô giáo tôi nghiêm khắc.",
+          "en": "My teacher is demanding."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.a2.g.gerundio",
+      "title": {
+        "vi": "Estar + gerundio: đang làm",
+        "en": "The present progressive"
+      },
+      "pattern": "estar + -ando (-ar) / -iendo (-er, -ir)",
+      "explain": {
+        "vi": "Việc đang diễn ra ngay lúc nói. Bất quy tắc: leyendo, durmiendo, pidiendo, diciendo.",
+        "en": "To be doing something right now."
+      },
+      "examples": [
+        {
+          "text": "Estoy preparando una presentación.",
+          "vi": "Tôi đang chuẩn bị bài thuyết trình.",
+          "en": "I am preparing a presentation."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Ana está ",
+          "after": " el texto.",
+          "answer": "leyendo",
+          "options": [
+            "leyendo",
+            "leiendo",
+            "leer"
+          ],
+          "vi": "Ana đang đọc văn bản.",
+          "en": "Ana is reading the text."
+        },
+        {
+          "type": "cloze",
+          "before": "Estamos ",
+          "after": " en el proyecto.",
+          "answer": "trabajando",
+          "options": [
+            "trabajando",
+            "trabajado",
+            "trabajar"
+          ],
+          "vi": "Chúng tôi đang làm dự án.",
+          "en": "We are working on the project."
+        },
+        {
+          "type": "order",
+          "text": "El bebé está durmiendo.",
+          "vi": "Em bé đang ngủ.",
+          "en": "The baby is sleeping."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.g.obligacion",
+      "title": {
+        "vi": "Hay que, tener que, deber",
+        "en": "Expressing obligation"
+      },
+      "pattern": "hay que + inf (chung chung) · tengo que + inf (cá nhân)",
+      "explain": {
+        "vi": "\"Hay que\" không nói rõ ai phải làm. \"Tener que\" gắn với một người.",
+        "en": "Impersonal and personal obligation."
+      },
+      "examples": [
+        {
+          "text": "Hay que firmar el contrato.",
+          "vi": "Cần ký hợp đồng.",
+          "en": "The contract must be signed."
+        },
+        {
+          "text": "Tengo que repasar esta noche.",
+          "vi": "Tối nay tôi phải ôn bài.",
+          "en": "I have to revise tonight."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Para aprender, ",
+          "after": " practicar.",
+          "answer": "hay que",
+          "options": [
+            "hay que",
+            "hay de",
+            "tiene"
+          ],
+          "vi": "Muốn học thì phải luyện.",
+          "en": "To learn, one must practise."
+        },
+        {
+          "type": "order",
+          "text": "Tenemos que entregar a tiempo.",
+          "vi": "Chúng ta phải nộp đúng hạn.",
+          "en": "We have to hand it in on time."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.g.desde-hace",
+      "title": {
+        "vi": "Llevar, desde hace: làm được bao lâu",
+        "en": "How long something has lasted"
+      },
+      "pattern": "llevo + thời gian + gerundio · hiện tại + desde hace + thời gian",
+      "explain": {
+        "vi": "\"Llevo dos años trabajando aquí\" = tôi làm ở đây được hai năm. Dùng hiện tại, không dùng quá khứ.",
+        "en": "Duration up to now."
+      },
+      "examples": [
+        {
+          "text": "Estudio español desde hace un año.",
+          "vi": "Tôi học tiếng TBN được một năm.",
+          "en": "I have been studying Spanish for a year."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": " tres meses buscando empleo.",
+          "answer": "Llevo",
+          "options": [
+            "Llevo",
+            "Tengo",
+            "Hago"
+          ],
+          "vi": "Tôi tìm việc ba tháng rồi.",
+          "en": "I have been job hunting for three months."
+        },
+        {
+          "type": "order",
+          "text": "Vivo aquí desde hace cinco años.",
+          "vi": "Tôi sống ở đây năm năm rồi.",
+          "en": "I have lived here for five years."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.a2.r.entrevista",
+      "title": {
+        "vi": "Hội thoại: Buổi phỏng vấn",
+        "en": "Dialogue: A job interview"
+      },
+      "lines": [
+        {
+          "text": "¿Tiene experiencia laboral?",
+          "vi": "Bạn có kinh nghiệm làm việc không?",
+          "en": "Do you have work experience?",
+          "speaker": "Jefa"
+        },
+        {
+          "text": "Sí, llevo dos años trabajando en una tienda.",
+          "vi": "Có, em làm ở cửa hàng được hai năm.",
+          "en": "Yes, I have been working in a shop for two years.",
+          "speaker": "Nam"
+        },
+        {
+          "text": "¿Por qué quiere este puesto?",
+          "vi": "Vì sao bạn muốn vị trí này?",
+          "en": "Why do you want this position?",
+          "speaker": "Jefa"
+        },
+        {
+          "text": "Porque quiero aprender y usar mi español.",
+          "vi": "Vì em muốn học hỏi và dùng tiếng TBN.",
+          "en": "Because I want to learn and use my Spanish.",
+          "speaker": "Nam"
+        },
+        {
+          "text": "Muy bien. Le enviaremos un correo la próxima semana.",
+          "vi": "Tốt. Tuần sau chúng tôi sẽ gửi thư.",
+          "en": "Very good. We will email you next week.",
+          "speaker": "Jefa"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Nam làm ở đâu?",
+            "en": "Where has Nam been working?"
+          },
+          "options": [
+            {
+              "vi": "Cửa hàng",
+              "en": "In a shop"
+            },
+            {
+              "vi": "Ngân hàng",
+              "en": "In a bank"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Khi nào có thư?",
+            "en": "When will the email come?"
+          },
+          "options": [
+            {
+              "vi": "Tuần sau",
+              "en": "Next week"
+            },
+            {
+              "vi": "Hôm nay",
+              "en": "Today"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

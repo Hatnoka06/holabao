@@ -1,0 +1,1746 @@
+{
+  "id": "es.a2.u08",
+  "lang": "es",
+  "level": "A2",
+  "unit": 8,
+  "title": {
+    "vi": "Nấu ăn và chỉ dẫn",
+    "en": "Cooking and giving instructions"
+  },
+  "words": [
+    {
+      "id": "es.a2.receta",
+      "conceptId": "es-a2-receta",
+      "word": "receta",
+      "vi": "công thức nấu ăn; đơn thuốc",
+      "en": "recipe; prescription",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Esta receta es fácil.",
+          "vi": "Công thức này dễ.",
+          "en": "This recipe is easy."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.ingrediente",
+      "conceptId": "es-a2-ingrediente",
+      "word": "ingrediente",
+      "vi": "nguyên liệu",
+      "en": "ingredient",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Compra los ingredientes.",
+          "vi": "Mua nguyên liệu đi.",
+          "en": "Buy the ingredients."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.sarten",
+      "conceptId": "es-a2-sarten",
+      "word": "sartén",
+      "vi": "chảo",
+      "en": "frying pan",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Calienta la sartén.",
+          "vi": "Làm nóng chảo.",
+          "en": "Heat the pan."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.olla",
+      "conceptId": "es-a2-olla",
+      "word": "olla",
+      "vi": "nồi",
+      "en": "pot",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Pon agua en la olla.",
+          "vi": "Đổ nước vào nồi.",
+          "en": "Put water in the pot."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.horno",
+      "conceptId": "es-a2-horno",
+      "word": "horno",
+      "vi": "lò nướng",
+      "en": "oven",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Enciende el horno.",
+          "vi": "Bật lò.",
+          "en": "Turn on the oven."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.cuenco",
+      "conceptId": "bowl",
+      "word": "cuenco",
+      "vi": "cái tô",
+      "en": "bowl",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mezcla todo en un cuenco.",
+          "vi": "Trộn trong tô.",
+          "en": "Mix everything in a bowl."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.cazo",
+      "conceptId": "es-a2-cazo",
+      "word": "cazo",
+      "vi": "nồi nhỏ có cán; muôi",
+      "en": "saucepan; ladle",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Calienta la leche en un cazo.",
+          "vi": "Hâm sữa trong nồi nhỏ.",
+          "en": "Warm the milk in a saucepan."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.tabla-de-cortar",
+      "conceptId": "es-a2-tabla-de-cortar",
+      "word": "tabla de cortar",
+      "vi": "cái thớt",
+      "en": "chopping board",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Corta la carne en la tabla de cortar.",
+          "vi": "Thái thịt trên thớt.",
+          "en": "Cut the meat on the chopping board."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.cortar",
+      "conceptId": "es-a2-cortar",
+      "word": "cortar",
+      "vi": "cắt, thái",
+      "en": "to cut",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Corta la cebolla.",
+          "vi": "Thái hành đi.",
+          "en": "Chop the onion."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "corto",
+          "cortas",
+          "corta",
+          "cortamos",
+          "cortáis",
+          "cortan"
+        ],
+        "indefinido": [
+          "corté",
+          "cortaste",
+          "cortó",
+          "cortamos",
+          "cortasteis",
+          "cortaron"
+        ],
+        "imperfecto": [
+          "cortaba",
+          "cortabas",
+          "cortaba",
+          "cortábamos",
+          "cortabais",
+          "cortaban"
+        ],
+        "perfecto": [
+          "he cortado",
+          "has cortado",
+          "ha cortado",
+          "hemos cortado",
+          "habéis cortado",
+          "han cortado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.pelar",
+      "conceptId": "es-a2-pelar",
+      "word": "pelar",
+      "vi": "gọt vỏ",
+      "en": "to peel",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Pela las patatas.",
+          "vi": "Gọt khoai.",
+          "en": "Peel the potatoes."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "pelo",
+          "pelas",
+          "pela",
+          "pelamos",
+          "peláis",
+          "pelan"
+        ],
+        "indefinido": [
+          "pelé",
+          "pelaste",
+          "peló",
+          "pelamos",
+          "pelasteis",
+          "pelaron"
+        ],
+        "imperfecto": [
+          "pelaba",
+          "pelabas",
+          "pelaba",
+          "pelábamos",
+          "pelabais",
+          "pelaban"
+        ],
+        "perfecto": [
+          "he pelado",
+          "has pelado",
+          "ha pelado",
+          "hemos pelado",
+          "habéis pelado",
+          "han pelado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.picar",
+      "conceptId": "es-a2-picar",
+      "word": "picar",
+      "vi": "băm nhỏ",
+      "en": "to chop finely",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Pica el ajo.",
+          "vi": "Băm tỏi.",
+          "en": "Mince the garlic."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "pico",
+          "picas",
+          "pica",
+          "picamos",
+          "picáis",
+          "pican"
+        ],
+        "indefinido": [
+          "piqué",
+          "picaste",
+          "picó",
+          "picamos",
+          "picasteis",
+          "picaron"
+        ],
+        "imperfecto": [
+          "picaba",
+          "picabas",
+          "picaba",
+          "picábamos",
+          "picabais",
+          "picaban"
+        ],
+        "perfecto": [
+          "he picado",
+          "has picado",
+          "ha picado",
+          "hemos picado",
+          "habéis picado",
+          "han picado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.mezclar",
+      "conceptId": "es-a2-mezclar",
+      "word": "mezclar",
+      "vi": "trộn",
+      "en": "to mix",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mezcla los huevos y la leche.",
+          "vi": "Trộn trứng với sữa.",
+          "en": "Mix the eggs and milk."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "mezclo",
+          "mezclas",
+          "mezcla",
+          "mezclamos",
+          "mezcláis",
+          "mezclan"
+        ],
+        "indefinido": [
+          "mezclé",
+          "mezclaste",
+          "mezcló",
+          "mezclamos",
+          "mezclasteis",
+          "mezclaron"
+        ],
+        "imperfecto": [
+          "mezclaba",
+          "mezclabas",
+          "mezclaba",
+          "mezclábamos",
+          "mezclabais",
+          "mezclaban"
+        ],
+        "perfecto": [
+          "he mezclado",
+          "has mezclado",
+          "ha mezclado",
+          "hemos mezclado",
+          "habéis mezclado",
+          "han mezclado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.anyadir",
+      "conceptId": "zh-jia-2",
+      "word": "añadir",
+      "vi": "thêm vào",
+      "en": "to add",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Añade un poco de sal.",
+          "vi": "Thêm chút muối.",
+          "en": "Add a little salt."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "añado",
+          "añades",
+          "añade",
+          "añadimos",
+          "añadís",
+          "añaden"
+        ],
+        "indefinido": [
+          "añadí",
+          "añadiste",
+          "añadió",
+          "añadimos",
+          "añadisteis",
+          "añadieron"
+        ],
+        "imperfecto": [
+          "añadía",
+          "añadías",
+          "añadía",
+          "añadíamos",
+          "añadíais",
+          "añadían"
+        ],
+        "perfecto": [
+          "he añadido",
+          "has añadido",
+          "ha añadido",
+          "hemos añadido",
+          "habéis añadido",
+          "han añadido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.echar",
+      "conceptId": "es-a2-echar",
+      "word": "echar",
+      "vi": "cho vào, đổ",
+      "en": "to pour, to put in",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Echa aceite en la sartén.",
+          "vi": "Đổ dầu vào chảo.",
+          "en": "Pour oil into the pan."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "echo",
+          "echas",
+          "echa",
+          "echamos",
+          "echáis",
+          "echan"
+        ],
+        "indefinido": [
+          "eché",
+          "echaste",
+          "echó",
+          "echamos",
+          "echasteis",
+          "echaron"
+        ],
+        "imperfecto": [
+          "echaba",
+          "echabas",
+          "echaba",
+          "echábamos",
+          "echabais",
+          "echaban"
+        ],
+        "perfecto": [
+          "he echado",
+          "has echado",
+          "ha echado",
+          "hemos echado",
+          "habéis echado",
+          "han echado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.freir",
+      "conceptId": "es-a2-freir",
+      "word": "freír",
+      "vi": "chiên, rán",
+      "en": "to fry",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Vamos a freír las patatas.",
+          "vi": "Mình chiên khoai.",
+          "en": "Let us fry the potatoes."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "frío",
+          "fríes",
+          "fríe",
+          "freímos",
+          "freís",
+          "fríen"
+        ],
+        "indefinido": [
+          "freí",
+          "freíste",
+          "frio",
+          "freímos",
+          "freísteis",
+          "frieron"
+        ],
+        "imperfecto": [
+          "freía",
+          "freías",
+          "freía",
+          "freíamos",
+          "freíais",
+          "freían"
+        ],
+        "perfecto": [
+          "he frito",
+          "has frito",
+          "ha frito",
+          "hemos frito",
+          "habéis frito",
+          "han frito"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.hervir",
+      "conceptId": "es-a2-hervir",
+      "word": "hervir",
+      "vi": "đun sôi, luộc",
+      "en": "to boil",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Hierve el agua.",
+          "vi": "Đun sôi nước.",
+          "en": "Boil the water."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "hiervo",
+          "hierves",
+          "hierve",
+          "hervimos",
+          "hervís",
+          "hierven"
+        ],
+        "indefinido": [
+          "herví",
+          "herviste",
+          "hirvió",
+          "hervimos",
+          "hervisteis",
+          "hirvieron"
+        ],
+        "imperfecto": [
+          "hervía",
+          "hervías",
+          "hervía",
+          "hervíamos",
+          "hervíais",
+          "hervían"
+        ],
+        "perfecto": [
+          "he hervido",
+          "has hervido",
+          "ha hervido",
+          "hemos hervido",
+          "habéis hervido",
+          "han hervido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.asar",
+      "conceptId": "es-a2-asar",
+      "word": "asar",
+      "vi": "nướng (lò, vỉ)",
+      "en": "to roast, to grill",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Asamos pescado.",
+          "vi": "Chúng tôi nướng cá.",
+          "en": "We grilled fish."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "aso",
+          "asas",
+          "asa",
+          "asamos",
+          "asáis",
+          "asan"
+        ],
+        "indefinido": [
+          "asé",
+          "asaste",
+          "asó",
+          "asamos",
+          "asasteis",
+          "asaron"
+        ],
+        "imperfecto": [
+          "asaba",
+          "asabas",
+          "asaba",
+          "asábamos",
+          "asabais",
+          "asaban"
+        ],
+        "perfecto": [
+          "he asado",
+          "has asado",
+          "ha asado",
+          "hemos asado",
+          "habéis asado",
+          "han asado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.calentar",
+      "conceptId": "es-a2-calentar",
+      "word": "calentar",
+      "vi": "làm nóng",
+      "en": "to heat",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Calienta la sopa.",
+          "vi": "Hâm súp.",
+          "en": "Heat the soup."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "caliento",
+          "calientas",
+          "calienta",
+          "calentamos",
+          "calentáis",
+          "calientan"
+        ],
+        "indefinido": [
+          "calenté",
+          "calentaste",
+          "calentó",
+          "calentamos",
+          "calentasteis",
+          "calentaron"
+        ],
+        "imperfecto": [
+          "calentaba",
+          "calentabas",
+          "calentaba",
+          "calentábamos",
+          "calentabais",
+          "calentaban"
+        ],
+        "perfecto": [
+          "he calentado",
+          "has calentado",
+          "ha calentado",
+          "hemos calentado",
+          "habéis calentado",
+          "han calentado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.enfriarse",
+      "conceptId": "zh-jiangwen",
+      "word": "enfriarse",
+      "vi": "nguội đi",
+      "en": "to cool down",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Deja enfriarse la tarta.",
+          "vi": "Để bánh nguội.",
+          "en": "Let the cake cool."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me enfrío",
+          "te enfrías",
+          "se enfría",
+          "nos enfriamos",
+          "os enfriáis",
+          "se enfrían"
+        ],
+        "indefinido": [
+          "me enfrié",
+          "te enfriaste",
+          "se enfrió",
+          "nos enfriamos",
+          "os enfriasteis",
+          "se enfriaron"
+        ],
+        "imperfecto": [
+          "me enfriaba",
+          "te enfriabas",
+          "se enfriaba",
+          "nos enfriábamos",
+          "os enfriabais",
+          "se enfriaban"
+        ],
+        "perfecto": [
+          "me he enfriado",
+          "te has enfriado",
+          "se ha enfriado",
+          "nos hemos enfriado",
+          "os habéis enfriado",
+          "se han enfriado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.remover",
+      "conceptId": "es-a2-remover",
+      "word": "remover",
+      "vi": "khuấy",
+      "en": "to stir",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Remueve la salsa.",
+          "vi": "Khuấy nước sốt.",
+          "en": "Stir the sauce."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "remuevo",
+          "remueves",
+          "remueve",
+          "removemos",
+          "removéis",
+          "remueven"
+        ],
+        "indefinido": [
+          "removí",
+          "removiste",
+          "removió",
+          "removimos",
+          "removisteis",
+          "removieron"
+        ],
+        "imperfecto": [
+          "removía",
+          "removías",
+          "removía",
+          "removíamos",
+          "removíais",
+          "removían"
+        ],
+        "perfecto": [
+          "he removido",
+          "has removido",
+          "ha removido",
+          "hemos removido",
+          "habéis removido",
+          "han removido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.servir",
+      "conceptId": "es-a2-servir",
+      "word": "servir",
+      "vi": "dọn, phục vụ",
+      "en": "to serve",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Sirve la comida caliente.",
+          "vi": "Dọn món khi còn nóng.",
+          "en": "Serve the food hot."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "sirvo",
+          "sirves",
+          "sirve",
+          "servimos",
+          "servís",
+          "sirven"
+        ],
+        "indefinido": [
+          "serví",
+          "serviste",
+          "sirvió",
+          "servimos",
+          "servisteis",
+          "sirvieron"
+        ],
+        "imperfecto": [
+          "servía",
+          "servías",
+          "servía",
+          "servíamos",
+          "servíais",
+          "servían"
+        ],
+        "perfecto": [
+          "he servido",
+          "has servido",
+          "ha servido",
+          "hemos servido",
+          "habéis servido",
+          "han servido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.tapar",
+      "conceptId": "es-a2-tapar",
+      "word": "tapar",
+      "vi": "đậy lại",
+      "en": "to cover",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tapa la olla.",
+          "vi": "Đậy nồi.",
+          "en": "Cover the pot."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "tapo",
+          "tapas",
+          "tapa",
+          "tapamos",
+          "tapáis",
+          "tapan"
+        ],
+        "indefinido": [
+          "tapé",
+          "tapaste",
+          "tapó",
+          "tapamos",
+          "tapasteis",
+          "taparon"
+        ],
+        "imperfecto": [
+          "tapaba",
+          "tapabas",
+          "tapaba",
+          "tapábamos",
+          "tapabais",
+          "tapaban"
+        ],
+        "perfecto": [
+          "he tapado",
+          "has tapado",
+          "ha tapado",
+          "hemos tapado",
+          "habéis tapado",
+          "han tapado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.ajo",
+      "conceptId": "es-a2-ajo",
+      "word": "ajo",
+      "vi": "tỏi",
+      "en": "garlic",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El ajo da sabor.",
+          "vi": "Tỏi tạo hương vị.",
+          "en": "Garlic adds flavour."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.pimiento",
+      "conceptId": "es-a2-pimiento",
+      "word": "pimiento",
+      "vi": "ớt chuông",
+      "en": "pepper (vegetable)",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Corta un pimiento rojo.",
+          "vi": "Thái một quả ớt đỏ.",
+          "en": "Chop a red pepper."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.pimienta",
+      "conceptId": "es-a2-pimienta",
+      "word": "pimienta",
+      "vi": "hạt tiêu",
+      "en": "pepper (spice)",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Añade pimienta.",
+          "vi": "Thêm tiêu.",
+          "en": "Add pepper."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.harina",
+      "conceptId": "es-a2-harina",
+      "word": "harina",
+      "vi": "bột mì",
+      "en": "flour",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Necesitamos harina.",
+          "vi": "Cần bột mì.",
+          "en": "We need flour."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.mantequilla",
+      "conceptId": "es-a2-mantequilla",
+      "word": "mantequilla",
+      "vi": "bơ",
+      "en": "butter",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Derrite la mantequilla.",
+          "vi": "Đun chảy bơ.",
+          "en": "Melt the butter."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.salsa",
+      "conceptId": "es-a2-salsa",
+      "word": "salsa",
+      "vi": "nước sốt",
+      "en": "sauce",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La salsa está rica.",
+          "vi": "Sốt ngon.",
+          "en": "The sauce is tasty."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.vinagre",
+      "conceptId": "es-a2-vinagre",
+      "word": "vinagre",
+      "vi": "giấm",
+      "en": "vinegar",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Aliña con vinagre.",
+          "vi": "Nêm giấm.",
+          "en": "Dress it with vinegar."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.miel",
+      "conceptId": "es-a2-miel",
+      "word": "miel",
+      "vi": "mật ong",
+      "en": "honey",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El té con miel ayuda.",
+          "vi": "Trà mật ong giúp đỡ.",
+          "en": "Honey tea helps."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.cucharada",
+      "conceptId": "es-a2-cucharada",
+      "word": "cucharada",
+      "vi": "một thìa (lượng)",
+      "en": "spoonful",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Una cucharada de azúcar.",
+          "vi": "Một thìa đường.",
+          "en": "A spoonful of sugar."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.pizca",
+      "conceptId": "es-a2-pizca",
+      "word": "pizca",
+      "vi": "một nhúm",
+      "en": "pinch",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Una pizca de sal.",
+          "vi": "Một nhúm muối.",
+          "en": "A pinch of salt."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.gramo",
+      "conceptId": "zh-ke-7",
+      "word": "gramo",
+      "vi": "gam",
+      "en": "gram",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Cien gramos de queso.",
+          "vi": "Một trăm gam phô mai.",
+          "en": "A hundred grams of cheese."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.litro",
+      "conceptId": "es-a2-litro",
+      "word": "litro",
+      "vi": "lít",
+      "en": "litre",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Un litro de leche.",
+          "vi": "Một lít sữa.",
+          "en": "A litre of milk."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.crudo",
+      "conceptId": "es-a2-crudo",
+      "word": "crudo",
+      "vi": "sống, chưa nấu",
+      "en": "raw",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El pescado está crudo.",
+          "vi": "Cá còn sống.",
+          "en": "The fish is raw."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.cocido",
+      "conceptId": "es-a2-cocido",
+      "word": "cocido",
+      "vi": "đã luộc, chín",
+      "en": "boiled, cooked",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Añade el arroz cocido.",
+          "vi": "Cho cơm đã nấu.",
+          "en": "Add the cooked rice."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.frito",
+      "conceptId": "es-a2-frito",
+      "word": "frito",
+      "vi": "chiên",
+      "en": "fried",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me gustan los huevos fritos.",
+          "vi": "Tôi thích trứng chiên.",
+          "en": "I like fried eggs."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.asado",
+      "conceptId": "es-a2-asado",
+      "word": "asado",
+      "vi": "nướng",
+      "en": "roasted",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El pollo asado está listo.",
+          "vi": "Gà nướng xong.",
+          "en": "The roast chicken is ready."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.sabroso",
+      "conceptId": "es-a2-sabroso",
+      "word": "sabroso",
+      "vi": "đậm đà, ngon",
+      "en": "tasty",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Un plato muy sabroso.",
+          "vi": "Món rất đậm đà.",
+          "en": "A very tasty dish."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.salado",
+      "conceptId": "zh-xian-2",
+      "word": "salado",
+      "vi": "mặn",
+      "en": "salty",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La sopa está salada.",
+          "vi": "Súp mặn.",
+          "en": "The soup is salty."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.soso",
+      "conceptId": "es-a2-soso",
+      "word": "soso",
+      "vi": "nhạt",
+      "en": "bland",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Está un poco soso.",
+          "vi": "Hơi nhạt.",
+          "en": "It is a bit bland."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.amargo",
+      "conceptId": "zh-ku-2",
+      "word": "amargo",
+      "vi": "đắng",
+      "en": "bitter",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El café es amargo.",
+          "vi": "Cà phê đắng.",
+          "en": "Coffee is bitter."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.sabor",
+      "conceptId": "es-a2-sabor",
+      "word": "sabor",
+      "vi": "hương vị",
+      "en": "flavour",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tiene sabor a limón.",
+          "vi": "Có vị chanh.",
+          "en": "It tastes of lemon."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.olor",
+      "conceptId": "es-a2-olor",
+      "word": "olor",
+      "vi": "mùi",
+      "en": "smell",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¡Qué buen olor!",
+          "vi": "Thơm quá!",
+          "en": "What a lovely smell!"
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.girar",
+      "conceptId": "es-a2-girar",
+      "word": "girar",
+      "vi": "rẽ, xoay",
+      "en": "to turn",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Gira a la derecha.",
+          "vi": "Rẽ phải.",
+          "en": "Turn right."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "giro",
+          "giras",
+          "gira",
+          "giramos",
+          "giráis",
+          "giran"
+        ],
+        "indefinido": [
+          "giré",
+          "giraste",
+          "giró",
+          "giramos",
+          "girasteis",
+          "giraron"
+        ],
+        "imperfecto": [
+          "giraba",
+          "girabas",
+          "giraba",
+          "girábamos",
+          "girabais",
+          "giraban"
+        ],
+        "perfecto": [
+          "he girado",
+          "has girado",
+          "ha girado",
+          "hemos girado",
+          "habéis girado",
+          "han girado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.seguir-recto",
+      "conceptId": "es-a2-seguir-recto",
+      "word": "seguir recto",
+      "vi": "đi thẳng",
+      "en": "to go straight on",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Sigue recto hasta la plaza.",
+          "vi": "Đi thẳng tới quảng trường.",
+          "en": "Go straight on to the square."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.cruce",
+      "conceptId": "zh-shizilukou",
+      "word": "cruce",
+      "vi": "ngã tư",
+      "en": "crossroads",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "En el cruce, gira a la izquierda.",
+          "vi": "Tới ngã tư rẽ trái.",
+          "en": "At the crossroads, turn left."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.semaforo",
+      "conceptId": "es-a2-semaforo",
+      "word": "semáforo",
+      "vi": "đèn giao thông",
+      "en": "traffic lights",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Para en el semáforo.",
+          "vi": "Dừng ở đèn đỏ.",
+          "en": "Stop at the lights."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.rotonda",
+      "conceptId": "es-a2-rotonda",
+      "word": "rotonda",
+      "vi": "vòng xuyến",
+      "en": "roundabout",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Toma la segunda salida de la rotonda.",
+          "vi": "Ra lối thứ hai ở vòng xuyến.",
+          "en": "Take the second exit at the roundabout."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.manzana-de-casas",
+      "conceptId": "es-a2-manzana-de-casas",
+      "word": "manzana de casas",
+      "vi": "dãy phố, ô phố",
+      "en": "block (of houses)",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Está a dos manzanas de casas.",
+          "vi": "Cách đây hai dãy nhà.",
+          "en": "It is two blocks away."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.paso-de-peatones",
+      "conceptId": "es-a2-paso-de-peatones",
+      "word": "paso de peatones",
+      "vi": "vạch qua đường",
+      "en": "zebra crossing",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Cruza por el paso de peatones.",
+          "vi": "Qua đường ở vạch.",
+          "en": "Cross at the zebra crossing."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.indicar",
+      "conceptId": "es-a2-indicar",
+      "word": "indicar",
+      "vi": "chỉ dẫn",
+      "en": "to indicate, to show",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¿Me puede indicar el camino?",
+          "vi": "Chỉ đường giúp tôi được không?",
+          "en": "Could you show me the way?"
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "indico",
+          "indicas",
+          "indica",
+          "indicamos",
+          "indicáis",
+          "indican"
+        ],
+        "indefinido": [
+          "indiqué",
+          "indicaste",
+          "indicó",
+          "indicamos",
+          "indicasteis",
+          "indicaron"
+        ],
+        "imperfecto": [
+          "indicaba",
+          "indicabas",
+          "indicaba",
+          "indicábamos",
+          "indicabais",
+          "indicaban"
+        ],
+        "perfecto": [
+          "he indicado",
+          "has indicado",
+          "ha indicado",
+          "hemos indicado",
+          "habéis indicado",
+          "han indicado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.senyal",
+      "conceptId": "es-a2-senyal",
+      "word": "señal",
+      "vi": "biển báo; tín hiệu",
+      "en": "sign; signal",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Sigue las señales.",
+          "vi": "Đi theo biển báo.",
+          "en": "Follow the signs."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.orilla",
+      "conceptId": "es-a2-orilla",
+      "word": "orilla",
+      "vi": "bờ (sông, biển)",
+      "en": "bank, shore",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Camina por la orilla del río.",
+          "vi": "Đi dọc bờ sông.",
+          "en": "Walk along the river bank."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.instrucciones",
+      "conceptId": "es-a2-instrucciones",
+      "word": "instrucciones",
+      "vi": "hướng dẫn",
+      "en": "instructions",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Lee las instrucciones.",
+          "vi": "Đọc hướng dẫn đi.",
+          "en": "Read the instructions."
+        }
+      ],
+      "needsReview": true,
+      "article": "las",
+      "gender": "f"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.a2.g.imperativo-tu",
+      "title": {
+        "vi": "Mệnh lệnh khẳng định với tú",
+        "en": "The affirmative tú imperative"
+      },
+      "pattern": "động từ ngôi él hiện tại: habla · come · escribe",
+      "explain": {
+        "vi": "Mệnh lệnh thân mật giống ngôi thứ ba số ít. Giữ nguyên đổi nguyên âm: cierra, sirve, remueve.",
+        "en": "Same form as the third person singular."
+      },
+      "examples": [
+        {
+          "text": "Corta la cebolla y añade el ajo.",
+          "vi": "Thái hành rồi cho tỏi.",
+          "en": "Chop the onion and add the garlic."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": " los ingredientes.",
+          "answer": "Mezcla",
+          "options": [
+            "Mezcla",
+            "Mezclas",
+            "Mezclo"
+          ],
+          "vi": "Trộn nguyên liệu đi.",
+          "en": "Mix the ingredients."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": " la sopa caliente.",
+          "answer": "Sirve",
+          "options": [
+            "Sirve",
+            "Servi",
+            "Servir"
+          ],
+          "vi": "Dọn súp khi nóng.",
+          "en": "Serve the soup hot."
+        },
+        {
+          "type": "order",
+          "text": "Gira a la izquierda en el semáforo.",
+          "vi": "Rẽ trái ở đèn giao thông.",
+          "en": "Turn left at the lights."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.g.imperativo-irregular",
+      "title": {
+        "vi": "Tám mệnh lệnh bất quy tắc",
+        "en": "Irregular tú commands"
+      },
+      "pattern": "decir → di · hacer → haz · ir → ve · poner → pon · salir → sal · ser → sé · tener → ten · venir → ven",
+      "explain": {
+        "vi": "Tám từ ngắn này cần thuộc lòng.",
+        "en": "Eight short irregular commands."
+      },
+      "examples": [
+        {
+          "text": "Pon la mesa y ven a cenar.",
+          "vi": "Dọn bàn rồi ra ăn tối.",
+          "en": "Set the table and come to dinner."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": " la cama, por favor.",
+          "answer": "Haz",
+          "options": [
+            "Haz",
+            "Hace",
+            "Hacer"
+          ],
+          "vi": "Dọn giường đi.",
+          "en": "Make the bed, please."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": " cuidado con el horno.",
+          "answer": "Ten",
+          "options": [
+            "Ten",
+            "Tiene",
+            "Tenes"
+          ],
+          "vi": "Cẩn thận cái lò.",
+          "en": "Be careful with the oven."
+        },
+        {
+          "type": "order",
+          "text": "Sal de casa antes de las ocho.",
+          "vi": "Ra khỏi nhà trước tám giờ.",
+          "en": "Leave home before eight."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.g.imperativo-usted",
+      "title": {
+        "vi": "Mệnh lệnh lịch sự với usted",
+        "en": "Polite commands with usted"
+      },
+      "pattern": "-ar → -e (hable) · -er/-ir → -a (coma, escriba)",
+      "explain": {
+        "vi": "Đổi nguyên âm đuôi: hablar → hable, comer → coma. Dùng khi nói lịch sự (chỉ đường cho người lạ).",
+        "en": "Swap the ending vowel for polite commands."
+      },
+      "examples": [
+        {
+          "text": "Siga recto y gire a la derecha.",
+          "vi": "Ông/bà đi thẳng rồi rẽ phải.",
+          "en": "Go straight on and turn right."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Por favor, ",
+          "after": " un momento.",
+          "answer": "espere",
+          "options": [
+            "espere",
+            "espera",
+            "esperas"
+          ],
+          "vi": "Xin chờ một lát.",
+          "en": "Please wait a moment."
+        },
+        {
+          "type": "order",
+          "text": "Cruce la calle por el paso de peatones.",
+          "vi": "Qua đường ở vạch dành cho người đi bộ.",
+          "en": "Cross at the zebra crossing."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.a2.r.tortilla",
+      "title": {
+        "vi": "Bài đọc: Làm trứng chiên khoai",
+        "en": "Reading: Making a Spanish omelette"
+      },
+      "lines": [
+        {
+          "text": "Pela las patatas y córtalas en trozos finos.",
+          "vi": "Gọt khoai rồi thái lát mỏng.",
+          "en": "Peel the potatoes and cut them thinly."
+        },
+        {
+          "text": "Fríelas en aceite con un poco de cebolla.",
+          "vi": "Chiên khoai với dầu và chút hành.",
+          "en": "Fry them in oil with a little onion."
+        },
+        {
+          "text": "Bate los huevos en un cuenco y añade las patatas.",
+          "vi": "Đánh trứng trong tô rồi cho khoai vào.",
+          "en": "Beat the eggs in a bowl and add the potatoes."
+        },
+        {
+          "text": "Echa todo en la sartén y dale la vuelta con cuidado.",
+          "vi": "Đổ vào chảo rồi lật cẩn thận.",
+          "en": "Pour it into the pan and turn it over carefully."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Khoai được làm gì trước?",
+            "en": "What happens to the potatoes first?"
+          },
+          "options": [
+            {
+              "vi": "Gọt và thái",
+              "en": "Peeled and cut"
+            },
+            {
+              "vi": "Luộc",
+              "en": "Boiled"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Trứng đánh ở đâu?",
+            "en": "Where are the eggs beaten?"
+          },
+          "options": [
+            {
+              "vi": "Trong tô",
+              "en": "In a bowl"
+            },
+            {
+              "vi": "Trong nồi",
+              "en": "In a pot"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

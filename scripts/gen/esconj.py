@@ -18,18 +18,22 @@ IRR_PRESENT = {
     'reír': 'río ríes ríe reímos reís ríen', 'sonreír': 'sonrío sonríes sonríe sonreímos sonreís sonríen',
     'enviar': 'envío envías envía enviamos enviáis envían', 'esquiar': 'esquío esquías esquía esquiamos esquiáis esquían',
     'oler': 'huelo hueles huele olemos oléis huelen', 'jugar': 'juego juegas juega jugamos jugáis juegan',
+    'freír': 'frío fríes fríe freímos freís fríen', 'enfriar': 'enfrío enfrías enfría enfriamos enfriáis enfrían',
+    'prohibir': 'prohíbo prohíbes prohíbe prohibimos prohibís prohíben', 'torcer': 'tuerzo tuerces tuerce torcemos torcéis tuercen',
     'reunirse': 'reúno reúnes reúne reunimos reunís reúnen', 'reunir': 'reúno reúnes reúne reunimos reunís reúnen',
 }
 IRR_PAST = {
     'ser': 'fui fuiste fue fuimos fuisteis fueron', 'ir': 'fui fuiste fue fuimos fuisteis fueron', 'dar': 'di diste dio dimos disteis dieron',
     'ver': 'vi viste vio vimos visteis vieron', 'hacer': 'hice hiciste hizo hicimos hicisteis hicieron',
+    'freír': 'freí freíste frio freímos freísteis frieron',
     'reír': 'reí reíste rio reímos reísteis rieron', 'sonreír': 'sonreí sonreíste sonrió sonreímos sonreísteis sonrieron',
 }
 # Gốc mạnh: thân + e, iste, o, imos, isteis, ieron
 STRONG = {'estar': 'estuv', 'tener': 'tuv', 'poder': 'pud', 'poner': 'pus', 'venir': 'vin', 'querer': 'quis', 'saber': 'sup', 'andar': 'anduv',
           'decir': 'dij', 'traer': 'traj', 'conducir': 'conduj', 'traducir': 'traduj', 'producir': 'produj', 'reducir': 'reduj'}
 PARTICIPLE = {'hacer': 'hecho', 'decir': 'dicho', 'ver': 'visto', 'poner': 'puesto', 'volver': 'vuelto', 'devolver': 'devuelto', 'escribir': 'escrito',
-              'abrir': 'abierto', 'morir': 'muerto', 'romper': 'roto', 'descubrir': 'descubierto', 'resolver': 'resuelto', 'ir': 'ido'}
+              'abrir': 'abierto', 'morir': 'muerto', 'romper': 'roto', 'descubrir': 'descubierto', 'resolver': 'resuelto', 'ir': 'ido',
+              'envolver': 'envuelto', 'freír': 'frito'}
 # Động từ ghép chia theo động từ gốc
 COMPOUND = {'mantener': 'tener', 'obtener': 'tener', 'contener': 'tener', 'proponer': 'poner', 'suponer': 'poner', 'componer': 'poner'}
 
@@ -146,4 +150,9 @@ if __name__ == '__main__':
     check('ser', 'imperfecto', 'era eras era éramos erais eran')
     check('volver', 'perfecto', 'he vuelto has vuelto ha vuelto hemos vuelto habéis vuelto han vuelto', 'ue')
     check('ducharse', 'indefinido', 'me duché te duchaste se duchó nos duchamos os duchasteis se ducharon')
+    check('torcerse', 'presente', 'me tuerzo te tuerces se tuerce nos torcemos os torcéis se tuercen', 'ue')
+    check('envolver', 'perfecto', 'he envuelto has envuelto ha envuelto hemos envuelto habéis envuelto han envuelto', 'ue')
+    check('freír', 'imperfecto', 'freía freías freía freíamos freíais freían')
+    check('enfriarse', 'indefinido', 'me enfrié te enfriaste se enfrió nos enfriamos os enfriasteis se enfriaron')
+    check('prohibir', 'indefinido', 'prohibí prohibiste prohibió prohibimos prohibisteis prohibieron')
     print('OK')

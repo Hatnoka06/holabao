@@ -1,0 +1,1471 @@
+{
+  "id": "es.a2.u12",
+  "lang": "es",
+  "level": "A2",
+  "unit": 12,
+  "title": {
+    "vi": "Dự định và lời mời",
+    "en": "Plans and invitations"
+  },
+  "words": [
+    {
+      "id": "es.a2.plan",
+      "conceptId": "zh-jihua",
+      "word": "plan",
+      "vi": "kế hoạch",
+      "en": "plan",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¿Tienes planes para hoy?",
+          "vi": "Hôm nay bạn có kế hoạch gì?",
+          "en": "Do you have plans today?"
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.proposito",
+      "conceptId": "es-a2-proposito",
+      "word": "propósito",
+      "vi": "quyết tâm, mục đích",
+      "en": "resolution, aim",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi propósito es leer más.",
+          "vi": "Mình quyết đọc nhiều hơn.",
+          "en": "My resolution is to read more."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.suenyo",
+      "conceptId": "es-a2-suenyo",
+      "word": "sueño",
+      "vi": "giấc mơ; cơn buồn ngủ",
+      "en": "dream; sleepiness",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi sueño es viajar.",
+          "vi": "Mơ ước của tôi là đi du lịch.",
+          "en": "My dream is to travel."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.meta",
+      "conceptId": "zh-mubiao",
+      "word": "meta",
+      "vi": "mục tiêu",
+      "en": "goal",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi meta es aprobar el DELE.",
+          "vi": "Mục tiêu là đỗ DELE.",
+          "en": "My goal is to pass the DELE."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.futuro",
+      "conceptId": "zh-jianglai",
+      "word": "futuro",
+      "vi": "tương lai",
+      "en": "future",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Pienso en el futuro.",
+          "vi": "Tôi nghĩ về tương lai.",
+          "en": "I think about the future."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.pasado-manyana",
+      "conceptId": "zh-houtian",
+      "word": "pasado mañana",
+      "vi": "ngày kia",
+      "en": "the day after tomorrow",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Nos vemos pasado mañana.",
+          "vi": "Hẹn ngày kia.",
+          "en": "See you the day after tomorrow."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.algun-dia",
+      "conceptId": "es-a2-algun-dia",
+      "word": "algún día",
+      "vi": "một ngày nào đó",
+      "en": "some day",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Algún día visitaré Perú.",
+          "vi": "Một ngày nào đó tôi sẽ đến Peru.",
+          "en": "Some day I will visit Peru."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.a-lo-mejor",
+      "conceptId": "maybe",
+      "word": "a lo mejor",
+      "vi": "biết đâu, có lẽ",
+      "en": "maybe",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "A lo mejor llueve.",
+          "vi": "Biết đâu trời mưa.",
+          "en": "Maybe it will rain."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.seguramente",
+      "conceptId": "es-a2-seguramente",
+      "word": "seguramente",
+      "vi": "chắc là",
+      "en": "probably",
+      "pos": "adverb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Seguramente llegará tarde.",
+          "vi": "Chắc là anh ấy đến muộn.",
+          "en": "He will probably be late."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.por-supuesto",
+      "conceptId": "zh-dangran",
+      "word": "por supuesto",
+      "vi": "dĩ nhiên",
+      "en": "of course",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Por supuesto que sí.",
+          "vi": "Dĩ nhiên rồi.",
+          "en": "Of course."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.de-acuerdo",
+      "conceptId": "es-a2-de-acuerdo",
+      "word": "de acuerdo",
+      "vi": "đồng ý",
+      "en": "agreed",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "De acuerdo, nos vemos.",
+          "vi": "Được, hẹn gặp.",
+          "en": "All right, see you."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.invitacion",
+      "conceptId": "es-a2-invitacion",
+      "word": "invitación",
+      "vi": "lời mời",
+      "en": "invitation",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Gracias por la invitación.",
+          "vi": "Cảm ơn lời mời.",
+          "en": "Thanks for the invitation."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.aceptar",
+      "conceptId": "zh-jieshou",
+      "word": "aceptar",
+      "vi": "nhận lời, chấp nhận",
+      "en": "to accept",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Acepté la invitación.",
+          "vi": "Tôi nhận lời.",
+          "en": "I accepted the invitation."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "acepto",
+          "aceptas",
+          "acepta",
+          "aceptamos",
+          "aceptáis",
+          "aceptan"
+        ],
+        "indefinido": [
+          "acepté",
+          "aceptaste",
+          "aceptó",
+          "aceptamos",
+          "aceptasteis",
+          "aceptaron"
+        ],
+        "imperfecto": [
+          "aceptaba",
+          "aceptabas",
+          "aceptaba",
+          "aceptábamos",
+          "aceptabais",
+          "aceptaban"
+        ],
+        "perfecto": [
+          "he aceptado",
+          "has aceptado",
+          "ha aceptado",
+          "hemos aceptado",
+          "habéis aceptado",
+          "han aceptado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.rechazar",
+      "conceptId": "es-a2-rechazar",
+      "word": "rechazar",
+      "vi": "từ chối",
+      "en": "to refuse, to reject",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "No quiero rechazar la oferta.",
+          "vi": "Tôi không muốn từ chối.",
+          "en": "I do not want to turn down the offer."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "rechazo",
+          "rechazas",
+          "rechaza",
+          "rechazamos",
+          "rechazáis",
+          "rechazan"
+        ],
+        "indefinido": [
+          "rechacé",
+          "rechazaste",
+          "rechazó",
+          "rechazamos",
+          "rechazasteis",
+          "rechazaron"
+        ],
+        "imperfecto": [
+          "rechazaba",
+          "rechazabas",
+          "rechazaba",
+          "rechazábamos",
+          "rechazabais",
+          "rechazaban"
+        ],
+        "perfecto": [
+          "he rechazado",
+          "has rechazado",
+          "ha rechazado",
+          "hemos rechazado",
+          "habéis rechazado",
+          "han rechazado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.proponer",
+      "conceptId": "es-a2-proponer",
+      "word": "proponer",
+      "vi": "đề nghị",
+      "en": "to suggest",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Propongo ir a la playa.",
+          "vi": "Tôi đề nghị đi biển.",
+          "en": "I suggest going to the beach."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "propongo",
+          "propones",
+          "propone",
+          "proponemos",
+          "proponéis",
+          "proponen"
+        ],
+        "indefinido": [
+          "propuse",
+          "propusiste",
+          "propuso",
+          "propusimos",
+          "propusisteis",
+          "propusieron"
+        ],
+        "imperfecto": [
+          "proponía",
+          "proponías",
+          "proponía",
+          "proponíamos",
+          "proponíais",
+          "proponían"
+        ],
+        "perfecto": [
+          "he propuesto",
+          "has propuesto",
+          "ha propuesto",
+          "hemos propuesto",
+          "habéis propuesto",
+          "han propuesto"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.apetecer",
+      "conceptId": "es-a2-apetecer",
+      "word": "apetecer",
+      "vi": "thấy muốn",
+      "en": "to feel like",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¿Te apetece un helado?",
+          "vi": "Bạn muốn ăn kem không?",
+          "en": "Do you fancy an ice cream?"
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "apetezco",
+          "apeteces",
+          "apetece",
+          "apetecemos",
+          "apetecéis",
+          "apetecen"
+        ],
+        "indefinido": [
+          "apetecí",
+          "apeteciste",
+          "apeteció",
+          "apetecimos",
+          "apetecisteis",
+          "apetecieron"
+        ],
+        "imperfecto": [
+          "apetecía",
+          "apetecías",
+          "apetecía",
+          "apetecíamos",
+          "apetecíais",
+          "apetecían"
+        ],
+        "perfecto": [
+          "he apetecido",
+          "has apetecido",
+          "ha apetecido",
+          "hemos apetecido",
+          "habéis apetecido",
+          "han apetecido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.venir-bien",
+      "conceptId": "es-a2-venir-bien",
+      "word": "venir bien",
+      "vi": "tiện, hợp",
+      "en": "to suit (time)",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¿Te viene bien el jueves?",
+          "vi": "Thứ Năm tiện không?",
+          "en": "Does Thursday suit you?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.estar-ocupado",
+      "conceptId": "es-a2-estar-ocupado",
+      "word": "estar ocupado",
+      "vi": "đang bận",
+      "en": "to be busy",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Voy a estar ocupado.",
+          "vi": "Mình sẽ bận.",
+          "en": "I am going to be busy."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.confirmar",
+      "conceptId": "es-a2-confirmar",
+      "word": "confirmar",
+      "vi": "xác nhận",
+      "en": "to confirm",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Confirma antes del viernes.",
+          "vi": "Xác nhận trước thứ Sáu.",
+          "en": "Confirm before Friday."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "confirmo",
+          "confirmas",
+          "confirma",
+          "confirmamos",
+          "confirmáis",
+          "confirman"
+        ],
+        "indefinido": [
+          "confirmé",
+          "confirmaste",
+          "confirmó",
+          "confirmamos",
+          "confirmasteis",
+          "confirmaron"
+        ],
+        "imperfecto": [
+          "confirmaba",
+          "confirmabas",
+          "confirmaba",
+          "confirmábamos",
+          "confirmabais",
+          "confirmaban"
+        ],
+        "perfecto": [
+          "he confirmado",
+          "has confirmado",
+          "ha confirmado",
+          "hemos confirmado",
+          "habéis confirmado",
+          "han confirmado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.avisar",
+      "conceptId": "es-a2-avisar",
+      "word": "avisar",
+      "vi": "báo cho biết",
+      "en": "to let know",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Avísame si llegas tarde.",
+          "vi": "Đến muộn thì báo mình.",
+          "en": "Let me know if you are late."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "aviso",
+          "avisas",
+          "avisa",
+          "avisamos",
+          "avisáis",
+          "avisan"
+        ],
+        "indefinido": [
+          "avisé",
+          "avisaste",
+          "avisó",
+          "avisamos",
+          "avisasteis",
+          "avisaron"
+        ],
+        "imperfecto": [
+          "avisaba",
+          "avisabas",
+          "avisaba",
+          "avisábamos",
+          "avisabais",
+          "avisaban"
+        ],
+        "perfecto": [
+          "he avisado",
+          "has avisado",
+          "ha avisado",
+          "hemos avisado",
+          "habéis avisado",
+          "han avisado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.aplazar",
+      "conceptId": "zh-tuichi",
+      "word": "aplazar",
+      "vi": "hoãn lại",
+      "en": "to postpone",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Aplazaron la reunión.",
+          "vi": "Họ hoãn họp.",
+          "en": "They postponed the meeting."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "aplazo",
+          "aplazas",
+          "aplaza",
+          "aplazamos",
+          "aplazáis",
+          "aplazan"
+        ],
+        "indefinido": [
+          "aplacé",
+          "aplazaste",
+          "aplazó",
+          "aplazamos",
+          "aplazasteis",
+          "aplazaron"
+        ],
+        "imperfecto": [
+          "aplazaba",
+          "aplazabas",
+          "aplazaba",
+          "aplazábamos",
+          "aplazabais",
+          "aplazaban"
+        ],
+        "perfecto": [
+          "he aplazado",
+          "has aplazado",
+          "ha aplazado",
+          "hemos aplazado",
+          "habéis aplazado",
+          "han aplazado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.anular",
+      "conceptId": "es-a2-anular",
+      "word": "anular",
+      "vi": "hủy bỏ",
+      "en": "to call off",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tuve que anular la cita.",
+          "vi": "Tôi phải hủy hẹn.",
+          "en": "I had to call off the appointment."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "anulo",
+          "anulas",
+          "anula",
+          "anulamos",
+          "anuláis",
+          "anulan"
+        ],
+        "indefinido": [
+          "anulé",
+          "anulaste",
+          "anuló",
+          "anulamos",
+          "anulasteis",
+          "anularon"
+        ],
+        "imperfecto": [
+          "anulaba",
+          "anulabas",
+          "anulaba",
+          "anulábamos",
+          "anulabais",
+          "anulaban"
+        ],
+        "perfecto": [
+          "he anulado",
+          "has anulado",
+          "ha anulado",
+          "hemos anulado",
+          "habéis anulado",
+          "han anulado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.reunirse",
+      "conceptId": "es-a2-reunirse",
+      "word": "reunirse",
+      "vi": "họp mặt",
+      "en": "to get together",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Nos reunimos los domingos.",
+          "vi": "Chủ nhật chúng tôi họp mặt.",
+          "en": "We get together on Sundays."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me reúno",
+          "te reúnes",
+          "se reúne",
+          "nos reunimos",
+          "os reunís",
+          "se reúnen"
+        ],
+        "indefinido": [
+          "me reuní",
+          "te reuniste",
+          "se reunió",
+          "nos reunimos",
+          "os reunisteis",
+          "se reunieron"
+        ],
+        "imperfecto": [
+          "me reunía",
+          "te reunías",
+          "se reunía",
+          "nos reuníamos",
+          "os reuníais",
+          "se reunían"
+        ],
+        "perfecto": [
+          "me he reunido",
+          "te has reunido",
+          "se ha reunido",
+          "nos hemos reunido",
+          "os habéis reunido",
+          "se han reunido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.barbacoa",
+      "conceptId": "es-a2-barbacoa",
+      "word": "barbacoa",
+      "vi": "tiệc nướng ngoài trời",
+      "en": "barbecue",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Haremos una barbacoa.",
+          "vi": "Chúng tôi sẽ nướng ngoài trời.",
+          "en": "We will have a barbecue."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.festival",
+      "conceptId": "zh-jieri",
+      "word": "festival",
+      "vi": "lễ hội, liên hoan",
+      "en": "festival",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Hay un festival de música.",
+          "vi": "Có liên hoan âm nhạc.",
+          "en": "There is a music festival."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.feria",
+      "conceptId": "es-a2-feria",
+      "word": "feria",
+      "vi": "hội chợ, lễ hội phố",
+      "en": "fair",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La feria empieza en abril.",
+          "vi": "Hội bắt đầu tháng Tư.",
+          "en": "The fair starts in April."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.desfile",
+      "conceptId": "es-a2-desfile",
+      "word": "desfile",
+      "vi": "diễu hành",
+      "en": "parade",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Vimos el desfile.",
+          "vi": "Chúng tôi xem diễu hành.",
+          "en": "We watched the parade."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.fuegos-artificiales",
+      "conceptId": "es-a2-fuegos-artificiales",
+      "word": "fuegos artificiales",
+      "vi": "pháo hoa",
+      "en": "fireworks",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Hay fuegos artificiales a las doce.",
+          "vi": "Nửa đêm có pháo hoa.",
+          "en": "There are fireworks at midnight."
+        }
+      ],
+      "needsReview": true,
+      "article": "los",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.acampar",
+      "conceptId": "es-a2-acampar",
+      "word": "acampar",
+      "vi": "cắm trại",
+      "en": "to camp",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Vamos a acampar en la montaña.",
+          "vi": "Chúng tôi sẽ cắm trại trên núi.",
+          "en": "We are going to camp in the mountains."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "acampo",
+          "acampas",
+          "acampa",
+          "acampamos",
+          "acampáis",
+          "acampan"
+        ],
+        "indefinido": [
+          "acampé",
+          "acampaste",
+          "acampó",
+          "acampamos",
+          "acampasteis",
+          "acamparon"
+        ],
+        "imperfecto": [
+          "acampaba",
+          "acampabas",
+          "acampaba",
+          "acampábamos",
+          "acampabais",
+          "acampaban"
+        ],
+        "perfecto": [
+          "he acampado",
+          "has acampado",
+          "ha acampado",
+          "hemos acampado",
+          "habéis acampado",
+          "han acampado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.tienda-de-campanya",
+      "conceptId": "es-a2-tienda-de-campanya",
+      "word": "tienda de campaña",
+      "vi": "lều trại",
+      "en": "tent",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Llevo la tienda de campaña.",
+          "vi": "Tôi mang lều.",
+          "en": "I will bring the tent."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.saco-de-dormir",
+      "conceptId": "es-a2-saco-de-dormir",
+      "word": "saco de dormir",
+      "vi": "túi ngủ",
+      "en": "sleeping bag",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "No olvides el saco de dormir.",
+          "vi": "Đừng quên túi ngủ.",
+          "en": "Do not forget your sleeping bag."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.linterna",
+      "conceptId": "es-a2-linterna",
+      "word": "linterna",
+      "vi": "đèn pin",
+      "en": "torch",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Necesitamos una linterna.",
+          "vi": "Cần đèn pin.",
+          "en": "We need a torch."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.voluntad",
+      "conceptId": "es-a2-voluntad",
+      "word": "voluntad",
+      "vi": "ý chí",
+      "en": "will, willpower",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tiene mucha voluntad.",
+          "vi": "Anh ấy rất có ý chí.",
+          "en": "He has great willpower."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.intentar",
+      "conceptId": "es-a2-intentar",
+      "word": "intentar",
+      "vi": "cố gắng, thử",
+      "en": "to try",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Voy a intentar hablar más.",
+          "vi": "Mình sẽ cố nói nhiều hơn.",
+          "en": "I will try to speak more."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "intento",
+          "intentas",
+          "intenta",
+          "intentamos",
+          "intentáis",
+          "intentan"
+        ],
+        "indefinido": [
+          "intenté",
+          "intentaste",
+          "intentó",
+          "intentamos",
+          "intentasteis",
+          "intentaron"
+        ],
+        "imperfecto": [
+          "intentaba",
+          "intentabas",
+          "intentaba",
+          "intentábamos",
+          "intentabais",
+          "intentaban"
+        ],
+        "perfecto": [
+          "he intentado",
+          "has intentado",
+          "ha intentado",
+          "hemos intentado",
+          "habéis intentado",
+          "han intentado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.conseguir",
+      "conceptId": "es-a2-conseguir",
+      "word": "conseguir",
+      "vi": "đạt được",
+      "en": "to achieve, to get",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Quiero conseguir el nivel B1.",
+          "vi": "Tôi muốn đạt B1.",
+          "en": "I want to reach B1."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "consigo",
+          "consigues",
+          "consigue",
+          "conseguimos",
+          "conseguís",
+          "consiguen"
+        ],
+        "indefinido": [
+          "conseguí",
+          "conseguiste",
+          "consiguió",
+          "conseguimos",
+          "conseguisteis",
+          "consiguieron"
+        ],
+        "imperfecto": [
+          "conseguía",
+          "conseguías",
+          "conseguía",
+          "conseguíamos",
+          "conseguíais",
+          "conseguían"
+        ],
+        "perfecto": [
+          "he conseguido",
+          "has conseguido",
+          "ha conseguido",
+          "hemos conseguido",
+          "habéis conseguido",
+          "han conseguido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.lograr",
+      "conceptId": "es-a2-lograr",
+      "word": "lograr",
+      "vi": "đạt được, làm được",
+      "en": "to manage to",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Logré dormir.",
+          "vi": "Tôi đã ngủ được.",
+          "en": "I managed to sleep."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "logro",
+          "logras",
+          "logra",
+          "logramos",
+          "lográis",
+          "logran"
+        ],
+        "indefinido": [
+          "logré",
+          "lograste",
+          "logró",
+          "logramos",
+          "lograsteis",
+          "lograron"
+        ],
+        "imperfecto": [
+          "lograba",
+          "lograbas",
+          "lograba",
+          "lográbamos",
+          "lograbais",
+          "lograban"
+        ],
+        "perfecto": [
+          "he logrado",
+          "has logrado",
+          "ha logrado",
+          "hemos logrado",
+          "habéis logrado",
+          "han logrado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.mejorar-el-nivel",
+      "conceptId": "es-a2-mejorar-el-nivel",
+      "word": "mejorar el nivel",
+      "vi": "nâng trình độ",
+      "en": "to improve one's level",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Quiero mejorar el nivel.",
+          "vi": "Tôi muốn nâng trình độ.",
+          "en": "I want to improve my level."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.practicar-a-diario",
+      "conceptId": "es-a2-practicar-a-diario",
+      "word": "practicar a diario",
+      "vi": "luyện hằng ngày",
+      "en": "to practise daily",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Hay que practicar a diario.",
+          "vi": "Phải luyện hằng ngày.",
+          "en": "One has to practise daily."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.nivel",
+      "conceptId": "es-a2-nivel",
+      "word": "nivel",
+      "vi": "trình độ, mức",
+      "en": "level",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¿Qué nivel tienes?",
+          "vi": "Trình độ bạn tới đâu?",
+          "en": "What level are you?"
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.esperar-con-ganas",
+      "conceptId": "es-a2-esperar-con-ganas",
+      "word": "esperar con ganas",
+      "vi": "mong đợi",
+      "en": "to look forward to",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Espero con ganas las vacaciones.",
+          "vi": "Tôi mong kỳ nghỉ.",
+          "en": "I am looking forward to the holidays."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.ganas",
+      "conceptId": "es-a2-ganas",
+      "word": "ganas",
+      "vi": "sự muốn, hứng",
+      "en": "desire, urge",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tengo ganas de verte.",
+          "vi": "Mình muốn gặp bạn.",
+          "en": "I am keen to see you."
+        }
+      ],
+      "needsReview": true,
+      "article": "las",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.ilusion",
+      "conceptId": "es-a2-ilusion",
+      "word": "ilusión",
+      "vi": "niềm háo hức",
+      "en": "excitement, hope",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me hace mucha ilusión.",
+          "vi": "Mình háo hức lắm.",
+          "en": "I am really excited."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.suerte-en-el-examen",
+      "conceptId": "es-a2-suerte-en-el-examen",
+      "word": "suerte en el examen",
+      "vi": "chúc thi tốt",
+      "en": "good luck in the exam",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¡Mucha suerte en el examen!",
+          "vi": "Chúc thi tốt!",
+          "en": "Good luck in the exam!"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.ojala",
+      "conceptId": "es-a2-ojala",
+      "word": "ojalá",
+      "vi": "mong sao",
+      "en": "hopefully",
+      "pos": "adverb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Ojalá haga sol.",
+          "vi": "Mong trời nắng.",
+          "en": "I hope it is sunny."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.cambiar-de-idea",
+      "conceptId": "es-a2-cambiar-de-idea",
+      "word": "cambiar de idea",
+      "vi": "đổi ý",
+      "en": "to change one's mind",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "He cambiado de idea.",
+          "vi": "Mình đổi ý rồi.",
+          "en": "I have changed my mind."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.tener-pensado",
+      "conceptId": "es-a2-tener-pensado",
+      "word": "tener pensado",
+      "vi": "đã tính",
+      "en": "to have in mind",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tengo pensado mudarme.",
+          "vi": "Mình tính chuyển nhà.",
+          "en": "I have been thinking of moving."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.a2.g.ir-a",
+      "title": {
+        "vi": "Ir a + nguyên mẫu: sắp, định",
+        "en": "Ir a + infinitive"
+      },
+      "pattern": "voy, vas, va, vamos, vais, van + a + inf",
+      "explain": {
+        "vi": "Cách đơn giản nhất để nói tương lai gần và dự định.",
+        "en": "The near future."
+      },
+      "examples": [
+        {
+          "text": "Vamos a acampar este verano.",
+          "vi": "Hè này chúng tôi sẽ cắm trại.",
+          "en": "We are going to camp this summer."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Mañana ",
+          "after": " estudiar.",
+          "answer": "voy a",
+          "options": [
+            "voy a",
+            "voy de",
+            "voy"
+          ],
+          "vi": "Mai tôi sẽ học.",
+          "en": "I am going to study tomorrow."
+        },
+        {
+          "type": "cloze",
+          "before": "¿Qué vais ",
+          "after": " hacer?",
+          "answer": "a",
+          "options": [
+            "a",
+            "de",
+            "que"
+          ],
+          "vi": "Các bạn định làm gì?",
+          "en": "What are you going to do?"
+        },
+        {
+          "type": "order",
+          "text": "Ellos van a mudarse pronto.",
+          "vi": "Họ sắp chuyển nhà.",
+          "en": "They are going to move soon."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.g.si-presente",
+      "title": {
+        "vi": "Si + hiện tại: nếu... thì",
+        "en": "Real conditions"
+      },
+      "pattern": "si + hiện tại, hiện tại / ir a / mệnh lệnh",
+      "explain": {
+        "vi": "Điều kiện có thể xảy ra. Không dùng tương lai ngay sau \"si\".",
+        "en": "If + present for likely conditions."
+      },
+      "examples": [
+        {
+          "text": "Si hace sol, iremos a la playa.",
+          "vi": "Nếu nắng, chúng ta sẽ ra biển.",
+          "en": "If it is sunny, we will go to the beach."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Si ",
+          "after": " tiempo, llámame.",
+          "answer": "tienes",
+          "options": [
+            "tienes",
+            "tendrás",
+            "tengas"
+          ],
+          "vi": "Nếu rảnh, gọi mình nhé.",
+          "en": "If you have time, call me."
+        },
+        {
+          "type": "order",
+          "text": "Si no llueve, vamos a pasear.",
+          "vi": "Nếu không mưa, mình đi dạo.",
+          "en": "If it does not rain, we will go for a walk."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.g.invitar",
+      "title": {
+        "vi": "Mời, nhận lời, từ chối",
+        "en": "Inviting and replying"
+      },
+      "pattern": "¿Te apetece + inf? · ¿Quieres venir? · Me gustaría, pero... · Lo siento, es que...",
+      "explain": {
+        "vi": "\"Es que…\" để giải thích lý do khi từ chối cho mềm mại.",
+        "en": "Polite invitations and refusals."
+      },
+      "examples": [
+        {
+          "text": "¿Te apetece cenar conmigo? Me encantaría.",
+          "vi": "Muốn ăn tối với mình không? Rất vui.",
+          "en": "Do you fancy dinner with me? I would love to."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Me ",
+          "after": " ir, pero tengo que trabajar.",
+          "answer": "gustaría",
+          "options": [
+            "gustaría",
+            "gusto",
+            "gustan"
+          ],
+          "vi": "Mình muốn đi lắm nhưng phải làm.",
+          "en": "I would like to go, but I have to work."
+        },
+        {
+          "type": "order",
+          "text": "Lo siento, es que estoy ocupado.",
+          "vi": "Tiếc quá, tại mình bận.",
+          "en": "Sorry, it is just that I am busy."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.a2.r.verano",
+      "title": {
+        "vi": "Hội thoại: Kế hoạch mùa hè",
+        "en": "Dialogue: Summer plans"
+      },
+      "lines": [
+        {
+          "text": "¿Qué vas a hacer este verano?",
+          "vi": "Hè này bạn định làm gì?",
+          "en": "What are you going to do this summer?",
+          "speaker": "Dani"
+        },
+        {
+          "text": "Voy a hacer un curso de español en Valencia.",
+          "vi": "Mình sẽ học một khóa tiếng TBN ở Valencia.",
+          "en": "I am going to take a Spanish course in Valencia.",
+          "speaker": "Vy"
+        },
+        {
+          "text": "¡Qué bien! Si tienes tiempo, ven a la feria con nosotros.",
+          "vi": "Hay quá! Rảnh thì đi hội với bọn mình.",
+          "en": "Great! If you have time, come to the fair with us.",
+          "speaker": "Dani"
+        },
+        {
+          "text": "Me encantaría. Te aviso la semana que viene.",
+          "vi": "Mình rất muốn. Tuần sau mình báo.",
+          "en": "I would love to. I will let you know next week.",
+          "speaker": "Vy"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Vy định làm gì?",
+            "en": "What is Vy going to do?"
+          },
+          "options": [
+            {
+              "vi": "Học tiếng TBN",
+              "en": "A Spanish course"
+            },
+            {
+              "vi": "Đi làm",
+              "en": "Work"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Khi nào Vy trả lời?",
+            "en": "When will Vy reply?"
+          },
+          "options": [
+            {
+              "vi": "Tuần sau",
+              "en": "Next week"
+            },
+            {
+              "vi": "Ngay bây giờ",
+              "en": "Right now"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
