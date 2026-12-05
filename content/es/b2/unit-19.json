@@ -1,0 +1,1857 @@
+{
+  "id": "es.b2.u19",
+  "lang": "es",
+  "level": "B2",
+  "unit": 19,
+  "title": {
+    "vi": "Thể thao thi đấu",
+    "en": "Competitive sport"
+  },
+  "words": [
+    {
+      "id": "es.b2.atletismo",
+      "conceptId": "es-b2-atletismo",
+      "word": "atletismo",
+      "vi": "điền kinh",
+      "en": "athletics",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Practica atletismo.",
+          "vi": "Cô tập điền kinh.",
+          "en": "She does athletics."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.alpinismo",
+      "conceptId": "es-b2-alpinismo",
+      "word": "alpinismo",
+      "vi": "leo núi cao",
+      "en": "mountaineering",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El alpinismo requiere preparación.",
+          "vi": "Leo núi cần chuẩn bị.",
+          "en": "Mountaineering takes preparation."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.esgrima",
+      "conceptId": "es-b2-esgrima",
+      "word": "esgrima",
+      "vi": "đấu kiếm",
+      "en": "fencing",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Compite en esgrima.",
+          "vi": "Anh thi đấu kiếm.",
+          "en": "He competes in fencing."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.balonmano",
+      "conceptId": "es-b2-balonmano",
+      "word": "balonmano",
+      "vi": "bóng ném",
+      "en": "handball",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Juega al balonmano.",
+          "vi": "Anh chơi bóng ném.",
+          "en": "He plays handball."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.voleibol",
+      "conceptId": "zh-paiqiu",
+      "word": "voleibol",
+      "vi": "bóng chuyền",
+      "en": "volleyball",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Jugamos voleibol en la playa.",
+          "vi": "Chúng tôi chơi bóng chuyền bãi biển.",
+          "en": "We play beach volleyball."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.arbitro",
+      "conceptId": "es-b2-arbitro",
+      "word": "árbitro",
+      "vi": "trọng tài",
+      "en": "referee",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El árbitro pitó penalti.",
+          "vi": "Trọng tài thổi phạt đền.",
+          "en": "The referee gave a penalty."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.plusmarca",
+      "conceptId": "es-b2-plusmarca",
+      "word": "plusmarca",
+      "vi": "kỷ lục",
+      "en": "record (sport)",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Batió la plusmarca nacional.",
+          "vi": "Anh phá kỷ lục quốc gia.",
+          "en": "He broke the national record."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.marcador",
+      "conceptId": "es-b2-marcador",
+      "word": "marcador",
+      "vi": "bảng tỷ số; bút dạ",
+      "en": "scoreboard; marker",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El marcador va dos a uno.",
+          "vi": "Tỷ số đang hai–một.",
+          "en": "The score is two–one."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.empate",
+      "conceptId": "es-b2-empate",
+      "word": "empate",
+      "vi": "trận hòa",
+      "en": "draw",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El partido acabó en empate.",
+          "vi": "Trận đấu hòa.",
+          "en": "The match ended in a draw."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.victoria",
+      "conceptId": "es-b2-victoria",
+      "word": "victoria",
+      "vi": "chiến thắng",
+      "en": "victory",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Celebraron la victoria.",
+          "vi": "Họ ăn mừng chiến thắng.",
+          "en": "They celebrated the win."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.derrota",
+      "conceptId": "es-b2-derrota",
+      "word": "derrota",
+      "vi": "thất bại",
+      "en": "defeat",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Fue una derrota dolorosa.",
+          "vi": "Trận thua đau.",
+          "en": "It was a painful defeat."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.liga",
+      "conceptId": "es-b2-liga",
+      "word": "liga",
+      "vi": "giải vô địch quốc gia",
+      "en": "league",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Ganaron la liga.",
+          "vi": "Họ vô địch giải quốc gia.",
+          "en": "They won the league."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.copa",
+      "conceptId": "es-b2-copa",
+      "word": "copa",
+      "vi": "cúp; ly có chân",
+      "en": "cup; wine glass",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Levantó la copa.",
+          "vi": "Anh nâng cúp.",
+          "en": "He lifted the cup."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.torneo",
+      "conceptId": "es-b2-torneo",
+      "word": "torneo",
+      "vi": "giải đấu",
+      "en": "tournament",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El torneo empieza en junio.",
+          "vi": "Giải bắt đầu tháng Sáu.",
+          "en": "The tournament starts in June."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.eliminatoria",
+      "conceptId": "es-b2-eliminatoria",
+      "word": "eliminatoria",
+      "vi": "vòng loại trực tiếp",
+      "en": "knockout round",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Pasaron la eliminatoria.",
+          "vi": "Họ qua vòng loại.",
+          "en": "They got through the tie."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.clasificacion",
+      "conceptId": "es-b2-clasificacion",
+      "word": "clasificación",
+      "vi": "bảng xếp hạng; phân loại",
+      "en": "standings; classification",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Lidera la clasificación.",
+          "vi": "Anh dẫn đầu bảng.",
+          "en": "She tops the standings."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.aficionado",
+      "conceptId": "es-b2-aficionado",
+      "word": "aficionado",
+      "vi": "người hâm mộ; nghiệp dư",
+      "en": "fan; amateur",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los aficionados cantan.",
+          "vi": "Cổ động viên hát vang.",
+          "en": "The fans are singing."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.hincha",
+      "conceptId": "es-b2-hincha",
+      "word": "hincha",
+      "vi": "cổ động viên cuồng",
+      "en": "supporter",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es hincha del Betis.",
+          "vi": "Anh mê đội Betis.",
+          "en": "He's a Betis supporter."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.pabellon",
+      "conceptId": "es-b2-pabellon",
+      "word": "pabellón",
+      "vi": "nhà thi đấu",
+      "en": "sports hall, pavilion",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El pabellón está lleno.",
+          "vi": "Nhà thi đấu chật kín.",
+          "en": "The hall is packed."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.pista",
+      "conceptId": "es-b2-pista",
+      "word": "pista",
+      "vi": "đường chạy, sân; manh mối",
+      "en": "track, court; clue",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La pista está mojada.",
+          "vi": "Đường chạy ướt.",
+          "en": "The track is wet."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.cancha",
+      "conceptId": "es-b2-cancha",
+      "word": "cancha",
+      "vi": "sân bóng rổ, quần vợt",
+      "en": "court",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La cancha está libre.",
+          "vi": "Sân đang trống.",
+          "en": "The court is free."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.delantero",
+      "conceptId": "es-b2-delantero",
+      "word": "delantero",
+      "vi": "tiền đạo",
+      "en": "forward",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El delantero marcó dos goles.",
+          "vi": "Tiền đạo ghi hai bàn.",
+          "en": "The striker scored twice."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.defensa",
+      "conceptId": "es-b2-defensa",
+      "word": "defensa",
+      "vi": "hậu vệ; sự phòng thủ",
+      "en": "defender",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El defensa se lesionó.",
+          "vi": "Hậu vệ bị chấn thương.",
+          "en": "The defender got injured."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.centrocampista",
+      "conceptId": "es-b2-centrocampista",
+      "word": "centrocampista",
+      "vi": "tiền vệ",
+      "en": "midfielder",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un centrocampista creativo.",
+          "vi": "Tiền vệ sáng tạo.",
+          "en": "He is a creative midfielder."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.banquillo",
+      "conceptId": "es-b2-banquillo",
+      "word": "banquillo",
+      "vi": "ghế dự bị; ghế bị cáo",
+      "en": "bench",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Empezó en el banquillo.",
+          "vi": "Anh ngồi dự bị đầu trận.",
+          "en": "He started on the bench."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.fichaje",
+      "conceptId": "es-b2-fichaje",
+      "word": "fichaje",
+      "vi": "vụ chuyển nhượng",
+      "en": "signing",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Anunciaron un fichaje.",
+          "vi": "Họ công bố tân binh.",
+          "en": "They announced a signing."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.fichar",
+      "conceptId": "es-b2-fichar",
+      "word": "fichar",
+      "vi": "ký hợp đồng cầu thủ; chấm công",
+      "en": "to sign; to clock in",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El club fichó a la portera.",
+          "vi": "Câu lạc bộ ký với nữ thủ môn.",
+          "en": "The club signed the keeper."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "ficho",
+          "fichas",
+          "ficha",
+          "fichamos",
+          "ficháis",
+          "fichan"
+        ],
+        "indefinido": [
+          "fiché",
+          "fichaste",
+          "fichó",
+          "fichamos",
+          "fichasteis",
+          "ficharon"
+        ],
+        "imperfecto": [
+          "fichaba",
+          "fichabas",
+          "fichaba",
+          "fichábamos",
+          "fichabais",
+          "fichaban"
+        ],
+        "perfecto": [
+          "he fichado",
+          "has fichado",
+          "ha fichado",
+          "hemos fichado",
+          "habéis fichado",
+          "han fichado"
+        ],
+        "futuro": [
+          "ficharé",
+          "ficharás",
+          "fichará",
+          "ficharemos",
+          "ficharéis",
+          "ficharán"
+        ],
+        "condicional": [
+          "ficharía",
+          "ficharías",
+          "ficharía",
+          "ficharíamos",
+          "ficharíais",
+          "ficharían"
+        ],
+        "subjuntivo": [
+          "fiche",
+          "fiches",
+          "fiche",
+          "fichemos",
+          "fichéis",
+          "fichen"
+        ],
+        "imperfecto de subjuntivo": [
+          "fichara",
+          "ficharas",
+          "fichara",
+          "ficháramos",
+          "ficharais",
+          "ficharan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera fichado",
+          "hubieras fichado",
+          "hubiera fichado",
+          "hubiéramos fichado",
+          "hubierais fichado",
+          "hubieran fichado"
+        ],
+        "condicional compuesto": [
+          "habría fichado",
+          "habrías fichado",
+          "habría fichado",
+          "habríamos fichado",
+          "habríais fichado",
+          "habrían fichado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.competir",
+      "conceptId": "zh-cansai",
+      "word": "competir",
+      "vi": "thi đấu",
+      "en": "to compete",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Compite desde los diez años.",
+          "vi": "Cô thi đấu từ năm mười tuổi.",
+          "en": "She has competed since she was ten."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "compito",
+          "compites",
+          "compite",
+          "competimos",
+          "competís",
+          "compiten"
+        ],
+        "indefinido": [
+          "competí",
+          "competiste",
+          "compitió",
+          "competimos",
+          "competisteis",
+          "compitieron"
+        ],
+        "imperfecto": [
+          "competía",
+          "competías",
+          "competía",
+          "competíamos",
+          "competíais",
+          "competían"
+        ],
+        "perfecto": [
+          "he competido",
+          "has competido",
+          "ha competido",
+          "hemos competido",
+          "habéis competido",
+          "han competido"
+        ],
+        "futuro": [
+          "competiré",
+          "competirás",
+          "competirá",
+          "competiremos",
+          "competiréis",
+          "competirán"
+        ],
+        "condicional": [
+          "competiría",
+          "competirías",
+          "competiría",
+          "competiríamos",
+          "competiríais",
+          "competirían"
+        ],
+        "subjuntivo": [
+          "compita",
+          "compitas",
+          "compita",
+          "compitamos",
+          "compitáis",
+          "compitan"
+        ],
+        "imperfecto de subjuntivo": [
+          "compitiera",
+          "compitieras",
+          "compitiera",
+          "compitiéramos",
+          "compitierais",
+          "compitieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera competido",
+          "hubieras competido",
+          "hubiera competido",
+          "hubiéramos competido",
+          "hubierais competido",
+          "hubieran competido"
+        ],
+        "condicional compuesto": [
+          "habría competido",
+          "habrías competido",
+          "habría competido",
+          "habríamos competido",
+          "habríais competido",
+          "habrían competido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.vencer",
+      "conceptId": "es-b2-vencer",
+      "word": "vencer",
+      "vi": "đánh bại; hết hạn",
+      "en": "to beat; to expire",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Vencieron al campeón.",
+          "vi": "Họ thắng đương kim vô địch.",
+          "en": "They beat the champion."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "venzo",
+          "vences",
+          "vence",
+          "vencemos",
+          "vencéis",
+          "vencen"
+        ],
+        "indefinido": [
+          "vencí",
+          "venciste",
+          "venció",
+          "vencimos",
+          "vencisteis",
+          "vencieron"
+        ],
+        "imperfecto": [
+          "vencía",
+          "vencías",
+          "vencía",
+          "vencíamos",
+          "vencíais",
+          "vencían"
+        ],
+        "perfecto": [
+          "he vencido",
+          "has vencido",
+          "ha vencido",
+          "hemos vencido",
+          "habéis vencido",
+          "han vencido"
+        ],
+        "futuro": [
+          "venceré",
+          "vencerás",
+          "vencerá",
+          "venceremos",
+          "venceréis",
+          "vencerán"
+        ],
+        "condicional": [
+          "vencería",
+          "vencerías",
+          "vencería",
+          "venceríamos",
+          "venceríais",
+          "vencerían"
+        ],
+        "subjuntivo": [
+          "venza",
+          "venzas",
+          "venza",
+          "venzamos",
+          "venzáis",
+          "venzan"
+        ],
+        "imperfecto de subjuntivo": [
+          "venciera",
+          "vencieras",
+          "venciera",
+          "venciéramos",
+          "vencierais",
+          "vencieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera vencido",
+          "hubieras vencido",
+          "hubiera vencido",
+          "hubiéramos vencido",
+          "hubierais vencido",
+          "hubieran vencido"
+        ],
+        "condicional compuesto": [
+          "habría vencido",
+          "habrías vencido",
+          "habría vencido",
+          "habríamos vencido",
+          "habríais vencido",
+          "habrían vencido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.derrotar",
+      "conceptId": "zh-dabai",
+      "word": "derrotar",
+      "vi": "đánh bại",
+      "en": "to defeat",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Nos derrotaron por poco.",
+          "vi": "Họ thắng chúng tôi sát nút.",
+          "en": "They narrowly defeated us."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "derroto",
+          "derrotas",
+          "derrota",
+          "derrotamos",
+          "derrotáis",
+          "derrotan"
+        ],
+        "indefinido": [
+          "derroté",
+          "derrotaste",
+          "derrotó",
+          "derrotamos",
+          "derrotasteis",
+          "derrotaron"
+        ],
+        "imperfecto": [
+          "derrotaba",
+          "derrotabas",
+          "derrotaba",
+          "derrotábamos",
+          "derrotabais",
+          "derrotaban"
+        ],
+        "perfecto": [
+          "he derrotado",
+          "has derrotado",
+          "ha derrotado",
+          "hemos derrotado",
+          "habéis derrotado",
+          "han derrotado"
+        ],
+        "futuro": [
+          "derrotaré",
+          "derrotarás",
+          "derrotará",
+          "derrotaremos",
+          "derrotaréis",
+          "derrotarán"
+        ],
+        "condicional": [
+          "derrotaría",
+          "derrotarías",
+          "derrotaría",
+          "derrotaríamos",
+          "derrotaríais",
+          "derrotarían"
+        ],
+        "subjuntivo": [
+          "derrote",
+          "derrotes",
+          "derrote",
+          "derrotemos",
+          "derrotéis",
+          "derroten"
+        ],
+        "imperfecto de subjuntivo": [
+          "derrotara",
+          "derrotaras",
+          "derrotara",
+          "derrotáramos",
+          "derrotarais",
+          "derrotaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera derrotado",
+          "hubieras derrotado",
+          "hubiera derrotado",
+          "hubiéramos derrotado",
+          "hubierais derrotado",
+          "hubieran derrotado"
+        ],
+        "condicional compuesto": [
+          "habría derrotado",
+          "habrías derrotado",
+          "habría derrotado",
+          "habríamos derrotado",
+          "habríais derrotado",
+          "habrían derrotado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.fallar",
+      "conceptId": "es-b2-fallar",
+      "word": "fallar",
+      "vi": "đá hỏng, trục trặc",
+      "en": "to miss, fail",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Falló el penalti.",
+          "vi": "Anh đá hỏng phạt đền.",
+          "en": "He missed the penalty."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "fallo",
+          "fallas",
+          "falla",
+          "fallamos",
+          "falláis",
+          "fallan"
+        ],
+        "indefinido": [
+          "fallé",
+          "fallaste",
+          "falló",
+          "fallamos",
+          "fallasteis",
+          "fallaron"
+        ],
+        "imperfecto": [
+          "fallaba",
+          "fallabas",
+          "fallaba",
+          "fallábamos",
+          "fallabais",
+          "fallaban"
+        ],
+        "perfecto": [
+          "he fallado",
+          "has fallado",
+          "ha fallado",
+          "hemos fallado",
+          "habéis fallado",
+          "han fallado"
+        ],
+        "futuro": [
+          "fallaré",
+          "fallarás",
+          "fallará",
+          "fallaremos",
+          "fallaréis",
+          "fallarán"
+        ],
+        "condicional": [
+          "fallaría",
+          "fallarías",
+          "fallaría",
+          "fallaríamos",
+          "fallaríais",
+          "fallarían"
+        ],
+        "subjuntivo": [
+          "falle",
+          "falles",
+          "falle",
+          "fallemos",
+          "falléis",
+          "fallen"
+        ],
+        "imperfecto de subjuntivo": [
+          "fallara",
+          "fallaras",
+          "fallara",
+          "falláramos",
+          "fallarais",
+          "fallaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera fallado",
+          "hubieras fallado",
+          "hubiera fallado",
+          "hubiéramos fallado",
+          "hubierais fallado",
+          "hubieran fallado"
+        ],
+        "condicional compuesto": [
+          "habría fallado",
+          "habrías fallado",
+          "habría fallado",
+          "habríamos fallado",
+          "habríais fallado",
+          "habrían fallado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.clasificarse",
+      "conceptId": "es-b2-clasificarse",
+      "word": "clasificarse",
+      "vi": "giành vé đi tiếp",
+      "en": "to qualify",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Se clasificaron para la final.",
+          "vi": "Họ vào chung kết.",
+          "en": "They qualified for the final."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me clasifico",
+          "te clasificas",
+          "se clasifica",
+          "nos clasificamos",
+          "os clasificáis",
+          "se clasifican"
+        ],
+        "indefinido": [
+          "me clasifiqué",
+          "te clasificaste",
+          "se clasificó",
+          "nos clasificamos",
+          "os clasificasteis",
+          "se clasificaron"
+        ],
+        "imperfecto": [
+          "me clasificaba",
+          "te clasificabas",
+          "se clasificaba",
+          "nos clasificábamos",
+          "os clasificabais",
+          "se clasificaban"
+        ],
+        "perfecto": [
+          "me he clasificado",
+          "te has clasificado",
+          "se ha clasificado",
+          "nos hemos clasificado",
+          "os habéis clasificado",
+          "se han clasificado"
+        ],
+        "futuro": [
+          "me clasificaré",
+          "te clasificarás",
+          "se clasificará",
+          "nos clasificaremos",
+          "os clasificaréis",
+          "se clasificarán"
+        ],
+        "condicional": [
+          "me clasificaría",
+          "te clasificarías",
+          "se clasificaría",
+          "nos clasificaríamos",
+          "os clasificaríais",
+          "se clasificarían"
+        ],
+        "subjuntivo": [
+          "me clasifique",
+          "te clasifiques",
+          "se clasifique",
+          "nos clasifiquemos",
+          "os clasifiquéis",
+          "se clasifiquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "me clasificara",
+          "te clasificaras",
+          "se clasificara",
+          "nos clasificáramos",
+          "os clasificarais",
+          "se clasificaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera clasificado",
+          "te hubieras clasificado",
+          "se hubiera clasificado",
+          "nos hubiéramos clasificado",
+          "os hubierais clasificado",
+          "se hubieran clasificado"
+        ],
+        "condicional compuesto": [
+          "me habría clasificado",
+          "te habrías clasificado",
+          "se habría clasificado",
+          "nos habríamos clasificado",
+          "os habríais clasificado",
+          "se habrían clasificado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.eliminar",
+      "conceptId": "es-b2-eliminar",
+      "word": "eliminar",
+      "vi": "loại",
+      "en": "to eliminate",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los eliminaron en cuartos.",
+          "vi": "Họ bị loại ở tứ kết.",
+          "en": "They were knocked out in the quarter-finals."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "elimino",
+          "eliminas",
+          "elimina",
+          "eliminamos",
+          "elimináis",
+          "eliminan"
+        ],
+        "indefinido": [
+          "eliminé",
+          "eliminaste",
+          "eliminó",
+          "eliminamos",
+          "eliminasteis",
+          "eliminaron"
+        ],
+        "imperfecto": [
+          "eliminaba",
+          "eliminabas",
+          "eliminaba",
+          "eliminábamos",
+          "eliminabais",
+          "eliminaban"
+        ],
+        "perfecto": [
+          "he eliminado",
+          "has eliminado",
+          "ha eliminado",
+          "hemos eliminado",
+          "habéis eliminado",
+          "han eliminado"
+        ],
+        "futuro": [
+          "eliminaré",
+          "eliminarás",
+          "eliminará",
+          "eliminaremos",
+          "eliminaréis",
+          "eliminarán"
+        ],
+        "condicional": [
+          "eliminaría",
+          "eliminarías",
+          "eliminaría",
+          "eliminaríamos",
+          "eliminaríais",
+          "eliminarían"
+        ],
+        "subjuntivo": [
+          "elimine",
+          "elimines",
+          "elimine",
+          "eliminemos",
+          "eliminéis",
+          "eliminen"
+        ],
+        "imperfecto de subjuntivo": [
+          "eliminara",
+          "eliminaras",
+          "eliminara",
+          "elimináramos",
+          "eliminarais",
+          "eliminaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera eliminado",
+          "hubieras eliminado",
+          "hubiera eliminado",
+          "hubiéramos eliminado",
+          "hubierais eliminado",
+          "hubieran eliminado"
+        ],
+        "condicional compuesto": [
+          "habría eliminado",
+          "habrías eliminado",
+          "habría eliminado",
+          "habríamos eliminado",
+          "habríais eliminado",
+          "habrían eliminado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.doparse",
+      "conceptId": "es-b2-doparse",
+      "word": "doparse",
+      "vi": "dùng chất kích thích",
+      "en": "to take drugs (sport)",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Lo acusan de doparse.",
+          "vi": "Anh bị buộc dùng doping.",
+          "en": "He is accused of doping."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me dopo",
+          "te dopas",
+          "se dopa",
+          "nos dopamos",
+          "os dopáis",
+          "se dopan"
+        ],
+        "indefinido": [
+          "me dopé",
+          "te dopaste",
+          "se dopó",
+          "nos dopamos",
+          "os dopasteis",
+          "se doparon"
+        ],
+        "imperfecto": [
+          "me dopaba",
+          "te dopabas",
+          "se dopaba",
+          "nos dopábamos",
+          "os dopabais",
+          "se dopaban"
+        ],
+        "perfecto": [
+          "me he dopado",
+          "te has dopado",
+          "se ha dopado",
+          "nos hemos dopado",
+          "os habéis dopado",
+          "se han dopado"
+        ],
+        "futuro": [
+          "me doparé",
+          "te doparás",
+          "se dopará",
+          "nos doparemos",
+          "os doparéis",
+          "se doparán"
+        ],
+        "condicional": [
+          "me doparía",
+          "te doparías",
+          "se doparía",
+          "nos doparíamos",
+          "os doparíais",
+          "se doparían"
+        ],
+        "subjuntivo": [
+          "me dope",
+          "te dopes",
+          "se dope",
+          "nos dopemos",
+          "os dopéis",
+          "se dopen"
+        ],
+        "imperfecto de subjuntivo": [
+          "me dopara",
+          "te doparas",
+          "se dopara",
+          "nos dopáramos",
+          "os doparais",
+          "se doparan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera dopado",
+          "te hubieras dopado",
+          "se hubiera dopado",
+          "nos hubiéramos dopado",
+          "os hubierais dopado",
+          "se hubieran dopado"
+        ],
+        "condicional compuesto": [
+          "me habría dopado",
+          "te habrías dopado",
+          "se habría dopado",
+          "nos habríamos dopado",
+          "os habríais dopado",
+          "se habrían dopado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.dopaje",
+      "conceptId": "es-b2-dopaje",
+      "word": "dopaje",
+      "vi": "doping",
+      "en": "doping",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay controles de dopaje.",
+          "vi": "Có kiểm tra doping.",
+          "en": "There are drug tests."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.estiramientos",
+      "conceptId": "es-b2-estiramientos",
+      "word": "estiramientos",
+      "vi": "bài kéo giãn",
+      "en": "stretches",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Haz estiramientos al final.",
+          "vi": "Kéo giãn sau tập.",
+          "en": "Stretch at the end."
+        }
+      ],
+      "needsReview": true,
+      "article": "los",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.flexibilidad",
+      "conceptId": "es-b2-flexibilidad",
+      "word": "flexibilidad",
+      "vi": "độ dẻo, linh hoạt",
+      "en": "flexibility",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El yoga mejora la flexibilidad.",
+          "vi": "Yoga tăng độ dẻo.",
+          "en": "Yoga improves flexibility."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.juego-limpio",
+      "conceptId": "es-b2-juego-limpio",
+      "word": "juego limpio",
+      "vi": "chơi đẹp",
+      "en": "fair play",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Premian el juego limpio.",
+          "vi": "Họ trao giải chơi đẹp.",
+          "en": "They reward fair play."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.trampa",
+      "conceptId": "es-b2-trampa",
+      "word": "trampa",
+      "vi": "gian lận; cái bẫy",
+      "en": "cheating; trap",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No hagas trampa.",
+          "vi": "Đừng ăn gian.",
+          "en": "Don't cheat."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.prorroga",
+      "conceptId": "es-b2-prorroga",
+      "word": "prórroga",
+      "vi": "hiệp phụ; gia hạn",
+      "en": "extra time; extension",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Marcaron en la prórroga.",
+          "vi": "Họ ghi bàn ở hiệp phụ.",
+          "en": "They scored in extra time."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.tanda-de-penaltis",
+      "conceptId": "es-b2-tanda-de-penaltis",
+      "word": "tanda de penaltis",
+      "vi": "loạt luân lưu",
+      "en": "penalty shoot-out",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Se decidió en la tanda de penaltis.",
+          "vi": "Định đoạt bằng luân lưu.",
+          "en": "It was decided on penalties."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.temple",
+      "conceptId": "es-b2-temple",
+      "word": "temple",
+      "vi": "sự bình tĩnh",
+      "en": "composure",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay que tener temple.",
+          "vi": "Phải giữ bình tĩnh.",
+          "en": "You need composure."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.aguante",
+      "conceptId": "es-b2-aguante",
+      "word": "aguante",
+      "vi": "sức chịu đựng",
+      "en": "stamina",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tiene mucho aguante.",
+          "vi": "Anh rất bền sức.",
+          "en": "He has great stamina."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.remontar",
+      "conceptId": "es-b2-remontar",
+      "word": "remontar",
+      "vi": "lội ngược dòng",
+      "en": "to come back from behind",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Remontaron en cinco minutos.",
+          "vi": "Họ lật ngược trong năm phút.",
+          "en": "They turned it around in five minutes."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "remonto",
+          "remontas",
+          "remonta",
+          "remontamos",
+          "remontáis",
+          "remontan"
+        ],
+        "indefinido": [
+          "remonté",
+          "remontaste",
+          "remontó",
+          "remontamos",
+          "remontasteis",
+          "remontaron"
+        ],
+        "imperfecto": [
+          "remontaba",
+          "remontabas",
+          "remontaba",
+          "remontábamos",
+          "remontabais",
+          "remontaban"
+        ],
+        "perfecto": [
+          "he remontado",
+          "has remontado",
+          "ha remontado",
+          "hemos remontado",
+          "habéis remontado",
+          "han remontado"
+        ],
+        "futuro": [
+          "remontaré",
+          "remontarás",
+          "remontará",
+          "remontaremos",
+          "remontaréis",
+          "remontarán"
+        ],
+        "condicional": [
+          "remontaría",
+          "remontarías",
+          "remontaría",
+          "remontaríamos",
+          "remontaríais",
+          "remontarían"
+        ],
+        "subjuntivo": [
+          "remonte",
+          "remontes",
+          "remonte",
+          "remontemos",
+          "remontéis",
+          "remonten"
+        ],
+        "imperfecto de subjuntivo": [
+          "remontara",
+          "remontaras",
+          "remontara",
+          "remontáramos",
+          "remontarais",
+          "remontaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera remontado",
+          "hubieras remontado",
+          "hubiera remontado",
+          "hubiéramos remontado",
+          "hubierais remontado",
+          "hubieran remontado"
+        ],
+        "condicional compuesto": [
+          "habría remontado",
+          "habrías remontado",
+          "habría remontado",
+          "habríamos remontado",
+          "habríais remontado",
+          "habrían remontado"
+        ]
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b2.g.de-no-haber",
+      "title": {
+        "vi": "Bình luận sau trận",
+        "en": "Post-match commentary"
+      },
+      "pattern": "si hubiera… habría; deberían haber + participio",
+      "explain": {
+        "vi": "deberían haber + phân từ = lẽ ra phải.",
+        "en": "deber haber + participle expresses criticism of the past."
+      },
+      "examples": [
+        {
+          "text": "Deberían haber defendido mejor.",
+          "vi": "Lẽ ra phải phòng thủ tốt hơn.",
+          "en": "They should have defended better."
+        },
+        {
+          "text": "Podríamos haber ganado.",
+          "vi": "Đã có thể thắng.",
+          "en": "We could have won."
+        },
+        {
+          "text": "No tendría que haber fallado.",
+          "vi": "Lẽ ra không được hỏng.",
+          "en": "He shouldn't have missed."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "El árbitro debería",
+          "after": "pitado.",
+          "answer": "haber",
+          "options": [
+            "haber",
+            "habido",
+            "ha"
+          ],
+          "vi": "Trọng tài lẽ ra phải thổi.",
+          "en": "The referee should have blown."
+        },
+        {
+          "type": "cloze",
+          "before": "Podríais",
+          "after": "empatado.",
+          "answer": "haber",
+          "options": [
+            "haber",
+            "habéis",
+            "hubiera"
+          ],
+          "vi": "Các bạn đã có thể gỡ hòa.",
+          "en": "You could have drawn."
+        },
+        {
+          "type": "cloze",
+          "before": "No deberías haberte",
+          "after": ".",
+          "answer": "rendido",
+          "options": [
+            "rendir",
+            "rendido",
+            "rindiendo"
+          ],
+          "vi": "Bạn không nên bỏ cuộc.",
+          "en": "You shouldn't have given up."
+        },
+        {
+          "type": "order",
+          "text": "Tendrían que haber cambiado al portero.",
+          "vi": "Lẽ ra phải thay thủ môn.",
+          "en": "They should have changed the keeper."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.exclamativas",
+      "title": {
+        "vi": "Câu cảm thán",
+        "en": "Exclamations"
+      },
+      "pattern": "¡qué + N + tan/más + adj!; ¡cuánto/a…!; ¡vaya + N!",
+      "explain": {
+        "vi": "Mẫu cảm thán thường gặp khi xem thể thao.",
+        "en": "Common exclamative patterns."
+      },
+      "examples": [
+        {
+          "text": "¡Qué partido tan emocionante!",
+          "vi": "Trận hay quá!",
+          "en": "What an exciting match!"
+        },
+        {
+          "text": "¡Cuánta gente!",
+          "vi": "Đông quá!",
+          "en": "So many people!"
+        },
+        {
+          "text": "¡Vaya golazo!",
+          "vi": "Siêu phẩm!",
+          "en": "What a goal!"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "¡Qué final",
+          "after": "increíble!",
+          "answer": "tan",
+          "options": [
+            "tan",
+            "tanto",
+            "muy"
+          ],
+          "vi": "Chung kết khó tin!",
+          "en": "What an incredible final!"
+        },
+        {
+          "type": "cloze",
+          "before": "¡",
+          "after": "aficionados!",
+          "answer": "Cuántos",
+          "options": [
+            "Cuánto",
+            "Cuántos",
+            "Cuántas"
+          ],
+          "vi": "Nhiều cổ động viên quá!",
+          "en": "So many fans!"
+        },
+        {
+          "type": "cloze",
+          "before": "¡",
+          "after": "derrota!",
+          "answer": "Vaya",
+          "options": [
+            "Vaya",
+            "Qué un",
+            "Cuál"
+          ],
+          "vi": "Thua thảm quá!",
+          "en": "What a defeat!"
+        },
+        {
+          "type": "order",
+          "text": "¡Qué bien ha jugado el equipo!",
+          "vi": "Đội đá hay quá!",
+          "en": "How well the team played!"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.en-cuanto-a",
+      "title": {
+        "vi": "Từ chuyển ý: en cuanto a, respecto a",
+        "en": "Introducing topics"
+      },
+      "pattern": "en cuanto a / respecto a / por lo que respecta a",
+      "explain": {
+        "vi": "\"Còn về…\". Dùng khi chuyển sang ý khác trong bài nói, viết.",
+        "en": "Used to move on to a new topic."
+      },
+      "examples": [
+        {
+          "text": "En cuanto a la defensa, fue impecable.",
+          "vi": "Còn hàng thủ thì hoàn hảo.",
+          "en": "As for the defence, it was impeccable."
+        },
+        {
+          "text": "Respecto al fichaje, no hay noticias.",
+          "vi": "Về vụ chuyển nhượng, chưa có tin.",
+          "en": "Regarding the signing, there is no news."
+        },
+        {
+          "text": "Por lo que respecta al público, fue ejemplar.",
+          "vi": "Về khán giả thì mẫu mực.",
+          "en": "As far as the crowd is concerned, it was exemplary."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "En cuanto",
+          "after": "la lesión, no es grave.",
+          "answer": "a",
+          "options": [
+            "a",
+            "de",
+            "en"
+          ],
+          "vi": "Còn chấn thương thì không nặng.",
+          "en": "As for the injury, it isn't serious."
+        },
+        {
+          "type": "cloze",
+          "before": "Respecto",
+          "after": "árbitro, prefiero no opinar.",
+          "answer": "al",
+          "options": [
+            "al",
+            "del",
+            "el"
+          ],
+          "vi": "Về trọng tài, tôi xin không bình luận.",
+          "en": "As for the referee, I'd rather not comment."
+        },
+        {
+          "type": "cloze",
+          "before": "Por lo que",
+          "after": "a la liga, quedan tres partidos.",
+          "answer": "respecta",
+          "options": [
+            "respeta",
+            "respecta",
+            "respecto"
+          ],
+          "vi": "Về giải quốc gia, còn ba trận.",
+          "en": "As for the league, three games remain."
+        },
+        {
+          "type": "order",
+          "text": "En cuanto a mi forma física, estoy mejor.",
+          "vi": "Còn thể lực thì tôi khá hơn.",
+          "en": "As for my fitness, I am better."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b2.r.remontada",
+      "title": {
+        "vi": "Cuộc lội ngược dòng",
+        "en": "The comeback"
+      },
+      "lines": [
+        {
+          "text": "Al descanso el equipo local perdía por dos a cero y parecía eliminado.",
+          "vi": "Giờ nghỉ đội nhà thua hai không, tưởng như bị loại.",
+          "en": "At half-time the home side were two down and looked finished."
+        },
+        {
+          "text": "La entrenadora cambió a dos jugadoras y adelantó la defensa.",
+          "vi": "Huấn luyện viên thay hai người và đẩy hàng thủ lên.",
+          "en": "The coach made two substitutions and pushed the defence up."
+        },
+        {
+          "text": "Empataron en el último minuto y ganaron en la prórroga.",
+          "vi": "Gỡ hòa phút cuối và thắng ở hiệp phụ.",
+          "en": "They equalised in the final minute and won in extra time."
+        },
+        {
+          "text": "Los aficionados no se lo podían creer.",
+          "vi": "Cổ động viên không tin nổi.",
+          "en": "The fans couldn't believe it."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Giờ nghỉ tỷ số thế nào?",
+            "en": "What was the half-time score?"
+          },
+          "options": [
+            {
+              "vi": "Thua 0–2",
+              "en": "Two down"
+            },
+            {
+              "vi": "Hòa 1–1",
+              "en": "One all"
+            },
+            {
+              "vi": "Dẫn 2–0",
+              "en": "Two up"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Đội thắng khi nào?",
+            "en": "When did they win?"
+          },
+          "options": [
+            {
+              "vi": "Ở hiệp phụ",
+              "en": "In extra time"
+            },
+            {
+              "vi": "Bằng luân lưu",
+              "en": "On penalties"
+            },
+            {
+              "vi": "Phút 60",
+              "en": "In the 60th minute"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

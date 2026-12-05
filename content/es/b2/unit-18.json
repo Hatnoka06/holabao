@@ -1,0 +1,1783 @@
+{
+  "id": "es.b2.u18",
+  "lang": "es",
+  "level": "B2",
+  "unit": 18,
+  "title": {
+    "vi": "Mua sắm và thời trang",
+    "en": "Shopping and fashion"
+  },
+  "words": [
+    {
+      "id": "es.b2.prenda",
+      "conceptId": "es-b2-prenda",
+      "word": "prenda",
+      "vi": "món quần áo",
+      "en": "garment",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es una prenda muy versátil.",
+          "vi": "Món đồ rất dễ phối.",
+          "en": "It's a very versatile garment."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.escaparate",
+      "conceptId": "es-b2-escaparate",
+      "word": "escaparate",
+      "vi": "tủ kính trưng bày",
+      "en": "shop window",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Miro los escaparates.",
+          "vi": "Tôi ngắm tủ kính.",
+          "en": "I'm window-shopping."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.liquidacion",
+      "conceptId": "es-b2-liquidacion",
+      "word": "liquidación",
+      "vi": "bán xả kho",
+      "en": "clearance sale",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Cierran por liquidación.",
+          "vi": "Họ xả kho để đóng tiệm.",
+          "en": "They are having a closing-down sale."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.chollo",
+      "conceptId": "es-b2-chollo",
+      "word": "chollo",
+      "vi": "món hời",
+      "en": "bargain",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El abrigo fue un chollo.",
+          "vi": "Cái áo khoác quá hời.",
+          "en": "The coat was a real bargain."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.hoja-de-reclamaciones",
+      "conceptId": "es-b2-hoja-de-reclamaciones",
+      "word": "hoja de reclamaciones",
+      "vi": "phiếu khiếu nại",
+      "en": "complaints form",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Pida la hoja de reclamaciones.",
+          "vi": "Hãy xin phiếu khiếu nại.",
+          "en": "Ask for the complaints form."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.falsificacion",
+      "conceptId": "es-b2-falsificacion",
+      "word": "falsificación",
+      "vi": "hàng giả",
+      "en": "forgery, fake",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El bolso es una falsificación.",
+          "vi": "Túi này là hàng giả.",
+          "en": "The bag is a fake."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.disenyador",
+      "conceptId": "es-b2-disenyador",
+      "word": "diseñador",
+      "vi": "nhà thiết kế",
+      "en": "designer",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es una diseñadora gallega.",
+          "vi": "Bà là nhà thiết kế người Galicia.",
+          "en": "She is a Galician designer."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.pasarela",
+      "conceptId": "es-b2-pasarela",
+      "word": "pasarela",
+      "vi": "sàn diễn thời trang",
+      "en": "catwalk",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Desfilan por la pasarela.",
+          "vi": "Họ sải bước trên sàn diễn.",
+          "en": "They walk the catwalk."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.tejido",
+      "conceptId": "es-b2-tejido",
+      "word": "tejido",
+      "vi": "vải; mô",
+      "en": "fabric; tissue",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un tejido suave.",
+          "vi": "Vải mềm.",
+          "en": "It's a soft fabric."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.algodon",
+      "conceptId": "es-b2-algodon",
+      "word": "algodón",
+      "vi": "cotton, bông",
+      "en": "cotton",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La camiseta es de algodón.",
+          "vi": "Áo thun cotton.",
+          "en": "The T-shirt is cotton."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.lana",
+      "conceptId": "es-b2-lana",
+      "word": "lana",
+      "vi": "len",
+      "en": "wool",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Un jersey de lana.",
+          "vi": "Áo len.",
+          "en": "A woollen jumper."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.seda",
+      "conceptId": "es-b2-seda",
+      "word": "seda",
+      "vi": "lụa",
+      "en": "silk",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La blusa es de seda.",
+          "vi": "Áo cánh lụa.",
+          "en": "The blouse is silk."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.lino",
+      "conceptId": "es-b2-lino",
+      "word": "lino",
+      "vi": "vải lanh",
+      "en": "linen",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El lino se arruga mucho.",
+          "vi": "Vải lanh dễ nhăn.",
+          "en": "Linen creases a lot."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.cuero",
+      "conceptId": "es-b2-cuero",
+      "word": "cuero",
+      "vi": "da thuộc",
+      "en": "leather",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los zapatos son de cuero.",
+          "vi": "Giày da.",
+          "en": "The shoes are leather."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.terciopelo",
+      "conceptId": "es-b2-terciopelo",
+      "word": "terciopelo",
+      "vi": "nhung",
+      "en": "velvet",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Lleva un vestido de terciopelo.",
+          "vi": "Cô mặc váy nhung.",
+          "en": "She is wearing a velvet dress."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.encaje",
+      "conceptId": "es-b2-encaje",
+      "word": "encaje",
+      "vi": "ren",
+      "en": "lace",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El velo es de encaje.",
+          "vi": "Khăn voan ren.",
+          "en": "The veil is lace."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.estampado",
+      "conceptId": "es-b2-estampado",
+      "word": "estampado",
+      "vi": "có họa tiết in",
+      "en": "patterned, print",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Una camisa estampada.",
+          "vi": "Áo sơ mi in hoa.",
+          "en": "A patterned shirt."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.rayas",
+      "conceptId": "es-b2-rayas",
+      "word": "rayas",
+      "vi": "sọc",
+      "en": "stripes",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Camiseta a rayas.",
+          "vi": "Áo sọc.",
+          "en": "A striped top."
+        }
+      ],
+      "needsReview": true,
+      "article": "las",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.lunares",
+      "conceptId": "es-b2-lunares",
+      "word": "lunares",
+      "vi": "chấm bi",
+      "en": "polka dots",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Un vestido de lunares.",
+          "vi": "Váy chấm bi.",
+          "en": "A polka-dot dress."
+        }
+      ],
+      "needsReview": true,
+      "article": "los",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.escote",
+      "conceptId": "es-b2-escote",
+      "word": "escote",
+      "vi": "cổ áo hở",
+      "en": "neckline",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El escote es en pico.",
+          "vi": "Cổ chữ V.",
+          "en": "It has a V-neck."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.manga",
+      "conceptId": "es-b2-manga",
+      "word": "manga",
+      "vi": "tay áo",
+      "en": "sleeve",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Camisa de manga corta.",
+          "vi": "Sơ mi tay ngắn.",
+          "en": "Short-sleeved shirt."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.solapa",
+      "conceptId": "es-b2-solapa",
+      "word": "solapa",
+      "vi": "ve áo; tai bìa",
+      "en": "lapel; flap",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Lleva una flor en la solapa.",
+          "vi": "Cài hoa trên ve áo.",
+          "en": "He wears a flower on his lapel."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.dobladillo",
+      "conceptId": "es-b2-dobladillo",
+      "word": "dobladillo",
+      "vi": "lai (gấu) áo quần",
+      "en": "hem",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay que coser el dobladillo.",
+          "vi": "Phải khâu lại lai.",
+          "en": "The hem needs sewing."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.cremallera",
+      "conceptId": "es-b2-cremallera",
+      "word": "cremallera",
+      "vi": "dây kéo",
+      "en": "zip",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Se atascó la cremallera.",
+          "vi": "Kẹt dây kéo.",
+          "en": "The zip got stuck."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.hebilla",
+      "conceptId": "es-b2-hebilla",
+      "word": "hebilla",
+      "vi": "khóa thắt lưng",
+      "en": "buckle",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La hebilla es plateada.",
+          "vi": "Khóa mạ bạc.",
+          "en": "The buckle is silver."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.guantes",
+      "conceptId": "es-b2-guantes",
+      "word": "guantes",
+      "vi": "găng tay",
+      "en": "gloves",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Perdí un guante.",
+          "vi": "Tôi mất một chiếc găng.",
+          "en": "I lost a glove."
+        }
+      ],
+      "needsReview": true,
+      "article": "los",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.chaleco",
+      "conceptId": "es-b2-chaleco",
+      "word": "chaleco",
+      "vi": "áo gi-lê",
+      "en": "waistcoat, vest",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Lleva chaleco reflectante.",
+          "vi": "Mặc áo phản quang.",
+          "en": "He wears a high-vis vest."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.sudadera",
+      "conceptId": "es-b2-sudadera",
+      "word": "sudadera",
+      "vi": "áo nỉ",
+      "en": "sweatshirt",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Ponte la sudadera.",
+          "vi": "Mặc áo nỉ vào.",
+          "en": "Put your sweatshirt on."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.chandal",
+      "conceptId": "es-b2-chandal",
+      "word": "chándal",
+      "vi": "bộ đồ thể thao",
+      "en": "tracksuit",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Va en chándal.",
+          "vi": "Anh mặc đồ thể thao.",
+          "en": "He's in a tracksuit."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.pijama",
+      "conceptId": "es-b2-pijama",
+      "word": "pijama",
+      "vi": "đồ ngủ",
+      "en": "pyjamas",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Todavía voy en pijama.",
+          "vi": "Tôi vẫn mặc đồ ngủ.",
+          "en": "I'm still in my pyjamas."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.bata",
+      "conceptId": "es-b2-bata",
+      "word": "bata",
+      "vi": "áo choàng, áo blouse",
+      "en": "dressing gown, lab coat",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El médico lleva bata blanca.",
+          "vi": "Bác sĩ mặc áo blouse.",
+          "en": "The doctor wears a white coat."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.zapatillas",
+      "conceptId": "es-b2-zapatillas",
+      "word": "zapatillas",
+      "vi": "giày thể thao, dép đi trong nhà",
+      "en": "trainers, slippers",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Compré unas zapatillas.",
+          "vi": "Tôi mua đôi giày thể thao.",
+          "en": "I bought some trainers."
+        }
+      ],
+      "needsReview": true,
+      "article": "las",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.sandalias",
+      "conceptId": "es-b2-sandalias",
+      "word": "sandalias",
+      "vi": "dép xăng-đan",
+      "en": "sandals",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "En verano uso sandalias.",
+          "vi": "Hè tôi đi xăng-đan.",
+          "en": "I wear sandals in summer."
+        }
+      ],
+      "needsReview": true,
+      "article": "las",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.tacones",
+      "conceptId": "es-b2-tacones",
+      "word": "tacones",
+      "vi": "giày cao gót",
+      "en": "high heels",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No aguanto los tacones.",
+          "vi": "Tôi không chịu nổi giày cao gót.",
+          "en": "I can't stand heels."
+        }
+      ],
+      "needsReview": true,
+      "article": "los",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.pulsera",
+      "conceptId": "es-b2-pulsera",
+      "word": "pulsera",
+      "vi": "vòng tay",
+      "en": "bracelet",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Le regalé una pulsera.",
+          "vi": "Tôi tặng cô cái vòng tay.",
+          "en": "I gave her a bracelet."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.remendar",
+      "conceptId": "zh-xiuli",
+      "word": "remendar",
+      "vi": "vá, mạng",
+      "en": "to mend",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Mi abuela remendaba la ropa.",
+          "vi": "Bà tôi vá quần áo.",
+          "en": "My gran used to mend clothes."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "remiendo",
+          "remiendas",
+          "remienda",
+          "remendamos",
+          "remendáis",
+          "remiendan"
+        ],
+        "indefinido": [
+          "remendé",
+          "remendaste",
+          "remendó",
+          "remendamos",
+          "remendasteis",
+          "remendaron"
+        ],
+        "imperfecto": [
+          "remendaba",
+          "remendabas",
+          "remendaba",
+          "remendábamos",
+          "remendabais",
+          "remendaban"
+        ],
+        "perfecto": [
+          "he remendado",
+          "has remendado",
+          "ha remendado",
+          "hemos remendado",
+          "habéis remendado",
+          "han remendado"
+        ],
+        "futuro": [
+          "remendaré",
+          "remendarás",
+          "remendará",
+          "remendaremos",
+          "remendaréis",
+          "remendarán"
+        ],
+        "condicional": [
+          "remendaría",
+          "remendarías",
+          "remendaría",
+          "remendaríamos",
+          "remendaríais",
+          "remendarían"
+        ],
+        "subjuntivo": [
+          "remiende",
+          "remiendes",
+          "remiende",
+          "remendemos",
+          "remendéis",
+          "remienden"
+        ],
+        "imperfecto de subjuntivo": [
+          "remendara",
+          "remendaras",
+          "remendara",
+          "remendáramos",
+          "remendarais",
+          "remendaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera remendado",
+          "hubieras remendado",
+          "hubiera remendado",
+          "hubiéramos remendado",
+          "hubierais remendado",
+          "hubieran remendado"
+        ],
+        "condicional compuesto": [
+          "habría remendado",
+          "habrías remendado",
+          "habría remendado",
+          "habríamos remendado",
+          "habríais remendado",
+          "habrían remendado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.bordar",
+      "conceptId": "es-b2-bordar",
+      "word": "bordar",
+      "vi": "thêu",
+      "en": "to embroider",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Borda sus iniciales.",
+          "vi": "Cô thêu chữ tắt tên.",
+          "en": "She embroiders her initials."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "bordo",
+          "bordas",
+          "borda",
+          "bordamos",
+          "bordáis",
+          "bordan"
+        ],
+        "indefinido": [
+          "bordé",
+          "bordaste",
+          "bordó",
+          "bordamos",
+          "bordasteis",
+          "bordaron"
+        ],
+        "imperfecto": [
+          "bordaba",
+          "bordabas",
+          "bordaba",
+          "bordábamos",
+          "bordabais",
+          "bordaban"
+        ],
+        "perfecto": [
+          "he bordado",
+          "has bordado",
+          "ha bordado",
+          "hemos bordado",
+          "habéis bordado",
+          "han bordado"
+        ],
+        "futuro": [
+          "bordaré",
+          "bordarás",
+          "bordará",
+          "bordaremos",
+          "bordaréis",
+          "bordarán"
+        ],
+        "condicional": [
+          "bordaría",
+          "bordarías",
+          "bordaría",
+          "bordaríamos",
+          "bordaríais",
+          "bordarían"
+        ],
+        "subjuntivo": [
+          "borde",
+          "bordes",
+          "borde",
+          "bordemos",
+          "bordéis",
+          "borden"
+        ],
+        "imperfecto de subjuntivo": [
+          "bordara",
+          "bordaras",
+          "bordara",
+          "bordáramos",
+          "bordarais",
+          "bordaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera bordado",
+          "hubieras bordado",
+          "hubiera bordado",
+          "hubiéramos bordado",
+          "hubierais bordado",
+          "hubieran bordado"
+        ],
+        "condicional compuesto": [
+          "habría bordado",
+          "habrías bordado",
+          "habría bordado",
+          "habríamos bordado",
+          "habríais bordado",
+          "habrían bordado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.tejer",
+      "conceptId": "es-b2-tejer",
+      "word": "tejer",
+      "vi": "dệt, đan",
+      "en": "to knit, weave",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Teje bufandas.",
+          "vi": "Bà đan khăn.",
+          "en": "She knits scarves."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "tejo",
+          "tejes",
+          "teje",
+          "tejemos",
+          "tejéis",
+          "tejen"
+        ],
+        "indefinido": [
+          "tejí",
+          "tejiste",
+          "tejió",
+          "tejimos",
+          "tejisteis",
+          "tejieron"
+        ],
+        "imperfecto": [
+          "tejía",
+          "tejías",
+          "tejía",
+          "tejíamos",
+          "tejíais",
+          "tejían"
+        ],
+        "perfecto": [
+          "he tejido",
+          "has tejido",
+          "ha tejido",
+          "hemos tejido",
+          "habéis tejido",
+          "han tejido"
+        ],
+        "futuro": [
+          "tejeré",
+          "tejerás",
+          "tejerá",
+          "tejeremos",
+          "tejeréis",
+          "tejerán"
+        ],
+        "condicional": [
+          "tejería",
+          "tejerías",
+          "tejería",
+          "tejeríamos",
+          "tejeríais",
+          "tejerían"
+        ],
+        "subjuntivo": [
+          "teja",
+          "tejas",
+          "teja",
+          "tejamos",
+          "tejáis",
+          "tejan"
+        ],
+        "imperfecto de subjuntivo": [
+          "tejiera",
+          "tejieras",
+          "tejiera",
+          "tejiéramos",
+          "tejierais",
+          "tejieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera tejido",
+          "hubieras tejido",
+          "hubiera tejido",
+          "hubiéramos tejido",
+          "hubierais tejido",
+          "hubieran tejido"
+        ],
+        "condicional compuesto": [
+          "habría tejido",
+          "habrías tejido",
+          "habría tejido",
+          "habríamos tejido",
+          "habríais tejido",
+          "habrían tejido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.destenyir",
+      "conceptId": "es-b2-destenyir",
+      "word": "desteñir",
+      "vi": "phai màu",
+      "en": "to fade, run (colour)",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La camisa roja destiñe.",
+          "vi": "Áo đỏ ra màu.",
+          "en": "The red shirt runs."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "destiño",
+          "destiñes",
+          "destiñe",
+          "desteñimos",
+          "desteñís",
+          "destiñen"
+        ],
+        "indefinido": [
+          "desteñí",
+          "desteñiste",
+          "destiñió",
+          "desteñimos",
+          "desteñisteis",
+          "destiñieron"
+        ],
+        "imperfecto": [
+          "desteñía",
+          "desteñías",
+          "desteñía",
+          "desteñíamos",
+          "desteñíais",
+          "desteñían"
+        ],
+        "perfecto": [
+          "he desteñido",
+          "has desteñido",
+          "ha desteñido",
+          "hemos desteñido",
+          "habéis desteñido",
+          "han desteñido"
+        ],
+        "futuro": [
+          "desteñiré",
+          "desteñirás",
+          "desteñirá",
+          "desteñiremos",
+          "desteñiréis",
+          "desteñirán"
+        ],
+        "condicional": [
+          "desteñiría",
+          "desteñirías",
+          "desteñiría",
+          "desteñiríamos",
+          "desteñiríais",
+          "desteñirían"
+        ],
+        "subjuntivo": [
+          "destiña",
+          "destiñas",
+          "destiña",
+          "destiñamos",
+          "destiñáis",
+          "destiñan"
+        ],
+        "imperfecto de subjuntivo": [
+          "destiñiera",
+          "destiñieras",
+          "destiñiera",
+          "destiñiéramos",
+          "destiñierais",
+          "destiñieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera desteñido",
+          "hubieras desteñido",
+          "hubiera desteñido",
+          "hubiéramos desteñido",
+          "hubierais desteñido",
+          "hubieran desteñido"
+        ],
+        "condicional compuesto": [
+          "habría desteñido",
+          "habrías desteñido",
+          "habría desteñido",
+          "habríamos desteñido",
+          "habríais desteñido",
+          "habrían desteñido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.encoger",
+      "conceptId": "es-b2-encoger",
+      "word": "encoger",
+      "vi": "co lại",
+      "en": "to shrink",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El jersey ha encogido.",
+          "vi": "Áo len bị co.",
+          "en": "The jumper has shrunk."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "encojo",
+          "encoges",
+          "encoge",
+          "encogemos",
+          "encogéis",
+          "encogen"
+        ],
+        "indefinido": [
+          "encogí",
+          "encogiste",
+          "encogió",
+          "encogimos",
+          "encogisteis",
+          "encogieron"
+        ],
+        "imperfecto": [
+          "encogía",
+          "encogías",
+          "encogía",
+          "encogíamos",
+          "encogíais",
+          "encogían"
+        ],
+        "perfecto": [
+          "he encogido",
+          "has encogido",
+          "ha encogido",
+          "hemos encogido",
+          "habéis encogido",
+          "han encogido"
+        ],
+        "futuro": [
+          "encogeré",
+          "encogerás",
+          "encogerá",
+          "encogeremos",
+          "encogeréis",
+          "encogerán"
+        ],
+        "condicional": [
+          "encogería",
+          "encogerías",
+          "encogería",
+          "encogeríamos",
+          "encogeríais",
+          "encogerían"
+        ],
+        "subjuntivo": [
+          "encoja",
+          "encojas",
+          "encoja",
+          "encojamos",
+          "encojáis",
+          "encojan"
+        ],
+        "imperfecto de subjuntivo": [
+          "encogiera",
+          "encogieras",
+          "encogiera",
+          "encogiéramos",
+          "encogierais",
+          "encogieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera encogido",
+          "hubieras encogido",
+          "hubiera encogido",
+          "hubiéramos encogido",
+          "hubierais encogido",
+          "hubieran encogido"
+        ],
+        "condicional compuesto": [
+          "habría encogido",
+          "habrías encogido",
+          "habría encogido",
+          "habríamos encogido",
+          "habríais encogido",
+          "habrían encogido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.combinar",
+      "conceptId": "es-b2-combinar",
+      "word": "combinar",
+      "vi": "phối hợp",
+      "en": "to match, combine",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No sé combinar colores.",
+          "vi": "Tôi không biết phối màu.",
+          "en": "I can't match colours."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "combino",
+          "combinas",
+          "combina",
+          "combinamos",
+          "combináis",
+          "combinan"
+        ],
+        "indefinido": [
+          "combiné",
+          "combinaste",
+          "combinó",
+          "combinamos",
+          "combinasteis",
+          "combinaron"
+        ],
+        "imperfecto": [
+          "combinaba",
+          "combinabas",
+          "combinaba",
+          "combinábamos",
+          "combinabais",
+          "combinaban"
+        ],
+        "perfecto": [
+          "he combinado",
+          "has combinado",
+          "ha combinado",
+          "hemos combinado",
+          "habéis combinado",
+          "han combinado"
+        ],
+        "futuro": [
+          "combinaré",
+          "combinarás",
+          "combinará",
+          "combinaremos",
+          "combinaréis",
+          "combinarán"
+        ],
+        "condicional": [
+          "combinaría",
+          "combinarías",
+          "combinaría",
+          "combinaríamos",
+          "combinaríais",
+          "combinarían"
+        ],
+        "subjuntivo": [
+          "combine",
+          "combines",
+          "combine",
+          "combinemos",
+          "combinéis",
+          "combinen"
+        ],
+        "imperfecto de subjuntivo": [
+          "combinara",
+          "combinaras",
+          "combinara",
+          "combináramos",
+          "combinarais",
+          "combinaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera combinado",
+          "hubieras combinado",
+          "hubiera combinado",
+          "hubiéramos combinado",
+          "hubierais combinado",
+          "hubieran combinado"
+        ],
+        "condicional compuesto": [
+          "habría combinado",
+          "habrías combinado",
+          "habría combinado",
+          "habríamos combinado",
+          "habríais combinado",
+          "habrían combinado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.sentar-bien",
+      "conceptId": "zh-shihe",
+      "word": "sentar bien",
+      "vi": "mặc hợp, dễ chịu",
+      "en": "to suit",
+      "pos": "phrase",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Ese color te sienta bien.",
+          "vi": "Màu đó hợp bạn.",
+          "en": "That colour suits you."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.favorecer",
+      "conceptId": "es-b2-favorecer",
+      "word": "favorecer",
+      "vi": "làm tôn dáng; ưu ái",
+      "en": "to flatter, favour",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El corte te favorece.",
+          "vi": "Kiểu cắt tôn dáng bạn.",
+          "en": "The cut flatters you."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "favorezco",
+          "favoreces",
+          "favorece",
+          "favorecemos",
+          "favorecéis",
+          "favorecen"
+        ],
+        "indefinido": [
+          "favorecí",
+          "favoreciste",
+          "favoreció",
+          "favorecimos",
+          "favorecisteis",
+          "favorecieron"
+        ],
+        "imperfecto": [
+          "favorecía",
+          "favorecías",
+          "favorecía",
+          "favorecíamos",
+          "favorecíais",
+          "favorecían"
+        ],
+        "perfecto": [
+          "he favorecido",
+          "has favorecido",
+          "ha favorecido",
+          "hemos favorecido",
+          "habéis favorecido",
+          "han favorecido"
+        ],
+        "futuro": [
+          "favoreceré",
+          "favorecerás",
+          "favorecerá",
+          "favoreceremos",
+          "favoreceréis",
+          "favorecerán"
+        ],
+        "condicional": [
+          "favorecería",
+          "favorecerías",
+          "favorecería",
+          "favoreceríamos",
+          "favoreceríais",
+          "favorecerían"
+        ],
+        "subjuntivo": [
+          "favorezca",
+          "favorezcas",
+          "favorezca",
+          "favorezcamos",
+          "favorezcáis",
+          "favorezcan"
+        ],
+        "imperfecto de subjuntivo": [
+          "favoreciera",
+          "favorecieras",
+          "favoreciera",
+          "favoreciéramos",
+          "favorecierais",
+          "favorecieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera favorecido",
+          "hubieras favorecido",
+          "hubiera favorecido",
+          "hubiéramos favorecido",
+          "hubierais favorecido",
+          "hubieran favorecido"
+        ],
+        "condicional compuesto": [
+          "habría favorecido",
+          "habrías favorecido",
+          "habría favorecido",
+          "habríamos favorecido",
+          "habríais favorecido",
+          "habrían favorecido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.hortera",
+      "conceptId": "es-b2-hortera",
+      "word": "hortera",
+      "vi": "quê, lòe loẹt",
+      "en": "tacky",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La corbata es hortera.",
+          "vi": "Cà vạt quê quá.",
+          "en": "The tie is tacky."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.ajustado",
+      "conceptId": "es-b2-ajustado",
+      "word": "ajustado",
+      "vi": "bó sát",
+      "en": "tight-fitting",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los vaqueros son muy ajustados.",
+          "vi": "Quần jeans bó quá.",
+          "en": "The jeans are very tight."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.holgado",
+      "conceptId": "es-b2-holgado",
+      "word": "holgado",
+      "vi": "rộng rãi",
+      "en": "loose",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Prefiero ropa holgada.",
+          "vi": "Tôi thích đồ rộng.",
+          "en": "I prefer loose clothes."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.anticuado",
+      "conceptId": "es-b2-anticuado",
+      "word": "anticuado",
+      "vi": "lỗi mốt",
+      "en": "old-fashioned",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Ese traje está anticuado.",
+          "vi": "Bộ vest ấy lỗi mốt.",
+          "en": "That suit is dated."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.a-medida",
+      "conceptId": "es-b2-a-medida",
+      "word": "a medida",
+      "vi": "may đo",
+      "en": "made to measure",
+      "pos": "phrase",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Un traje a medida.",
+          "vi": "Bộ vest may đo.",
+          "en": "A made-to-measure suit."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.moda-rapida",
+      "conceptId": "es-b2-moda-rapida",
+      "word": "moda rápida",
+      "vi": "thời trang nhanh",
+      "en": "fast fashion",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La moda rápida contamina.",
+          "vi": "Thời trang nhanh gây ô nhiễm.",
+          "en": "Fast fashion pollutes."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b2.g.concordancia-colores",
+      "title": {
+        "vi": "Tả đồ vật: de + chất liệu, a + họa tiết",
+        "en": "Describing things"
+      },
+      "pattern": "de + chất liệu; a rayas / de lunares; màu ghép không đổi",
+      "explain": {
+        "vi": "Chất liệu dùng de; màu ghép (azul claro, verde botella) không đổi giống số.",
+        "en": "Material takes de; compound colours do not agree."
+      },
+      "examples": [
+        {
+          "text": "Una falda de cuero negra.",
+          "vi": "Váy da màu đen.",
+          "en": "A black leather skirt."
+        },
+        {
+          "text": "Unos pantalones azul oscuro.",
+          "vi": "Quần xanh đậm.",
+          "en": "Dark blue trousers."
+        },
+        {
+          "text": "Una camisa a rayas.",
+          "vi": "Sơ mi sọc.",
+          "en": "A striped shirt."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Llevaba unas botas",
+          "after": "cuero.",
+          "answer": "de",
+          "options": [
+            "de",
+            "en",
+            "con"
+          ],
+          "vi": "Mang bốt da.",
+          "en": "She wore leather boots."
+        },
+        {
+          "type": "cloze",
+          "before": "Dos corbatas",
+          "after": ".",
+          "answer": "verde claro",
+          "options": [
+            "verdes claras",
+            "verde claro",
+            "verdes claro"
+          ],
+          "vi": "Hai cà vạt xanh lá nhạt.",
+          "en": "Two light green ties."
+        },
+        {
+          "type": "cloze",
+          "before": "Un pañuelo",
+          "after": "lunares.",
+          "answer": "de",
+          "options": [
+            "a",
+            "de",
+            "por"
+          ],
+          "vi": "Khăn chấm bi.",
+          "en": "A polka-dot scarf."
+        },
+        {
+          "type": "order",
+          "text": "Busco una chaqueta de lana gris.",
+          "vi": "Tôi tìm áo khoác len xám.",
+          "en": "I'm looking for a grey wool jacket."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.indefinidos-relativos",
+      "title": {
+        "vi": "cualquiera, quienquiera, lo que sea",
+        "en": "Whatever, whoever"
+      },
+      "pattern": "cualquier(a) que / lo que / donde + subjuntivo",
+      "explain": {
+        "vi": "\"Bất cứ… nào\": theo sau là subjuntivo.",
+        "en": "Indefinite expressions take the subjunctive."
+      },
+      "examples": [
+        {
+          "text": "Cómprate lo que quieras.",
+          "vi": "Mua gì tùy bạn.",
+          "en": "Buy whatever you like."
+        },
+        {
+          "text": "Cualquiera que elijas te quedará bien.",
+          "vi": "Chọn cái nào cũng hợp.",
+          "en": "Whichever you choose will suit you."
+        },
+        {
+          "text": "Sea cual sea el precio, lo compro.",
+          "vi": "Giá bao nhiêu tôi cũng mua.",
+          "en": "Whatever the price, I'll buy it."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Ponte lo que",
+          "after": ".",
+          "answer": "quieras",
+          "options": [
+            "quieres",
+            "quieras",
+            "querrás"
+          ],
+          "vi": "Mặc gì tùy bạn.",
+          "en": "Wear whatever you like."
+        },
+        {
+          "type": "cloze",
+          "before": "Sea cual",
+          "after": "la talla, la tenemos.",
+          "answer": "sea",
+          "options": [
+            "es",
+            "sea",
+            "será"
+          ],
+          "vi": "Cỡ nào cũng có.",
+          "en": "Whatever the size, we have it."
+        },
+        {
+          "type": "cloze",
+          "before": "Vayas donde",
+          "after": ", verás esa marca.",
+          "answer": "vayas",
+          "options": [
+            "vas",
+            "vayas",
+            "irás"
+          ],
+          "vi": "Đi đâu cũng thấy hãng ấy.",
+          "en": "Wherever you go, you'll see that brand."
+        },
+        {
+          "type": "order",
+          "text": "Cualquier tienda que elijas tendrá rebajas.",
+          "vi": "Tiệm nào bạn chọn cũng giảm giá.",
+          "en": "Any shop you pick will have a sale."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.diminutivos",
+      "title": {
+        "vi": "Từ giảm nhẹ và nhấn mạnh",
+        "en": "Diminutives and augmentatives"
+      },
+      "pattern": "-ito/-ita, -illo; -azo, -ón",
+      "explain": {
+        "vi": "-ito: nhỏ hoặc thân mật; -azo: to, ấn tượng; -ón: to, thường hơi chê.",
+        "en": "Suffixes add size or attitude."
+      },
+      "examples": [
+        {
+          "text": "Es un vestidito precioso.",
+          "vi": "Cái váy xinh xinh.",
+          "en": "It's a lovely little dress."
+        },
+        {
+          "text": "¡Vaya cochazo!",
+          "vi": "Xe xịn quá!",
+          "en": "What a car!"
+        },
+        {
+          "text": "Dame un momentito.",
+          "vi": "Chờ tôi tí nhé.",
+          "en": "Give me a tiny moment."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Es solo un",
+          "after": ", nada importante.",
+          "answer": "detallito",
+          "options": [
+            "detallito",
+            "detallazo",
+            "detallón"
+          ],
+          "vi": "Chỉ là chút quà mọn.",
+          "en": "It's just a little something."
+        },
+        {
+          "type": "cloze",
+          "before": "¡Qué",
+          "after": "! Debe de costar una fortuna.",
+          "answer": "cochazo",
+          "options": [
+            "cochecito",
+            "cochazo",
+            "cochillo"
+          ],
+          "vi": "Xe khủng! Chắc đắt lắm.",
+          "en": "What a car! It must cost a fortune."
+        },
+        {
+          "type": "cloze",
+          "before": "El niño lleva unos",
+          "after": "rojos.",
+          "answer": "zapatitos",
+          "options": [
+            "zapatazos",
+            "zapatitos",
+            "zapatones"
+          ],
+          "vi": "Bé đi đôi giày đỏ xinh.",
+          "en": "The child has little red shoes."
+        },
+        {
+          "type": "order",
+          "text": "Tómate un cafecito conmigo.",
+          "vi": "Làm tách cà phê với mình đi.",
+          "en": "Have a little coffee with me."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b2.r.devolucion",
+      "title": {
+        "vi": "Trả lại món hàng",
+        "en": "Returning an item"
+      },
+      "lines": [
+        {
+          "text": "Compré este jersey la semana pasada y ha encogido al lavarlo.",
+          "vi": "Tôi mua áo len này tuần trước, giặt xong bị co.",
+          "en": "I bought this jumper last week and it shrank in the wash.",
+          "speaker": "Cliente"
+        },
+        {
+          "text": "¿Siguió las instrucciones de la etiqueta?",
+          "vi": "Anh có làm theo nhãn không?",
+          "en": "Did you follow the label?",
+          "speaker": "Dependiente"
+        },
+        {
+          "text": "Lo lavé a mano, tal como decía. Tengo el ticket.",
+          "vi": "Tôi giặt tay đúng như ghi. Tôi còn hóa đơn.",
+          "en": "I washed it by hand, as it said. I have the receipt.",
+          "speaker": "Cliente"
+        },
+        {
+          "text": "Entonces podemos cambiárselo o devolverle el dinero, lo que prefiera.",
+          "vi": "Vậy chúng tôi đổi hoặc hoàn tiền, tùy anh.",
+          "en": "Then we can exchange it or refund you, whichever you prefer.",
+          "speaker": "Dependiente"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Áo bị gì?",
+            "en": "What happened to the jumper?"
+          },
+          "options": [
+            {
+              "vi": "Bị co",
+              "en": "It shrank"
+            },
+            {
+              "vi": "Phai màu",
+              "en": "It faded"
+            },
+            {
+              "vi": "Rách",
+              "en": "It tore"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Cửa hàng đề nghị gì?",
+            "en": "What does the shop offer?"
+          },
+          "options": [
+            {
+              "vi": "Đổi hoặc hoàn tiền",
+              "en": "Exchange or refund"
+            },
+            {
+              "vi": "Chỉ sửa",
+              "en": "Repair only"
+            },
+            {
+              "vi": "Không làm gì",
+              "en": "Nothing"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

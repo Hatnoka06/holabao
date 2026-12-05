@@ -1,0 +1,2020 @@
+{
+  "id": "es.b2.u20",
+  "lang": "es",
+  "level": "B2",
+  "unit": 20,
+  "title": {
+    "vi": "Động vật và nông thôn",
+    "en": "Animals and the countryside"
+  },
+  "words": [
+    {
+      "id": "es.b2.ganado",
+      "conceptId": "es-b2-ganado",
+      "word": "ganado",
+      "vi": "gia súc",
+      "en": "livestock",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Cuidan el ganado.",
+          "vi": "Họ chăm gia súc.",
+          "en": "They look after the livestock."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.rebanyo",
+      "conceptId": "es-b2-rebanyo",
+      "word": "rebaño",
+      "vi": "bầy, đàn",
+      "en": "flock, herd",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El rebaño baja del monte.",
+          "vi": "Đàn cừu xuống núi.",
+          "en": "The flock comes down from the hills."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.pastor",
+      "conceptId": "es-b2-pastor",
+      "word": "pastor",
+      "vi": "người chăn cừu; mục sư",
+      "en": "shepherd; pastor",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El pastor tiene dos perros.",
+          "vi": "Người chăn có hai con chó.",
+          "en": "The shepherd has two dogs."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.establo",
+      "conceptId": "es-b2-establo",
+      "word": "establo",
+      "vi": "chuồng ngựa, bò",
+      "en": "stable, cowshed",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los caballos duermen en el establo.",
+          "vi": "Ngựa ngủ trong chuồng.",
+          "en": "The horses sleep in the stable."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.corral",
+      "conceptId": "es-b2-corral",
+      "word": "corral",
+      "vi": "sân nuôi gia cầm",
+      "en": "farmyard, pen",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay gallinas en el corral.",
+          "vi": "Sân có gà.",
+          "en": "There are hens in the yard."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.siembra",
+      "conceptId": "es-b2-siembra",
+      "word": "siembra",
+      "vi": "việc gieo hạt",
+      "en": "sowing",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La siembra empieza en marzo.",
+          "vi": "Gieo hạt bắt đầu tháng Ba.",
+          "en": "Sowing starts in March."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.vinyedo",
+      "conceptId": "es-b2-vinyedo",
+      "word": "viñedo",
+      "vi": "vườn nho",
+      "en": "vineyard",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Recorrimos los viñedos.",
+          "vi": "Chúng tôi dạo vườn nho.",
+          "en": "We toured the vineyards."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.olivar",
+      "conceptId": "es-b2-olivar",
+      "word": "olivar",
+      "vi": "rừng ô liu",
+      "en": "olive grove",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Jaén está llena de olivares.",
+          "vi": "Jaén bạt ngàn ô liu.",
+          "en": "Jaén is full of olive groves."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.cosechar",
+      "conceptId": "es-b2-cosechar",
+      "word": "cosechar",
+      "vi": "gặt, thu hoạch",
+      "en": "to harvest",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Cosechan en otoño.",
+          "vi": "Họ gặt mùa thu.",
+          "en": "They harvest in autumn."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "cosecho",
+          "cosechas",
+          "cosecha",
+          "cosechamos",
+          "cosecháis",
+          "cosechan"
+        ],
+        "indefinido": [
+          "coseché",
+          "cosechaste",
+          "cosechó",
+          "cosechamos",
+          "cosechasteis",
+          "cosecharon"
+        ],
+        "imperfecto": [
+          "cosechaba",
+          "cosechabas",
+          "cosechaba",
+          "cosechábamos",
+          "cosechabais",
+          "cosechaban"
+        ],
+        "perfecto": [
+          "he cosechado",
+          "has cosechado",
+          "ha cosechado",
+          "hemos cosechado",
+          "habéis cosechado",
+          "han cosechado"
+        ],
+        "futuro": [
+          "cosecharé",
+          "cosecharás",
+          "cosechará",
+          "cosecharemos",
+          "cosecharéis",
+          "cosecharán"
+        ],
+        "condicional": [
+          "cosecharía",
+          "cosecharías",
+          "cosecharía",
+          "cosecharíamos",
+          "cosecharíais",
+          "cosecharían"
+        ],
+        "subjuntivo": [
+          "coseche",
+          "coseches",
+          "coseche",
+          "cosechemos",
+          "cosechéis",
+          "cosechen"
+        ],
+        "imperfecto de subjuntivo": [
+          "cosechara",
+          "cosecharas",
+          "cosechara",
+          "cosecháramos",
+          "cosecharais",
+          "cosecharan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera cosechado",
+          "hubieras cosechado",
+          "hubiera cosechado",
+          "hubiéramos cosechado",
+          "hubierais cosechado",
+          "hubieran cosechado"
+        ],
+        "condicional compuesto": [
+          "habría cosechado",
+          "habrías cosechado",
+          "habría cosechado",
+          "habríamos cosechado",
+          "habríais cosechado",
+          "habrían cosechado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.podar",
+      "conceptId": "es-b2-podar",
+      "word": "podar",
+      "vi": "tỉa cành",
+      "en": "to prune",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Poda los rosales.",
+          "vi": "Tỉa khóm hồng.",
+          "en": "Prune the roses."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "podo",
+          "podas",
+          "poda",
+          "podamos",
+          "podáis",
+          "podan"
+        ],
+        "indefinido": [
+          "podé",
+          "podaste",
+          "podó",
+          "podamos",
+          "podasteis",
+          "podaron"
+        ],
+        "imperfecto": [
+          "podaba",
+          "podabas",
+          "podaba",
+          "podábamos",
+          "podabais",
+          "podaban"
+        ],
+        "perfecto": [
+          "he podado",
+          "has podado",
+          "ha podado",
+          "hemos podado",
+          "habéis podado",
+          "han podado"
+        ],
+        "futuro": [
+          "podaré",
+          "podarás",
+          "podará",
+          "podaremos",
+          "podaréis",
+          "podarán"
+        ],
+        "condicional": [
+          "podaría",
+          "podarías",
+          "podaría",
+          "podaríamos",
+          "podaríais",
+          "podarían"
+        ],
+        "subjuntivo": [
+          "pode",
+          "podes",
+          "pode",
+          "podemos",
+          "podéis",
+          "poden"
+        ],
+        "imperfecto de subjuntivo": [
+          "podara",
+          "podaras",
+          "podara",
+          "podáramos",
+          "podarais",
+          "podaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera podado",
+          "hubieras podado",
+          "hubiera podado",
+          "hubiéramos podado",
+          "hubierais podado",
+          "hubieran podado"
+        ],
+        "condicional compuesto": [
+          "habría podado",
+          "habrías podado",
+          "habría podado",
+          "habríamos podado",
+          "habríais podado",
+          "habrían podado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.ordenyar",
+      "conceptId": "es-b2-ordenyar",
+      "word": "ordeñar",
+      "vi": "vắt sữa",
+      "en": "to milk",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Ordeña las vacas a las seis.",
+          "vi": "Anh vắt sữa lúc sáu giờ.",
+          "en": "He milks the cows at six."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "ordeño",
+          "ordeñas",
+          "ordeña",
+          "ordeñamos",
+          "ordeñáis",
+          "ordeñan"
+        ],
+        "indefinido": [
+          "ordeñé",
+          "ordeñaste",
+          "ordeñó",
+          "ordeñamos",
+          "ordeñasteis",
+          "ordeñaron"
+        ],
+        "imperfecto": [
+          "ordeñaba",
+          "ordeñabas",
+          "ordeñaba",
+          "ordeñábamos",
+          "ordeñabais",
+          "ordeñaban"
+        ],
+        "perfecto": [
+          "he ordeñado",
+          "has ordeñado",
+          "ha ordeñado",
+          "hemos ordeñado",
+          "habéis ordeñado",
+          "han ordeñado"
+        ],
+        "futuro": [
+          "ordeñaré",
+          "ordeñarás",
+          "ordeñará",
+          "ordeñaremos",
+          "ordeñaréis",
+          "ordeñarán"
+        ],
+        "condicional": [
+          "ordeñaría",
+          "ordeñarías",
+          "ordeñaría",
+          "ordeñaríamos",
+          "ordeñaríais",
+          "ordeñarían"
+        ],
+        "subjuntivo": [
+          "ordeñe",
+          "ordeñes",
+          "ordeñe",
+          "ordeñemos",
+          "ordeñéis",
+          "ordeñen"
+        ],
+        "imperfecto de subjuntivo": [
+          "ordeñara",
+          "ordeñaras",
+          "ordeñara",
+          "ordeñáramos",
+          "ordeñarais",
+          "ordeñaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera ordeñado",
+          "hubieras ordeñado",
+          "hubiera ordeñado",
+          "hubiéramos ordeñado",
+          "hubierais ordeñado",
+          "hubieran ordeñado"
+        ],
+        "condicional compuesto": [
+          "habría ordeñado",
+          "habrías ordeñado",
+          "habría ordeñado",
+          "habríamos ordeñado",
+          "habríais ordeñado",
+          "habrían ordeñado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.pastar",
+      "conceptId": "es-b2-pastar",
+      "word": "pastar",
+      "vi": "gặm cỏ",
+      "en": "to graze",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Las ovejas pastan.",
+          "vi": "Cừu gặm cỏ.",
+          "en": "The sheep are grazing."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "pasto",
+          "pastas",
+          "pasta",
+          "pastamos",
+          "pastáis",
+          "pastan"
+        ],
+        "indefinido": [
+          "pasté",
+          "pastaste",
+          "pastó",
+          "pastamos",
+          "pastasteis",
+          "pastaron"
+        ],
+        "imperfecto": [
+          "pastaba",
+          "pastabas",
+          "pastaba",
+          "pastábamos",
+          "pastabais",
+          "pastaban"
+        ],
+        "perfecto": [
+          "he pastado",
+          "has pastado",
+          "ha pastado",
+          "hemos pastado",
+          "habéis pastado",
+          "han pastado"
+        ],
+        "futuro": [
+          "pastaré",
+          "pastarás",
+          "pastará",
+          "pastaremos",
+          "pastaréis",
+          "pastarán"
+        ],
+        "condicional": [
+          "pastaría",
+          "pastarías",
+          "pastaría",
+          "pastaríamos",
+          "pastaríais",
+          "pastarían"
+        ],
+        "subjuntivo": [
+          "paste",
+          "pastes",
+          "paste",
+          "pastemos",
+          "pastéis",
+          "pasten"
+        ],
+        "imperfecto de subjuntivo": [
+          "pastara",
+          "pastaras",
+          "pastara",
+          "pastáramos",
+          "pastarais",
+          "pastaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera pastado",
+          "hubieras pastado",
+          "hubiera pastado",
+          "hubiéramos pastado",
+          "hubierais pastado",
+          "hubieran pastado"
+        ],
+        "condicional compuesto": [
+          "habría pastado",
+          "habrías pastado",
+          "habría pastado",
+          "habríamos pastado",
+          "habríais pastado",
+          "habrían pastado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.criar",
+      "conceptId": "es-b2-criar",
+      "word": "criar",
+      "vi": "nuôi, chăn nuôi",
+      "en": "to raise, breed",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Crían caballos.",
+          "vi": "Họ nuôi ngựa.",
+          "en": "They breed horses."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "crío",
+          "crías",
+          "cría",
+          "criamos",
+          "criáis",
+          "crían"
+        ],
+        "indefinido": [
+          "crié",
+          "criaste",
+          "crió",
+          "criamos",
+          "criasteis",
+          "criaron"
+        ],
+        "imperfecto": [
+          "criaba",
+          "criabas",
+          "criaba",
+          "criábamos",
+          "criabais",
+          "criaban"
+        ],
+        "perfecto": [
+          "he criado",
+          "has criado",
+          "ha criado",
+          "hemos criado",
+          "habéis criado",
+          "han criado"
+        ],
+        "futuro": [
+          "criaré",
+          "criarás",
+          "criará",
+          "criaremos",
+          "criaréis",
+          "criarán"
+        ],
+        "condicional": [
+          "criaría",
+          "criarías",
+          "criaría",
+          "criaríamos",
+          "criaríais",
+          "criarían"
+        ],
+        "subjuntivo": [
+          "críe",
+          "críes",
+          "críe",
+          "criemos",
+          "criéis",
+          "críen"
+        ],
+        "imperfecto de subjuntivo": [
+          "criara",
+          "criaras",
+          "criara",
+          "criáramos",
+          "criarais",
+          "criaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera criado",
+          "hubieras criado",
+          "hubiera criado",
+          "hubiéramos criado",
+          "hubierais criado",
+          "hubieran criado"
+        ],
+        "condicional compuesto": [
+          "habría criado",
+          "habrías criado",
+          "habría criado",
+          "habríamos criado",
+          "habríais criado",
+          "habrían criado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.amaestrar",
+      "conceptId": "es-b2-amaestrar",
+      "word": "amaestrar",
+      "vi": "huấn luyện thú",
+      "en": "to train (animals)",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Amaestran perros guía.",
+          "vi": "Họ huấn luyện chó dẫn đường.",
+          "en": "They train guide dogs."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "amaestro",
+          "amaestras",
+          "amaestra",
+          "amaestramos",
+          "amaestráis",
+          "amaestran"
+        ],
+        "indefinido": [
+          "amaestré",
+          "amaestraste",
+          "amaestró",
+          "amaestramos",
+          "amaestrasteis",
+          "amaestraron"
+        ],
+        "imperfecto": [
+          "amaestraba",
+          "amaestrabas",
+          "amaestraba",
+          "amaestrábamos",
+          "amaestrabais",
+          "amaestraban"
+        ],
+        "perfecto": [
+          "he amaestrado",
+          "has amaestrado",
+          "ha amaestrado",
+          "hemos amaestrado",
+          "habéis amaestrado",
+          "han amaestrado"
+        ],
+        "futuro": [
+          "amaestraré",
+          "amaestrarás",
+          "amaestrará",
+          "amaestraremos",
+          "amaestraréis",
+          "amaestrarán"
+        ],
+        "condicional": [
+          "amaestraría",
+          "amaestrarías",
+          "amaestraría",
+          "amaestraríamos",
+          "amaestraríais",
+          "amaestrarían"
+        ],
+        "subjuntivo": [
+          "amaestre",
+          "amaestres",
+          "amaestre",
+          "amaestremos",
+          "amaestréis",
+          "amaestren"
+        ],
+        "imperfecto de subjuntivo": [
+          "amaestrara",
+          "amaestraras",
+          "amaestrara",
+          "amaestráramos",
+          "amaestrarais",
+          "amaestraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera amaestrado",
+          "hubieras amaestrado",
+          "hubiera amaestrado",
+          "hubiéramos amaestrado",
+          "hubierais amaestrado",
+          "hubieran amaestrado"
+        ],
+        "condicional compuesto": [
+          "habría amaestrado",
+          "habrías amaestrado",
+          "habría amaestrado",
+          "habríamos amaestrado",
+          "habríais amaestrado",
+          "habrían amaestrado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.adiestrar",
+      "conceptId": "es-b2-adiestrar",
+      "word": "adiestrar",
+      "vi": "rèn, dạy",
+      "en": "to train",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Adiestra a su perro.",
+          "vi": "Anh dạy chó.",
+          "en": "He trains his dog."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "adiestro",
+          "adiestras",
+          "adiestra",
+          "adiestramos",
+          "adiestráis",
+          "adiestran"
+        ],
+        "indefinido": [
+          "adiestré",
+          "adiestraste",
+          "adiestró",
+          "adiestramos",
+          "adiestrasteis",
+          "adiestraron"
+        ],
+        "imperfecto": [
+          "adiestraba",
+          "adiestrabas",
+          "adiestraba",
+          "adiestrábamos",
+          "adiestrabais",
+          "adiestraban"
+        ],
+        "perfecto": [
+          "he adiestrado",
+          "has adiestrado",
+          "ha adiestrado",
+          "hemos adiestrado",
+          "habéis adiestrado",
+          "han adiestrado"
+        ],
+        "futuro": [
+          "adiestraré",
+          "adiestrarás",
+          "adiestrará",
+          "adiestraremos",
+          "adiestraréis",
+          "adiestrarán"
+        ],
+        "condicional": [
+          "adiestraría",
+          "adiestrarías",
+          "adiestraría",
+          "adiestraríamos",
+          "adiestraríais",
+          "adiestrarían"
+        ],
+        "subjuntivo": [
+          "adiestre",
+          "adiestres",
+          "adiestre",
+          "adiestremos",
+          "adiestréis",
+          "adiestren"
+        ],
+        "imperfecto de subjuntivo": [
+          "adiestrara",
+          "adiestraras",
+          "adiestrara",
+          "adiestráramos",
+          "adiestrarais",
+          "adiestraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera adiestrado",
+          "hubieras adiestrado",
+          "hubiera adiestrado",
+          "hubiéramos adiestrado",
+          "hubierais adiestrado",
+          "hubieran adiestrado"
+        ],
+        "condicional compuesto": [
+          "habría adiestrado",
+          "habrías adiestrado",
+          "habría adiestrado",
+          "habríamos adiestrado",
+          "habríais adiestrado",
+          "habrían adiestrado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.ladrar",
+      "conceptId": "es-b2-ladrar",
+      "word": "ladrar",
+      "vi": "sủa",
+      "en": "to bark",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El perro ladra mucho.",
+          "vi": "Chó sủa suốt.",
+          "en": "The dog barks a lot."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "ladro",
+          "ladras",
+          "ladra",
+          "ladramos",
+          "ladráis",
+          "ladran"
+        ],
+        "indefinido": [
+          "ladré",
+          "ladraste",
+          "ladró",
+          "ladramos",
+          "ladrasteis",
+          "ladraron"
+        ],
+        "imperfecto": [
+          "ladraba",
+          "ladrabas",
+          "ladraba",
+          "ladrábamos",
+          "ladrabais",
+          "ladraban"
+        ],
+        "perfecto": [
+          "he ladrado",
+          "has ladrado",
+          "ha ladrado",
+          "hemos ladrado",
+          "habéis ladrado",
+          "han ladrado"
+        ],
+        "futuro": [
+          "ladraré",
+          "ladrarás",
+          "ladrará",
+          "ladraremos",
+          "ladraréis",
+          "ladrarán"
+        ],
+        "condicional": [
+          "ladraría",
+          "ladrarías",
+          "ladraría",
+          "ladraríamos",
+          "ladraríais",
+          "ladrarían"
+        ],
+        "subjuntivo": [
+          "ladre",
+          "ladres",
+          "ladre",
+          "ladremos",
+          "ladréis",
+          "ladren"
+        ],
+        "imperfecto de subjuntivo": [
+          "ladrara",
+          "ladraras",
+          "ladrara",
+          "ladráramos",
+          "ladrarais",
+          "ladraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera ladrado",
+          "hubieras ladrado",
+          "hubiera ladrado",
+          "hubiéramos ladrado",
+          "hubierais ladrado",
+          "hubieran ladrado"
+        ],
+        "condicional compuesto": [
+          "habría ladrado",
+          "habrías ladrado",
+          "habría ladrado",
+          "habríamos ladrado",
+          "habríais ladrado",
+          "habrían ladrado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.maullar",
+      "conceptId": "es-b2-maullar",
+      "word": "maullar",
+      "vi": "kêu meo",
+      "en": "to miaow",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El gato maúlla en la puerta.",
+          "vi": "Mèo kêu ngoài cửa.",
+          "en": "The cat miaows at the door."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "maullo",
+          "maullas",
+          "maulla",
+          "maullamos",
+          "maulláis",
+          "maullan"
+        ],
+        "indefinido": [
+          "maullé",
+          "maullaste",
+          "maulló",
+          "maullamos",
+          "maullasteis",
+          "maullaron"
+        ],
+        "imperfecto": [
+          "maullaba",
+          "maullabas",
+          "maullaba",
+          "maullábamos",
+          "maullabais",
+          "maullaban"
+        ],
+        "perfecto": [
+          "he maullado",
+          "has maullado",
+          "ha maullado",
+          "hemos maullado",
+          "habéis maullado",
+          "han maullado"
+        ],
+        "futuro": [
+          "maullaré",
+          "maullarás",
+          "maullará",
+          "maullaremos",
+          "maullaréis",
+          "maullarán"
+        ],
+        "condicional": [
+          "maullaría",
+          "maullarías",
+          "maullaría",
+          "maullaríamos",
+          "maullaríais",
+          "maullarían"
+        ],
+        "subjuntivo": [
+          "maulle",
+          "maulles",
+          "maulle",
+          "maullemos",
+          "maulléis",
+          "maullen"
+        ],
+        "imperfecto de subjuntivo": [
+          "maullara",
+          "maullaras",
+          "maullara",
+          "maulláramos",
+          "maullarais",
+          "maullaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera maullado",
+          "hubieras maullado",
+          "hubiera maullado",
+          "hubiéramos maullado",
+          "hubierais maullado",
+          "hubieran maullado"
+        ],
+        "condicional compuesto": [
+          "habría maullado",
+          "habrías maullado",
+          "habría maullado",
+          "habríamos maullado",
+          "habríais maullado",
+          "habrían maullado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.rugir",
+      "conceptId": "es-b2-rugir",
+      "word": "rugir",
+      "vi": "gầm",
+      "en": "to roar",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El león rugió.",
+          "vi": "Sư tử gầm.",
+          "en": "The lion roared."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "rujo",
+          "ruges",
+          "ruge",
+          "rugimos",
+          "rugís",
+          "rugen"
+        ],
+        "indefinido": [
+          "rugí",
+          "rugiste",
+          "rugió",
+          "rugimos",
+          "rugisteis",
+          "rugieron"
+        ],
+        "imperfecto": [
+          "rugía",
+          "rugías",
+          "rugía",
+          "rugíamos",
+          "rugíais",
+          "rugían"
+        ],
+        "perfecto": [
+          "he rugido",
+          "has rugido",
+          "ha rugido",
+          "hemos rugido",
+          "habéis rugido",
+          "han rugido"
+        ],
+        "futuro": [
+          "rugiré",
+          "rugirás",
+          "rugirá",
+          "rugiremos",
+          "rugiréis",
+          "rugirán"
+        ],
+        "condicional": [
+          "rugiría",
+          "rugirías",
+          "rugiría",
+          "rugiríamos",
+          "rugiríais",
+          "rugirían"
+        ],
+        "subjuntivo": [
+          "ruja",
+          "rujas",
+          "ruja",
+          "rujamos",
+          "rujáis",
+          "rujan"
+        ],
+        "imperfecto de subjuntivo": [
+          "rugiera",
+          "rugieras",
+          "rugiera",
+          "rugiéramos",
+          "rugierais",
+          "rugieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera rugido",
+          "hubieras rugido",
+          "hubiera rugido",
+          "hubiéramos rugido",
+          "hubierais rugido",
+          "hubieran rugido"
+        ],
+        "condicional compuesto": [
+          "habría rugido",
+          "habrías rugido",
+          "habría rugido",
+          "habríamos rugido",
+          "habríais rugido",
+          "habrían rugido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.piar",
+      "conceptId": "es-b2-piar",
+      "word": "piar",
+      "vi": "kêu chíp chíp",
+      "en": "to chirp",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los pájaros pían al amanecer.",
+          "vi": "Chim hót lúc rạng sáng.",
+          "en": "Birds chirp at dawn."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "pio",
+          "pias",
+          "pia",
+          "piamos",
+          "piáis",
+          "pian"
+        ],
+        "indefinido": [
+          "pié",
+          "piaste",
+          "pió",
+          "piamos",
+          "piasteis",
+          "piaron"
+        ],
+        "imperfecto": [
+          "piaba",
+          "piabas",
+          "piaba",
+          "piábamos",
+          "piabais",
+          "piaban"
+        ],
+        "perfecto": [
+          "he piado",
+          "has piado",
+          "ha piado",
+          "hemos piado",
+          "habéis piado",
+          "han piado"
+        ],
+        "futuro": [
+          "piaré",
+          "piarás",
+          "piará",
+          "piaremos",
+          "piaréis",
+          "piarán"
+        ],
+        "condicional": [
+          "piaría",
+          "piarías",
+          "piaría",
+          "piaríamos",
+          "piaríais",
+          "piarían"
+        ],
+        "subjuntivo": [
+          "pie",
+          "pies",
+          "pie",
+          "piemos",
+          "piéis",
+          "pien"
+        ],
+        "imperfecto de subjuntivo": [
+          "piara",
+          "piaras",
+          "piara",
+          "piáramos",
+          "piarais",
+          "piaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera piado",
+          "hubieras piado",
+          "hubiera piado",
+          "hubiéramos piado",
+          "hubierais piado",
+          "hubieran piado"
+        ],
+        "condicional compuesto": [
+          "habría piado",
+          "habrías piado",
+          "habría piado",
+          "habríamos piado",
+          "habríais piado",
+          "habrían piado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.mordisco",
+      "conceptId": "es-b2-mordisco",
+      "word": "mordisco",
+      "vi": "miếng cắn, vết cắn",
+      "en": "bite",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El perro me dio un mordisco.",
+          "vi": "Chó cắn tôi một phát.",
+          "en": "The dog bit me."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.garra",
+      "conceptId": "es-b2-garra",
+      "word": "garra",
+      "vi": "móng vuốt",
+      "en": "claw",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El águila tiene garras fuertes.",
+          "vi": "Đại bàng móng vuốt khỏe.",
+          "en": "The eagle has strong talons."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.pezunya",
+      "conceptId": "es-b2-pezunya",
+      "word": "pezuña",
+      "vi": "móng guốc",
+      "en": "hoof",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La vaca tiene pezuñas.",
+          "vi": "Bò có guốc.",
+          "en": "Cows have hooves."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.cuerno",
+      "conceptId": "es-b2-cuerno",
+      "word": "cuerno",
+      "vi": "sừng",
+      "en": "horn",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El toro tiene cuernos largos.",
+          "vi": "Bò đực sừng dài.",
+          "en": "The bull has long horns."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.pluma",
+      "conceptId": "es-b2-pluma",
+      "word": "pluma",
+      "vi": "lông vũ; bút máy",
+      "en": "feather; fountain pen",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Encontré una pluma azul.",
+          "vi": "Tôi nhặt chiếc lông xanh.",
+          "en": "I found a blue feather."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.escama",
+      "conceptId": "es-b2-escama",
+      "word": "escama",
+      "vi": "vảy",
+      "en": "scale",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El pez tiene escamas.",
+          "vi": "Cá có vảy.",
+          "en": "Fish have scales."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.hocico",
+      "conceptId": "es-b2-hocico",
+      "word": "hocico",
+      "vi": "mõm",
+      "en": "snout, muzzle",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El cerdo mete el hocico.",
+          "vi": "Lợn dúi mõm.",
+          "en": "The pig pokes its snout in."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.cria",
+      "conceptId": "es-b2-cria",
+      "word": "cría",
+      "vi": "con non; việc nuôi",
+      "en": "young (animal); breeding",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La loba protege a sus crías.",
+          "vi": "Sói mẹ bảo vệ con.",
+          "en": "The she-wolf protects her young."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.manada",
+      "conceptId": "es-b2-manada",
+      "word": "manada",
+      "vi": "bầy (thú)",
+      "en": "pack, herd",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Vimos una manada de ciervos.",
+          "vi": "Thấy bầy hươu.",
+          "en": "We saw a herd of deer."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.enjambre",
+      "conceptId": "es-b2-enjambre",
+      "word": "enjambre",
+      "vi": "đàn ong",
+      "en": "swarm",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Un enjambre de abejas.",
+          "vi": "Một đàn ong.",
+          "en": "A swarm of bees."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.colmena",
+      "conceptId": "es-b2-colmena",
+      "word": "colmena",
+      "vi": "tổ ong",
+      "en": "beehive",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tiene diez colmenas.",
+          "vi": "Anh có mười đõ ong.",
+          "en": "He has ten hives."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.madriguera",
+      "conceptId": "es-b2-madriguera",
+      "word": "madriguera",
+      "vi": "hang thú",
+      "en": "burrow, den",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El conejo vive en una madriguera.",
+          "vi": "Thỏ sống trong hang.",
+          "en": "Rabbits live in burrows."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.caza",
+      "conceptId": "es-b2-caza",
+      "word": "caza",
+      "vi": "săn bắn",
+      "en": "hunting",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La caza está regulada.",
+          "vi": "Săn bắn bị quản lý.",
+          "en": "Hunting is regulated."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.cazador",
+      "conceptId": "es-b2-cazador",
+      "word": "cazador",
+      "vi": "thợ săn",
+      "en": "hunter",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El cazador pidió permiso.",
+          "vi": "Thợ săn xin phép.",
+          "en": "The hunter asked for a permit."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.veda",
+      "conceptId": "es-b2-veda",
+      "word": "veda",
+      "vi": "mùa cấm săn, bắt",
+      "en": "closed season",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Se levanta la veda.",
+          "vi": "Hết mùa cấm.",
+          "en": "The closed season ends."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.maltrato-animal",
+      "conceptId": "es-b2-maltrato-animal",
+      "word": "maltrato animal",
+      "vi": "ngược đãi động vật",
+      "en": "animal cruelty",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El maltrato animal es delito.",
+          "vi": "Ngược đãi thú là tội.",
+          "en": "Animal cruelty is a crime."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.protectora",
+      "conceptId": "es-b2-protectora",
+      "word": "protectora",
+      "vi": "trạm cứu hộ động vật",
+      "en": "animal shelter",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Lo adoptamos en una protectora.",
+          "vi": "Nhận nuôi ở trạm cứu hộ.",
+          "en": "We adopted him from a shelter."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.correa",
+      "conceptId": "es-b2-correa",
+      "word": "correa",
+      "vi": "dây dắt",
+      "en": "lead, strap",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Lleva al perro con correa.",
+          "vi": "Dắt chó bằng dây.",
+          "en": "Keep the dog on a lead."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.bozal",
+      "conceptId": "es-b2-bozal",
+      "word": "bozal",
+      "vi": "rọ mõm",
+      "en": "muzzle (device)",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Debe llevar bozal.",
+          "vi": "Phải đeo rọ mõm.",
+          "en": "It must wear a muzzle."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.esterilizar",
+      "conceptId": "es-b2-esterilizar",
+      "word": "esterilizar",
+      "vi": "triệt sản; tiệt trùng",
+      "en": "to neuter, sterilise",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Esterilizaron a la gata.",
+          "vi": "Mèo cái đã triệt sản.",
+          "en": "The cat was spayed."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "esterilizo",
+          "esterilizas",
+          "esteriliza",
+          "esterilizamos",
+          "esterilizáis",
+          "esterilizan"
+        ],
+        "indefinido": [
+          "esterilicé",
+          "esterilizaste",
+          "esterilizó",
+          "esterilizamos",
+          "esterilizasteis",
+          "esterilizaron"
+        ],
+        "imperfecto": [
+          "esterilizaba",
+          "esterilizabas",
+          "esterilizaba",
+          "esterilizábamos",
+          "esterilizabais",
+          "esterilizaban"
+        ],
+        "perfecto": [
+          "he esterilizado",
+          "has esterilizado",
+          "ha esterilizado",
+          "hemos esterilizado",
+          "habéis esterilizado",
+          "han esterilizado"
+        ],
+        "futuro": [
+          "esterilizaré",
+          "esterilizarás",
+          "esterilizará",
+          "esterilizaremos",
+          "esterilizaréis",
+          "esterilizarán"
+        ],
+        "condicional": [
+          "esterilizaría",
+          "esterilizarías",
+          "esterilizaría",
+          "esterilizaríamos",
+          "esterilizaríais",
+          "esterilizarían"
+        ],
+        "subjuntivo": [
+          "esterilice",
+          "esterilices",
+          "esterilice",
+          "esterilicemos",
+          "esterilicéis",
+          "esterilicen"
+        ],
+        "imperfecto de subjuntivo": [
+          "esterilizara",
+          "esterilizaras",
+          "esterilizara",
+          "esterilizáramos",
+          "esterilizarais",
+          "esterilizaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera esterilizado",
+          "hubieras esterilizado",
+          "hubiera esterilizado",
+          "hubiéramos esterilizado",
+          "hubierais esterilizado",
+          "hubieran esterilizado"
+        ],
+        "condicional compuesto": [
+          "habría esterilizado",
+          "habrías esterilizado",
+          "habría esterilizado",
+          "habríamos esterilizado",
+          "habríais esterilizado",
+          "habrían esterilizado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.trashumancia",
+      "conceptId": "es-b2-trashumancia",
+      "word": "trashumancia",
+      "vi": "chăn thả du mục theo mùa",
+      "en": "seasonal migration of herds",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La trashumancia casi ha desaparecido.",
+          "vi": "Chăn du mục gần mất hẳn.",
+          "en": "Transhumance has almost vanished."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b2.g.verbos-percepcion",
+      "title": {
+        "vi": "Động từ tri giác + infinitivo / gerundio",
+        "en": "Verbs of perception"
+      },
+      "pattern": "ver / oír + người, vật + infinitivo / gerundio",
+      "explain": {
+        "vi": "Infinitivo: thấy cả hành động; gerundio: thấy đang diễn ra.",
+        "en": "Infinitive for the whole action; gerund for action in progress."
+      },
+      "examples": [
+        {
+          "text": "Oí ladrar al perro.",
+          "vi": "Tôi nghe chó sủa.",
+          "en": "I heard the dog bark."
+        },
+        {
+          "text": "Vi a las ovejas pastando.",
+          "vi": "Tôi thấy cừu đang gặm cỏ.",
+          "en": "I saw the sheep grazing."
+        },
+        {
+          "text": "Sentí algo picarme.",
+          "vi": "Tôi thấy có gì đốt.",
+          "en": "I felt something sting me."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Oímos",
+          "after": "a los pájaros.",
+          "answer": "cantar",
+          "options": [
+            "cantar",
+            "cantado",
+            "que cantar"
+          ],
+          "vi": "Chúng tôi nghe chim hót.",
+          "en": "We heard the birds sing."
+        },
+        {
+          "type": "cloze",
+          "before": "La vi",
+          "after": "las vacas.",
+          "answer": "ordeñando",
+          "options": [
+            "ordeñando",
+            "ordeñada",
+            "ordeña"
+          ],
+          "vi": "Tôi thấy cô đang vắt sữa.",
+          "en": "I saw her milking the cows."
+        },
+        {
+          "type": "cloze",
+          "before": "No le he oído",
+          "after": "hoy.",
+          "answer": "maullar",
+          "options": [
+            "maullar",
+            "maullado",
+            "maúlla"
+          ],
+          "vi": "Hôm nay không nghe nó kêu.",
+          "en": "I haven't heard it miaow today."
+        },
+        {
+          "type": "order",
+          "text": "Vimos salir al zorro de la madriguera.",
+          "vi": "Thấy cáo ra khỏi hang.",
+          "en": "We saw the fox leave its den."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.dejar-que",
+      "title": {
+        "vi": "dejar, permitir, prohibir + que",
+        "en": "Allowing and forbidding"
+      },
+      "pattern": "dejar / permitir / prohibir + que + subjuntivo (hoặc infinitivo)",
+      "explain": {
+        "vi": "Cho phép, cấm: dùng que + subjuntivo hoặc đại từ + infinitivo.",
+        "en": "Either que + subjunctive or a pronoun + infinitive."
+      },
+      "examples": [
+        {
+          "text": "No dejes que el perro entre.",
+          "vi": "Đừng cho chó vào.",
+          "en": "Don't let the dog in."
+        },
+        {
+          "text": "Nos permitieron dar de comer a las cabras.",
+          "vi": "Họ cho chúng tôi cho dê ăn.",
+          "en": "They let us feed the goats."
+        },
+        {
+          "text": "Prohíben que se cace en primavera.",
+          "vi": "Cấm săn mùa xuân.",
+          "en": "Hunting in spring is forbidden."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Mi madre no deja que",
+          "after": "gato.",
+          "answer": "tengamos",
+          "options": [
+            "tenemos",
+            "tengamos",
+            "tener"
+          ],
+          "vi": "Mẹ không cho nuôi mèo.",
+          "en": "My mum won't let us have a cat."
+        },
+        {
+          "type": "cloze",
+          "before": "Déjame",
+          "after": "a caballo.",
+          "answer": "montar",
+          "options": [
+            "montar",
+            "que monto",
+            "montando"
+          ],
+          "vi": "Cho tôi cưỡi ngựa đi.",
+          "en": "Let me ride the horse."
+        },
+        {
+          "type": "cloze",
+          "before": "Prohibieron que los perros",
+          "after": "sueltos.",
+          "answer": "fueran",
+          "options": [
+            "van",
+            "fueran",
+            "vayan a"
+          ],
+          "vi": "Họ cấm thả rông chó.",
+          "en": "They banned dogs from running loose."
+        },
+        {
+          "type": "order",
+          "text": "No permiten que se entre con animales.",
+          "vi": "Không cho mang thú vào.",
+          "en": "Animals are not allowed in."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.acabar-gerundio",
+      "title": {
+        "vi": "acabar + gerundio, terminar por",
+        "en": "Ending up"
+      },
+      "pattern": "acabar / terminar + gerundio; acabar / terminar por + inf",
+      "explain": {
+        "vi": "\"Rốt cuộc, cuối cùng thì\".",
+        "en": "To end up doing something."
+      },
+      "examples": [
+        {
+          "text": "Acabamos adoptando dos gatos.",
+          "vi": "Rốt cuộc nhận nuôi hai con mèo.",
+          "en": "We ended up adopting two cats."
+        },
+        {
+          "text": "Terminó por irse al campo.",
+          "vi": "Cuối cùng anh về quê.",
+          "en": "He ended up moving to the country."
+        },
+        {
+          "text": "Vas a terminar queriéndolo.",
+          "vi": "Rồi bạn sẽ mến nó thôi.",
+          "en": "You'll end up loving it."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Acabó",
+          "after": "a ordeñar.",
+          "answer": "aprendiendo",
+          "options": [
+            "aprender",
+            "aprendiendo",
+            "aprendido"
+          ],
+          "vi": "Rốt cuộc anh biết vắt sữa.",
+          "en": "He ended up learning to milk."
+        },
+        {
+          "type": "cloze",
+          "before": "Terminaron por",
+          "after": "la granja.",
+          "answer": "vender",
+          "options": [
+            "vender",
+            "vendiendo",
+            "vendido"
+          ],
+          "vi": "Cuối cùng họ bán trại.",
+          "en": "They ended up selling the farm."
+        },
+        {
+          "type": "cloze",
+          "before": "Acabarás",
+          "after": "a madrugar.",
+          "answer": "acostumbrándote",
+          "options": [
+            "acostumbrándote",
+            "acostumbrarte",
+            "acostumbrado"
+          ],
+          "vi": "Rồi bạn sẽ quen dậy sớm.",
+          "en": "You'll end up getting used to early rising."
+        },
+        {
+          "type": "order",
+          "text": "Acabé comprando un huerto en las afueras.",
+          "vi": "Rốt cuộc tôi mua mảnh vườn ngoại ô.",
+          "en": "I ended up buying a plot outside town."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b2.r.volver-campo",
+      "title": {
+        "vi": "Về quê làm vườn",
+        "en": "Moving back to the land"
+      },
+      "lines": [
+        {
+          "text": "Cuando mis amigos oyeron que dejaba la oficina para criar cabras, pensaron que bromeaba.",
+          "vi": "Bạn bè nghe tôi bỏ văn phòng đi nuôi dê thì tưởng tôi đùa.",
+          "en": "When my friends heard I was leaving the office to raise goats, they thought I was joking."
+        },
+        {
+          "text": "El primer año fue durísimo: el invierno mató parte del huerto y yo no sabía ni ordeñar.",
+          "vi": "Năm đầu rất cực: mùa đông làm chết một phần vườn, còn tôi chưa biết vắt sữa.",
+          "en": "The first year was very hard: winter killed part of the garden and I couldn't even milk."
+        },
+        {
+          "text": "Un vecino mayor me enseñó casi todo.",
+          "vi": "Một bác hàng xóm lớn tuổi dạy tôi gần như mọi thứ.",
+          "en": "An elderly neighbour taught me almost everything."
+        },
+        {
+          "text": "Hoy vendemos queso en el mercado y no me arrepiento.",
+          "vi": "Nay chúng tôi bán phô mai ở chợ và tôi không hối tiếc.",
+          "en": "Today we sell cheese at the market and I don't regret it."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Ai dạy người kể?",
+            "en": "Who taught the narrator?"
+          },
+          "options": [
+            {
+              "vi": "Bác hàng xóm lớn tuổi",
+              "en": "An elderly neighbour"
+            },
+            {
+              "vi": "Một khóa học",
+              "en": "A course"
+            },
+            {
+              "vi": "Bố mẹ",
+              "en": "Their parents"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Giờ họ bán gì?",
+            "en": "What do they sell now?"
+          },
+          "options": [
+            {
+              "vi": "Phô mai",
+              "en": "Cheese"
+            },
+            {
+              "vi": "Rượu vang",
+              "en": "Wine"
+            },
+            {
+              "vi": "Dầu ô liu",
+              "en": "Olive oil"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

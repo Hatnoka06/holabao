@@ -1,0 +1,2121 @@
+{
+  "id": "es.b2.u17",
+  "lang": "es",
+  "level": "B2",
+  "unit": 17,
+  "title": {
+    "vi": "Nhà ở và sửa chữa",
+    "en": "Housing and repairs"
+  },
+  "words": [
+    {
+      "id": "es.b2.inmueble",
+      "conceptId": "es-b2-inmueble",
+      "word": "inmueble",
+      "vi": "bất động sản",
+      "en": "property",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Venden el inmueble.",
+          "vi": "Họ bán bất động sản.",
+          "en": "The property is for sale."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.contrato-de-alquiler",
+      "conceptId": "es-b2-contrato-de-alquiler",
+      "word": "contrato de alquiler",
+      "vi": "hợp đồng thuê nhà",
+      "en": "tenancy agreement",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Firmé el contrato de alquiler.",
+          "vi": "Tôi ký hợp đồng thuê.",
+          "en": "I signed the tenancy agreement."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.desahucio",
+      "conceptId": "es-b2-desahucio",
+      "word": "desahucio",
+      "vi": "cưỡng chế trả nhà",
+      "en": "eviction",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Paralizaron el desahucio.",
+          "vi": "Họ đình chỉ cưỡng chế.",
+          "en": "The eviction was halted."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.atico",
+      "conceptId": "es-b2-atico",
+      "word": "ático",
+      "vi": "căn áp mái",
+      "en": "attic flat, penthouse",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Vive en un ático.",
+          "vi": "Cô ở căn áp mái.",
+          "en": "She lives in a penthouse."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.rellano",
+      "conceptId": "es-b2-rellano",
+      "word": "rellano",
+      "vi": "chiếu nghỉ cầu thang",
+      "en": "landing",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Dejó la bolsa en el rellano.",
+          "vi": "Anh để túi ở chiếu nghỉ.",
+          "en": "He left the bag on the landing."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.fachada",
+      "conceptId": "es-b2-fachada",
+      "word": "fachada",
+      "vi": "mặt tiền",
+      "en": "façade",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Pintan la fachada.",
+          "vi": "Họ sơn mặt tiền.",
+          "en": "They are painting the façade."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.tejado",
+      "conceptId": "es-b2-tejado",
+      "word": "tejado",
+      "vi": "mái ngói",
+      "en": "roof",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El gato está en el tejado.",
+          "vi": "Mèo trên mái.",
+          "en": "The cat is on the roof."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.chimenea",
+      "conceptId": "es-b2-chimenea",
+      "word": "chimenea",
+      "vi": "lò sưởi, ống khói",
+      "en": "fireplace, chimney",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Encendemos la chimenea.",
+          "vi": "Chúng tôi đốt lò sưởi.",
+          "en": "We light the fire."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.toldo",
+      "conceptId": "es-b2-toldo",
+      "word": "toldo",
+      "vi": "mái hiên bạt",
+      "en": "awning",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Baja el toldo.",
+          "vi": "Hạ mái hiên.",
+          "en": "Lower the awning."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.barandilla",
+      "conceptId": "es-b2-barandilla",
+      "word": "barandilla",
+      "vi": "lan can",
+      "en": "handrail",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Agárrate a la barandilla.",
+          "vi": "Vịn lan can.",
+          "en": "Hold the handrail."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.cimientos",
+      "conceptId": "es-b2-cimientos",
+      "word": "cimientos",
+      "vi": "móng nhà",
+      "en": "foundations",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los cimientos son sólidos.",
+          "vi": "Móng chắc.",
+          "en": "The foundations are solid."
+        }
+      ],
+      "needsReview": true,
+      "article": "los",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.viga",
+      "conceptId": "es-b2-viga",
+      "word": "viga",
+      "vi": "xà, dầm",
+      "en": "beam",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La casa tiene vigas de madera.",
+          "vi": "Nhà có xà gỗ.",
+          "en": "The house has wooden beams."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.ladrillo",
+      "conceptId": "es-b2-ladrillo",
+      "word": "ladrillo",
+      "vi": "gạch",
+      "en": "brick",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es una pared de ladrillo.",
+          "vi": "Tường gạch.",
+          "en": "It's a brick wall."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.cemento",
+      "conceptId": "es-b2-cemento",
+      "word": "cemento",
+      "vi": "xi măng",
+      "en": "cement",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Falta un saco de cemento.",
+          "vi": "Thiếu một bao xi măng.",
+          "en": "We need a bag of cement."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.hormigon",
+      "conceptId": "es-b2-hormigon",
+      "word": "hormigón",
+      "vi": "bê tông",
+      "en": "concrete",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El suelo es de hormigón.",
+          "vi": "Sàn bê tông.",
+          "en": "The floor is concrete."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.yeso",
+      "conceptId": "es-b2-yeso",
+      "word": "yeso",
+      "vi": "thạch cao",
+      "en": "plaster",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tapa el agujero con yeso.",
+          "vi": "Trám lỗ bằng thạch cao.",
+          "en": "Fill the hole with plaster."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.azulejo",
+      "conceptId": "es-b2-azulejo",
+      "word": "azulejo",
+      "vi": "gạch men",
+      "en": "tile",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los azulejos son azules.",
+          "vi": "Gạch men màu xanh.",
+          "en": "The tiles are blue."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.parque",
+      "conceptId": "es-b2-parque",
+      "word": "parqué",
+      "vi": "sàn gỗ",
+      "en": "parquet",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El parqué cruje.",
+          "vi": "Sàn gỗ kêu cọt kẹt.",
+          "en": "The parquet creaks."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.moqueta",
+      "conceptId": "es-b2-moqueta",
+      "word": "moqueta",
+      "vi": "thảm trải sàn",
+      "en": "fitted carpet",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Quitamos la moqueta.",
+          "vi": "Chúng tôi gỡ thảm.",
+          "en": "We took up the carpet."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.cerrajero",
+      "conceptId": "es-b2-cerrajero",
+      "word": "cerrajero",
+      "vi": "thợ khóa",
+      "en": "locksmith",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Llamé al cerrajero.",
+          "vi": "Tôi gọi thợ khóa.",
+          "en": "I called a locksmith."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.andamio",
+      "conceptId": "es-b2-andamio",
+      "word": "andamio",
+      "vi": "giàn giáo",
+      "en": "scaffolding",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Montaron un andamio.",
+          "vi": "Họ dựng giàn giáo.",
+          "en": "They put up scaffolding."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.alicates",
+      "conceptId": "es-b2-alicates",
+      "word": "alicates",
+      "vi": "cái kìm",
+      "en": "pliers",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Pásame los alicates.",
+          "vi": "Đưa tôi cái kìm.",
+          "en": "Pass me the pliers."
+        }
+      ],
+      "needsReview": true,
+      "article": "los",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.cinta-metrica",
+      "conceptId": "es-b2-cinta-metrica",
+      "word": "cinta métrica",
+      "vi": "thước dây",
+      "en": "tape measure",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Mide con la cinta métrica.",
+          "vi": "Đo bằng thước dây.",
+          "en": "Measure it with the tape."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.rodillo",
+      "conceptId": "es-b2-rodillo",
+      "word": "rodillo",
+      "vi": "con lăn; cây cán bột",
+      "en": "roller; rolling pin",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Pinta con rodillo.",
+          "vi": "Sơn bằng con lăn.",
+          "en": "Paint with a roller."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.masilla",
+      "conceptId": "es-b2-masilla",
+      "word": "masilla",
+      "vi": "bột trét",
+      "en": "filler, putty",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Pon masilla en la grieta.",
+          "vi": "Trét bột vào khe nứt.",
+          "en": "Put filler in the crack."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.gotera",
+      "conceptId": "es-b2-gotera",
+      "word": "gotera",
+      "vi": "chỗ dột",
+      "en": "leak (roof)",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay goteras en el salón.",
+          "vi": "Phòng khách bị dột.",
+          "en": "There are leaks in the living room."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.moho",
+      "conceptId": "es-b2-moho",
+      "word": "moho",
+      "vi": "nấm mốc",
+      "en": "mould",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La pared tiene moho.",
+          "vi": "Tường bị mốc.",
+          "en": "The wall is mouldy."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.grieta",
+      "conceptId": "es-b2-grieta",
+      "word": "grieta",
+      "vi": "vết nứt",
+      "en": "crack",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Apareció una grieta.",
+          "vi": "Xuất hiện vết nứt.",
+          "en": "A crack appeared."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.canyeria",
+      "conceptId": "es-b2-canyeria",
+      "word": "cañería",
+      "vi": "đường ống nước",
+      "en": "water pipe",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Se rompió una cañería.",
+          "vi": "Vỡ ống nước.",
+          "en": "A pipe burst."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.desague",
+      "conceptId": "es-b2-desague",
+      "word": "desagüe",
+      "vi": "lỗ thoát nước",
+      "en": "drain",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El desagüe está atascado.",
+          "vi": "Cống thoát bị tắc.",
+          "en": "The drain is blocked."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.cortocircuito",
+      "conceptId": "es-b2-cortocircuito",
+      "word": "cortocircuito",
+      "vi": "chập điện",
+      "en": "short circuit",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hubo un cortocircuito.",
+          "vi": "Bị chập điện.",
+          "en": "There was a short circuit."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.radiador",
+      "conceptId": "es-b2-radiador",
+      "word": "radiador",
+      "vi": "lò sưởi tản nhiệt",
+      "en": "radiator",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El radiador no calienta.",
+          "vi": "Lò sưởi không ấm.",
+          "en": "The radiator isn't heating."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.caldera",
+      "conceptId": "es-b2-caldera",
+      "word": "caldera",
+      "vi": "nồi đun nước nóng",
+      "en": "boiler",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Revisan la caldera cada año.",
+          "vi": "Nồi hơi kiểm tra hằng năm.",
+          "en": "The boiler is serviced yearly."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.aislamiento",
+      "conceptId": "es-b2-aislamiento",
+      "word": "aislamiento",
+      "vi": "cách nhiệt; sự cô lập",
+      "en": "insulation; isolation",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Mejora el aislamiento.",
+          "vi": "Cải thiện cách nhiệt.",
+          "en": "Improve the insulation."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.amueblar",
+      "conceptId": "es-b2-amueblar",
+      "word": "amueblar",
+      "vi": "bày đồ đạc",
+      "en": "to furnish",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Amueblaron el piso.",
+          "vi": "Họ sắm đồ cho căn hộ.",
+          "en": "They furnished the flat."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "amueblo",
+          "amueblas",
+          "amuebla",
+          "amueblamos",
+          "amuebláis",
+          "amueblan"
+        ],
+        "indefinido": [
+          "amueblé",
+          "amueblaste",
+          "amuebló",
+          "amueblamos",
+          "amueblasteis",
+          "amueblaron"
+        ],
+        "imperfecto": [
+          "amueblaba",
+          "amueblabas",
+          "amueblaba",
+          "amueblábamos",
+          "amueblabais",
+          "amueblaban"
+        ],
+        "perfecto": [
+          "he amueblado",
+          "has amueblado",
+          "ha amueblado",
+          "hemos amueblado",
+          "habéis amueblado",
+          "han amueblado"
+        ],
+        "futuro": [
+          "amueblaré",
+          "amueblarás",
+          "amueblará",
+          "amueblaremos",
+          "amueblaréis",
+          "amueblarán"
+        ],
+        "condicional": [
+          "amueblaría",
+          "amueblarías",
+          "amueblaría",
+          "amueblaríamos",
+          "amueblaríais",
+          "amueblarían"
+        ],
+        "subjuntivo": [
+          "amueble",
+          "amuebles",
+          "amueble",
+          "amueblemos",
+          "amuebléis",
+          "amueblen"
+        ],
+        "imperfecto de subjuntivo": [
+          "amueblara",
+          "amueblaras",
+          "amueblara",
+          "amuebláramos",
+          "amueblarais",
+          "amueblaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera amueblado",
+          "hubieras amueblado",
+          "hubiera amueblado",
+          "hubiéramos amueblado",
+          "hubierais amueblado",
+          "hubieran amueblado"
+        ],
+        "condicional compuesto": [
+          "habría amueblado",
+          "habrías amueblado",
+          "habría amueblado",
+          "habríamos amueblado",
+          "habríais amueblado",
+          "habrían amueblado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.edificar",
+      "conceptId": "es-b2-edificar",
+      "word": "edificar",
+      "vi": "xây dựng",
+      "en": "to build",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Edificaron en la ladera.",
+          "vi": "Họ xây trên sườn đồi.",
+          "en": "They built on the hillside."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "edifico",
+          "edificas",
+          "edifica",
+          "edificamos",
+          "edificáis",
+          "edifican"
+        ],
+        "indefinido": [
+          "edifiqué",
+          "edificaste",
+          "edificó",
+          "edificamos",
+          "edificasteis",
+          "edificaron"
+        ],
+        "imperfecto": [
+          "edificaba",
+          "edificabas",
+          "edificaba",
+          "edificábamos",
+          "edificabais",
+          "edificaban"
+        ],
+        "perfecto": [
+          "he edificado",
+          "has edificado",
+          "ha edificado",
+          "hemos edificado",
+          "habéis edificado",
+          "han edificado"
+        ],
+        "futuro": [
+          "edificaré",
+          "edificarás",
+          "edificará",
+          "edificaremos",
+          "edificaréis",
+          "edificarán"
+        ],
+        "condicional": [
+          "edificaría",
+          "edificarías",
+          "edificaría",
+          "edificaríamos",
+          "edificaríais",
+          "edificarían"
+        ],
+        "subjuntivo": [
+          "edifique",
+          "edifiques",
+          "edifique",
+          "edifiquemos",
+          "edifiquéis",
+          "edifiquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "edificara",
+          "edificaras",
+          "edificara",
+          "edificáramos",
+          "edificarais",
+          "edificaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera edificado",
+          "hubieras edificado",
+          "hubiera edificado",
+          "hubiéramos edificado",
+          "hubierais edificado",
+          "hubieran edificado"
+        ],
+        "condicional compuesto": [
+          "habría edificado",
+          "habrías edificado",
+          "habría edificado",
+          "habríamos edificado",
+          "habríais edificado",
+          "habrían edificado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.empapelar",
+      "conceptId": "es-b2-empapelar",
+      "word": "empapelar",
+      "vi": "dán giấy tường",
+      "en": "to wallpaper",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Vamos a empapelar el cuarto.",
+          "vi": "Chúng tôi sẽ dán giấy phòng.",
+          "en": "We're going to paper the room."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "empapelo",
+          "empapelas",
+          "empapela",
+          "empapelamos",
+          "empapeláis",
+          "empapelan"
+        ],
+        "indefinido": [
+          "empapelé",
+          "empapelaste",
+          "empapeló",
+          "empapelamos",
+          "empapelasteis",
+          "empapelaron"
+        ],
+        "imperfecto": [
+          "empapelaba",
+          "empapelabas",
+          "empapelaba",
+          "empapelábamos",
+          "empapelabais",
+          "empapelaban"
+        ],
+        "perfecto": [
+          "he empapelado",
+          "has empapelado",
+          "ha empapelado",
+          "hemos empapelado",
+          "habéis empapelado",
+          "han empapelado"
+        ],
+        "futuro": [
+          "empapelaré",
+          "empapelarás",
+          "empapelará",
+          "empapelaremos",
+          "empapelaréis",
+          "empapelarán"
+        ],
+        "condicional": [
+          "empapelaría",
+          "empapelarías",
+          "empapelaría",
+          "empapelaríamos",
+          "empapelaríais",
+          "empapelarían"
+        ],
+        "subjuntivo": [
+          "empapele",
+          "empapeles",
+          "empapele",
+          "empapelemos",
+          "empapeléis",
+          "empapelen"
+        ],
+        "imperfecto de subjuntivo": [
+          "empapelara",
+          "empapelaras",
+          "empapelara",
+          "empapeláramos",
+          "empapelarais",
+          "empapelaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera empapelado",
+          "hubieras empapelado",
+          "hubiera empapelado",
+          "hubiéramos empapelado",
+          "hubierais empapelado",
+          "hubieran empapelado"
+        ],
+        "condicional compuesto": [
+          "habría empapelado",
+          "habrías empapelado",
+          "habría empapelado",
+          "habríamos empapelado",
+          "habríais empapelado",
+          "habrían empapelado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.lijar",
+      "conceptId": "es-b2-lijar",
+      "word": "lijar",
+      "vi": "chà giấy nhám",
+      "en": "to sand",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Lija la mesa primero.",
+          "vi": "Chà bàn trước.",
+          "en": "Sand the table first."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "lijo",
+          "lijas",
+          "lija",
+          "lijamos",
+          "lijáis",
+          "lijan"
+        ],
+        "indefinido": [
+          "lijé",
+          "lijaste",
+          "lijó",
+          "lijamos",
+          "lijasteis",
+          "lijaron"
+        ],
+        "imperfecto": [
+          "lijaba",
+          "lijabas",
+          "lijaba",
+          "lijábamos",
+          "lijabais",
+          "lijaban"
+        ],
+        "perfecto": [
+          "he lijado",
+          "has lijado",
+          "ha lijado",
+          "hemos lijado",
+          "habéis lijado",
+          "han lijado"
+        ],
+        "futuro": [
+          "lijaré",
+          "lijarás",
+          "lijará",
+          "lijaremos",
+          "lijaréis",
+          "lijarán"
+        ],
+        "condicional": [
+          "lijaría",
+          "lijarías",
+          "lijaría",
+          "lijaríamos",
+          "lijaríais",
+          "lijarían"
+        ],
+        "subjuntivo": [
+          "lije",
+          "lijes",
+          "lije",
+          "lijemos",
+          "lijéis",
+          "lijen"
+        ],
+        "imperfecto de subjuntivo": [
+          "lijara",
+          "lijaras",
+          "lijara",
+          "lijáramos",
+          "lijarais",
+          "lijaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera lijado",
+          "hubieras lijado",
+          "hubiera lijado",
+          "hubiéramos lijado",
+          "hubierais lijado",
+          "hubieran lijado"
+        ],
+        "condicional compuesto": [
+          "habría lijado",
+          "habrías lijado",
+          "habría lijado",
+          "habríamos lijado",
+          "habríais lijado",
+          "habrían lijado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.barnizar",
+      "conceptId": "es-b2-barnizar",
+      "word": "barnizar",
+      "vi": "đánh vecni",
+      "en": "to varnish",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Barnizó la puerta.",
+          "vi": "Anh đánh vecni cửa.",
+          "en": "He varnished the door."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "barnizo",
+          "barnizas",
+          "barniza",
+          "barnizamos",
+          "barnizáis",
+          "barnizan"
+        ],
+        "indefinido": [
+          "barnicé",
+          "barnizaste",
+          "barnizó",
+          "barnizamos",
+          "barnizasteis",
+          "barnizaron"
+        ],
+        "imperfecto": [
+          "barnizaba",
+          "barnizabas",
+          "barnizaba",
+          "barnizábamos",
+          "barnizabais",
+          "barnizaban"
+        ],
+        "perfecto": [
+          "he barnizado",
+          "has barnizado",
+          "ha barnizado",
+          "hemos barnizado",
+          "habéis barnizado",
+          "han barnizado"
+        ],
+        "futuro": [
+          "barnizaré",
+          "barnizarás",
+          "barnizará",
+          "barnizaremos",
+          "barnizaréis",
+          "barnizarán"
+        ],
+        "condicional": [
+          "barnizaría",
+          "barnizarías",
+          "barnizaría",
+          "barnizaríamos",
+          "barnizaríais",
+          "barnizarían"
+        ],
+        "subjuntivo": [
+          "barnice",
+          "barnices",
+          "barnice",
+          "barnicemos",
+          "barnicéis",
+          "barnicen"
+        ],
+        "imperfecto de subjuntivo": [
+          "barnizara",
+          "barnizaras",
+          "barnizara",
+          "barnizáramos",
+          "barnizarais",
+          "barnizaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera barnizado",
+          "hubieras barnizado",
+          "hubiera barnizado",
+          "hubiéramos barnizado",
+          "hubierais barnizado",
+          "hubieran barnizado"
+        ],
+        "condicional compuesto": [
+          "habría barnizado",
+          "habrías barnizado",
+          "habría barnizado",
+          "habríamos barnizado",
+          "habríais barnizado",
+          "habrían barnizado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.taladrar",
+      "conceptId": "es-b2-taladrar",
+      "word": "taladrar",
+      "vi": "khoan",
+      "en": "to drill",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Taladraron la pared.",
+          "vi": "Họ khoan tường.",
+          "en": "They drilled the wall."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "taladro",
+          "taladras",
+          "taladra",
+          "taladramos",
+          "taladráis",
+          "taladran"
+        ],
+        "indefinido": [
+          "taladré",
+          "taladraste",
+          "taladró",
+          "taladramos",
+          "taladrasteis",
+          "taladraron"
+        ],
+        "imperfecto": [
+          "taladraba",
+          "taladrabas",
+          "taladraba",
+          "taladrábamos",
+          "taladrabais",
+          "taladraban"
+        ],
+        "perfecto": [
+          "he taladrado",
+          "has taladrado",
+          "ha taladrado",
+          "hemos taladrado",
+          "habéis taladrado",
+          "han taladrado"
+        ],
+        "futuro": [
+          "taladraré",
+          "taladrarás",
+          "taladrará",
+          "taladraremos",
+          "taladraréis",
+          "taladrarán"
+        ],
+        "condicional": [
+          "taladraría",
+          "taladrarías",
+          "taladraría",
+          "taladraríamos",
+          "taladraríais",
+          "taladrarían"
+        ],
+        "subjuntivo": [
+          "taladre",
+          "taladres",
+          "taladre",
+          "taladremos",
+          "taladréis",
+          "taladren"
+        ],
+        "imperfecto de subjuntivo": [
+          "taladrara",
+          "taladraras",
+          "taladrara",
+          "taladráramos",
+          "taladrarais",
+          "taladraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera taladrado",
+          "hubieras taladrado",
+          "hubiera taladrado",
+          "hubiéramos taladrado",
+          "hubierais taladrado",
+          "hubieran taladrado"
+        ],
+        "condicional compuesto": [
+          "habría taladrado",
+          "habrías taladrado",
+          "habría taladrado",
+          "habríamos taladrado",
+          "habríais taladrado",
+          "habrían taladrado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.clavar",
+      "conceptId": "es-b2-clavar",
+      "word": "clavar",
+      "vi": "đóng (đinh)",
+      "en": "to nail",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Clava un clavo aquí.",
+          "vi": "Đóng đinh vào đây.",
+          "en": "Hammer a nail in here."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "clavo",
+          "clavas",
+          "clava",
+          "clavamos",
+          "claváis",
+          "clavan"
+        ],
+        "indefinido": [
+          "clavé",
+          "clavaste",
+          "clavó",
+          "clavamos",
+          "clavasteis",
+          "clavaron"
+        ],
+        "imperfecto": [
+          "clavaba",
+          "clavabas",
+          "clavaba",
+          "clavábamos",
+          "clavabais",
+          "clavaban"
+        ],
+        "perfecto": [
+          "he clavado",
+          "has clavado",
+          "ha clavado",
+          "hemos clavado",
+          "habéis clavado",
+          "han clavado"
+        ],
+        "futuro": [
+          "clavaré",
+          "clavarás",
+          "clavará",
+          "clavaremos",
+          "clavaréis",
+          "clavarán"
+        ],
+        "condicional": [
+          "clavaría",
+          "clavarías",
+          "clavaría",
+          "clavaríamos",
+          "clavaríais",
+          "clavarían"
+        ],
+        "subjuntivo": [
+          "clave",
+          "claves",
+          "clave",
+          "clavemos",
+          "clavéis",
+          "claven"
+        ],
+        "imperfecto de subjuntivo": [
+          "clavara",
+          "clavaras",
+          "clavara",
+          "claváramos",
+          "clavarais",
+          "clavaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera clavado",
+          "hubieras clavado",
+          "hubiera clavado",
+          "hubiéramos clavado",
+          "hubierais clavado",
+          "hubieran clavado"
+        ],
+        "condicional compuesto": [
+          "habría clavado",
+          "habrías clavado",
+          "habría clavado",
+          "habríamos clavado",
+          "habríais clavado",
+          "habrían clavado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.atornillar",
+      "conceptId": "es-b2-atornillar",
+      "word": "atornillar",
+      "vi": "vặn vít",
+      "en": "to screw on",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Atornilla las patas.",
+          "vi": "Vặn chân bàn vào.",
+          "en": "Screw the legs on."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "atornillo",
+          "atornillas",
+          "atornilla",
+          "atornillamos",
+          "atornilláis",
+          "atornillan"
+        ],
+        "indefinido": [
+          "atornillé",
+          "atornillaste",
+          "atornilló",
+          "atornillamos",
+          "atornillasteis",
+          "atornillaron"
+        ],
+        "imperfecto": [
+          "atornillaba",
+          "atornillabas",
+          "atornillaba",
+          "atornillábamos",
+          "atornillabais",
+          "atornillaban"
+        ],
+        "perfecto": [
+          "he atornillado",
+          "has atornillado",
+          "ha atornillado",
+          "hemos atornillado",
+          "habéis atornillado",
+          "han atornillado"
+        ],
+        "futuro": [
+          "atornillaré",
+          "atornillarás",
+          "atornillará",
+          "atornillaremos",
+          "atornillaréis",
+          "atornillarán"
+        ],
+        "condicional": [
+          "atornillaría",
+          "atornillarías",
+          "atornillaría",
+          "atornillaríamos",
+          "atornillaríais",
+          "atornillarían"
+        ],
+        "subjuntivo": [
+          "atornille",
+          "atornilles",
+          "atornille",
+          "atornillemos",
+          "atornilléis",
+          "atornillen"
+        ],
+        "imperfecto de subjuntivo": [
+          "atornillara",
+          "atornillaras",
+          "atornillara",
+          "atornilláramos",
+          "atornillarais",
+          "atornillaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera atornillado",
+          "hubieras atornillado",
+          "hubiera atornillado",
+          "hubiéramos atornillado",
+          "hubierais atornillado",
+          "hubieran atornillado"
+        ],
+        "condicional compuesto": [
+          "habría atornillado",
+          "habrías atornillado",
+          "habría atornillado",
+          "habríamos atornillado",
+          "habríais atornillado",
+          "habrían atornillado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.filtrarse",
+      "conceptId": "es-b2-filtrarse",
+      "word": "filtrarse",
+      "vi": "thấm, rò",
+      "en": "to seep through",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El agua se filtra por el techo.",
+          "vi": "Nước thấm qua trần.",
+          "en": "Water is seeping through the ceiling."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me filtro",
+          "te filtras",
+          "se filtra",
+          "nos filtramos",
+          "os filtráis",
+          "se filtran"
+        ],
+        "indefinido": [
+          "me filtré",
+          "te filtraste",
+          "se filtró",
+          "nos filtramos",
+          "os filtrasteis",
+          "se filtraron"
+        ],
+        "imperfecto": [
+          "me filtraba",
+          "te filtrabas",
+          "se filtraba",
+          "nos filtrábamos",
+          "os filtrabais",
+          "se filtraban"
+        ],
+        "perfecto": [
+          "me he filtrado",
+          "te has filtrado",
+          "se ha filtrado",
+          "nos hemos filtrado",
+          "os habéis filtrado",
+          "se han filtrado"
+        ],
+        "futuro": [
+          "me filtraré",
+          "te filtrarás",
+          "se filtrará",
+          "nos filtraremos",
+          "os filtraréis",
+          "se filtrarán"
+        ],
+        "condicional": [
+          "me filtraría",
+          "te filtrarías",
+          "se filtraría",
+          "nos filtraríamos",
+          "os filtraríais",
+          "se filtrarían"
+        ],
+        "subjuntivo": [
+          "me filtre",
+          "te filtres",
+          "se filtre",
+          "nos filtremos",
+          "os filtréis",
+          "se filtren"
+        ],
+        "imperfecto de subjuntivo": [
+          "me filtrara",
+          "te filtraras",
+          "se filtrara",
+          "nos filtráramos",
+          "os filtrarais",
+          "se filtraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera filtrado",
+          "te hubieras filtrado",
+          "se hubiera filtrado",
+          "nos hubiéramos filtrado",
+          "os hubierais filtrado",
+          "se hubieran filtrado"
+        ],
+        "condicional compuesto": [
+          "me habría filtrado",
+          "te habrías filtrado",
+          "se habría filtrado",
+          "nos habríamos filtrado",
+          "os habríais filtrado",
+          "se habrían filtrado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.atascarse",
+      "conceptId": "es-b2-atascarse",
+      "word": "atascarse",
+      "vi": "bị tắc, kẹt",
+      "en": "to get blocked, stuck",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El fregadero se atascó.",
+          "vi": "Bồn rửa bị tắc.",
+          "en": "The sink got blocked."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me atasco",
+          "te atascas",
+          "se atasca",
+          "nos atascamos",
+          "os atascáis",
+          "se atascan"
+        ],
+        "indefinido": [
+          "me atasqué",
+          "te atascaste",
+          "se atascó",
+          "nos atascamos",
+          "os atascasteis",
+          "se atascaron"
+        ],
+        "imperfecto": [
+          "me atascaba",
+          "te atascabas",
+          "se atascaba",
+          "nos atascábamos",
+          "os atascabais",
+          "se atascaban"
+        ],
+        "perfecto": [
+          "me he atascado",
+          "te has atascado",
+          "se ha atascado",
+          "nos hemos atascado",
+          "os habéis atascado",
+          "se han atascado"
+        ],
+        "futuro": [
+          "me atascaré",
+          "te atascarás",
+          "se atascará",
+          "nos atascaremos",
+          "os atascaréis",
+          "se atascarán"
+        ],
+        "condicional": [
+          "me atascaría",
+          "te atascarías",
+          "se atascaría",
+          "nos atascaríamos",
+          "os atascaríais",
+          "se atascarían"
+        ],
+        "subjuntivo": [
+          "me atasque",
+          "te atasques",
+          "se atasque",
+          "nos atasquemos",
+          "os atasquéis",
+          "se atasquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "me atascara",
+          "te atascaras",
+          "se atascara",
+          "nos atascáramos",
+          "os atascarais",
+          "se atascaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera atascado",
+          "te hubieras atascado",
+          "se hubiera atascado",
+          "nos hubiéramos atascado",
+          "os hubierais atascado",
+          "se hubieran atascado"
+        ],
+        "condicional compuesto": [
+          "me habría atascado",
+          "te habrías atascado",
+          "se habría atascado",
+          "nos habríamos atascado",
+          "os habríais atascado",
+          "se habrían atascado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.remodelar",
+      "conceptId": "es-b2-remodelar",
+      "word": "remodelar",
+      "vi": "tu sửa, cải tạo",
+      "en": "to remodel",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Remodelaron la cocina.",
+          "vi": "Họ cải tạo bếp.",
+          "en": "They remodelled the kitchen."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "remodelo",
+          "remodelas",
+          "remodela",
+          "remodelamos",
+          "remodeláis",
+          "remodelan"
+        ],
+        "indefinido": [
+          "remodelé",
+          "remodelaste",
+          "remodeló",
+          "remodelamos",
+          "remodelasteis",
+          "remodelaron"
+        ],
+        "imperfecto": [
+          "remodelaba",
+          "remodelabas",
+          "remodelaba",
+          "remodelábamos",
+          "remodelabais",
+          "remodelaban"
+        ],
+        "perfecto": [
+          "he remodelado",
+          "has remodelado",
+          "ha remodelado",
+          "hemos remodelado",
+          "habéis remodelado",
+          "han remodelado"
+        ],
+        "futuro": [
+          "remodelaré",
+          "remodelarás",
+          "remodelará",
+          "remodelaremos",
+          "remodelaréis",
+          "remodelarán"
+        ],
+        "condicional": [
+          "remodelaría",
+          "remodelarías",
+          "remodelaría",
+          "remodelaríamos",
+          "remodelaríais",
+          "remodelarían"
+        ],
+        "subjuntivo": [
+          "remodele",
+          "remodeles",
+          "remodele",
+          "remodelemos",
+          "remodeléis",
+          "remodelen"
+        ],
+        "imperfecto de subjuntivo": [
+          "remodelara",
+          "remodelaras",
+          "remodelara",
+          "remodeláramos",
+          "remodelarais",
+          "remodelaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera remodelado",
+          "hubieras remodelado",
+          "hubiera remodelado",
+          "hubiéramos remodelado",
+          "hubierais remodelado",
+          "hubieran remodelado"
+        ],
+        "condicional compuesto": [
+          "habría remodelado",
+          "habrías remodelado",
+          "habría remodelado",
+          "habríamos remodelado",
+          "habríais remodelado",
+          "habrían remodelado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.mudanza",
+      "conceptId": "es-b2-mudanza",
+      "word": "mudanza",
+      "vi": "việc chuyển nhà",
+      "en": "house move",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La mudanza fue agotadora.",
+          "vi": "Chuyển nhà mệt rã.",
+          "en": "The move was exhausting."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.destartalado",
+      "conceptId": "es-b2-destartalado",
+      "word": "destartalado",
+      "vi": "xập xệ",
+      "en": "ramshackle",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Compraron una casa destartalada.",
+          "vi": "Họ mua căn nhà xập xệ.",
+          "en": "They bought a ramshackle house."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.chapuza",
+      "conceptId": "es-b2-chapuza",
+      "word": "chapuza",
+      "vi": "việc làm ẩu",
+      "en": "botched job",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La reforma fue una chapuza.",
+          "vi": "Sửa chữa làm ẩu quá.",
+          "en": "The building work was a botch."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.manitas",
+      "conceptId": "es-b2-manitas",
+      "word": "manitas",
+      "vi": "người khéo tay sửa vặt",
+      "en": "handyman",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Mi padre es un manitas.",
+          "vi": "Bố tôi sửa gì cũng được.",
+          "en": "My dad is a handyman."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.habitabilidad",
+      "conceptId": "es-b2-habitabilidad",
+      "word": "habitabilidad",
+      "vi": "điều kiện ở được",
+      "en": "habitability",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Necesita la cédula de habitabilidad.",
+          "vi": "Cần giấy chứng nhận đủ điều kiện ở.",
+          "en": "It needs a habitability certificate."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b2.g.causativo",
+      "title": {
+        "vi": "Nhờ người khác làm: mandar, hacer",
+        "en": "Causative"
+      },
+      "pattern": "mandar / hacer + infinitivo; llevar a + inf",
+      "explain": {
+        "vi": "\"Cho người làm\": mandé arreglar = tôi cho sửa (người khác làm).",
+        "en": "To have something done by someone else."
+      },
+      "examples": [
+        {
+          "text": "Mandamos pintar la fachada.",
+          "vi": "Chúng tôi thuê sơn mặt tiền.",
+          "en": "We had the façade painted."
+        },
+        {
+          "text": "Hice revisar la caldera.",
+          "vi": "Tôi cho kiểm tra nồi hơi.",
+          "en": "I had the boiler checked."
+        },
+        {
+          "text": "El casero nos hizo pagar la reparación.",
+          "vi": "Chủ nhà bắt chúng tôi trả tiền sửa.",
+          "en": "The landlord made us pay for the repair."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Mandé",
+          "after": "la cerradura.",
+          "answer": "cambiar",
+          "options": [
+            "cambiar",
+            "cambiando",
+            "cambiado"
+          ],
+          "vi": "Tôi cho thay khóa.",
+          "en": "I had the lock changed."
+        },
+        {
+          "type": "cloze",
+          "before": "El ruido me",
+          "after": "perder la paciencia.",
+          "answer": "hace",
+          "options": [
+            "hace",
+            "manda",
+            "da"
+          ],
+          "vi": "Tiếng ồn làm tôi mất kiên nhẫn.",
+          "en": "The noise makes me lose patience."
+        },
+        {
+          "type": "cloze",
+          "before": "Vamos a llevar a",
+          "after": "la lavadora.",
+          "answer": "arreglar",
+          "options": [
+            "arreglar",
+            "arreglo",
+            "arreglada"
+          ],
+          "vi": "Sẽ đem máy giặt đi sửa.",
+          "en": "We'll take the washing machine to be repaired."
+        },
+        {
+          "type": "order",
+          "text": "Hicieron derribar la pared del salón.",
+          "vi": "Họ cho đập tường phòng khách.",
+          "en": "They had the living-room wall knocked down."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.necesitar-pasiva",
+      "title": {
+        "vi": "hay que, falta, queda por",
+        "en": "What needs doing"
+      },
+      "pattern": "falta / queda + por + infinitivo; necesita + sustantivo",
+      "explain": {
+        "vi": "Việc còn dang dở: queda por pintar = còn chưa sơn.",
+        "en": "Ways to say something still needs doing."
+      },
+      "examples": [
+        {
+          "text": "Queda la cocina por pintar.",
+          "vi": "Còn bếp chưa sơn.",
+          "en": "The kitchen is still to be painted."
+        },
+        {
+          "text": "Falta cambiar las tuberías.",
+          "vi": "Còn phải thay ống.",
+          "en": "The pipes still need changing."
+        },
+        {
+          "text": "El tejado necesita una reparación.",
+          "vi": "Mái cần sửa.",
+          "en": "The roof needs repairing."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Todavía falta",
+          "after": "el suelo.",
+          "answer": "poner",
+          "options": [
+            "poner",
+            "poniendo",
+            "puesto"
+          ],
+          "vi": "Còn phải lát sàn.",
+          "en": "The floor still has to be laid."
+        },
+        {
+          "type": "cloze",
+          "before": "Quedan dos cuartos",
+          "after": "empapelar.",
+          "answer": "por",
+          "options": [
+            "de",
+            "por",
+            "a"
+          ],
+          "vi": "Còn hai phòng chưa dán giấy.",
+          "en": "Two rooms are still to be papered."
+        },
+        {
+          "type": "cloze",
+          "before": "La obra está sin",
+          "after": ".",
+          "answer": "terminar",
+          "options": [
+            "terminar",
+            "terminando",
+            "termina"
+          ],
+          "vi": "Công trình chưa xong.",
+          "en": "The work is unfinished."
+        },
+        {
+          "type": "order",
+          "text": "Aún nos queda mucho por hacer.",
+          "vi": "Còn nhiều việc phải làm.",
+          "en": "We still have a lot to do."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.quejas",
+      "title": {
+        "vi": "Phàn nàn: estar harto de que",
+        "en": "Complaining"
+      },
+      "pattern": "estoy harto de que / me molesta que + subjuntivo",
+      "explain": {
+        "vi": "Cảm xúc bực bội về việc người khác làm: + subjuntivo.",
+        "en": "Annoyance at others takes the subjunctive."
+      },
+      "examples": [
+        {
+          "text": "Estoy harto de que gotee el techo.",
+          "vi": "Tôi chán cảnh trần dột.",
+          "en": "I'm sick of the ceiling dripping."
+        },
+        {
+          "text": "Me molesta que el vecino taladre de noche.",
+          "vi": "Khó chịu vì hàng xóm khoan đêm.",
+          "en": "It annoys me that the neighbour drills at night."
+        },
+        {
+          "text": "No soporto que dejen las bolsas en el rellano.",
+          "vi": "Không chịu nổi việc để túi ở chiếu nghỉ.",
+          "en": "I can't stand people leaving bags on the landing."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Estoy harta de que se",
+          "after": "el desagüe.",
+          "answer": "atasque",
+          "options": [
+            "atasca",
+            "atasque",
+            "atascará"
+          ],
+          "vi": "Chán cảnh cống tắc.",
+          "en": "I'm fed up with the drain blocking."
+        },
+        {
+          "type": "cloze",
+          "before": "Me molesta que no me",
+          "after": "la fianza.",
+          "answer": "devuelvan",
+          "options": [
+            "devuelven",
+            "devuelvan",
+            "devolver"
+          ],
+          "vi": "Bực vì không trả cọc.",
+          "en": "It annoys me that they don't return the deposit."
+        },
+        {
+          "type": "cloze",
+          "before": "Estoy cansado de",
+          "after": "al casero.",
+          "answer": "llamar",
+          "options": [
+            "llamar",
+            "que llame",
+            "llamando"
+          ],
+          "vi": "Mệt vì gọi chủ nhà mãi.",
+          "en": "I'm tired of calling the landlord."
+        },
+        {
+          "type": "order",
+          "text": "No soporto que haya moho en las paredes.",
+          "vi": "Tôi không chịu nổi tường mốc.",
+          "en": "I can't bear there being mould on the walls."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b2.r.gotera",
+      "title": {
+        "vi": "Báo chủ nhà chuyện dột",
+        "en": "Reporting a leak"
+      },
+      "lines": [
+        {
+          "text": "Estimado señor Ruiz: le escribo porque desde hace dos semanas hay una gotera en el dormitorio.",
+          "vi": "Kính gửi ông Ruiz: tôi viết vì hai tuần nay phòng ngủ bị dột.",
+          "en": "Dear Mr Ruiz: I am writing because there has been a leak in the bedroom for two weeks."
+        },
+        {
+          "text": "La humedad ha provocado moho en la pared y ha estropeado parte del parqué.",
+          "vi": "Hơi ẩm gây mốc tường và hỏng một phần sàn gỗ.",
+          "en": "The damp has caused mould on the wall and damaged part of the parquet."
+        },
+        {
+          "text": "Le agradecería que enviara a un profesional antes del viernes.",
+          "vi": "Mong ông cử thợ đến trước thứ Sáu.",
+          "en": "I would be grateful if you could send someone before Friday."
+        },
+        {
+          "text": "En caso contrario, tendré que encargar la reparación y enviarle la factura.",
+          "vi": "Nếu không, tôi buộc phải gọi thợ và gửi hóa đơn cho ông.",
+          "en": "Otherwise I will have to arrange the repair and send you the bill."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Vấn đề gì xảy ra?",
+            "en": "What is the problem?"
+          },
+          "options": [
+            {
+              "vi": "Dột ở phòng ngủ",
+              "en": "A leak in the bedroom"
+            },
+            {
+              "vi": "Mất điện",
+              "en": "A power cut"
+            },
+            {
+              "vi": "Hỏng khóa",
+              "en": "A broken lock"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Người viết yêu cầu gì?",
+            "en": "What do they ask for?"
+          },
+          "options": [
+            {
+              "vi": "Cử thợ trước thứ Sáu",
+              "en": "A tradesperson before Friday"
+            },
+            {
+              "vi": "Giảm tiền thuê",
+              "en": "A rent reduction"
+            },
+            {
+              "vi": "Chuyển nhà",
+              "en": "To move out"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
