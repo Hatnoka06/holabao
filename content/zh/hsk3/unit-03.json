@@ -1,0 +1,1061 @@
+{
+  "id": "zh.hsk3.u03",
+  "lang": "zh",
+  "level": 3,
+  "unit": 3,
+  "title": {
+    "vi": "Nhà cửa và đồ dùng",
+    "en": "Home and household"
+  },
+  "words": [
+    {
+      "id": "zh.hsk3.fangzi",
+      "conceptId": "zh-fangzi",
+      "hanzi": "房子",
+      "pinyin": "fángzi",
+      "hanViet": "phòng tử",
+      "vi": "nhà",
+      "en": "house",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们买了一个新房子。",
+          "pinyin": "Tāmen mǎi le yí gè xīn fángzi.",
+          "vi": "Họ mua một căn nhà mới.",
+          "en": "They bought a new house."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.wuzi",
+      "conceptId": "zh-wuzi",
+      "hanzi": "屋子",
+      "pinyin": "wūzi",
+      "hanViet": "ốc tử",
+      "vi": "phòng, căn phòng",
+      "en": "room",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "屋子里很热。",
+          "pinyin": "Wūzi lǐ hěn rè.",
+          "vi": "Trong phòng rất nóng.",
+          "en": "It's hot in the room."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.ban-3",
+      "conceptId": "zh-ban-3",
+      "hanzi": "搬",
+      "pinyin": "bān",
+      "hanViet": "ban",
+      "vi": "dọn, chuyển",
+      "en": "to move (sth)",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请帮我搬一下这个箱子。",
+          "pinyin": "Qǐng bāng wǒ bān yíxià zhège xiāngzi.",
+          "vi": "Giúp tôi chuyển cái thùng này.",
+          "en": "Please help me move this box."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.banjia",
+      "conceptId": "zh-banjia",
+      "hanzi": "搬家",
+      "pinyin": "bānjiā",
+      "hanViet": "ban gia",
+      "vi": "chuyển nhà",
+      "en": "to move house",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们下个月搬家。",
+          "pinyin": "Wǒmen xià gè yuè bānjiā.",
+          "vi": "Tháng sau chúng tôi chuyển nhà.",
+          "en": "We're moving next month."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.xiangzi",
+      "conceptId": "zh-xiangzi",
+      "hanzi": "箱子",
+      "pinyin": "xiāngzi",
+      "hanViet": "tương tử",
+      "vi": "thùng, vali",
+      "en": "box, suitcase",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个箱子太大了。",
+          "pinyin": "Zhège xiāngzi tài dà le.",
+          "vi": "Cái thùng này to quá.",
+          "en": "This box is too big."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.xiaoqu",
+      "conceptId": "zh-xiaoqu",
+      "hanzi": "小区",
+      "pinyin": "xiǎoqū",
+      "hanViet": "tiểu khu",
+      "vi": "khu dân cư",
+      "en": "residential compound",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们小区很安静。",
+          "pinyin": "Wǒmen xiǎoqū hěn ānjìng.",
+          "vi": "Khu tôi ở rất yên tĩnh.",
+          "en": "Our neighbourhood is quiet."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.linju",
+      "conceptId": "zh-linju",
+      "hanzi": "邻居",
+      "pinyin": "línjū",
+      "hanViet": "lân cư",
+      "vi": "hàng xóm",
+      "en": "neighbour",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的邻居人很好。",
+          "pinyin": "Wǒ de línjū rén hěn hǎo.",
+          "vi": "Hàng xóm của tôi rất tốt.",
+          "en": "My neighbours are nice."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.huanjing",
+      "conceptId": "zh-huanjing",
+      "hanzi": "环境",
+      "pinyin": "huánjìng",
+      "hanViet": "hoàn cảnh",
+      "vi": "môi trường",
+      "en": "environment",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这儿的环境很好。",
+          "pinyin": "Zhèr de huánjìng hěn hǎo.",
+          "vi": "Môi trường ở đây rất tốt.",
+          "en": "The environment here is good."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"hoàn cảnh\" nhưng thường nghĩa là MÔI TRƯỜNG sống.",
+        "en": "Means environment/surroundings."
+      }
+    },
+    {
+      "id": "zh.hsk3.anjing",
+      "conceptId": "zh-anjing",
+      "hanzi": "安静",
+      "pinyin": "ānjìng",
+      "hanViet": "an tĩnh",
+      "vi": "yên tĩnh",
+      "en": "quiet",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "晚上小区里很安静。",
+          "pinyin": "Wǎnshang xiǎoqū lǐ hěn ānjìng.",
+          "vi": "Buổi tối khu dân cư rất yên tĩnh.",
+          "en": "The compound is quiet at night."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.fangbian",
+      "conceptId": "zh-fangbian",
+      "hanzi": "方便",
+      "pinyin": "fāngbiàn",
+      "hanViet": "phương tiện",
+      "vi": "tiện lợi",
+      "en": "convenient",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "住在这儿很方便。",
+          "pinyin": "Zhù zài zhèr hěn fāngbiàn.",
+          "vi": "Sống ở đây rất tiện.",
+          "en": "Living here is convenient."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"phương tiện\" nhưng nghĩa là TIỆN LỢI.",
+        "en": "Means convenient."
+      }
+    },
+    {
+      "id": "zh.hsk3.fujin",
+      "conceptId": "zh-fujin",
+      "hanzi": "附近",
+      "pinyin": "fùjìn",
+      "hanViet": "phụ cận",
+      "vi": "gần đây, lân cận",
+      "en": "nearby",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "附近有饭馆吗？",
+          "pinyin": "Fùjìn yǒu fànguǎn ma?",
+          "vi": "Gần đây có quán ăn không?",
+          "en": "Is there a restaurant nearby?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.louti",
+      "conceptId": "zh-louti",
+      "hanzi": "楼梯",
+      "pinyin": "lóutī",
+      "hanViet": "lâu thê",
+      "vi": "cầu thang",
+      "en": "stairs",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们走楼梯吧。",
+          "pinyin": "Wǒmen zǒu lóutī ba.",
+          "vi": "Mình đi cầu thang bộ nhé.",
+          "en": "Let's take the stairs."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.dianti",
+      "conceptId": "zh-dianti",
+      "hanzi": "电梯",
+      "pinyin": "diàntī",
+      "hanViet": "điện thê",
+      "vi": "thang máy",
+      "en": "lift, elevator",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "电梯坏了。",
+          "pinyin": "Diàntī huài le.",
+          "vi": "Thang máy hỏng rồi.",
+          "en": "The lift is broken."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.ceng",
+      "conceptId": "zh-ceng",
+      "hanzi": "层",
+      "pinyin": "céng",
+      "hanViet": "tầng",
+      "vi": "tầng",
+      "en": "floor, storey",
+      "pos": "measure",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个楼有二十层。",
+          "pinyin": "Zhège lóu yǒu èrshí céng.",
+          "vi": "Tòa nhà này có hai mươi tầng.",
+          "en": "This building has twenty floors."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.dian-3",
+      "conceptId": "zh-dian-3",
+      "hanzi": "电",
+      "pinyin": "diàn",
+      "hanViet": "điện",
+      "vi": "điện",
+      "en": "electricity",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "手机没有电了。",
+          "pinyin": "Shǒujī méiyǒu diàn le.",
+          "vi": "Điện thoại hết pin rồi.",
+          "en": "My phone is out of battery."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.deng-2",
+      "conceptId": "zh-deng-2",
+      "hanzi": "灯",
+      "pinyin": "dēng",
+      "hanViet": "đăng",
+      "vi": "đèn",
+      "en": "lamp, light",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请开灯。",
+          "pinyin": "Qǐng kāi dēng.",
+          "vi": "Bật đèn lên.",
+          "en": "Please turn on the light."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.kongtiao",
+      "conceptId": "zh-kongtiao",
+      "hanzi": "空调",
+      "pinyin": "kōngtiáo",
+      "hanViet": "không điều",
+      "vi": "điều hòa",
+      "en": "air conditioner",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "太热了，开空调吧。",
+          "pinyin": "Tài rè le, kāi kōngtiáo ba.",
+          "vi": "Nóng quá, bật điều hòa đi.",
+          "en": "It's too hot, turn on the AC."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.bingxiang",
+      "conceptId": "zh-bingxiang",
+      "hanzi": "冰箱",
+      "pinyin": "bīngxiāng",
+      "hanViet": "băng tương",
+      "vi": "tủ lạnh",
+      "en": "fridge",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "冰箱里有水果。",
+          "pinyin": "Bīngxiāng lǐ yǒu shuǐguǒ.",
+          "vi": "Trong tủ lạnh có hoa quả.",
+          "en": "There's fruit in the fridge."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.bing-2",
+      "conceptId": "zh-bing-2",
+      "hanzi": "冰",
+      "pinyin": "bīng",
+      "hanViet": "băng",
+      "vi": "nước đá; lạnh",
+      "en": "ice",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我要一杯冰水。",
+          "pinyin": "Wǒ yào yì bēi bīng shuǐ.",
+          "vi": "Cho tôi một cốc nước đá.",
+          "en": "I'd like a glass of ice water."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.xiyiji",
+      "conceptId": "zh-xiyiji",
+      "hanzi": "洗衣机",
+      "pinyin": "xǐyījī",
+      "hanViet": "tẩy y cơ",
+      "vi": "máy giặt",
+      "en": "washing machine",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "洗衣机在卫生间里。",
+          "pinyin": "Xǐyījī zài wèishēngjiān lǐ.",
+          "vi": "Máy giặt ở trong nhà vệ sinh.",
+          "en": "The washing machine is in the bathroom."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.shafa",
+      "conceptId": "zh-shafa",
+      "hanzi": "沙发",
+      "pinyin": "shāfā",
+      "hanViet": "sa phát",
+      "vi": "ghế sofa",
+      "en": "sofa",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他在沙发上看电视。",
+          "pinyin": "Tā zài shāfā shàng kàn diànshì.",
+          "vi": "Anh ấy ngồi sofa xem ti vi.",
+          "en": "He's watching TV on the sofa."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.dasao",
+      "conceptId": "zh-dasao",
+      "hanzi": "打扫",
+      "pinyin": "dǎsǎo",
+      "hanViet": "đả tảo",
+      "vi": "dọn dẹp",
+      "en": "to clean",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "星期天我打扫房间。",
+          "pinyin": "Xīngqītiān wǒ dǎsǎo fángjiān.",
+          "vi": "Chủ nhật tôi dọn phòng.",
+          "en": "I clean my room on Sundays."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.sao",
+      "conceptId": "zh-sao",
+      "hanzi": "扫",
+      "pinyin": "sǎo",
+      "hanViet": "tảo",
+      "vi": "quét",
+      "en": "to sweep",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我扫一下地。",
+          "pinyin": "Wǒ sǎo yíxià dì.",
+          "vi": "Để tôi quét nhà một chút.",
+          "en": "I'll sweep the floor."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.ganjing",
+      "conceptId": "zh-ganjing",
+      "hanzi": "干净",
+      "pinyin": "gānjìng",
+      "hanViet": "can tịnh",
+      "vi": "sạch sẽ",
+      "en": "clean",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "屋子打扫得很干净。",
+          "pinyin": "Wūzi dǎsǎo de hěn gānjìng.",
+          "vi": "Phòng dọn rất sạch.",
+          "en": "The room has been cleaned well."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zang",
+      "conceptId": "zh-zang",
+      "hanzi": "脏",
+      "pinyin": "zāng",
+      "hanViet": "tạng",
+      "vi": "bẩn",
+      "en": "dirty",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你的衣服脏了。",
+          "pinyin": "Nǐ de yīfu zāng le.",
+          "vi": "Quần áo bạn bẩn rồi.",
+          "en": "Your clothes are dirty."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.huan",
+      "conceptId": "zh-huan",
+      "hanzi": "换",
+      "pinyin": "huàn",
+      "hanViet": "hoán",
+      "vi": "đổi, thay",
+      "en": "to change",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我去换一件衣服。",
+          "pinyin": "Wǒ qù huàn yí jiàn yīfu.",
+          "vi": "Tôi đi thay bộ quần áo.",
+          "en": "I'll go and change."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.fang",
+      "conceptId": "zh-fang",
+      "hanzi": "放",
+      "pinyin": "fàng",
+      "hanViet": "phóng",
+      "vi": "đặt, để",
+      "en": "to put",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "书放在桌子上吧。",
+          "pinyin": "Shū fàng zài zhuōzi shàng ba.",
+          "vi": "Để sách lên bàn đi.",
+          "en": "Put the book on the table."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.shou-3",
+      "conceptId": "zh-shou-3",
+      "hanzi": "收",
+      "pinyin": "shōu",
+      "hanViet": "thu",
+      "vi": "thu, nhận, cất",
+      "en": "to receive; to put away",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请把东西收好。",
+          "pinyin": "Qǐng bǎ dōngxi shōu hǎo.",
+          "vi": "Hãy cất đồ cẩn thận.",
+          "en": "Please put your things away."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.diu",
+      "conceptId": "zh-diu",
+      "hanzi": "丢",
+      "pinyin": "diū",
+      "hanViet": "đâu",
+      "vi": "mất, đánh rơi",
+      "en": "to lose",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的手机丢了。",
+          "pinyin": "Wǒ de shǒujī diū le.",
+          "vi": "Tôi mất điện thoại rồi.",
+          "en": "I've lost my phone."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.panzi",
+      "conceptId": "zh-panzi",
+      "hanzi": "盘子",
+      "pinyin": "pánzi",
+      "hanViet": "bàn tử",
+      "vi": "đĩa",
+      "en": "plate",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "桌子上有五个盘子。",
+          "pinyin": "Zhuōzi shàng yǒu wǔ gè pánzi.",
+          "vi": "Trên bàn có năm cái đĩa.",
+          "en": "There are five plates on the table."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.kuaizi",
+      "conceptId": "zh-kuaizi",
+      "hanzi": "筷子",
+      "pinyin": "kuàizi",
+      "hanViet": "khoái tử",
+      "vi": "đũa",
+      "en": "chopsticks",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你会用筷子吗？",
+          "pinyin": "Nǐ huì yòng kuàizi ma?",
+          "vi": "Bạn biết dùng đũa không?",
+          "en": "Can you use chopsticks?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.shaozi",
+      "conceptId": "zh-shaozi",
+      "hanzi": "勺子",
+      "pinyin": "sháozi",
+      "hanViet": "thược tử",
+      "vi": "thìa",
+      "en": "spoon",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "给我一个勺子。",
+          "pinyin": "Gěi wǒ yí gè sháozi.",
+          "vi": "Cho tôi cái thìa.",
+          "en": "Give me a spoon."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.pingzi",
+      "conceptId": "zh-pingzi",
+      "hanzi": "瓶子",
+      "pinyin": "píngzi",
+      "hanViet": "bình tử",
+      "vi": "cái chai",
+      "en": "bottle",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "瓶子里没有水了。",
+          "pinyin": "Píngzi lǐ méiyǒu shuǐ le.",
+          "vi": "Trong chai hết nước rồi.",
+          "en": "The bottle is empty."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.shuang",
+      "conceptId": "zh-shuang",
+      "hanzi": "双",
+      "pinyin": "shuāng",
+      "hanViet": "song",
+      "vi": "đôi",
+      "en": "pair",
+      "pos": "measure",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我要一双筷子。",
+          "pinyin": "Wǒ yào yì shuāng kuàizi.",
+          "vi": "Cho tôi một đôi đũa.",
+          "en": "I'd like a pair of chopsticks."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.yikuair",
+      "conceptId": "zh-yikuair",
+      "hanzi": "一块儿",
+      "pinyin": "yíkuàir",
+      "hanViet": "nhất khối nhi",
+      "vi": "cùng nhau",
+      "en": "together",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们一块儿走吧。",
+          "pinyin": "Wǒmen yíkuàir zǒu ba.",
+          "vi": "Mình đi cùng nhau nhé.",
+          "en": "Let's go together."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.huayuan",
+      "conceptId": "zh-huayuan",
+      "hanzi": "花园",
+      "pinyin": "huāyuán",
+      "hanViet": "hoa viên",
+      "vi": "vườn hoa",
+      "en": "garden",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "楼下有一个小花园。",
+          "pinyin": "Lóu xià yǒu yí gè xiǎo huāyuán.",
+          "vi": "Dưới nhà có một vườn hoa nhỏ.",
+          "en": "There's a small garden downstairs."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.shu-2",
+      "conceptId": "zh-shu-2",
+      "hanzi": "树",
+      "pinyin": "shù",
+      "hanViet": "thụ",
+      "vi": "cây",
+      "en": "tree",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "小区里有很多树。",
+          "pinyin": "Xiǎoqū lǐ yǒu hěn duō shù.",
+          "vi": "Trong khu có nhiều cây.",
+          "en": "There are many trees in the compound."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.cao",
+      "conceptId": "zh-cao",
+      "hanzi": "草",
+      "pinyin": "cǎo",
+      "hanViet": "thảo",
+      "vi": "cỏ",
+      "en": "grass",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "外面的草是绿色的。",
+          "pinyin": "Wàimiàn de cǎo shì lǜsè de.",
+          "vi": "Cỏ ngoài kia màu xanh.",
+          "en": "The grass outside is green."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.caodi",
+      "conceptId": "zh-caodi",
+      "hanzi": "草地",
+      "pinyin": "cǎodì",
+      "hanViet": "thảo địa",
+      "vi": "bãi cỏ",
+      "en": "lawn",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "孩子们在草地上玩。",
+          "pinyin": "Háizimen zài cǎodì shàng wán.",
+          "vi": "Bọn trẻ chơi trên bãi cỏ.",
+          "en": "The kids are playing on the grass."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.ba-2",
+      "conceptId": "zh-ba-2",
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "hanViet": "bả",
+      "vi": "(đưa tân ngữ lên trước động từ)",
+      "en": "disposal particle",
+      "pos": "other",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请把书放在桌子上。",
+          "pinyin": "Qǐng bǎ shū fàng zài zhuōzi shàng.",
+          "vi": "Hãy đặt sách lên bàn.",
+          "en": "Please put the book on the table."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk3.g.ba",
+      "title": {
+        "vi": "Câu chữ 把: 把 + vật + động từ + kết quả",
+        "en": "The 把 construction"
+      },
+      "pattern": "Chủ ngữ + 把 + tân ngữ (vật đã xác định) + động từ + phần sau (在…/好/完/给…)",
+      "explain": {
+        "vi": "Câu 把 nói ta LÀM GÌ với một vật cụ thể và vật đó ra sao. Đưa tân ngữ lên trước động từ, động từ không đứng trơ một mình: 把书放在桌子上, 把房间打扫干净, 把作业做完. Phủ định đặt 没 trước 把: 我没把作业做完.",
+        "en": "把 moves a definite object before the verb; the verb needs a result."
+      },
+      "examples": [
+        {
+          "text": "我把房间打扫干净了。",
+          "pinyin": "Wǒ bǎ fángjiān dǎsǎo gānjìng le.",
+          "vi": "Tôi dọn sạch phòng rồi.",
+          "en": "I've cleaned the room."
+        },
+        {
+          "text": "请把冰箱里的水给我。",
+          "pinyin": "Qǐng bǎ bīngxiāng lǐ de shuǐ gěi wǒ.",
+          "vi": "Đưa tôi chai nước trong tủ lạnh.",
+          "en": "Pass me the water from the fridge."
+        },
+        {
+          "text": "他把手机丢了。",
+          "pinyin": "Tā bǎ shǒujī diū le.",
+          "vi": "Anh ấy làm mất điện thoại.",
+          "en": "He lost his phone."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "请",
+          "after": "灯开一下。",
+          "answer": "把",
+          "options": [
+            "把",
+            "被",
+            "给"
+          ],
+          "vi": "Bật đèn giúp.",
+          "en": "Turn on the light, please."
+        },
+        {
+          "type": "order",
+          "text": "我把盘子洗干净了。",
+          "vi": "Tôi rửa sạch đĩa rồi.",
+          "en": "I've washed the plates."
+        },
+        {
+          "type": "order",
+          "text": "妈妈把箱子放在门口。",
+          "vi": "Mẹ để cái thùng ở cửa.",
+          "en": "Mum put the box by the door."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk3.g.zai-result",
+      "title": {
+        "vi": "Đặt ở đâu: động từ + 在 + nơi chốn",
+        "en": "Placement: V + 在 + place"
+      },
+      "pattern": "Động từ (放, 住, 坐, 写) + 在 + nơi chốn",
+      "explain": {
+        "vi": "在 đứng SAU động từ khi nói vật/người kết thúc ở đâu: 放在桌子上, 住在三层, 写在本子上.",
+        "en": "在 after the verb gives the end location."
+      },
+      "examples": [
+        {
+          "text": "我住在十二层。",
+          "pinyin": "Wǒ zhù zài shí'èr céng.",
+          "vi": "Tôi ở tầng mười hai.",
+          "en": "I live on the twelfth floor."
+        },
+        {
+          "text": "把名字写在本子上。",
+          "pinyin": "Bǎ míngzi xiě zài běnzi shàng.",
+          "vi": "Viết tên vào vở.",
+          "en": "Write your name in the notebook."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "筷子放",
+          "after": "盘子旁边。",
+          "answer": "在",
+          "options": [
+            "在",
+            "到",
+            "从"
+          ],
+          "vi": "Đũa đặt cạnh đĩa.",
+          "en": "The chopsticks go next to the plate."
+        },
+        {
+          "type": "order",
+          "text": "他坐在沙发上。",
+          "vi": "Anh ấy ngồi trên sofa.",
+          "en": "He's sitting on the sofa."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk3.g.shuang",
+      "title": {
+        "vi": "Lượng từ đồ dùng: 双, 层, 个, 张",
+        "en": "Measure words: 双, 层"
+      },
+      "pattern": "số + 双 (đôi: đũa, giày) / 层 (tầng) / 张 (tờ, mặt phẳng) + danh từ",
+      "explain": {
+        "vi": "双 đi với vật thành đôi: 一双筷子. 层 đếm tầng: 二十层. 张 cho vật phẳng: 一张纸, 一张桌子.",
+        "en": "双 pairs, 层 floors, 张 flat things."
+      },
+      "examples": [
+        {
+          "text": "我要两双筷子。",
+          "pinyin": "Wǒ yào liǎng shuāng kuàizi.",
+          "vi": "Cho tôi hai đôi đũa.",
+          "en": "Two pairs of chopsticks, please."
+        },
+        {
+          "text": "他住在五层。",
+          "pinyin": "Tā zhù zài wǔ céng.",
+          "vi": "Anh ấy ở tầng năm.",
+          "en": "He lives on the fifth floor."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "一",
+          "after": "筷子",
+          "answer": "双",
+          "options": [
+            "双",
+            "个",
+            "层"
+          ],
+          "vi": "một đôi đũa",
+          "en": "a pair of chopsticks"
+        },
+        {
+          "type": "order",
+          "text": "这个楼一共有三十层。",
+          "vi": "Tòa nhà này có tổng cộng ba mươi tầng.",
+          "en": "This building has thirty floors."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk3.r.banjia",
+      "title": {
+        "vi": "Hội thoại: Chuyển nhà",
+        "en": "Dialogue: Moving house"
+      },
+      "lines": [
+        {
+          "text": "我们的新房子怎么样？",
+          "pinyin": "Wǒmen de xīn fángzi zěnmeyàng?",
+          "vi": "Nhà mới của mình thế nào?",
+          "en": "How is our new place?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "很不错！小区很安静，环境也好，附近有地铁站，很方便。",
+          "pinyin": "Hěn búcuò! Xiǎoqū hěn ānjìng, huánjìng yě hǎo, fùjìn yǒu dìtiě zhàn, hěn fāngbiàn.",
+          "vi": "Rất tốt! Khu yên tĩnh, môi trường đẹp, gần ga tàu điện, rất tiện.",
+          "en": "Great! Quiet, nice surroundings, near the subway.",
+          "speaker": "Minh"
+        },
+        {
+          "text": "可是我们住在十八层，电梯坏了。",
+          "pinyin": "Kěshì wǒmen zhù zài shíbā céng, diàntī huài le.",
+          "vi": "Nhưng mình ở tầng mười tám, thang máy lại hỏng.",
+          "en": "But we're on the 18th floor and the lift is broken.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "没关系，我们慢慢搬。你先把这个箱子放在门口吧。",
+          "pinyin": "Méi guānxi, wǒmen mànmàn bān. Nǐ xiān bǎ zhège xiāngzi fàng zài ménkǒu ba.",
+          "vi": "Không sao, mình chuyển từ từ. Em để cái thùng này ở cửa trước đã.",
+          "en": "No problem, we'll take it slowly. Put this box by the door first.",
+          "speaker": "Minh"
+        },
+        {
+          "text": "好。搬完了，我们一块儿把屋子打扫干净。",
+          "pinyin": "Hǎo. Bān wán le, wǒmen yíkuàir bǎ wūzi dǎsǎo gānjìng.",
+          "vi": "Được. Chuyển xong rồi mình cùng dọn sạch phòng.",
+          "en": "Okay. When we're done, let's clean the room together.",
+          "speaker": "Lan"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Nhà mới ở tầng mấy?",
+            "en": "Which floor?"
+          },
+          "options": [
+            {
+              "vi": "Tầng 18",
+              "en": "18th"
+            },
+            {
+              "vi": "Tầng 8",
+              "en": "8th"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Vấn đề là gì?",
+            "en": "What's the problem?"
+          },
+          "options": [
+            {
+              "vi": "Thang máy hỏng",
+              "en": "The lift is broken"
+            },
+            {
+              "vi": "Khu ồn ào",
+              "en": "It is noisy"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
