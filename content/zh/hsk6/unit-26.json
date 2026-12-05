@@ -1,0 +1,1314 @@
+{
+  "id": "zh.hsk6.u26",
+  "lang": "zh",
+  "level": 6,
+  "unit": 26,
+  "title": {
+    "vi": "Suy nghĩ và đánh giá",
+    "en": "Thinking and judging"
+  },
+  "words": [
+    {
+      "id": "zh.hsk6.caice",
+      "conceptId": "zh-caice",
+      "hanzi": "猜测",
+      "pinyin": "cāicè",
+      "hanViet": "sai trắc",
+      "vi": "phỏng đoán",
+      "en": "to guess",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这只是我的猜测。",
+          "pinyin": "Zhè zhǐshì wǒ de cāicè.",
+          "vi": "Đây chỉ là phỏng đoán của tôi.",
+          "en": "This is just my guess."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.tuice",
+      "conceptId": "zh-tuice",
+      "hanzi": "推测",
+      "pinyin": "tuīcè",
+      "hanViet": "thôi trắc",
+      "vi": "suy đoán",
+      "en": "to infer",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "专家推测天气会变冷。",
+          "pinyin": "Zhuānjiā tuīcè tiānqì huì biàn lěng.",
+          "vi": "Chuyên gia suy đoán trời sẽ lạnh.",
+          "en": "Experts infer it will turn cold."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.shexiang-2",
+      "conceptId": "zh-shexiang-2",
+      "hanzi": "设想",
+      "pinyin": "shèxiǎng",
+      "hanViet": "thiết tưởng",
+      "vi": "hình dung, giả định",
+      "en": "to envisage",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们设想了几种办法。",
+          "pinyin": "Wǒmen shèxiǎng le jǐ zhǒng bànfǎ.",
+          "vi": "Chúng tôi hình dung vài cách.",
+          "en": "We envisaged several options."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.silu",
+      "conceptId": "zh-silu",
+      "hanzi": "思路",
+      "pinyin": "sīlù",
+      "hanViet": "tư lộ",
+      "vi": "mạch suy nghĩ",
+      "en": "line of thought",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的思路很清楚。",
+          "pinyin": "Tā de sīlù hěn qīngchu.",
+          "vi": "Mạch suy nghĩ của anh ấy rõ ràng.",
+          "en": "His thinking is clear."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.tansuo",
+      "conceptId": "zh-tansuo",
+      "hanzi": "探索",
+      "pinyin": "tànsuǒ",
+      "hanViet": "thám sách",
+      "vi": "khám phá",
+      "en": "to explore",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "人类一直在探索太空。",
+          "pinyin": "Rénlèi yìzhí zài tànsuǒ tàikōng.",
+          "vi": "Loài người luôn khám phá vũ trụ.",
+          "en": "Humans keep exploring space."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.tantao",
+      "conceptId": "zh-tantao",
+      "hanzi": "探讨",
+      "pinyin": "tàntǎo",
+      "hanViet": "thám thảo",
+      "vi": "bàn sâu",
+      "en": "to discuss in depth",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "会上大家探讨了教育问题。",
+          "pinyin": "Huì shàng dàjiā tàntǎo le jiàoyù wèntí.",
+          "vi": "Hội nghị bàn sâu về giáo dục.",
+          "en": "The meeting examined education."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zhiyi",
+      "conceptId": "zh-zhiyi",
+      "hanzi": "质疑",
+      "pinyin": "zhìyí",
+      "hanViet": "chất nghi",
+      "vi": "đặt nghi vấn",
+      "en": "to question",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "有人质疑这个结果。",
+          "pinyin": "Yǒurén zhìyí zhè ge jiéguǒ.",
+          "vi": "Có người nghi ngờ kết quả này.",
+          "en": "Some question the result."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.pinggu",
+      "conceptId": "zh-pinggu",
+      "hanzi": "评估",
+      "pinyin": "pínggū",
+      "hanViet": "bình cổ",
+      "vi": "thẩm định",
+      "en": "to assess",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "专家正在评估损失。",
+          "pinyin": "Zhuānjiā zhèngzài pínggū sǔnshī.",
+          "vi": "Chuyên gia đang đánh giá thiệt hại.",
+          "en": "Experts are assessing the damage."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.pinglun",
+      "conceptId": "zh-pinglun",
+      "hanzi": "评论",
+      "pinyin": "pínglùn",
+      "hanViet": "bình luận",
+      "vi": "bình luận",
+      "en": "to comment",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "很多网友评论了这件事。",
+          "pinyin": "Hěn duō wǎngyǒu pínglùn le zhè jiàn shì.",
+          "vi": "Nhiều cư dân mạng bình luận việc này.",
+          "en": "Many netizens commented."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.yilun",
+      "conceptId": "zh-yilun",
+      "hanzi": "议论",
+      "pinyin": "yìlùn",
+      "hanViet": "nghị luận",
+      "vi": "bàn tán",
+      "en": "to discuss, gossip",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "大家都在议论这个新闻。",
+          "pinyin": "Dàjiā dōu zài yìlùn zhè ge xīnwén.",
+          "vi": "Ai cũng bàn tán tin này.",
+          "en": "Everyone is talking about the news."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.tanlun",
+      "conceptId": "zh-tanlun",
+      "hanzi": "谈论",
+      "pinyin": "tánlùn",
+      "hanViet": "đàm luận",
+      "vi": "nói chuyện về",
+      "en": "to talk about",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们经常谈论音乐。",
+          "pinyin": "Tāmen jīngcháng tánlùn yīnyuè.",
+          "vi": "Họ hay nói chuyện âm nhạc.",
+          "en": "They often talk about music."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.hengliang",
+      "conceptId": "zh-hengliang",
+      "hanzi": "衡量",
+      "pinyin": "héngliáng",
+      "hanViet": "hành lượng",
+      "vi": "cân đo",
+      "en": "to weigh up",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "不能只用钱衡量成功。",
+          "pinyin": "Bù néng zhī yòng qián héngliáng chénggōng.",
+          "vi": "Không thể chỉ lấy tiền đo thành công.",
+          "en": "Success can't be measured only in money."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.kandai",
+      "conceptId": "zh-kandai",
+      "hanzi": "看待",
+      "pinyin": "kàndài",
+      "hanViet": "khán đãi",
+      "vi": "nhìn nhận",
+      "en": "to regard",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你怎么看待这个问题？",
+          "pinyin": "Nǐ zěnme kàndài zhè ge wèntí?",
+          "vi": "Bạn nhìn nhận vấn đề này thế nào?",
+          "en": "How do you view this?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.kanhao",
+      "conceptId": "zh-kanhao",
+      "hanzi": "看好",
+      "pinyin": "kānhǎo",
+      "hanViet": "khán hảo",
+      "vi": "đánh giá cao triển vọng",
+      "en": "to be optimistic about",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "大家很看好这个年轻人。",
+          "pinyin": "Dàjiā hěn kānhǎo zhè ge niánqīng rén.",
+          "vi": "Ai cũng kỳ vọng chàng trai này.",
+          "en": "People have high hopes for him."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.kanzhong",
+      "conceptId": "zh-kanzhong",
+      "hanzi": "看中",
+      "pinyin": "kànzhòng",
+      "hanViet": "khán trúng",
+      "vi": "ưng, chọn trúng",
+      "en": "to take a fancy to",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她看中了一件红色的衣服。",
+          "pinyin": "Tā kànzhòng le yí jiàn hóngsè de yīfu.",
+          "vi": "Cô ấy ưng một cái áo đỏ.",
+          "en": "She took a liking to a red top."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.kanzhong-2",
+      "conceptId": "zh-kanzhong-2",
+      "hanzi": "看重",
+      "pinyin": "kànzhòng",
+      "hanViet": "khán trọng",
+      "vi": "coi trọng",
+      "en": "to value",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公司很看重经验。",
+          "pinyin": "Gōngsī hěn kànzhòng jīngyàn.",
+          "vi": "Công ty rất coi trọng kinh nghiệm.",
+          "en": "The firm values experience."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.kandeqi",
+      "conceptId": "zh-kandeqi",
+      "hanzi": "看得起",
+      "pinyin": "kàndeqǐ",
+      "hanViet": "khán đắc khởi",
+      "vi": "coi trọng, nể",
+      "en": "to think well of",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "谢谢你看得起我。",
+          "pinyin": "Xièxie nǐ kàndeqǐ wǒ.",
+          "vi": "Cảm ơn bạn đã coi trọng tôi.",
+          "en": "Thank you for thinking well of me."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.kanbuqi",
+      "conceptId": "zh-kanbuqi",
+      "hanzi": "看不起",
+      "pinyin": "kànbuqǐ",
+      "hanViet": "khán bất khởi",
+      "vi": "coi thường",
+      "en": "to look down on",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "不要看不起任何工作。",
+          "pinyin": "Búyào kànbuqǐ rènhé gōngzuò.",
+          "vi": "Đừng coi thường công việc nào.",
+          "en": "Look down on no job."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.chouxiang",
+      "conceptId": "zh-chouxiang",
+      "hanzi": "抽象",
+      "pinyin": "chōuxiàng",
+      "hanViet": "trừu tượng",
+      "vi": "trừu tượng",
+      "en": "abstract",
+      "pos": "adjective",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个问题太抽象了。",
+          "pinyin": "Zhè ge wèntí tài chōuxiàng le.",
+          "vi": "Vấn đề này quá trừu tượng.",
+          "en": "This question is too abstract."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.linian",
+      "conceptId": "zh-linian",
+      "hanzi": "理念",
+      "pinyin": "lǐniàn",
+      "hanViet": "lý niệm",
+      "vi": "quan niệm",
+      "en": "philosophy",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公司的理念是服务第一。",
+          "pinyin": "Gōngsī de lǐniàn shì fúwù dìyī.",
+          "vi": "Quan niệm công ty là phục vụ trên hết.",
+          "en": "The firm's philosophy is service first."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.yaodian-2",
+      "conceptId": "zh-yaodian-2",
+      "hanzi": "要点",
+      "pinyin": "yàodiǎn",
+      "hanViet": "yếu điểm",
+      "vi": "ý chính",
+      "en": "key points",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请记下讲话的要点。",
+          "pinyin": "Qǐng jì xià jiǎnghuà de yàodiǎn.",
+          "vi": "Xin ghi lại ý chính bài nói.",
+          "en": "Note down the key points."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.yaosu",
+      "conceptId": "zh-yaosu",
+      "hanzi": "要素",
+      "pinyin": "yàosù",
+      "hanViet": "yếu tố",
+      "vi": "yếu tố",
+      "en": "element",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "健康是幸福的重要要素。",
+          "pinyin": "Jiànkāng shì xìngfú de zhòngyào yàosù.",
+          "vi": "Sức khỏe là yếu tố quan trọng của hạnh phúc.",
+          "en": "Health is a key element of happiness."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.shizhi",
+      "conceptId": "zh-shizhi",
+      "hanzi": "实质",
+      "pinyin": "shízhì",
+      "hanViet": "thực chất",
+      "vi": "thực chất",
+      "en": "essence",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们要看到问题的实质。",
+          "pinyin": "Wǒmen yào kàndào wèntí de shízhì.",
+          "vi": "Phải thấy thực chất vấn đề.",
+          "en": "See the essence of the problem."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.neihan",
+      "conceptId": "zh-neihan",
+      "hanzi": "内涵",
+      "pinyin": "nèihán",
+      "hanViet": "nội hàm",
+      "vi": "nội hàm",
+      "en": "connotation",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个词的文化内涵很丰富。",
+          "pinyin": "Zhè ge cí de wénhuà nèihán hěn fēngfù.",
+          "vi": "Nội hàm văn hóa của từ này phong phú.",
+          "en": "The word is rich in cultural meaning."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.hanyi",
+      "conceptId": "zh-hanyi",
+      "hanzi": "含义",
+      "pinyin": "hányì",
+      "hanViet": "hàm nghĩa",
+      "vi": "hàm ý",
+      "en": "meaning",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你知道这个成语的含义吗？",
+          "pinyin": "Nǐ zhīdào zhè ge chéngyǔ de hányì ma?",
+          "vi": "Bạn biết ý thành ngữ này không?",
+          "en": "Do you know what the idiom means?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.dingyi",
+      "conceptId": "zh-dingyi",
+      "hanzi": "定义",
+      "pinyin": "dìngyì",
+      "hanViet": "định nghĩa",
+      "vi": "định nghĩa",
+      "en": "definition",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请给这个词下一个定义。",
+          "pinyin": "Qǐng gěi zhè ge cí xià yí gè dìngyì.",
+          "vi": "Xin định nghĩa từ này.",
+          "en": "Please define this word."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.qianti",
+      "conceptId": "zh-qianti",
+      "hanzi": "前提",
+      "pinyin": "qiántí",
+      "hanViet": "tiền đề",
+      "vi": "tiền đề",
+      "en": "premise",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "安全是工作的前提。",
+          "pinyin": "Ānquán shì gōngzuò de qiántí.",
+          "vi": "An toàn là tiền đề công việc.",
+          "en": "Safety is a precondition of work."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.lichang",
+      "conceptId": "zh-lichang",
+      "hanzi": "立场",
+      "pinyin": "lìchǎng",
+      "hanViet": "lập trường",
+      "vi": "lập trường",
+      "en": "standpoint",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "每个人的立场不同。",
+          "pinyin": "Měi gè rén de lìchǎng bùtóng.",
+          "vi": "Lập trường mỗi người khác nhau.",
+          "en": "Everyone's standpoint differs."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.pianmian",
+      "conceptId": "zh-pianmian",
+      "hanzi": "片面",
+      "pinyin": "piànmiàn",
+      "hanViet": "phiến diện",
+      "vi": "phiến diện",
+      "en": "one-sided",
+      "pos": "adjective",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你的看法有点儿片面。",
+          "pinyin": "Nǐ de kànfǎ yǒudiǎn’er piànmiàn.",
+          "vi": "Cách nhìn của bạn hơi phiến diện.",
+          "en": "Your view is somewhat one-sided."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zhengmian",
+      "conceptId": "zh-zhengmian",
+      "hanzi": "正面",
+      "pinyin": "zhèngmiàn",
+      "hanViet": "chính diện",
+      "vi": "mặt tích cực; mặt trước",
+      "en": "positive; front",
+      "pos": "adjective",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他给了一个正面的回答。",
+          "pinyin": "Tā gěi le yí gè zhèngmiàn de huídá.",
+          "vi": "Anh ấy trả lời theo hướng tích cực.",
+          "en": "He gave a positive answer."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.fumian",
+      "conceptId": "zh-fumian",
+      "hanzi": "负面",
+      "pinyin": "fùmiàn",
+      "hanViet": "phụ diện",
+      "vi": "tiêu cực",
+      "en": "negative",
+      "pos": "adjective",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这件事带来了负面影响。",
+          "pinyin": "Zhè jiàn shì dàilái le fùmiàn yǐngxiǎng.",
+          "vi": "Việc này gây ảnh hưởng tiêu cực.",
+          "en": "It had a negative impact."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.wu-4",
+      "conceptId": "zh-wu-4",
+      "hanzi": "误",
+      "pinyin": "wù",
+      "hanViet": "ngộ",
+      "vi": "sai, lỡ",
+      "en": "mistaken; to miss",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "快走，别误了火车。",
+          "pinyin": "Kuài zǒu, bié wù le huǒchē.",
+          "vi": "Đi nhanh, đừng lỡ tàu.",
+          "en": "Hurry or you'll miss the train."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.wujie",
+      "conceptId": "zh-wujie",
+      "hanzi": "误解",
+      "pinyin": "wùjiě",
+      "hanViet": "ngộ giải",
+      "vi": "hiểu lầm",
+      "en": "to misunderstand",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请不要误解我的意思。",
+          "pinyin": "Qǐng búyào wùjiě wǒ de yìsi.",
+          "vi": "Xin đừng hiểu lầm ý tôi.",
+          "en": "Please don't misunderstand me."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.fankui",
+      "conceptId": "zh-fankui",
+      "hanzi": "反馈",
+      "pinyin": "fǎnkuì",
+      "hanViet": "phản quỹ",
+      "vi": "phản hồi",
+      "en": "feedback",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们收到了客户的反馈。",
+          "pinyin": "Wǒmen shōudào le kèhù de fǎnkuì.",
+          "vi": "Chúng tôi nhận được phản hồi của khách.",
+          "en": "We received customer feedback."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.fansi",
+      "conceptId": "zh-fansi",
+      "hanzi": "反思",
+      "pinyin": "fǎnsī",
+      "hanViet": "phản tư",
+      "vi": "nhìn lại, tự xét",
+      "en": "to reflect on",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "失败以后要好好反思。",
+          "pinyin": "Shībài yǐhòu yàohǎo hǎo fǎnsī.",
+          "vi": "Thất bại rồi phải suy xét kỹ.",
+          "en": "Reflect after failing."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zaiyi",
+      "conceptId": "zh-zaiyi",
+      "hanzi": "在意",
+      "pinyin": "zàiyì",
+      "hanViet": "tại ý",
+      "vi": "để tâm",
+      "en": "to mind",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他不在意别人怎么说。",
+          "pinyin": "Tā bú zàiyì biéren zěnme shuō.",
+          "vi": "Anh ấy không để ý người khác nói gì.",
+          "en": "He doesn't care what others say."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.hulu-e",
+      "conceptId": "zh-hulu-e",
+      "hanzi": "忽略",
+      "pinyin": "hūlu:è",
+      "hanViet": "hốt lược",
+      "vi": "bỏ qua",
+      "en": "to overlook",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "不能忽略任何细节。",
+          "pinyin": "Bù néng hūlu:è rènhé xìjié.",
+          "vi": "Không được bỏ qua chi tiết nào.",
+          "en": "No detail may be overlooked."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.shitu",
+      "conceptId": "zh-shitu",
+      "hanzi": "试图",
+      "pinyin": "shìtú",
+      "hanViet": "thí đồ",
+      "vi": "cố tìm cách",
+      "en": "to attempt",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他试图改变这个习惯。",
+          "pinyin": "Tā shìtú gǎibiàn zhè ge xíguàn.",
+          "vi": "Anh ấy cố đổi thói quen này.",
+          "en": "He tries to change the habit."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.yuliao",
+      "conceptId": "zh-yuliao",
+      "hanzi": "预料",
+      "pinyin": "yùliào",
+      "hanViet": "dự liệu",
+      "vi": "dự liệu",
+      "en": "to predict",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "结果跟我们预料的一样。",
+          "pinyin": "Jiéguǒ gēn wǒmen yùliào de yíyàng.",
+          "vi": "Kết quả đúng như dự liệu.",
+          "en": "The result was as we foresaw."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.yuqi-3",
+      "conceptId": "zh-yuqi-3",
+      "hanzi": "预期",
+      "pinyin": "yùqī",
+      "hanViet": "dự kỳ",
+      "vi": "kỳ vọng dự tính",
+      "en": "expectation",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "销售超过了预期。",
+          "pinyin": "Xiāoshòu chāoguò le yùqī.",
+          "vi": "Doanh số vượt dự tính.",
+          "en": "Sales beat expectations."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zhuzhang",
+      "conceptId": "zh-zhuzhang",
+      "hanzi": "主张",
+      "pinyin": "zhǔzhāng",
+      "hanViet": "chủ trương",
+      "vi": "chủ trương",
+      "en": "to advocate",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他主张先调查再决定。",
+          "pinyin": "Tā zhǔzhāng xiān diàochá zài juédìng.",
+          "vi": "Anh ấy chủ trương điều tra rồi quyết.",
+          "en": "He advocates investigating first."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.qingxiang",
+      "conceptId": "zh-qingxiang",
+      "hanzi": "倾向",
+      "pinyin": "qīngxiàng",
+      "hanViet": "khuynh hướng",
+      "vi": "nghiêng về",
+      "en": "to lean towards",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我倾向于第二个办法。",
+          "pinyin": "Wǒ qīngxiàng yú dì’èr gè bànfǎ.",
+          "vi": "Tôi nghiêng về cách thứ hai.",
+          "en": "I lean towards the second option."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.shihua",
+      "conceptId": "zh-shihua",
+      "hanzi": "实话",
+      "pinyin": "shíhuà",
+      "hanViet": "thực thoại",
+      "vi": "lời thật",
+      "en": "truth",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "说实话，我不太喜欢。",
+          "pinyin": "Shuōshíhuà, wǒ bútài xǐhuan.",
+          "vi": "Nói thật, tôi không thích lắm.",
+          "en": "To be honest, I don't much like it."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.dongji",
+      "conceptId": "zh-dongji",
+      "hanzi": "动机",
+      "pinyin": "dòngjī",
+      "hanViet": "động cơ",
+      "vi": "động cơ",
+      "en": "motive",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的动机是好的。",
+          "pinyin": "Tā de dòngjī shì hǎo de.",
+          "vi": "Động cơ của anh ấy tốt.",
+          "en": "His motive was good."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.qufen",
+      "conceptId": "zh-qufen",
+      "hanzi": "区分",
+      "pinyin": "qūfēn",
+      "hanViet": "khu phân",
+      "vi": "phân biệt",
+      "en": "to distinguish",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "要区分事实和看法。",
+          "pinyin": "Yào qūfēn shìshí hé kànfǎ.",
+          "vi": "Phải phân biệt sự thật và ý kiến.",
+          "en": "Distinguish fact from opinion."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.duiying",
+      "conceptId": "zh-duiying",
+      "hanzi": "对应",
+      "pinyin": "duìyìng",
+      "hanViet": "đối ứng",
+      "vi": "tương ứng",
+      "en": "to correspond",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "每个汉字对应一个音节。",
+          "pinyin": "Měi gè hànzì duìyìng yí gè yīnjié.",
+          "vi": "Mỗi chữ Hán ứng một âm tiết.",
+          "en": "Each character matches a syllable."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.duichen",
+      "conceptId": "zh-duichen",
+      "hanzi": "对称",
+      "pinyin": "duìchèn",
+      "hanViet": "đối xứng",
+      "vi": "đối xứng",
+      "en": "symmetrical",
+      "pos": "adjective",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这座建筑左右对称。",
+          "pinyin": "Zhè zuò jiànzhù zuǒyòu duìchèn.",
+          "vi": "Công trình này đối xứng hai bên.",
+          "en": "The building is symmetrical."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jianding-2",
+      "conceptId": "zh-jianding-2",
+      "hanzi": "鉴定",
+      "pinyin": "jiàndìng",
+      "hanViet": "giám định",
+      "vi": "giám định",
+      "en": "to appraise",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "专家正在鉴定这件文物。",
+          "pinyin": "Zhuānjiā zhèngzài jiàndìng zhè jiàn wénwù.",
+          "vi": "Chuyên gia đang giám định cổ vật.",
+          "en": "Experts are appraising the relic."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.shen-3",
+      "conceptId": "zh-shen-3",
+      "hanzi": "神",
+      "pinyin": "shén",
+      "hanViet": "thần",
+      "vi": "thần; thần kỳ",
+      "en": "god; spirit",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "故事里的神很善良。",
+          "pinyin": "Gùshì lǐ de shén hěn shànliáng.",
+          "vi": "Vị thần trong truyện rất hiền.",
+          "en": "The god in the tale is kind."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk6.g.zai-kanlai",
+      "title": {
+        "vi": "Theo ý ai: 在…看来",
+        "en": "In someone's view: 在…看来"
+      },
+      "pattern": "在 + người + 看来，…",
+      "explain": {
+        "vi": "Nêu quan điểm của một người.",
+        "en": "States a viewpoint."
+      },
+      "examples": [
+        {
+          "text": "在我看来，这个设想很好。",
+          "pinyin": "Zài wǒ kànlai, zhè ge shèxiǎng hěn hǎo.",
+          "vi": "Theo tôi, hình dung này hay.",
+          "en": "In my view the idea is good."
+        },
+        {
+          "text": "在专家看来，结果还需要鉴定。",
+          "pinyin": "Zài zhuānjiā kànlai, jiéguǒ hái xūyào jiàndìng.",
+          "vi": "Theo chuyên gia, kết quả còn phải giám định.",
+          "en": "Experts think it needs appraisal."
+        },
+        {
+          "text": "在父母看来，健康最重要。",
+          "pinyin": "Zài fùmǔ kànlai, jiànkāng zuì zhòngyào.",
+          "vi": "Theo bố mẹ, sức khỏe quan trọng nhất.",
+          "en": "Parents see health as foremost."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "他看来，这个猜测没有根据。",
+          "answer": "在",
+          "options": [
+            "在",
+            "对",
+            "从事"
+          ],
+          "vi": "Theo anh ấy, phỏng đoán này vô căn cứ.",
+          "en": "To him the guess is baseless."
+        },
+        {
+          "type": "cloze",
+          "before": "在老师",
+          "after": "，思路比答案重要。",
+          "answer": "看来",
+          "options": [
+            "看来",
+            "看见",
+            "看待"
+          ],
+          "vi": "Theo thầy, cách nghĩ quan trọng hơn đáp án.",
+          "en": "The teacher values reasoning over answers."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "这个问题，大家立场不同。",
+          "answer": "对于",
+          "options": [
+            "对于",
+            "由于",
+            "属于"
+          ],
+          "vi": "Về vấn đề này lập trường mỗi người khác.",
+          "en": "People differ on this issue."
+        },
+        {
+          "type": "order",
+          "text": "在我看来这样做不对。",
+          "vi": "Theo tôi làm thế không đúng.",
+          "en": "To me this is wrong."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk6.g.conglai-kan",
+      "title": {
+        "vi": "Xét từ: 从…来看",
+        "en": "Judging from: 从…来看"
+      },
+      "pattern": "从 + căn cứ + 来看，…",
+      "explain": {
+        "vi": "Kết luận dựa trên căn cứ.",
+        "en": "Draws a conclusion from evidence."
+      },
+      "examples": [
+        {
+          "text": "从目前情况来看，问题不大。",
+          "pinyin": "Cóng mùqián qíngkuàng lái kàn, wèntí búdà.",
+          "vi": "Xét tình hình hiện tại, không đáng lo.",
+          "en": "As things stand it is no big problem."
+        },
+        {
+          "text": "从反馈来看，客户很满意。",
+          "pinyin": "Cóng fǎnkuì lái kàn, kèhù hěn mǎnyì.",
+          "vi": "Xét phản hồi, khách rất hài lòng.",
+          "en": "Feedback suggests customers are happy."
+        },
+        {
+          "text": "从实质上来看，两者没有区别。",
+          "pinyin": "Cóng shízhì shànglái kàn, liǎng zhě méiyǒu qūbié.",
+          "vi": "Xét thực chất, hai cái không khác.",
+          "en": "In essence they do not differ."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "结果来看，他的主张是对的。",
+          "answer": "从",
+          "options": [
+            "从",
+            "对",
+            "向"
+          ],
+          "vi": "Xét kết quả, chủ trương anh ấy đúng.",
+          "en": "The results bear him out."
+        },
+        {
+          "type": "cloze",
+          "before": "从他的表情来",
+          "after": "，他很在意。",
+          "answer": "看",
+          "options": [
+            "看",
+            "说成",
+            "想起"
+          ],
+          "vi": "Nhìn vẻ mặt thì anh ấy rất để tâm.",
+          "en": "His face shows he cares."
+        },
+        {
+          "type": "cloze",
+          "before": "从长远来看，不能",
+          "after": "环境。",
+          "answer": "忽略",
+          "options": [
+            "忽略",
+            "忽然",
+            "省略号"
+          ],
+          "vi": "Về lâu dài không thể bỏ qua môi trường.",
+          "en": "Long term, the environment cannot be ignored."
+        },
+        {
+          "type": "order",
+          "text": "从这点来看我们还要努力。",
+          "vi": "Xét điểm này ta còn phải cố.",
+          "en": "On this showing we must try harder."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk6.g.buyibiaoshi",
+      "title": {
+        "vi": "Không có nghĩa là: …不等于…",
+        "en": "Does not mean: 不等于"
+      },
+      "pattern": "A 不等于 B",
+      "explain": {
+        "vi": "Bác bỏ suy luận sai.",
+        "en": "Rejects a false inference."
+      },
+      "examples": [
+        {
+          "text": "有钱不等于幸福。",
+          "pinyin": "Yǒu qián bù děngyú xìngfú.",
+          "vi": "Có tiền không đồng nghĩa hạnh phúc.",
+          "en": "Money does not equal happiness."
+        },
+        {
+          "text": "沉默不等于同意。",
+          "pinyin": "Chénmò bù děngyú tóngyì.",
+          "vi": "Im lặng không có nghĩa là đồng ý.",
+          "en": "Silence is not consent."
+        },
+        {
+          "text": "考得好不等于能力强。",
+          "pinyin": "Kǎo de hǎo bù děngyú nénglì qiáng.",
+          "vi": "Thi tốt không hẳn là giỏi.",
+          "en": "Good marks do not equal ability."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "看见",
+          "after": "明白。",
+          "answer": "不等于",
+          "options": [
+            "不等于",
+            "不至于",
+            "不由于"
+          ],
+          "vi": "Thấy chưa hẳn là hiểu.",
+          "en": "Seeing is not understanding."
+        },
+        {
+          "type": "cloze",
+          "before": "便宜不",
+          "after": "好。",
+          "answer": "等于",
+          "options": [
+            "等于",
+            "至于",
+            "属于"
+          ],
+          "vi": "Rẻ không có nghĩa là tốt.",
+          "en": "Cheap does not mean good."
+        },
+        {
+          "type": "cloze",
+          "before": "批评你",
+          "after": "看不起你。",
+          "answer": "不等于",
+          "options": [
+            "不等于",
+            "不得已",
+            "不见得吗"
+          ],
+          "vi": "Phê bình bạn không phải coi thường bạn.",
+          "en": "Criticism is not contempt."
+        },
+        {
+          "type": "order",
+          "text": "年纪大不等于经验多。",
+          "vi": "Lớn tuổi chưa chắc nhiều kinh nghiệm.",
+          "en": "Age is not experience."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk6.r.taolun",
+      "title": {
+        "vi": "Buổi thảo luận",
+        "en": "A discussion"
+      },
+      "lines": [
+        {
+          "text": "今天会上，大家探讨了一个新的设想。",
+          "pinyin": "Jīntiān huì shàng, dàjiā tàntǎo le yí gè xīn de shèxiǎng.",
+          "vi": "Hôm nay họp, mọi người bàn một ý tưởng mới.",
+          "en": "Today we discussed a new idea."
+        },
+        {
+          "text": "小张认为它很好，经理却质疑它的前提。",
+          "pinyin": "Xiǎo zhāng rènwéi tā hěn hǎo, jīnglǐ què zhìyí tā de qiántí.",
+          "vi": "Trương thấy hay, giám đốc lại nghi ngờ tiền đề.",
+          "en": "Zhang liked it but the manager questioned its premise."
+        },
+        {
+          "text": "在我看来，两个人的立场都有道理。",
+          "pinyin": "Zài wǒ kànlai, liǎng gè rén de lìchǎng dōu yǒu dàoli.",
+          "vi": "Theo tôi, lập trường cả hai đều có lý.",
+          "en": "To me both had a point."
+        },
+        {
+          "text": "最后大家决定先收集客户反馈，再做评估。",
+          "pinyin": "Zuìhòu dàjiā juédìng xiān shōují kèhù fǎnkuì, zài zuò pínggū.",
+          "vi": "Cuối cùng quyết định thu phản hồi khách rồi mới đánh giá.",
+          "en": "We decided to gather feedback before assessing."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "谁质疑这个设想？",
+            "en": "Who questioned the idea?"
+          },
+          "options": [
+            {
+              "vi": "giám đốc",
+              "en": "the manager"
+            },
+            {
+              "vi": "Trương",
+              "en": "Zhang"
+            },
+            {
+              "vi": "khách hàng",
+              "en": "a client"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "最后决定先做什么？",
+            "en": "What comes first?"
+          },
+          "options": [
+            {
+              "vi": "thu phản hồi khách",
+              "en": "gather feedback"
+            },
+            {
+              "vi": "bắt đầu ngay",
+              "en": "start at once"
+            },
+            {
+              "vi": "hủy bỏ",
+              "en": "drop it"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

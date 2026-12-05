@@ -1,0 +1,1354 @@
+{
+  "id": "zh.hsk6.u27",
+  "lang": "zh",
+  "level": 6,
+  "unit": 27,
+  "title": {
+    "vi": "Quy trình và thay đổi",
+    "en": "Processes and change"
+  },
+  "words": [
+    {
+      "id": "zh.hsk6.buzhou",
+      "conceptId": "zh-buzhou",
+      "hanzi": "步骤",
+      "pinyin": "bùzhòu",
+      "hanViet": "bộ sậu",
+      "vi": "các bước",
+      "en": "step, procedure",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请按步骤操作。",
+          "pinyin": "Qǐng àn bùzhòu cāozuò.",
+          "vi": "Xin làm theo từng bước.",
+          "en": "Follow the steps."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.liucheng",
+      "conceptId": "zh-liucheng",
+      "hanzi": "流程",
+      "pinyin": "liúchéng",
+      "hanViet": "lưu trình",
+      "vi": "quy trình",
+      "en": "process",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "办理流程很简单。",
+          "pinyin": "Bànlǐ liúchéng hěn jiǎndān.",
+          "vi": "Quy trình làm thủ tục đơn giản.",
+          "en": "The procedure is simple."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.gongxu",
+      "conceptId": "zh-gongxu",
+      "hanzi": "工序",
+      "pinyin": "gōngxù",
+      "hanViet": "công tự",
+      "vi": "công đoạn",
+      "en": "production step",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "做瓷器要经过很多工序。",
+          "pinyin": "Zuò cíqì yào jīngguò hěn duō gōngxù.",
+          "vi": "Làm đồ sứ qua nhiều công đoạn.",
+          "en": "Porcelain takes many steps."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jindu",
+      "conceptId": "zh-jindu",
+      "hanzi": "进度",
+      "pinyin": "jìndù",
+      "hanViet": "tiến độ",
+      "vi": "tiến độ",
+      "en": "rate of progress",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "工程进度很快。",
+          "pinyin": "Gōngchéng jìndù hěn kuài.",
+          "vi": "Công trình tiến độ nhanh.",
+          "en": "The project is moving fast."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jinzhan",
+      "conceptId": "zh-jinzhan",
+      "hanzi": "进展",
+      "pinyin": "jìnzhǎn",
+      "hanViet": "tiến triển",
+      "vi": "tiến triển",
+      "en": "progress",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "研究工作有了新进展。",
+          "pinyin": "Yánjiū gōngzuò yǒu le xīn jìnzhǎn.",
+          "vi": "Nghiên cứu có tiến triển mới.",
+          "en": "The research has advanced."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.guodu-2",
+      "conceptId": "zh-guodu-2",
+      "hanzi": "过渡",
+      "pinyin": "guòdù",
+      "hanViet": "quá độ",
+      "vi": "chuyển tiếp",
+      "en": "transition",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公司正处在过渡时期。",
+          "pinyin": "Gōngsī zhèng chùzài guòdù shíqī.",
+          "vi": "Công ty đang ở giai đoạn chuyển tiếp.",
+          "en": "The firm is in transition."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jiewei",
+      "conceptId": "zh-jiewei",
+      "hanzi": "结尾",
+      "pinyin": "jiéwěi",
+      "hanViet": "kết vĩ",
+      "vi": "đoạn kết",
+      "en": "ending",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个故事的结尾很意外。",
+          "pinyin": "Zhè ge gùshì de jiéwěi hěn yìwài.",
+          "vi": "Cái kết truyện này bất ngờ.",
+          "en": "The ending is a surprise."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.kaitou",
+      "conceptId": "zh-kaitou",
+      "hanzi": "开头",
+      "pinyin": "kāitóu",
+      "hanViet": "khai đầu",
+      "vi": "mở đầu",
+      "en": "beginning",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "文章的开头很吸引人。",
+          "pinyin": "Wénzhāng de kāitóu hěn xīyǐn rén.",
+          "vi": "Mở đầu bài viết rất cuốn.",
+          "en": "The opening is gripping."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.qijian-2",
+      "conceptId": "zh-qijian-2",
+      "hanzi": "其间",
+      "pinyin": "qíjiān",
+      "hanViet": "kỳ gian",
+      "vi": "trong thời gian đó",
+      "en": "during that period",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他住院一个月，其间读了很多书。",
+          "pinyin": "Tā zhùyuàn yí gè yuè, qíjiān dú le hěn duō shū.",
+          "vi": "Anh ấy nằm viện một tháng, trong đó đọc nhiều sách.",
+          "en": "He read much during his month in hospital."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.huan-3",
+      "conceptId": "zh-huan-3",
+      "hanzi": "环",
+      "pinyin": "huán",
+      "hanViet": "hoàn",
+      "vi": "vòng, mắt xích",
+      "en": "ring, link",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是工作中重要的一环。",
+          "pinyin": "Zhè shì gōngzuò zhōng zhòngyào de yì huán.",
+          "vi": "Đây là một khâu quan trọng.",
+          "en": "This is a key link."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.guihua",
+      "conceptId": "zh-guihua",
+      "hanzi": "规划",
+      "pinyin": "guīhuà",
+      "hanViet": "quy hoạch",
+      "vi": "quy hoạch",
+      "en": "to plan",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "政府正在规划新的地铁线。",
+          "pinyin": "Zhèngfǔ zhèngzài guīhuà xīn de dìtiě xiàn.",
+          "vi": "Chính phủ đang quy hoạch tuyến tàu mới.",
+          "en": "The government is planning a new line."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.peitao",
+      "conceptId": "zh-peitao",
+      "hanzi": "配套",
+      "pinyin": "pèitào",
+      "hanViet": "phối sáo",
+      "vi": "đồng bộ",
+      "en": "to form a set",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "小区的配套很齐全。",
+          "pinyin": "Xiǎoqū de pèitào hěn qíquán.",
+          "vi": "Tiện ích đồng bộ của khu rất đủ.",
+          "en": "The estate's amenities are complete."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.peibei",
+      "conceptId": "zh-peibei",
+      "hanzi": "配备",
+      "pinyin": "pèibèi",
+      "hanViet": "phối bị",
+      "vi": "trang bị",
+      "en": "to equip",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "教室里配备了电脑。",
+          "pinyin": "Jiàoshì lǐ pèibèi le diànnǎo.",
+          "vi": "Lớp được trang bị máy tính.",
+          "en": "Classrooms are equipped with computers."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zhicheng",
+      "conceptId": "zh-zhicheng",
+      "hanzi": "支撑",
+      "pinyin": "zhīchēng",
+      "hanViet": "chi sanh",
+      "vi": "chống đỡ",
+      "en": "to support",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "几根大木头支撑着房子。",
+          "pinyin": "Jǐ gēn dà mùtou zhīchēng zhe fángzi.",
+          "vi": "Mấy cột gỗ lớn đỡ nhà.",
+          "en": "Big timbers hold up the house."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.baoguan",
+      "conceptId": "zh-baoguan",
+      "hanzi": "保管",
+      "pinyin": "bǎoguǎn",
+      "hanViet": "bảo quản",
+      "vi": "cất giữ",
+      "en": "to keep safe",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请保管好您的车票。",
+          "pinyin": "Qǐng bǎoguǎn hǎo nín de chēpiào.",
+          "vi": "Xin giữ kỹ vé.",
+          "en": "Keep your ticket safe."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.celiang",
+      "conceptId": "zh-celiang",
+      "hanzi": "测量",
+      "pinyin": "cèliáng",
+      "hanViet": "trắc lượng",
+      "vi": "đo đạc",
+      "en": "to measure",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "工人正在测量土地。",
+          "pinyin": "Gōngrén zhèngzài cèliáng tǔdì.",
+          "vi": "Công nhân đang đo đất.",
+          "en": "Workers are surveying the land."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jiance",
+      "conceptId": "zh-jiance",
+      "hanzi": "监测",
+      "pinyin": "jiāncè",
+      "hanViet": "giám trắc",
+      "vi": "quan trắc",
+      "en": "to monitor",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "科学家长期监测气候变化。",
+          "pinyin": "Kēxuéjiā zhǎngqī jiāncè qìhòu biànhuà.",
+          "vi": "Nhà khoa học quan trắc khí hậu lâu dài.",
+          "en": "Scientists monitor the climate."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jiance-2",
+      "conceptId": "zh-jiance-2",
+      "hanzi": "检测",
+      "pinyin": "jiǎncè",
+      "hanViet": "kiểm trắc",
+      "vi": "kiểm nghiệm",
+      "en": "to test",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这些食品都经过检测。",
+          "pinyin": "Zhèxiē shípǐn dōu jīngguò jiǎncè.",
+          "vi": "Thực phẩm này đều qua kiểm nghiệm.",
+          "en": "These foods have all been tested."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jianyan",
+      "conceptId": "zh-jianyan",
+      "hanzi": "检验",
+      "pinyin": "jiǎnyàn",
+      "hanViet": "kiểm nghiệm",
+      "vi": "kiểm tra",
+      "en": "to inspect",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "产品出厂前要检验。",
+          "pinyin": "Chǎnpǐn chūchǎng qián yào jiǎnyàn.",
+          "vi": "Sản phẩm xuất xưởng phải kiểm tra.",
+          "en": "Products are inspected before leaving."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.yanzheng-2",
+      "conceptId": "zh-yanzheng-2",
+      "hanzi": "验证",
+      "pinyin": "yànzhèng",
+      "hanViet": "nghiệm chứng",
+      "vi": "xác minh",
+      "en": "to verify",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请验证您的手机号。",
+          "pinyin": "Qǐng yànzhèng nín de shǒujī hào.",
+          "vi": "Xin xác minh số điện thoại.",
+          "en": "Please verify your phone number."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jianhua",
+      "conceptId": "zh-jianhua",
+      "hanzi": "简化",
+      "pinyin": "jiǎnhuà",
+      "hanViet": "giản hóa",
+      "vi": "giản lược",
+      "en": "to simplify",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "办理手续简化了很多。",
+          "pinyin": "Bànlǐ shǒuxù jiǎnhuà le hěn duō.",
+          "vi": "Thủ tục đã đơn giản hơn nhiều.",
+          "en": "The formalities are much simpler."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jianruo",
+      "conceptId": "zh-jianruo",
+      "hanzi": "减弱",
+      "pinyin": "jiǎnruò",
+      "hanViet": "giảm nhược",
+      "vi": "yếu đi",
+      "en": "to weaken",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "风力正在减弱。",
+          "pinyin": "Fēnglì zhèngzài jiǎnruò.",
+          "vi": "Gió đang yếu dần.",
+          "en": "The wind is easing."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.qianghua",
+      "conceptId": "zh-qianghua",
+      "hanzi": "强化",
+      "pinyin": "qiánghuà",
+      "hanViet": "cường hóa",
+      "vi": "tăng cường",
+      "en": "to strengthen",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学校强化了安全管理。",
+          "pinyin": "Xuéxiào qiánghuà le ānquán guǎnlǐ.",
+          "vi": "Trường tăng cường quản lý an toàn.",
+          "en": "The school tightened safety."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jiaju-2",
+      "conceptId": "zh-jiaju-2",
+      "hanzi": "加剧",
+      "pinyin": "jiājù",
+      "hanViet": "gia kịch",
+      "vi": "trầm trọng thêm",
+      "en": "to intensify",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "污染加剧了气候问题。",
+          "pinyin": "Wūrǎn jiājù le qìhòu wèntí.",
+          "vi": "Ô nhiễm làm khí hậu tệ hơn.",
+          "en": "Pollution worsens climate problems."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jiazhong",
+      "conceptId": "zh-jiazhong",
+      "hanzi": "加重",
+      "pinyin": "jiāzhòng",
+      "hanViet": "gia trọng",
+      "vi": "làm nặng thêm",
+      "en": "to aggravate",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "不要加重学生的负担。",
+          "pinyin": "Búyào jiāzhòng xuésheng de fùdān.",
+          "vi": "Đừng tăng gánh nặng cho học sinh.",
+          "en": "Don't add to pupils' burden."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jiayi",
+      "conceptId": "zh-jiayi",
+      "hanzi": "加以",
+      "pinyin": "jiāyǐ",
+      "hanViet": "gia dĩ",
+      "vi": "tiến hành (xử lý)",
+      "en": "to apply (treatment)",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这些问题需要加以解决。",
+          "pinyin": "Zhèxiē wèntí xūyào jiāyǐ jiějué.",
+          "vi": "Vấn đề này cần được giải quyết.",
+          "en": "These problems must be addressed."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jiyu",
+      "conceptId": "zh-jiyu",
+      "hanzi": "给予",
+      "pinyin": "jǐyǔ",
+      "hanViet": "cấp dữ",
+      "vi": "dành cho",
+      "en": "to give",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "感谢大家给予的支持。",
+          "pinyin": "Gǎnxiè dàjiā jǐyǔ de zhīchí.",
+          "vi": "Cảm ơn sự ủng hộ mọi người dành cho.",
+          "en": "Thank you for your support."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.fuyu-2",
+      "conceptId": "zh-fuyu-2",
+      "hanzi": "赋予",
+      "pinyin": "fùyǔ",
+      "hanViet": "phú dữ",
+      "vi": "ban cho",
+      "en": "to endow",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这份工作赋予他新的责任。",
+          "pinyin": "Zhè fèn gōngzuò fùyǔ tā xīn de zérèn.",
+          "vi": "Công việc trao cho anh ấy trách nhiệm mới.",
+          "en": "The job gives him new duties."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.yanshen",
+      "conceptId": "zh-yanshen",
+      "hanzi": "延伸",
+      "pinyin": "yánshēn",
+      "hanViet": "diên thân",
+      "vi": "kéo dài ra",
+      "en": "to extend",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这条路一直延伸到海边。",
+          "pinyin": "Zhè tiáo lù yìzhí yánshēn dào hǎibiān.",
+          "vi": "Đường này chạy dài tới biển.",
+          "en": "The road stretches to the sea."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.yanxu",
+      "conceptId": "zh-yanxu",
+      "hanzi": "延续",
+      "pinyin": "yánxù",
+      "hanViet": "diên tục",
+      "vi": "tiếp nối",
+      "en": "to continue",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "好天气延续了一个星期。",
+          "pinyin": "Hǎo tiānqì yánxù le yí gè xīngqī.",
+          "vi": "Trời đẹp kéo dài một tuần.",
+          "en": "The fine spell lasted a week."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.gaibian-2",
+      "conceptId": "zh-gaibian-2",
+      "hanzi": "改编",
+      "pinyin": "gǎibiān",
+      "hanViet": "cải biên",
+      "vi": "chuyển thể",
+      "en": "to adapt",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这部电影是根据小说改编的。",
+          "pinyin": "Zhè bù diànyǐng shì gēnjù xiǎoshuō gǎibiān de.",
+          "vi": "Phim này chuyển thể từ tiểu thuyết.",
+          "en": "The film is adapted from a novel."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.gaizao",
+      "conceptId": "zh-gaizao",
+      "hanzi": "改造",
+      "pinyin": "gǎizào",
+      "hanViet": "cải tạo",
+      "vi": "cải tạo",
+      "en": "to transform",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "旧工厂改造成了博物馆。",
+          "pinyin": "Jiù gōngchǎng gǎizào chéng le bówùguǎn.",
+          "vi": "Nhà máy cũ cải tạo thành bảo tàng.",
+          "en": "The old factory became a museum."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zhuanhuan",
+      "conceptId": "zh-zhuanhuan",
+      "hanzi": "转换",
+      "pinyin": "zhuǎnhuàn",
+      "hanViet": "chuyển hoán",
+      "vi": "chuyển đổi",
+      "en": "to convert",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们要学会转换思路。",
+          "pinyin": "Wǒmen yào xuéhuì zhuǎnhuàn sīlù.",
+          "vi": "Ta phải biết đổi cách nghĩ.",
+          "en": "Learn to shift your thinking."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zhuanjiao",
+      "conceptId": "zh-zhuanjiao",
+      "hanzi": "转交",
+      "pinyin": "zhuǎnjiāo",
+      "hanViet": "chuyển giao",
+      "vi": "chuyển hộ",
+      "en": "to pass on",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请把这封信转交给他。",
+          "pinyin": "Qǐng bǎ zhè fēng xìn zhuǎnjiāo gěi tā.",
+          "vi": "Xin chuyển thư này cho anh ấy.",
+          "en": "Please pass this letter to him."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zhuanrang",
+      "conceptId": "zh-zhuanrang",
+      "hanzi": "转让",
+      "pinyin": "zhuǎnràng",
+      "hanViet": "chuyển nhượng",
+      "vi": "chuyển nhượng",
+      "en": "to transfer ownership",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他把小店转让了。",
+          "pinyin": "Tā bǎ xiǎo diàn zhuǎnràng le.",
+          "vi": "Anh ấy sang nhượng tiệm.",
+          "en": "He transferred the shop."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zhuanshen",
+      "conceptId": "zh-zhuanshen",
+      "hanzi": "转身",
+      "pinyin": "zhuǎnshēn",
+      "hanViet": "chuyển thân",
+      "vi": "quay người",
+      "en": "to turn round",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他转身离开了。",
+          "pinyin": "Tā zhuǎnshēn líkāi le.",
+          "vi": "Anh ấy quay người đi.",
+          "en": "He turned and left."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zhuanyi",
+      "conceptId": "zh-zhuanyi",
+      "hanzi": "转移",
+      "pinyin": "zhuǎnyí",
+      "hanViet": "chuyển di",
+      "vi": "di chuyển",
+      "en": "to shift",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "居民已经转移到安全地区。",
+          "pinyin": "Jūmín yǐjīng zhuǎnyí dào ānquán dìqū.",
+          "vi": "Dân đã chuyển đến nơi an toàn.",
+          "en": "Residents were moved to safety."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.tian-5",
+      "conceptId": "zh-tian-5",
+      "hanzi": "添",
+      "pinyin": "tiān",
+      "hanViet": "thiêm",
+      "vi": "thêm",
+      "en": "to add",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "家里添了一台新电视。",
+          "pinyin": "Jiālǐ tiān le yì tái xīn diànshì.",
+          "vi": "Nhà sắm thêm ti vi mới.",
+          "en": "We added a new TV."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.tianjia",
+      "conceptId": "zh-tianjia",
+      "hanzi": "添加",
+      "pinyin": "tiānjiā",
+      "hanViet": "thiêm gia",
+      "vi": "cho thêm",
+      "en": "to add in",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这种果汁没有添加任何东西。",
+          "pinyin": "Zhè zhǒng guǒzhī méiyǒu tiānjiā rènhé dōngxī.",
+          "vi": "Nước ép này không thêm gì.",
+          "en": "Nothing is added to this juice."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.bu-4",
+      "conceptId": "zh-bu-4",
+      "hanzi": "补",
+      "pinyin": "bǔ",
+      "hanViet": "bổ",
+      "vi": "vá, bù",
+      "en": "to mend, make up",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "妈妈帮我补衣服。",
+          "pinyin": "Māma bāng wǒ bǔ yīfu.",
+          "vi": "Mẹ vá áo cho tôi.",
+          "en": "Mum mended my clothes."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.bian-5",
+      "conceptId": "zh-bian-5",
+      "hanzi": "编",
+      "pinyin": "biān",
+      "hanViet": "biên",
+      "vi": "biên soạn, đan",
+      "en": "to compile; to weave",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他正在编一本词典。",
+          "pinyin": "Tā zhèngzài biān yì běn cídiǎn.",
+          "vi": "Ông đang soạn một cuốn từ điển.",
+          "en": "He is compiling a dictionary."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.chao-5",
+      "conceptId": "zh-chao-5",
+      "hanzi": "抄",
+      "pinyin": "chāo",
+      "hanViet": "sao",
+      "vi": "chép",
+      "en": "to copy",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "考试时不能抄别人的。",
+          "pinyin": "Kǎoshì shí bù néng chāo biéren de.",
+          "vi": "Thi không được chép bài người khác.",
+          "en": "No copying in exams."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.shuxie",
+      "conceptId": "zh-shuxie",
+      "hanzi": "书写",
+      "pinyin": "shūxiě",
+      "hanViet": "thư tả",
+      "vi": "viết (chữ)",
+      "en": "to write",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请用黑色的笔书写。",
+          "pinyin": "Qǐng yòng hēisè de bǐ shūxiě.",
+          "vi": "Xin viết bằng bút đen.",
+          "en": "Write in black ink."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.souji",
+      "conceptId": "zh-souji",
+      "hanzi": "搜集",
+      "pinyin": "sōují",
+      "hanViet": "sưu tập",
+      "vi": "sưu tầm",
+      "en": "to gather",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他在搜集写作材料。",
+          "pinyin": "Tā zài sōují xiězuò cáiliào.",
+          "vi": "Anh ấy đang thu thập tư liệu viết.",
+          "en": "He is gathering material."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.caiji",
+      "conceptId": "zh-caiji",
+      "hanzi": "采集",
+      "pinyin": "cǎijí",
+      "hanViet": "thái tập",
+      "vi": "thu thập mẫu",
+      "en": "to collect samples",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学生到山上采集植物。",
+          "pinyin": "Xuésheng dào shān shàng cǎijí zhíwù.",
+          "vi": "Học sinh lên núi thu mẫu cây.",
+          "en": "Pupils collect plants on the hill."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.caina",
+      "conceptId": "zh-caina",
+      "hanzi": "采纳",
+      "pinyin": "cǎinà",
+      "hanViet": "thái nạp",
+      "vi": "tiếp thu",
+      "en": "to adopt",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公司采纳了我的建议。",
+          "pinyin": "Gōngsī cǎinà le wǒ de jiànyì.",
+          "vi": "Công ty tiếp thu đề xuất của tôi.",
+          "en": "The firm adopted my suggestion."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.chaxun",
+      "conceptId": "zh-chaxun",
+      "hanzi": "查询",
+      "pinyin": "cháxún",
+      "hanViet": "tra tuân",
+      "vi": "tra cứu",
+      "en": "to look up",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "您可以上网查询成绩。",
+          "pinyin": "Nín kěyǐ shàngwǎng cháxún chéngjì.",
+          "vi": "Bạn có thể lên mạng tra điểm.",
+          "en": "You can check results online."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.chengxiao",
+      "conceptId": "zh-chengxiao",
+      "hanzi": "成效",
+      "pinyin": "chéngxiào",
+      "hanViet": "thành hiệu",
+      "vi": "hiệu quả",
+      "en": "effect, result",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "改革取得了明显成效。",
+          "pinyin": "Gǎigé qǔdé le míngxiǎn chéngxiào.",
+          "vi": "Cải cách đạt hiệu quả rõ.",
+          "en": "The reform has shown results."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.xiaoying",
+      "conceptId": "zh-xiaoying",
+      "hanzi": "效应",
+      "pinyin": "xiàoyìng",
+      "hanViet": "hiệu ứng",
+      "vi": "hiệu ứng",
+      "en": "effect",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这种做法产生了好的效应。",
+          "pinyin": "Zhè zhǒng zuòfǎ chǎnshēng le hǎo de xiàoyìng.",
+          "vi": "Cách làm này tạo hiệu ứng tốt.",
+          "en": "The approach had a good effect."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.gongxiao",
+      "conceptId": "zh-gongxiao",
+      "hanzi": "功效",
+      "pinyin": "gōngxiào",
+      "hanViet": "công hiệu",
+      "vi": "công dụng",
+      "en": "efficacy",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这种茶有减肥功效。",
+          "pinyin": "Zhè zhǒng chá yǒu jiǎnféi gōngxiào.",
+          "vi": "Trà này có công dụng giảm cân.",
+          "en": "The tea helps weight loss."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.yongchu",
+      "conceptId": "zh-yongchu",
+      "hanzi": "用处",
+      "pinyin": "yòngchu",
+      "hanViet": "dụng xứ",
+      "vi": "công dụng",
+      "en": "use",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这本书对我很有用处。",
+          "pinyin": "Zhè běn shū duì wǒ hěn yǒuyòng chu.",
+          "vi": "Sách này rất hữu ích cho tôi.",
+          "en": "The book is very useful to me."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk6.g.jiayi",
+      "title": {
+        "vi": "Tiến hành: 加以 + V",
+        "en": "Formal action: 加以"
+      },
+      "pattern": "(需要 / 应该) 加以 + động từ hai âm tiết",
+      "explain": {
+        "vi": "加以 làm câu trang trọng, tân ngữ đứng trước.",
+        "en": "加以 makes it formal; the object comes first."
+      },
+      "examples": [
+        {
+          "text": "这个问题应该加以重视。",
+          "pinyin": "Zhè ge wèntí yīnggāi jiāyǐ zhòngshì.",
+          "vi": "Vấn đề này nên được coi trọng.",
+          "en": "This problem deserves attention."
+        },
+        {
+          "text": "这些数据需要加以验证。",
+          "pinyin": "Zhèxiē shùjù xūyào jiāyǐ yànzhèng.",
+          "vi": "Số liệu này cần được xác minh.",
+          "en": "These data need verifying."
+        },
+        {
+          "text": "不好的习惯要加以改正。",
+          "pinyin": "Bù hǎo de xíguàn yào jiāyǐ gǎizhèng.",
+          "vi": "Thói xấu phải được sửa.",
+          "en": "Bad habits should be corrected."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "安全问题必须",
+          "after": "解决。",
+          "answer": "加以",
+          "options": [
+            "加以",
+            "以为",
+            "加上"
+          ],
+          "vi": "Vấn đề an toàn phải được giải quyết.",
+          "en": "Safety must be addressed."
+        },
+        {
+          "type": "cloze",
+          "before": "流程太复杂，应该加以",
+          "after": "。",
+          "answer": "简化",
+          "options": [
+            "简化",
+            "简单地说",
+            "简介"
+          ],
+          "vi": "Quy trình rắc rối, nên giản lược.",
+          "en": "The process should be simplified."
+        },
+        {
+          "type": "cloze",
+          "before": "感谢你们",
+          "after": "的帮助。",
+          "answer": "给予",
+          "options": [
+            "给予",
+            "关于",
+            "由于"
+          ],
+          "vi": "Cảm ơn sự giúp đỡ các bạn dành cho.",
+          "en": "Thank you for your help."
+        },
+        {
+          "type": "order",
+          "text": "这些意见应该加以考虑。",
+          "vi": "Những ý kiến này nên được cân nhắc.",
+          "en": "These views should be considered."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk6.g.genju",
+      "title": {
+        "vi": "Dựa theo mà làm thành: 根据…V成",
+        "en": "Based on: 根据…"
+      },
+      "pattern": "根据 A + 改编 / 写 + 成 B",
+      "explain": {
+        "vi": "Biến cái này thành cái khác dựa trên nguồn.",
+        "en": "Transform one thing into another from a source."
+      },
+      "examples": [
+        {
+          "text": "这部电视剧是根据真事改编的。",
+          "pinyin": "Zhè bù diànshìjù shì gēnjù zhēn shì gǎibiān de.",
+          "vi": "Phim này chuyển thể từ chuyện thật.",
+          "en": "The drama is based on a true story."
+        },
+        {
+          "text": "他根据调查写成了报告。",
+          "pinyin": "Tā gēnjù diàochá xiě chéng le bàogào.",
+          "vi": "Anh ấy dựa khảo sát viết thành báo cáo.",
+          "en": "He turned the survey into a report."
+        },
+        {
+          "text": "旧仓库改造成了饭馆。",
+          "pinyin": "Jiù cāngkù gǎizào chéng le fànguǎn.",
+          "vi": "Kho cũ cải tạo thành quán ăn.",
+          "en": "The old warehouse became a restaurant."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "电影是",
+          "after": "小说改编的。",
+          "answer": "根据",
+          "options": [
+            "根据",
+            "证据",
+            "依靠着"
+          ],
+          "vi": "Phim chuyển thể từ tiểu thuyết.",
+          "en": "The film is adapted from a novel."
+        },
+        {
+          "type": "cloze",
+          "before": "他把故事改编",
+          "after": "话剧。",
+          "answer": "成",
+          "options": [
+            "成",
+            "得",
+            "着"
+          ],
+          "vi": "Anh ấy chuyển truyện thành kịch nói.",
+          "en": "He turned the story into a play."
+        },
+        {
+          "type": "cloze",
+          "before": "教室被改造",
+          "after": "图书室。",
+          "answer": "成",
+          "options": [
+            "成",
+            "过去",
+            "到了么"
+          ],
+          "vi": "Phòng học cải tạo thành phòng đọc.",
+          "en": "The classroom became a library."
+        },
+        {
+          "type": "order",
+          "text": "我们根据反馈改进产品。",
+          "vi": "Chúng tôi dựa phản hồi cải tiến sản phẩm.",
+          "en": "We improve products from feedback."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk6.g.zhubu",
+      "title": {
+        "vi": "Từng bước: 逐步 / 一步一步",
+        "en": "Step by step"
+      },
+      "pattern": "逐步 / 逐渐 + 动词",
+      "explain": {
+        "vi": "Thay đổi dần theo giai đoạn.",
+        "en": "Gradual, staged change."
+      },
+      "examples": [
+        {
+          "text": "工作正在逐步进行。",
+          "pinyin": "Gōngzuò zhèngzài zhúbù jìnxíng.",
+          "vi": "Công việc đang được tiến hành từng bước.",
+          "en": "The work is proceeding step by step."
+        },
+        {
+          "text": "风力逐渐减弱。",
+          "pinyin": "Fēnglì zhújiàn jiǎnruò.",
+          "vi": "Gió yếu dần.",
+          "en": "The wind gradually eased."
+        },
+        {
+          "text": "公司的情况一步一步好起来。",
+          "pinyin": "Gōngsī de qíngkuàng yí bù yi bù hǎo qǐlai.",
+          "vi": "Tình hình công ty dần khá lên.",
+          "en": "The firm improved step by step."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我们要",
+          "after": "解决这些问题。",
+          "answer": "逐步",
+          "options": [
+            "逐步",
+            "逐个字",
+            "进步"
+          ],
+          "vi": "Ta sẽ giải quyết từng bước.",
+          "en": "We'll solve these step by step."
+        },
+        {
+          "type": "cloze",
+          "before": "天气",
+          "after": "暖和起来。",
+          "answer": "逐渐",
+          "options": [
+            "逐渐",
+            "渐渐地过",
+            "突然间"
+          ],
+          "vi": "Trời ấm dần.",
+          "en": "It is gradually warming."
+        },
+        {
+          "type": "cloze",
+          "before": "请一",
+          "after": "一步地操作。",
+          "answer": "步",
+          "options": [
+            "步",
+            "部",
+            "布"
+          ],
+          "vi": "Xin thao tác từng bước.",
+          "en": "Operate one step at a time."
+        },
+        {
+          "type": "order",
+          "text": "他的汉语水平逐步提高。",
+          "vi": "Trình độ tiếng Hán của anh ấy nâng dần.",
+          "en": "His Chinese is steadily improving."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk6.r.gongcheng",
+      "title": {
+        "vi": "Báo cáo tiến độ",
+        "en": "A progress report"
+      },
+      "lines": [
+        {
+          "text": "旧工厂改造工作已经开始三个月了。",
+          "pinyin": "Jiù gōngchǎng gǎizào gōngzuò yǐjīng kāishǐ sān gè yuè le.",
+          "vi": "Việc cải tạo nhà máy cũ đã làm ba tháng.",
+          "en": "The factory conversion began three months ago."
+        },
+        {
+          "text": "目前进度比规划的快，前两个步骤已经完成。",
+          "pinyin": "Mùqián jìndù bǐ guīhuà de kuài, qián liǎng gè bùzhòu yǐjīng wánchéng.",
+          "vi": "Tiến độ nhanh hơn kế hoạch, hai bước đầu đã xong.",
+          "en": "We are ahead of plan with two steps done."
+        },
+        {
+          "text": "其间我们采纳了居民的建议，简化了出入流程。",
+          "pinyin": "Qíjiān wǒmen cǎinà le jūmín de jiànyì, jiǎnhuà le chūrù liúchéng.",
+          "vi": "Trong đó chúng tôi tiếp thu ý dân, giản lược quy trình ra vào.",
+          "en": "We adopted residents' advice and simplified access."
+        },
+        {
+          "text": "下一步要检测水电设备，保证安全。",
+          "pinyin": "Xià yí bù yào jiǎncè shuǐ diàn shèbèi, bǎozhèng ānquán.",
+          "vi": "Bước tiếp theo kiểm nghiệm điện nước, bảo đảm an toàn.",
+          "en": "Next we test the utilities for safety."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "进度怎么样？",
+            "en": "How is progress?"
+          },
+          "options": [
+            {
+              "vi": "nhanh hơn kế hoạch",
+              "en": "ahead of plan"
+            },
+            {
+              "vi": "chậm",
+              "en": "behind"
+            },
+            {
+              "vi": "đã dừng",
+              "en": "halted"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "下一步做什么？",
+            "en": "What is next?"
+          },
+          "options": [
+            {
+              "vi": "kiểm nghiệm điện nước",
+              "en": "test utilities"
+            },
+            {
+              "vi": "sơn tường",
+              "en": "paint walls"
+            },
+            {
+              "vi": "mở cửa",
+              "en": "open"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
