@@ -1,0 +1,783 @@
+{
+  "id": "zh.hsk1.u10",
+  "lang": "zh",
+  "level": 1,
+  "unit": 10,
+  "title": {
+    "vi": "Sở thích",
+    "en": "Hobbies"
+  },
+  "words": [
+    {
+      "id": "zh.hsk1.xihuan",
+      "conceptId": "like",
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "hanViet": "hỉ hoan",
+      "vi": "thích",
+      "en": "to like",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我喜欢看书。",
+          "pinyin": "Wǒ xǐhuan kàn shū.",
+          "vi": "Tôi thích đọc sách.",
+          "en": "I like reading."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"hỉ hoan\" (vui mừng). Sau 喜欢 là danh từ hoặc động từ, không đổi gì.",
+        "en": "Followed by a noun or verb."
+      }
+    },
+    {
+      "id": "zh.hsk1.dianying",
+      "conceptId": "film",
+      "hanzi": "电影",
+      "pinyin": "diànyǐng",
+      "hanViet": "điện ảnh",
+      "vi": "phim",
+      "en": "film",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们去看电影吧。",
+          "pinyin": "Wǒmen qù kàn diànyǐng ba.",
+          "vi": "Mình đi xem phim đi.",
+          "en": "Let's go to see a film."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt: \"điện ảnh\".",
+        "en": "Identical to \"điện ảnh\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.yinyue",
+      "conceptId": "music",
+      "hanzi": "音乐",
+      "pinyin": "yīnyuè",
+      "hanViet": "âm nhạc",
+      "vi": "âm nhạc",
+      "en": "music",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你喜欢听什么音乐？",
+          "pinyin": "Nǐ xǐhuan tīng shénme yīnyuè?",
+          "vi": "Bạn thích nghe nhạc gì?",
+          "en": "What music do you like?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt: \"âm nhạc\". 乐 ở đây đọc yuè.",
+        "en": "Identical to \"âm nhạc\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.ting",
+      "conceptId": "listen",
+      "hanzi": "听",
+      "pinyin": "tīng",
+      "hanViet": "thính",
+      "vi": "nghe",
+      "en": "to listen",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我每天听音乐。",
+          "pinyin": "Wǒ měitiān tīng yīnyuè.",
+          "vi": "Ngày nào tôi cũng nghe nhạc.",
+          "en": "I listen to music every day."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"thính\" như thính giả.",
+        "en": "Like \"thính giả\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.changge",
+      "conceptId": "sing",
+      "hanzi": "唱歌",
+      "pinyin": "chànggē",
+      "hanViet": "xướng ca",
+      "vi": "hát",
+      "en": "to sing",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我妹妹很喜欢唱歌。",
+          "pinyin": "Wǒ mèimei hěn xǐhuan chànggē.",
+          "vi": "Em gái tôi rất thích hát.",
+          "en": "My sister loves singing."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"xướng ca\" như ca hát.",
+        "en": "Like \"ca hát\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.tiaowu",
+      "conceptId": "dance",
+      "hanzi": "跳舞",
+      "pinyin": "tiàowǔ",
+      "hanViet": "khiêu vũ",
+      "vi": "nhảy, múa",
+      "en": "to dance",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她很喜欢跳舞。",
+          "pinyin": "Tā hěn xǐhuan tiàowǔ.",
+          "vi": "Cô ấy rất thích nhảy.",
+          "en": "She loves dancing."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt: \"khiêu vũ\".",
+        "en": "Identical to \"khiêu vũ\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.youyong",
+      "conceptId": "swim",
+      "hanzi": "游泳",
+      "pinyin": "yóuyǒng",
+      "hanViet": "du vịnh",
+      "vi": "bơi",
+      "en": "to swim",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你会游泳吗？",
+          "pinyin": "Nǐ huì yóuyǒng ma?",
+          "vi": "Bạn biết bơi không?",
+          "en": "Can you swim?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.yundong",
+      "conceptId": "sport",
+      "hanzi": "运动",
+      "pinyin": "yùndòng",
+      "hanViet": "vận động",
+      "vi": "thể thao, vận động",
+      "en": "sport, exercise",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我常常运动。",
+          "pinyin": "Wǒ chángcháng yùndòng.",
+          "vi": "Tôi thường xuyên tập thể dục.",
+          "en": "I often exercise."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"vận động\".",
+        "en": "Sino-Vietnamese \"vận động\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.da-play",
+      "conceptId": "hit-play",
+      "hanzi": "打",
+      "pinyin": "dǎ",
+      "hanViet": "đả",
+      "vi": "đánh, chơi (bóng)",
+      "en": "to hit, play (ball games)",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们打球吧。",
+          "pinyin": "Wǒmen dǎ qiú ba.",
+          "vi": "Mình chơi bóng đi.",
+          "en": "Let's play ball."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"đả\" như đả kích. Bóng chơi bằng tay dùng 打, bóng đá dùng 踢 (học sau).",
+        "en": "Ball games with hands."
+      }
+    },
+    {
+      "id": "zh.hsk1.qiu",
+      "conceptId": "ball",
+      "hanzi": "球",
+      "pinyin": "qiú",
+      "hanViet": "cầu",
+      "vi": "bóng, quả bóng",
+      "en": "ball",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他喜欢打球。",
+          "pinyin": "Tā xǐhuan dǎ qiú.",
+          "vi": "Anh ấy thích chơi bóng.",
+          "en": "He likes playing ball."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"cầu\" như bóng cầu, địa cầu.",
+        "en": "Like \"địa cầu\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.xie",
+      "conceptId": "write",
+      "hanzi": "写",
+      "pinyin": "xiě",
+      "hanViet": "tả",
+      "vi": "viết",
+      "en": "to write",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我会写汉字。",
+          "pinyin": "Wǒ huì xiě Hànzì.",
+          "vi": "Tôi biết viết chữ Hán.",
+          "en": "I can write Chinese characters."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"tả\" như miêu tả.",
+        "en": "Like \"miêu tả\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.hanzi",
+      "conceptId": "character",
+      "hanzi": "汉字",
+      "pinyin": "Hànzì",
+      "hanViet": "Hán tự",
+      "vi": "chữ Hán",
+      "en": "Chinese character",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "汉字很漂亮。",
+          "pinyin": "Hànzì hěn piàoliang.",
+          "vi": "Chữ Hán rất đẹp.",
+          "en": "Chinese characters are beautiful."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt: \"Hán tự\".",
+        "en": "Identical to \"Hán tự\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.zhoumo",
+      "conceptId": "weekend",
+      "hanzi": "周末",
+      "pinyin": "zhōumò",
+      "hanViet": "chu mạt",
+      "vi": "cuối tuần",
+      "en": "weekend",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "周末你做什么？",
+          "pinyin": "Zhōumò nǐ zuò shénme?",
+          "vi": "Cuối tuần bạn làm gì?",
+          "en": "What do you do at the weekend?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"chu\" (tuần) + \"mạt\" (cuối).",
+        "en": "\"Week\" + \"end\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.lvyou",
+      "conceptId": "travel",
+      "hanzi": "旅游",
+      "pinyin": "lǚyóu",
+      "hanViet": "lữ du",
+      "vi": "du lịch",
+      "en": "to travel",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我很喜欢旅游。",
+          "pinyin": "Wǒ hěn xǐhuan lǚyóu.",
+          "vi": "Tôi rất thích du lịch.",
+          "en": "I love travelling."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"lữ du\": lữ như lữ khách.",
+        "en": "Like \"lữ khách\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.diannao",
+      "conceptId": "computer",
+      "hanzi": "电脑",
+      "pinyin": "diànnǎo",
+      "hanViet": "điện não",
+      "vi": "máy tính",
+      "en": "computer",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我在电脑上看电影。",
+          "pinyin": "Wǒ zài diànnǎo shang kàn diànyǐng.",
+          "vi": "Tôi xem phim trên máy tính.",
+          "en": "I watch films on my computer."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"điện não\": bộ não điện.",
+        "en": "\"Electric brain\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.shang",
+      "conceptId": "on",
+      "hanzi": "上",
+      "pinyin": "shàng",
+      "hanViet": "thượng",
+      "vi": "trên",
+      "en": "on, above",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "书在电脑上。",
+          "pinyin": "Shū zài diànnǎo shang.",
+          "vi": "Quyển sách ở trên máy tính.",
+          "en": "The book is on the computer."
+        }
+      ],
+      "bridge": {
+        "vi": "Đứng SAU nơi chốn như 里: 电脑上 = trên máy tính.",
+        "en": "Goes after the noun."
+      }
+    },
+    {
+      "id": "zh.hsk1.de-degree",
+      "conceptId": "well",
+      "hanzi": "得",
+      "pinyin": "de",
+      "hanViet": "đắc",
+      "vi": "(nối động từ với mức độ)",
+      "en": "complement particle",
+      "pos": "particle",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他写得很好。",
+          "pinyin": "Tā xiě de hěn hǎo.",
+          "vi": "Anh ấy viết rất đẹp.",
+          "en": "He writes very well."
+        }
+      ],
+      "bridge": {
+        "vi": "động từ + 得 + 很 + tính từ: làm việc đó thế nào.",
+        "en": "verb + 得 + adjective."
+      }
+    },
+    {
+      "id": "zh.hsk1.zui",
+      "conceptId": "favourite",
+      "hanzi": "最",
+      "pinyin": "zuì",
+      "hanViet": "tối",
+      "vi": "nhất",
+      "en": "most",
+      "pos": "adverb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我最喜欢唱歌。",
+          "pinyin": "Wǒ zuì xǐhuan chànggē.",
+          "vi": "Tôi thích hát nhất.",
+          "en": "I like singing most."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"tối\" như tối đa. 最喜欢 = thích nhất.",
+        "en": "Like \"tối đa\"."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk1.g.xihuan",
+      "title": {
+        "vi": "Thích: 喜欢 + danh từ / động từ",
+        "en": "Liking: 喜欢 + noun / verb"
+      },
+      "pattern": "喜欢 + danh từ · 喜欢 + động từ (+ tân ngữ) · 最喜欢 · 不喜欢",
+      "explain": {
+        "vi": "喜欢 dùng giống tiếng Việt \"thích\": thích cái gì hoặc thích làm gì. Thích nhất: 最喜欢. Không thích: 不喜欢. Hỏi: 你喜欢 ... 吗？ hoặc 你喜欢什么？",
+        "en": "喜欢 + noun or verb, just like Vietnamese \"thích\"."
+      },
+      "examples": [
+        {
+          "text": "我喜欢音乐。",
+          "pinyin": "Wǒ xǐhuan yīnyuè.",
+          "vi": "Tôi thích âm nhạc.",
+          "en": "I like music."
+        },
+        {
+          "text": "他不喜欢运动。",
+          "pinyin": "Tā bù xǐhuan yùndòng.",
+          "vi": "Anh ấy không thích thể thao.",
+          "en": "He doesn't like sport."
+        },
+        {
+          "text": "你最喜欢做什么？",
+          "pinyin": "Nǐ zuì xǐhuan zuò shénme?",
+          "vi": "Bạn thích làm gì nhất?",
+          "en": "What do you like doing most?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我",
+          "after": "看电影。",
+          "answer": "喜欢",
+          "options": [
+            "喜欢",
+            "想",
+            "很"
+          ],
+          "vi": "Tôi thích xem phim.",
+          "en": "I like watching films."
+        },
+        {
+          "type": "cloze",
+          "before": "我",
+          "after": "喜欢游泳。",
+          "answer": "最",
+          "options": [
+            "最",
+            "都",
+            "太"
+          ],
+          "vi": "Tôi thích bơi nhất.",
+          "en": "I like swimming most."
+        },
+        {
+          "type": "order",
+          "text": "我妈妈不喜欢唱歌。",
+          "vi": "Mẹ tôi không thích hát.",
+          "en": "My mum doesn't like singing."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.de-complement",
+      "title": {
+        "vi": "Làm giỏi thế nào: động từ + 得 + tính từ",
+        "en": "How well: verb + 得 + adjective"
+      },
+      "pattern": "động từ + 得 + 很 / 非常 + tính từ · (động từ + tân ngữ) + động từ + 得 ...",
+      "explain": {
+        "vi": "Muốn nói ai làm việc gì giỏi hay dở, đặt 得 sau động từ rồi mới đến tính từ: 他说得很好 = anh ấy nói hay. Nếu có tân ngữ thì lặp lại động từ: 他打球打得很好.",
+        "en": "verb + 得 + adjective. Repeat the verb when there is an object."
+      },
+      "examples": [
+        {
+          "text": "他说得很好。",
+          "pinyin": "Tā shuō de hěn hǎo.",
+          "vi": "Anh ấy nói hay.",
+          "en": "He speaks well."
+        },
+        {
+          "text": "我写得不好。",
+          "pinyin": "Wǒ xiě de bù hǎo.",
+          "vi": "Tôi viết không đẹp.",
+          "en": "I don't write well."
+        },
+        {
+          "text": "她说汉语说得非常好。",
+          "pinyin": "Tā shuō Hànyǔ shuō de fēicháng hǎo.",
+          "vi": "Cô ấy nói tiếng Trung rất giỏi.",
+          "en": "She speaks Chinese very well."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "你说",
+          "after": "很好！",
+          "answer": "得",
+          "options": [
+            "得",
+            "的",
+            "了"
+          ],
+          "vi": "Bạn nói hay quá!",
+          "en": "You speak well!"
+        },
+        {
+          "type": "order",
+          "text": "他打球打得很好。",
+          "vi": "Anh ấy chơi bóng rất giỏi.",
+          "en": "He plays ball very well."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.zhoumo",
+      "title": {
+        "vi": "Cuối tuần làm gì: 打球, 看电影, 一起",
+        "en": "Weekend activities"
+      },
+      "pattern": "周末 + chủ ngữ + 做什么？ · 和 + người + 一起 + động từ",
+      "explain": {
+        "vi": "Hỏi cuối tuần làm gì: 周末你做什么？ Làm cùng ai: 和 + người + 一起 + động từ (cùng ai làm gì), thứ tự giống tiếng Việt \"cùng bạn đi xem phim\" nhưng 和 ... 一起 đứng trước động từ.",
+        "en": "和 + person + 一起 + verb."
+      },
+      "examples": [
+        {
+          "text": "周末你做什么？",
+          "pinyin": "Zhōumò nǐ zuò shénme?",
+          "vi": "Cuối tuần bạn làm gì?",
+          "en": "What do you do at weekends?"
+        },
+        {
+          "text": "我和朋友一起打球。",
+          "pinyin": "Wǒ hé péngyou yìqǐ dǎ qiú.",
+          "vi": "Tôi chơi bóng với bạn.",
+          "en": "I play ball with friends."
+        },
+        {
+          "text": "星期六我们去看电影。",
+          "pinyin": "Xīngqīliù wǒmen qù kàn diànyǐng.",
+          "vi": "Thứ Bảy chúng tôi đi xem phim.",
+          "en": "On Saturday we're going to see a film."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我和妈妈",
+          "after": "看电视。",
+          "answer": "一起",
+          "options": [
+            "一起",
+            "一下",
+            "一共"
+          ],
+          "vi": "Tôi xem ti vi cùng mẹ.",
+          "en": "I watch TV with my mum."
+        },
+        {
+          "type": "order",
+          "text": "周末我常常去游泳。",
+          "vi": "Cuối tuần tôi thường đi bơi.",
+          "en": "I often go swimming at weekends."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk1.r.xihuan",
+      "title": {
+        "vi": "Hội thoại: Bạn thích làm gì?",
+        "en": "Dialogue: What do you like doing?"
+      },
+      "lines": [
+        {
+          "text": "周末你喜欢做什么？",
+          "pinyin": "Zhōumò nǐ xǐhuan zuò shénme?",
+          "vi": "Cuối tuần bạn thích làm gì?",
+          "en": "What do you like doing at weekends?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "我喜欢看电影，也喜欢听音乐。",
+          "pinyin": "Wǒ xǐhuan kàn diànyǐng, yě xǐhuan tīng yīnyuè.",
+          "vi": "Mình thích xem phim, cũng thích nghe nhạc.",
+          "en": "I like films and music.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "你喜欢运动吗？",
+          "pinyin": "Nǐ xǐhuan yùndòng ma?",
+          "vi": "Bạn có thích thể thao không?",
+          "en": "Do you like sport?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "我最喜欢游泳。你呢？",
+          "pinyin": "Wǒ zuì xǐhuan yóuyǒng. Nǐ ne?",
+          "vi": "Mình thích bơi nhất. Còn bạn?",
+          "en": "I like swimming most. And you?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "我不会游泳，我喜欢打球。",
+          "pinyin": "Wǒ bú huì yóuyǒng, wǒ xǐhuan dǎ qiú.",
+          "vi": "Mình không biết bơi, mình thích chơi bóng.",
+          "en": "I can't swim; I like playing ball.",
+          "speaker": "Minh"
+        },
+        {
+          "text": "星期六我们一起去看电影吧！",
+          "pinyin": "Xīngqīliù wǒmen yìqǐ qù kàn diànyǐng ba!",
+          "vi": "Thứ Bảy mình cùng đi xem phim nhé!",
+          "en": "Let's go to a film together on Saturday!",
+          "speaker": "Lan"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Lan thích môn thể thao nào nhất?",
+            "en": "Which sport does Lan like most?"
+          },
+          "options": [
+            {
+              "vi": "Bơi",
+              "en": "Swimming"
+            },
+            {
+              "vi": "Chơi bóng",
+              "en": "Ball games"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Minh có biết bơi không?",
+            "en": "Can Minh swim?"
+          },
+          "options": [
+            {
+              "vi": "Có",
+              "en": "Yes"
+            },
+            {
+              "vi": "Không",
+              "en": "No"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.r.wo-de-pengyou",
+      "title": {
+        "vi": "Bạn Trung Quốc của tôi",
+        "en": "My Chinese friend"
+      },
+      "lines": [
+        {
+          "text": "我有一个中国朋友，她是学生。",
+          "pinyin": "Wǒ yǒu yí gè Zhōngguó péngyou, tā shì xuésheng.",
+          "vi": "Tôi có một người bạn Trung Quốc, cô ấy là sinh viên.",
+          "en": "I have a Chinese friend; she is a student."
+        },
+        {
+          "text": "她说汉语说得非常好。",
+          "pinyin": "Tā shuō Hànyǔ shuō de fēicháng hǎo.",
+          "vi": "Cô ấy nói tiếng Trung rất hay.",
+          "en": "She speaks Chinese very well."
+        },
+        {
+          "text": "她也喜欢写汉字。",
+          "pinyin": "Tā yě xǐhuan xiě Hànzì.",
+          "vi": "Cô ấy cũng thích viết chữ Hán.",
+          "en": "She also likes writing characters."
+        },
+        {
+          "text": "周末我们常常一起听音乐、看电影。",
+          "pinyin": "Zhōumò wǒmen chángcháng yìqǐ tīng yīnyuè, kàn diànyǐng.",
+          "vi": "Cuối tuần chúng tôi thường cùng nghe nhạc, xem phim.",
+          "en": "At weekends we often listen to music and watch films together."
+        },
+        {
+          "text": "她最喜欢旅游。",
+          "pinyin": "Tā zuì xǐhuan lǚyóu.",
+          "vi": "Cô ấy thích du lịch nhất.",
+          "en": "She likes travelling most."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Cô bạn nói tiếng Trung thế nào?",
+            "en": "How does she speak Chinese?"
+          },
+          "options": [
+            {
+              "vi": "Rất hay",
+              "en": "Very well"
+            },
+            {
+              "vi": "Không hay",
+              "en": "Not well"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Cô bạn thích gì nhất?",
+            "en": "What does she like most?"
+          },
+          "options": [
+            {
+              "vi": "Du lịch",
+              "en": "Travelling"
+            },
+            {
+              "vi": "Xem phim",
+              "en": "Films"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

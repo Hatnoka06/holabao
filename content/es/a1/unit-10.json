@@ -1,0 +1,888 @@
+{
+  "id": "es.a1.u10",
+  "lang": "es",
+  "level": "A1",
+  "unit": 10,
+  "title": {
+    "vi": "Sở thích",
+    "en": "Hobbies"
+  },
+  "words": [
+    {
+      "id": "es.a1.gustar",
+      "conceptId": "like",
+      "word": "gustar",
+      "vi": "thích (cái gì làm ai thích)",
+      "en": "to like",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Me gusta la música.",
+          "vi": "Tôi thích âm nhạc.",
+          "en": "I like music."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "gusto",
+          "gustas",
+          "gusta",
+          "gustamos",
+          "gustáis",
+          "gustan"
+        ]
+      },
+      "bridge": {
+        "vi": "Hay dùng nhất: me gusta (một thứ), me gustan (nhiều thứ).",
+        "en": "Mostly gusta / gustan."
+      }
+    },
+    {
+      "id": "es.a1.encantar",
+      "conceptId": "love-thing",
+      "word": "encantar",
+      "vi": "rất thích, mê",
+      "en": "to love (things)",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Me encanta bailar.",
+          "vi": "Tôi mê nhảy.",
+          "en": "I love dancing."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "encanto",
+          "encantas",
+          "encanta",
+          "encantamos",
+          "encantáis",
+          "encantan"
+        ]
+      },
+      "bridge": {
+        "vi": "Dùng giống gustar: me encanta / me encantan. Không thêm muy.",
+        "en": "Like gustar; never with muy."
+      }
+    },
+    {
+      "id": "es.a1.musica",
+      "conceptId": "music",
+      "word": "música",
+      "vi": "âm nhạc",
+      "en": "music",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Me gusta la música española.",
+          "vi": "Tôi thích nhạc Tây Ban Nha.",
+          "en": "I like Spanish music."
+        }
+      ],
+      "article": "la"
+    },
+    {
+      "id": "es.a1.deporte",
+      "conceptId": "sport",
+      "word": "deporte",
+      "vi": "thể thao",
+      "en": "sport",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿Haces deporte?",
+          "vi": "Bạn có chơi thể thao không?",
+          "en": "Do you do sport?"
+        }
+      ],
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.futbol",
+      "conceptId": "football",
+      "word": "fútbol",
+      "vi": "bóng đá",
+      "en": "football",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi hermano juega al fútbol.",
+          "vi": "Anh trai tôi chơi bóng đá.",
+          "en": "My brother plays football."
+        }
+      ],
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.leer",
+      "conceptId": "read",
+      "word": "leer",
+      "vi": "đọc",
+      "en": "to read",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Me gusta leer por la noche.",
+          "vi": "Tôi thích đọc sách buổi tối.",
+          "en": "I like reading at night."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "leo",
+          "lees",
+          "lee",
+          "leemos",
+          "leéis",
+          "leen"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.escribir",
+      "conceptId": "write",
+      "word": "escribir",
+      "vi": "viết",
+      "en": "to write",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Escribo en español.",
+          "vi": "Tôi viết bằng tiếng Tây Ban Nha.",
+          "en": "I write in Spanish."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "escribo",
+          "escribes",
+          "escribe",
+          "escribimos",
+          "escribís",
+          "escriben"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.cantar",
+      "conceptId": "sing",
+      "word": "cantar",
+      "vi": "hát",
+      "en": "to sing",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi madre canta muy bien.",
+          "vi": "Mẹ tôi hát rất hay.",
+          "en": "My mother sings very well."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "canto",
+          "cantas",
+          "canta",
+          "cantamos",
+          "cantáis",
+          "cantan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.bailar",
+      "conceptId": "dance",
+      "word": "bailar",
+      "vi": "nhảy, khiêu vũ",
+      "en": "to dance",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Bailamos salsa los viernes.",
+          "vi": "Tối thứ Sáu chúng tôi nhảy salsa.",
+          "en": "We dance salsa on Fridays."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "bailo",
+          "bailas",
+          "baila",
+          "bailamos",
+          "bailáis",
+          "bailan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.nadar",
+      "conceptId": "swim",
+      "word": "nadar",
+      "vi": "bơi",
+      "en": "to swim",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "No sé nadar.",
+          "vi": "Tôi không biết bơi.",
+          "en": "I can't swim."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "nado",
+          "nadas",
+          "nada",
+          "nadamos",
+          "nadáis",
+          "nadan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.pelicula",
+      "conceptId": "film",
+      "word": "película",
+      "vi": "bộ phim",
+      "en": "film",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Es una película muy buena.",
+          "vi": "Đó là một bộ phim rất hay.",
+          "en": "It's a very good film."
+        }
+      ],
+      "article": "la"
+    },
+    {
+      "id": "es.a1.cine",
+      "conceptId": "cinema",
+      "word": "cine",
+      "vi": "rạp phim; điện ảnh",
+      "en": "cinema",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Vamos al cine el sábado.",
+          "vi": "Thứ Bảy mình đi xem phim nhé.",
+          "en": "Let's go to the cinema on Saturday."
+        }
+      ],
+      "article": "el",
+      "gender": "m",
+      "bridge": {
+        "vi": "Gần với \"xi-nê\" trong tiếng Việt.",
+        "en": "Like Vietnamese \"xi-nê\"."
+      }
+    },
+    {
+      "id": "es.a1.jugar",
+      "conceptId": "play",
+      "word": "jugar",
+      "vi": "chơi (trò, thể thao)",
+      "en": "to play (games, sport)",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Juego al tenis con mi amigo.",
+          "vi": "Tôi chơi quần vợt với bạn.",
+          "en": "I play tennis with my friend."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "juego",
+          "juegas",
+          "juega",
+          "jugamos",
+          "jugáis",
+          "juegan"
+        ]
+      },
+      "bridge": {
+        "vi": "u đổi thành ue. jugar a + môn: juego al fútbol.",
+        "en": "u → ue; jugar a + sport."
+      }
+    },
+    {
+      "id": "es.a1.escuchar",
+      "conceptId": "listen",
+      "word": "escuchar",
+      "vi": "nghe",
+      "en": "to listen",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Escucho música en el autobús.",
+          "vi": "Tôi nghe nhạc trên xe buýt.",
+          "en": "I listen to music on the bus."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "escucho",
+          "escuchas",
+          "escucha",
+          "escuchamos",
+          "escucháis",
+          "escuchan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.viajar",
+      "conceptId": "travel",
+      "word": "viajar",
+      "vi": "đi du lịch",
+      "en": "to travel",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Me encanta viajar.",
+          "vi": "Tôi mê đi du lịch.",
+          "en": "I love travelling."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "viajo",
+          "viajas",
+          "viaja",
+          "viajamos",
+          "viajáis",
+          "viajan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.tiempo-libre",
+      "conceptId": "free-time",
+      "word": "tiempo libre",
+      "vi": "thời gian rảnh",
+      "en": "free time",
+      "pos": "phrase",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿Qué haces en tu tiempo libre?",
+          "vi": "Lúc rảnh bạn làm gì?",
+          "en": "What do you do in your free time?"
+        }
+      ]
+    },
+    {
+      "id": "es.a1.fin-de-semana",
+      "conceptId": "weekend",
+      "word": "fin de semana",
+      "vi": "cuối tuần",
+      "en": "weekend",
+      "pos": "phrase",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "El fin de semana voy a la playa.",
+          "vi": "Cuối tuần tôi đi biển.",
+          "en": "At the weekend I go to the beach."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.tampoco",
+      "conceptId": "neither",
+      "word": "tampoco",
+      "vi": "cũng không",
+      "en": "neither, not either",
+      "pos": "adverb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "—No me gusta el fútbol. —A mí tampoco.",
+          "vi": "— Tôi không thích bóng đá. — Tôi cũng không.",
+          "en": "—I don't like football. —Me neither."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.favorito",
+      "conceptId": "favourite",
+      "word": "favorito",
+      "vi": "yêu thích nhất",
+      "en": "favourite",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi película favorita es española.",
+          "vi": "Bộ phim tôi thích nhất là phim Tây Ban Nha.",
+          "en": "My favourite film is Spanish."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.ordenador",
+      "conceptId": "computer",
+      "word": "ordenador",
+      "vi": "máy tính",
+      "en": "computer",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Juego con el ordenador.",
+          "vi": "Tôi chơi máy tính.",
+          "en": "I play on the computer."
+        }
+      ],
+      "article": "el",
+      "gender": "m",
+      "bridge": {
+        "vi": "Ở Mỹ Latinh nói la computadora.",
+        "en": "Latin America: la computadora."
+      }
+    },
+    {
+      "id": "es.a1.hacer",
+      "conceptId": "do",
+      "word": "hacer",
+      "vi": "làm",
+      "en": "to do, make",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿Qué haces el domingo?",
+          "vi": "Chủ nhật bạn làm gì?",
+          "en": "What are you doing on Sunday?"
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "hago",
+          "haces",
+          "hace",
+          "hacemos",
+          "hacéis",
+          "hacen"
+        ]
+      },
+      "bridge": {
+        "vi": "Chỉ ngôi yo bất quy tắc: hago.",
+        "en": "Irregular yo: hago."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.a1.g.gustar",
+      "title": {
+        "vi": "Thích: me gusta / me gustan",
+        "en": "Liking: me gusta / me gustan"
+      },
+      "pattern": "me / te / le / nos / os / les + gusta + một thứ / động từ · gustan + nhiều thứ",
+      "explain": {
+        "vi": "gustar nghĩa đen là \"làm ai thích\", nên thứ được thích mới là chủ ngữ. Một thứ hoặc một hoạt động: me gusta la música, me gusta bailar. Nhiều thứ: me gustan los gatos. Ai thích thì đổi me, te, le...",
+        "en": "The thing liked is the subject: gusta for one thing or an infinitive, gustan for plurals."
+      },
+      "examples": [
+        {
+          "text": "Me gusta el cine.",
+          "vi": "Tôi thích xem phim.",
+          "en": "I like the cinema."
+        },
+        {
+          "text": "¿Te gustan los deportes?",
+          "vi": "Bạn có thích thể thao không?",
+          "en": "Do you like sports?"
+        },
+        {
+          "text": "A mi padre le gusta leer.",
+          "vi": "Bố tôi thích đọc sách.",
+          "en": "My father likes reading."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Me ",
+          "after": " los perros.",
+          "answer": "gustan",
+          "options": [
+            "gustan",
+            "gusta"
+          ],
+          "vi": "Tôi thích chó.",
+          "en": "I like dogs."
+        },
+        {
+          "type": "cloze",
+          "before": "Me ",
+          "after": " nadar.",
+          "answer": "gusta",
+          "options": [
+            "gusta",
+            "gustan"
+          ],
+          "vi": "Tôi thích bơi.",
+          "en": "I like swimming."
+        },
+        {
+          "type": "cloze",
+          "before": "¿",
+          "after": " gusta la música?",
+          "answer": "Te",
+          "options": [
+            "Te",
+            "Tú",
+            "Me"
+          ],
+          "vi": "Bạn có thích âm nhạc không?",
+          "en": "Do you like music?"
+        },
+        {
+          "type": "order",
+          "text": "No me gusta el fútbol.",
+          "vi": "Tôi không thích bóng đá.",
+          "en": "I don't like football."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.tambien-tampoco",
+      "title": {
+        "vi": "Tôi cũng vậy: también / tampoco",
+        "en": "Me too / me neither"
+      },
+      "pattern": "Câu khẳng định → A mí también. · Câu phủ định → A mí tampoco.",
+      "explain": {
+        "vi": "Đồng ý với người khác: họ nói câu khẳng định thì đáp a mí también (tôi cũng thế); họ nói câu phủ định thì đáp a mí tampoco (tôi cũng không). Không thích như họ: a mí no / a mí sí.",
+        "en": "Agree: también after yes, tampoco after no. Disagree: a mí no / a mí sí."
+      },
+      "examples": [
+        {
+          "text": "—Me encanta bailar. —A mí también.",
+          "vi": "— Tôi mê nhảy. — Tôi cũng vậy.",
+          "en": "—I love dancing. —Me too."
+        },
+        {
+          "text": "—No me gusta el té. —A mí tampoco.",
+          "vi": "— Tôi không thích trà. — Tôi cũng không.",
+          "en": "—I don't like tea. —Me neither."
+        },
+        {
+          "text": "—Me gusta el fútbol. —A mí no.",
+          "vi": "— Tôi thích bóng đá. — Tôi thì không.",
+          "en": "—I like football. —I don't."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "—No me gusta nadar. —A mí ",
+          "after": ".",
+          "answer": "tampoco",
+          "options": [
+            "tampoco",
+            "también"
+          ],
+          "vi": "Tôi cũng không.",
+          "en": "Me neither."
+        },
+        {
+          "type": "cloze",
+          "before": "—Me gusta leer. —A mí ",
+          "after": ".",
+          "answer": "también",
+          "options": [
+            "también",
+            "tampoco"
+          ],
+          "vi": "Tôi cũng vậy.",
+          "en": "Me too."
+        },
+        {
+          "type": "order",
+          "text": "A mí también me gusta viajar.",
+          "vi": "Tôi cũng thích đi du lịch.",
+          "en": "I like travelling too."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.jugar-hacer",
+      "title": {
+        "vi": "Chơi gì, làm gì: jugar a, hacer, tocar",
+        "en": "jugar a, hacer deporte"
+      },
+      "pattern": "jugar a + môn thể thao / trò chơi · hacer deporte · ¿Qué haces ...?",
+      "explain": {
+        "vi": "Chơi môn có bóng hay trò chơi: jugar a (+ el = al fútbol). Tập thể thao nói chung: hacer deporte. Hỏi người ta làm gì: ¿Qué haces...? Ngôi yo của hacer là hago.",
+        "en": "jugar a for games, hacer deporte for exercise; hago for yo."
+      },
+      "examples": [
+        {
+          "text": "Juego al fútbol los sábados.",
+          "vi": "Thứ Bảy nào tôi cũng đá bóng.",
+          "en": "I play football on Saturdays."
+        },
+        {
+          "text": "Hago deporte tres días a la semana.",
+          "vi": "Tôi tập thể thao ba ngày một tuần.",
+          "en": "I do sport three days a week."
+        },
+        {
+          "text": "¿Qué haces en tu tiempo libre?",
+          "vi": "Lúc rảnh bạn làm gì?",
+          "en": "What do you do in your free time?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Mis amigos juegan ",
+          "after": " fútbol.",
+          "answer": "al",
+          "options": [
+            "al",
+            "el",
+            "a el"
+          ],
+          "vi": "Bạn tôi chơi bóng đá.",
+          "en": "My friends play football."
+        },
+        {
+          "type": "cloze",
+          "before": "Yo ",
+          "after": " deporte por la mañana.",
+          "answer": "hago",
+          "options": [
+            "hago",
+            "haco",
+            "hace"
+          ],
+          "vi": "Tôi tập thể thao buổi sáng.",
+          "en": "I do sport in the morning."
+        },
+        {
+          "type": "order",
+          "text": "¿Qué haces el fin de semana?",
+          "vi": "Cuối tuần bạn làm gì?",
+          "en": "What do you do at the weekend?"
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.a1.r.gustos",
+      "title": {
+        "vi": "Hội thoại: Bạn thích làm gì?",
+        "en": "Dialogue: What do you like doing?"
+      },
+      "lines": [
+        {
+          "text": "Lan, ¿qué haces en tu tiempo libre?",
+          "vi": "Lan, lúc rảnh bạn làm gì?",
+          "en": "Lan, what do you do in your free time?",
+          "speaker": "Pablo"
+        },
+        {
+          "text": "Me encanta leer y escuchar música.",
+          "vi": "Mình mê đọc sách và nghe nhạc.",
+          "en": "I love reading and listening to music.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "¿Te gusta el fútbol?",
+          "vi": "Bạn có thích bóng đá không?",
+          "en": "Do you like football?",
+          "speaker": "Pablo"
+        },
+        {
+          "text": "No, no me gustan los deportes.",
+          "vi": "Không, mình không thích thể thao.",
+          "en": "No, I don't like sports.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "A mí tampoco. Me gusta el cine.",
+          "vi": "Mình cũng không. Mình thích xem phim.",
+          "en": "Me neither. I like the cinema.",
+          "speaker": "Pablo"
+        },
+        {
+          "text": "¡A mí también! ¿Vamos el sábado?",
+          "vi": "Mình cũng thế! Thứ Bảy đi nhé?",
+          "en": "Me too! Shall we go on Saturday?",
+          "speaker": "Lan"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Lan thích làm gì?",
+            "en": "What does Lan like?"
+          },
+          "options": [
+            {
+              "vi": "Đọc sách và nghe nhạc",
+              "en": "Reading and music"
+            },
+            {
+              "vi": "Bóng đá",
+              "en": "Football"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Pablo có thích thể thao không?",
+            "en": "Does Pablo like sports?"
+          },
+          "options": [
+            {
+              "vi": "Có",
+              "en": "Yes"
+            },
+            {
+              "vi": "Không",
+              "en": "No"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Họ định làm gì thứ Bảy?",
+            "en": "What will they do on Saturday?"
+          },
+          "options": [
+            {
+              "vi": "Đi xem phim",
+              "en": "Go to the cinema"
+            },
+            {
+              "vi": "Đi bơi",
+              "en": "Go swimming"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.r.mi-tiempo-libre",
+      "title": {
+        "vi": "Thời gian rảnh của tôi",
+        "en": "My free time"
+      },
+      "lines": [
+        {
+          "text": "Me llamo Javier y tengo veinte años.",
+          "vi": "Tôi tên Javier, hai mươi tuổi.",
+          "en": "I'm Javier and I'm twenty."
+        },
+        {
+          "text": "Me gustan mucho los deportes.",
+          "vi": "Tôi rất thích thể thao.",
+          "en": "I really like sports."
+        },
+        {
+          "text": "Los martes nado y los sábados juego al fútbol.",
+          "vi": "Thứ Ba tôi đi bơi, thứ Bảy tôi đá bóng.",
+          "en": "I swim on Tuesdays and play football on Saturdays."
+        },
+        {
+          "text": "También me encanta cantar, pero no bailo bien.",
+          "vi": "Tôi cũng mê hát, nhưng nhảy thì không giỏi.",
+          "en": "I also love singing, but I don't dance well."
+        },
+        {
+          "text": "Mi película favorita es de mi país.",
+          "vi": "Bộ phim tôi thích nhất là phim nước tôi.",
+          "en": "My favourite film is from my country."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Thứ Bảy Javier làm gì?",
+            "en": "What does Javier do on Saturdays?"
+          },
+          "options": [
+            {
+              "vi": "Bơi",
+              "en": "Swim"
+            },
+            {
+              "vi": "Đá bóng",
+              "en": "Play football"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Javier không giỏi việc gì?",
+            "en": "What is Javier not good at?"
+          },
+          "options": [
+            {
+              "vi": "Hát",
+              "en": "Singing"
+            },
+            {
+              "vi": "Nhảy",
+              "en": "Dancing"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
