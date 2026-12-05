@@ -36,3 +36,4 @@
 - HSK 4 Unit 2 (học tập, thi cử): 47 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
 - HSK 4 Unit 3 (công việc, nghề nghiệp): 48 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
 - HSK 4 Unit 4 (mua sắm, tiền): 46 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
+- HSK 4 Unit 5 (đi lại, du lịch): 51 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
