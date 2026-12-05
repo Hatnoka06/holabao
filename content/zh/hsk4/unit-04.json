@@ -1,0 +1,1164 @@
+{
+  "id": "zh.hsk4.u04",
+  "lang": "zh",
+  "level": 4,
+  "unit": 4,
+  "title": {
+    "vi": "Mua sắm và tiền bạc",
+    "en": "Shopping and money"
+  },
+  "words": [
+    {
+      "id": "zh.hsk4.gouwu",
+      "conceptId": "zh-gouwu",
+      "hanzi": "购物",
+      "pinyin": "gòuwù",
+      "hanViet": "cấu vật",
+      "vi": "mua sắm",
+      "en": "shopping",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "周末我喜欢去购物。",
+          "pinyin": "Zhōumò wǒ xǐhuan qù gòuwù.",
+          "vi": "Cuối tuần tôi thích đi mua sắm.",
+          "en": "I like going shopping at weekends."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.goumai",
+      "conceptId": "zh-goumai",
+      "hanzi": "购买",
+      "pinyin": "gòumǎi",
+      "hanViet": "cấu mãi",
+      "vi": "mua (trang trọng)",
+      "en": "to purchase",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你可以在网上购买车票。",
+          "pinyin": "Nǐ kěyǐ zài wǎngshàng gòumǎi chēpiào.",
+          "vi": "Bạn có thể mua vé xe trên mạng.",
+          "en": "You can buy tickets online."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.guang",
+      "conceptId": "zh-guang",
+      "hanzi": "逛",
+      "pinyin": "guàng",
+      "hanViet": "cuống",
+      "vi": "đi dạo (phố, cửa hàng)",
+      "en": "to stroll around",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们下午去逛街吧。",
+          "pinyin": "Wǒmen xiàwǔ qù guàngjiē ba.",
+          "vi": "Chiều mình đi dạo phố nhé.",
+          "en": "Let's go window-shopping this afternoon."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.guke",
+      "conceptId": "zh-guke",
+      "hanzi": "顾客",
+      "pinyin": "gùkè",
+      "hanViet": "cố khách",
+      "vi": "khách hàng",
+      "en": "customer",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这家店的顾客很多。",
+          "pinyin": "Zhè jiā diàn de gùkè hěn duō.",
+          "vi": "Tiệm này đông khách.",
+          "en": "This shop has lots of customers."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shangpin",
+      "conceptId": "zh-shangpin",
+      "hanzi": "商品",
+      "pinyin": "shāngpǐn",
+      "hanViet": "thương phẩm",
+      "vi": "hàng hóa",
+      "en": "goods",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "超市里的商品很丰富。",
+          "pinyin": "Chāoshì lǐ de shāngpǐn hěn fēngfù.",
+          "vi": "Hàng trong siêu thị rất phong phú.",
+          "en": "The supermarket has a wide range."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.huo-2",
+      "conceptId": "zh-huo-2",
+      "hanzi": "货",
+      "pinyin": "huò",
+      "hanViet": "hóa",
+      "vi": "hàng",
+      "en": "goods",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这些货明天能到。",
+          "pinyin": "Zhèxiē huò míngtiān néng dào.",
+          "vi": "Số hàng này mai đến.",
+          "en": "These goods arrive tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zhiliang",
+      "conceptId": "zh-zhiliang",
+      "hanzi": "质量",
+      "pinyin": "zhìliàng",
+      "hanViet": "chất lượng",
+      "vi": "chất lượng",
+      "en": "quality",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这件衣服的质量很好。",
+          "pinyin": "Zhè jiàn yīfu de zhìliàng hěn hǎo.",
+          "vi": "Chất lượng cái áo này rất tốt.",
+          "en": "This garment is good quality."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jiage",
+      "conceptId": "zh-jiage",
+      "hanzi": "价格",
+      "pinyin": "jiàgé",
+      "hanViet": "giá cách",
+      "vi": "giá cả",
+      "en": "price",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这里的价格很合适。",
+          "pinyin": "Zhèlǐ de jiàgé hěn héshì.",
+          "vi": "Giá ở đây rất phải chăng.",
+          "en": "Prices here are reasonable."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jiaqian",
+      "conceptId": "zh-jiaqian",
+      "hanzi": "价钱",
+      "pinyin": "jiàqian",
+      "hanViet": "giá tiền",
+      "vi": "giá tiền (khẩu ngữ)",
+      "en": "price",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "价钱还可以便宜一点儿吗？",
+          "pinyin": "Jiàqian hái kěyǐ piányi yìdiǎnr ma?",
+          "vi": "Giá bớt chút được không?",
+          "en": "Can you come down a bit on the price?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.dazhe",
+      "conceptId": "zh-dazhe",
+      "hanzi": "打折",
+      "pinyin": "dǎzhé",
+      "hanViet": "đả chiết",
+      "vi": "giảm giá",
+      "en": "to discount",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天商店打折。",
+          "pinyin": "Jīntiān shāngdiàn dǎzhé.",
+          "vi": "Hôm nay cửa hàng giảm giá.",
+          "en": "The shop has a sale today."
+        }
+      ],
+      "bridge": {
+        "vi": "打八折 = còn 80% giá (giảm 20%), ngược với cách nghĩ tiếng Việt.",
+        "en": "打八折 means you pay 80%, i.e. 20% off."
+      }
+    },
+    {
+      "id": "zh.hsk4.jiangjia",
+      "conceptId": "zh-jiangjia",
+      "hanzi": "降价",
+      "pinyin": "jiàngjià",
+      "hanViet": "giáng giá",
+      "vi": "hạ giá",
+      "en": "to cut the price",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个手机降价了。",
+          "pinyin": "Zhège shǒujī jiàngjià le.",
+          "vi": "Điện thoại này hạ giá rồi.",
+          "en": "This phone has come down in price."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.gaojia",
+      "conceptId": "zh-gaojia",
+      "hanzi": "高价",
+      "pinyin": "gāojià",
+      "hanViet": "cao giá",
+      "vi": "giá cao",
+      "en": "high price",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他高价买了那张票。",
+          "pinyin": "Tā gāojià mǎi le nà zhāng piào.",
+          "vi": "Anh ấy mua vé đó giá cao.",
+          "en": "He paid a high price for that ticket."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.dijia",
+      "conceptId": "zh-dijia",
+      "hanzi": "低价",
+      "pinyin": "dījià",
+      "hanViet": "đê giá",
+      "vi": "giá rẻ",
+      "en": "low price",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们低价卖这些水果。",
+          "pinyin": "Tāmen dījià mài zhèxiē shuǐguǒ.",
+          "vi": "Họ bán rẻ số hoa quả này.",
+          "en": "They are selling the fruit cheap."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.di-2",
+      "conceptId": "zh-di-2",
+      "hanzi": "低",
+      "pinyin": "dī",
+      "hanViet": "đê",
+      "vi": "thấp",
+      "en": "low",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天气温很低。",
+          "pinyin": "Jīntiān qìwēn hěn dī.",
+          "vi": "Hôm nay nhiệt độ thấp.",
+          "en": "It's very cold today."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.qiwen",
+      "conceptId": "zh-qiwen",
+      "hanzi": "气温",
+      "pinyin": "qìwēn",
+      "hanViet": "khí ôn",
+      "vi": "nhiệt độ không khí",
+      "en": "air temperature",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "明天的气温会高一点儿。",
+          "pinyin": "Míngtiān de qìwēn huì gāo yìdiǎnr.",
+          "vi": "Mai nhiệt độ cao hơn chút.",
+          "en": "It will be a bit warmer tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.diyu",
+      "conceptId": "zh-diyu",
+      "hanzi": "低于",
+      "pinyin": "dīyú",
+      "hanViet": "đê ư",
+      "vi": "thấp hơn",
+      "en": "lower than",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "价格不能低于一百元。",
+          "pinyin": "Jiàgé bù néng dīyú yìbǎi yuán.",
+          "vi": "Giá không được dưới một trăm tệ.",
+          "en": "The price cannot be below 100 yuan."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.gaoyu",
+      "conceptId": "zh-gaoyu",
+      "hanzi": "高于",
+      "pinyin": "gāoyú",
+      "hanViet": "cao ư",
+      "vi": "cao hơn",
+      "en": "higher than",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今年的价格高于去年。",
+          "pinyin": "Jīnnián de jiàgé gāoyú qùnián.",
+          "vi": "Giá năm nay cao hơn năm ngoái.",
+          "en": "This year's price is higher than last year's."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.mianfei",
+      "conceptId": "zh-mianfei",
+      "hanzi": "免费",
+      "pinyin": "miǎnfèi",
+      "hanViet": "miễn phí",
+      "vi": "miễn phí",
+      "en": "free of charge",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这里可以免费上网。",
+          "pinyin": "Zhèlǐ kěyǐ miǎnfèi shàngwǎng.",
+          "vi": "Ở đây lên mạng miễn phí.",
+          "en": "There is free internet here."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shoufei",
+      "conceptId": "zh-shoufei",
+      "hanzi": "收费",
+      "pinyin": "shōufèi",
+      "hanViet": "thu phí",
+      "vi": "thu phí",
+      "en": "to charge a fee",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "停车要收费。",
+          "pinyin": "Tíngchē yào shōufèi.",
+          "vi": "Đỗ xe phải trả phí.",
+          "en": "There is a charge for parking."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.tingchechang",
+      "conceptId": "zh-tingchechang",
+      "hanzi": "停车场",
+      "pinyin": "tíngchēchǎng",
+      "hanViet": "đình xa trường",
+      "vi": "bãi đỗ xe",
+      "en": "car park",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "停车场在超市后面。",
+          "pinyin": "Tíngchēchǎng zài chāoshì hòumiàn.",
+          "vi": "Bãi xe ở sau siêu thị.",
+          "en": "The car park is behind the supermarket."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.feiyong",
+      "conceptId": "zh-feiyong",
+      "hanzi": "费用",
+      "pinyin": "fèiyong",
+      "hanViet": "phí dụng",
+      "vi": "chi phí",
+      "en": "expense",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "旅游的费用不太高。",
+          "pinyin": "Lǚyóu de fèiyong bú tài gāo.",
+          "vi": "Chi phí du lịch không cao.",
+          "en": "The trip does not cost much."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.xianjin",
+      "conceptId": "zh-xianjin",
+      "hanzi": "现金",
+      "pinyin": "xiànjīn",
+      "hanViet": "hiện kim",
+      "vi": "tiền mặt",
+      "en": "cash",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我没有带现金。",
+          "pinyin": "Wǒ méiyǒu dài xiànjīn.",
+          "vi": "Tôi không mang tiền mặt.",
+          "en": "I haven't got any cash on me."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zhifu",
+      "conceptId": "zh-zhifu",
+      "hanzi": "支付",
+      "pinyin": "zhīfù",
+      "hanViet": "chi phó",
+      "vi": "thanh toán",
+      "en": "to pay",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "现在可以用手机支付。",
+          "pinyin": "Xiànzài kěyǐ yòng shǒujī zhīfù.",
+          "vi": "Giờ thanh toán bằng điện thoại được.",
+          "en": "You can pay by phone now."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.fu",
+      "conceptId": "zh-fu",
+      "hanzi": "付",
+      "pinyin": "fù",
+      "hanViet": "phó",
+      "vi": "trả (tiền)",
+      "en": "to pay",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这次我来付钱。",
+          "pinyin": "Zhè cì wǒ lái fù qián.",
+          "vi": "Lần này để tôi trả.",
+          "en": "I'll pay this time."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jiezhang",
+      "conceptId": "zh-jiezhang",
+      "hanzi": "结账",
+      "pinyin": "jiézhàng",
+      "hanViet": "kết trướng",
+      "vi": "tính tiền",
+      "en": "to settle the bill",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "服务员，结账。",
+          "pinyin": "Fúwùyuán, jiézhàng.",
+          "vi": "Em ơi, tính tiền.",
+          "en": "Waiter, the bill please."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.lingqian",
+      "conceptId": "zh-lingqian",
+      "hanzi": "零钱",
+      "pinyin": "língqián",
+      "hanViet": "linh tiền",
+      "vi": "tiền lẻ",
+      "en": "small change",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你有零钱吗？",
+          "pinyin": "Nǐ yǒu língqián ma?",
+          "vi": "Bạn có tiền lẻ không?",
+          "en": "Have you got any change?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.linghuaqian",
+      "conceptId": "zh-linghuaqian",
+      "hanzi": "零花钱",
+      "pinyin": "línghuāqián",
+      "hanViet": "linh hoa tiền",
+      "vi": "tiền tiêu vặt",
+      "en": "pocket money",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "妈妈每个星期给他零花钱。",
+          "pinyin": "Māma měi gè xīngqī gěi tā línghuāqián.",
+          "vi": "Mẹ cho em ấy tiền tiêu vặt mỗi tuần.",
+          "en": "Mum gives him weekly pocket money."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.sheng-2",
+      "conceptId": "zh-sheng-2",
+      "hanzi": "剩",
+      "pinyin": "shèng",
+      "hanViet": "thặng",
+      "vi": "còn lại",
+      "en": "to be left over",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我只剩十块钱了。",
+          "pinyin": "Wǒ zhǐ shèng shí kuài qián le.",
+          "vi": "Tôi chỉ còn mười tệ.",
+          "en": "I've only got ten kuai left."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.cun",
+      "conceptId": "zh-cun",
+      "hanzi": "存",
+      "pinyin": "cún",
+      "hanViet": "tồn",
+      "vi": "gửi, để dành",
+      "en": "to save; to deposit",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我每个月存一点儿钱。",
+          "pinyin": "Wǒ měi gè yuè cún yìdiǎnr qián.",
+          "vi": "Tháng nào tôi cũng để dành chút tiền.",
+          "en": "I save a little every month."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.qu-2",
+      "conceptId": "zh-qu-2",
+      "hanzi": "取",
+      "pinyin": "qǔ",
+      "hanViet": "thủ",
+      "vi": "lấy, rút",
+      "en": "to withdraw; to fetch",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我去银行取钱。",
+          "pinyin": "Wǒ qù yínháng qǔ qián.",
+          "vi": "Tôi ra ngân hàng rút tiền.",
+          "en": "I'm going to the bank to take out money."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zhuan",
+      "conceptId": "zh-zhuan",
+      "hanzi": "赚",
+      "pinyin": "zhuàn",
+      "hanViet": "trám",
+      "vi": "kiếm (tiền)",
+      "en": "to earn",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他想自己赚钱。",
+          "pinyin": "Tā xiǎng zìjǐ zhuànqián.",
+          "vi": "Anh ấy muốn tự kiếm tiền.",
+          "en": "He wants to earn his own money."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jieyue",
+      "conceptId": "zh-jieyue",
+      "hanzi": "节约",
+      "pinyin": "jiéyuē",
+      "hanViet": "tiết ước",
+      "vi": "tiết kiệm",
+      "en": "to economise",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们应该节约用水。",
+          "pinyin": "Wǒmen yīnggāi jiéyuē yòng shuǐ.",
+          "vi": "Chúng ta nên tiết kiệm nước.",
+          "en": "We should save water."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.langfei",
+      "conceptId": "zh-langfei",
+      "hanzi": "浪费",
+      "pinyin": "làngfèi",
+      "hanViet": "lãng phí",
+      "vi": "lãng phí",
+      "en": "to waste",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "别浪费时间。",
+          "pinyin": "Bié làngfèi shíjiān.",
+          "vi": "Đừng lãng phí thời gian.",
+          "en": "Don't waste time."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zhi-2",
+      "conceptId": "zh-zhi-2",
+      "hanzi": "值",
+      "pinyin": "zhí",
+      "hanViet": "trị",
+      "vi": "đáng giá",
+      "en": "to be worth",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个包不值这么多钱。",
+          "pinyin": "Zhège bāo bù zhí zhème duō qián.",
+          "vi": "Cái túi này không đáng nhiều tiền thế.",
+          "en": "This bag isn't worth that much."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zhide",
+      "conceptId": "zh-zhide",
+      "hanzi": "值得",
+      "pinyin": "zhíde",
+      "hanViet": "trị đắc",
+      "vi": "đáng",
+      "en": "to be worth (doing)",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这本书值得看。",
+          "pinyin": "Zhè běn shū zhíde kàn.",
+          "vi": "Quyển sách này đáng đọc.",
+          "en": "This book is worth reading."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.gou-2",
+      "conceptId": "zh-gou-2",
+      "hanzi": "够",
+      "pinyin": "gòu",
+      "hanViet": "câu (đủ)",
+      "vi": "đủ",
+      "en": "enough",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这些钱够不够？",
+          "pinyin": "Zhèxiē qián gòu bu gòu?",
+          "vi": "Từng này tiền đủ không?",
+          "en": "Is this enough money?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.bugou",
+      "conceptId": "zh-bugou",
+      "hanzi": "不够",
+      "pinyin": "búgòu",
+      "hanViet": "bất câu",
+      "vi": "không đủ",
+      "en": "not enough",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "时间不够了。",
+          "pinyin": "Shíjiān búgòu le.",
+          "vi": "Không đủ thời gian rồi.",
+          "en": "There isn't enough time."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.maozi",
+      "conceptId": "zh-maozi",
+      "hanzi": "帽子",
+      "pinyin": "màozi",
+      "hanViet": "mạo tử",
+      "vi": "mũ",
+      "en": "hat",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个帽子很好看。",
+          "pinyin": "Zhège màozi hěn hǎokàn.",
+          "vi": "Cái mũ này đẹp.",
+          "en": "This hat looks nice."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.wazi",
+      "conceptId": "zh-wazi",
+      "hanzi": "袜子",
+      "pinyin": "wàzi",
+      "hanViet": "miệt tử",
+      "vi": "tất, vớ",
+      "en": "socks",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我买了两双袜子。",
+          "pinyin": "Wǒ mǎi le liǎng shuāng wàzi.",
+          "vi": "Tôi mua hai đôi tất.",
+          "en": "I bought two pairs of socks."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.maoyi",
+      "conceptId": "zh-maoyi",
+      "hanzi": "毛衣",
+      "pinyin": "máoyī",
+      "hanViet": "mao y",
+      "vi": "áo len",
+      "en": "sweater",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "天冷了，穿上毛衣吧。",
+          "pinyin": "Tiān lěng le, chuān shàng máoyī ba.",
+          "vi": "Trời lạnh rồi, mặc áo len vào.",
+          "en": "It's cold; put a sweater on."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.waitao",
+      "conceptId": "zh-waitao",
+      "hanzi": "外套",
+      "pinyin": "wàitào",
+      "hanViet": "ngoại sáo",
+      "vi": "áo khoác",
+      "en": "coat; jacket",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "别忘了带外套。",
+          "pinyin": "Bié wàng le dài wàitào.",
+          "vi": "Đừng quên mang áo khoác.",
+          "en": "Don't forget your jacket."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.pixie",
+      "conceptId": "zh-pixie",
+      "hanzi": "皮鞋",
+      "pinyin": "píxié",
+      "hanViet": "bì hài",
+      "vi": "giày da",
+      "en": "leather shoes",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他穿着一双新皮鞋。",
+          "pinyin": "Tā chuān zhe yì shuāng xīn píxié.",
+          "vi": "Anh ấy đi đôi giày da mới.",
+          "en": "He's wearing new leather shoes."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.yanjing-2",
+      "conceptId": "zh-yanjing-2",
+      "hanzi": "眼镜",
+      "pinyin": "yǎnjìng",
+      "hanViet": "nhãn kính",
+      "vi": "kính mắt",
+      "en": "glasses",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的眼镜找不到了。",
+          "pinyin": "Wǒ de yǎnjìng zhǎo bú dào le.",
+          "vi": "Tôi không tìm thấy kính.",
+          "en": "I can't find my glasses."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.bei-4",
+      "conceptId": "zh-bei-4",
+      "hanzi": "倍",
+      "pinyin": "bèi",
+      "hanViet": "bội",
+      "vi": "lần (gấp)",
+      "en": "times; -fold",
+      "pos": "measure",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个比那个贵一倍。",
+          "pinyin": "Zhège bǐ nàge guì yí bèi.",
+          "vi": "Cái này đắt gấp đôi cái kia.",
+          "en": "This costs twice as much as that."
+        }
+      ],
+      "bridge": {
+        "vi": "贵一倍 = đắt gấp đôi (thêm một lần).",
+        "en": "贵一倍 = twice the price."
+      }
+    },
+    {
+      "id": "zh.hsk4.zuoyou",
+      "conceptId": "zh-zuoyou",
+      "hanzi": "左右",
+      "pinyin": "zuǒyòu",
+      "hanViet": "tả hữu",
+      "vi": "khoảng",
+      "en": "approximately",
+      "pos": "other",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这件毛衣三百元左右。",
+          "pinyin": "Zhè jiàn máoyī sānbǎi yuán zuǒyòu.",
+          "vi": "Áo len này khoảng ba trăm tệ.",
+          "en": "This sweater is about 300 yuan."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.wulun",
+      "conceptId": "zh-wulun",
+      "hanzi": "无论",
+      "pinyin": "wúlùn",
+      "hanViet": "vô luận",
+      "vi": "bất kể",
+      "en": "no matter",
+      "pos": "other",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "无论多贵，他都要买。",
+          "pinyin": "Wúlùn duō guì, tā dōu yào mǎi.",
+          "vi": "Đắt mấy anh ấy cũng mua.",
+          "en": "He'll buy it however much it costs."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk4.g.wulun",
+      "title": {
+        "vi": "Bất kể … đều …: 无论 … 都",
+        "en": "No matter … : 无论 … 都"
+      },
+      "pattern": "无论 + từ để hỏi / A不A / A还是B，chủ ngữ + 都/也 + động từ",
+      "explain": {
+        "vi": "Dù điều kiện thế nào kết quả vẫn vậy. Sau 无论 phải là dạng có lựa chọn: 多贵, 什么, 好不好, 今天还是明天.",
+        "en": "The result holds under any condition."
+      },
+      "examples": [
+        {
+          "text": "无论价格高低，质量最重要。",
+          "pinyin": "Wúlùn jiàgé gāo dī, zhìliàng zuì zhòngyào.",
+          "vi": "Giá cao hay thấp, chất lượng vẫn quan trọng nhất.",
+          "en": "High price or low, quality matters most."
+        },
+        {
+          "text": "无论你买什么，我都喜欢。",
+          "pinyin": "Wúlùn nǐ mǎi shénme, wǒ dōu xǐhuan.",
+          "vi": "Bạn mua gì tôi cũng thích.",
+          "en": "Whatever you buy, I'll like it."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "天气怎么样，她都去锻炼。",
+          "answer": "无论",
+          "options": [
+            "无论",
+            "即使",
+            "既然"
+          ],
+          "vi": "Thời tiết thế nào cô ấy cũng đi tập.",
+          "en": "She exercises whatever the weather."
+        },
+        {
+          "type": "order",
+          "text": "无论多忙，他都回家吃饭。",
+          "vi": "Bận mấy anh ấy cũng về nhà ăn.",
+          "en": "However busy, he eats at home."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk4.g.bei",
+      "title": {
+        "vi": "Số lần gấp: 是 … 的 … 倍",
+        "en": "Multiples with 倍"
+      },
+      "pattern": "A 是 B 的 + số + 倍 · A 比 B + 贵/多 + số + 倍",
+      "explain": {
+        "vi": "价格是去年的两倍: giá gấp đôi năm ngoái. 贵一倍 cũng là gấp đôi. 倍 chỉ dùng cho tăng, không dùng cho giảm.",
+        "en": "Express \"N times as much\"."
+      },
+      "examples": [
+        {
+          "text": "这儿的房子价格是那儿的三倍。",
+          "pinyin": "Zhèr de fángzi jiàgé shì nàr de sān bèi.",
+          "vi": "Giá nhà ở đây gấp ba ở kia.",
+          "en": "Houses here cost three times as much as there."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "今年的学生是去年的两",
+          "after": "。",
+          "answer": "倍",
+          "options": [
+            "倍",
+            "次",
+            "遍"
+          ],
+          "vi": "Học sinh năm nay gấp đôi năm ngoái.",
+          "en": "There are twice as many students as last year."
+        },
+        {
+          "type": "order",
+          "text": "这个手机比那个贵一倍。",
+          "vi": "Điện thoại này đắt gấp đôi cái kia.",
+          "en": "This phone costs twice as much as that one."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk4.g.zhide",
+      "title": {
+        "vi": "Đáng để …: 值得",
+        "en": "Worth doing: 值得"
+      },
+      "pattern": "Sự vật + (很) 值得 + động từ · 值得 + danh từ",
+      "explain": {
+        "vi": "Khen cái gì đáng làm: 值得一看, 值得买. Phủ định: 不值得.",
+        "en": "值得 + verb: worth doing."
+      },
+      "examples": [
+        {
+          "text": "这个地方很值得去。",
+          "pinyin": "Zhège dìfang hěn zhíde qù.",
+          "vi": "Chỗ này rất đáng đi.",
+          "en": "This place is well worth a visit."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "这件衣服虽然贵，可是很",
+          "after": "买。",
+          "answer": "值得",
+          "options": [
+            "值得",
+            "觉得",
+            "记得"
+          ],
+          "vi": "Áo này đắt nhưng đáng mua.",
+          "en": "It's pricey but worth buying."
+        },
+        {
+          "type": "order",
+          "text": "为这件小事生气不值得。",
+          "vi": "Giận vì chuyện nhỏ này không đáng.",
+          "en": "It's not worth getting angry over this."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk4.r.maiyifu",
+      "title": {
+        "vi": "Hội thoại: Mua áo len",
+        "en": "Dialogue: Buying a sweater"
+      },
+      "lines": [
+        {
+          "text": "这件毛衣多少钱？",
+          "pinyin": "Zhè jiàn máoyī duōshao qián?",
+          "vi": "Áo len này bao nhiêu tiền?",
+          "en": "How much is this sweater?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "以前四百，今天打折，三百二。",
+          "pinyin": "Yǐqián sìbǎi, jīntiān dǎzhé, sānbǎi èr.",
+          "vi": "Trước đây bốn trăm, hôm nay giảm còn ba trăm hai.",
+          "en": "It was 400; today it's 20% off, so 320.",
+          "speaker": "店员"
+        },
+        {
+          "text": "还能便宜一点儿吗？",
+          "pinyin": "Hái néng piányi yìdiǎnr ma?",
+          "vi": "Bớt chút nữa được không?",
+          "en": "Could you do any better?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "这个价格很合适了，质量很好，值得买。",
+          "pinyin": "Zhège jiàgé hěn héshì le, zhìliàng hěn hǎo, zhíde mǎi.",
+          "vi": "Giá này phải chăng rồi, chất lượng tốt, đáng mua.",
+          "en": "That's a fair price. Good quality, worth it.",
+          "speaker": "店员"
+        },
+        {
+          "text": "好吧。我没有带现金，可以用手机支付吗？",
+          "pinyin": "Hǎo ba. Wǒ méiyǒu dài xiànjīn, kěyǐ yòng shǒujī zhīfù ma?",
+          "vi": "Thôi được. Mình không mang tiền mặt, trả bằng điện thoại được không?",
+          "en": "All right. I've no cash; can I pay by phone?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "当然可以。",
+          "pinyin": "Dāngrán kěyǐ.",
+          "vi": "Tất nhiên được.",
+          "en": "Of course.",
+          "speaker": "店员"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Hôm nay áo giá bao nhiêu?",
+            "en": "What does the sweater cost today?"
+          },
+          "options": [
+            {
+              "vi": "320 tệ",
+              "en": "320 yuan"
+            },
+            {
+              "vi": "400 tệ",
+              "en": "400 yuan"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Lan trả tiền bằng gì?",
+            "en": "How does Lan pay?"
+          },
+          "options": [
+            {
+              "vi": "Điện thoại",
+              "en": "By phone"
+            },
+            {
+              "vi": "Tiền mặt",
+              "en": "Cash"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

@@ -35,3 +35,4 @@
 - HSK 4 Unit 1 (gia đình, tình cảm): 43 từ, 3 ngữ pháp, 2 bài đọc; needsReview.
 - HSK 4 Unit 2 (học tập, thi cử): 47 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
 - HSK 4 Unit 3 (công việc, nghề nghiệp): 48 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
+- HSK 4 Unit 4 (mua sắm, tiền): 46 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
