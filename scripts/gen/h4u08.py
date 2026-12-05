@@ -1,0 +1,90 @@
+import lib
+lib.LEVEL = 4
+lib.EXCLUDE = 'hsk4/unit-08.json'
+from lib import *
+
+zh_words = [
+    W('租', 'tô', 'thuê', 'to rent', 'verb', S('我想在学校附近租一个房间。', 'Wǒ xiǎng zài xuéxiào fùjìn zū yí gè fángjiān.', 'Tôi muốn thuê một phòng gần trường.', 'I want to rent a room near school.'), py='zū'),
+    W('房租', 'phòng tô', 'tiền thuê nhà', 'rent', 'noun', S('这里的房租很贵。', 'Zhèlǐ de fángzū hěn guì.', 'Tiền thuê ở đây đắt lắm.', 'Rents here are high.')),
+    W('房东', 'phòng đông', 'chủ nhà', 'landlord', 'noun', S('房东对我们很友好。', 'Fángdōng duì wǒmen hěn yǒuhǎo.', 'Chủ nhà đối với chúng tôi rất tốt.', 'The landlord is friendly to us.')),
+    W('家具', 'gia cụ', 'đồ nội thất', 'furniture', 'noun', S('房间里的家具很新。', 'Fángjiān lǐ de jiājù hěn xīn.', 'Đồ đạc trong phòng rất mới.', 'The furniture is new.')),
+    W('客厅', 'khách sảnh', 'phòng khách', 'living room', 'noun', S('爸爸在客厅看电视。', 'Bàba zài kètīng kàn diànshì.', 'Bố xem tivi ở phòng khách.', 'Dad is watching TV in the living room.')),
+    W('窗户', 'song hộ', 'cửa sổ', 'window', 'noun', S('请把窗户打开。', 'Qǐng bǎ chuānghu dǎkāi.', 'Mở cửa sổ giúp.', 'Please open the window.'), py='chuānghu'),
+    W('院子', 'viện tử', 'cái sân', 'courtyard', 'noun', S('孩子们在院子里玩儿。', 'Háizimen zài yuànzi lǐ wánr.', 'Bọn trẻ chơi ngoài sân.', 'The children are playing in the yard.'), py='yuànzi'),
+    W('镜子', 'kính tử', 'cái gương', 'mirror', 'noun', S('她在看镜子里的自己。', 'Tā zài kàn jìngzi lǐ de zìjǐ.', 'Cô ấy nhìn mình trong gương.', 'She is looking at herself in the mirror.'), py='jìngzi'),
+    W('毛巾', 'mao cân', 'khăn mặt', 'towel', 'noun', S('这条毛巾是干净的。', 'Zhè tiáo máojīn shì gānjìng de.', 'Cái khăn này sạch.', 'This towel is clean.')),
+    W('牙膏', 'nha cao', 'kem đánh răng', 'toothpaste', 'noun', S('牙膏用完了。', 'Yágāo yòng wán le.', 'Hết kem đánh răng rồi.', "We've run out of toothpaste.")),
+    W('钥匙', 'thược thi', 'chìa khóa', 'key', 'noun', S('我找不到钥匙了。', 'Wǒ zhǎo bú dào yàoshi le.', 'Tôi không tìm thấy chìa khóa.', "I can't find my keys."), py='yàoshi', slug='yaoshi-key'),
+    W('密码', 'mật mã', 'mật khẩu', 'password', 'noun', S('你的密码是什么？', 'Nǐ de mìmǎ shì shénme?', 'Mật khẩu của bạn là gì?', "What's your password?")),
+    W('垃圾', 'lạp cấp', 'rác', 'rubbish', 'noun', S('请不要乱扔垃圾。', 'Qǐng bú yào luàn rēng lājī.', 'Xin đừng vứt rác bừa bãi.', 'Please do not litter.')),
+    W('乱', 'loạn', 'lộn xộn; bừa bãi', 'messy', 'adjective', S('你的房间太乱了。', 'Nǐ de fángjiān tài luàn le.', 'Phòng bạn bừa quá.', 'Your room is a mess.'), py='luàn'),
+    W('扔', 'nhưng', 'vứt, ném', 'to throw (away)', 'verb', S('别把这些东西扔了。', 'Bié bǎ zhèxiē dōngxi rēng le.', 'Đừng vứt mấy thứ này.', "Don't throw these things away."), py='rēng'),
+    W('收拾', 'thu thập (dọn dẹp)', 'dọn dẹp', 'to tidy up', 'verb', S('周末我要收拾房间。', 'Zhōumò wǒ yào shōushi fángjiān.', 'Cuối tuần tôi phải dọn phòng.', "I'm tidying my room this weekend."), py='shōushi'),
+    W('整理', 'chỉnh lý', 'sắp xếp', 'to sort out', 'verb', S('请把书整理一下。', 'Qǐng bǎ shū zhěnglǐ yíxià.', 'Xếp lại sách giúp.', 'Please sort the books out.')),
+    W('擦', 'sát', 'lau', 'to wipe', 'verb', S('他在擦桌子。', 'Tā zài cā zhuōzi.', 'Anh ấy đang lau bàn.', 'He is wiping the table.'), py='cā'),
+    W('修', 'tu', 'sửa', 'to repair', 'verb', S('爸爸会修电脑。', 'Bàba huì xiū diànnǎo.', 'Bố biết sửa máy tính.', 'Dad can fix computers.'), py='xiū'),
+    W('修理', 'tu lý', 'sửa chữa', 'to mend', 'verb', S('这台洗衣机需要修理。', 'Zhè tái xǐyījī xūyào xiūlǐ.', 'Máy giặt này cần sửa.', 'This washing machine needs repairing.')),
+    W('台', 'đài', 'cái (lượng từ máy móc)', 'measure for machines', 'measure', S('我们家有两台电脑。', 'Wǒmen jiā yǒu liǎng tái diànnǎo.', 'Nhà tôi có hai máy tính.', 'We have two computers.'), py='tái'),
+    W('座', 'tọa', 'tòa, ngọn (lượng từ)', 'measure for buildings, hills', 'measure', S('前面有一座很高的楼。', 'Qiánmiàn yǒu yí zuò hěn gāo de lóu.', 'Phía trước có một tòa nhà cao.', 'There is a tall building ahead.'), py='zuò'),
+    W('棵', 'khỏa', 'cây (lượng từ)', 'measure for trees', 'measure', S('院子里有一棵大树。', 'Yuànzi lǐ yǒu yì kē dà shù.', 'Trong sân có một cây to.', 'There is a big tree in the yard.'), py='kē'),
+    W('植物', 'thực vật', 'cây cối', 'plant', 'noun', S('她在房间里放了很多植物。', 'Tā zài fángjiān lǐ fàng le hěn duō zhíwù.', 'Cô ấy để nhiều cây trong phòng.', 'She keeps lots of plants in her room.')),
+    W('叶子', 'diệp tử', 'lá cây', 'leaf', 'noun', S('秋天叶子都掉了。', 'Qiūtiān yèzi dōu diào le.', 'Mùa thu lá rụng hết.', 'The leaves fall in autumn.'), py='yèzi'),
+    W('鲜花', 'tiên hoa', 'hoa tươi', 'fresh flowers', 'noun', S('桌子上放着鲜花。', 'Zhuōzi shàng fàng zhe xiānhuā.', 'Trên bàn cắm hoa tươi.', 'There are fresh flowers on the table.')),
+    W('脱', 'thoát', 'cởi', 'to take off', 'verb', S('进门请脱鞋。', 'Jìn mén qǐng tuō xié.', 'Vào nhà xin cởi giày.', 'Please take your shoes off indoors.'), py='tuō'),
+    W('挂', 'quải', 'treo', 'to hang', 'verb', S('墙上挂着一张地图。', 'Qiáng shàng guà zhe yì zhāng dìtú.', 'Trên tường treo một tấm bản đồ.', 'A map hangs on the wall.'), py='guà'),
+    W('墙', 'tường', 'bức tường', 'wall', 'noun', S('这面墙是白色的。', 'Zhè miàn qiáng shì báisè de.', 'Bức tường này màu trắng.', 'This wall is white.')),
+    W('推', 'thôi', 'đẩy', 'to push', 'verb', S('请推门进来。', 'Qǐng tuī mén jìnlai.', 'Đẩy cửa vào.', 'Push the door and come in.'), py='tuī'),
+    W('拉', 'lạp', 'kéo', 'to pull', 'verb', S('他拉着我的手。', 'Tā lā zhe wǒ de shǒu.', 'Anh ấy nắm kéo tay tôi.', 'He is holding my hand.'), py='lā'),
+    W('抬', 'đài (khiêng)', 'khiêng, nâng', 'to lift', 'verb', S('我们一起把桌子抬出去。', 'Wǒmen yìqǐ bǎ zhuōzi tái chūqu.', 'Cùng khiêng bàn ra ngoài.', "Let's carry the table out together."), py='tái'),
+    W('抬头', 'đài đầu', 'ngẩng đầu', 'to raise your head', 'verb', S('他抬头看了看天。', 'Tā táitóu kàn le kàn tiān.', 'Anh ấy ngẩng lên nhìn trời.', 'He looked up at the sky.')),
+    W('抱', 'bão', 'ôm, bế', 'to hold in your arms', 'verb', S('妈妈抱着小孩儿。', 'Māma bào zhe xiǎoháir.', 'Mẹ bế em bé.', 'Mum is holding the little one.'), py='bào'),
+    W('敲', 'xao', 'gõ', 'to knock', 'verb', S('有人在敲门。', 'Yǒu rén zài qiāo mén.', 'Có người gõ cửa.', 'Someone is knocking.'), py='qiāo'),
+    W('掉', 'điệu', 'rơi; mất đi', 'to fall; away', 'verb', S('你的钥匙掉了。', 'Nǐ de yàoshi diào le.', 'Chìa khóa bạn rơi kìa.', "You've dropped your keys."), py='diào'),
+    W('弄', 'lộng', 'làm (cho)', 'to do; to make', 'verb', S('我把衣服弄脏了。', 'Wǒ bǎ yīfu nòng zāng le.', 'Tôi làm bẩn áo rồi.', "I've got my clothes dirty."), py='nòng'),
+    W('脏', 'tạng (bẩn)', 'bẩn', 'dirty', 'adjective', S('你的鞋太脏了。', 'Nǐ de xié tài zāng le.', 'Giày bạn bẩn quá.', 'Your shoes are filthy.'), py='zāng'),
+    W('塑料', 'tố liệu', 'nhựa', 'plastic', 'noun', S('这个盒子是塑料的。', 'Zhège hézi shì sùliào de.', 'Cái hộp này bằng nhựa.', 'This box is plastic.')),
+    W('刀', 'đao', 'con dao', 'knife', 'noun', S('小心，这把刀很快。', 'Xiǎoxīn, zhè bǎ dāo hěn kuài.', 'Cẩn thận, dao này sắc.', 'Careful, this knife is sharp.'), py='dāo', bridge=('刀很快 = dao sắc.', '刀很快 means the knife is sharp.')),
+    W('火', 'hỏa', 'lửa', 'fire', 'noun', S('别让孩子玩儿火。', 'Bié ràng háizi wánr huǒ.', 'Đừng cho trẻ nghịch lửa.', "Don't let children play with fire."), py='huǒ'),
+    W('着火', 'trước hỏa', 'cháy', 'to catch fire', 'verb', S('那座房子着火了。', 'Nà zuò fángzi zháohuǒ le.', 'Ngôi nhà kia cháy rồi.', 'That house is on fire.'), py='zháohuǒ'),
+    W('却', 'khước', 'nhưng lại', 'yet', 'adverb', S('房间很小，房租却很贵。', 'Fángjiān hěn xiǎo, fángzū què hěn guì.', 'Phòng bé mà tiền thuê lại đắt.', 'The room is small, yet the rent is high.'), py='què'),
+    W('甚至', 'thậm chí', 'thậm chí', 'even', 'adverb', S('他很忙，甚至没有时间吃饭。', 'Tā hěn máng, shènzhì méiyǒu shíjiān chī fàn.', 'Anh ấy bận, thậm chí không có giờ ăn.', 'He is so busy he has no time even to eat.')),
+    W('连', 'liên', 'ngay cả', 'even', 'other', S('他连自己的房间都不收拾。', 'Tā lián zìjǐ de fángjiān dōu bù shōushi.', 'Đến phòng mình anh ấy cũng không dọn.', "He doesn't even tidy his own room."), py='lián'),
+]
+
+zh_grammar = [
+    G('zh.hsk4.g.lian-dou', 'Ngay cả … cũng …: 连 … 都/也', 'Even: 连 … 都',
+      '连 + trường hợp tiêu biểu + 都/也 + (不/没有) + động từ',
+      'Nêu trường hợp ít ngờ nhất để nhấn mạnh: 连孩子都知道 (đến trẻ con cũng biết).',
+      'Emphasises an extreme case.',
+      [S('这个字连老师都不认识。', 'Zhège zì lián lǎoshī dōu bú rènshi.', 'Chữ này đến thầy cũng không biết.', "Even the teacher doesn't know this character.")],
+      [('c', '他忙得', '连', '饭都没有时间吃。', ['连', '就', '才'], 'Anh ấy bận đến nỗi không có giờ ăn.', 'He is too busy even to eat.'),
+       ('o', '他连一块钱也没有。', 'Một đồng anh ấy cũng không có.', "He hasn't even got one kuai.")]),
+    G('zh.hsk4.g.que', 'Trái mong đợi: 却', 'Yet: 却',
+      'Vế A，chủ ngữ + 却 + vế B',
+      '却 đứng SAU chủ ngữ (khác 但是 đứng trước). Nói điều trái với dự đoán.',
+      'Comes after the subject.',
+      [S('大家都走了，他却不想走。', 'Dàjiā dōu zǒu le, tā què bù xiǎng zǒu.', 'Mọi người về cả, anh ấy lại không muốn về.', 'Everyone left, but he did not want to.')],
+      [('c', '天气很好，他', '却', '在家睡觉。', ['却', '就', '连'], 'Trời đẹp mà anh ấy lại ở nhà ngủ.', 'The weather is lovely, yet he is home asleep.'),
+       ('o', '房子很旧房租却很高。', 'Nhà cũ mà tiền thuê lại cao.', 'The flat is old yet the rent is high.')]),
+    G('zh.hsk4.g.shenzhi', 'Tăng tiến: 甚至', 'Even: 甚至',
+      'A，甚至 B (mức cao hơn)',
+      'Đưa ra ví dụ mạnh hơn ở cuối: 会说英语、法语，甚至中文. Hay đi với 都: 甚至连…都.',
+      'Goes one step further.',
+      [S('天很冷，水甚至都结冰了。', 'Tiān hěn lěng, shuǐ shènzhì dōu jié bīng le.', 'Trời lạnh, nước đóng cả băng.', "It's so cold the water has even frozen.")],
+      [('c', '他很喜欢这本书，', '甚至', '看了三遍。', ['甚至', '否则', '尽管'], 'Anh ấy thích quyển này, thậm chí đọc ba lần.', 'He loves the book and has even read it three times.'),
+       ('o', '他太累了甚至不想说话。', 'Anh ấy mệt đến mức không muốn nói.', "He is so tired he doesn't even want to talk.")]),
+]
+zh_grammar[2]['examples'] = [{'text': '天很冷，他甚至穿了三件毛衣。', 'pinyin': 'Tiān hěn lěng, tā shènzhì chuān le sān jiàn máoyī.', 'vi': 'Trời lạnh, anh ấy mặc những ba áo len.', 'en': "It's so cold he's even wearing three sweaters."}]
+
+zh_readings = [
+    R('zh.hsk4.r.zufang', 'Hội thoại: Thuê nhà', 'Dialogue: Renting a flat', [
+        ('Minh', '听说你要租房子，找到了吗？', 'Tīngshuō nǐ yào zū fángzi, zhǎodào le ma?', 'Nghe nói bạn tìm thuê nhà, tìm được chưa?', 'I hear you are flat-hunting. Any luck?'),
+        ('Lan', '找到了。客厅很大，家具也很新。', 'Zhǎodào le. Kètīng hěn dà, jiājù yě hěn xīn.', 'Được rồi. Phòng khách rộng, đồ mới.', 'Yes. Big living room, new furniture.'),
+        ('Minh', '房租贵不贵？', 'Fángzū guì bu guì?', 'Tiền thuê đắt không?', 'Is the rent high?'),
+        ('Lan', '不贵。房子很新，房租却不高，房东甚至送了我一台洗衣机。', 'Bú guì. Fángzi hěn xīn, fángzū què bù gāo, fángdōng shènzhì sòng le wǒ yì tái xǐyījī.', 'Không đắt. Nhà mới mà giá lại rẻ, chủ nhà còn tặng cả máy giặt.', 'No. New place, low rent, and the landlord even gave me a washing machine.'),
+        ('Minh', '真好！周末我帮你收拾东西吧。', 'Zhēn hǎo! Zhōumò wǒ bāng nǐ shōushi dōngxi ba.', 'Tốt quá! Cuối tuần mình giúp dọn đồ.', "Great! I'll help you move your things at the weekend."),
+    ], [('Nhà Lan thuê thế nào?', "What is Lan's flat like?", [('Mới, giá không cao', 'New and not expensive'), ('Cũ và đắt', 'Old and expensive')], 0),
+        ('Chủ nhà tặng gì?', 'What did the landlord give?', [('Máy giặt', 'A washing machine'), ('Tivi', 'A TV')], 0)]),
+]
+
+write(8, 'Nhà ở và đồ dùng', 'Home and household', zh_words, zh_grammar, zh_readings)
