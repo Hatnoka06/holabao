@@ -51,3 +51,4 @@
 - HSK 4 Unit 17 (so sánh, diễn đạt): 46 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
 - HSK 4 Unit 18 (con người, quê hương, lễ tết): 51 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
 - HSK 4 Unit 19 (từ thường dùng 1): 49 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
+- HSK 4 Unit 20 (từ thường dùng 2): 49 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
