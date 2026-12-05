@@ -86,6 +86,23 @@ def _have():
     return out
 
 
+ALWAYS = ['没', '话', '房', '王', '李', '林']
+
+
+def unknown(text, known):
+    """Giống validate.ts: chữ không ghép được từ các từ đã biết."""
+    best = [''] * (len(text) + 1)
+    for i in range(len(text) - 1, -1, -1):
+        han = '\u4e00' <= text[i] <= '\u9fff'
+        erhua = text[i] == '儿' and i > 0 and '\u4e00' <= text[i - 1] <= '\u9fff'
+        pick = text[i] + best[i + 1] if han and not erhua else best[i + 1]
+        for end in range(i + 1, len(text) + 1):
+            if len(best[end]) < len(pick) and text[i:end] in known:
+                pick = best[end]
+        best[i] = pick
+    return best[0]
+
+
 def unit(level, n, tvi, ten, data, grammar, readings, fix=None):
     lib.LEVEL = level
     lib.EXCLUDE = f'hsk{level}/unit-{n:02d}.json'
@@ -109,6 +126,13 @@ def unit(level, n, tvi, ten, data, grammar, readings, fix=None):
     for t, p in zip(texts, done):
         if RISKY & set(t): print('  ?', t, p)
     py = iter(done)
+    known = set(ALWAYS) | have | {w for w, d in _D.items() if any(f'newest-{i}' in d['level'] for i in range(1, level + 1))}
+    extra_ex = []
+    for g in grammar:
+        for q in g[7]: extra_ex.append(q[1] if q[0] == 'o' else q[1] + q[2] + q[3])
+    for t in texts + extra_ex:
+        u = unknown(t, known)
+        if u: print('  NGOÀI', t, '⟶', u)
 
     words = [lib.W(hz, hv, vi, en, POS[pos], (zt, next(py), zv, ze), py=wpy) for hz, wpy, hv, vi, en, pos, zt, zv, ze in rows]
     gs = []
