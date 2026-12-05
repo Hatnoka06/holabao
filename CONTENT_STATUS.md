@@ -26,3 +26,4 @@
 - HSK 3 Unit 4 (thời gian, trình tự) soạn 05/12/2026: 38 từ, 3 điểm ngữ pháp (以前/以后, 就/才, 又/再), 1 hội thoại.
 - HSK 3 Unit 5 (đi lại, du lịch, phương hướng) soạn 05/12/2026: 40 từ, 3 điểm ngữ pháp (phương hướng, 坐/骑/开, 从…出发/经过), 1 bài đọc.
 - HSK 3 Unit 6 (công việc, liên lạc) soạn 05/12/2026: 42 từ, 3 điểm ngữ pháp (给, bổ ngữ khả năng 得/不, …的时候), 1 hội thoại.
+- HSK 3 Unit 7 (đồ ăn, quần áo, tiếp khách) soạn 05/12/2026: 38 từ, 3 điểm ngữ pháp (lặp động từ, tiền tệ, 欢迎/请客/做客), 1 hội thoại.
