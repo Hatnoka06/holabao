@@ -1,0 +1,1412 @@
+{
+  "id": "zh.hsk1.u15",
+  "lang": "zh",
+  "level": 1,
+  "unit": 15,
+  "title": {
+    "vi": "Thời gian, sức khỏe, giao tiếp (bổ sung HSK 1)",
+    "en": "Time, health, everyday phrases (HSK 1 extra)"
+  },
+  "words": [
+    {
+      "id": "zh.hsk1.baitian",
+      "conceptId": "zh-baitian",
+      "hanzi": "白天",
+      "pinyin": "báitiān",
+      "hanViet": "bạch thiên",
+      "vi": "ban ngày",
+      "en": "daytime",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "白天我工作，晚上学习。",
+          "pinyin": "Báitiān wǒ gōngzuò, wǎnshang xuéxí.",
+          "vi": "Ban ngày tôi làm, buổi tối học.",
+          "en": "I work by day and study at night."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.jinnian",
+      "conceptId": "zh-jinnian",
+      "hanzi": "今年",
+      "pinyin": "jīnnián",
+      "hanViet": "kim niên",
+      "vi": "năm nay",
+      "en": "this year",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我今年二十岁。",
+          "pinyin": "Wǒ jīnnián èrshí suì.",
+          "vi": "Năm nay tôi hai mươi tuổi.",
+          "en": "I'm twenty this year."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.qunian",
+      "conceptId": "zh-qunian",
+      "hanzi": "去年",
+      "pinyin": "qùnián",
+      "hanViet": "khứ niên",
+      "vi": "năm ngoái",
+      "en": "last year",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "去年我去了北京。",
+          "pinyin": "Qùnián wǒ qù le Běijīng.",
+          "vi": "Năm ngoái tôi đã đi Bắc Kinh.",
+          "en": "Last year I went to Beijing."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.ri",
+      "conceptId": "zh-ri",
+      "hanzi": "日",
+      "pinyin": "rì",
+      "hanViet": "nhật",
+      "vi": "ngày",
+      "en": "day, date",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "五月一日",
+          "pinyin": "wǔ yuè yī rì",
+          "vi": "ngày 1 tháng 5",
+          "en": "May 1st"
+        }
+      ],
+      "bridge": {
+        "vi": "Viết trang trọng dùng 日, nói thường dùng 号.",
+        "en": "Written 日, spoken 号."
+      }
+    },
+    {
+      "id": "zh.hsk1.xingqiri",
+      "conceptId": "sunday",
+      "hanzi": "星期日",
+      "pinyin": "xīngqīrì",
+      "hanViet": "tinh kỳ nhật",
+      "vi": "Chủ nhật",
+      "en": "Sunday",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "星期日我休息。",
+          "pinyin": "Xīngqīrì wǒ xiūxi.",
+          "vi": "Chủ nhật tôi nghỉ.",
+          "en": "I rest on Sundays."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.xingqitian",
+      "conceptId": "sunday",
+      "hanzi": "星期天",
+      "pinyin": "xīngqītiān",
+      "hanViet": "tinh kỳ thiên",
+      "vi": "Chủ nhật (khẩu ngữ)",
+      "en": "Sunday",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "星期天我们去公园吧。",
+          "pinyin": "Xīngqītiān wǒmen qù gōngyuán ba.",
+          "vi": "Chủ nhật mình đi công viên nhé.",
+          "en": "Let's go to the park on Sunday."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.shijian",
+      "conceptId": "zh-shijian",
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "hanViet": "thời gian",
+      "vi": "thời gian",
+      "en": "time",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你明天有时间吗？",
+          "pinyin": "Nǐ míngtiān yǒu shíjiān ma?",
+          "vi": "Mai bạn có thời gian không?",
+          "en": "Are you free tomorrow?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"thời gian\". 有时间 = rảnh.",
+        "en": "有时间 = to be free."
+      }
+    },
+    {
+      "id": "zh.hsk1.fenzhong",
+      "conceptId": "zh-fenzhong",
+      "hanzi": "分钟",
+      "pinyin": "fēnzhōng",
+      "hanViet": "phân chung",
+      "vi": "phút (khoảng thời gian)",
+      "en": "minute (duration)",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请等我五分钟。",
+          "pinyin": "Qǐng děng wǒ wǔ fēnzhōng.",
+          "vi": "Đợi tôi năm phút nhé.",
+          "en": "Please wait five minutes."
+        }
+      ],
+      "bridge": {
+        "vi": "分 là phút khi nói giờ (八点十分); 分钟 là bao nhiêu phút.",
+        "en": "分 for clock time, 分钟 for duration."
+      }
+    },
+    {
+      "id": "zh.hsk1.qian-3",
+      "conceptId": "zh-qian-3",
+      "hanzi": "前",
+      "pinyin": "qián",
+      "hanViet": "tiền",
+      "vi": "trước",
+      "en": "before, front",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "上课前我先吃饭。",
+          "pinyin": "Shàngkè qián wǒ xiān chī fàn.",
+          "vi": "Trước giờ học tôi ăn cơm trước.",
+          "en": "I eat before class."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.hou",
+      "conceptId": "zh-hou",
+      "hanzi": "后",
+      "pinyin": "hòu",
+      "hanViet": "hậu",
+      "vi": "sau",
+      "en": "after, behind",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "下课后我们去打球。",
+          "pinyin": "Xiàkè hòu wǒmen qù dǎ qiú.",
+          "vi": "Tan học xong mình đi chơi bóng.",
+          "en": "After class we'll play ball."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.di",
+      "conceptId": "zh-di",
+      "hanzi": "第",
+      "pinyin": "dì",
+      "hanViet": "đệ",
+      "vi": "(thứ tự) thứ",
+      "en": "ordinal prefix",
+      "pos": "other",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是我的第一个中国朋友。",
+          "pinyin": "Zhè shì wǒ de dì yī gè Zhōngguó péngyou.",
+          "vi": "Đây là người bạn Trung Quốc đầu tiên của tôi.",
+          "en": "This is my first Chinese friend."
+        }
+      ],
+      "bridge": {
+        "vi": "第 + số = thứ mấy: 第一 (thứ nhất), 第二 (thứ hai).",
+        "en": "第 + number = ordinal."
+      }
+    },
+    {
+      "id": "zh.hsk1.yiban",
+      "conceptId": "zh-yiban",
+      "hanzi": "一半",
+      "pinyin": "yíbàn",
+      "hanViet": "nhất bán",
+      "vi": "một nửa",
+      "en": "half",
+      "pos": "number",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我吃了一半。",
+          "pinyin": "Wǒ chī le yíbàn.",
+          "vi": "Tôi ăn một nửa.",
+          "en": "I ate half."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.yidianr",
+      "conceptId": "zh-yidianr",
+      "hanzi": "一点儿",
+      "pinyin": "yìdiǎnr",
+      "hanViet": "nhất điểm nhi",
+      "vi": "một chút",
+      "en": "a little",
+      "pos": "measure",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我会说一点儿中文。",
+          "pinyin": "Wǒ huì shuō yìdiǎnr Zhōngwén.",
+          "vi": "Tôi biết nói một chút tiếng Trung.",
+          "en": "I speak a little Chinese."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.zai-2",
+      "conceptId": "zh-zai-2",
+      "hanzi": "再",
+      "pinyin": "zài",
+      "hanViet": "tái",
+      "vi": "lại, nữa",
+      "en": "again",
+      "pos": "adverb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请再说一下。",
+          "pinyin": "Qǐng zài shuō yíxià.",
+          "vi": "Xin nói lại một chút.",
+          "en": "Please say it again."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"tái\" như tái bản. 再见 = hẹn gặp lại.",
+        "en": "As in 再见."
+      }
+    },
+    {
+      "id": "zh.hsk1.zhengzai",
+      "conceptId": "zh-zhengzai",
+      "hanzi": "正在",
+      "pinyin": "zhèngzài",
+      "hanViet": "chính tại",
+      "vi": "đang",
+      "en": "-ing (in progress)",
+      "pos": "adverb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他正在吃饭。",
+          "pinyin": "Tā zhèngzài chī fàn.",
+          "vi": "Anh ấy đang ăn cơm.",
+          "en": "He is eating."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.xiuxi",
+      "conceptId": "zh-xiuxi",
+      "hanzi": "休息",
+      "pinyin": "xiūxi",
+      "hanViet": "hưu tức",
+      "vi": "nghỉ ngơi",
+      "en": "to rest",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你累了，休息一下吧。",
+          "pinyin": "Nǐ lèi le, xiūxi yíxià ba.",
+          "vi": "Bạn mệt rồi, nghỉ chút đi.",
+          "en": "You're tired, take a rest."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.shui-2",
+      "conceptId": "sleep",
+      "hanzi": "睡",
+      "pinyin": "shuì",
+      "hanViet": "thụy",
+      "vi": "ngủ",
+      "en": "to sleep",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你睡了吗？",
+          "pinyin": "Nǐ shuì le ma?",
+          "vi": "Bạn ngủ chưa?",
+          "en": "Are you asleep?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.bing",
+      "conceptId": "zh-bing",
+      "hanzi": "病",
+      "pinyin": "bìng",
+      "hanViet": "bệnh",
+      "vi": "bệnh",
+      "en": "illness; ill",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的病好了。",
+          "pinyin": "Tā de bìng hǎo le.",
+          "vi": "Bệnh của anh ấy khỏi rồi.",
+          "en": "He's recovered."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.shengbing",
+      "conceptId": "zh-shengbing",
+      "hanzi": "生病",
+      "pinyin": "shēngbìng",
+      "hanViet": "sinh bệnh",
+      "vi": "bị ốm",
+      "en": "to fall ill",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我妈妈生病了。",
+          "pinyin": "Wǒ māma shēngbìng le.",
+          "vi": "Mẹ tôi bị ốm.",
+          "en": "My mum is ill."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.kanbing",
+      "conceptId": "zh-kanbing",
+      "hanzi": "看病",
+      "pinyin": "kànbìng",
+      "hanViet": "khán bệnh",
+      "vi": "đi khám bệnh",
+      "en": "to see a doctor",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我下午去医院看病。",
+          "pinyin": "Wǒ xiàwǔ qù yīyuàn kànbìng.",
+          "vi": "Chiều nay tôi đi bệnh viện khám.",
+          "en": "I'm seeing a doctor this afternoon."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.che",
+      "conceptId": "zh-che",
+      "hanzi": "车",
+      "pinyin": "chē",
+      "hanViet": "xa",
+      "vi": "xe",
+      "en": "vehicle",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你的车很漂亮。",
+          "pinyin": "Nǐ de chē hěn piàoliang.",
+          "vi": "Xe của bạn rất đẹp.",
+          "en": "Your car is nice."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.kai",
+      "conceptId": "zh-kai",
+      "hanzi": "开",
+      "pinyin": "kāi",
+      "hanViet": "khai",
+      "vi": "mở; lái",
+      "en": "to open; to drive",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "商店九点开。",
+          "pinyin": "Shāngdiàn jiǔ diǎn kāi.",
+          "vi": "Cửa hàng mở lúc chín giờ.",
+          "en": "The shop opens at nine."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.kaiche",
+      "conceptId": "zh-kaiche",
+      "hanzi": "开车",
+      "pinyin": "kāichē",
+      "hanViet": "khai xa",
+      "vi": "lái xe",
+      "en": "to drive",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我爸爸开车去上班。",
+          "pinyin": "Wǒ bàba kāichē qù shàngbān.",
+          "vi": "Bố tôi lái xe đi làm.",
+          "en": "My dad drives to work."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.dao",
+      "conceptId": "zh-dao",
+      "hanzi": "到",
+      "pinyin": "dào",
+      "hanViet": "đáo",
+      "vi": "đến",
+      "en": "to arrive, to",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我到家了。",
+          "pinyin": "Wǒ dào jiā le.",
+          "vi": "Tôi về đến nhà rồi.",
+          "en": "I'm home."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"đáo\" như đáo hạn. 到 = đến nơi.",
+        "en": "To arrive."
+      }
+    },
+    {
+      "id": "zh.hsk1.zhao",
+      "conceptId": "zh-zhao",
+      "hanzi": "找",
+      "pinyin": "zhǎo",
+      "hanViet": "trảo",
+      "vi": "tìm",
+      "en": "to look for",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你找谁？",
+          "pinyin": "Nǐ zhǎo shéi?",
+          "vi": "Bạn tìm ai?",
+          "en": "Who are you looking for?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.shouji",
+      "conceptId": "zh-shouji",
+      "hanzi": "手机",
+      "pinyin": "shǒujī",
+      "hanViet": "thủ cơ",
+      "vi": "điện thoại di động",
+      "en": "mobile phone",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的手机在哪儿？",
+          "pinyin": "Wǒ de shǒujī zài nǎr?",
+          "vi": "Điện thoại của tôi đâu rồi?",
+          "en": "Where's my phone?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.dianhua",
+      "conceptId": "zh-dianhua",
+      "hanzi": "电话",
+      "pinyin": "diànhuà",
+      "hanViet": "điện thoại",
+      "vi": "điện thoại",
+      "en": "telephone",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你的电话是多少？",
+          "pinyin": "Nǐ de diànhuà shì duōshao?",
+          "vi": "Số điện thoại của bạn là bao nhiêu?",
+          "en": "What's your phone number?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"điện thoại\".",
+        "en": "Identical to \"điện thoại\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.dadianhua",
+      "conceptId": "zh-dadianhua",
+      "hanzi": "打电话",
+      "pinyin": "dǎdiànhuà",
+      "hanViet": "đả điện thoại",
+      "vi": "gọi điện",
+      "en": "to make a phone call",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "晚上我给妈妈打电话。",
+          "pinyin": "Wǎnshang wǒ gěi māma dǎ diànhuà.",
+          "vi": "Buổi tối tôi gọi điện cho mẹ.",
+          "en": "I call my mum in the evening."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.wei",
+      "conceptId": "zh-wei",
+      "hanzi": "喂",
+      "pinyin": "wéi",
+      "hanViet": "uy",
+      "vi": "alô",
+      "en": "hello (on the phone)",
+      "pos": "other",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "喂，你好！",
+          "pinyin": "Wéi, nǐ hǎo!",
+          "vi": "Alô, xin chào!",
+          "en": "Hello?"
+        }
+      ],
+      "bridge": {
+        "vi": "Nghe điện thoại thường đọc wéi.",
+        "en": "Usually wéi on the phone."
+      }
+    },
+    {
+      "id": "zh.hsk1.shuohua",
+      "conceptId": "zh-shuohua",
+      "hanzi": "说话",
+      "pinyin": "shuōhuà",
+      "hanViet": "thuyết thoại",
+      "vi": "nói chuyện",
+      "en": "to talk",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他在说话。",
+          "pinyin": "Tā zài shuōhuà.",
+          "vi": "Anh ấy đang nói chuyện.",
+          "en": "He is talking."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.qingwen",
+      "conceptId": "zh-qingwen",
+      "hanzi": "请问",
+      "pinyin": "qǐngwèn",
+      "hanViet": "thỉnh vấn",
+      "vi": "xin hỏi",
+      "en": "excuse me (may I ask)",
+      "pos": "phrase",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请问，银行在哪儿？",
+          "pinyin": "Qǐngwèn, yínháng zài nǎr?",
+          "vi": "Xin hỏi, ngân hàng ở đâu?",
+          "en": "Excuse me, where is the bank?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.dui",
+      "conceptId": "zh-dui",
+      "hanzi": "对",
+      "pinyin": "duì",
+      "hanViet": "đối",
+      "vi": "đúng",
+      "en": "right, correct",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你说得对。",
+          "pinyin": "Nǐ shuō de duì.",
+          "vi": "Bạn nói đúng.",
+          "en": "You're right."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.duibuqi",
+      "conceptId": "zh-duibuqi",
+      "hanzi": "对不起",
+      "pinyin": "duìbuqǐ",
+      "hanViet": "đối bất khởi",
+      "vi": "xin lỗi",
+      "en": "sorry",
+      "pos": "phrase",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "对不起，我来晚了。",
+          "pinyin": "Duìbuqǐ, wǒ lái wǎn le.",
+          "vi": "Xin lỗi, tôi đến muộn.",
+          "en": "Sorry I'm late."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.meiguanxi",
+      "conceptId": "zh-meiguanxi",
+      "hanzi": "没关系",
+      "pinyin": "méiguānxi",
+      "hanViet": "một quan hệ",
+      "vi": "không sao",
+      "en": "it doesn't matter",
+      "pos": "phrase",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "没关系！",
+          "pinyin": "Méi guānxi!",
+          "vi": "Không sao đâu!",
+          "en": "No problem!"
+        }
+      ],
+      "bridge": {
+        "vi": "Đáp lại 对不起.",
+        "en": "Reply to 对不起."
+      }
+    },
+    {
+      "id": "zh.hsk1.bukeqi",
+      "conceptId": "zh-bukeqi",
+      "hanzi": "不客气",
+      "pinyin": "búkèqi",
+      "hanViet": "bất khách khí",
+      "vi": "không có gì",
+      "en": "you're welcome",
+      "pos": "phrase",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "不客气！",
+          "pinyin": "Bú kèqi!",
+          "vi": "Không có gì!",
+          "en": "You're welcome!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.buyao",
+      "conceptId": "zh-buyao",
+      "hanzi": "不要",
+      "pinyin": "búyào",
+      "hanViet": "bất yếu",
+      "vi": "đừng; không muốn",
+      "en": "don't; not want",
+      "pos": "adverb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "不要说话！",
+          "pinyin": "Bú yào shuōhuà!",
+          "vi": "Đừng nói chuyện!",
+          "en": "Don't talk!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.neng",
+      "conceptId": "zh-neng",
+      "hanzi": "能",
+      "pinyin": "néng",
+      "hanViet": "năng",
+      "vi": "có thể, được",
+      "en": "can, be able to",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我明天不能来。",
+          "pinyin": "Wǒ míngtiān bù néng lái.",
+          "vi": "Mai tôi không đến được.",
+          "en": "I can't come tomorrow."
+        }
+      ],
+      "bridge": {
+        "vi": "能 = có khả năng / được phép trong hoàn cảnh; 会 = biết (kỹ năng đã học).",
+        "en": "能 ability/possibility, 会 learned skill."
+      }
+    },
+    {
+      "id": "zh.hsk1.kanjian",
+      "conceptId": "zh-kanjian",
+      "hanzi": "看见",
+      "pinyin": "kànjiàn",
+      "hanViet": "khán kiến",
+      "vi": "nhìn thấy",
+      "en": "to see",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你看见我的手机了吗？",
+          "pinyin": "Nǐ kànjiàn wǒ de shǒujī le ma?",
+          "vi": "Bạn có thấy điện thoại của tôi không?",
+          "en": "Have you seen my phone?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.tingjian",
+      "conceptId": "zh-tingjian",
+      "hanzi": "听见",
+      "pinyin": "tīngjiàn",
+      "hanViet": "thính kiến",
+      "vi": "nghe thấy",
+      "en": "to hear",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我听见了。",
+          "pinyin": "Wǒ tīngjiàn le.",
+          "vi": "Tôi nghe thấy rồi.",
+          "en": "I heard it."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.haokan",
+      "conceptId": "zh-haokan",
+      "hanzi": "好看",
+      "pinyin": "hǎokàn",
+      "hanViet": "hảo khán",
+      "vi": "đẹp, hay (để xem)",
+      "en": "good-looking; good (to watch)",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个电影很好看。",
+          "pinyin": "Zhège diànyǐng hěn hǎokàn.",
+          "vi": "Phim này rất hay.",
+          "en": "This film is good."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.haoting",
+      "conceptId": "zh-haoting",
+      "hanzi": "好听",
+      "pinyin": "hǎotīng",
+      "hanViet": "hảo thính",
+      "vi": "hay (để nghe)",
+      "en": "nice to listen to",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个歌很好听。",
+          "pinyin": "Zhège gē hěn hǎotīng.",
+          "vi": "Bài hát này rất hay.",
+          "en": "This song sounds great."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.haowanr",
+      "conceptId": "zh-haowanr",
+      "hanzi": "好玩儿",
+      "pinyin": "hǎowánr",
+      "hanViet": "hảo ngoạn nhi",
+      "vi": "vui, thú vị",
+      "en": "fun",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "北京很好玩儿。",
+          "pinyin": "Běijīng hěn hǎowánr.",
+          "vi": "Bắc Kinh rất vui.",
+          "en": "Beijing is fun."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.wan-2",
+      "conceptId": "zh-wan-2",
+      "hanzi": "玩",
+      "pinyin": "wán",
+      "hanViet": "ngoạn",
+      "vi": "chơi",
+      "en": "to play",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "孩子们在外边玩。",
+          "pinyin": "Háizimen zài wàibian wán.",
+          "vi": "Bọn trẻ đang chơi bên ngoài.",
+          "en": "The kids are playing outside."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.chang-2",
+      "conceptId": "zh-chang-2",
+      "hanzi": "唱",
+      "pinyin": "chàng",
+      "hanViet": "xướng",
+      "vi": "hát",
+      "en": "to sing",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她唱得很好。",
+          "pinyin": "Tā chàng de hěn hǎo.",
+          "vi": "Cô ấy hát rất hay.",
+          "en": "She sings well."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.ge-2",
+      "conceptId": "zh-ge-2",
+      "hanzi": "歌",
+      "pinyin": "gē",
+      "hanViet": "ca",
+      "vi": "bài hát",
+      "en": "song",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们一起唱歌吧。",
+          "pinyin": "Wǒmen yìqǐ chàng gē ba.",
+          "vi": "Mình cùng hát nhé.",
+          "en": "Let's sing together."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.jiaren",
+      "conceptId": "zh-jiaren",
+      "hanzi": "家人",
+      "pinyin": "jiārén",
+      "hanViet": "gia nhân",
+      "vi": "người nhà",
+      "en": "family members",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我很想我的家人。",
+          "pinyin": "Wǒ hěn xiǎng wǒ de jiārén.",
+          "vi": "Tôi rất nhớ người nhà.",
+          "en": "I miss my family."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.shi-2",
+      "conceptId": "zh-shi-2",
+      "hanzi": "事",
+      "pinyin": "shì",
+      "hanViet": "sự",
+      "vi": "việc",
+      "en": "matter, thing",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你有什么事？",
+          "pinyin": "Nǐ yǒu shénme shì?",
+          "vi": "Bạn có việc gì?",
+          "en": "What can I do for you?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.yu",
+      "conceptId": "rain",
+      "hanzi": "雨",
+      "pinyin": "yǔ",
+      "hanViet": "vũ",
+      "vi": "mưa",
+      "en": "rain",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "外边雨很大。",
+          "pinyin": "Wàibian yǔ hěn dà.",
+          "vi": "Bên ngoài mưa to.",
+          "en": "It's raining hard outside."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.xue",
+      "conceptId": "snow",
+      "hanzi": "雪",
+      "pinyin": "xuě",
+      "hanViet": "tuyết",
+      "vi": "tuyết",
+      "en": "snow",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "北京的雪很漂亮。",
+          "pinyin": "Běijīng de xuě hěn piàoliang.",
+          "vi": "Tuyết ở Bắc Kinh rất đẹp.",
+          "en": "Beijing's snow is beautiful."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk1.g.zhengzai",
+      "title": {
+        "vi": "Đang làm gì: 正在 / 在 + động từ",
+        "en": "In progress: 正在 / 在 + verb"
+      },
+      "pattern": "Chủ ngữ + 正在 / 在 + động từ (+ 呢)",
+      "explain": {
+        "vi": "Muốn nói \"đang\", đặt 正在 hoặc 在 trước động từ: 他正在吃饭 = anh ấy đang ăn cơm. Có thể thêm 呢 ở cuối cho tự nhiên.",
+        "en": "正在 / 在 before the verb for actions in progress."
+      },
+      "examples": [
+        {
+          "text": "妈妈正在做饭。",
+          "pinyin": "Māma zhèngzài zuò fàn.",
+          "vi": "Mẹ đang nấu cơm.",
+          "en": "Mum is cooking."
+        },
+        {
+          "text": "你在做什么呢？",
+          "pinyin": "Nǐ zài zuò shénme ne?",
+          "vi": "Bạn đang làm gì đấy?",
+          "en": "What are you doing?"
+        },
+        {
+          "text": "我在看电视呢。",
+          "pinyin": "Wǒ zài kàn diànshì ne.",
+          "vi": "Tôi đang xem ti vi.",
+          "en": "I'm watching TV."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "他",
+          "after": "打电话。",
+          "answer": "正在",
+          "options": [
+            "正在",
+            "再",
+            "在家"
+          ],
+          "vi": "Anh ấy đang gọi điện.",
+          "en": "He's on the phone."
+        },
+        {
+          "type": "order",
+          "text": "孩子们正在休息。",
+          "vi": "Bọn trẻ đang nghỉ.",
+          "en": "The kids are resting."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.neng-hui",
+      "title": {
+        "vi": "Có thể: 能, 会, 可以",
+        "en": "Can: 能, 会, 可以"
+      },
+      "pattern": "会 + kỹ năng đã học · 能 + có khả năng / điều kiện cho phép · 可以 + được phép",
+      "explain": {
+        "vi": "Ba từ đều dịch là \"có thể\". 会: biết làm (会游泳). 能: làm được vì điều kiện cho phép (明天我不能来 = mai tôi không đến được). 可以: được phép (我可以坐这儿吗？).",
+        "en": "会 skill, 能 ability/circumstance, 可以 permission."
+      },
+      "examples": [
+        {
+          "text": "我会开车。",
+          "pinyin": "Wǒ huì kāichē.",
+          "vi": "Tôi biết lái xe.",
+          "en": "I can drive."
+        },
+        {
+          "text": "我生病了，今天不能开车。",
+          "pinyin": "Wǒ shēngbìng le, jīntiān bù néng kāichē.",
+          "vi": "Tôi bị ốm, hôm nay không lái xe được.",
+          "en": "I'm ill and can't drive today."
+        },
+        {
+          "text": "我可以看看吗？",
+          "pinyin": "Wǒ kěyǐ kànkan ma?",
+          "vi": "Tôi xem chút được không?",
+          "en": "May I have a look?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "他",
+          "after": "说中文。",
+          "answer": "会",
+          "options": [
+            "会",
+            "能",
+            "可以"
+          ],
+          "vi": "Anh ấy biết nói tiếng Trung.",
+          "en": "He can speak Chinese."
+        },
+        {
+          "type": "cloze",
+          "before": "明天我有事，不",
+          "after": "来。",
+          "answer": "能",
+          "options": [
+            "能",
+            "会",
+            "要"
+          ],
+          "vi": "Mai tôi có việc, không đến được.",
+          "en": "I'm busy tomorrow and can't come."
+        },
+        {
+          "type": "order",
+          "text": "我可以休息一下吗？",
+          "vi": "Tôi nghỉ một chút được không?",
+          "en": "May I take a short rest?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.kanjian",
+      "title": {
+        "vi": "Thấy, nghe thấy: 看见, 听见 · lịch sự: 对不起, 没关系",
+        "en": "Seeing and hearing; polite phrases"
+      },
+      "pattern": "看 (nhìn) → 看见 (nhìn thấy) · 听 (nghe) → 听见 (nghe thấy) · 对不起 → 没关系 · 谢谢 → 不客气",
+      "explain": {
+        "vi": "看 là hành động nhìn, 看见 là đã nhìn thấy (có kết quả); 听 và 听见 cũng vậy. Cặp câu lịch sự: xin lỗi 对不起, đáp 没关系; cảm ơn 谢谢, đáp 不客气.",
+        "en": "看/听 are actions; 看见/听见 add the result."
+      },
+      "examples": [
+        {
+          "text": "你看见我妹妹了吗？",
+          "pinyin": "Nǐ kànjiàn wǒ mèimei le ma?",
+          "vi": "Bạn có thấy em gái tôi không?",
+          "en": "Have you seen my sister?"
+        },
+        {
+          "text": "对不起！没关系。",
+          "pinyin": "Duìbuqǐ! Méi guānxi.",
+          "vi": "Xin lỗi! — Không sao.",
+          "en": "Sorry! — No problem."
+        },
+        {
+          "text": "谢谢你！不客气。",
+          "pinyin": "Xièxie nǐ! Bú kèqi.",
+          "vi": "Cảm ơn bạn! — Không có gì.",
+          "en": "Thank you! — You're welcome."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我",
+          "after": "了。",
+          "answer": "听见",
+          "options": [
+            "听见",
+            "听",
+            "看见"
+          ],
+          "vi": "Tôi nghe thấy rồi.",
+          "en": "I heard it."
+        },
+        {
+          "type": "cloze",
+          "before": "对不起！",
+          "after": "。",
+          "answer": "没关系",
+          "options": [
+            "没关系",
+            "不客气",
+            "谢谢"
+          ],
+          "vi": "Xin lỗi! — Không sao.",
+          "en": "Sorry! — No problem."
+        },
+        {
+          "type": "order",
+          "text": "我没有看见你的手机。",
+          "vi": "Tôi không thấy điện thoại của bạn.",
+          "en": "I didn't see your phone."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk1.r.dianhua",
+      "title": {
+        "vi": "Hội thoại: Gọi điện",
+        "en": "Dialogue: A phone call"
+      },
+      "lines": [
+        {
+          "text": "喂，你好！请问，Lan在吗？",
+          "pinyin": "Wéi, nǐ hǎo! Qǐngwèn, Lan zài ma?",
+          "vi": "Alô, chào bác! Cho cháu hỏi Lan có nhà không ạ?",
+          "en": "Hello! Is Lan there, please?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "她在，可是正在休息。你有什么事？",
+          "pinyin": "Tā zài, kěshì zhèngzài xiūxi. Nǐ yǒu shénme shì?",
+          "vi": "Có, nhưng đang nghỉ. Cháu có việc gì không?",
+          "en": "She is, but she's resting. What is it about?",
+          "speaker": "妈妈"
+        },
+        {
+          "text": "她今天没有来上课，她生病了吗？",
+          "pinyin": "Tā jīntiān méiyǒu lái shàngkè, tā shēngbìng le ma?",
+          "vi": "Hôm nay bạn ấy không đi học, bạn ấy ốm à?",
+          "en": "She wasn't in class today. Is she ill?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "对，下午她去医院看病了。",
+          "pinyin": "Duì, xiàwǔ tā qù yīyuàn kànbìng le.",
+          "vi": "Ừ, chiều nay nó đi bệnh viện khám rồi.",
+          "en": "Yes, she saw a doctor this afternoon.",
+          "speaker": "妈妈"
+        },
+        {
+          "text": "我明天能去看她吗？",
+          "pinyin": "Wǒ míngtiān néng qù kàn tā ma?",
+          "vi": "Mai cháu đến thăm bạn ấy được không ạ?",
+          "en": "Can I visit her tomorrow?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "可以。谢谢你！",
+          "pinyin": "Kěyǐ. Xièxie nǐ!",
+          "vi": "Được chứ. Cảm ơn cháu!",
+          "en": "Of course. Thank you!",
+          "speaker": "妈妈"
+        },
+        {
+          "text": "不客气。再见！",
+          "pinyin": "Bú kèqi. Zàijiàn!",
+          "vi": "Không có gì ạ. Cháu chào bác!",
+          "en": "You're welcome. Goodbye!",
+          "speaker": "Minh"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Lan đang làm gì?",
+            "en": "What is Lan doing?"
+          },
+          "options": [
+            {
+              "vi": "Đang nghỉ",
+              "en": "Resting"
+            },
+            {
+              "vi": "Đang học",
+              "en": "Studying"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Vì sao Lan không đi học?",
+            "en": "Why wasn't Lan in class?"
+          },
+          "options": [
+            {
+              "vi": "Bị ốm",
+              "en": "She was ill"
+            },
+            {
+              "vi": "Đi chơi",
+              "en": "She went out"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Khi nào Minh đến thăm?",
+            "en": "When will Minh visit?"
+          },
+          "options": [
+            {
+              "vi": "Hôm nay",
+              "en": "Today"
+            },
+            {
+              "vi": "Ngày mai",
+              "en": "Tomorrow"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.r.xingqitian",
+      "title": {
+        "vi": "Chủ nhật của tôi",
+        "en": "My Sunday"
+      },
+      "lines": [
+        {
+          "text": "今年我在北京上大学。",
+          "pinyin": "Jīnnián wǒ zài Běijīng shàng dàxué.",
+          "vi": "Năm nay tôi học đại học ở Bắc Kinh.",
+          "en": "This year I'm at university in Beijing."
+        },
+        {
+          "text": "白天我上课，晚上看书。",
+          "pinyin": "Báitiān wǒ shàngkè, wǎnshang kàn shū.",
+          "vi": "Ban ngày tôi đi học, buổi tối đọc sách.",
+          "en": "I have class by day and read at night."
+        },
+        {
+          "text": "星期天我不上课，我和同学一起去玩儿。",
+          "pinyin": "Xīngqītiān wǒ bú shàngkè, wǒ hé tóngxué yìqǐ qù wánr.",
+          "vi": "Chủ nhật không đi học, tôi đi chơi với bạn học.",
+          "en": "On Sundays I go out with classmates."
+        },
+        {
+          "text": "我们去看电影，也去唱歌。",
+          "pinyin": "Wǒmen qù kàn diànyǐng, yě qù chàng gē.",
+          "vi": "Chúng tôi đi xem phim, cũng đi hát.",
+          "en": "We see films and go singing."
+        },
+        {
+          "text": "晚上我给家人打电话。我很想他们。",
+          "pinyin": "Wǎnshang wǒ gěi jiārén dǎ diànhuà. Wǒ hěn xiǎng tāmen.",
+          "vi": "Buổi tối tôi gọi điện cho người nhà. Tôi rất nhớ họ.",
+          "en": "In the evening I call my family. I miss them."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Chủ nhật người viết làm gì?",
+            "en": "What does the writer do on Sundays?"
+          },
+          "options": [
+            {
+              "vi": "Đi học",
+              "en": "Class"
+            },
+            {
+              "vi": "Đi chơi với bạn",
+              "en": "Go out with friends"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Buổi tối người viết gọi cho ai?",
+            "en": "Who does the writer call?"
+          },
+          "options": [
+            {
+              "vi": "Người nhà",
+              "en": "Family"
+            },
+            {
+              "vi": "Thầy giáo",
+              "en": "Teacher"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
