@@ -2,6 +2,7 @@
 import type { SupabaseClient } from '@supabase/supabase-js'
 import { useSyncExternalStore } from 'react'
 import { read, write } from '../storage'
+import { db } from './db'
 import { syncAll, type Remote, type Row } from './sync'
 
 const url = import.meta.env.VITE_SUPABASE_URL as string | undefined
@@ -49,6 +50,14 @@ function remoteOf(sb: SupabaseClient): Remote {
 }
 
 let running = false
+let timer: ReturnType<typeof setTimeout> | undefined
+
+/** Gom các thay đổi liên tiếp, đồng bộ một lần sau vài giây */
+export function scheduleSync(delay = 4000) {
+  if (!cloudReady || running) return
+  clearTimeout(timer)
+  timer = setTimeout(() => void syncNow(), delay)
+}
 export async function syncNow() {
   if (!cloudReady || running) return
   running = true
@@ -84,6 +93,14 @@ export async function startCloud() {
   })
   window.addEventListener('online', () => void syncNow())
   document.addEventListener('visibilitychange', () => void syncNow())
+  // Học xong câu nào thì vài giây sau tự đẩy lên; bỏ qua thay đổi do chính lần đồng bộ ghi vào
+  for (const table of db.tables) {
+    table.hook('creating', () => void scheduleSync())
+    table.hook('updating', () => void scheduleSync())
+    table.hook('deleting', () => void scheduleSync())
+  }
+  // Mở app lâu trên máy khác vẫn thấy tiến độ mới
+  setInterval(() => document.visibilityState === 'visible' && void syncNow(), 3 * 60_000)
 }
 
 /** Gửi email chứa link đăng nhập (và mã số, nếu mẫu email có {{ .Token }}) */
