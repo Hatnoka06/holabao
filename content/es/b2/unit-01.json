@@ -1,0 +1,3481 @@
+{
+  "id": "es.b2.u01",
+  "lang": "es",
+  "level": "B2",
+  "unit": 1,
+  "title": {
+    "vi": "Tính cách và quan hệ",
+    "en": "Personality and relationships"
+  },
+  "words": [
+    {
+      "id": "es.b2.temperamento",
+      "conceptId": "es-b2-temperamento",
+      "word": "temperamento",
+      "vi": "tính khí",
+      "en": "temperament",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tiene un temperamento fuerte.",
+          "vi": "Anh ấy tính khí mạnh.",
+          "en": "He has a strong temperament."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.rasgo",
+      "conceptId": "es-b2-rasgo",
+      "word": "rasgo",
+      "vi": "nét, đặc điểm",
+      "en": "trait",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La paciencia es su mejor rasgo.",
+          "vi": "Kiên nhẫn là nét hay nhất của cô ấy.",
+          "en": "Patience is her best trait."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.forma-de-ser",
+      "conceptId": "es-b2-forma-de-ser",
+      "word": "forma de ser",
+      "vi": "bản tính",
+      "en": "way of being",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Me encanta su forma de ser.",
+          "vi": "Tôi mê tính anh ấy.",
+          "en": "I love the way he is."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.sensato",
+      "conceptId": "es-b2-sensato",
+      "word": "sensato",
+      "vi": "biết điều, chín chắn",
+      "en": "sensible",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es una persona sensata.",
+          "vi": "Đó là người chín chắn.",
+          "en": "She is a sensible person."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.sensible",
+      "conceptId": "es-b2-sensible",
+      "word": "sensible",
+      "vi": "nhạy cảm",
+      "en": "sensitive",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Mi hijo es muy sensible.",
+          "vi": "Con tôi rất nhạy cảm.",
+          "en": "My son is very sensitive."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.espontaneo",
+      "conceptId": "es-b2-espontaneo",
+      "word": "espontáneo",
+      "vi": "tự nhiên, bộc phát",
+      "en": "spontaneous",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Su risa es espontánea.",
+          "vi": "Tiếng cười rất tự nhiên.",
+          "en": "Her laugh is spontaneous."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.reservado",
+      "conceptId": "es-b2-reservado",
+      "word": "reservado",
+      "vi": "kín đáo",
+      "en": "reserved",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Al principio es reservado.",
+          "vi": "Ban đầu anh ấy kín tiếng.",
+          "en": "He is reserved at first."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.testarudo",
+      "conceptId": "es-b2-testarudo",
+      "word": "testarudo",
+      "vi": "ngang ngạnh",
+      "en": "headstrong",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Mi abuelo es testarudo.",
+          "vi": "Ông tôi rất ngang.",
+          "en": "My grandad is headstrong."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.envidioso",
+      "conceptId": "es-b2-envidioso",
+      "word": "envidioso",
+      "vi": "hay ghen tị",
+      "en": "envious",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un poco envidioso.",
+          "vi": "Anh ta hơi đố kỵ.",
+          "en": "He is a bit envious."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.presumido",
+      "conceptId": "es-b2-presumido",
+      "word": "presumido",
+      "vi": "hay khoe, điệu",
+      "en": "vain",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es muy presumida con el pelo.",
+          "vi": "Cô ấy rất điệu mái tóc.",
+          "en": "She is very vain about her hair."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.arrogante",
+      "conceptId": "es-b2-arrogante",
+      "word": "arrogante",
+      "vi": "kiêu ngạo",
+      "en": "arrogant",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Su tono es arrogante.",
+          "vi": "Giọng điệu kiêu ngạo.",
+          "en": "His tone is arrogant."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.ingenuo",
+      "conceptId": "es-b2-ingenuo",
+      "word": "ingenuo",
+      "vi": "ngây thơ",
+      "en": "naive",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Fui demasiado ingenuo.",
+          "vi": "Tôi đã quá ngây thơ.",
+          "en": "I was too naive."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.astuto",
+      "conceptId": "es-b2-astuto",
+      "word": "astuto",
+      "vi": "khôn ngoan, láu",
+      "en": "shrewd",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El zorro es astuto.",
+          "vi": "Cáo rất khôn.",
+          "en": "The fox is cunning."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.sensatez",
+      "conceptId": "es-b2-sensatez",
+      "word": "sensatez",
+      "vi": "sự chín chắn",
+      "en": "good sense",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Actuó con sensatez.",
+          "vi": "Anh ấy xử sự chín chắn.",
+          "en": "He acted with good sense."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.sinceridad",
+      "conceptId": "es-b2-sinceridad",
+      "word": "sinceridad",
+      "vi": "sự thành thật",
+      "en": "sincerity",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Agradezco tu sinceridad.",
+          "vi": "Cảm ơn bạn đã thật lòng.",
+          "en": "I appreciate your honesty."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.lealtad",
+      "conceptId": "es-b2-lealtad",
+      "word": "lealtad",
+      "vi": "lòng trung thành",
+      "en": "loyalty",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La lealtad es importante.",
+          "vi": "Trung thành là quan trọng.",
+          "en": "Loyalty matters."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.complicidad",
+      "conceptId": "es-b2-complicidad",
+      "word": "complicidad",
+      "vi": "sự ăn ý",
+      "en": "complicity, rapport",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay mucha complicidad entre ellos.",
+          "vi": "Họ rất ăn ý.",
+          "en": "There's a real rapport between them."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.afinidad",
+      "conceptId": "es-b2-afinidad",
+      "word": "afinidad",
+      "vi": "sự hợp nhau",
+      "en": "affinity",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tenemos mucha afinidad.",
+          "vi": "Chúng tôi rất hợp.",
+          "en": "We have a lot in common."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.reconciliacion",
+      "conceptId": "es-b2-reconciliacion",
+      "word": "reconciliación",
+      "vi": "sự làm hòa",
+      "en": "reconciliation",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La reconciliación llegó pronto.",
+          "vi": "Làm hòa nhanh thôi.",
+          "en": "They soon made up."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.ruptura",
+      "conceptId": "es-b2-ruptura",
+      "word": "ruptura",
+      "vi": "sự chia tay",
+      "en": "break-up",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La ruptura fue dolorosa.",
+          "vi": "Chia tay đau lòng.",
+          "en": "The break-up was painful."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.congeniar",
+      "conceptId": "es-b2-congeniar",
+      "word": "congeniar",
+      "vi": "tâm đầu ý hợp",
+      "en": "to hit it off",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Congeniamos enseguida.",
+          "vi": "Chúng tôi hợp ngay.",
+          "en": "We hit it off at once."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "congenio",
+          "congenias",
+          "congenia",
+          "congeniamos",
+          "congeniáis",
+          "congenian"
+        ],
+        "indefinido": [
+          "congenié",
+          "congeniaste",
+          "congenió",
+          "congeniamos",
+          "congeniasteis",
+          "congeniaron"
+        ],
+        "imperfecto": [
+          "congeniaba",
+          "congeniabas",
+          "congeniaba",
+          "congeniábamos",
+          "congeniabais",
+          "congeniaban"
+        ],
+        "perfecto": [
+          "he congeniado",
+          "has congeniado",
+          "ha congeniado",
+          "hemos congeniado",
+          "habéis congeniado",
+          "han congeniado"
+        ],
+        "futuro": [
+          "congeniaré",
+          "congeniarás",
+          "congeniará",
+          "congeniaremos",
+          "congeniaréis",
+          "congeniarán"
+        ],
+        "condicional": [
+          "congeniaría",
+          "congeniarías",
+          "congeniaría",
+          "congeniaríamos",
+          "congeniaríais",
+          "congeniarían"
+        ],
+        "subjuntivo": [
+          "congenie",
+          "congenies",
+          "congenie",
+          "congeniemos",
+          "congeniéis",
+          "congenien"
+        ],
+        "imperfecto de subjuntivo": [
+          "congeniara",
+          "congeniaras",
+          "congeniara",
+          "congeniáramos",
+          "congeniarais",
+          "congeniaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera congeniado",
+          "hubieras congeniado",
+          "hubiera congeniado",
+          "hubiéramos congeniado",
+          "hubierais congeniado",
+          "hubieran congeniado"
+        ],
+        "condicional compuesto": [
+          "habría congeniado",
+          "habrías congeniado",
+          "habría congeniado",
+          "habríamos congeniado",
+          "habríais congeniado",
+          "habrían congeniado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.apreciar",
+      "conceptId": "es-b2-apreciar",
+      "word": "apreciar",
+      "vi": "quý trọng",
+      "en": "to appreciate",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Aprecio tu ayuda.",
+          "vi": "Tôi quý sự giúp đỡ.",
+          "en": "I value your help."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "aprecio",
+          "aprecias",
+          "aprecia",
+          "apreciamos",
+          "apreciáis",
+          "aprecian"
+        ],
+        "indefinido": [
+          "aprecié",
+          "apreciaste",
+          "apreció",
+          "apreciamos",
+          "apreciasteis",
+          "apreciaron"
+        ],
+        "imperfecto": [
+          "apreciaba",
+          "apreciabas",
+          "apreciaba",
+          "apreciábamos",
+          "apreciabais",
+          "apreciaban"
+        ],
+        "perfecto": [
+          "he apreciado",
+          "has apreciado",
+          "ha apreciado",
+          "hemos apreciado",
+          "habéis apreciado",
+          "han apreciado"
+        ],
+        "futuro": [
+          "apreciaré",
+          "apreciarás",
+          "apreciará",
+          "apreciaremos",
+          "apreciaréis",
+          "apreciarán"
+        ],
+        "condicional": [
+          "apreciaría",
+          "apreciarías",
+          "apreciaría",
+          "apreciaríamos",
+          "apreciaríais",
+          "apreciarían"
+        ],
+        "subjuntivo": [
+          "aprecie",
+          "aprecies",
+          "aprecie",
+          "apreciemos",
+          "apreciéis",
+          "aprecien"
+        ],
+        "imperfecto de subjuntivo": [
+          "apreciara",
+          "apreciaras",
+          "apreciara",
+          "apreciáramos",
+          "apreciarais",
+          "apreciaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera apreciado",
+          "hubieras apreciado",
+          "hubiera apreciado",
+          "hubiéramos apreciado",
+          "hubierais apreciado",
+          "hubieran apreciado"
+        ],
+        "condicional compuesto": [
+          "habría apreciado",
+          "habrías apreciado",
+          "habría apreciado",
+          "habríamos apreciado",
+          "habríais apreciado",
+          "habrían apreciado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.confiar",
+      "conceptId": "es-b2-confiar",
+      "word": "confiar",
+      "vi": "tin cậy",
+      "en": "to trust",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Puedes confiar en mí.",
+          "vi": "Bạn tin tôi được.",
+          "en": "You can trust me."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "confío",
+          "confías",
+          "confía",
+          "confiamos",
+          "confiáis",
+          "confían"
+        ],
+        "indefinido": [
+          "confié",
+          "confiaste",
+          "confió",
+          "confiamos",
+          "confiasteis",
+          "confiaron"
+        ],
+        "imperfecto": [
+          "confiaba",
+          "confiabas",
+          "confiaba",
+          "confiábamos",
+          "confiabais",
+          "confiaban"
+        ],
+        "perfecto": [
+          "he confiado",
+          "has confiado",
+          "ha confiado",
+          "hemos confiado",
+          "habéis confiado",
+          "han confiado"
+        ],
+        "futuro": [
+          "confiaré",
+          "confiarás",
+          "confiará",
+          "confiaremos",
+          "confiaréis",
+          "confiarán"
+        ],
+        "condicional": [
+          "confiaría",
+          "confiarías",
+          "confiaría",
+          "confiaríamos",
+          "confiaríais",
+          "confiarían"
+        ],
+        "subjuntivo": [
+          "confíe",
+          "confíes",
+          "confíe",
+          "confiemos",
+          "confiéis",
+          "confíen"
+        ],
+        "imperfecto de subjuntivo": [
+          "confiara",
+          "confiaras",
+          "confiara",
+          "confiáramos",
+          "confiarais",
+          "confiaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera confiado",
+          "hubieras confiado",
+          "hubiera confiado",
+          "hubiéramos confiado",
+          "hubierais confiado",
+          "hubieran confiado"
+        ],
+        "condicional compuesto": [
+          "habría confiado",
+          "habrías confiado",
+          "habría confiado",
+          "habríamos confiado",
+          "habríais confiado",
+          "habrían confiado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.traicionar",
+      "conceptId": "es-b2-traicionar",
+      "word": "traicionar",
+      "vi": "phản bội",
+      "en": "to betray",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Nunca traicionaría a un amigo.",
+          "vi": "Tôi không phản bạn.",
+          "en": "I would never betray a friend."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "traiciono",
+          "traicionas",
+          "traiciona",
+          "traicionamos",
+          "traicionáis",
+          "traicionan"
+        ],
+        "indefinido": [
+          "traicioné",
+          "traicionaste",
+          "traicionó",
+          "traicionamos",
+          "traicionasteis",
+          "traicionaron"
+        ],
+        "imperfecto": [
+          "traicionaba",
+          "traicionabas",
+          "traicionaba",
+          "traicionábamos",
+          "traicionabais",
+          "traicionaban"
+        ],
+        "perfecto": [
+          "he traicionado",
+          "has traicionado",
+          "ha traicionado",
+          "hemos traicionado",
+          "habéis traicionado",
+          "han traicionado"
+        ],
+        "futuro": [
+          "traicionaré",
+          "traicionarás",
+          "traicionará",
+          "traicionaremos",
+          "traicionaréis",
+          "traicionarán"
+        ],
+        "condicional": [
+          "traicionaría",
+          "traicionarías",
+          "traicionaría",
+          "traicionaríamos",
+          "traicionaríais",
+          "traicionarían"
+        ],
+        "subjuntivo": [
+          "traicione",
+          "traiciones",
+          "traicione",
+          "traicionemos",
+          "traicionéis",
+          "traicionen"
+        ],
+        "imperfecto de subjuntivo": [
+          "traicionara",
+          "traicionaras",
+          "traicionara",
+          "traicionáramos",
+          "traicionarais",
+          "traicionaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera traicionado",
+          "hubieras traicionado",
+          "hubiera traicionado",
+          "hubiéramos traicionado",
+          "hubierais traicionado",
+          "hubieran traicionado"
+        ],
+        "condicional compuesto": [
+          "habría traicionado",
+          "habrías traicionado",
+          "habría traicionado",
+          "habríamos traicionado",
+          "habríais traicionado",
+          "habrían traicionado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.ofender",
+      "conceptId": "es-b2-ofender",
+      "word": "ofender",
+      "vi": "xúc phạm",
+      "en": "to offend",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No quería ofenderte.",
+          "vi": "Tôi không cố ý xúc phạm.",
+          "en": "I didn't mean to offend you."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "ofendo",
+          "ofendes",
+          "ofende",
+          "ofendemos",
+          "ofendéis",
+          "ofenden"
+        ],
+        "indefinido": [
+          "ofendí",
+          "ofendiste",
+          "ofendió",
+          "ofendimos",
+          "ofendisteis",
+          "ofendieron"
+        ],
+        "imperfecto": [
+          "ofendía",
+          "ofendías",
+          "ofendía",
+          "ofendíamos",
+          "ofendíais",
+          "ofendían"
+        ],
+        "perfecto": [
+          "he ofendido",
+          "has ofendido",
+          "ha ofendido",
+          "hemos ofendido",
+          "habéis ofendido",
+          "han ofendido"
+        ],
+        "futuro": [
+          "ofenderé",
+          "ofenderás",
+          "ofenderá",
+          "ofenderemos",
+          "ofenderéis",
+          "ofenderán"
+        ],
+        "condicional": [
+          "ofendería",
+          "ofenderías",
+          "ofendería",
+          "ofenderíamos",
+          "ofenderíais",
+          "ofenderían"
+        ],
+        "subjuntivo": [
+          "ofenda",
+          "ofendas",
+          "ofenda",
+          "ofendamos",
+          "ofendáis",
+          "ofendan"
+        ],
+        "imperfecto de subjuntivo": [
+          "ofendiera",
+          "ofendieras",
+          "ofendiera",
+          "ofendiéramos",
+          "ofendierais",
+          "ofendieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera ofendido",
+          "hubieras ofendido",
+          "hubiera ofendido",
+          "hubiéramos ofendido",
+          "hubierais ofendido",
+          "hubieran ofendido"
+        ],
+        "condicional compuesto": [
+          "habría ofendido",
+          "habrías ofendido",
+          "habría ofendido",
+          "habríamos ofendido",
+          "habríais ofendido",
+          "habrían ofendido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.reprochar",
+      "conceptId": "es-b2-reprochar",
+      "word": "reprochar",
+      "vi": "trách móc",
+      "en": "to reproach",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No me reproches nada.",
+          "vi": "Đừng trách tôi.",
+          "en": "Don't reproach me."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "reprocho",
+          "reprochas",
+          "reprocha",
+          "reprochamos",
+          "reprocháis",
+          "reprochan"
+        ],
+        "indefinido": [
+          "reproché",
+          "reprochaste",
+          "reprochó",
+          "reprochamos",
+          "reprochasteis",
+          "reprocharon"
+        ],
+        "imperfecto": [
+          "reprochaba",
+          "reprochabas",
+          "reprochaba",
+          "reprochábamos",
+          "reprochabais",
+          "reprochaban"
+        ],
+        "perfecto": [
+          "he reprochado",
+          "has reprochado",
+          "ha reprochado",
+          "hemos reprochado",
+          "habéis reprochado",
+          "han reprochado"
+        ],
+        "futuro": [
+          "reprocharé",
+          "reprocharás",
+          "reprochará",
+          "reprocharemos",
+          "reprocharéis",
+          "reprocharán"
+        ],
+        "condicional": [
+          "reprocharía",
+          "reprocharías",
+          "reprocharía",
+          "reprocharíamos",
+          "reprocharíais",
+          "reprocharían"
+        ],
+        "subjuntivo": [
+          "reproche",
+          "reproches",
+          "reproche",
+          "reprochemos",
+          "reprochéis",
+          "reprochen"
+        ],
+        "imperfecto de subjuntivo": [
+          "reprochara",
+          "reprocharas",
+          "reprochara",
+          "reprocháramos",
+          "reprocharais",
+          "reprocharan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera reprochado",
+          "hubieras reprochado",
+          "hubiera reprochado",
+          "hubiéramos reprochado",
+          "hubierais reprochado",
+          "hubieran reprochado"
+        ],
+        "condicional compuesto": [
+          "habría reprochado",
+          "habrías reprochado",
+          "habría reprochado",
+          "habríamos reprochado",
+          "habríais reprochado",
+          "habrían reprochado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.enemistarse",
+      "conceptId": "es-b2-enemistarse",
+      "word": "enemistarse",
+      "vi": "thành thù địch",
+      "en": "to fall out",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Se enemistaron por dinero.",
+          "vi": "Họ thù nhau vì tiền.",
+          "en": "They fell out over money."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me enemisto",
+          "te enemistas",
+          "se enemista",
+          "nos enemistamos",
+          "os enemistáis",
+          "se enemistan"
+        ],
+        "indefinido": [
+          "me enemisté",
+          "te enemistaste",
+          "se enemistó",
+          "nos enemistamos",
+          "os enemistasteis",
+          "se enemistaron"
+        ],
+        "imperfecto": [
+          "me enemistaba",
+          "te enemistabas",
+          "se enemistaba",
+          "nos enemistábamos",
+          "os enemistabais",
+          "se enemistaban"
+        ],
+        "perfecto": [
+          "me he enemistado",
+          "te has enemistado",
+          "se ha enemistado",
+          "nos hemos enemistado",
+          "os habéis enemistado",
+          "se han enemistado"
+        ],
+        "futuro": [
+          "me enemistaré",
+          "te enemistarás",
+          "se enemistará",
+          "nos enemistaremos",
+          "os enemistaréis",
+          "se enemistarán"
+        ],
+        "condicional": [
+          "me enemistaría",
+          "te enemistarías",
+          "se enemistaría",
+          "nos enemistaríamos",
+          "os enemistaríais",
+          "se enemistarían"
+        ],
+        "subjuntivo": [
+          "me enemiste",
+          "te enemistes",
+          "se enemiste",
+          "nos enemistemos",
+          "os enemistéis",
+          "se enemisten"
+        ],
+        "imperfecto de subjuntivo": [
+          "me enemistara",
+          "te enemistaras",
+          "se enemistara",
+          "nos enemistáramos",
+          "os enemistarais",
+          "se enemistaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera enemistado",
+          "te hubieras enemistado",
+          "se hubiera enemistado",
+          "nos hubiéramos enemistado",
+          "os hubierais enemistado",
+          "se hubieran enemistado"
+        ],
+        "condicional compuesto": [
+          "me habría enemistado",
+          "te habrías enemistado",
+          "se habría enemistado",
+          "nos habríamos enemistado",
+          "os habríais enemistado",
+          "se habrían enemistado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.distanciarse",
+      "conceptId": "es-b2-distanciarse",
+      "word": "distanciarse",
+      "vi": "xa cách dần",
+      "en": "to drift apart",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Nos hemos distanciado.",
+          "vi": "Chúng tôi đã xa nhau.",
+          "en": "We have drifted apart."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me distancio",
+          "te distancias",
+          "se distancia",
+          "nos distanciamos",
+          "os distanciáis",
+          "se distancian"
+        ],
+        "indefinido": [
+          "me distancié",
+          "te distanciaste",
+          "se distanció",
+          "nos distanciamos",
+          "os distanciasteis",
+          "se distanciaron"
+        ],
+        "imperfecto": [
+          "me distanciaba",
+          "te distanciabas",
+          "se distanciaba",
+          "nos distanciábamos",
+          "os distanciabais",
+          "se distanciaban"
+        ],
+        "perfecto": [
+          "me he distanciado",
+          "te has distanciado",
+          "se ha distanciado",
+          "nos hemos distanciado",
+          "os habéis distanciado",
+          "se han distanciado"
+        ],
+        "futuro": [
+          "me distanciaré",
+          "te distanciarás",
+          "se distanciará",
+          "nos distanciaremos",
+          "os distanciaréis",
+          "se distanciarán"
+        ],
+        "condicional": [
+          "me distanciaría",
+          "te distanciarías",
+          "se distanciaría",
+          "nos distanciaríamos",
+          "os distanciaríais",
+          "se distanciarían"
+        ],
+        "subjuntivo": [
+          "me distancie",
+          "te distancies",
+          "se distancie",
+          "nos distanciemos",
+          "os distanciéis",
+          "se distancien"
+        ],
+        "imperfecto de subjuntivo": [
+          "me distanciara",
+          "te distanciaras",
+          "se distanciara",
+          "nos distanciáramos",
+          "os distanciarais",
+          "se distanciaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera distanciado",
+          "te hubieras distanciado",
+          "se hubiera distanciado",
+          "nos hubiéramos distanciado",
+          "os hubierais distanciado",
+          "se hubieran distanciado"
+        ],
+        "condicional compuesto": [
+          "me habría distanciado",
+          "te habrías distanciado",
+          "se habría distanciado",
+          "nos habríamos distanciado",
+          "os habríais distanciado",
+          "se habrían distanciado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.mudar",
+      "conceptId": "zh-gaibian",
+      "word": "mudar",
+      "vi": "đổi, thay",
+      "en": "to change",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El tiempo muda las cosas.",
+          "vi": "Thời gian đổi mọi thứ.",
+          "en": "Time changes things."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "mudo",
+          "mudas",
+          "muda",
+          "mudamos",
+          "mudáis",
+          "mudan"
+        ],
+        "indefinido": [
+          "mudé",
+          "mudaste",
+          "mudó",
+          "mudamos",
+          "mudasteis",
+          "mudaron"
+        ],
+        "imperfecto": [
+          "mudaba",
+          "mudabas",
+          "mudaba",
+          "mudábamos",
+          "mudabais",
+          "mudaban"
+        ],
+        "perfecto": [
+          "he mudado",
+          "has mudado",
+          "ha mudado",
+          "hemos mudado",
+          "habéis mudado",
+          "han mudado"
+        ],
+        "futuro": [
+          "mudaré",
+          "mudarás",
+          "mudará",
+          "mudaremos",
+          "mudaréis",
+          "mudarán"
+        ],
+        "condicional": [
+          "mudaría",
+          "mudarías",
+          "mudaría",
+          "mudaríamos",
+          "mudaríais",
+          "mudarían"
+        ],
+        "subjuntivo": [
+          "mude",
+          "mudes",
+          "mude",
+          "mudemos",
+          "mudéis",
+          "muden"
+        ],
+        "imperfecto de subjuntivo": [
+          "mudara",
+          "mudaras",
+          "mudara",
+          "mudáramos",
+          "mudarais",
+          "mudaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera mudado",
+          "hubieras mudado",
+          "hubiera mudado",
+          "hubiéramos mudado",
+          "hubierais mudado",
+          "hubieran mudado"
+        ],
+        "condicional compuesto": [
+          "habría mudado",
+          "habrías mudado",
+          "habría mudado",
+          "habríamos mudado",
+          "habríais mudado",
+          "habrían mudado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.echar-una-mano",
+      "conceptId": "es-b2-echar-una-mano",
+      "word": "echar una mano",
+      "vi": "giúp một tay",
+      "en": "to lend a hand",
+      "pos": "phrase",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "¿Me echas una mano?",
+          "vi": "Giúp tôi một tay nhé?",
+          "en": "Can you give me a hand?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.meter-la-pata",
+      "conceptId": "es-b2-meter-la-pata",
+      "word": "meter la pata",
+      "vi": "lỡ lời, làm hỏng",
+      "en": "to put your foot in it",
+      "pos": "phrase",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "He metido la pata.",
+          "vi": "Tôi lỡ rồi.",
+          "en": "I've put my foot in it."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.tomar-el-pelo",
+      "conceptId": "es-b2-tomar-el-pelo",
+      "word": "tomar el pelo",
+      "vi": "trêu, lừa",
+      "en": "to pull someone's leg",
+      "pos": "phrase",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Me estás tomando el pelo.",
+          "vi": "Bạn đang trêu tôi.",
+          "en": "You're pulling my leg."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.ser-un-encanto",
+      "conceptId": "es-b2-ser-un-encanto",
+      "word": "ser un encanto",
+      "vi": "dễ thương",
+      "en": "to be lovely",
+      "pos": "phrase",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tu abuela es un encanto.",
+          "vi": "Bà bạn dễ thương quá.",
+          "en": "Your gran is lovely."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.tener-don-de-gentes",
+      "conceptId": "es-b2-tener-don-de-gentes",
+      "word": "tener don de gentes",
+      "vi": "khéo giao tiếp",
+      "en": "to be good with people",
+      "pos": "phrase",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tiene don de gentes.",
+          "vi": "Cô ấy khéo giao tiếp.",
+          "en": "She is good with people."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.cascarrabias",
+      "conceptId": "es-b2-cascarrabias",
+      "word": "cascarrabias",
+      "vi": "người hay cáu",
+      "en": "grumpy",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El vecino es un cascarrabias.",
+          "vi": "Ông hàng xóm hay cáu.",
+          "en": "The neighbour is a grump."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.atento",
+      "conceptId": "es-b2-atento",
+      "word": "atento",
+      "vi": "chu đáo",
+      "en": "attentive, considerate",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es muy atento con todos.",
+          "vi": "Anh ấy chu đáo với mọi người.",
+          "en": "He is considerate to everyone."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.intransigente",
+      "conceptId": "es-b2-intransigente",
+      "word": "intransigente",
+      "vi": "không nhân nhượng",
+      "en": "uncompromising",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es intransigente con la puntualidad.",
+          "vi": "Ông ấy cứng nhắc giờ giấc.",
+          "en": "He is strict about punctuality."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.dominante",
+      "conceptId": "es-b2-dominante",
+      "word": "dominante",
+      "vi": "thích kiểm soát",
+      "en": "domineering",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tiene un carácter dominante.",
+          "vi": "Tính thích áp đặt.",
+          "en": "She has a domineering character."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.sumiso",
+      "conceptId": "es-b2-sumiso",
+      "word": "sumiso",
+      "vi": "phục tùng",
+      "en": "submissive",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No quiero un perro sumiso.",
+          "vi": "Tôi không cần chó phục tùng.",
+          "en": "I don't want a submissive dog."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.infantil",
+      "conceptId": "es-b2-infantil",
+      "word": "infantil",
+      "vi": "trẻ con",
+      "en": "childish, children's",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Fue una reacción infantil.",
+          "vi": "Phản ứng trẻ con.",
+          "en": "It was a childish reaction."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.afectuoso",
+      "conceptId": "es-b2-afectuoso",
+      "word": "afectuoso",
+      "vi": "trìu mến",
+      "en": "affectionate",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un niño afectuoso.",
+          "vi": "Đứa bé tình cảm.",
+          "en": "He is an affectionate child."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.antipatico",
+      "conceptId": "es-b2-antipatico",
+      "word": "antipático",
+      "vi": "khó ưa",
+      "en": "unfriendly",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El camarero fue antipático.",
+          "vi": "Anh bồi khó ưa.",
+          "en": "The waiter was unfriendly."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.borde",
+      "conceptId": "es-b2-borde",
+      "word": "borde",
+      "vi": "cộc lốc",
+      "en": "rude, surly",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No seas borde.",
+          "vi": "Đừng cộc lốc thế.",
+          "en": "Don't be so rude."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.cursi",
+      "conceptId": "es-b2-cursi",
+      "word": "cursi",
+      "vi": "sến",
+      "en": "corny, affected",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La canción es muy cursi.",
+          "vi": "Bài hát sến quá.",
+          "en": "The song is very corny."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.hipocrita",
+      "conceptId": "es-b2-hipocrita",
+      "word": "hipócrita",
+      "vi": "đạo đức giả",
+      "en": "hypocritical",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Me parece hipócrita.",
+          "vi": "Tôi thấy giả tạo.",
+          "en": "I find it hypocritical."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.chismoso",
+      "conceptId": "es-b2-chismoso",
+      "word": "chismoso",
+      "vi": "hay buôn chuyện",
+      "en": "gossipy",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Mi vecina es chismosa.",
+          "vi": "Hàng xóm hay hóng chuyện.",
+          "en": "My neighbour is a gossip."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.altruista",
+      "conceptId": "es-b2-altruista",
+      "word": "altruista",
+      "vi": "vị tha",
+      "en": "altruistic",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Fue un gesto altruista.",
+          "vi": "Một cử chỉ vị tha.",
+          "en": "It was an altruistic gesture."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.impulsivo",
+      "conceptId": "es-b2-impulsivo",
+      "word": "impulsivo",
+      "vi": "bốc đồng",
+      "en": "impulsive",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es muy impulsivo al comprar.",
+          "vi": "Mua sắm rất bốc đồng.",
+          "en": "He is an impulsive shopper."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.prudente",
+      "conceptId": "es-b2-prudente",
+      "word": "prudente",
+      "vi": "thận trọng",
+      "en": "prudent",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Sé prudente al volante.",
+          "vi": "Lái xe cẩn thận.",
+          "en": "Be careful at the wheel."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.cauto",
+      "conceptId": "es-b2-cauto",
+      "word": "cauto",
+      "vi": "dè chừng",
+      "en": "cautious",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los inversores están cautos.",
+          "vi": "Nhà đầu tư dè dặt.",
+          "en": "Investors are cautious."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.atrevido",
+      "conceptId": "es-b2-atrevido",
+      "word": "atrevido",
+      "vi": "táo bạo",
+      "en": "daring",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Lleva un vestido atrevido.",
+          "vi": "Mặc váy táo bạo.",
+          "en": "She is wearing a daring dress."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.miedoso",
+      "conceptId": "es-b2-miedoso",
+      "word": "miedoso",
+      "vi": "nhát",
+      "en": "fearful",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El perro es miedoso.",
+          "vi": "Con chó nhát.",
+          "en": "The dog is timid."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.inconstante",
+      "conceptId": "es-b2-inconstante",
+      "word": "inconstante",
+      "vi": "không bền chí",
+      "en": "inconstant",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Soy inconstante con el gimnasio.",
+          "vi": "Tôi tập gym thất thường.",
+          "en": "I'm erratic about the gym."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.susceptible",
+      "conceptId": "es-b2-susceptible",
+      "word": "susceptible",
+      "vi": "dễ tự ái",
+      "en": "touchy",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hoy está muy susceptible.",
+          "vi": "Hôm nay dễ tự ái.",
+          "en": "He is very touchy today."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.rencoroso",
+      "conceptId": "es-b2-rencoroso",
+      "word": "rencoroso",
+      "vi": "thù dai",
+      "en": "resentful",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No soy rencorosa.",
+          "vi": "Tôi không thù dai.",
+          "en": "I don't hold grudges."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.vengativo",
+      "conceptId": "es-b2-vengativo",
+      "word": "vengativo",
+      "vi": "hay trả thù",
+      "en": "vengeful",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El villano es vengativo.",
+          "vi": "Kẻ phản diện thích báo thù.",
+          "en": "The villain is vengeful."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.cabezota",
+      "conceptId": "es-b2-cabezota",
+      "word": "cabezota",
+      "vi": "cứng đầu",
+      "en": "pig-headed",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "¡Qué cabezota eres!",
+          "vi": "Bạn cứng đầu thật!",
+          "en": "You're so pig-headed!"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.chulo",
+      "conceptId": "es-b2-chulo",
+      "word": "chulo",
+      "vi": "vênh váo; đẹp (khẩu ngữ)",
+      "en": "cocky; cool",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Se pone chulo con sus amigos.",
+          "vi": "Cậu ta vênh váo với bạn.",
+          "en": "He gets cocky with his friends."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.pesado",
+      "conceptId": "es-b2-pesado",
+      "word": "pesado",
+      "vi": "phiền; nặng",
+      "en": "annoying; heavy",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Mi hermano es muy pesado.",
+          "vi": "Em tôi phiền quá.",
+          "en": "My brother is a real pain."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.majo",
+      "conceptId": "es-b2-majo",
+      "word": "majo",
+      "vi": "dễ mến",
+      "en": "nice",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tus padres son muy majos.",
+          "vi": "Bố mẹ bạn dễ mến.",
+          "en": "Your parents are lovely."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.gracioso",
+      "conceptId": "zh-haoxiao",
+      "word": "gracioso",
+      "vi": "vui tính",
+      "en": "funny",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El niño es muy gracioso.",
+          "vi": "Bé rất vui.",
+          "en": "The boy is very funny."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.ocurrente",
+      "conceptId": "es-b2-ocurrente",
+      "word": "ocurrente",
+      "vi": "ứng đối nhanh, dí dỏm",
+      "en": "witty",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tiene respuestas ocurrentes.",
+          "vi": "Đối đáp dí dỏm.",
+          "en": "She gives witty answers."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.mentiroso",
+      "conceptId": "es-b2-mentiroso",
+      "word": "mentiroso",
+      "vi": "hay nói dối",
+      "en": "lying, liar",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No me llames mentirosa.",
+          "vi": "Đừng gọi tôi là đồ dối trá.",
+          "en": "Don't call me a liar."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.franco",
+      "conceptId": "es-b2-franco",
+      "word": "franco",
+      "vi": "thẳng thắn",
+      "en": "frank",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Voy a ser franco contigo.",
+          "vi": "Tôi sẽ nói thẳng.",
+          "en": "I'll be frank with you."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.desconfiado",
+      "conceptId": "es-b2-desconfiado",
+      "word": "desconfiado",
+      "vi": "đa nghi",
+      "en": "distrustful",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es desconfiado con los extraños.",
+          "vi": "Dè chừng người lạ.",
+          "en": "He is wary of strangers."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.credulo",
+      "conceptId": "es-b2-credulo",
+      "word": "crédulo",
+      "vi": "cả tin",
+      "en": "gullible",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No seas tan crédulo.",
+          "vi": "Đừng cả tin thế.",
+          "en": "Don't be so gullible."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.apego",
+      "conceptId": "es-b2-apego",
+      "word": "apego",
+      "vi": "sự quyến luyến",
+      "en": "attachment",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Siente apego a su barrio.",
+          "vi": "Cô ấy gắn bó với khu phố.",
+          "en": "She is attached to her neighbourhood."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.rivalidad",
+      "conceptId": "es-b2-rivalidad",
+      "word": "rivalidad",
+      "vi": "sự ganh đua",
+      "en": "rivalry",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay rivalidad entre hermanos.",
+          "vi": "Anh em ganh nhau.",
+          "en": "There is sibling rivalry."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.chisme",
+      "conceptId": "es-b2-chisme",
+      "word": "chisme",
+      "vi": "chuyện đồn; đồ lặt vặt",
+      "en": "gossip; gadget",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No me gustan los chismes.",
+          "vi": "Tôi không thích chuyện đồn.",
+          "en": "I don't like gossip."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.bronca",
+      "conceptId": "es-b2-bronca",
+      "word": "bronca",
+      "vi": "trận mắng, cãi",
+      "en": "telling-off, row",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Me echaron una bronca.",
+          "vi": "Tôi bị mắng một trận.",
+          "en": "I got a telling-off."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.mosquearse",
+      "conceptId": "es-b2-mosquearse",
+      "word": "mosquearse",
+      "vi": "phật ý",
+      "en": "to get miffed",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Se mosqueó por la broma.",
+          "vi": "Anh ấy phật ý vì câu đùa.",
+          "en": "He got miffed at the joke."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me mosqueo",
+          "te mosqueas",
+          "se mosquea",
+          "nos mosqueamos",
+          "os mosqueáis",
+          "se mosquean"
+        ],
+        "indefinido": [
+          "me mosqueé",
+          "te mosqueaste",
+          "se mosqueó",
+          "nos mosqueamos",
+          "os mosqueasteis",
+          "se mosquearon"
+        ],
+        "imperfecto": [
+          "me mosqueaba",
+          "te mosqueabas",
+          "se mosqueaba",
+          "nos mosqueábamos",
+          "os mosqueabais",
+          "se mosqueaban"
+        ],
+        "perfecto": [
+          "me he mosqueado",
+          "te has mosqueado",
+          "se ha mosqueado",
+          "nos hemos mosqueado",
+          "os habéis mosqueado",
+          "se han mosqueado"
+        ],
+        "futuro": [
+          "me mosquearé",
+          "te mosquearás",
+          "se mosqueará",
+          "nos mosquearemos",
+          "os mosquearéis",
+          "se mosquearán"
+        ],
+        "condicional": [
+          "me mosquearía",
+          "te mosquearías",
+          "se mosquearía",
+          "nos mosquearíamos",
+          "os mosquearíais",
+          "se mosquearían"
+        ],
+        "subjuntivo": [
+          "me mosquee",
+          "te mosquees",
+          "se mosquee",
+          "nos mosqueemos",
+          "os mosqueéis",
+          "se mosqueen"
+        ],
+        "imperfecto de subjuntivo": [
+          "me mosqueara",
+          "te mosquearas",
+          "se mosqueara",
+          "nos mosqueáramos",
+          "os mosquearais",
+          "se mosquearan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera mosqueado",
+          "te hubieras mosqueado",
+          "se hubiera mosqueado",
+          "nos hubiéramos mosqueado",
+          "os hubierais mosqueado",
+          "se hubieran mosqueado"
+        ],
+        "condicional compuesto": [
+          "me habría mosqueado",
+          "te habrías mosqueado",
+          "se habría mosqueado",
+          "nos habríamos mosqueado",
+          "os habríais mosqueado",
+          "se habrían mosqueado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.picarse",
+      "conceptId": "es-b2-picarse",
+      "word": "picarse",
+      "vi": "tự ái; bị chua",
+      "en": "to get offended",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Se pica cuando pierde.",
+          "vi": "Thua là tự ái.",
+          "en": "He gets sore when he loses."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me pico",
+          "te picas",
+          "se pica",
+          "nos picamos",
+          "os picáis",
+          "se pican"
+        ],
+        "indefinido": [
+          "me piqué",
+          "te picaste",
+          "se picó",
+          "nos picamos",
+          "os picasteis",
+          "se picaron"
+        ],
+        "imperfecto": [
+          "me picaba",
+          "te picabas",
+          "se picaba",
+          "nos picábamos",
+          "os picabais",
+          "se picaban"
+        ],
+        "perfecto": [
+          "me he picado",
+          "te has picado",
+          "se ha picado",
+          "nos hemos picado",
+          "os habéis picado",
+          "se han picado"
+        ],
+        "futuro": [
+          "me picaré",
+          "te picarás",
+          "se picará",
+          "nos picaremos",
+          "os picaréis",
+          "se picarán"
+        ],
+        "condicional": [
+          "me picaría",
+          "te picarías",
+          "se picaría",
+          "nos picaríamos",
+          "os picaríais",
+          "se picarían"
+        ],
+        "subjuntivo": [
+          "me pique",
+          "te piques",
+          "se pique",
+          "nos piquemos",
+          "os piquéis",
+          "se piquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "me picara",
+          "te picaras",
+          "se picara",
+          "nos picáramos",
+          "os picarais",
+          "se picaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera picado",
+          "te hubieras picado",
+          "se hubiera picado",
+          "nos hubiéramos picado",
+          "os hubierais picado",
+          "se hubieran picado"
+        ],
+        "condicional compuesto": [
+          "me habría picado",
+          "te habrías picado",
+          "se habría picado",
+          "nos habríamos picado",
+          "os habríais picado",
+          "se habrían picado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.hartarse",
+      "conceptId": "es-b2-hartarse",
+      "word": "hartarse",
+      "vi": "chán ngấy",
+      "en": "to get fed up",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Me harté de esperar.",
+          "vi": "Tôi chán đợi.",
+          "en": "I got fed up with waiting."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me harto",
+          "te hartas",
+          "se harta",
+          "nos hartamos",
+          "os hartáis",
+          "se hartan"
+        ],
+        "indefinido": [
+          "me harté",
+          "te hartaste",
+          "se hartó",
+          "nos hartamos",
+          "os hartasteis",
+          "se hartaron"
+        ],
+        "imperfecto": [
+          "me hartaba",
+          "te hartabas",
+          "se hartaba",
+          "nos hartábamos",
+          "os hartabais",
+          "se hartaban"
+        ],
+        "perfecto": [
+          "me he hartado",
+          "te has hartado",
+          "se ha hartado",
+          "nos hemos hartado",
+          "os habéis hartado",
+          "se han hartado"
+        ],
+        "futuro": [
+          "me hartaré",
+          "te hartarás",
+          "se hartará",
+          "nos hartaremos",
+          "os hartaréis",
+          "se hartarán"
+        ],
+        "condicional": [
+          "me hartaría",
+          "te hartarías",
+          "se hartaría",
+          "nos hartaríamos",
+          "os hartaríais",
+          "se hartarían"
+        ],
+        "subjuntivo": [
+          "me harte",
+          "te hartes",
+          "se harte",
+          "nos hartemos",
+          "os hartéis",
+          "se harten"
+        ],
+        "imperfecto de subjuntivo": [
+          "me hartara",
+          "te hartaras",
+          "se hartara",
+          "nos hartáramos",
+          "os hartarais",
+          "se hartaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera hartado",
+          "te hubieras hartado",
+          "se hubiera hartado",
+          "nos hubiéramos hartado",
+          "os hubierais hartado",
+          "se hubieran hartado"
+        ],
+        "condicional compuesto": [
+          "me habría hartado",
+          "te habrías hartado",
+          "se habría hartado",
+          "nos habríamos hartado",
+          "os habríais hartado",
+          "se habrían hartado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.aguantar",
+      "conceptId": "es-b2-aguantar",
+      "word": "aguantar",
+      "vi": "chịu đựng",
+      "en": "to put up with",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No aguanto el ruido.",
+          "vi": "Tôi không chịu nổi ồn.",
+          "en": "I can't stand the noise."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "aguanto",
+          "aguantas",
+          "aguanta",
+          "aguantamos",
+          "aguantáis",
+          "aguantan"
+        ],
+        "indefinido": [
+          "aguanté",
+          "aguantaste",
+          "aguantó",
+          "aguantamos",
+          "aguantasteis",
+          "aguantaron"
+        ],
+        "imperfecto": [
+          "aguantaba",
+          "aguantabas",
+          "aguantaba",
+          "aguantábamos",
+          "aguantabais",
+          "aguantaban"
+        ],
+        "perfecto": [
+          "he aguantado",
+          "has aguantado",
+          "ha aguantado",
+          "hemos aguantado",
+          "habéis aguantado",
+          "han aguantado"
+        ],
+        "futuro": [
+          "aguantaré",
+          "aguantarás",
+          "aguantará",
+          "aguantaremos",
+          "aguantaréis",
+          "aguantarán"
+        ],
+        "condicional": [
+          "aguantaría",
+          "aguantarías",
+          "aguantaría",
+          "aguantaríamos",
+          "aguantaríais",
+          "aguantarían"
+        ],
+        "subjuntivo": [
+          "aguante",
+          "aguantes",
+          "aguante",
+          "aguantemos",
+          "aguantéis",
+          "aguanten"
+        ],
+        "imperfecto de subjuntivo": [
+          "aguantara",
+          "aguantaras",
+          "aguantara",
+          "aguantáramos",
+          "aguantarais",
+          "aguantaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera aguantado",
+          "hubieras aguantado",
+          "hubiera aguantado",
+          "hubiéramos aguantado",
+          "hubierais aguantado",
+          "hubieran aguantado"
+        ],
+        "condicional compuesto": [
+          "habría aguantado",
+          "habrías aguantado",
+          "habría aguantado",
+          "habríamos aguantado",
+          "habríais aguantado",
+          "habrían aguantado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.soportar",
+      "conceptId": "es-b2-soportar",
+      "word": "soportar",
+      "vi": "chịu nổi",
+      "en": "to bear",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No soporta las mentiras.",
+          "vi": "Cô ấy không chịu được dối trá.",
+          "en": "She can't bear lies."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "soporto",
+          "soportas",
+          "soporta",
+          "soportamos",
+          "soportáis",
+          "soportan"
+        ],
+        "indefinido": [
+          "soporté",
+          "soportaste",
+          "soportó",
+          "soportamos",
+          "soportasteis",
+          "soportaron"
+        ],
+        "imperfecto": [
+          "soportaba",
+          "soportabas",
+          "soportaba",
+          "soportábamos",
+          "soportabais",
+          "soportaban"
+        ],
+        "perfecto": [
+          "he soportado",
+          "has soportado",
+          "ha soportado",
+          "hemos soportado",
+          "habéis soportado",
+          "han soportado"
+        ],
+        "futuro": [
+          "soportaré",
+          "soportarás",
+          "soportará",
+          "soportaremos",
+          "soportaréis",
+          "soportarán"
+        ],
+        "condicional": [
+          "soportaría",
+          "soportarías",
+          "soportaría",
+          "soportaríamos",
+          "soportaríais",
+          "soportarían"
+        ],
+        "subjuntivo": [
+          "soporte",
+          "soportes",
+          "soporte",
+          "soportemos",
+          "soportéis",
+          "soporten"
+        ],
+        "imperfecto de subjuntivo": [
+          "soportara",
+          "soportaras",
+          "soportara",
+          "soportáramos",
+          "soportarais",
+          "soportaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera soportado",
+          "hubieras soportado",
+          "hubiera soportado",
+          "hubiéramos soportado",
+          "hubierais soportado",
+          "hubieran soportado"
+        ],
+        "condicional compuesto": [
+          "habría soportado",
+          "habrías soportado",
+          "habría soportado",
+          "habríamos soportado",
+          "habríais soportado",
+          "habrían soportado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.defraudar",
+      "conceptId": "es-b2-defraudar",
+      "word": "defraudar",
+      "vi": "phụ lòng; gian lận",
+      "en": "to let down; to defraud",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No quiso defraudar a sus fans.",
+          "vi": "Anh ấy không muốn phụ lòng người hâm mộ.",
+          "en": "He didn't want to let his fans down."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "defraudo",
+          "defraudas",
+          "defrauda",
+          "defraudamos",
+          "defraudáis",
+          "defraudan"
+        ],
+        "indefinido": [
+          "defraudé",
+          "defraudaste",
+          "defraudó",
+          "defraudamos",
+          "defraudasteis",
+          "defraudaron"
+        ],
+        "imperfecto": [
+          "defraudaba",
+          "defraudabas",
+          "defraudaba",
+          "defraudábamos",
+          "defraudabais",
+          "defraudaban"
+        ],
+        "perfecto": [
+          "he defraudado",
+          "has defraudado",
+          "ha defraudado",
+          "hemos defraudado",
+          "habéis defraudado",
+          "han defraudado"
+        ],
+        "futuro": [
+          "defraudaré",
+          "defraudarás",
+          "defraudará",
+          "defraudaremos",
+          "defraudaréis",
+          "defraudarán"
+        ],
+        "condicional": [
+          "defraudaría",
+          "defraudarías",
+          "defraudaría",
+          "defraudaríamos",
+          "defraudaríais",
+          "defraudarían"
+        ],
+        "subjuntivo": [
+          "defraude",
+          "defraudes",
+          "defraude",
+          "defraudemos",
+          "defraudéis",
+          "defrauden"
+        ],
+        "imperfecto de subjuntivo": [
+          "defraudara",
+          "defraudaras",
+          "defraudara",
+          "defraudáramos",
+          "defraudarais",
+          "defraudaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera defraudado",
+          "hubieras defraudado",
+          "hubiera defraudado",
+          "hubiéramos defraudado",
+          "hubierais defraudado",
+          "hubieran defraudado"
+        ],
+        "condicional compuesto": [
+          "habría defraudado",
+          "habrías defraudado",
+          "habría defraudado",
+          "habríamos defraudado",
+          "habríais defraudado",
+          "habrían defraudado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.halagar",
+      "conceptId": "es-b2-halagar",
+      "word": "halagar",
+      "vi": "khen lấy lòng",
+      "en": "to flatter",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Me halaga tu invitación.",
+          "vi": "Được mời tôi lấy làm vinh dự.",
+          "en": "I'm flattered by your invitation."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "halago",
+          "halagas",
+          "halaga",
+          "halagamos",
+          "halagáis",
+          "halagan"
+        ],
+        "indefinido": [
+          "halagué",
+          "halagaste",
+          "halagó",
+          "halagamos",
+          "halagasteis",
+          "halagaron"
+        ],
+        "imperfecto": [
+          "halagaba",
+          "halagabas",
+          "halagaba",
+          "halagábamos",
+          "halagabais",
+          "halagaban"
+        ],
+        "perfecto": [
+          "he halagado",
+          "has halagado",
+          "ha halagado",
+          "hemos halagado",
+          "habéis halagado",
+          "han halagado"
+        ],
+        "futuro": [
+          "halagaré",
+          "halagarás",
+          "halagará",
+          "halagaremos",
+          "halagaréis",
+          "halagarán"
+        ],
+        "condicional": [
+          "halagaría",
+          "halagarías",
+          "halagaría",
+          "halagaríamos",
+          "halagaríais",
+          "halagarían"
+        ],
+        "subjuntivo": [
+          "halague",
+          "halagues",
+          "halague",
+          "halaguemos",
+          "halaguéis",
+          "halaguen"
+        ],
+        "imperfecto de subjuntivo": [
+          "halagara",
+          "halagaras",
+          "halagara",
+          "halagáramos",
+          "halagarais",
+          "halagaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera halagado",
+          "hubieras halagado",
+          "hubiera halagado",
+          "hubiéramos halagado",
+          "hubierais halagado",
+          "hubieran halagado"
+        ],
+        "condicional compuesto": [
+          "habría halagado",
+          "habrías halagado",
+          "habría halagado",
+          "habríamos halagado",
+          "habríais halagado",
+          "habrían halagado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.presumir",
+      "conceptId": "es-b2-presumir",
+      "word": "presumir",
+      "vi": "khoe",
+      "en": "to show off",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Presume de coche nuevo.",
+          "vi": "Khoe xe mới.",
+          "en": "He shows off his new car."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "presumo",
+          "presumes",
+          "presume",
+          "presumimos",
+          "presumís",
+          "presumen"
+        ],
+        "indefinido": [
+          "presumí",
+          "presumiste",
+          "presumió",
+          "presumimos",
+          "presumisteis",
+          "presumieron"
+        ],
+        "imperfecto": [
+          "presumía",
+          "presumías",
+          "presumía",
+          "presumíamos",
+          "presumíais",
+          "presumían"
+        ],
+        "perfecto": [
+          "he presumido",
+          "has presumido",
+          "ha presumido",
+          "hemos presumido",
+          "habéis presumido",
+          "han presumido"
+        ],
+        "futuro": [
+          "presumiré",
+          "presumirás",
+          "presumirá",
+          "presumiremos",
+          "presumiréis",
+          "presumirán"
+        ],
+        "condicional": [
+          "presumiría",
+          "presumirías",
+          "presumiría",
+          "presumiríamos",
+          "presumiríais",
+          "presumirían"
+        ],
+        "subjuntivo": [
+          "presuma",
+          "presumas",
+          "presuma",
+          "presumamos",
+          "presumáis",
+          "presuman"
+        ],
+        "imperfecto de subjuntivo": [
+          "presumiera",
+          "presumieras",
+          "presumiera",
+          "presumiéramos",
+          "presumierais",
+          "presumieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera presumido",
+          "hubieras presumido",
+          "hubiera presumido",
+          "hubiéramos presumido",
+          "hubierais presumido",
+          "hubieran presumido"
+        ],
+        "condicional compuesto": [
+          "habría presumido",
+          "habrías presumido",
+          "habría presumido",
+          "habríamos presumido",
+          "habríais presumido",
+          "habrían presumido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.fingir",
+      "conceptId": "es-b2-fingir",
+      "word": "fingir",
+      "vi": "giả vờ",
+      "en": "to pretend",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Fingió estar dormido.",
+          "vi": "Giả vờ ngủ.",
+          "en": "He pretended to be asleep."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "finjo",
+          "finges",
+          "finge",
+          "fingimos",
+          "fingís",
+          "fingen"
+        ],
+        "indefinido": [
+          "fingí",
+          "fingiste",
+          "fingió",
+          "fingimos",
+          "fingisteis",
+          "fingieron"
+        ],
+        "imperfecto": [
+          "fingía",
+          "fingías",
+          "fingía",
+          "fingíamos",
+          "fingíais",
+          "fingían"
+        ],
+        "perfecto": [
+          "he fingido",
+          "has fingido",
+          "ha fingido",
+          "hemos fingido",
+          "habéis fingido",
+          "han fingido"
+        ],
+        "futuro": [
+          "fingiré",
+          "fingirás",
+          "fingirá",
+          "fingiremos",
+          "fingiréis",
+          "fingirán"
+        ],
+        "condicional": [
+          "fingiría",
+          "fingirías",
+          "fingiría",
+          "fingiríamos",
+          "fingiríais",
+          "fingirían"
+        ],
+        "subjuntivo": [
+          "finja",
+          "finjas",
+          "finja",
+          "finjamos",
+          "finjáis",
+          "finjan"
+        ],
+        "imperfecto de subjuntivo": [
+          "fingiera",
+          "fingieras",
+          "fingiera",
+          "fingiéramos",
+          "fingierais",
+          "fingieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera fingido",
+          "hubieras fingido",
+          "hubiera fingido",
+          "hubiéramos fingido",
+          "hubierais fingido",
+          "hubieran fingido"
+        ],
+        "condicional compuesto": [
+          "habría fingido",
+          "habrías fingido",
+          "habría fingido",
+          "habríamos fingido",
+          "habríais fingido",
+          "habrían fingido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.disimular",
+      "conceptId": "es-b2-disimular",
+      "word": "disimular",
+      "vi": "che giấu",
+      "en": "to hide, disguise",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No sabe disimular su enfado.",
+          "vi": "Không giấu được giận.",
+          "en": "She can't hide her anger."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "disimulo",
+          "disimulas",
+          "disimula",
+          "disimulamos",
+          "disimuláis",
+          "disimulan"
+        ],
+        "indefinido": [
+          "disimulé",
+          "disimulaste",
+          "disimuló",
+          "disimulamos",
+          "disimulasteis",
+          "disimularon"
+        ],
+        "imperfecto": [
+          "disimulaba",
+          "disimulabas",
+          "disimulaba",
+          "disimulábamos",
+          "disimulabais",
+          "disimulaban"
+        ],
+        "perfecto": [
+          "he disimulado",
+          "has disimulado",
+          "ha disimulado",
+          "hemos disimulado",
+          "habéis disimulado",
+          "han disimulado"
+        ],
+        "futuro": [
+          "disimularé",
+          "disimularás",
+          "disimulará",
+          "disimularemos",
+          "disimularéis",
+          "disimularán"
+        ],
+        "condicional": [
+          "disimularía",
+          "disimularías",
+          "disimularía",
+          "disimularíamos",
+          "disimularíais",
+          "disimularían"
+        ],
+        "subjuntivo": [
+          "disimule",
+          "disimules",
+          "disimule",
+          "disimulemos",
+          "disimuléis",
+          "disimulen"
+        ],
+        "imperfecto de subjuntivo": [
+          "disimulara",
+          "disimularas",
+          "disimulara",
+          "disimuláramos",
+          "disimularais",
+          "disimularan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera disimulado",
+          "hubieras disimulado",
+          "hubiera disimulado",
+          "hubiéramos disimulado",
+          "hubierais disimulado",
+          "hubieran disimulado"
+        ],
+        "condicional compuesto": [
+          "habría disimulado",
+          "habrías disimulado",
+          "habría disimulado",
+          "habríamos disimulado",
+          "habríais disimulado",
+          "habrían disimulado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.mentir",
+      "conceptId": "es-b2-mentir",
+      "word": "mentir",
+      "vi": "nói dối",
+      "en": "to lie",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No me mientas.",
+          "vi": "Đừng nói dối tôi.",
+          "en": "Don't lie to me."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "miento",
+          "mientes",
+          "miente",
+          "mentimos",
+          "mentís",
+          "mienten"
+        ],
+        "indefinido": [
+          "mentí",
+          "mentiste",
+          "mintió",
+          "mentimos",
+          "mentisteis",
+          "mintieron"
+        ],
+        "imperfecto": [
+          "mentía",
+          "mentías",
+          "mentía",
+          "mentíamos",
+          "mentíais",
+          "mentían"
+        ],
+        "perfecto": [
+          "he mentido",
+          "has mentido",
+          "ha mentido",
+          "hemos mentido",
+          "habéis mentido",
+          "han mentido"
+        ],
+        "futuro": [
+          "mentiré",
+          "mentirás",
+          "mentirá",
+          "mentiremos",
+          "mentiréis",
+          "mentirán"
+        ],
+        "condicional": [
+          "mentiría",
+          "mentirías",
+          "mentiría",
+          "mentiríamos",
+          "mentiríais",
+          "mentirían"
+        ],
+        "subjuntivo": [
+          "mienta",
+          "mientas",
+          "mienta",
+          "mintamos",
+          "mintáis",
+          "mientan"
+        ],
+        "imperfecto de subjuntivo": [
+          "mintiera",
+          "mintieras",
+          "mintiera",
+          "mintiéramos",
+          "mintierais",
+          "mintieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera mentido",
+          "hubieras mentido",
+          "hubiera mentido",
+          "hubiéramos mentido",
+          "hubierais mentido",
+          "hubieran mentido"
+        ],
+        "condicional compuesto": [
+          "habría mentido",
+          "habrías mentido",
+          "habría mentido",
+          "habríamos mentido",
+          "habríais mentido",
+          "habrían mentido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.consolar",
+      "conceptId": "es-b2-consolar",
+      "word": "consolar",
+      "vi": "an ủi",
+      "en": "to console",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Intenté consolarla.",
+          "vi": "Tôi cố an ủi cô ấy.",
+          "en": "I tried to comfort her."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "consuelo",
+          "consuelas",
+          "consuela",
+          "consolamos",
+          "consoláis",
+          "consuelan"
+        ],
+        "indefinido": [
+          "consolé",
+          "consolaste",
+          "consoló",
+          "consolamos",
+          "consolasteis",
+          "consolaron"
+        ],
+        "imperfecto": [
+          "consolaba",
+          "consolabas",
+          "consolaba",
+          "consolábamos",
+          "consolabais",
+          "consolaban"
+        ],
+        "perfecto": [
+          "he consolado",
+          "has consolado",
+          "ha consolado",
+          "hemos consolado",
+          "habéis consolado",
+          "han consolado"
+        ],
+        "futuro": [
+          "consolaré",
+          "consolarás",
+          "consolará",
+          "consolaremos",
+          "consolaréis",
+          "consolarán"
+        ],
+        "condicional": [
+          "consolaría",
+          "consolarías",
+          "consolaría",
+          "consolaríamos",
+          "consolaríais",
+          "consolarían"
+        ],
+        "subjuntivo": [
+          "consuele",
+          "consueles",
+          "consuele",
+          "consolemos",
+          "consoléis",
+          "consuelen"
+        ],
+        "imperfecto de subjuntivo": [
+          "consolara",
+          "consolaras",
+          "consolara",
+          "consoláramos",
+          "consolarais",
+          "consolaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera consolado",
+          "hubieras consolado",
+          "hubiera consolado",
+          "hubiéramos consolado",
+          "hubierais consolado",
+          "hubieran consolado"
+        ],
+        "condicional compuesto": [
+          "habría consolado",
+          "habrías consolado",
+          "habría consolado",
+          "habríamos consolado",
+          "habríais consolado",
+          "habrían consolado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.dar-la-lata",
+      "conceptId": "es-b2-dar-la-lata",
+      "word": "dar la lata",
+      "vi": "quấy rầy",
+      "en": "to pester",
+      "pos": "phrase",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El niño no para de dar la lata.",
+          "vi": "Thằng bé quấy suốt.",
+          "en": "The boy keeps pestering."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b2.g.relativas-subjuntivo",
+      "title": {
+        "vi": "Subjuntivo trong mệnh đề quan hệ",
+        "en": "Subjunctive in relative clauses"
+      },
+      "pattern": "busco / necesito / no hay + danh từ + que + subjuntivo",
+      "explain": {
+        "vi": "Người hay vật chưa biết có tồn tại không (đang tìm, mong có, phủ định) → subjuntivo. Đã biết chắc → indicativo.",
+        "en": "Use the subjunctive when the person or thing is unknown, wished for or denied; the indicative when it is known to exist."
+      },
+      "examples": [
+        {
+          "text": "Busco un compañero que sea ordenado.",
+          "vi": "Tôi tìm bạn ở ghép ngăn nắp.",
+          "en": "I'm looking for a tidy flatmate."
+        },
+        {
+          "text": "Tengo un compañero que es ordenado.",
+          "vi": "Tôi có bạn ở ghép ngăn nắp.",
+          "en": "I have a tidy flatmate."
+        },
+        {
+          "text": "No hay nadie que me entienda mejor.",
+          "vi": "Không ai hiểu tôi hơn.",
+          "en": "There's nobody who understands me better."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Necesito a alguien que",
+          "after": "escuchar.",
+          "answer": "sepa",
+          "options": [
+            "sabe",
+            "sepa",
+            "saber"
+          ],
+          "vi": "Tôi cần người biết lắng nghe.",
+          "en": "I need someone who knows how to listen."
+        },
+        {
+          "type": "cloze",
+          "before": "Conozco a un chico que",
+          "after": "cinco idiomas.",
+          "answer": "habla",
+          "options": [
+            "habla",
+            "hable",
+            "hablando"
+          ],
+          "vi": "Tôi biết một anh nói năm thứ tiếng.",
+          "en": "I know a boy who speaks five languages."
+        },
+        {
+          "type": "cloze",
+          "before": "¿Hay alguien aquí que",
+          "after": "el piano?",
+          "answer": "toque",
+          "options": [
+            "toca",
+            "toque",
+            "tocar"
+          ],
+          "vi": "Có ai ở đây chơi piano không?",
+          "en": "Is there anyone here who plays the piano?"
+        },
+        {
+          "type": "order",
+          "text": "Quiero una pareja que me respete.",
+          "vi": "Tôi muốn người yêu tôn trọng tôi.",
+          "en": "I want a partner who respects me."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.lo-neutro",
+      "title": {
+        "vi": "Mạo từ trung tính lo",
+        "en": "Neuter lo"
+      },
+      "pattern": "lo + tính từ / lo que + mệnh đề",
+      "explain": {
+        "vi": "lo + tính từ = \"cái/điều …\"; lo que = \"điều mà\". lo bueno: điều hay.",
+        "en": "lo + adjective means \"the … thing\"; lo que means \"what\"."
+      },
+      "examples": [
+        {
+          "text": "Lo mejor de él es su sinceridad.",
+          "vi": "Cái hay nhất ở anh ấy là thật thà.",
+          "en": "The best thing about him is his honesty."
+        },
+        {
+          "text": "Lo que me molesta es su tono.",
+          "vi": "Điều làm tôi khó chịu là giọng điệu.",
+          "en": "What bothers me is his tone."
+        },
+        {
+          "text": "No sabes lo difícil que fue.",
+          "vi": "Bạn không biết khó cỡ nào.",
+          "en": "You don't know how hard it was."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "malo es que no escucha.",
+          "answer": "Lo",
+          "options": [
+            "El",
+            "Lo",
+            "La"
+          ],
+          "vi": "Cái dở là anh ta không nghe.",
+          "en": "The bad thing is he doesn't listen."
+        },
+        {
+          "type": "cloze",
+          "before": "No entiendo",
+          "after": "dices.",
+          "answer": "lo que",
+          "options": [
+            "que",
+            "lo que",
+            "el que"
+          ],
+          "vi": "Tôi không hiểu điều bạn nói.",
+          "en": "I don't understand what you're saying."
+        },
+        {
+          "type": "cloze",
+          "before": "Mira",
+          "after": "bonito que es.",
+          "answer": "lo",
+          "options": [
+            "el",
+            "lo",
+            "la"
+          ],
+          "vi": "Xem đẹp chưa kìa.",
+          "en": "Look how pretty it is."
+        },
+        {
+          "type": "order",
+          "text": "Lo importante es confiar en el otro.",
+          "vi": "Quan trọng là tin nhau.",
+          "en": "The important thing is to trust each other."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.verbos-cambio",
+      "title": {
+        "vi": "Động từ chỉ sự thay đổi",
+        "en": "Verbs of change"
+      },
+      "pattern": "ponerse / volverse / hacerse / quedarse",
+      "explain": {
+        "vi": "ponerse: đổi tạm thời (đỏ mặt, buồn); volverse: đổi tính; hacerse: đổi do nỗ lực, thời gian; quedarse: kết quả còn lại.",
+        "en": "ponerse: temporary change; volverse: change of character; hacerse: gradual or voluntary change; quedarse: resulting state."
+      },
+      "examples": [
+        {
+          "text": "Se puso rojo.",
+          "vi": "Anh ấy đỏ mặt.",
+          "en": "He went red."
+        },
+        {
+          "text": "Se ha vuelto muy desconfiado.",
+          "vi": "Anh ta đã thành đa nghi.",
+          "en": "He has become very distrustful."
+        },
+        {
+          "text": "Se hizo médica.",
+          "vi": "Cô ấy trở thành bác sĩ.",
+          "en": "She became a doctor."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Cuando lo vio, se",
+          "after": "nervioso.",
+          "answer": "puso",
+          "options": [
+            "puso",
+            "hizo",
+            "volvió"
+          ],
+          "vi": "Thấy thế anh ấy hồi hộp.",
+          "en": "When he saw it he got nervous."
+        },
+        {
+          "type": "cloze",
+          "before": "Con los años se",
+          "after": "tacaño.",
+          "answer": "ha vuelto",
+          "options": [
+            "ha vuelto",
+            "ha quedado",
+            "ha puesto"
+          ],
+          "vi": "Theo năm tháng ông ấy thành keo.",
+          "en": "Over the years he has turned stingy."
+        },
+        {
+          "type": "cloze",
+          "before": "Nos",
+          "after": "sorprendidos.",
+          "answer": "quedamos",
+          "options": [
+            "quedamos",
+            "hicimos",
+            "volvemos"
+          ],
+          "vi": "Chúng tôi sững sờ.",
+          "en": "We were left surprised."
+        },
+        {
+          "type": "order",
+          "text": "Mi hermano se hizo vegetariano.",
+          "vi": "Anh tôi chuyển sang ăn chay.",
+          "en": "My brother became a vegetarian."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b2.r.companero",
+      "title": {
+        "vi": "Tìm bạn ở ghép",
+        "en": "Looking for a flatmate"
+      },
+      "lines": [
+        {
+          "text": "¿Qué tipo de persona buscas para el piso?",
+          "vi": "Bạn muốn tìm người thế nào?",
+          "en": "What kind of person do you want for the flat?",
+          "speaker": "Irene"
+        },
+        {
+          "text": "Alguien que respete las normas y que no fume.",
+          "vi": "Người tôn trọng quy tắc và không hút thuốc.",
+          "en": "Someone who respects the rules and doesn't smoke.",
+          "speaker": "Pablo"
+        },
+        {
+          "text": "Tengo una amiga que es muy tranquila, aunque un poco reservada.",
+          "vi": "Mình có cô bạn rất trầm, hơi kín.",
+          "en": "I have a friend who is very calm, if a bit reserved.",
+          "speaker": "Irene"
+        },
+        {
+          "text": "Mientras sea sincera, no me importa.",
+          "vi": "Miễn thành thật là được.",
+          "en": "As long as she's honest, I don't mind.",
+          "speaker": "Pablo"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Pablo muốn người thế nào?",
+            "en": "What does Pablo want?"
+          },
+          "options": [
+            {
+              "vi": "Người tôn trọng quy tắc, không hút thuốc",
+              "en": "Someone who follows rules and does not smoke"
+            },
+            {
+              "vi": "Người thích tiệc tùng",
+              "en": "A party lover"
+            },
+            {
+              "vi": "Người nuôi chó",
+              "en": "A dog owner"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Bạn của Irene thế nào?",
+            "en": "What is Irene's friend like?"
+          },
+          "options": [
+            {
+              "vi": "Ồn ào",
+              "en": "Loud"
+            },
+            {
+              "vi": "Trầm, hơi kín tiếng",
+              "en": "Calm and a bit reserved"
+            },
+            {
+              "vi": "Hay cáu",
+              "en": "Grumpy"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

@@ -1,0 +1,2737 @@
+{
+  "id": "es.b2.u04",
+  "lang": "es",
+  "level": "B2",
+  "unit": 4,
+  "title": {
+    "vi": "Sức khỏe và tâm lý",
+    "en": "Health and the mind"
+  },
+  "words": [
+    {
+      "id": "es.b2.depresion",
+      "conceptId": "es-b2-depresion",
+      "word": "depresión",
+      "vi": "trầm cảm",
+      "en": "depression",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La depresión tiene tratamiento.",
+          "vi": "Trầm cảm chữa được.",
+          "en": "Depression can be treated."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.agotamiento",
+      "conceptId": "es-b2-agotamiento",
+      "word": "agotamiento",
+      "vi": "kiệt sức",
+      "en": "exhaustion",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Cayó por agotamiento.",
+          "vi": "Anh ấy gục vì kiệt sức.",
+          "en": "He collapsed from exhaustion."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.trastorno",
+      "conceptId": "es-b2-trastorno",
+      "word": "trastorno",
+      "vi": "rối loạn",
+      "en": "disorder",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tiene un trastorno del sueño.",
+          "vi": "Anh ấy rối loạn giấc ngủ.",
+          "en": "He has a sleep disorder."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.psiquiatra",
+      "conceptId": "es-b2-psiquiatra",
+      "word": "psiquiatra",
+      "vi": "bác sĩ tâm thần",
+      "en": "psychiatrist",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La derivaron al psiquiatra.",
+          "vi": "Cô ấy được chuyển sang bác sĩ tâm thần.",
+          "en": "She was referred to a psychiatrist."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.receta-medica",
+      "conceptId": "es-b2-receta-medica",
+      "word": "receta médica",
+      "vi": "đơn thuốc",
+      "en": "prescription",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Necesita receta médica.",
+          "vi": "Cần đơn bác sĩ.",
+          "en": "A prescription is required."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.efecto-secundario",
+      "conceptId": "es-b2-efecto-secundario",
+      "word": "efecto secundario",
+      "vi": "tác dụng phụ",
+      "en": "side effect",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No tiene efectos secundarios.",
+          "vi": "Không có tác dụng phụ.",
+          "en": "It has no side effects."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.cirugia",
+      "conceptId": "es-b2-cirugia",
+      "word": "cirugía",
+      "vi": "phẫu thuật",
+      "en": "surgery",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Fue una cirugía sencilla.",
+          "vi": "Ca mổ đơn giản.",
+          "en": "It was simple surgery."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.quirofano",
+      "conceptId": "es-b2-quirofano",
+      "word": "quirófano",
+      "vi": "phòng mổ",
+      "en": "operating theatre",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Está en el quirófano.",
+          "vi": "Anh ấy đang trong phòng mổ.",
+          "en": "He is in theatre."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.ingreso",
+      "conceptId": "es-b2-ingreso",
+      "word": "ingreso",
+      "vi": "nhập viện; thu nhập",
+      "en": "admission; income",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El ingreso fue urgente.",
+          "vi": "Phải nhập viện gấp.",
+          "en": "It was an emergency admission."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.alta-medica",
+      "conceptId": "es-b2-alta-medica",
+      "word": "alta médica",
+      "vi": "giấy xuất viện",
+      "en": "medical discharge",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Le dieron el alta médica.",
+          "vi": "Bác sĩ cho xuất viện.",
+          "en": "He was discharged."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.historial-medico",
+      "conceptId": "es-b2-historial-medico",
+      "word": "historial médico",
+      "vi": "bệnh án",
+      "en": "medical history",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Revisan su historial médico.",
+          "vi": "Họ xem bệnh án.",
+          "en": "They check his medical records."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.vacunarse",
+      "conceptId": "es-b2-vacunarse",
+      "word": "vacunarse",
+      "vi": "tiêm phòng",
+      "en": "to get vaccinated",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Me vacuné contra la gripe.",
+          "vi": "Tôi tiêm phòng cúm.",
+          "en": "I had the flu jab."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me vacuno",
+          "te vacunas",
+          "se vacuna",
+          "nos vacunamos",
+          "os vacunáis",
+          "se vacunan"
+        ],
+        "indefinido": [
+          "me vacuné",
+          "te vacunaste",
+          "se vacunó",
+          "nos vacunamos",
+          "os vacunasteis",
+          "se vacunaron"
+        ],
+        "imperfecto": [
+          "me vacunaba",
+          "te vacunabas",
+          "se vacunaba",
+          "nos vacunábamos",
+          "os vacunabais",
+          "se vacunaban"
+        ],
+        "perfecto": [
+          "me he vacunado",
+          "te has vacunado",
+          "se ha vacunado",
+          "nos hemos vacunado",
+          "os habéis vacunado",
+          "se han vacunado"
+        ],
+        "futuro": [
+          "me vacunaré",
+          "te vacunarás",
+          "se vacunará",
+          "nos vacunaremos",
+          "os vacunaréis",
+          "se vacunarán"
+        ],
+        "condicional": [
+          "me vacunaría",
+          "te vacunarías",
+          "se vacunaría",
+          "nos vacunaríamos",
+          "os vacunaríais",
+          "se vacunarían"
+        ],
+        "subjuntivo": [
+          "me vacune",
+          "te vacunes",
+          "se vacune",
+          "nos vacunemos",
+          "os vacunéis",
+          "se vacunen"
+        ],
+        "imperfecto de subjuntivo": [
+          "me vacunara",
+          "te vacunaras",
+          "se vacunara",
+          "nos vacunáramos",
+          "os vacunarais",
+          "se vacunaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera vacunado",
+          "te hubieras vacunado",
+          "se hubiera vacunado",
+          "nos hubiéramos vacunado",
+          "os hubierais vacunado",
+          "se hubieran vacunado"
+        ],
+        "condicional compuesto": [
+          "me habría vacunado",
+          "te habrías vacunado",
+          "se habría vacunado",
+          "nos habríamos vacunado",
+          "os habríais vacunado",
+          "se habrían vacunado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.diagnosticar",
+      "conceptId": "es-b2-diagnosticar",
+      "word": "diagnosticar",
+      "vi": "chẩn đoán",
+      "en": "to diagnose",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Le diagnosticaron asma.",
+          "vi": "Họ chẩn đoán hen.",
+          "en": "He was diagnosed with asthma."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "diagnostico",
+          "diagnosticas",
+          "diagnostica",
+          "diagnosticamos",
+          "diagnosticáis",
+          "diagnostican"
+        ],
+        "indefinido": [
+          "diagnostiqué",
+          "diagnosticaste",
+          "diagnosticó",
+          "diagnosticamos",
+          "diagnosticasteis",
+          "diagnosticaron"
+        ],
+        "imperfecto": [
+          "diagnosticaba",
+          "diagnosticabas",
+          "diagnosticaba",
+          "diagnosticábamos",
+          "diagnosticabais",
+          "diagnosticaban"
+        ],
+        "perfecto": [
+          "he diagnosticado",
+          "has diagnosticado",
+          "ha diagnosticado",
+          "hemos diagnosticado",
+          "habéis diagnosticado",
+          "han diagnosticado"
+        ],
+        "futuro": [
+          "diagnosticaré",
+          "diagnosticarás",
+          "diagnosticará",
+          "diagnosticaremos",
+          "diagnosticaréis",
+          "diagnosticarán"
+        ],
+        "condicional": [
+          "diagnosticaría",
+          "diagnosticarías",
+          "diagnosticaría",
+          "diagnosticaríamos",
+          "diagnosticaríais",
+          "diagnosticarían"
+        ],
+        "subjuntivo": [
+          "diagnostique",
+          "diagnostiques",
+          "diagnostique",
+          "diagnostiquemos",
+          "diagnostiquéis",
+          "diagnostiquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "diagnosticara",
+          "diagnosticaras",
+          "diagnosticara",
+          "diagnosticáramos",
+          "diagnosticarais",
+          "diagnosticaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera diagnosticado",
+          "hubieras diagnosticado",
+          "hubiera diagnosticado",
+          "hubiéramos diagnosticado",
+          "hubierais diagnosticado",
+          "hubieran diagnosticado"
+        ],
+        "condicional compuesto": [
+          "habría diagnosticado",
+          "habrías diagnosticado",
+          "habría diagnosticado",
+          "habríamos diagnosticado",
+          "habríais diagnosticado",
+          "habrían diagnosticado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.recetar",
+      "conceptId": "es-b2-recetar",
+      "word": "recetar",
+      "vi": "kê đơn",
+      "en": "to prescribe",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Me recetó un jarabe.",
+          "vi": "Bác sĩ kê si-rô.",
+          "en": "He prescribed a syrup."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "receto",
+          "recetas",
+          "receta",
+          "recetamos",
+          "recetáis",
+          "recetan"
+        ],
+        "indefinido": [
+          "receté",
+          "recetaste",
+          "recetó",
+          "recetamos",
+          "recetasteis",
+          "recetaron"
+        ],
+        "imperfecto": [
+          "recetaba",
+          "recetabas",
+          "recetaba",
+          "recetábamos",
+          "recetabais",
+          "recetaban"
+        ],
+        "perfecto": [
+          "he recetado",
+          "has recetado",
+          "ha recetado",
+          "hemos recetado",
+          "habéis recetado",
+          "han recetado"
+        ],
+        "futuro": [
+          "recetaré",
+          "recetarás",
+          "recetará",
+          "recetaremos",
+          "recetaréis",
+          "recetarán"
+        ],
+        "condicional": [
+          "recetaría",
+          "recetarías",
+          "recetaría",
+          "recetaríamos",
+          "recetaríais",
+          "recetarían"
+        ],
+        "subjuntivo": [
+          "recete",
+          "recetes",
+          "recete",
+          "recetemos",
+          "recetéis",
+          "receten"
+        ],
+        "imperfecto de subjuntivo": [
+          "recetara",
+          "recetaras",
+          "recetara",
+          "recetáramos",
+          "recetarais",
+          "recetaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera recetado",
+          "hubieras recetado",
+          "hubiera recetado",
+          "hubiéramos recetado",
+          "hubierais recetado",
+          "hubieran recetado"
+        ],
+        "condicional compuesto": [
+          "habría recetado",
+          "habrías recetado",
+          "habría recetado",
+          "habríamos recetado",
+          "habríais recetado",
+          "habrían recetado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.afrontar",
+      "conceptId": "es-b2-afrontar",
+      "word": "afrontar",
+      "vi": "đối mặt",
+      "en": "to face up to",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay que afrontar el miedo.",
+          "vi": "Phải đối mặt nỗi sợ.",
+          "en": "You have to face your fear."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "afronto",
+          "afrontas",
+          "afronta",
+          "afrontamos",
+          "afrontáis",
+          "afrontan"
+        ],
+        "indefinido": [
+          "afronté",
+          "afrontaste",
+          "afrontó",
+          "afrontamos",
+          "afrontasteis",
+          "afrontaron"
+        ],
+        "imperfecto": [
+          "afrontaba",
+          "afrontabas",
+          "afrontaba",
+          "afrontábamos",
+          "afrontabais",
+          "afrontaban"
+        ],
+        "perfecto": [
+          "he afrontado",
+          "has afrontado",
+          "ha afrontado",
+          "hemos afrontado",
+          "habéis afrontado",
+          "han afrontado"
+        ],
+        "futuro": [
+          "afrontaré",
+          "afrontarás",
+          "afrontará",
+          "afrontaremos",
+          "afrontaréis",
+          "afrontarán"
+        ],
+        "condicional": [
+          "afrontaría",
+          "afrontarías",
+          "afrontaría",
+          "afrontaríamos",
+          "afrontaríais",
+          "afrontarían"
+        ],
+        "subjuntivo": [
+          "afronte",
+          "afrontes",
+          "afronte",
+          "afrontemos",
+          "afrontéis",
+          "afronten"
+        ],
+        "imperfecto de subjuntivo": [
+          "afrontara",
+          "afrontaras",
+          "afrontara",
+          "afrontáramos",
+          "afrontarais",
+          "afrontaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera afrontado",
+          "hubieras afrontado",
+          "hubiera afrontado",
+          "hubiéramos afrontado",
+          "hubierais afrontado",
+          "hubieran afrontado"
+        ],
+        "condicional compuesto": [
+          "habría afrontado",
+          "habrías afrontado",
+          "habría afrontado",
+          "habríamos afrontado",
+          "habríais afrontado",
+          "habrían afrontado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.agobiarse",
+      "conceptId": "es-b2-agobiarse",
+      "word": "agobiarse",
+      "vi": "thấy ngợp",
+      "en": "to feel overwhelmed",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Me agobio con tanto trabajo.",
+          "vi": "Nhiều việc quá tôi ngợp.",
+          "en": "I get overwhelmed with so much work."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me agobio",
+          "te agobias",
+          "se agobia",
+          "nos agobiamos",
+          "os agobiáis",
+          "se agobian"
+        ],
+        "indefinido": [
+          "me agobié",
+          "te agobiaste",
+          "se agobió",
+          "nos agobiamos",
+          "os agobiasteis",
+          "se agobiaron"
+        ],
+        "imperfecto": [
+          "me agobiaba",
+          "te agobiabas",
+          "se agobiaba",
+          "nos agobiábamos",
+          "os agobiabais",
+          "se agobiaban"
+        ],
+        "perfecto": [
+          "me he agobiado",
+          "te has agobiado",
+          "se ha agobiado",
+          "nos hemos agobiado",
+          "os habéis agobiado",
+          "se han agobiado"
+        ],
+        "futuro": [
+          "me agobiaré",
+          "te agobiarás",
+          "se agobiará",
+          "nos agobiaremos",
+          "os agobiaréis",
+          "se agobiarán"
+        ],
+        "condicional": [
+          "me agobiaría",
+          "te agobiarías",
+          "se agobiaría",
+          "nos agobiaríamos",
+          "os agobiaríais",
+          "se agobiarían"
+        ],
+        "subjuntivo": [
+          "me agobie",
+          "te agobies",
+          "se agobie",
+          "nos agobiemos",
+          "os agobiéis",
+          "se agobien"
+        ],
+        "imperfecto de subjuntivo": [
+          "me agobiara",
+          "te agobiaras",
+          "se agobiara",
+          "nos agobiáramos",
+          "os agobiarais",
+          "se agobiaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera agobiado",
+          "te hubieras agobiado",
+          "se hubiera agobiado",
+          "nos hubiéramos agobiado",
+          "os hubierais agobiado",
+          "se hubieran agobiado"
+        ],
+        "condicional compuesto": [
+          "me habría agobiado",
+          "te habrías agobiado",
+          "se habría agobiado",
+          "nos habríamos agobiado",
+          "os habríais agobiado",
+          "se habrían agobiado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.deprimirse",
+      "conceptId": "es-b2-deprimirse",
+      "word": "deprimirse",
+      "vi": "suy sụp",
+      "en": "to get depressed",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No te deprimas.",
+          "vi": "Đừng suy sụp.",
+          "en": "Don't get depressed."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me deprimo",
+          "te deprimes",
+          "se deprime",
+          "nos deprimimos",
+          "os deprimís",
+          "se deprimen"
+        ],
+        "indefinido": [
+          "me deprimí",
+          "te deprimiste",
+          "se deprimió",
+          "nos deprimimos",
+          "os deprimisteis",
+          "se deprimieron"
+        ],
+        "imperfecto": [
+          "me deprimía",
+          "te deprimías",
+          "se deprimía",
+          "nos deprimíamos",
+          "os deprimíais",
+          "se deprimían"
+        ],
+        "perfecto": [
+          "me he deprimido",
+          "te has deprimido",
+          "se ha deprimido",
+          "nos hemos deprimido",
+          "os habéis deprimido",
+          "se han deprimido"
+        ],
+        "futuro": [
+          "me deprimiré",
+          "te deprimirás",
+          "se deprimirá",
+          "nos deprimiremos",
+          "os deprimiréis",
+          "se deprimirán"
+        ],
+        "condicional": [
+          "me deprimiría",
+          "te deprimirías",
+          "se deprimiría",
+          "nos deprimiríamos",
+          "os deprimiríais",
+          "se deprimirían"
+        ],
+        "subjuntivo": [
+          "me deprima",
+          "te deprimas",
+          "se deprima",
+          "nos deprimamos",
+          "os deprimáis",
+          "se depriman"
+        ],
+        "imperfecto de subjuntivo": [
+          "me deprimiera",
+          "te deprimieras",
+          "se deprimiera",
+          "nos deprimiéramos",
+          "os deprimierais",
+          "se deprimieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera deprimido",
+          "te hubieras deprimido",
+          "se hubiera deprimido",
+          "nos hubiéramos deprimido",
+          "os hubierais deprimido",
+          "se hubieran deprimido"
+        ],
+        "condicional compuesto": [
+          "me habría deprimido",
+          "te habrías deprimido",
+          "se habría deprimido",
+          "nos habríamos deprimido",
+          "os habríais deprimido",
+          "se habrían deprimido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.sanar",
+      "conceptId": "es-b2-sanar",
+      "word": "sanar",
+      "vi": "lành",
+      "en": "to heal",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La herida sanó rápido.",
+          "vi": "Vết thương mau lành.",
+          "en": "The wound healed quickly."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "sano",
+          "sanas",
+          "sana",
+          "sanamos",
+          "sanáis",
+          "sanan"
+        ],
+        "indefinido": [
+          "sané",
+          "sanaste",
+          "sanó",
+          "sanamos",
+          "sanasteis",
+          "sanaron"
+        ],
+        "imperfecto": [
+          "sanaba",
+          "sanabas",
+          "sanaba",
+          "sanábamos",
+          "sanabais",
+          "sanaban"
+        ],
+        "perfecto": [
+          "he sanado",
+          "has sanado",
+          "ha sanado",
+          "hemos sanado",
+          "habéis sanado",
+          "han sanado"
+        ],
+        "futuro": [
+          "sanaré",
+          "sanarás",
+          "sanará",
+          "sanaremos",
+          "sanaréis",
+          "sanarán"
+        ],
+        "condicional": [
+          "sanaría",
+          "sanarías",
+          "sanaría",
+          "sanaríamos",
+          "sanaríais",
+          "sanarían"
+        ],
+        "subjuntivo": [
+          "sane",
+          "sanes",
+          "sane",
+          "sanemos",
+          "sanéis",
+          "sanen"
+        ],
+        "imperfecto de subjuntivo": [
+          "sanara",
+          "sanaras",
+          "sanara",
+          "sanáramos",
+          "sanarais",
+          "sanaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera sanado",
+          "hubieras sanado",
+          "hubiera sanado",
+          "hubiéramos sanado",
+          "hubierais sanado",
+          "hubieran sanado"
+        ],
+        "condicional compuesto": [
+          "habría sanado",
+          "habrías sanado",
+          "habría sanado",
+          "habríamos sanado",
+          "habríais sanado",
+          "habrían sanado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.migranya",
+      "conceptId": "es-b2-migranya",
+      "word": "migraña",
+      "vi": "đau nửa đầu",
+      "en": "migraine",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La migraña es muy molesta.",
+          "vi": "Đau nửa đầu rất khó chịu.",
+          "en": "Migraine is very unpleasant."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.mareo",
+      "conceptId": "es-b2-mareo",
+      "word": "mareo",
+      "vi": "chóng mặt",
+      "en": "dizziness",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Sentí un mareo.",
+          "vi": "Tôi bị choáng.",
+          "en": "I felt dizzy."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.nauseas",
+      "conceptId": "es-b2-nauseas",
+      "word": "náuseas",
+      "vi": "buồn nôn",
+      "en": "nausea",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tengo náuseas.",
+          "vi": "Tôi buồn nôn.",
+          "en": "I feel sick."
+        }
+      ],
+      "needsReview": true,
+      "article": "las",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.fractura",
+      "conceptId": "es-b2-fractura",
+      "word": "fractura",
+      "vi": "gãy xương",
+      "en": "fracture",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es una fractura limpia.",
+          "vi": "Gãy gọn.",
+          "en": "It's a clean break."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.esguince",
+      "conceptId": "es-b2-esguince",
+      "word": "esguince",
+      "vi": "bong gân",
+      "en": "sprain",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Me hice un esguince.",
+          "vi": "Tôi bị bong gân.",
+          "en": "I sprained it."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.cicatriz",
+      "conceptId": "es-b2-cicatriz",
+      "word": "cicatriz",
+      "vi": "sẹo",
+      "en": "scar",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Le quedó una cicatriz.",
+          "vi": "Để lại sẹo.",
+          "en": "It left a scar."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.moraton",
+      "conceptId": "es-b2-moraton",
+      "word": "moratón",
+      "vi": "vết bầm",
+      "en": "bruise",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tienes un moratón en el brazo.",
+          "vi": "Tay bạn bị bầm.",
+          "en": "You have a bruise on your arm."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.sedentarismo",
+      "conceptId": "es-b2-sedentarismo",
+      "word": "sedentarismo",
+      "vi": "lối sống ít vận động",
+      "en": "sedentary lifestyle",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El sedentarismo es un riesgo.",
+          "vi": "Ít vận động là nguy cơ.",
+          "en": "A sedentary life is a risk."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.estar-de-baja",
+      "conceptId": "es-b2-estar-de-baja",
+      "word": "estar de baja",
+      "vi": "đang nghỉ ốm",
+      "en": "to be off sick",
+      "pos": "phrase",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Está de baja desde marzo.",
+          "vi": "Anh ấy nghỉ ốm từ tháng Ba.",
+          "en": "He's been off sick since March."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.guardar-reposo",
+      "conceptId": "es-b2-guardar-reposo",
+      "word": "guardar reposo",
+      "vi": "nằm nghỉ",
+      "en": "to rest in bed",
+      "pos": "phrase",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Debe guardar reposo.",
+          "vi": "Phải nằm nghỉ.",
+          "en": "You must rest."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.pasarlo-mal",
+      "conceptId": "es-b2-pasarlo-mal",
+      "word": "pasarlo mal",
+      "vi": "khổ sở",
+      "en": "to have a hard time",
+      "pos": "phrase",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Lo pasó muy mal.",
+          "vi": "Cô ấy rất khổ.",
+          "en": "She had a really hard time."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.estar-hecho-polvo",
+      "conceptId": "es-b2-estar-hecho-polvo",
+      "word": "estar hecho polvo",
+      "vi": "mệt rã",
+      "en": "to be shattered",
+      "pos": "phrase",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Estoy hecho polvo.",
+          "vi": "Tôi mệt bã.",
+          "en": "I'm shattered."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.levantar-el-animo",
+      "conceptId": "es-b2-levantar-el-animo",
+      "word": "levantar el ánimo",
+      "vi": "vực tinh thần",
+      "en": "to lift spirits",
+      "pos": "phrase",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La música levanta el ánimo.",
+          "vi": "Nhạc làm phấn chấn.",
+          "en": "Music lifts your spirits."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.cronico",
+      "conceptId": "es-b2-cronico",
+      "word": "crónico",
+      "vi": "mãn tính",
+      "en": "chronic",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un dolor crónico.",
+          "vi": "Cơn đau mãn tính.",
+          "en": "It's chronic pain."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.leve",
+      "conceptId": "es-b2-leve",
+      "word": "leve",
+      "vi": "nhẹ",
+      "en": "mild",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tiene una lesión leve.",
+          "vi": "Chấn thương nhẹ.",
+          "en": "He has a minor injury."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.agudo",
+      "conceptId": "es-b2-agudo",
+      "word": "agudo",
+      "vi": "cấp tính; sắc",
+      "en": "acute, sharp",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Sintió un dolor agudo.",
+          "vi": "Cảm thấy đau nhói.",
+          "en": "She felt a sharp pain."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.benigno",
+      "conceptId": "es-b2-benigno",
+      "word": "benigno",
+      "vi": "lành tính",
+      "en": "benign",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El tumor es benigno.",
+          "vi": "Khối u lành.",
+          "en": "The tumour is benign."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.analgesico",
+      "conceptId": "es-b2-analgesico",
+      "word": "analgésico",
+      "vi": "thuốc giảm đau",
+      "en": "painkiller",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tomó un analgésico.",
+          "vi": "Cô uống thuốc giảm đau.",
+          "en": "She took a painkiller."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.antibiotico",
+      "conceptId": "es-b2-antibiotico",
+      "word": "antibiótico",
+      "vi": "kháng sinh",
+      "en": "antibiotic",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No tomes antibióticos sin receta.",
+          "vi": "Đừng tự uống kháng sinh.",
+          "en": "Don't take antibiotics without a prescription."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.antiinflamatorio",
+      "conceptId": "es-b2-antiinflamatorio",
+      "word": "antiinflamatorio",
+      "vi": "thuốc kháng viêm",
+      "en": "anti-inflammatory",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Le recetaron un antiinflamatorio.",
+          "vi": "Được kê thuốc kháng viêm.",
+          "en": "He was prescribed an anti-inflammatory."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.pomada",
+      "conceptId": "es-b2-pomada",
+      "word": "pomada",
+      "vi": "thuốc mỡ",
+      "en": "ointment",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Ponte esta pomada.",
+          "vi": "Bôi thuốc mỡ này.",
+          "en": "Put this ointment on."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.gasa",
+      "conceptId": "es-b2-gasa",
+      "word": "gasa",
+      "vi": "gạc",
+      "en": "gauze",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Cubre la herida con una gasa.",
+          "vi": "Đắp gạc lên vết thương.",
+          "en": "Cover the wound with gauze."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.muleta",
+      "conceptId": "es-b2-muleta",
+      "word": "muleta",
+      "vi": "cái nạng",
+      "en": "crutch",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Camina con muletas.",
+          "vi": "Anh đi nạng.",
+          "en": "He walks on crutches."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.silla-de-ruedas",
+      "conceptId": "es-b2-silla-de-ruedas",
+      "word": "silla de ruedas",
+      "vi": "xe lăn",
+      "en": "wheelchair",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Va en silla de ruedas.",
+          "vi": "Bà ngồi xe lăn.",
+          "en": "She uses a wheelchair."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.camilla",
+      "conceptId": "es-b2-camilla",
+      "word": "camilla",
+      "vi": "cáng",
+      "en": "stretcher",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Lo sacaron en camilla.",
+          "vi": "Họ khiêng anh ra bằng cáng.",
+          "en": "He was carried out on a stretcher."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.sala-de-espera",
+      "conceptId": "es-b2-sala-de-espera",
+      "word": "sala de espera",
+      "vi": "phòng chờ",
+      "en": "waiting room",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La sala de espera está llena.",
+          "vi": "Phòng chờ đông nghẹt.",
+          "en": "The waiting room is full."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.matrona",
+      "conceptId": "es-b2-matrona",
+      "word": "matrona",
+      "vi": "nữ hộ sinh",
+      "en": "midwife",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La matrona la acompañó.",
+          "vi": "Nữ hộ sinh ở bên chị.",
+          "en": "The midwife stayed with her."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.pediatra",
+      "conceptId": "es-b2-pediatra",
+      "word": "pediatra",
+      "vi": "bác sĩ nhi",
+      "en": "paediatrician",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Llevamos al bebé al pediatra.",
+          "vi": "Đưa bé đến bác sĩ nhi.",
+          "en": "We took the baby to the paediatrician."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.dermatologo",
+      "conceptId": "es-b2-dermatologo",
+      "word": "dermatólogo",
+      "vi": "bác sĩ da liễu",
+      "en": "dermatologist",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Fui al dermatólogo.",
+          "vi": "Tôi đi khám da liễu.",
+          "en": "I went to the dermatologist."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.fisioterapeuta",
+      "conceptId": "es-b2-fisioterapeuta",
+      "word": "fisioterapeuta",
+      "vi": "chuyên viên vật lý trị liệu",
+      "en": "physiotherapist",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El fisioterapeuta me ayudó.",
+          "vi": "Chuyên viên trị liệu giúp tôi.",
+          "en": "The physio helped me."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.radiografia",
+      "conceptId": "es-b2-radiografia",
+      "word": "radiografía",
+      "vi": "phim X-quang",
+      "en": "X-ray",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Le hicieron una radiografía.",
+          "vi": "Anh được chụp X-quang.",
+          "en": "He had an X-ray."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.ecografia",
+      "conceptId": "es-b2-ecografia",
+      "word": "ecografía",
+      "vi": "siêu âm",
+      "en": "ultrasound scan",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Mañana tiene una ecografía.",
+          "vi": "Mai chị đi siêu âm.",
+          "en": "She has a scan tomorrow."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.trasplante",
+      "conceptId": "es-b2-trasplante",
+      "word": "trasplante",
+      "vi": "ca ghép tạng",
+      "en": "transplant",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El trasplante fue un éxito.",
+          "vi": "Ca ghép thành công.",
+          "en": "The transplant was a success."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.donante",
+      "conceptId": "es-b2-donante",
+      "word": "donante",
+      "vi": "người hiến",
+      "en": "donor",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es donante de sangre.",
+          "vi": "Anh là người hiến máu.",
+          "en": "He is a blood donor."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.anestesia",
+      "conceptId": "es-b2-anestesia",
+      "word": "anestesia",
+      "vi": "gây mê, gây tê",
+      "en": "anaesthetic",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Con anestesia local.",
+          "vi": "Gây tê tại chỗ.",
+          "en": "With a local anaesthetic."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.punto",
+      "conceptId": "es-b2-punto",
+      "word": "punto",
+      "vi": "mũi khâu; điểm",
+      "en": "stitch; point",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Me dieron cinco puntos.",
+          "vi": "Tôi bị khâu năm mũi.",
+          "en": "I had five stitches."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.escayola",
+      "conceptId": "es-b2-escayola",
+      "word": "escayola",
+      "vi": "bó bột",
+      "en": "plaster cast",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Le quitaron la escayola.",
+          "vi": "Họ tháo bột.",
+          "en": "They removed the cast."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.hemorragia",
+      "conceptId": "es-b2-hemorragia",
+      "word": "hemorragia",
+      "vi": "xuất huyết",
+      "en": "haemorrhage, bleeding",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Detuvieron la hemorragia.",
+          "vi": "Họ cầm được máu.",
+          "en": "They stopped the bleeding."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.desmayo",
+      "conceptId": "es-b2-desmayo",
+      "word": "desmayo",
+      "vi": "cơn ngất",
+      "en": "fainting fit",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Sufrió un desmayo.",
+          "vi": "Cô bị ngất.",
+          "en": "She had a fainting fit."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.desmayarse",
+      "conceptId": "es-b2-desmayarse",
+      "word": "desmayarse",
+      "vi": "ngất xỉu",
+      "en": "to faint",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Casi me desmayo.",
+          "vi": "Tôi suýt ngất.",
+          "en": "I nearly fainted."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me desmayo",
+          "te desmayas",
+          "se desmaya",
+          "nos desmayamos",
+          "os desmayáis",
+          "se desmayan"
+        ],
+        "indefinido": [
+          "me desmayé",
+          "te desmayaste",
+          "se desmayó",
+          "nos desmayamos",
+          "os desmayasteis",
+          "se desmayaron"
+        ],
+        "imperfecto": [
+          "me desmayaba",
+          "te desmayabas",
+          "se desmayaba",
+          "nos desmayábamos",
+          "os desmayabais",
+          "se desmayaban"
+        ],
+        "perfecto": [
+          "me he desmayado",
+          "te has desmayado",
+          "se ha desmayado",
+          "nos hemos desmayado",
+          "os habéis desmayado",
+          "se han desmayado"
+        ],
+        "futuro": [
+          "me desmayaré",
+          "te desmayarás",
+          "se desmayará",
+          "nos desmayaremos",
+          "os desmayaréis",
+          "se desmayarán"
+        ],
+        "condicional": [
+          "me desmayaría",
+          "te desmayarías",
+          "se desmayaría",
+          "nos desmayaríamos",
+          "os desmayaríais",
+          "se desmayarían"
+        ],
+        "subjuntivo": [
+          "me desmaye",
+          "te desmayes",
+          "se desmaye",
+          "nos desmayemos",
+          "os desmayéis",
+          "se desmayen"
+        ],
+        "imperfecto de subjuntivo": [
+          "me desmayara",
+          "te desmayaras",
+          "se desmayara",
+          "nos desmayáramos",
+          "os desmayarais",
+          "se desmayaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera desmayado",
+          "te hubieras desmayado",
+          "se hubiera desmayado",
+          "nos hubiéramos desmayado",
+          "os hubierais desmayado",
+          "se hubieran desmayado"
+        ],
+        "condicional compuesto": [
+          "me habría desmayado",
+          "te habrías desmayado",
+          "se habría desmayado",
+          "nos habríamos desmayado",
+          "os habríais desmayado",
+          "se habrían desmayado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.sarpullido",
+      "conceptId": "es-b2-sarpullido",
+      "word": "sarpullido",
+      "vi": "mẩn ngứa",
+      "en": "rash",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Le salió un sarpullido.",
+          "vi": "Bé nổi mẩn.",
+          "en": "He came out in a rash."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.picor",
+      "conceptId": "es-b2-picor",
+      "word": "picor",
+      "vi": "cơn ngứa",
+      "en": "itch",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Siento picor en los ojos.",
+          "vi": "Mắt tôi ngứa.",
+          "en": "My eyes itch."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.hinchazon",
+      "conceptId": "es-b2-hinchazon",
+      "word": "hinchazón",
+      "vi": "chỗ sưng",
+      "en": "swelling",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La hinchazón ha bajado.",
+          "vi": "Đã bớt sưng.",
+          "en": "The swelling has gone down."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.hincharse",
+      "conceptId": "es-b2-hincharse",
+      "word": "hincharse",
+      "vi": "sưng lên",
+      "en": "to swell up",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Se le hinchó el tobillo.",
+          "vi": "Mắt cá sưng lên.",
+          "en": "His ankle swelled up."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me hincho",
+          "te hinchas",
+          "se hincha",
+          "nos hinchamos",
+          "os hincháis",
+          "se hinchan"
+        ],
+        "indefinido": [
+          "me hinché",
+          "te hinchaste",
+          "se hinchó",
+          "nos hinchamos",
+          "os hinchasteis",
+          "se hincharon"
+        ],
+        "imperfecto": [
+          "me hinchaba",
+          "te hinchabas",
+          "se hinchaba",
+          "nos hinchábamos",
+          "os hinchabais",
+          "se hinchaban"
+        ],
+        "perfecto": [
+          "me he hinchado",
+          "te has hinchado",
+          "se ha hinchado",
+          "nos hemos hinchado",
+          "os habéis hinchado",
+          "se han hinchado"
+        ],
+        "futuro": [
+          "me hincharé",
+          "te hincharás",
+          "se hinchará",
+          "nos hincharemos",
+          "os hincharéis",
+          "se hincharán"
+        ],
+        "condicional": [
+          "me hincharía",
+          "te hincharías",
+          "se hincharía",
+          "nos hincharíamos",
+          "os hincharíais",
+          "se hincharían"
+        ],
+        "subjuntivo": [
+          "me hinche",
+          "te hinches",
+          "se hinche",
+          "nos hinchemos",
+          "os hinchéis",
+          "se hinchen"
+        ],
+        "imperfecto de subjuntivo": [
+          "me hinchara",
+          "te hincharas",
+          "se hinchara",
+          "nos hincháramos",
+          "os hincharais",
+          "se hincharan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera hinchado",
+          "te hubieras hinchado",
+          "se hubiera hinchado",
+          "nos hubiéramos hinchado",
+          "os hubierais hinchado",
+          "se hubieran hinchado"
+        ],
+        "condicional compuesto": [
+          "me habría hinchado",
+          "te habrías hinchado",
+          "se habría hinchado",
+          "nos habríamos hinchado",
+          "os habríais hinchado",
+          "se habrían hinchado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.vomitar",
+      "conceptId": "es-b2-vomitar",
+      "word": "vomitar",
+      "vi": "nôn",
+      "en": "to vomit",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El niño ha vomitado.",
+          "vi": "Bé vừa nôn.",
+          "en": "The child has been sick."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "vomito",
+          "vomitas",
+          "vomita",
+          "vomitamos",
+          "vomitáis",
+          "vomitan"
+        ],
+        "indefinido": [
+          "vomité",
+          "vomitaste",
+          "vomitó",
+          "vomitamos",
+          "vomitasteis",
+          "vomitaron"
+        ],
+        "imperfecto": [
+          "vomitaba",
+          "vomitabas",
+          "vomitaba",
+          "vomitábamos",
+          "vomitabais",
+          "vomitaban"
+        ],
+        "perfecto": [
+          "he vomitado",
+          "has vomitado",
+          "ha vomitado",
+          "hemos vomitado",
+          "habéis vomitado",
+          "han vomitado"
+        ],
+        "futuro": [
+          "vomitaré",
+          "vomitarás",
+          "vomitará",
+          "vomitaremos",
+          "vomitaréis",
+          "vomitarán"
+        ],
+        "condicional": [
+          "vomitaría",
+          "vomitarías",
+          "vomitaría",
+          "vomitaríamos",
+          "vomitaríais",
+          "vomitarían"
+        ],
+        "subjuntivo": [
+          "vomite",
+          "vomites",
+          "vomite",
+          "vomitemos",
+          "vomitéis",
+          "vomiten"
+        ],
+        "imperfecto de subjuntivo": [
+          "vomitara",
+          "vomitaras",
+          "vomitara",
+          "vomitáramos",
+          "vomitarais",
+          "vomitaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera vomitado",
+          "hubieras vomitado",
+          "hubiera vomitado",
+          "hubiéramos vomitado",
+          "hubierais vomitado",
+          "hubieran vomitado"
+        ],
+        "condicional compuesto": [
+          "habría vomitado",
+          "habrías vomitado",
+          "habría vomitado",
+          "habríamos vomitado",
+          "habríais vomitado",
+          "habrían vomitado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.sangrar",
+      "conceptId": "es-b2-sangrar",
+      "word": "sangrar",
+      "vi": "chảy máu",
+      "en": "to bleed",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Le sangra la nariz.",
+          "vi": "Mũi anh chảy máu.",
+          "en": "His nose is bleeding."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "sangro",
+          "sangras",
+          "sangra",
+          "sangramos",
+          "sangráis",
+          "sangran"
+        ],
+        "indefinido": [
+          "sangré",
+          "sangraste",
+          "sangró",
+          "sangramos",
+          "sangrasteis",
+          "sangraron"
+        ],
+        "imperfecto": [
+          "sangraba",
+          "sangrabas",
+          "sangraba",
+          "sangrábamos",
+          "sangrabais",
+          "sangraban"
+        ],
+        "perfecto": [
+          "he sangrado",
+          "has sangrado",
+          "ha sangrado",
+          "hemos sangrado",
+          "habéis sangrado",
+          "han sangrado"
+        ],
+        "futuro": [
+          "sangraré",
+          "sangrarás",
+          "sangrará",
+          "sangraremos",
+          "sangraréis",
+          "sangrarán"
+        ],
+        "condicional": [
+          "sangraría",
+          "sangrarías",
+          "sangraría",
+          "sangraríamos",
+          "sangraríais",
+          "sangrarían"
+        ],
+        "subjuntivo": [
+          "sangre",
+          "sangres",
+          "sangre",
+          "sangremos",
+          "sangréis",
+          "sangren"
+        ],
+        "imperfecto de subjuntivo": [
+          "sangrara",
+          "sangraras",
+          "sangrara",
+          "sangráramos",
+          "sangrarais",
+          "sangraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera sangrado",
+          "hubieras sangrado",
+          "hubiera sangrado",
+          "hubiéramos sangrado",
+          "hubierais sangrado",
+          "hubieran sangrado"
+        ],
+        "condicional compuesto": [
+          "habría sangrado",
+          "habrías sangrado",
+          "habría sangrado",
+          "habríamos sangrado",
+          "habríais sangrado",
+          "habrían sangrado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.romperse",
+      "conceptId": "es-b2-romperse",
+      "word": "romperse",
+      "vi": "bị gãy, vỡ",
+      "en": "to break (a bone)",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Se rompió el brazo.",
+          "vi": "Cậu gãy tay.",
+          "en": "He broke his arm."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me rompo",
+          "te rompes",
+          "se rompe",
+          "nos rompemos",
+          "os rompéis",
+          "se rompen"
+        ],
+        "indefinido": [
+          "me rompí",
+          "te rompiste",
+          "se rompió",
+          "nos rompimos",
+          "os rompisteis",
+          "se rompieron"
+        ],
+        "imperfecto": [
+          "me rompía",
+          "te rompías",
+          "se rompía",
+          "nos rompíamos",
+          "os rompíais",
+          "se rompían"
+        ],
+        "perfecto": [
+          "me he roto",
+          "te has roto",
+          "se ha roto",
+          "nos hemos roto",
+          "os habéis roto",
+          "se han roto"
+        ],
+        "futuro": [
+          "me romperé",
+          "te romperás",
+          "se romperá",
+          "nos romperemos",
+          "os romperéis",
+          "se romperán"
+        ],
+        "condicional": [
+          "me rompería",
+          "te romperías",
+          "se rompería",
+          "nos romperíamos",
+          "os romperíais",
+          "se romperían"
+        ],
+        "subjuntivo": [
+          "me rompa",
+          "te rompas",
+          "se rompa",
+          "nos rompamos",
+          "os rompáis",
+          "se rompan"
+        ],
+        "imperfecto de subjuntivo": [
+          "me rompiera",
+          "te rompieras",
+          "se rompiera",
+          "nos rompiéramos",
+          "os rompierais",
+          "se rompieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera roto",
+          "te hubieras roto",
+          "se hubiera roto",
+          "nos hubiéramos roto",
+          "os hubierais roto",
+          "se hubieran roto"
+        ],
+        "condicional compuesto": [
+          "me habría roto",
+          "te habrías roto",
+          "se habría roto",
+          "nos habríamos roto",
+          "os habríais roto",
+          "se habrían roto"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.quemadura",
+      "conceptId": "es-b2-quemadura",
+      "word": "quemadura",
+      "vi": "vết bỏng",
+      "en": "burn",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es una quemadura leve.",
+          "vi": "Bỏng nhẹ.",
+          "en": "It's a minor burn."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.ampolla",
+      "conceptId": "es-b2-ampolla",
+      "word": "ampolla",
+      "vi": "mụn rộp, phồng; ống thuốc",
+      "en": "blister",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tengo una ampolla en el pie.",
+          "vi": "Chân tôi phồng rộp.",
+          "en": "I have a blister on my foot."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.infarto",
+      "conceptId": "es-b2-infarto",
+      "word": "infarto",
+      "vi": "nhồi máu cơ tim",
+      "en": "heart attack",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Sufrió un infarto.",
+          "vi": "Ông bị nhồi máu cơ tim.",
+          "en": "He had a heart attack."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.ictus",
+      "conceptId": "es-b2-ictus",
+      "word": "ictus",
+      "vi": "đột quỵ",
+      "en": "stroke",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El ictus requiere atención urgente.",
+          "vi": "Đột quỵ cần cấp cứu.",
+          "en": "A stroke needs urgent care."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.tension-arterial",
+      "conceptId": "es-b2-tension-arterial",
+      "word": "tensión arterial",
+      "vi": "huyết áp",
+      "en": "blood pressure",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tiene la tensión arterial alta.",
+          "vi": "Ông bị huyết áp cao.",
+          "en": "He has high blood pressure."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.colesterol",
+      "conceptId": "es-b2-colesterol",
+      "word": "colesterol",
+      "vi": "mỡ máu",
+      "en": "cholesterol",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Controla el colesterol.",
+          "vi": "Kiểm soát mỡ máu.",
+          "en": "Watch your cholesterol."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.diabetes",
+      "conceptId": "es-b2-diabetes",
+      "word": "diabetes",
+      "vi": "tiểu đường",
+      "en": "diabetes",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Mi tía tiene diabetes.",
+          "vi": "Dì tôi bị tiểu đường.",
+          "en": "My aunt has diabetes."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.asma",
+      "conceptId": "es-b2-asma",
+      "word": "asma",
+      "vi": "hen suyễn",
+      "en": "asthma",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El asma empeora en primavera.",
+          "vi": "Mùa xuân hen nặng hơn.",
+          "en": "Asthma gets worse in spring."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.anorexia",
+      "conceptId": "es-b2-anorexia",
+      "word": "anorexia",
+      "vi": "chứng biếng ăn",
+      "en": "anorexia",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Superó la anorexia.",
+          "vi": "Cô đã vượt qua chứng biếng ăn.",
+          "en": "She overcame anorexia."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.desconectar",
+      "conceptId": "es-b2-desconectar",
+      "word": "desconectar",
+      "vi": "nghỉ xả hơi; ngắt",
+      "en": "to switch off",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Necesito desconectar.",
+          "vi": "Tôi cần xả hơi.",
+          "en": "I need to switch off."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "desconecto",
+          "desconectas",
+          "desconecta",
+          "desconectamos",
+          "desconectáis",
+          "desconectan"
+        ],
+        "indefinido": [
+          "desconecté",
+          "desconectaste",
+          "desconectó",
+          "desconectamos",
+          "desconectasteis",
+          "desconectaron"
+        ],
+        "imperfecto": [
+          "desconectaba",
+          "desconectabas",
+          "desconectaba",
+          "desconectábamos",
+          "desconectabais",
+          "desconectaban"
+        ],
+        "perfecto": [
+          "he desconectado",
+          "has desconectado",
+          "ha desconectado",
+          "hemos desconectado",
+          "habéis desconectado",
+          "han desconectado"
+        ],
+        "futuro": [
+          "desconectaré",
+          "desconectarás",
+          "desconectará",
+          "desconectaremos",
+          "desconectaréis",
+          "desconectarán"
+        ],
+        "condicional": [
+          "desconectaría",
+          "desconectarías",
+          "desconectaría",
+          "desconectaríamos",
+          "desconectaríais",
+          "desconectarían"
+        ],
+        "subjuntivo": [
+          "desconecte",
+          "desconectes",
+          "desconecte",
+          "desconectemos",
+          "desconectéis",
+          "desconecten"
+        ],
+        "imperfecto de subjuntivo": [
+          "desconectara",
+          "desconectaras",
+          "desconectara",
+          "desconectáramos",
+          "desconectarais",
+          "desconectaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera desconectado",
+          "hubieras desconectado",
+          "hubiera desconectado",
+          "hubiéramos desconectado",
+          "hubierais desconectado",
+          "hubieran desconectado"
+        ],
+        "condicional compuesto": [
+          "habría desconectado",
+          "habrías desconectado",
+          "habría desconectado",
+          "habríamos desconectado",
+          "habríais desconectado",
+          "habrían desconectado"
+        ]
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b2.g.consejos-condicional",
+      "title": {
+        "vi": "Khuyên bằng giả định",
+        "en": "Giving advice hypothetically"
+      },
+      "pattern": "yo que tú / si yo fuera tú + condicional",
+      "explain": {
+        "vi": "yo que tú = \"nếu là bạn\", theo sau là condicional.",
+        "en": "yo que tú means \"if I were you\" and takes the conditional."
+      },
+      "examples": [
+        {
+          "text": "Yo que tú, iría al médico.",
+          "vi": "Nếu là bạn, tôi đi khám.",
+          "en": "If I were you, I'd see a doctor."
+        },
+        {
+          "text": "Si yo fuera tú, dormiría más.",
+          "vi": "Tôi mà là bạn thì ngủ thêm.",
+          "en": "If I were you, I'd sleep more."
+        },
+        {
+          "text": "Deberías desconectar.",
+          "vi": "Bạn nên nghỉ ngơi đầu óc.",
+          "en": "You should switch off."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Yo que tú,",
+          "after": "ayuda.",
+          "answer": "pediría",
+          "options": [
+            "pido",
+            "pediría",
+            "pida"
+          ],
+          "vi": "Nếu là bạn, tôi nhờ giúp.",
+          "en": "If I were you, I'd ask for help."
+        },
+        {
+          "type": "cloze",
+          "before": "Si yo",
+          "after": "tú, no lo haría.",
+          "answer": "fuera",
+          "options": [
+            "sería",
+            "fuera",
+            "soy"
+          ],
+          "vi": "Tôi mà là bạn thì không làm.",
+          "en": "If I were you, I wouldn't."
+        },
+        {
+          "type": "cloze",
+          "before": "Yo en tu lugar",
+          "after": "con un psicólogo.",
+          "answer": "hablaría",
+          "options": [
+            "hablaría",
+            "hablara",
+            "hablo"
+          ],
+          "vi": "Ở vị trí bạn, tôi sẽ gặp nhà tâm lý.",
+          "en": "In your place I'd talk to a psychologist."
+        },
+        {
+          "type": "order",
+          "text": "Yo que tú, me tomaría unos días libres.",
+          "vi": "Nếu là bạn, tôi xin nghỉ vài ngày.",
+          "en": "If I were you, I'd take a few days off."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.aunque",
+      "title": {
+        "vi": "aunque + indicativo / subjuntivo",
+        "en": "aunque"
+      },
+      "pattern": "aunque + indicativo (sự thật) / subjuntivo (giả định, không quan trọng)",
+      "explain": {
+        "vi": "aunque + indicativo: \"mặc dù\" (sự thật mới thông báo). aunque + subjuntivo: \"dù cho\" hoặc điều đã biết không đáng kể.",
+        "en": "Indicative states a fact; subjunctive means \"even if\" or dismisses a known fact."
+      },
+      "examples": [
+        {
+          "text": "Aunque estoy cansado, voy a salir.",
+          "vi": "Tuy mệt, tôi vẫn đi.",
+          "en": "Although I'm tired, I'm going out."
+        },
+        {
+          "text": "Aunque esté cansado, iré.",
+          "vi": "Dù có mệt, tôi vẫn đi.",
+          "en": "Even if I'm tired, I'll go."
+        },
+        {
+          "text": "Aunque fuera caro, lo pagaría.",
+          "vi": "Dù đắt tôi cũng trả.",
+          "en": "Even if it were expensive, I'd pay."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Aunque no me",
+          "after": ", tomaré el jarabe mañana.",
+          "answer": "guste",
+          "options": [
+            "gusta",
+            "guste",
+            "gustará"
+          ],
+          "vi": "Dù không thích, mai tôi vẫn uống si-rô.",
+          "en": "Even if I don't like it, I'll take the syrup."
+        },
+        {
+          "type": "cloze",
+          "before": "Aunque",
+          "after": "ocho horas, sigue cansado.",
+          "answer": "durmió",
+          "options": [
+            "durmió",
+            "duerma",
+            "durmiera"
+          ],
+          "vi": "Dù đã ngủ tám tiếng, anh ấy vẫn mệt.",
+          "en": "Although he slept eight hours, he's still tired."
+        },
+        {
+          "type": "cloze",
+          "before": "Aunque me",
+          "after": ", no fumaría.",
+          "answer": "pagaran",
+          "options": [
+            "pagan",
+            "pagaran",
+            "paguen"
+          ],
+          "vi": "Dù có được trả tiền tôi cũng không hút.",
+          "en": "Even if they paid me, I wouldn't smoke."
+        },
+        {
+          "type": "order",
+          "text": "Aunque sea difícil, hay que intentarlo.",
+          "vi": "Dù khó vẫn phải thử.",
+          "en": "Even if it is hard, we must try."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.perifrasis-duracion",
+      "title": {
+        "vi": "llevar / seguir + gerundio",
+        "en": "Duration periphrases"
+      },
+      "pattern": "llevar + thời gian + gerundio; seguir + gerundio; llevar sin + nguyên mẫu",
+      "explain": {
+        "vi": "llevar: đã làm được bao lâu; seguir: vẫn đang; llevar sin: bao lâu rồi chưa.",
+        "en": "llevar + time + gerund: how long; seguir: still; llevar sin: not done for a time."
+      },
+      "examples": [
+        {
+          "text": "Llevo un mes yendo a terapia.",
+          "vi": "Tôi trị liệu được một tháng.",
+          "en": "I've been going to therapy for a month."
+        },
+        {
+          "text": "Sigue teniendo insomnio.",
+          "vi": "Anh ấy vẫn mất ngủ.",
+          "en": "He still has insomnia."
+        },
+        {
+          "text": "Llevo dos años sin fumar.",
+          "vi": "Tôi bỏ thuốc hai năm rồi.",
+          "en": "I haven't smoked for two years."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Llevo tres semanas",
+          "after": "mal.",
+          "answer": "durmiendo",
+          "options": [
+            "dormir",
+            "durmiendo",
+            "dormido"
+          ],
+          "vi": "Ba tuần nay tôi ngủ kém.",
+          "en": "I've been sleeping badly for three weeks."
+        },
+        {
+          "type": "cloze",
+          "before": "¿Todavía",
+          "after": "tomando pastillas?",
+          "answer": "sigues",
+          "options": [
+            "llevas",
+            "sigues",
+            "vas"
+          ],
+          "vi": "Bạn còn uống thuốc à?",
+          "en": "Are you still taking pills?"
+        },
+        {
+          "type": "cloze",
+          "before": "Lleva un mes sin",
+          "after": "de casa.",
+          "answer": "salir",
+          "options": [
+            "saliendo",
+            "salir",
+            "salido"
+          ],
+          "vi": "Một tháng nay anh ấy không ra khỏi nhà.",
+          "en": "He hasn't left home for a month."
+        },
+        {
+          "type": "order",
+          "text": "Llevamos un año haciendo yoga juntos.",
+          "vi": "Chúng tôi tập yoga cùng nhau một năm rồi.",
+          "en": "We've been doing yoga together for a year."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b2.r.ansiedad",
+      "title": {
+        "vi": "Nói chuyện về lo âu",
+        "en": "Talking about anxiety"
+      },
+      "lines": [
+        {
+          "text": "Últimamente me agobio por todo y duermo fatal.",
+          "vi": "Dạo này cái gì cũng làm mình ngợp, ngủ tệ.",
+          "en": "Lately everything overwhelms me and I sleep terribly.",
+          "speaker": "Clara"
+        },
+        {
+          "text": "¿Desde cuándo?",
+          "vi": "Từ bao giờ?",
+          "en": "Since when?",
+          "speaker": "Hugo"
+        },
+        {
+          "text": "Llevo dos meses así, desde que cambié de puesto.",
+          "vi": "Hai tháng nay, từ khi đổi vị trí.",
+          "en": "Two months, since I changed job.",
+          "speaker": "Clara"
+        },
+        {
+          "text": "Yo que tú, hablaría con un psicólogo. Aunque te dé vergüenza, ayuda mucho.",
+          "vi": "Nếu là bạn, mình sẽ gặp nhà tâm lý. Dù ngại, giúp được nhiều.",
+          "en": "If I were you I'd see a psychologist. Even if you feel embarrassed, it helps a lot.",
+          "speaker": "Hugo"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Clara bị vậy bao lâu?",
+            "en": "How long has Clara felt this way?"
+          },
+          "options": [
+            {
+              "vi": "Hai tuần",
+              "en": "Two weeks"
+            },
+            {
+              "vi": "Hai tháng",
+              "en": "Two months"
+            },
+            {
+              "vi": "Hai năm",
+              "en": "Two years"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Hugo khuyên gì?",
+            "en": "What does Hugo advise?"
+          },
+          "options": [
+            {
+              "vi": "Gặp nhà tâm lý",
+              "en": "See a psychologist"
+            },
+            {
+              "vi": "Nghỉ việc",
+              "en": "Quit the job"
+            },
+            {
+              "vi": "Uống thuốc ngủ",
+              "en": "Take sleeping pills"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

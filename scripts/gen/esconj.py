@@ -104,7 +104,13 @@ def _subjunctive(base, root, pre, end, change, present):
     return [s + e for s, e in zip(stems, endings)]
 
 
-def conjugate(inf, change=None, advanced=False):
+def _accent_last(stem):
+    """Đánh dấu trọng âm lên nguyên âm cuối của gốc: habla → hablá, comie → comié."""
+    plain = {'a': 'á', 'e': 'é', 'i': 'í', 'o': 'ó', 'u': 'ú'}
+    return stem[:-1] + plain.get(stem[-1], stem[-1])
+
+
+def conjugate(inf, change=None, advanced=False, upper=False):
     """change: 'ie', 'ue', 'i' cho động từ đổi nguyên âm gốc."""
     reflexive = inf.endswith('se')
     base = inf[:-2] if reflexive else inf
@@ -191,6 +197,14 @@ def conjugate(inf, change=None, advanced=False):
         tenses['condicional'] = [future + e for e in ['ía', 'ías', 'ía', 'íamos', 'íais', 'ían']]
         tenses['subjuntivo'] = _subjunctive(base, root, pre, end, change, present)
 
+    if upper:
+        # imperfecto de subjuntivo (-ra) suy từ ngôi ellos của indefinido
+        stem_ra = past[5][:-3]
+        accented = _accent_last(stem_ra)
+        tenses['imperfecto de subjuntivo'] = [stem_ra + 'ra', stem_ra + 'ras', stem_ra + 'ra', accented + 'ramos', stem_ra + 'rais', stem_ra + 'ran']
+        tenses['pluscuamperfecto de subjuntivo'] = [f'{h} {part}' for h in ['hubiera', 'hubieras', 'hubiera', 'hubiéramos', 'hubierais', 'hubieran']]
+        tenses['condicional compuesto'] = [f'{h} {part}' for h in ['habría', 'habrías', 'habría', 'habríamos', 'habríais', 'habrían']]
+
     if reflexive:
         tenses = {k: [f'{p} {f}' for p, f in zip(PRON, v)] for k, v in tenses.items()}
     return tenses
@@ -240,6 +254,17 @@ if __name__ == '__main__':
     adv('tener', 'subjuntivo', 'tenga tengas tenga tengamos tengáis tengan')
     adv('averiguar', 'subjuntivo', 'averigüe averigües averigüe averigüemos averigüéis averigüen')
     adv('quejarse', 'subjuntivo', 'me queje te quejes se queje nos quejemos os quejéis se quejen')
+    def up(verb, expected, change=None):
+        got = ' '.join(conjugate(verb, change, True, True)['imperfecto de subjuntivo'])
+        assert got == expected, f'{verb}: {got} != {expected}'
+    up('hablar', 'hablara hablaras hablara habláramos hablarais hablaran')
+    up('tener', 'tuviera tuvieras tuviera tuviéramos tuvierais tuvieran')
+    up('ser', 'fuera fueras fuera fuéramos fuerais fueran')
+    up('decir', 'dijera dijeras dijera dijéramos dijerais dijeran')
+    up('leer', 'leyera leyeras leyera leyéramos leyerais leyeran')
+    up('pedir', 'pidiera pidieras pidiera pidiéramos pidierais pidieran', 'i')
+    up('dormir', 'durmiera durmieras durmiera durmiéramos durmierais durmieran', 'ue')
+    up('ponerse', 'me pusiera te pusieras se pusiera nos pusiéramos os pusierais se pusieran')
     check('ser', 'imperfecto', 'era eras era éramos erais eran')
     check('volver', 'perfecto', 'he vuelto has vuelto ha vuelto hemos vuelto habéis vuelto han vuelto', 'ue')
     check('ducharse', 'indefinido', 'me duché te duchaste se duchó nos duchamos os duchasteis se ducharon')

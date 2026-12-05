@@ -1,0 +1,3435 @@
+{
+  "id": "es.b2.u02",
+  "lang": "es",
+  "level": "B2",
+  "unit": 2,
+  "title": {
+    "vi": "Tuyển dụng và phỏng vấn",
+    "en": "Recruitment and interviews"
+  },
+  "words": [
+    {
+      "id": "es.b2.candidatura",
+      "conceptId": "es-b2-candidatura",
+      "word": "candidatura",
+      "vi": "hồ sơ ứng tuyển",
+      "en": "application",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "He enviado mi candidatura.",
+          "vi": "Tôi đã nộp hồ sơ.",
+          "en": "I've sent my application."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.puesto-de-trabajo",
+      "conceptId": "es-b2-puesto-de-trabajo",
+      "word": "puesto de trabajo",
+      "vi": "vị trí công việc",
+      "en": "post, position",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Solicitó el puesto de trabajo.",
+          "vi": "Anh ấy xin vị trí đó.",
+          "en": "He applied for the post."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.trayectoria",
+      "conceptId": "es-b2-trayectoria",
+      "word": "trayectoria",
+      "vi": "quá trình sự nghiệp",
+      "en": "career path",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tiene una trayectoria brillante.",
+          "vi": "Sự nghiệp rất sáng.",
+          "en": "She has a brilliant track record."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.carta-de-presentacion",
+      "conceptId": "es-b2-carta-de-presentacion",
+      "word": "carta de presentación",
+      "vi": "thư xin việc",
+      "en": "cover letter",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Adjunto la carta de presentación.",
+          "vi": "Tôi đính kèm thư xin việc.",
+          "en": "I attach the cover letter."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.referencia",
+      "conceptId": "es-b2-referencia",
+      "word": "referencia",
+      "vi": "thư giới thiệu; chỗ tham chiếu",
+      "en": "reference",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Pidieron dos referencias.",
+          "vi": "Họ xin hai người tham chiếu.",
+          "en": "They asked for two references."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.titulacion",
+      "conceptId": "es-b2-titulacion",
+      "word": "titulación",
+      "vi": "bằng cấp",
+      "en": "qualification",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Piden titulación universitaria.",
+          "vi": "Yêu cầu bằng đại học.",
+          "en": "A university degree is required."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.periodo-de-prueba",
+      "conceptId": "es-b2-periodo-de-prueba",
+      "word": "periodo de prueba",
+      "vi": "thời gian thử việc",
+      "en": "probation period",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El periodo de prueba dura tres meses.",
+          "vi": "Thử việc ba tháng.",
+          "en": "Probation lasts three months."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.sueldo-bruto",
+      "conceptId": "es-b2-sueldo-bruto",
+      "word": "sueldo bruto",
+      "vi": "lương gộp",
+      "en": "gross salary",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El sueldo bruto es mayor.",
+          "vi": "Lương gộp cao hơn.",
+          "en": "The gross salary is higher."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.convenio",
+      "conceptId": "es-b2-convenio",
+      "word": "convenio",
+      "vi": "thỏa ước lao động",
+      "en": "collective agreement",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El convenio fija el horario.",
+          "vi": "Thỏa ước quy định giờ làm.",
+          "en": "The agreement sets the hours."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.jornada-intensiva",
+      "conceptId": "es-b2-jornada-intensiva",
+      "word": "jornada intensiva",
+      "vi": "giờ làm liền một mạch",
+      "en": "continuous working day",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "En verano hay jornada intensiva.",
+          "vi": "Hè làm liền buổi.",
+          "en": "In summer we work straight through."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.teletrabajo",
+      "conceptId": "es-b2-teletrabajo",
+      "word": "teletrabajo",
+      "vi": "làm việc từ xa",
+      "en": "remote working",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El teletrabajo ahorra tiempo.",
+          "vi": "Làm từ xa tiết kiệm giờ.",
+          "en": "Remote work saves time."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.conciliacion",
+      "conceptId": "es-b2-conciliacion",
+      "word": "conciliación",
+      "vi": "cân bằng việc–nhà",
+      "en": "work-life balance",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La conciliación es clave.",
+          "vi": "Cân bằng cuộc sống là then chốt.",
+          "en": "Work-life balance is key."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.despido",
+      "conceptId": "es-b2-despido",
+      "word": "despido",
+      "vi": "sự sa thải",
+      "en": "dismissal",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El despido fue injusto.",
+          "vi": "Việc sa thải không công bằng.",
+          "en": "The dismissal was unfair."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.reivindicar",
+      "conceptId": "es-b2-reivindicar",
+      "word": "reivindicar",
+      "vi": "đòi quyền lợi",
+      "en": "to demand, to claim",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Reivindican mejores condiciones.",
+          "vi": "Họ đòi điều kiện tốt hơn.",
+          "en": "They are demanding better conditions."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "reivindico",
+          "reivindicas",
+          "reivindica",
+          "reivindicamos",
+          "reivindicáis",
+          "reivindican"
+        ],
+        "indefinido": [
+          "reivindiqué",
+          "reivindicaste",
+          "reivindicó",
+          "reivindicamos",
+          "reivindicasteis",
+          "reivindicaron"
+        ],
+        "imperfecto": [
+          "reivindicaba",
+          "reivindicabas",
+          "reivindicaba",
+          "reivindicábamos",
+          "reivindicabais",
+          "reivindicaban"
+        ],
+        "perfecto": [
+          "he reivindicado",
+          "has reivindicado",
+          "ha reivindicado",
+          "hemos reivindicado",
+          "habéis reivindicado",
+          "han reivindicado"
+        ],
+        "futuro": [
+          "reivindicaré",
+          "reivindicarás",
+          "reivindicará",
+          "reivindicaremos",
+          "reivindicaréis",
+          "reivindicarán"
+        ],
+        "condicional": [
+          "reivindicaría",
+          "reivindicarías",
+          "reivindicaría",
+          "reivindicaríamos",
+          "reivindicaríais",
+          "reivindicarían"
+        ],
+        "subjuntivo": [
+          "reivindique",
+          "reivindiques",
+          "reivindique",
+          "reivindiquemos",
+          "reivindiquéis",
+          "reivindiquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "reivindicara",
+          "reivindicaras",
+          "reivindicara",
+          "reivindicáramos",
+          "reivindicarais",
+          "reivindicaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera reivindicado",
+          "hubieras reivindicado",
+          "hubiera reivindicado",
+          "hubiéramos reivindicado",
+          "hubierais reivindicado",
+          "hubieran reivindicado"
+        ],
+        "condicional compuesto": [
+          "habría reivindicado",
+          "habrías reivindicado",
+          "habría reivindicado",
+          "habríamos reivindicado",
+          "habríais reivindicado",
+          "habrían reivindicado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.postular",
+      "conceptId": "es-b2-postular",
+      "word": "postular",
+      "vi": "ứng tuyển, đề cử",
+      "en": "to apply, to put forward",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Postuló a tres empresas.",
+          "vi": "Anh ấy ứng tuyển ba công ty.",
+          "en": "He applied to three firms."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "postulo",
+          "postulas",
+          "postula",
+          "postulamos",
+          "postuláis",
+          "postulan"
+        ],
+        "indefinido": [
+          "postulé",
+          "postulaste",
+          "postuló",
+          "postulamos",
+          "postulasteis",
+          "postularon"
+        ],
+        "imperfecto": [
+          "postulaba",
+          "postulabas",
+          "postulaba",
+          "postulábamos",
+          "postulabais",
+          "postulaban"
+        ],
+        "perfecto": [
+          "he postulado",
+          "has postulado",
+          "ha postulado",
+          "hemos postulado",
+          "habéis postulado",
+          "han postulado"
+        ],
+        "futuro": [
+          "postularé",
+          "postularás",
+          "postulará",
+          "postularemos",
+          "postularéis",
+          "postularán"
+        ],
+        "condicional": [
+          "postularía",
+          "postularías",
+          "postularía",
+          "postularíamos",
+          "postularíais",
+          "postularían"
+        ],
+        "subjuntivo": [
+          "postule",
+          "postules",
+          "postule",
+          "postulemos",
+          "postuléis",
+          "postulen"
+        ],
+        "imperfecto de subjuntivo": [
+          "postulara",
+          "postularas",
+          "postulara",
+          "postuláramos",
+          "postularais",
+          "postularan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera postulado",
+          "hubieras postulado",
+          "hubiera postulado",
+          "hubiéramos postulado",
+          "hubierais postulado",
+          "hubieran postulado"
+        ],
+        "condicional compuesto": [
+          "habría postulado",
+          "habrías postulado",
+          "habría postulado",
+          "habríamos postulado",
+          "habríais postulado",
+          "habrían postulado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.reclutar",
+      "conceptId": "zh-zhaopin",
+      "word": "reclutar",
+      "vi": "tuyển mộ",
+      "en": "to recruit",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Reclutan ingenieros.",
+          "vi": "Họ tuyển kỹ sư.",
+          "en": "They are recruiting engineers."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "recluto",
+          "reclutas",
+          "recluta",
+          "reclutamos",
+          "reclutáis",
+          "reclutan"
+        ],
+        "indefinido": [
+          "recluté",
+          "reclutaste",
+          "reclutó",
+          "reclutamos",
+          "reclutasteis",
+          "reclutaron"
+        ],
+        "imperfecto": [
+          "reclutaba",
+          "reclutabas",
+          "reclutaba",
+          "reclutábamos",
+          "reclutabais",
+          "reclutaban"
+        ],
+        "perfecto": [
+          "he reclutado",
+          "has reclutado",
+          "ha reclutado",
+          "hemos reclutado",
+          "habéis reclutado",
+          "han reclutado"
+        ],
+        "futuro": [
+          "reclutaré",
+          "reclutarás",
+          "reclutará",
+          "reclutaremos",
+          "reclutaréis",
+          "reclutarán"
+        ],
+        "condicional": [
+          "reclutaría",
+          "reclutarías",
+          "reclutaría",
+          "reclutaríamos",
+          "reclutaríais",
+          "reclutarían"
+        ],
+        "subjuntivo": [
+          "reclute",
+          "reclutes",
+          "reclute",
+          "reclutemos",
+          "reclutéis",
+          "recluten"
+        ],
+        "imperfecto de subjuntivo": [
+          "reclutara",
+          "reclutaras",
+          "reclutara",
+          "reclutáramos",
+          "reclutarais",
+          "reclutaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera reclutado",
+          "hubieras reclutado",
+          "hubiera reclutado",
+          "hubiéramos reclutado",
+          "hubierais reclutado",
+          "hubieran reclutado"
+        ],
+        "condicional compuesto": [
+          "habría reclutado",
+          "habrías reclutado",
+          "habría reclutado",
+          "habríamos reclutado",
+          "habríais reclutado",
+          "habrían reclutado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.incorporarse",
+      "conceptId": "es-b2-incorporarse",
+      "word": "incorporarse",
+      "vi": "bắt đầu đi làm, gia nhập",
+      "en": "to join, start a job",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Me incorporo el lunes.",
+          "vi": "Thứ Hai tôi đi làm.",
+          "en": "I start on Monday."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me incorporo",
+          "te incorporas",
+          "se incorpora",
+          "nos incorporamos",
+          "os incorporáis",
+          "se incorporan"
+        ],
+        "indefinido": [
+          "me incorporé",
+          "te incorporaste",
+          "se incorporó",
+          "nos incorporamos",
+          "os incorporasteis",
+          "se incorporaron"
+        ],
+        "imperfecto": [
+          "me incorporaba",
+          "te incorporabas",
+          "se incorporaba",
+          "nos incorporábamos",
+          "os incorporabais",
+          "se incorporaban"
+        ],
+        "perfecto": [
+          "me he incorporado",
+          "te has incorporado",
+          "se ha incorporado",
+          "nos hemos incorporado",
+          "os habéis incorporado",
+          "se han incorporado"
+        ],
+        "futuro": [
+          "me incorporaré",
+          "te incorporarás",
+          "se incorporará",
+          "nos incorporaremos",
+          "os incorporaréis",
+          "se incorporarán"
+        ],
+        "condicional": [
+          "me incorporaría",
+          "te incorporarías",
+          "se incorporaría",
+          "nos incorporaríamos",
+          "os incorporaríais",
+          "se incorporarían"
+        ],
+        "subjuntivo": [
+          "me incorpore",
+          "te incorpores",
+          "se incorpore",
+          "nos incorporemos",
+          "os incorporéis",
+          "se incorporen"
+        ],
+        "imperfecto de subjuntivo": [
+          "me incorporara",
+          "te incorporaras",
+          "se incorporara",
+          "nos incorporáramos",
+          "os incorporarais",
+          "se incorporaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera incorporado",
+          "te hubieras incorporado",
+          "se hubiera incorporado",
+          "nos hubiéramos incorporado",
+          "os hubierais incorporado",
+          "se hubieran incorporado"
+        ],
+        "condicional compuesto": [
+          "me habría incorporado",
+          "te habrías incorporado",
+          "se habría incorporado",
+          "nos habríamos incorporado",
+          "os habríais incorporado",
+          "se habrían incorporado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.desempenyar",
+      "conceptId": "es-b2-desempenyar",
+      "word": "desempeñar",
+      "vi": "đảm nhiệm",
+      "en": "to perform (a role)",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Desempeña un cargo importante.",
+          "vi": "Cô ấy giữ chức vụ quan trọng.",
+          "en": "She holds an important post."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "desempeño",
+          "desempeñas",
+          "desempeña",
+          "desempeñamos",
+          "desempeñáis",
+          "desempeñan"
+        ],
+        "indefinido": [
+          "desempeñé",
+          "desempeñaste",
+          "desempeñó",
+          "desempeñamos",
+          "desempeñasteis",
+          "desempeñaron"
+        ],
+        "imperfecto": [
+          "desempeñaba",
+          "desempeñabas",
+          "desempeñaba",
+          "desempeñábamos",
+          "desempeñabais",
+          "desempeñaban"
+        ],
+        "perfecto": [
+          "he desempeñado",
+          "has desempeñado",
+          "ha desempeñado",
+          "hemos desempeñado",
+          "habéis desempeñado",
+          "han desempeñado"
+        ],
+        "futuro": [
+          "desempeñaré",
+          "desempeñarás",
+          "desempeñará",
+          "desempeñaremos",
+          "desempeñaréis",
+          "desempeñarán"
+        ],
+        "condicional": [
+          "desempeñaría",
+          "desempeñarías",
+          "desempeñaría",
+          "desempeñaríamos",
+          "desempeñaríais",
+          "desempeñarían"
+        ],
+        "subjuntivo": [
+          "desempeñe",
+          "desempeñes",
+          "desempeñe",
+          "desempeñemos",
+          "desempeñéis",
+          "desempeñen"
+        ],
+        "imperfecto de subjuntivo": [
+          "desempeñara",
+          "desempeñaras",
+          "desempeñara",
+          "desempeñáramos",
+          "desempeñarais",
+          "desempeñaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera desempeñado",
+          "hubieras desempeñado",
+          "hubiera desempeñado",
+          "hubiéramos desempeñado",
+          "hubierais desempeñado",
+          "hubieran desempeñado"
+        ],
+        "condicional compuesto": [
+          "habría desempeñado",
+          "habrías desempeñado",
+          "habría desempeñado",
+          "habríamos desempeñado",
+          "habríais desempeñado",
+          "habrían desempeñado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.liderar",
+      "conceptId": "es-b2-liderar",
+      "word": "liderar",
+      "vi": "dẫn dắt",
+      "en": "to lead",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Lidera un equipo de diez.",
+          "vi": "Anh ấy dẫn nhóm mười người.",
+          "en": "She leads a team of ten."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "lidero",
+          "lideras",
+          "lidera",
+          "lideramos",
+          "lideráis",
+          "lideran"
+        ],
+        "indefinido": [
+          "lideré",
+          "lideraste",
+          "lideró",
+          "lideramos",
+          "liderasteis",
+          "lideraron"
+        ],
+        "imperfecto": [
+          "lideraba",
+          "liderabas",
+          "lideraba",
+          "liderábamos",
+          "liderabais",
+          "lideraban"
+        ],
+        "perfecto": [
+          "he liderado",
+          "has liderado",
+          "ha liderado",
+          "hemos liderado",
+          "habéis liderado",
+          "han liderado"
+        ],
+        "futuro": [
+          "lideraré",
+          "liderarás",
+          "liderará",
+          "lideraremos",
+          "lideraréis",
+          "liderarán"
+        ],
+        "condicional": [
+          "lideraría",
+          "liderarías",
+          "lideraría",
+          "lideraríamos",
+          "lideraríais",
+          "liderarían"
+        ],
+        "subjuntivo": [
+          "lidere",
+          "lideres",
+          "lidere",
+          "lideremos",
+          "lideréis",
+          "lideren"
+        ],
+        "imperfecto de subjuntivo": [
+          "liderara",
+          "lideraras",
+          "liderara",
+          "lideráramos",
+          "liderarais",
+          "lideraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera liderado",
+          "hubieras liderado",
+          "hubiera liderado",
+          "hubiéramos liderado",
+          "hubierais liderado",
+          "hubieran liderado"
+        ],
+        "condicional compuesto": [
+          "habría liderado",
+          "habrías liderado",
+          "habría liderado",
+          "habríamos liderado",
+          "habríais liderado",
+          "habrían liderado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.delegar",
+      "conceptId": "es-b2-delegar",
+      "word": "delegar",
+      "vi": "giao việc",
+      "en": "to delegate",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay que saber delegar.",
+          "vi": "Phải biết giao việc.",
+          "en": "You must know how to delegate."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "delego",
+          "delegas",
+          "delega",
+          "delegamos",
+          "delegáis",
+          "delegan"
+        ],
+        "indefinido": [
+          "delegué",
+          "delegaste",
+          "delegó",
+          "delegamos",
+          "delegasteis",
+          "delegaron"
+        ],
+        "imperfecto": [
+          "delegaba",
+          "delegabas",
+          "delegaba",
+          "delegábamos",
+          "delegabais",
+          "delegaban"
+        ],
+        "perfecto": [
+          "he delegado",
+          "has delegado",
+          "ha delegado",
+          "hemos delegado",
+          "habéis delegado",
+          "han delegado"
+        ],
+        "futuro": [
+          "delegaré",
+          "delegarás",
+          "delegará",
+          "delegaremos",
+          "delegaréis",
+          "delegarán"
+        ],
+        "condicional": [
+          "delegaría",
+          "delegarías",
+          "delegaría",
+          "delegaríamos",
+          "delegaríais",
+          "delegarían"
+        ],
+        "subjuntivo": [
+          "delegue",
+          "delegues",
+          "delegue",
+          "deleguemos",
+          "deleguéis",
+          "deleguen"
+        ],
+        "imperfecto de subjuntivo": [
+          "delegara",
+          "delegaras",
+          "delegara",
+          "delegáramos",
+          "delegarais",
+          "delegaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera delegado",
+          "hubieras delegado",
+          "hubiera delegado",
+          "hubiéramos delegado",
+          "hubierais delegado",
+          "hubieran delegado"
+        ],
+        "condicional compuesto": [
+          "habría delegado",
+          "habrías delegado",
+          "habría delegado",
+          "habríamos delegado",
+          "habríais delegado",
+          "habrían delegado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.cotizar",
+      "conceptId": "es-b2-cotizar",
+      "word": "cotizar",
+      "vi": "đóng bảo hiểm xã hội",
+      "en": "to pay contributions",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay que cotizar para la jubilación.",
+          "vi": "Phải đóng để có hưu.",
+          "en": "You have to pay contributions for your pension."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "cotizo",
+          "cotizas",
+          "cotiza",
+          "cotizamos",
+          "cotizáis",
+          "cotizan"
+        ],
+        "indefinido": [
+          "coticé",
+          "cotizaste",
+          "cotizó",
+          "cotizamos",
+          "cotizasteis",
+          "cotizaron"
+        ],
+        "imperfecto": [
+          "cotizaba",
+          "cotizabas",
+          "cotizaba",
+          "cotizábamos",
+          "cotizabais",
+          "cotizaban"
+        ],
+        "perfecto": [
+          "he cotizado",
+          "has cotizado",
+          "ha cotizado",
+          "hemos cotizado",
+          "habéis cotizado",
+          "han cotizado"
+        ],
+        "futuro": [
+          "cotizaré",
+          "cotizarás",
+          "cotizará",
+          "cotizaremos",
+          "cotizaréis",
+          "cotizarán"
+        ],
+        "condicional": [
+          "cotizaría",
+          "cotizarías",
+          "cotizaría",
+          "cotizaríamos",
+          "cotizaríais",
+          "cotizarían"
+        ],
+        "subjuntivo": [
+          "cotice",
+          "cotices",
+          "cotice",
+          "coticemos",
+          "coticéis",
+          "coticen"
+        ],
+        "imperfecto de subjuntivo": [
+          "cotizara",
+          "cotizaras",
+          "cotizara",
+          "cotizáramos",
+          "cotizarais",
+          "cotizaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera cotizado",
+          "hubieras cotizado",
+          "hubiera cotizado",
+          "hubiéramos cotizado",
+          "hubierais cotizado",
+          "hubieran cotizado"
+        ],
+        "condicional compuesto": [
+          "habría cotizado",
+          "habrías cotizado",
+          "habría cotizado",
+          "habríamos cotizado",
+          "habríais cotizado",
+          "habrían cotizado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.emprender",
+      "conceptId": "es-b2-emprender",
+      "word": "emprender",
+      "vi": "khởi nghiệp, bắt tay làm",
+      "en": "to start up",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Quiere emprender su negocio.",
+          "vi": "Anh ấy muốn khởi nghiệp.",
+          "en": "He wants to start his own business."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "emprendo",
+          "emprendes",
+          "emprende",
+          "emprendemos",
+          "emprendéis",
+          "emprenden"
+        ],
+        "indefinido": [
+          "emprendí",
+          "emprendiste",
+          "emprendió",
+          "emprendimos",
+          "emprendisteis",
+          "emprendieron"
+        ],
+        "imperfecto": [
+          "emprendía",
+          "emprendías",
+          "emprendía",
+          "emprendíamos",
+          "emprendíais",
+          "emprendían"
+        ],
+        "perfecto": [
+          "he emprendido",
+          "has emprendido",
+          "ha emprendido",
+          "hemos emprendido",
+          "habéis emprendido",
+          "han emprendido"
+        ],
+        "futuro": [
+          "emprenderé",
+          "emprenderás",
+          "emprenderá",
+          "emprenderemos",
+          "emprenderéis",
+          "emprenderán"
+        ],
+        "condicional": [
+          "emprendería",
+          "emprenderías",
+          "emprendería",
+          "emprenderíamos",
+          "emprenderíais",
+          "emprenderían"
+        ],
+        "subjuntivo": [
+          "emprenda",
+          "emprendas",
+          "emprenda",
+          "emprendamos",
+          "emprendáis",
+          "emprendan"
+        ],
+        "imperfecto de subjuntivo": [
+          "emprendiera",
+          "emprendieras",
+          "emprendiera",
+          "emprendiéramos",
+          "emprendierais",
+          "emprendieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera emprendido",
+          "hubieras emprendido",
+          "hubiera emprendido",
+          "hubiéramos emprendido",
+          "hubierais emprendido",
+          "hubieran emprendido"
+        ],
+        "condicional compuesto": [
+          "habría emprendido",
+          "habrías emprendido",
+          "habría emprendido",
+          "habríamos emprendido",
+          "habríais emprendido",
+          "habrían emprendido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.emprendedor",
+      "conceptId": "es-b2-emprendedor",
+      "word": "emprendedor",
+      "vi": "người khởi nghiệp",
+      "en": "entrepreneur",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un emprendedor joven.",
+          "vi": "Anh ấy là doanh nhân trẻ.",
+          "en": "He is a young entrepreneur."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.competencia",
+      "conceptId": "es-b2-competencia",
+      "word": "competencia",
+      "vi": "năng lực; đối thủ",
+      "en": "competence; competition",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La competencia es dura.",
+          "vi": "Cạnh tranh gay gắt.",
+          "en": "The competition is tough."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.aptitud",
+      "conceptId": "es-b2-aptitud",
+      "word": "aptitud",
+      "vi": "năng khiếu",
+      "en": "aptitude",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tiene aptitud para los números.",
+          "vi": "Cô ấy có khiếu tính toán.",
+          "en": "She has an aptitude for numbers."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.actitud",
+      "conceptId": "zh-taidu",
+      "word": "actitud",
+      "vi": "thái độ",
+      "en": "attitude",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Valoramos la actitud.",
+          "vi": "Chúng tôi coi trọng thái độ.",
+          "en": "We value attitude."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.destreza",
+      "conceptId": "es-b2-destreza",
+      "word": "destreza",
+      "vi": "sự thành thạo",
+      "en": "skill",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Se necesita destreza manual.",
+          "vi": "Cần khéo tay.",
+          "en": "Manual skill is needed."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.iniciativa",
+      "conceptId": "es-b2-iniciativa",
+      "word": "iniciativa",
+      "vi": "sự chủ động",
+      "en": "initiative",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Le falta iniciativa.",
+          "vi": "Anh ta thiếu chủ động.",
+          "en": "He lacks initiative."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.disponibilidad",
+      "conceptId": "es-b2-disponibilidad",
+      "word": "disponibilidad",
+      "vi": "sự sẵn sàng thời gian",
+      "en": "availability",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "¿Tienes disponibilidad para viajar?",
+          "vi": "Bạn đi công tác được không?",
+          "en": "Are you available to travel?"
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.polivalente",
+      "conceptId": "es-b2-polivalente",
+      "word": "polivalente",
+      "vi": "đa năng",
+      "en": "versatile",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Buscan un perfil polivalente.",
+          "vi": "Họ tìm người đa năng.",
+          "en": "They want a versatile person."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.cualificado",
+      "conceptId": "es-b2-cualificado",
+      "word": "cualificado",
+      "vi": "có tay nghề",
+      "en": "qualified",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Falta personal cualificado.",
+          "vi": "Thiếu người có tay nghề.",
+          "en": "There's a shortage of qualified staff."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.remunerado",
+      "conceptId": "es-b2-remunerado",
+      "word": "remunerado",
+      "vi": "có trả công",
+      "en": "paid",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Son prácticas remuneradas.",
+          "vi": "Thực tập có lương.",
+          "en": "It's a paid placement."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.indefinido",
+      "conceptId": "es-b2-indefinido",
+      "word": "indefinido",
+      "vi": "không thời hạn",
+      "en": "permanent, indefinite",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tiene un contrato indefinido.",
+          "vi": "Anh ấy có hợp đồng dài hạn.",
+          "en": "He has a permanent contract."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.temporal",
+      "conceptId": "es-b2-temporal",
+      "word": "temporal",
+      "vi": "tạm thời",
+      "en": "temporary",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un empleo temporal.",
+          "vi": "Việc tạm thời.",
+          "en": "It's a temporary job."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.precario",
+      "conceptId": "es-b2-precario",
+      "word": "precario",
+      "vi": "bấp bênh",
+      "en": "precarious",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El empleo juvenil es precario.",
+          "vi": "Việc làm giới trẻ bấp bênh.",
+          "en": "Youth employment is precarious."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.agotador",
+      "conceptId": "es-b2-agotador",
+      "word": "agotador",
+      "vi": "mệt rã rời",
+      "en": "exhausting",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Fue una semana agotadora.",
+          "vi": "Tuần mệt nhoài.",
+          "en": "It was an exhausting week."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.gratificante",
+      "conceptId": "es-b2-gratificante",
+      "word": "gratificante",
+      "vi": "đáng công, mãn nguyện",
+      "en": "rewarding",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Enseñar es gratificante.",
+          "vi": "Dạy học rất đáng.",
+          "en": "Teaching is rewarding."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.hacer-horas-extra",
+      "conceptId": "zh-jiaban",
+      "word": "hacer horas extra",
+      "vi": "làm thêm giờ",
+      "en": "to work overtime",
+      "pos": "phrase",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hacemos horas extra.",
+          "vi": "Chúng tôi làm thêm giờ.",
+          "en": "We work overtime."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.estar-en-paro",
+      "conceptId": "es-b2-estar-en-paro",
+      "word": "estar en paro",
+      "vi": "thất nghiệp",
+      "en": "to be unemployed",
+      "pos": "phrase",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Lleva un año en paro.",
+          "vi": "Anh ấy thất nghiệp một năm.",
+          "en": "He has been out of work for a year."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.darse-de-baja",
+      "conceptId": "es-b2-darse-de-baja",
+      "word": "darse de baja",
+      "vi": "nghỉ ốm; hủy đăng ký",
+      "en": "to go on sick leave",
+      "pos": "phrase",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Se dio de baja por la espalda.",
+          "vi": "Anh ấy nghỉ vì đau lưng.",
+          "en": "He went off sick with his back."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.ponerse-al-dia",
+      "conceptId": "zh-ganshang",
+      "word": "ponerse al día",
+      "vi": "cập nhật cho kịp",
+      "en": "to catch up",
+      "pos": "phrase",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tengo que ponerme al día.",
+          "vi": "Tôi phải theo kịp.",
+          "en": "I need to catch up."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.cumplir-plazos",
+      "conceptId": "es-b2-cumplir-plazos",
+      "word": "cumplir plazos",
+      "vi": "đúng hạn",
+      "en": "to meet deadlines",
+      "pos": "phrase",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es importante cumplir plazos.",
+          "vi": "Đúng hạn rất quan trọng.",
+          "en": "Meeting deadlines matters."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.remuneracion",
+      "conceptId": "es-b2-remuneracion",
+      "word": "remuneración",
+      "vi": "thù lao",
+      "en": "remuneration",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La remuneración es mensual.",
+          "vi": "Trả lương theo tháng.",
+          "en": "Payment is monthly."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.retribucion",
+      "conceptId": "es-b2-retribucion",
+      "word": "retribución",
+      "vi": "khoản đãi ngộ",
+      "en": "pay, reward",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Mejoraron la retribución.",
+          "vi": "Họ tăng đãi ngộ.",
+          "en": "They improved the pay."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.incentivo",
+      "conceptId": "es-b2-incentivo",
+      "word": "incentivo",
+      "vi": "khoản khuyến khích",
+      "en": "incentive",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay incentivos por ventas.",
+          "vi": "Có thưởng doanh số.",
+          "en": "There are sales incentives."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.dietas",
+      "conceptId": "es-b2-dietas",
+      "word": "dietas",
+      "vi": "công tác phí",
+      "en": "expenses allowance",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Me pagan las dietas.",
+          "vi": "Tôi được trả công tác phí.",
+          "en": "They pay my expenses."
+        }
+      ],
+      "needsReview": true,
+      "article": "las",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.finiquito",
+      "conceptId": "es-b2-finiquito",
+      "word": "finiquito",
+      "vi": "khoản thanh toán khi nghỉ việc",
+      "en": "final settlement",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Firmó el finiquito.",
+          "vi": "Anh ấy ký thanh lý.",
+          "en": "He signed the settlement."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.convocar",
+      "conceptId": "es-b2-convocar",
+      "word": "convocar",
+      "vi": "triệu tập",
+      "en": "to call, convene",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Convocaron una huelga.",
+          "vi": "Họ kêu gọi đình công.",
+          "en": "They called a strike."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "convoco",
+          "convocas",
+          "convoca",
+          "convocamos",
+          "convocáis",
+          "convocan"
+        ],
+        "indefinido": [
+          "convoqué",
+          "convocaste",
+          "convocó",
+          "convocamos",
+          "convocasteis",
+          "convocaron"
+        ],
+        "imperfecto": [
+          "convocaba",
+          "convocabas",
+          "convocaba",
+          "convocábamos",
+          "convocabais",
+          "convocaban"
+        ],
+        "perfecto": [
+          "he convocado",
+          "has convocado",
+          "ha convocado",
+          "hemos convocado",
+          "habéis convocado",
+          "han convocado"
+        ],
+        "futuro": [
+          "convocaré",
+          "convocarás",
+          "convocará",
+          "convocaremos",
+          "convocaréis",
+          "convocarán"
+        ],
+        "condicional": [
+          "convocaría",
+          "convocarías",
+          "convocaría",
+          "convocaríamos",
+          "convocaríais",
+          "convocarían"
+        ],
+        "subjuntivo": [
+          "convoque",
+          "convoques",
+          "convoque",
+          "convoquemos",
+          "convoquéis",
+          "convoquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "convocara",
+          "convocaras",
+          "convocara",
+          "convocáramos",
+          "convocarais",
+          "convocaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera convocado",
+          "hubieras convocado",
+          "hubiera convocado",
+          "hubiéramos convocado",
+          "hubierais convocado",
+          "hubieran convocado"
+        ],
+        "condicional compuesto": [
+          "habría convocado",
+          "habrías convocado",
+          "habría convocado",
+          "habríamos convocado",
+          "habríais convocado",
+          "habrían convocado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.acta",
+      "conceptId": "es-b2-acta",
+      "word": "acta",
+      "vi": "biên bản",
+      "en": "minutes",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "¿Quién redacta el acta?",
+          "vi": "Ai ghi biên bản?",
+          "en": "Who is taking the minutes?"
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.informe",
+      "conceptId": "es-b2-informe",
+      "word": "informe",
+      "vi": "báo cáo",
+      "en": "report",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Entrega el informe hoy.",
+          "vi": "Nộp báo cáo hôm nay.",
+          "en": "Hand in the report today."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.balance",
+      "conceptId": "es-b2-balance",
+      "word": "balance",
+      "vi": "bảng cân đối, tổng kết",
+      "en": "balance sheet, review",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El balance del año es positivo.",
+          "vi": "Tổng kết năm khả quan.",
+          "en": "The year's balance is positive."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.albaran",
+      "conceptId": "es-b2-albaran",
+      "word": "albarán",
+      "vi": "phiếu giao hàng",
+      "en": "delivery note",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Firma el albarán.",
+          "vi": "Ký phiếu giao.",
+          "en": "Sign the delivery note."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.clientela",
+      "conceptId": "es-b2-clientela",
+      "word": "clientela",
+      "vi": "khách hàng (nói chung)",
+      "en": "clientele",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tiene una clientela fiel.",
+          "vi": "Có khách quen.",
+          "en": "It has loyal customers."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.sede",
+      "conceptId": "es-b2-sede",
+      "word": "sede",
+      "vi": "trụ sở",
+      "en": "headquarters",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La sede está en Madrid.",
+          "vi": "Trụ sở ở Madrid.",
+          "en": "The headquarters is in Madrid."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.sucursal",
+      "conceptId": "es-b2-sucursal",
+      "word": "sucursal",
+      "vi": "chi nhánh",
+      "en": "branch",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Abrieron una sucursal.",
+          "vi": "Họ mở chi nhánh.",
+          "en": "They opened a branch."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.filial",
+      "conceptId": "es-b2-filial",
+      "word": "filial",
+      "vi": "công ty con",
+      "en": "subsidiary",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La filial está en Chile.",
+          "vi": "Công ty con ở Chile.",
+          "en": "The subsidiary is in Chile."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.directivo",
+      "conceptId": "es-b2-directivo",
+      "word": "directivo",
+      "vi": "cán bộ quản lý",
+      "en": "executive",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los directivos se reunieron.",
+          "vi": "Ban lãnh đạo họp.",
+          "en": "The executives met."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.accionista",
+      "conceptId": "es-b2-accionista",
+      "word": "accionista",
+      "vi": "cổ đông",
+      "en": "shareholder",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los accionistas votan.",
+          "vi": "Cổ đông biểu quyết.",
+          "en": "Shareholders vote."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.empresariado",
+      "conceptId": "es-b2-empresariado",
+      "word": "empresariado",
+      "vi": "giới chủ doanh nghiệp",
+      "en": "business community",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El empresariado apoya la ley.",
+          "vi": "Giới doanh nghiệp ủng hộ luật.",
+          "en": "Business owners back the law."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.patronal",
+      "conceptId": "es-b2-patronal",
+      "word": "patronal",
+      "vi": "hiệp hội giới chủ",
+      "en": "employers' association",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La patronal rechaza la propuesta.",
+          "vi": "Giới chủ bác đề xuất.",
+          "en": "The employers reject the proposal."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.jubilado",
+      "conceptId": "es-b2-jubilado",
+      "word": "jubilado",
+      "vi": "người nghỉ hưu",
+      "en": "pensioner",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Mi padre es jubilado.",
+          "vi": "Bố tôi đã hưu.",
+          "en": "My father is retired."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.prestacion",
+      "conceptId": "es-b2-prestacion",
+      "word": "prestación",
+      "vi": "trợ cấp",
+      "en": "benefit, allowance",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Cobra una prestación.",
+          "vi": "Anh ấy hưởng trợ cấp.",
+          "en": "He receives a benefit."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.subsidio",
+      "conceptId": "es-b2-subsidio",
+      "word": "subsidio",
+      "vi": "tiền trợ cấp",
+      "en": "subsidy, allowance",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Solicitó el subsidio.",
+          "vi": "Cô ấy xin trợ cấp.",
+          "en": "She applied for the allowance."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.excedencia",
+      "conceptId": "es-b2-excedencia",
+      "word": "excedencia",
+      "vi": "nghỉ không lương",
+      "en": "unpaid leave",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Pidió una excedencia.",
+          "vi": "Anh ấy xin nghỉ không lương.",
+          "en": "He asked for unpaid leave."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.tramitar",
+      "conceptId": "zh-banli",
+      "word": "tramitar",
+      "vi": "làm thủ tục",
+      "en": "to process",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tramitan la solicitud.",
+          "vi": "Họ đang xử lý đơn.",
+          "en": "They are processing the application."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "tramito",
+          "tramitas",
+          "tramita",
+          "tramitamos",
+          "tramitáis",
+          "tramitan"
+        ],
+        "indefinido": [
+          "tramité",
+          "tramitaste",
+          "tramitó",
+          "tramitamos",
+          "tramitasteis",
+          "tramitaron"
+        ],
+        "imperfecto": [
+          "tramitaba",
+          "tramitabas",
+          "tramitaba",
+          "tramitábamos",
+          "tramitabais",
+          "tramitaban"
+        ],
+        "perfecto": [
+          "he tramitado",
+          "has tramitado",
+          "ha tramitado",
+          "hemos tramitado",
+          "habéis tramitado",
+          "han tramitado"
+        ],
+        "futuro": [
+          "tramitaré",
+          "tramitarás",
+          "tramitará",
+          "tramitaremos",
+          "tramitaréis",
+          "tramitarán"
+        ],
+        "condicional": [
+          "tramitaría",
+          "tramitarías",
+          "tramitaría",
+          "tramitaríamos",
+          "tramitaríais",
+          "tramitarían"
+        ],
+        "subjuntivo": [
+          "tramite",
+          "tramites",
+          "tramite",
+          "tramitemos",
+          "tramitéis",
+          "tramiten"
+        ],
+        "imperfecto de subjuntivo": [
+          "tramitara",
+          "tramitaras",
+          "tramitara",
+          "tramitáramos",
+          "tramitarais",
+          "tramitaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera tramitado",
+          "hubieras tramitado",
+          "hubiera tramitado",
+          "hubiéramos tramitado",
+          "hubierais tramitado",
+          "hubieran tramitado"
+        ],
+        "condicional compuesto": [
+          "habría tramitado",
+          "habrías tramitado",
+          "habría tramitado",
+          "habríamos tramitado",
+          "habríais tramitado",
+          "habrían tramitado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.redactar",
+      "conceptId": "es-b2-redactar",
+      "word": "redactar",
+      "vi": "soạn thảo",
+      "en": "to draft",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Redacta el correo.",
+          "vi": "Soạn thư đi.",
+          "en": "Draft the email."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "redacto",
+          "redactas",
+          "redacta",
+          "redactamos",
+          "redactáis",
+          "redactan"
+        ],
+        "indefinido": [
+          "redacté",
+          "redactaste",
+          "redactó",
+          "redactamos",
+          "redactasteis",
+          "redactaron"
+        ],
+        "imperfecto": [
+          "redactaba",
+          "redactabas",
+          "redactaba",
+          "redactábamos",
+          "redactabais",
+          "redactaban"
+        ],
+        "perfecto": [
+          "he redactado",
+          "has redactado",
+          "ha redactado",
+          "hemos redactado",
+          "habéis redactado",
+          "han redactado"
+        ],
+        "futuro": [
+          "redactaré",
+          "redactarás",
+          "redactará",
+          "redactaremos",
+          "redactaréis",
+          "redactarán"
+        ],
+        "condicional": [
+          "redactaría",
+          "redactarías",
+          "redactaría",
+          "redactaríamos",
+          "redactaríais",
+          "redactarían"
+        ],
+        "subjuntivo": [
+          "redacte",
+          "redactes",
+          "redacte",
+          "redactemos",
+          "redactéis",
+          "redacten"
+        ],
+        "imperfecto de subjuntivo": [
+          "redactara",
+          "redactaras",
+          "redactara",
+          "redactáramos",
+          "redactarais",
+          "redactaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera redactado",
+          "hubieras redactado",
+          "hubiera redactado",
+          "hubiéramos redactado",
+          "hubierais redactado",
+          "hubieran redactado"
+        ],
+        "condicional compuesto": [
+          "habría redactado",
+          "habrías redactado",
+          "habría redactado",
+          "habríamos redactado",
+          "habríais redactado",
+          "habrían redactado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.archivar",
+      "conceptId": "es-b2-archivar",
+      "word": "archivar",
+      "vi": "lưu hồ sơ",
+      "en": "to file",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Archiva estas facturas.",
+          "vi": "Lưu mấy hóa đơn này.",
+          "en": "File these invoices."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "archivo",
+          "archivas",
+          "archiva",
+          "archivamos",
+          "archiváis",
+          "archivan"
+        ],
+        "indefinido": [
+          "archivé",
+          "archivaste",
+          "archivó",
+          "archivamos",
+          "archivasteis",
+          "archivaron"
+        ],
+        "imperfecto": [
+          "archivaba",
+          "archivabas",
+          "archivaba",
+          "archivábamos",
+          "archivabais",
+          "archivaban"
+        ],
+        "perfecto": [
+          "he archivado",
+          "has archivado",
+          "ha archivado",
+          "hemos archivado",
+          "habéis archivado",
+          "han archivado"
+        ],
+        "futuro": [
+          "archivaré",
+          "archivarás",
+          "archivará",
+          "archivaremos",
+          "archivaréis",
+          "archivarán"
+        ],
+        "condicional": [
+          "archivaría",
+          "archivarías",
+          "archivaría",
+          "archivaríamos",
+          "archivaríais",
+          "archivarían"
+        ],
+        "subjuntivo": [
+          "archive",
+          "archives",
+          "archive",
+          "archivemos",
+          "archivéis",
+          "archiven"
+        ],
+        "imperfecto de subjuntivo": [
+          "archivara",
+          "archivaras",
+          "archivara",
+          "archiváramos",
+          "archivarais",
+          "archivaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera archivado",
+          "hubieras archivado",
+          "hubiera archivado",
+          "hubiéramos archivado",
+          "hubierais archivado",
+          "hubieran archivado"
+        ],
+        "condicional compuesto": [
+          "habría archivado",
+          "habrías archivado",
+          "habría archivado",
+          "habríamos archivado",
+          "habríais archivado",
+          "habrían archivado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.remitir",
+      "conceptId": "es-b2-remitir",
+      "word": "remitir",
+      "vi": "gửi chuyển",
+      "en": "to send, refer",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Le remito el contrato.",
+          "vi": "Tôi gửi anh hợp đồng.",
+          "en": "I am sending you the contract."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "remito",
+          "remites",
+          "remite",
+          "remitimos",
+          "remitís",
+          "remiten"
+        ],
+        "indefinido": [
+          "remití",
+          "remitiste",
+          "remitió",
+          "remitimos",
+          "remitisteis",
+          "remitieron"
+        ],
+        "imperfecto": [
+          "remitía",
+          "remitías",
+          "remitía",
+          "remitíamos",
+          "remitíais",
+          "remitían"
+        ],
+        "perfecto": [
+          "he remitido",
+          "has remitido",
+          "ha remitido",
+          "hemos remitido",
+          "habéis remitido",
+          "han remitido"
+        ],
+        "futuro": [
+          "remitiré",
+          "remitirás",
+          "remitirá",
+          "remitiremos",
+          "remitiréis",
+          "remitirán"
+        ],
+        "condicional": [
+          "remitiría",
+          "remitirías",
+          "remitiría",
+          "remitiríamos",
+          "remitiríais",
+          "remitirían"
+        ],
+        "subjuntivo": [
+          "remita",
+          "remitas",
+          "remita",
+          "remitamos",
+          "remitáis",
+          "remitan"
+        ],
+        "imperfecto de subjuntivo": [
+          "remitiera",
+          "remitieras",
+          "remitiera",
+          "remitiéramos",
+          "remitierais",
+          "remitieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera remitido",
+          "hubieras remitido",
+          "hubiera remitido",
+          "hubiéramos remitido",
+          "hubierais remitido",
+          "hubieran remitido"
+        ],
+        "condicional compuesto": [
+          "habría remitido",
+          "habrías remitido",
+          "habría remitido",
+          "habríamos remitido",
+          "habríais remitido",
+          "habrían remitido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.posponer",
+      "conceptId": "es-b2-posponer",
+      "word": "posponer",
+      "vi": "hoãn",
+      "en": "to postpone",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Pospusieron la reunión.",
+          "vi": "Họ hoãn họp.",
+          "en": "They postponed the meeting."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "pospono",
+          "pospones",
+          "pospone",
+          "posponemos",
+          "posponéis",
+          "posponen"
+        ],
+        "indefinido": [
+          "posponí",
+          "posponiste",
+          "posponió",
+          "posponimos",
+          "posponisteis",
+          "posponieron"
+        ],
+        "imperfecto": [
+          "posponía",
+          "posponías",
+          "posponía",
+          "posponíamos",
+          "posponíais",
+          "posponían"
+        ],
+        "perfecto": [
+          "he posponido",
+          "has posponido",
+          "ha posponido",
+          "hemos posponido",
+          "habéis posponido",
+          "han posponido"
+        ],
+        "futuro": [
+          "posponeré",
+          "posponerás",
+          "posponerá",
+          "posponeremos",
+          "posponeréis",
+          "posponerán"
+        ],
+        "condicional": [
+          "posponería",
+          "posponerías",
+          "posponería",
+          "posponeríamos",
+          "posponeríais",
+          "posponerían"
+        ],
+        "subjuntivo": [
+          "pospona",
+          "posponas",
+          "pospona",
+          "posponamos",
+          "posponáis",
+          "posponan"
+        ],
+        "imperfecto de subjuntivo": [
+          "posponiera",
+          "posponieras",
+          "posponiera",
+          "posponiéramos",
+          "posponierais",
+          "posponieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera posponido",
+          "hubieras posponido",
+          "hubiera posponido",
+          "hubiéramos posponido",
+          "hubierais posponido",
+          "hubieran posponido"
+        ],
+        "condicional compuesto": [
+          "habría posponido",
+          "habrías posponido",
+          "habría posponido",
+          "habríamos posponido",
+          "habríais posponido",
+          "habrían posponido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.concretar",
+      "conceptId": "es-b2-concretar",
+      "word": "concretar",
+      "vi": "chốt cụ thể",
+      "en": "to settle details",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay que concretar la fecha.",
+          "vi": "Phải chốt ngày.",
+          "en": "We need to fix the date."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "concreto",
+          "concretas",
+          "concreta",
+          "concretamos",
+          "concretáis",
+          "concretan"
+        ],
+        "indefinido": [
+          "concreté",
+          "concretaste",
+          "concretó",
+          "concretamos",
+          "concretasteis",
+          "concretaron"
+        ],
+        "imperfecto": [
+          "concretaba",
+          "concretabas",
+          "concretaba",
+          "concretábamos",
+          "concretabais",
+          "concretaban"
+        ],
+        "perfecto": [
+          "he concretado",
+          "has concretado",
+          "ha concretado",
+          "hemos concretado",
+          "habéis concretado",
+          "han concretado"
+        ],
+        "futuro": [
+          "concretaré",
+          "concretarás",
+          "concretará",
+          "concretaremos",
+          "concretaréis",
+          "concretarán"
+        ],
+        "condicional": [
+          "concretaría",
+          "concretarías",
+          "concretaría",
+          "concretaríamos",
+          "concretaríais",
+          "concretarían"
+        ],
+        "subjuntivo": [
+          "concrete",
+          "concretes",
+          "concrete",
+          "concretemos",
+          "concretéis",
+          "concreten"
+        ],
+        "imperfecto de subjuntivo": [
+          "concretara",
+          "concretaras",
+          "concretara",
+          "concretáramos",
+          "concretarais",
+          "concretaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera concretado",
+          "hubieras concretado",
+          "hubiera concretado",
+          "hubiéramos concretado",
+          "hubierais concretado",
+          "hubieran concretado"
+        ],
+        "condicional compuesto": [
+          "habría concretado",
+          "habrías concretado",
+          "habría concretado",
+          "habríamos concretado",
+          "habríais concretado",
+          "habrían concretado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.agendar",
+      "conceptId": "es-b2-agendar",
+      "word": "agendar",
+      "vi": "xếp lịch",
+      "en": "to schedule",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Agendé la llamada.",
+          "vi": "Tôi đã lên lịch gọi.",
+          "en": "I've scheduled the call."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "agendo",
+          "agendas",
+          "agenda",
+          "agendamos",
+          "agendáis",
+          "agendan"
+        ],
+        "indefinido": [
+          "agendé",
+          "agendaste",
+          "agendó",
+          "agendamos",
+          "agendasteis",
+          "agendaron"
+        ],
+        "imperfecto": [
+          "agendaba",
+          "agendabas",
+          "agendaba",
+          "agendábamos",
+          "agendabais",
+          "agendaban"
+        ],
+        "perfecto": [
+          "he agendado",
+          "has agendado",
+          "ha agendado",
+          "hemos agendado",
+          "habéis agendado",
+          "han agendado"
+        ],
+        "futuro": [
+          "agendaré",
+          "agendarás",
+          "agendará",
+          "agendaremos",
+          "agendaréis",
+          "agendarán"
+        ],
+        "condicional": [
+          "agendaría",
+          "agendarías",
+          "agendaría",
+          "agendaríamos",
+          "agendaríais",
+          "agendarían"
+        ],
+        "subjuntivo": [
+          "agende",
+          "agendes",
+          "agende",
+          "agendemos",
+          "agendéis",
+          "agenden"
+        ],
+        "imperfecto de subjuntivo": [
+          "agendara",
+          "agendaras",
+          "agendara",
+          "agendáramos",
+          "agendarais",
+          "agendaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera agendado",
+          "hubieras agendado",
+          "hubiera agendado",
+          "hubiéramos agendado",
+          "hubierais agendado",
+          "hubieran agendado"
+        ],
+        "condicional compuesto": [
+          "habría agendado",
+          "habrías agendado",
+          "habría agendado",
+          "habríamos agendado",
+          "habríais agendado",
+          "habrían agendado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.encargarse",
+      "conceptId": "es-b2-encargarse",
+      "word": "encargarse",
+      "vi": "đảm nhận",
+      "en": "to take charge of",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Yo me encargo.",
+          "vi": "Để tôi lo.",
+          "en": "I'll take care of it."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me encargo",
+          "te encargas",
+          "se encarga",
+          "nos encargamos",
+          "os encargáis",
+          "se encargan"
+        ],
+        "indefinido": [
+          "me encargué",
+          "te encargaste",
+          "se encargó",
+          "nos encargamos",
+          "os encargasteis",
+          "se encargaron"
+        ],
+        "imperfecto": [
+          "me encargaba",
+          "te encargabas",
+          "se encargaba",
+          "nos encargábamos",
+          "os encargabais",
+          "se encargaban"
+        ],
+        "perfecto": [
+          "me he encargado",
+          "te has encargado",
+          "se ha encargado",
+          "nos hemos encargado",
+          "os habéis encargado",
+          "se han encargado"
+        ],
+        "futuro": [
+          "me encargaré",
+          "te encargarás",
+          "se encargará",
+          "nos encargaremos",
+          "os encargaréis",
+          "se encargarán"
+        ],
+        "condicional": [
+          "me encargaría",
+          "te encargarías",
+          "se encargaría",
+          "nos encargaríamos",
+          "os encargaríais",
+          "se encargarían"
+        ],
+        "subjuntivo": [
+          "me encargue",
+          "te encargues",
+          "se encargue",
+          "nos encarguemos",
+          "os encarguéis",
+          "se encarguen"
+        ],
+        "imperfecto de subjuntivo": [
+          "me encargara",
+          "te encargaras",
+          "se encargara",
+          "nos encargáramos",
+          "os encargarais",
+          "se encargaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera encargado",
+          "te hubieras encargado",
+          "se hubiera encargado",
+          "nos hubiéramos encargado",
+          "os hubierais encargado",
+          "se hubieran encargado"
+        ],
+        "condicional compuesto": [
+          "me habría encargado",
+          "te habrías encargado",
+          "se habría encargado",
+          "nos habríamos encargado",
+          "os habríais encargado",
+          "se habrían encargado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.ocuparse",
+      "conceptId": "es-b2-ocuparse",
+      "word": "ocuparse",
+      "vi": "lo liệu",
+      "en": "to deal with",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Se ocupa de los pedidos.",
+          "vi": "Cô ấy lo đơn hàng.",
+          "en": "She deals with the orders."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me ocupo",
+          "te ocupas",
+          "se ocupa",
+          "nos ocupamos",
+          "os ocupáis",
+          "se ocupan"
+        ],
+        "indefinido": [
+          "me ocupé",
+          "te ocupaste",
+          "se ocupó",
+          "nos ocupamos",
+          "os ocupasteis",
+          "se ocuparon"
+        ],
+        "imperfecto": [
+          "me ocupaba",
+          "te ocupabas",
+          "se ocupaba",
+          "nos ocupábamos",
+          "os ocupabais",
+          "se ocupaban"
+        ],
+        "perfecto": [
+          "me he ocupado",
+          "te has ocupado",
+          "se ha ocupado",
+          "nos hemos ocupado",
+          "os habéis ocupado",
+          "se han ocupado"
+        ],
+        "futuro": [
+          "me ocuparé",
+          "te ocuparás",
+          "se ocupará",
+          "nos ocuparemos",
+          "os ocuparéis",
+          "se ocuparán"
+        ],
+        "condicional": [
+          "me ocuparía",
+          "te ocuparías",
+          "se ocuparía",
+          "nos ocuparíamos",
+          "os ocuparíais",
+          "se ocuparían"
+        ],
+        "subjuntivo": [
+          "me ocupe",
+          "te ocupes",
+          "se ocupe",
+          "nos ocupemos",
+          "os ocupéis",
+          "se ocupen"
+        ],
+        "imperfecto de subjuntivo": [
+          "me ocupara",
+          "te ocuparas",
+          "se ocupara",
+          "nos ocupáramos",
+          "os ocuparais",
+          "se ocuparan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera ocupado",
+          "te hubieras ocupado",
+          "se hubiera ocupado",
+          "nos hubiéramos ocupado",
+          "os hubierais ocupado",
+          "se hubieran ocupado"
+        ],
+        "condicional compuesto": [
+          "me habría ocupado",
+          "te habrías ocupado",
+          "se habría ocupado",
+          "nos habríamos ocupado",
+          "os habríais ocupado",
+          "se habrían ocupado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.abonar",
+      "conceptId": "es-b2-abonar",
+      "word": "abonar",
+      "vi": "thanh toán; bón phân",
+      "en": "to pay; to fertilise",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Abonó la factura.",
+          "vi": "Anh ấy trả hóa đơn.",
+          "en": "He paid the bill."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "abono",
+          "abonas",
+          "abona",
+          "abonamos",
+          "abonáis",
+          "abonan"
+        ],
+        "indefinido": [
+          "aboné",
+          "abonaste",
+          "abonó",
+          "abonamos",
+          "abonasteis",
+          "abonaron"
+        ],
+        "imperfecto": [
+          "abonaba",
+          "abonabas",
+          "abonaba",
+          "abonábamos",
+          "abonabais",
+          "abonaban"
+        ],
+        "perfecto": [
+          "he abonado",
+          "has abonado",
+          "ha abonado",
+          "hemos abonado",
+          "habéis abonado",
+          "han abonado"
+        ],
+        "futuro": [
+          "abonaré",
+          "abonarás",
+          "abonará",
+          "abonaremos",
+          "abonaréis",
+          "abonarán"
+        ],
+        "condicional": [
+          "abonaría",
+          "abonarías",
+          "abonaría",
+          "abonaríamos",
+          "abonaríais",
+          "abonarían"
+        ],
+        "subjuntivo": [
+          "abone",
+          "abones",
+          "abone",
+          "abonemos",
+          "abonéis",
+          "abonen"
+        ],
+        "imperfecto de subjuntivo": [
+          "abonara",
+          "abonaras",
+          "abonara",
+          "abonáramos",
+          "abonarais",
+          "abonaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera abonado",
+          "hubieras abonado",
+          "hubiera abonado",
+          "hubiéramos abonado",
+          "hubierais abonado",
+          "hubieran abonado"
+        ],
+        "condicional compuesto": [
+          "habría abonado",
+          "habrías abonado",
+          "habría abonado",
+          "habríamos abonado",
+          "habríais abonado",
+          "habrían abonado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.ingresar",
+      "conceptId": "es-b2-ingresar",
+      "word": "ingresar",
+      "vi": "nộp tiền; nhập viện",
+      "en": "to pay in; to admit",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Ingresé el cheque.",
+          "vi": "Tôi nộp séc.",
+          "en": "I paid in the cheque."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "ingreso",
+          "ingresas",
+          "ingresa",
+          "ingresamos",
+          "ingresáis",
+          "ingresan"
+        ],
+        "indefinido": [
+          "ingresé",
+          "ingresaste",
+          "ingresó",
+          "ingresamos",
+          "ingresasteis",
+          "ingresaron"
+        ],
+        "imperfecto": [
+          "ingresaba",
+          "ingresabas",
+          "ingresaba",
+          "ingresábamos",
+          "ingresabais",
+          "ingresaban"
+        ],
+        "perfecto": [
+          "he ingresado",
+          "has ingresado",
+          "ha ingresado",
+          "hemos ingresado",
+          "habéis ingresado",
+          "han ingresado"
+        ],
+        "futuro": [
+          "ingresaré",
+          "ingresarás",
+          "ingresará",
+          "ingresaremos",
+          "ingresaréis",
+          "ingresarán"
+        ],
+        "condicional": [
+          "ingresaría",
+          "ingresarías",
+          "ingresaría",
+          "ingresaríamos",
+          "ingresaríais",
+          "ingresarían"
+        ],
+        "subjuntivo": [
+          "ingrese",
+          "ingreses",
+          "ingrese",
+          "ingresemos",
+          "ingreséis",
+          "ingresen"
+        ],
+        "imperfecto de subjuntivo": [
+          "ingresara",
+          "ingresaras",
+          "ingresara",
+          "ingresáramos",
+          "ingresarais",
+          "ingresaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera ingresado",
+          "hubieras ingresado",
+          "hubiera ingresado",
+          "hubiéramos ingresado",
+          "hubierais ingresado",
+          "hubieran ingresado"
+        ],
+        "condicional compuesto": [
+          "habría ingresado",
+          "habrías ingresado",
+          "habría ingresado",
+          "habríamos ingresado",
+          "habríais ingresado",
+          "habrían ingresado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.rentable",
+      "conceptId": "es-b2-rentable",
+      "word": "rentable",
+      "vi": "có lãi",
+      "en": "profitable",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El negocio es rentable.",
+          "vi": "Kinh doanh có lãi.",
+          "en": "The business is profitable."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.competitivo",
+      "conceptId": "es-b2-competitivo",
+      "word": "competitivo",
+      "vi": "cạnh tranh",
+      "en": "competitive",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Ofrecen precios competitivos.",
+          "vi": "Giá cạnh tranh.",
+          "en": "They offer competitive prices."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.productivo",
+      "conceptId": "es-b2-productivo",
+      "word": "productivo",
+      "vi": "năng suất",
+      "en": "productive",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Fue un día productivo.",
+          "vi": "Một ngày năng suất.",
+          "en": "It was a productive day."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b2.g.imperfecto-subjuntivo",
+      "title": {
+        "vi": "Imperfecto de subjuntivo: cách chia",
+        "en": "Imperfect subjunctive: forms"
+      },
+      "pattern": "ellos (indefinido) bỏ -ron + -ra, -ras, -ra, -ramos, -rais, -ran",
+      "explain": {
+        "vi": "Lấy ngôi ellos của quá khứ đơn: hablaron → hablara; tuvieron → tuviera; fueron → fuera. Ngôi nosotros có dấu: habláramos.",
+        "en": "Take the ellos preterite, drop -ron and add -ra endings. Nosotros takes an accent."
+      },
+      "examples": [
+        {
+          "text": "Me pidió que enviara el currículum.",
+          "vi": "Họ bảo tôi gửi CV.",
+          "en": "They asked me to send my CV."
+        },
+        {
+          "text": "Quería que fuéramos puntuales.",
+          "vi": "Sếp muốn chúng tôi đúng giờ.",
+          "en": "She wanted us to be punctual."
+        },
+        {
+          "text": "Dudaba que tuviera experiencia.",
+          "vi": "Tôi nghi anh ta chưa có kinh nghiệm.",
+          "en": "I doubted he had experience."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Me pidieron que",
+          "after": "de mí.",
+          "answer": "hablara",
+          "options": [
+            "hablé",
+            "hablara",
+            "hable"
+          ],
+          "vi": "Họ bảo tôi nói về mình.",
+          "en": "They asked me to talk about myself."
+        },
+        {
+          "type": "cloze",
+          "before": "Era necesario que todos",
+          "after": "el título.",
+          "answer": "tuvieran",
+          "options": [
+            "tengan",
+            "tuvieran",
+            "tenían"
+          ],
+          "vi": "Mọi người bắt buộc có bằng.",
+          "en": "Everyone needed to have the degree."
+        },
+        {
+          "type": "cloze",
+          "before": "No creía que",
+          "after": "tan difícil.",
+          "answer": "fuera",
+          "options": [
+            "fuera",
+            "es",
+            "sea"
+          ],
+          "vi": "Tôi không nghĩ khó thế.",
+          "en": "I didn't think it would be so hard."
+        },
+        {
+          "type": "order",
+          "text": "Mi jefe quería que llegáramos antes.",
+          "vi": "Sếp muốn chúng tôi đến sớm hơn.",
+          "en": "My boss wanted us to arrive earlier."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.estilo-indirecto-peticiones",
+      "title": {
+        "vi": "Thuật lại lời yêu cầu trong quá khứ",
+        "en": "Reporting requests in the past"
+      },
+      "pattern": "pidió / dijo que + imperfecto de subjuntivo",
+      "explain": {
+        "vi": "Mệnh lệnh khi thuật lại ở quá khứ đổi sang imperfecto de subjuntivo: \"Ven\" → Me dijo que viniera.",
+        "en": "Past reported commands use the imperfect subjunctive."
+      },
+      "examples": [
+        {
+          "text": "\"Siéntese.\" → Me dijo que me sentara.",
+          "vi": "\"Mời ngồi.\" → Họ bảo tôi ngồi.",
+          "en": "\"Sit down.\" → He told me to sit."
+        },
+        {
+          "text": "Nos pidió que apagáramos el móvil.",
+          "vi": "Anh ấy bảo chúng tôi tắt máy.",
+          "en": "He asked us to switch off our phones."
+        },
+        {
+          "text": "Le aconsejé que preparara la entrevista.",
+          "vi": "Tôi khuyên cô ấy chuẩn bị phỏng vấn.",
+          "en": "I advised her to prepare for the interview."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "\"Ven mañana.\" → Me dijo que",
+          "after": "al día siguiente.",
+          "answer": "viniera",
+          "options": [
+            "vendría",
+            "viniera",
+            "venga"
+          ],
+          "vi": "Bảo tôi hôm sau đến.",
+          "en": "He told me to come the next day."
+        },
+        {
+          "type": "cloze",
+          "before": "El médico me recomendó que",
+          "after": ".",
+          "answer": "descansara",
+          "options": [
+            "descanse",
+            "descansara",
+            "descansaba"
+          ],
+          "vi": "Bác sĩ khuyên tôi nghỉ.",
+          "en": "The doctor advised me to rest."
+        },
+        {
+          "type": "cloze",
+          "before": "Nos prohibieron que",
+          "after": "el móvil.",
+          "answer": "usáramos",
+          "options": [
+            "usar",
+            "usáramos",
+            "usamos"
+          ],
+          "vi": "Họ cấm chúng tôi dùng điện thoại.",
+          "en": "They forbade us to use our phones."
+        },
+        {
+          "type": "order",
+          "text": "Me pidieron que volviera el lunes.",
+          "vi": "Họ hẹn tôi quay lại thứ Hai.",
+          "en": "They asked me to come back on Monday."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.ojala-quisiera",
+      "title": {
+        "vi": "Quisiera, ojalá + imperfecto de subjuntivo",
+        "en": "Polite and unlikely wishes"
+      },
+      "pattern": "quisiera… / ojalá + imperfecto de subjuntivo",
+      "explain": {
+        "vi": "quisiera: cách xin lịch sự. ojalá + imperfecto: ước điều khó xảy ra.",
+        "en": "quisiera is a polite \"I would like\"; ojalá + imperfect subjunctive expresses an unlikely wish."
+      },
+      "examples": [
+        {
+          "text": "Quisiera información sobre el puesto.",
+          "vi": "Tôi muốn hỏi về vị trí này.",
+          "en": "I'd like information about the post."
+        },
+        {
+          "text": "Ojalá me llamaran hoy.",
+          "vi": "Ước gì hôm nay họ gọi.",
+          "en": "If only they called today."
+        },
+        {
+          "text": "Ojalá tuviera más experiencia.",
+          "vi": "Ước gì tôi nhiều kinh nghiệm hơn.",
+          "en": "I wish I had more experience."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Ojalá",
+          "after": "trabajar desde casa.",
+          "answer": "pudiera",
+          "options": [
+            "puedo",
+            "pudiera",
+            "podré"
+          ],
+          "vi": "Ước gì được làm ở nhà.",
+          "en": "I wish I could work from home."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "hablar con recursos humanos.",
+          "answer": "Quisiera",
+          "options": [
+            "Quisiera",
+            "Quise",
+            "Quiera"
+          ],
+          "vi": "Tôi muốn nói chuyện với nhân sự.",
+          "en": "I'd like to speak to HR."
+        },
+        {
+          "type": "cloze",
+          "before": "Ojalá el sueldo",
+          "after": "más alto.",
+          "answer": "fuera",
+          "options": [
+            "es",
+            "fuera",
+            "será"
+          ],
+          "vi": "Ước gì lương cao hơn.",
+          "en": "I wish the salary were higher."
+        },
+        {
+          "type": "order",
+          "text": "Ojalá me ofrecieran un contrato indefinido.",
+          "vi": "Ước gì được ký hợp đồng dài hạn.",
+          "en": "If only they offered me a permanent contract."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b2.r.entrevista",
+      "title": {
+        "vi": "Sau buổi phỏng vấn",
+        "en": "After the interview"
+      },
+      "lines": [
+        {
+          "text": "¿Qué tal la entrevista?",
+          "vi": "Phỏng vấn sao rồi?",
+          "en": "How was the interview?",
+          "speaker": "Nuria"
+        },
+        {
+          "text": "Bien. Me pidieron que hablara de mi trayectoria.",
+          "vi": "Ổn. Họ bảo mình kể quá trình làm việc.",
+          "en": "Good. They asked me to talk about my career.",
+          "speaker": "Óscar"
+        },
+        {
+          "text": "¿Y las condiciones?",
+          "vi": "Còn điều kiện?",
+          "en": "And the conditions?",
+          "speaker": "Nuria"
+        },
+        {
+          "text": "Contrato temporal al principio, con tres meses de prueba. Ojalá fuera indefinido.",
+          "vi": "Ban đầu hợp đồng tạm, thử việc ba tháng. Ước gì dài hạn.",
+          "en": "Temporary at first, three months probation. I wish it were permanent.",
+          "speaker": "Óscar"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Họ bảo Óscar làm gì?",
+            "en": "What did they ask Óscar to do?"
+          },
+          "options": [
+            {
+              "vi": "Kể quá trình làm việc",
+              "en": "Talk about his career"
+            },
+            {
+              "vi": "Viết bài thi",
+              "en": "Take a written test"
+            },
+            {
+              "vi": "Nói tiếng Pháp",
+              "en": "Speak French"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Thử việc bao lâu?",
+            "en": "How long is probation?"
+          },
+          "options": [
+            {
+              "vi": "Một tháng",
+              "en": "One month"
+            },
+            {
+              "vi": "Ba tháng",
+              "en": "Three months"
+            },
+            {
+              "vi": "Một năm",
+              "en": "One year"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

@@ -75,7 +75,7 @@ def add(unit_no, data):
 
 
 def write_unit(level, n, tvi, ten, data, grammar, readings):
-    """Ghi một Unit mới (A2 trở lên); động từ được chia đủ 4 thì."""
+    """Ghi một Unit mới (A2 trở lên); động từ được chia đủ các thì đã học tới cấp đó."""
     from esconj import conjugate as tenses
     low = level.lower()
     path = os.path.join(ROOT, f'content/es/{low}/unit-{n:02d}.json')
@@ -113,7 +113,7 @@ def write_unit(level, n, tvi, ten, data, grammar, readings):
             if guess != gender:
                 w['gender'] = gender
         if pos == 'v':
-            w['conjugation'] = tenses(word, change or None, level not in ('A1', 'A2'))
+            w['conjugation'] = tenses(word, change or None, level not in ('A1', 'A2'), level in ('B2', 'C1', 'C2'))
         words.append(w)
     unit = {'id': f'es.{low}.u{n:02d}', 'lang': 'es', 'level': level, 'unit': n, 'title': {'vi': tvi, 'en': ten},
             'words': words, 'grammar': grammar, 'readings': readings}
