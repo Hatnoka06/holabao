@@ -1,0 +1,1100 @@
+{
+  "id": "zh.hsk1.u14",
+  "lang": "zh",
+  "level": 1,
+  "unit": 14,
+  "title": {
+    "vi": "Ăn uống và nơi chốn (bổ sung HSK 1)",
+    "en": "Food and places (HSK 1 extra)"
+  },
+  "words": [
+    {
+      "id": "zh.hsk1.zaofan",
+      "conceptId": "zh-zaofan",
+      "hanzi": "早饭",
+      "pinyin": "zǎofàn",
+      "hanViet": "tảo phạn",
+      "vi": "bữa sáng",
+      "en": "breakfast",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你吃早饭了吗？",
+          "pinyin": "Nǐ chī zǎofàn le ma?",
+          "vi": "Bạn ăn sáng chưa?",
+          "en": "Have you had breakfast?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.wufan",
+      "conceptId": "zh-wufan",
+      "hanzi": "午饭",
+      "pinyin": "wǔfàn",
+      "hanViet": "ngọ phạn",
+      "vi": "bữa trưa",
+      "en": "lunch",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们一起吃午饭吧。",
+          "pinyin": "Wǒmen yìqǐ chī wǔfàn ba.",
+          "vi": "Mình cùng ăn trưa nhé.",
+          "en": "Let's have lunch together."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.wanfan",
+      "conceptId": "zh-wanfan",
+      "hanzi": "晚饭",
+      "pinyin": "wǎnfàn",
+      "hanViet": "vãn phạn",
+      "vi": "bữa tối",
+      "en": "dinner",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "妈妈在做晚饭。",
+          "pinyin": "Māma zài zuò wǎnfàn.",
+          "vi": "Mẹ đang nấu cơm tối.",
+          "en": "Mum is making dinner."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.zuofan",
+      "conceptId": "zh-zuofan",
+      "hanzi": "做饭",
+      "pinyin": "zuòfàn",
+      "hanViet": "tố phạn",
+      "vi": "nấu cơm",
+      "en": "to cook",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我爸爸很会做饭。",
+          "pinyin": "Wǒ bàba hěn huì zuò fàn.",
+          "vi": "Bố tôi nấu ăn rất giỏi.",
+          "en": "My dad is a good cook."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.baozi",
+      "conceptId": "zh-baozi",
+      "hanzi": "包子",
+      "pinyin": "bāozi",
+      "hanViet": "bao tử",
+      "vi": "bánh bao",
+      "en": "steamed bun",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "早上我吃两个包子。",
+          "pinyin": "Zǎoshang wǒ chī liǎng gè bāozi.",
+          "vi": "Buổi sáng tôi ăn hai cái bánh bao.",
+          "en": "I eat two buns in the morning."
+        }
+      ],
+      "bridge": {
+        "vi": "Chính là \"bánh bao\" của tiếng Việt: bao = 包.",
+        "en": "The Vietnamese \"bánh bao\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.jiaozi",
+      "conceptId": "zh-jiaozi",
+      "hanzi": "饺子",
+      "pinyin": "jiǎozi",
+      "hanViet": "giảo tử",
+      "vi": "sủi cảo",
+      "en": "dumplings",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我很喜欢吃饺子。",
+          "pinyin": "Wǒ hěn xǐhuan chī jiǎozi.",
+          "vi": "Tôi rất thích ăn sủi cảo.",
+          "en": "I love dumplings."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.mianbao",
+      "conceptId": "bread",
+      "hanzi": "面包",
+      "pinyin": "miànbāo",
+      "hanViet": "diện bao",
+      "vi": "bánh mì",
+      "en": "bread",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我早饭吃面包。",
+          "pinyin": "Wǒ zǎofàn chī miànbāo.",
+          "vi": "Bữa sáng tôi ăn bánh mì.",
+          "en": "I have bread for breakfast."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.miantiaor",
+      "conceptId": "zh-miantiaor",
+      "hanzi": "面条儿",
+      "pinyin": "miàntiáor",
+      "hanViet": "diện điều nhi",
+      "vi": "mì sợi (khẩu ngữ)",
+      "en": "noodles (spoken)",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我想吃面条儿。",
+          "pinyin": "Wǒ xiǎng chī miàntiáor.",
+          "vi": "Tôi muốn ăn mì.",
+          "en": "I want noodles."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.jidan",
+      "conceptId": "zh-jidan",
+      "hanzi": "鸡蛋",
+      "pinyin": "jīdàn",
+      "hanViet": "kê đản",
+      "vi": "trứng gà",
+      "en": "egg",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我每天吃一个鸡蛋。",
+          "pinyin": "Wǒ měitiān chī yí gè jīdàn.",
+          "vi": "Mỗi ngày tôi ăn một quả trứng.",
+          "en": "I eat an egg every day."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.beizi",
+      "conceptId": "zh-beizi",
+      "hanzi": "杯子",
+      "pinyin": "bēizi",
+      "hanViet": "bôi tử",
+      "vi": "cái cốc",
+      "en": "cup, glass",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个杯子很漂亮。",
+          "pinyin": "Zhège bēizi hěn piàoliang.",
+          "vi": "Cái cốc này rất đẹp.",
+          "en": "This cup is pretty."
+        }
+      ],
+      "bridge": {
+        "vi": "杯子 là cái cốc (đồ vật); 杯 là lượng từ: 一杯茶.",
+        "en": "杯子 the object; 杯 the measure word."
+      }
+    },
+    {
+      "id": "zh.hsk1.zhuozi",
+      "conceptId": "zh-zhuozi",
+      "hanzi": "桌子",
+      "pinyin": "zhuōzi",
+      "hanViet": "trác tử",
+      "vi": "cái bàn",
+      "en": "table",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "书在桌子上。",
+          "pinyin": "Shū zài zhuōzi shang.",
+          "vi": "Sách ở trên bàn.",
+          "en": "The book is on the table."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.yizi",
+      "conceptId": "zh-yizi",
+      "hanzi": "椅子",
+      "pinyin": "yǐzi",
+      "hanViet": "ỷ tử",
+      "vi": "cái ghế",
+      "en": "chair",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请坐这个椅子。",
+          "pinyin": "Qǐng zuò zhège yǐzi.",
+          "vi": "Mời ngồi ghế này.",
+          "en": "Please sit on this chair."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.chaoshi",
+      "conceptId": "zh-chaoshi",
+      "hanzi": "超市",
+      "pinyin": "chāoshì",
+      "hanViet": "siêu thị",
+      "vi": "siêu thị",
+      "en": "supermarket",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我去超市买东西。",
+          "pinyin": "Wǒ qù chāoshì mǎi dōngxi.",
+          "vi": "Tôi đi siêu thị mua đồ.",
+          "en": "I'm going to the supermarket."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"siêu thị\".",
+        "en": "Identical to \"siêu thị\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.dian-2",
+      "conceptId": "zh-dian-2",
+      "hanzi": "店",
+      "pinyin": "diàn",
+      "hanViet": "điếm",
+      "vi": "cửa hàng, tiệm",
+      "en": "shop",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个店卖面包。",
+          "pinyin": "Zhège diàn mài miànbāo.",
+          "vi": "Tiệm này bán bánh mì.",
+          "en": "This shop sells bread."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.shudian",
+      "conceptId": "zh-shudian",
+      "hanzi": "书店",
+      "pinyin": "shūdiàn",
+      "hanViet": "thư điếm",
+      "vi": "hiệu sách",
+      "en": "bookshop",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学校旁边有一个书店。",
+          "pinyin": "Xuéxiào pángbiān yǒu yí gè shūdiàn.",
+          "vi": "Cạnh trường có một hiệu sách.",
+          "en": "There's a bookshop next to the school."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.dianyingyuan",
+      "conceptId": "cinema",
+      "hanzi": "电影院",
+      "pinyin": "diànyǐngyuàn",
+      "hanViet": "điện ảnh viện",
+      "vi": "rạp chiếu phim",
+      "en": "cinema",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们去电影院看电影吧。",
+          "pinyin": "Wǒmen qù diànyǐngyuàn kàn diànyǐng ba.",
+          "vi": "Mình ra rạp xem phim đi.",
+          "en": "Let's go to the cinema."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.gongsi",
+      "conceptId": "zh-gongsi",
+      "hanzi": "公司",
+      "pinyin": "gōngsī",
+      "hanViet": "công ty",
+      "vi": "công ty",
+      "en": "company",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我哥哥在公司工作。",
+          "pinyin": "Wǒ gēge zài gōngsī gōngzuò.",
+          "vi": "Anh tôi làm ở công ty.",
+          "en": "My brother works at a company."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"công ty\".",
+        "en": "Identical to \"công ty\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.yuan-2",
+      "conceptId": "zh-yuan-2",
+      "hanzi": "元",
+      "pinyin": "yuán",
+      "hanViet": "nguyên",
+      "vi": "đồng (tệ, viết)",
+      "en": "yuan (written)",
+      "pos": "measure",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这本书三十元。",
+          "pinyin": "Zhè běn shū sānshí yuán.",
+          "vi": "Quyển sách này ba mươi tệ.",
+          "en": "This book is 30 yuan."
+        }
+      ],
+      "bridge": {
+        "vi": "Viết thì dùng 元, nói thì hay dùng 块.",
+        "en": "Written 元, spoken 块."
+      }
+    },
+    {
+      "id": "zh.hsk1.qian-2",
+      "conceptId": "zh-qian-2",
+      "hanzi": "千",
+      "pinyin": "qiān",
+      "hanViet": "thiên",
+      "vi": "nghìn",
+      "en": "thousand",
+      "pos": "number",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个电脑五千块。",
+          "pinyin": "Zhège diànnǎo wǔqiān kuài.",
+          "vi": "Cái máy tính này năm nghìn tệ.",
+          "en": "This computer is 5,000 yuan."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"thiên\" như thiên niên kỷ.",
+        "en": "Like \"thiên niên kỷ\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.ben",
+      "conceptId": "zh-ben",
+      "hanzi": "本",
+      "pinyin": "běn",
+      "hanViet": "bản",
+      "vi": "quyển, cuốn",
+      "en": "measure word for books",
+      "pos": "measure",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我买了两本书。",
+          "pinyin": "Wǒ mǎi le liǎng běn shū.",
+          "vi": "Tôi mua hai quyển sách.",
+          "en": "I bought two books."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.zhi-measure",
+      "conceptId": "zh-zhi-measure",
+      "hanzi": "只",
+      "pinyin": "zhī",
+      "hanViet": "chích",
+      "vi": "con (lượng từ cho con vật)",
+      "en": "measure word for animals",
+      "pos": "measure",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我家有一只狗。",
+          "pinyin": "Wǒ jiā yǒu yì zhī gǒu.",
+          "vi": "Nhà tôi có một con chó.",
+          "en": "We have a dog."
+        }
+      ],
+      "bridge": {
+        "vi": "Lượng từ chuẩn cho con vật nhỏ: 一只猫, 一只狗.",
+        "en": "Measure for animals."
+      }
+    },
+    {
+      "id": "zh.hsk1.zheli",
+      "conceptId": "zh-zheli",
+      "hanzi": "这里",
+      "pinyin": "zhèlǐ",
+      "hanViet": "giá lí",
+      "vi": "ở đây",
+      "en": "here",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这里是我们的学校。",
+          "pinyin": "Zhèlǐ shì wǒmen de xuéxiào.",
+          "vi": "Đây là trường chúng tôi.",
+          "en": "This is our school."
+        }
+      ],
+      "bridge": {
+        "vi": "这里 = 这儿 (miền Nam hay nói 这里).",
+        "en": "Same as 这儿."
+      }
+    },
+    {
+      "id": "zh.hsk1.nali",
+      "conceptId": "zh-nali",
+      "hanzi": "那里",
+      "pinyin": "nàli",
+      "hanViet": "na lí",
+      "vi": "ở đó",
+      "en": "there",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "那里有一个超市。",
+          "pinyin": "Nàlǐ yǒu yí gè chāoshì.",
+          "vi": "Ở đó có một siêu thị.",
+          "en": "There's a supermarket there."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.nali-2",
+      "conceptId": "zh-nali-2",
+      "hanzi": "哪里",
+      "pinyin": "nǎlǐ",
+      "hanViet": "na lí",
+      "vi": "ở đâu",
+      "en": "where",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你住在哪里？",
+          "pinyin": "Nǐ zhù zài nǎlǐ?",
+          "vi": "Bạn sống ở đâu?",
+          "en": "Where do you live?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.zhebian",
+      "conceptId": "zh-zhebian",
+      "hanzi": "这边",
+      "pinyin": "zhèbiān",
+      "hanViet": "giá biên",
+      "vi": "phía này",
+      "en": "this side",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "银行在这边。",
+          "pinyin": "Yínháng zài zhèbiān.",
+          "vi": "Ngân hàng ở phía này.",
+          "en": "The bank is on this side."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.nabian",
+      "conceptId": "zh-nabian",
+      "hanzi": "那边",
+      "pinyin": "nàbian",
+      "hanViet": "na biên",
+      "vi": "phía kia",
+      "en": "that side",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "书店在那边。",
+          "pinyin": "Shūdiàn zài nàbiān.",
+          "vi": "Hiệu sách ở bên kia.",
+          "en": "The bookshop is over there."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.zhexie",
+      "conceptId": "zh-zhexie",
+      "hanzi": "这些",
+      "pinyin": "zhèxiē",
+      "hanViet": "giá ta",
+      "vi": "những ... này",
+      "en": "these",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这些东西很便宜。",
+          "pinyin": "Zhèxiē dōngxi hěn piányi.",
+          "vi": "Những thứ này rất rẻ.",
+          "en": "These things are cheap."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.naxie",
+      "conceptId": "zh-naxie",
+      "hanzi": "那些",
+      "pinyin": "nàxiē",
+      "hanViet": "na ta",
+      "vi": "những ... kia",
+      "en": "those",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "那些书是我的。",
+          "pinyin": "Nàxiē shū shì wǒ de.",
+          "vi": "Mấy quyển sách kia là của tôi.",
+          "en": "Those books are mine."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.naxie-2",
+      "conceptId": "zh-naxie-2",
+      "hanzi": "哪些",
+      "pinyin": "nǎxiē",
+      "hanViet": "na ta",
+      "vi": "những ... nào",
+      "en": "which (plural)",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你喜欢哪些菜？",
+          "pinyin": "Nǐ xǐhuan nǎxiē cài?",
+          "vi": "Bạn thích những món nào?",
+          "en": "Which dishes do you like?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.xie-2",
+      "conceptId": "zh-xie-2",
+      "hanzi": "些",
+      "pinyin": "xiē",
+      "hanViet": "ta",
+      "vi": "một vài",
+      "en": "some",
+      "pos": "measure",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我想买些水果。",
+          "pinyin": "Wǒ xiǎng mǎi xiē shuǐguǒ.",
+          "vi": "Tôi muốn mua ít hoa quả.",
+          "en": "I want to buy some fruit."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.yixie",
+      "conceptId": "zh-yixie",
+      "hanzi": "一些",
+      "pinyin": "yīxiē",
+      "hanViet": "nhất ta",
+      "vi": "một số, một ít",
+      "en": "some",
+      "pos": "measure",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我有一些中国朋友。",
+          "pinyin": "Wǒ yǒu yìxiē Zhōngguó péngyou.",
+          "vi": "Tôi có một số bạn Trung Quốc.",
+          "en": "I have some Chinese friends."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.youde",
+      "conceptId": "zh-youde",
+      "hanzi": "有的",
+      "pinyin": "yǒude",
+      "hanViet": "hữu đích",
+      "vi": "có cái, có người",
+      "en": "some (of them)",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "有的同学喜欢唱歌。",
+          "pinyin": "Yǒude tóngxué xǐhuan chànggē.",
+          "vi": "Có bạn thích hát.",
+          "en": "Some classmates like singing."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.youxie",
+      "conceptId": "zh-youxie",
+      "hanzi": "有些",
+      "pinyin": "yǒuxiē",
+      "hanViet": "hữu ta",
+      "vi": "có một số",
+      "en": "some",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "有些菜很好吃。",
+          "pinyin": "Yǒuxiē cài hěn hǎochī.",
+          "vi": "Có vài món rất ngon.",
+          "en": "Some dishes are delicious."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.wai-out",
+      "conceptId": "zh-wai-out",
+      "hanzi": "外",
+      "pinyin": "wài",
+      "hanViet": "ngoại",
+      "vi": "ngoài",
+      "en": "outside",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "外国人",
+          "pinyin": "wàiguó rén",
+          "vi": "người nước ngoài",
+          "en": "foreigner"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.waibian",
+      "conceptId": "outside",
+      "hanzi": "外边",
+      "pinyin": "wàibian",
+      "hanViet": "ngoại biên",
+      "vi": "bên ngoài",
+      "en": "outside",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "外边很冷。",
+          "pinyin": "Wàibian hěn lěng.",
+          "vi": "Bên ngoài rất lạnh.",
+          "en": "It's cold outside."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk1.g.zhexie",
+      "title": {
+        "vi": "Những ... này / kia: 这些, 那些, 哪些",
+        "en": "These, those, which: 这些, 那些, 哪些"
+      },
+      "pattern": "这 / 那 / 哪 + 些 + danh từ (không cần lượng từ) · 这里 / 那里 / 哪里",
+      "explain": {
+        "vi": "些 làm số nhiều cho 这, 那, 哪: 这些书 = những quyển sách này. Có 些 rồi thì không cần thêm lượng từ. 这里, 那里, 哪里 giống 这儿, 那儿, 哪儿.",
+        "en": "些 makes 这/那/哪 plural; no measure word needed."
+      },
+      "examples": [
+        {
+          "text": "这些菜很好吃。",
+          "pinyin": "Zhèxiē cài hěn hǎochī.",
+          "vi": "Những món này rất ngon.",
+          "en": "These dishes are tasty."
+        },
+        {
+          "text": "那些书是谁的？",
+          "pinyin": "Nàxiē shū shì shéi de?",
+          "vi": "Mấy quyển sách kia là của ai?",
+          "en": "Whose books are those?"
+        },
+        {
+          "text": "你去哪里？",
+          "pinyin": "Nǐ qù nǎlǐ?",
+          "vi": "Bạn đi đâu?",
+          "en": "Where are you going?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "东西多少钱？",
+          "answer": "这些",
+          "options": [
+            "这些",
+            "这个些",
+            "些"
+          ],
+          "vi": "Những thứ này bao nhiêu tiền?",
+          "en": "How much are these?"
+        },
+        {
+          "type": "cloze",
+          "before": "你住在",
+          "after": "？",
+          "answer": "哪里",
+          "options": [
+            "哪里",
+            "那里",
+            "这里"
+          ],
+          "vi": "Bạn sống ở đâu?",
+          "en": "Where do you live?"
+        },
+        {
+          "type": "order",
+          "text": "那些椅子很便宜。",
+          "vi": "Mấy cái ghế kia rất rẻ.",
+          "en": "Those chairs are cheap."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.liangci2",
+      "title": {
+        "vi": "Lượng từ: 本, 只, 个, 杯",
+        "en": "Measure words: 本, 只, 个, 杯"
+      },
+      "pattern": "số + 本 + sách · số + 只 + con vật · số + 个 + người, đồ vật · số + 杯 + đồ uống",
+      "explain": {
+        "vi": "Mỗi loại đồ có lượng từ riêng, giống tiếng Việt \"quyển\", \"con\", \"cái\", \"cốc\". 本 cho sách, vở; 只 cho con vật nhỏ; 个 dùng chung khi không chắc.",
+        "en": "Each noun has its measure word; 个 is the safe default."
+      },
+      "examples": [
+        {
+          "text": "一本书",
+          "pinyin": "yì běn shū",
+          "vi": "một quyển sách",
+          "en": "a book"
+        },
+        {
+          "text": "两只猫",
+          "pinyin": "liǎng zhī māo",
+          "vi": "hai con mèo",
+          "en": "two cats"
+        },
+        {
+          "text": "三杯咖啡",
+          "pinyin": "sān bēi kāfēi",
+          "vi": "ba cốc cà phê",
+          "en": "three coffees"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我有三",
+          "after": "书。",
+          "answer": "本",
+          "options": [
+            "本",
+            "只",
+            "杯"
+          ],
+          "vi": "Tôi có ba quyển sách.",
+          "en": "I have three books."
+        },
+        {
+          "type": "cloze",
+          "before": "她家有两",
+          "after": "猫。",
+          "answer": "只",
+          "options": [
+            "只",
+            "本",
+            "口"
+          ],
+          "vi": "Nhà cô ấy có hai con mèo.",
+          "en": "She has two cats."
+        },
+        {
+          "type": "order",
+          "text": "我买了一本中文书。",
+          "vi": "Tôi đã mua một quyển sách tiếng Trung.",
+          "en": "I bought a Chinese book."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.youde",
+      "title": {
+        "vi": "Có cái ..., có người ...: 有的, 有些, 一些",
+        "en": "Some: 有的, 有些, 一些"
+      },
+      "pattern": "有的 / 有些 + danh từ + động từ · 一些 + danh từ",
+      "explain": {
+        "vi": "有的 và 有些 đứng đầu câu: \"có người, có cái\": 有的同学喜欢唱歌 = có bạn thích hát. 一些 (một ít, một số) đứng trước danh từ ở vị trí tân ngữ: 买一些水果.",
+        "en": "有的/有些 start the sentence; 一些 before an object."
+      },
+      "examples": [
+        {
+          "text": "有的人喜欢咖啡，有的人喜欢茶。",
+          "pinyin": "Yǒude rén xǐhuan kāfēi, yǒude rén xǐhuan chá.",
+          "vi": "Có người thích cà phê, có người thích trà.",
+          "en": "Some like coffee, some like tea."
+        },
+        {
+          "text": "我想买一些面包。",
+          "pinyin": "Wǒ xiǎng mǎi yìxiē miànbāo.",
+          "vi": "Tôi muốn mua ít bánh mì.",
+          "en": "I'd like to buy some bread."
+        },
+        {
+          "text": "有些菜太贵了。",
+          "pinyin": "Yǒuxiē cài tài guì le.",
+          "vi": "Có vài món đắt quá.",
+          "en": "Some dishes are too expensive."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "同学会说中文。",
+          "answer": "有的",
+          "options": [
+            "有的",
+            "一些",
+            "这些"
+          ],
+          "vi": "Có bạn biết nói tiếng Trung.",
+          "en": "Some classmates speak Chinese."
+        },
+        {
+          "type": "order",
+          "text": "我买了一些鸡蛋。",
+          "vi": "Tôi đã mua một ít trứng.",
+          "en": "I bought some eggs."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk1.r.chaoshi",
+      "title": {
+        "vi": "Hội thoại: Đi siêu thị",
+        "en": "Dialogue: At the supermarket"
+      },
+      "lines": [
+        {
+          "text": "这里有面包吗？",
+          "pinyin": "Zhèlǐ yǒu miànbāo ma?",
+          "vi": "Ở đây có bánh mì không ạ?",
+          "en": "Is there bread here?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "有，在那边。",
+          "pinyin": "Yǒu, zài nàbiān.",
+          "vi": "Có, ở bên kia.",
+          "en": "Yes, over there.",
+          "speaker": "服务员"
+        },
+        {
+          "text": "这些鸡蛋多少钱？",
+          "pinyin": "Zhèxiē jīdàn duōshao qián?",
+          "vi": "Mấy quả trứng này bao nhiêu tiền?",
+          "en": "How much are these eggs?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "十个十五元。",
+          "pinyin": "Shí gè shíwǔ yuán.",
+          "vi": "Mười quả mười lăm tệ.",
+          "en": "Fifteen yuan for ten.",
+          "speaker": "服务员"
+        },
+        {
+          "text": "我要十个鸡蛋，还要一些包子。",
+          "pinyin": "Wǒ yào shí gè jīdàn, hái yào yìxiē bāozi.",
+          "vi": "Cho tôi mười quả trứng, thêm ít bánh bao.",
+          "en": "Ten eggs and some buns, please.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "好。一共二十五元。",
+          "pinyin": "Hǎo. Yígòng èrshíwǔ yuán.",
+          "vi": "Vâng. Tổng cộng hai mươi lăm tệ.",
+          "en": "25 yuan altogether.",
+          "speaker": "服务员"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Bánh mì ở đâu?",
+            "en": "Where is the bread?"
+          },
+          "options": [
+            {
+              "vi": "Bên này",
+              "en": "This side"
+            },
+            {
+              "vi": "Bên kia",
+              "en": "Over there"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Lan trả tổng cộng bao nhiêu?",
+            "en": "How much does Lan pay?"
+          },
+          "options": [
+            {
+              "vi": "15 tệ",
+              "en": "15 yuan"
+            },
+            {
+              "vi": "25 tệ",
+              "en": "25 yuan"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.r.zaofan",
+      "title": {
+        "vi": "Bữa sáng nhà tôi",
+        "en": "Breakfast at home"
+      },
+      "lines": [
+        {
+          "text": "我家的早饭很好吃。",
+          "pinyin": "Wǒ jiā de zǎofàn hěn hǎochī.",
+          "vi": "Bữa sáng nhà tôi rất ngon.",
+          "en": "Breakfast at home is tasty."
+        },
+        {
+          "text": "有的人吃面包，有的人吃包子。",
+          "pinyin": "Yǒude rén chī miànbāo, yǒude rén chī bāozi.",
+          "vi": "Có người ăn bánh mì, có người ăn bánh bao.",
+          "en": "Some eat bread, some eat buns."
+        },
+        {
+          "text": "我爸爸每天吃两个鸡蛋，喝一杯牛奶。",
+          "pinyin": "Wǒ bàba měitiān chī liǎng gè jīdàn, hē yì bēi niúnǎi.",
+          "vi": "Bố tôi ngày nào cũng ăn hai quả trứng, uống một cốc sữa.",
+          "en": "My dad has two eggs and a glass of milk every day."
+        },
+        {
+          "text": "中午我在公司吃午饭。",
+          "pinyin": "Zhōngwǔ wǒ zài gōngsī chī wǔfàn.",
+          "vi": "Buổi trưa tôi ăn trưa ở công ty.",
+          "en": "At noon I have lunch at the company."
+        },
+        {
+          "text": "晚上妈妈做饭，我们一起吃晚饭。",
+          "pinyin": "Wǎnshang māma zuò fàn, wǒmen yìqǐ chī wǎnfàn.",
+          "vi": "Buổi tối mẹ nấu cơm, cả nhà cùng ăn.",
+          "en": "In the evening mum cooks and we eat together."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Bố ăn mấy quả trứng?",
+            "en": "How many eggs does dad eat?"
+          },
+          "options": [
+            {
+              "vi": "Một",
+              "en": "One"
+            },
+            {
+              "vi": "Hai",
+              "en": "Two"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Ai nấu bữa tối?",
+            "en": "Who cooks dinner?"
+          },
+          "options": [
+            {
+              "vi": "Mẹ",
+              "en": "Mum"
+            },
+            {
+              "vi": "Bố",
+              "en": "Dad"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
