@@ -61,7 +61,7 @@ unit(15, 'Pháp luật và an ninh', 'Law and order', """
   [('必须遵守法规，否则会受到处罚。', 'Phải tuân luật, nếu không sẽ bị phạt.', 'Obey the rules or be punished.'),
    ('快点儿报警，否则小偷儿就逃了。', 'Báo cảnh sát nhanh, không thì trộm trốn mất.', 'Call the police or the thief escapes.'),
    ('要有证实，否则不能认定他有罪。', 'Phải có xác thực, nếu không thể định tội.', 'Without proof he cannot be found guilty.')],
-  [('c', '没有许可不能进，', '否则', '要负责任。', ['否则', '或者', '虽然'], 'Không phép không được vào, nếu không sẽ bị phạt.', 'Do not enter without permission or be punished.'),
+  [('c', '没有许可不能进，', '否则', '要受处罚。', ['否则', '或者', '虽然'], 'Không phép không được vào, nếu không sẽ bị phạt.', 'Do not enter without permission or be punished.'),
    ('c', '你最好认错，', '否则', '他不会原谅你。', ['否则', '否定', '原则'], 'Bạn nên nhận lỗi, không thì anh ấy không tha.', "Own up, or he won't forgive you."),
    ('c', '一定要小心，', '否则', '容易上当。', ['否则', '于是', '因而'], 'Phải cẩn thận kẻo dễ mắc lừa.', 'Be careful or you may be fooled.'),
    ('o', '快走否则要迟到了。', 'Đi nhanh không thì muộn.', 'Hurry or we will be late.')]),

@@ -150,7 +150,7 @@ unit(14, 'Thể thao và thi đấu', 'Sports and competition', """
    ('雨总算停了，比赛可以开始了。', 'Mưa cuối cùng cũng tạnh, trận bắt đầu được.', 'The rain stopped at last.'),
    ('我们总算战胜了他们。', 'Cuối cùng chúng ta cũng thắng được họ.', 'We finally beat them.')],
   [('c', '等了一个小时，裁判', '总算', '来了。', ['总算', '总共', '总之'], 'Chờ một tiếng trọng tài mới đến.', 'The referee finally arrived.'),
-   ('c', '他', '总算', '入选了校队。', ['总算', '打算', '合算'], 'Cuối cùng cậu ấy cũng được vào đội bóng.', 'He finally made the team.'),
+   ('c', '他', '总算', '入选了球队。', ['总算', '打算', '合算'], 'Cuối cùng cậu ấy cũng được vào đội bóng.', 'He finally made the team.'),
    ('c', '伤好了，我', '总算', '能滑雪了。', ['总算', '总是不', '就算'], 'Khỏi chấn thương, tôi lại trượt tuyết được.', 'Healed, I can ski at last.'),
    ('o', '问题总算解决了。', 'Vấn đề cuối cùng đã giải quyết.', 'The problem is solved at last.')]),
  ('yi-bi', 'Với tỉ số: 以…胜 / 败', 'By a score: 以…', '以 + tỉ số + 胜 / 败', 'Nêu tỉ số thắng thua.', 'States the score.',
