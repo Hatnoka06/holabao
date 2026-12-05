@@ -23,3 +23,4 @@
 - HSK 3 Unit 1 (học tập) soạn 05/12/2026: 45 từ, 3 điểm ngữ pháp (遍/次, 听清楚, 对…感兴趣), 1 bài đọc.
 - HSK 3 Unit 2 (sức khỏe, cơ thể, cảm xúc) soạn 05/12/2026: 41 từ, 3 điểm ngữ pháp (有点儿/一点儿, 别…了, 吃饱), 1 hội thoại.
 - HSK 3 Unit 3 (nhà cửa, đồ dùng) soạn 05/12/2026: 40 từ, 3 điểm ngữ pháp (câu 把, V + 在 + nơi chốn, lượng từ 双/层), 1 hội thoại.
+- HSK 3 Unit 4 (thời gian, trình tự) soạn 05/12/2026: 38 từ, 3 điểm ngữ pháp (以前/以后, 就/才, 又/再), 1 hội thoại.

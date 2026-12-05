@@ -1,0 +1,1025 @@
+{
+  "id": "zh.hsk3.u04",
+  "lang": "zh",
+  "level": 3,
+  "unit": 4,
+  "title": {
+    "vi": "Thời gian và trình tự",
+    "en": "Time and sequence"
+  },
+  "words": [
+    {
+      "id": "zh.hsk3.yiqian",
+      "conceptId": "zh-yiqian",
+      "hanzi": "以前",
+      "pinyin": "yǐqián",
+      "hanViet": "dĩ tiền",
+      "vi": "trước đây; trước khi",
+      "en": "before; formerly",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "以前我不会说中文。",
+          "pinyin": "Yǐqián wǒ bú huì shuō Zhōngwén.",
+          "vi": "Trước đây tôi không biết nói tiếng Trung.",
+          "en": "I couldn't speak Chinese before."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.yihou",
+      "conceptId": "zh-yihou",
+      "hanzi": "以后",
+      "pinyin": "yǐhòu",
+      "hanViet": "dĩ hậu",
+      "vi": "sau này; sau khi",
+      "en": "after; later",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "下课以后我去吃饭。",
+          "pinyin": "Xiàkè yǐhòu wǒ qù chī fàn.",
+          "vi": "Tan học tôi đi ăn.",
+          "en": "After class I'll eat."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.yishang",
+      "conceptId": "zh-yishang",
+      "hanzi": "以上",
+      "pinyin": "yǐshàng",
+      "hanViet": "dĩ thượng",
+      "vi": "trở lên",
+      "en": "above, more than",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "十八岁以上的人可以开车。",
+          "pinyin": "Shíbā suì yǐshàng de rén kěyǐ kāichē.",
+          "vi": "Người từ mười tám tuổi trở lên được lái xe.",
+          "en": "People eighteen and over can drive."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.yixia-2",
+      "conceptId": "zh-yixia-2",
+      "hanzi": "以下",
+      "pinyin": "yǐxià",
+      "hanViet": "dĩ hạ",
+      "vi": "trở xuống",
+      "en": "below, less than",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "六岁以下的孩子不要门票。",
+          "pinyin": "Liù suì yǐxià de háizi bú yào ménpiào.",
+          "vi": "Trẻ dưới sáu tuổi không cần vé.",
+          "en": "Children under six are free."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.yiwai",
+      "conceptId": "zh-yiwai",
+      "hanzi": "以外",
+      "pinyin": "yǐwài",
+      "hanViet": "dĩ ngoại",
+      "vi": "ngoài ra, bên ngoài",
+      "en": "besides; outside",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学校以外有很多饭馆。",
+          "pinyin": "Xuéxiào yǐwài yǒu hěn duō fànguǎn.",
+          "vi": "Ngoài trường có nhiều quán ăn.",
+          "en": "There are many restaurants outside school."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.yiwei",
+      "conceptId": "zh-yiwei",
+      "hanzi": "以为",
+      "pinyin": "yǐwéi",
+      "hanViet": "dĩ vi",
+      "vi": "tưởng (là)",
+      "en": "to think (wrongly)",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我以为你是中国人。",
+          "pinyin": "Wǒ yǐwéi nǐ shì Zhōngguó rén.",
+          "vi": "Tôi cứ tưởng bạn là người Trung Quốc.",
+          "en": "I thought you were Chinese."
+        }
+      ],
+      "bridge": {
+        "vi": "以为 thường là tưởng SAI; 认为 là cho rằng (ý kiến).",
+        "en": "以为 = mistakenly thought."
+      }
+    },
+    {
+      "id": "zh.hsk3.houlai",
+      "conceptId": "zh-houlai",
+      "hanzi": "后来",
+      "pinyin": "hòulái",
+      "hanViet": "hậu lai",
+      "vi": "sau đó",
+      "en": "afterwards",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "后来他去了北京。",
+          "pinyin": "Hòulái tā qù le Běijīng.",
+          "vi": "Sau đó anh ấy đi Bắc Kinh.",
+          "en": "Later he went to Beijing."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.qiantian",
+      "conceptId": "zh-qiantian",
+      "hanzi": "前天",
+      "pinyin": "qiántiān",
+      "hanViet": "tiền thiên",
+      "vi": "hôm kia",
+      "en": "the day before yesterday",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我前天到的。",
+          "pinyin": "Wǒ qiántiān dào de.",
+          "vi": "Tôi đến hôm kia.",
+          "en": "I arrived the day before yesterday."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.houtian",
+      "conceptId": "zh-houtian",
+      "hanzi": "后天",
+      "pinyin": "hòutiān",
+      "hanViet": "hậu thiên",
+      "vi": "ngày kia",
+      "en": "the day after tomorrow",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "后天是星期天。",
+          "pinyin": "Hòutiān shì xīngqītiān.",
+          "vi": "Ngày kia là Chủ nhật.",
+          "en": "The day after tomorrow is Sunday."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.qiannian",
+      "conceptId": "zh-qiannian",
+      "hanzi": "前年",
+      "pinyin": "qiánnián",
+      "hanViet": "tiền niên",
+      "vi": "năm kia",
+      "en": "the year before last",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "前年我去了中国。",
+          "pinyin": "Qiánnián wǒ qù le Zhōngguó.",
+          "vi": "Năm kia tôi đi Trung Quốc.",
+          "en": "I went to China the year before last."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.hounian",
+      "conceptId": "zh-hounian",
+      "hanzi": "后年",
+      "pinyin": "hòunián",
+      "hanViet": "hậu niên",
+      "vi": "năm sau nữa",
+      "en": "the year after next",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他后年去外国留学。",
+          "pinyin": "Tā hòunián qù wàiguó liúxué.",
+          "vi": "Năm sau nữa anh ấy đi du học.",
+          "en": "He'll study abroad the year after next."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.gang",
+      "conceptId": "zh-gang",
+      "hanzi": "刚",
+      "pinyin": "gāng",
+      "hanViet": "cương",
+      "vi": "vừa mới",
+      "en": "just",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我刚到家。",
+          "pinyin": "Wǒ gāng dào jiā.",
+          "vi": "Tôi vừa về đến nhà.",
+          "en": "I've just got home."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.gangcai",
+      "conceptId": "zh-gangcai",
+      "hanzi": "刚才",
+      "pinyin": "gāngcái",
+      "hanViet": "cương tài",
+      "vi": "vừa nãy",
+      "en": "just now",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "刚才谁给你打电话？",
+          "pinyin": "Gāngcái shéi gěi nǐ dǎ diànhuà?",
+          "vi": "Vừa nãy ai gọi cho bạn?",
+          "en": "Who called you just now?"
+        }
+      ],
+      "bridge": {
+        "vi": "刚才 là danh từ thời gian (đứng đầu câu được); 刚 là phó từ (sau chủ ngữ).",
+        "en": "刚才 noun; 刚 adverb."
+      }
+    },
+    {
+      "id": "zh.hsk3.ganggang",
+      "conceptId": "zh-ganggang",
+      "hanzi": "刚刚",
+      "pinyin": "gānggāng",
+      "hanViet": "cương cương",
+      "vi": "vừa mới (nhấn mạnh)",
+      "en": "just a moment ago",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "电影刚刚开始。",
+          "pinyin": "Diànyǐng gānggāng kāishǐ.",
+          "vi": "Phim vừa mới bắt đầu.",
+          "en": "The film has just started."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.mashang",
+      "conceptId": "zh-mashang",
+      "hanzi": "马上",
+      "pinyin": "mǎshàng",
+      "hanViet": "mã thượng",
+      "vi": "ngay lập tức",
+      "en": "right away",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我马上就来！",
+          "pinyin": "Wǒ mǎshàng jiù lái!",
+          "vi": "Tôi đến ngay!",
+          "en": "I'll be right there!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.bujiu",
+      "conceptId": "zh-bujiu",
+      "hanzi": "不久",
+      "pinyin": "bùjiǔ",
+      "hanViet": "bất cửu",
+      "vi": "không lâu",
+      "en": "soon; not long",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "不久以后，他回去了。",
+          "pinyin": "Bùjiǔ yǐhòu, tā huíqu le.",
+          "vi": "Không lâu sau, anh ấy quay về.",
+          "en": "Soon after, he went back."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.jiu-3",
+      "conceptId": "zh-jiu-3",
+      "hanzi": "久",
+      "pinyin": "jiǔ",
+      "hanViet": "cửu",
+      "vi": "lâu",
+      "en": "long (time)",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你等了多久？",
+          "pinyin": "Nǐ děng le duō jiǔ?",
+          "vi": "Bạn đợi bao lâu rồi?",
+          "en": "How long have you waited?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.haojiu",
+      "conceptId": "zh-haojiu",
+      "hanzi": "好久",
+      "pinyin": "hǎojiǔ",
+      "hanViet": "hảo cửu",
+      "vi": "lâu lắm",
+      "en": "a long time",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "好久不见！",
+          "pinyin": "Hǎojiǔ bú jiàn!",
+          "vi": "Lâu quá không gặp!",
+          "en": "Long time no see!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.bantian",
+      "conceptId": "zh-bantian",
+      "hanzi": "半天",
+      "pinyin": "bàntiān",
+      "hanViet": "bán thiên",
+      "vi": "nửa ngày; mãi",
+      "en": "half a day; ages",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我等了你半天。",
+          "pinyin": "Wǒ děng le nǐ bàntiān.",
+          "vi": "Tôi đợi bạn mãi.",
+          "en": "I've been waiting ages for you."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.yizhi",
+      "conceptId": "zh-yizhi",
+      "hanzi": "一直",
+      "pinyin": "yìzhí",
+      "hanViet": "nhất trực",
+      "vi": "luôn luôn; thẳng",
+      "en": "all along; straight",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我一直在等你。",
+          "pinyin": "Wǒ yìzhí zài děng nǐ.",
+          "vi": "Tôi vẫn luôn đợi bạn.",
+          "en": "I've been waiting for you all along."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zhidao-2",
+      "conceptId": "zh-zhidao-2",
+      "hanzi": "直到",
+      "pinyin": "zhídào",
+      "hanViet": "trực đáo",
+      "vi": "cho đến khi",
+      "en": "until",
+      "pos": "other",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我一直工作到晚上十点。",
+          "pinyin": "Wǒ yìzhí gōngzuò dào wǎnshang shí diǎn.",
+          "vi": "Tôi làm đến tận mười giờ tối.",
+          "en": "I worked until ten at night."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zhongyu",
+      "conceptId": "zh-zhongyu",
+      "hanzi": "终于",
+      "pinyin": "zhōngyú",
+      "hanViet": "chung vu",
+      "vi": "cuối cùng (cũng)",
+      "en": "at last",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我终于找到手机了！",
+          "pinyin": "Wǒ zhōngyú zhǎo dào shǒujī le!",
+          "vi": "Cuối cùng tôi cũng tìm thấy điện thoại!",
+          "en": "I've finally found my phone!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zuihou",
+      "conceptId": "zh-zuihou",
+      "hanzi": "最后",
+      "pinyin": "zuìhòu",
+      "hanViet": "tối hậu",
+      "vi": "cuối cùng, sau cùng",
+      "en": "last; finally",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他最后一个到。",
+          "pinyin": "Tā zuìhòu yí gè dào.",
+          "vi": "Anh ấy đến cuối cùng.",
+          "en": "He arrived last."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zuijin",
+      "conceptId": "zh-zuijin",
+      "hanzi": "最近",
+      "pinyin": "zuìjìn",
+      "hanViet": "tối cận",
+      "vi": "gần đây",
+      "en": "recently",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你最近怎么样？",
+          "pinyin": "Nǐ zuìjìn zěnmeyàng?",
+          "vi": "Dạo này bạn thế nào?",
+          "en": "How have you been lately?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.turan",
+      "conceptId": "zh-turan",
+      "hanzi": "突然",
+      "pinyin": "tūrán",
+      "hanViet": "đột nhiên",
+      "vi": "đột nhiên",
+      "en": "suddenly",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "突然下雨了。",
+          "pinyin": "Tūrán xià yǔ le.",
+          "vi": "Đột nhiên trời mưa.",
+          "en": "It suddenly started raining."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"đột nhiên\".",
+        "en": "Same as \"đột nhiên\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.pingshi",
+      "conceptId": "zh-pingshi",
+      "hanzi": "平时",
+      "pinyin": "píngshí",
+      "hanViet": "bình thời",
+      "vi": "bình thường, ngày thường",
+      "en": "usually",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我平时七点起床。",
+          "pinyin": "Wǒ píngshí qī diǎn qǐchuáng.",
+          "vi": "Bình thường tôi dậy lúc bảy giờ.",
+          "en": "I usually get up at seven."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.yiban-2",
+      "conceptId": "zh-yiban-2",
+      "hanzi": "一般",
+      "pinyin": "yìbān",
+      "hanViet": "nhất ban",
+      "vi": "thông thường; bình thường",
+      "en": "usually; ordinary",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我一般走路上班。",
+          "pinyin": "Wǒ yìbān zǒulù shàngbān.",
+          "vi": "Thường thì tôi đi bộ đi làm.",
+          "en": "I usually walk to work."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zongshi",
+      "conceptId": "zh-zongshi",
+      "hanzi": "总是",
+      "pinyin": "zǒngshì",
+      "hanViet": "tổng thị",
+      "vi": "lúc nào cũng",
+      "en": "always",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他总是迟到。",
+          "pinyin": "Tā zǒngshì chídào.",
+          "vi": "Anh ấy lúc nào cũng đến muộn.",
+          "en": "He is always late."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zong",
+      "conceptId": "zh-zong",
+      "hanzi": "总",
+      "pinyin": "zǒng",
+      "hanViet": "tổng",
+      "vi": "luôn; tổng",
+      "en": "always; overall",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你怎么总不高兴？",
+          "pinyin": "Nǐ zěnme zǒng bù gāoxìng?",
+          "vi": "Sao bạn cứ không vui thế?",
+          "en": "Why are you always unhappy?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.chang-3",
+      "conceptId": "zh-chang-3",
+      "hanzi": "常",
+      "pinyin": "cháng",
+      "hanViet": "thường",
+      "vi": "thường",
+      "en": "often",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我常去那个饭馆。",
+          "pinyin": "Wǒ cháng qù nàge fànguǎn.",
+          "vi": "Tôi hay đến quán đó.",
+          "en": "I often go to that restaurant."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.you-4",
+      "conceptId": "zh-you-4",
+      "hanzi": "又",
+      "pinyin": "yòu",
+      "hanViet": "hựu",
+      "vi": "lại (đã xảy ra)",
+      "en": "again (past)",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你又迟到了！",
+          "pinyin": "Nǐ yòu chídào le!",
+          "vi": "Bạn lại đến muộn rồi!",
+          "en": "You're late again!"
+        }
+      ],
+      "bridge": {
+        "vi": "又 = lại (việc ĐÃ lặp lại); 再 = lại (việc SẼ làm lại).",
+        "en": "又 past repetition, 再 future."
+      }
+    },
+    {
+      "id": "zh.hsk3.cai-2",
+      "conceptId": "zh-cai-2",
+      "hanzi": "才",
+      "pinyin": "cái",
+      "hanViet": "tài",
+      "vi": "mới (muộn hơn mong đợi); chỉ",
+      "en": "only then; only",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他十点才起床。",
+          "pinyin": "Tā shí diǎn cái qǐchuáng.",
+          "vi": "Mười giờ anh ấy mới dậy.",
+          "en": "He didn't get up until ten."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.chidao",
+      "conceptId": "zh-chidao",
+      "hanzi": "迟到",
+      "pinyin": "chídào",
+      "hanViet": "trì đáo",
+      "vi": "đến muộn",
+      "en": "to be late",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "对不起，我迟到了。",
+          "pinyin": "Duìbuqǐ, wǒ chídào le.",
+          "vi": "Xin lỗi, tôi đến muộn.",
+          "en": "Sorry I'm late."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.wandian",
+      "conceptId": "zh-wandian",
+      "hanzi": "晚点",
+      "pinyin": "wǎndiǎn",
+      "hanViet": "vãn điểm",
+      "vi": "trễ giờ (tàu, máy bay)",
+      "en": "delayed",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "飞机晚点了一个小时。",
+          "pinyin": "Fēijī wǎndiǎn le yí gè xiǎoshí.",
+          "vi": "Máy bay trễ một tiếng.",
+          "en": "The flight was an hour late."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.ke-3",
+      "conceptId": "zh-ke-3",
+      "hanzi": "刻",
+      "pinyin": "kè",
+      "hanViet": "khắc",
+      "vi": "mười lăm phút",
+      "en": "quarter (hour)",
+      "pos": "measure",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "现在八点一刻。",
+          "pinyin": "Xiànzài bā diǎn yí kè.",
+          "vi": "Bây giờ là tám giờ mười lăm.",
+          "en": "It's a quarter past eight."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.gongzuori",
+      "conceptId": "zh-gongzuori",
+      "hanzi": "工作日",
+      "pinyin": "gōngzuòrì",
+      "hanViet": "công tác nhật",
+      "vi": "ngày làm việc",
+      "en": "working day",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "工作日我很忙。",
+          "pinyin": "Gōngzuòrì wǒ hěn máng.",
+          "vi": "Ngày làm việc tôi rất bận.",
+          "en": "I'm busy on weekdays."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.jieshu",
+      "conceptId": "zh-jieshu",
+      "hanzi": "结束",
+      "pinyin": "jiéshù",
+      "hanViet": "kết thúc",
+      "vi": "kết thúc",
+      "en": "to end",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "电影几点结束？",
+          "pinyin": "Diànyǐng jǐ diǎn jiéshù?",
+          "vi": "Phim mấy giờ kết thúc?",
+          "en": "When does the film end?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"kết thúc\".",
+        "en": "Same as \"kết thúc\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.wancheng",
+      "conceptId": "zh-wancheng",
+      "hanzi": "完成",
+      "pinyin": "wánchéng",
+      "hanViet": "hoàn thành",
+      "vi": "hoàn thành",
+      "en": "to complete",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我完成作业了。",
+          "pinyin": "Wǒ wánchéng zuòyè le.",
+          "vi": "Tôi làm xong bài tập rồi.",
+          "en": "I've finished my homework."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"hoàn thành\".",
+        "en": "Same as \"hoàn thành\"."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk3.g.yihou",
+      "title": {
+        "vi": "Trước / sau khi: … 以前 / … 以后",
+        "en": "Before / after: … 以前 / … 以后"
+      },
+      "pattern": "Sự việc / thời điểm + 以前 / 以后, mệnh đề chính",
+      "explain": {
+        "vi": "Khác tiếng Việt: 以前 và 以后 đứng SAU sự việc. \"Trước khi ăn\" = 吃饭以前; \"sau khi tan học\" = 下课以后. Đứng một mình đầu câu thì nghĩa là \"trước đây / sau này\".",
+        "en": "以前 / 以后 follow the event."
+      },
+      "examples": [
+        {
+          "text": "睡觉以前我刷牙。",
+          "pinyin": "Shuìjiào yǐqián wǒ shuā yá.",
+          "vi": "Trước khi ngủ tôi đánh răng.",
+          "en": "I brush my teeth before bed."
+        },
+        {
+          "text": "以后我想去中国工作。",
+          "pinyin": "Yǐhòu wǒ xiǎng qù Zhōngguó gōngzuò.",
+          "vi": "Sau này tôi muốn sang Trung Quốc làm việc.",
+          "en": "In future I want to work in China."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "吃饭",
+          "after": "要洗手。",
+          "answer": "以前",
+          "options": [
+            "以前",
+            "以上",
+            "以外"
+          ],
+          "vi": "Trước khi ăn phải rửa tay.",
+          "en": "Wash your hands before eating."
+        },
+        {
+          "type": "order",
+          "text": "下班以后我们去喝茶吧。",
+          "vi": "Tan làm mình đi uống trà nhé.",
+          "en": "Let's have tea after work."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk3.g.jiu-cai",
+      "title": {
+        "vi": "Sớm hay muộn: 就 và 才",
+        "en": "Early or late: 就 vs 才"
+      },
+      "pattern": "thời gian + 就 + động từ + 了 (sớm, nhanh) · thời gian + 才 + động từ (muộn, chậm; không có 了)",
+      "explain": {
+        "vi": "就 cho thấy việc xảy ra sớm hoặc dễ hơn mong đợi: 他七点就来了. 才 cho thấy muộn hoặc khó hơn: 他十点才来 (không thêm 了).",
+        "en": "就 = sooner than expected; 才 = later than expected."
+      },
+      "examples": [
+        {
+          "text": "他六点就起床了。",
+          "pinyin": "Tā liù diǎn jiù qǐchuáng le.",
+          "vi": "Mới sáu giờ anh ấy đã dậy.",
+          "en": "He was up by six."
+        },
+        {
+          "text": "我十二点才睡觉。",
+          "pinyin": "Wǒ shí'èr diǎn cái shuìjiào.",
+          "vi": "Mười hai giờ tôi mới ngủ.",
+          "en": "I didn't go to bed until twelve."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "电影八点开始，他九点",
+          "after": "来。",
+          "answer": "才",
+          "options": [
+            "才",
+            "就",
+            "又"
+          ],
+          "vi": "Phim bắt đầu lúc tám giờ, chín giờ anh ấy mới đến.",
+          "en": "The film started at eight; he came at nine."
+        },
+        {
+          "type": "order",
+          "text": "我七点就到了。",
+          "vi": "Bảy giờ tôi đã đến rồi.",
+          "en": "I was there by seven."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk3.g.you-zai",
+      "title": {
+        "vi": "Lại: 又 (đã) và 再 (sẽ)",
+        "en": "Again: 又 vs 再"
+      },
+      "pattern": "又 + động từ + 了 (đã lặp lại) · 再 + động từ (sẽ làm lại)",
+      "explain": {
+        "vi": "又 dùng cho việc ĐÃ lặp lại: 他又迟到了. 再 dùng cho việc SẼ làm lại: 明天再来吧. Đây là lỗi người Việt hay mắc vì đều dịch là \"lại\".",
+        "en": "又 for repeated past events, 再 for future ones."
+      },
+      "examples": [
+        {
+          "text": "你又忘了！",
+          "pinyin": "Nǐ yòu wàng le!",
+          "vi": "Bạn lại quên rồi!",
+          "en": "You forgot again!"
+        },
+        {
+          "text": "今天太晚了，明天再说吧。",
+          "pinyin": "Jīntiān tài wǎn le, míngtiān zài shuō ba.",
+          "vi": "Hôm nay muộn quá, mai nói tiếp nhé.",
+          "en": "It's late, let's talk tomorrow."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "他昨天迟到了，今天",
+          "after": "迟到了。",
+          "answer": "又",
+          "options": [
+            "又",
+            "再",
+            "才"
+          ],
+          "vi": "Hôm qua anh ấy muộn, hôm nay lại muộn.",
+          "en": "He was late yesterday and again today."
+        },
+        {
+          "type": "cloze",
+          "before": "请你明天",
+          "after": "来。",
+          "answer": "再",
+          "options": [
+            "再",
+            "又",
+            "就"
+          ],
+          "vi": "Mai bạn lại đến nhé.",
+          "en": "Please come again tomorrow."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk3.r.chidao",
+      "title": {
+        "vi": "Hội thoại: Lại đến muộn",
+        "en": "Dialogue: Late again"
+      },
+      "lines": [
+        {
+          "text": "你怎么又迟到了？我等了你半天。",
+          "pinyin": "Nǐ zěnme yòu chídào le? Wǒ děng le nǐ bàntiān.",
+          "vi": "Sao bạn lại đến muộn? Mình đợi bạn mãi.",
+          "en": "Late again? I've been waiting ages.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "对不起！我七点就出门了，可是地铁突然坏了。",
+          "pinyin": "Duìbuqǐ! Wǒ qī diǎn jiù chūmén le, kěshì dìtiě tūrán huài le.",
+          "vi": "Xin lỗi! Bảy giờ mình đã ra khỏi nhà rồi, nhưng tàu điện đột nhiên hỏng.",
+          "en": "Sorry! I left at seven, but the subway suddenly broke down.",
+          "speaker": "Minh"
+        },
+        {
+          "text": "我以为你忘了。电影刚刚开始，我们快进去吧。",
+          "pinyin": "Wǒ yǐwéi nǐ wàng le. Diànyǐng gānggāng kāishǐ, wǒmen kuài jìnqu ba.",
+          "vi": "Mình tưởng bạn quên. Phim vừa bắt đầu, mình vào nhanh đi.",
+          "en": "I thought you'd forgotten. The film just started, let's go in.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "好。看完以后我请你吃饭。",
+          "pinyin": "Hǎo. Kàn wán yǐhòu wǒ qǐng nǐ chī fàn.",
+          "vi": "Được. Xem xong mình mời bạn ăn.",
+          "en": "Okay. Dinner's on me afterwards.",
+          "speaker": "Minh"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Vì sao Minh đến muộn?",
+            "en": "Why was Minh late?"
+          },
+          "options": [
+            {
+              "vi": "Tàu điện hỏng",
+              "en": "The subway broke down"
+            },
+            {
+              "vi": "Dậy muộn",
+              "en": "He overslept"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Lan đã tưởng gì?",
+            "en": "What did Lan think?"
+          },
+          "options": [
+            {
+              "vi": "Minh quên",
+              "en": "Minh forgot"
+            },
+            {
+              "vi": "Minh ốm",
+              "en": "Minh was ill"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
