@@ -1,0 +1,1194 @@
+{
+  "id": "zh.hsk6.u19",
+  "lang": "zh",
+  "level": 6,
+  "unit": 19,
+  "title": {
+    "vi": "Gia đình và các mối quan hệ",
+    "en": "Family and relationships"
+  },
+  "words": [
+    {
+      "id": "zh.hsk6.furen",
+      "conceptId": "zh-furen",
+      "hanzi": "夫人",
+      "pinyin": "fūren",
+      "hanViet": "phu nhân",
+      "vi": "phu nhân",
+      "en": "Mrs, wife",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "王先生和夫人一起来了。",
+          "pinyin": "Wáng xiānsheng hé fūren yìqǐ lái le.",
+          "vi": "Ông Vương cùng phu nhân đã đến.",
+          "en": "Mr Wang came with his wife."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.laotaitai",
+      "conceptId": "zh-laotaitai",
+      "hanzi": "老太太",
+      "pinyin": "lǎotàitai",
+      "hanViet": "lão thái thái",
+      "vi": "cụ bà",
+      "en": "old lady",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "那位老太太身体很好。",
+          "pinyin": "Nà wèi lǎotàitai shēntǐ hěn hǎo.",
+          "vi": "Cụ bà ấy rất khỏe.",
+          "en": "The old lady is in good health."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zhangbei",
+      "conceptId": "zh-zhangbei",
+      "hanzi": "长辈",
+      "pinyin": "zhǎngbèi",
+      "hanViet": "trưởng bối",
+      "vi": "bậc trên",
+      "en": "elders",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "见到长辈要打招呼。",
+          "pinyin": "Jiàndào zhǎngbèi yào dǎzhāohu.",
+          "vi": "Gặp người lớn phải chào.",
+          "en": "Greet your elders."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.qinshu",
+      "conceptId": "zh-qinshu",
+      "hanzi": "亲属",
+      "pinyin": "qīnshǔ",
+      "hanViet": "thân thuộc",
+      "vi": "thân thích",
+      "en": "relatives",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "病人亲属在外面等着。",
+          "pinyin": "Bìngrén qīnshǔ zài wàimiàn děng zhe.",
+          "vi": "Người nhà bệnh nhân chờ bên ngoài.",
+          "en": "The patient's relatives wait outside."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jiashu",
+      "conceptId": "zh-jiashu",
+      "hanzi": "家属",
+      "pinyin": "jiāshǔ",
+      "hanViet": "gia thuộc",
+      "vi": "người nhà",
+      "en": "family members",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学校邀请学生家属参加典礼。",
+          "pinyin": "Xuéxiào yāoqǐng xuésheng jiāshǔ cānjiā diǎnlǐ.",
+          "vi": "Trường mời người nhà học sinh dự lễ.",
+          "en": "The school invited families to the ceremony."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jiujiu",
+      "conceptId": "zh-jiujiu",
+      "hanzi": "舅舅",
+      "pinyin": "jiùjiu",
+      "hanViet": "cữu cữu",
+      "vi": "cậu",
+      "en": "maternal uncle",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "舅舅在上海工作。",
+          "pinyin": "Jiùjiu zài shàng hǎi gōngzuò.",
+          "vi": "Cậu tôi làm việc ở Thượng Hải.",
+          "en": "My uncle works in Shanghai."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.gugu",
+      "conceptId": "zh-gugu",
+      "hanzi": "姑姑",
+      "pinyin": "gūgu",
+      "hanViet": "cô cô",
+      "vi": "cô",
+      "en": "paternal aunt",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "姑姑给我买了新书包。",
+          "pinyin": "Gūgu gěi wǒ mǎi le xīn shūbāo.",
+          "vi": "Cô mua cho tôi cặp mới.",
+          "en": "My aunt bought me a new bag."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.yi-7",
+      "conceptId": "zh-yi-7",
+      "hanzi": "姨",
+      "pinyin": "yí",
+      "hanViet": "di",
+      "vi": "dì",
+      "en": "maternal aunt",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她是我妈妈的妹妹，我叫她小姨。",
+          "pinyin": "Tā shì wǒ māma de mèimei, wǒ jiào tā xiǎo yí.",
+          "vi": "Cô ấy là em gái mẹ, tôi gọi là dì.",
+          "en": "She is my mother's sister; I call her auntie."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.xifu",
+      "conceptId": "zh-xifu",
+      "hanzi": "媳妇",
+      "pinyin": "xífù",
+      "hanViet": "tức phụ",
+      "vi": "con dâu, vợ",
+      "en": "daughter-in-law, wife",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "奶奶很喜欢这个媳妇。",
+          "pinyin": "Nǎinai hěn xǐhuan zhè ge xífù.",
+          "vi": "Bà rất quý cô con dâu này.",
+          "en": "Grandma is fond of her daughter-in-law."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.ying-er",
+      "conceptId": "zh-ying-er",
+      "hanzi": "婴儿",
+      "pinyin": "yīng’ér",
+      "hanViet": "anh nhi",
+      "vi": "trẻ sơ sinh",
+      "en": "baby",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "婴儿睡得很香。",
+          "pinyin": "Yīng’ér shuì de hěn xiāng.",
+          "vi": "Em bé ngủ rất ngon.",
+          "en": "The baby sleeps soundly."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.wawa",
+      "conceptId": "zh-wawa",
+      "hanzi": "娃娃",
+      "pinyin": "wáwa",
+      "hanViet": "oa oa",
+      "vi": "em bé, búp bê",
+      "en": "baby, doll",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "妹妹抱着一个娃娃。",
+          "pinyin": "Mèimei bào zhe yí gè wáwa.",
+          "vi": "Em gái ôm con búp bê.",
+          "en": "My sister hugs a doll."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.shao-er",
+      "conceptId": "zh-shao-er",
+      "hanzi": "少儿",
+      "pinyin": "shào’ér",
+      "hanViet": "thiếu nhi",
+      "vi": "thiếu nhi",
+      "en": "children",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个频道专门播少儿节目。",
+          "pinyin": "Zhè ge píndào zhuānmén bō shào’ér jiémù.",
+          "vi": "Kênh này chuyên phát chương trình thiếu nhi.",
+          "en": "This channel airs children's programmes."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.weichengnianren",
+      "conceptId": "zh-weichengnianren",
+      "hanzi": "未成年人",
+      "pinyin": "wèichéngniánrén",
+      "hanViet": "vị thành niên nhân",
+      "vi": "người chưa thành niên",
+      "en": "minor",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "商店不能向未成年人卖酒。",
+          "pinyin": "Shāngdiàn bù néng xiàng wèichéngniánrén mài jiǔ.",
+          "vi": "Cửa hàng không được bán rượu cho trẻ vị thành niên.",
+          "en": "Shops may not sell alcohol to minors."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.qingchun",
+      "conceptId": "zh-qingchun",
+      "hanzi": "青春",
+      "pinyin": "qīngchūn",
+      "hanViet": "thanh xuân",
+      "vi": "tuổi xuân",
+      "en": "youth",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "青春是人生最美的时光。",
+          "pinyin": "Qīngchūn shì rénshēng zuì měi de shíguāng.",
+          "vi": "Tuổi xuân là quãng đẹp nhất đời.",
+          "en": "Youth is the finest time of life."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.qingchunqi",
+      "conceptId": "zh-qingchunqi",
+      "hanzi": "青春期",
+      "pinyin": "qīngchūnqī",
+      "hanViet": "thanh xuân kỳ",
+      "vi": "tuổi dậy thì",
+      "en": "adolescence",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "孩子到了青春期，想法很多。",
+          "pinyin": "Háizi dào le qīngchūnqī, xiǎngfǎ hěn duō.",
+          "vi": "Con đến tuổi dậy thì nhiều suy nghĩ.",
+          "en": "Adolescents have a lot on their minds."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.suishu",
+      "conceptId": "zh-suishu",
+      "hanzi": "岁数",
+      "pinyin": "suìshu",
+      "hanViet": "tuế số",
+      "vi": "tuổi tác",
+      "en": "age",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "爷爷岁数大了，走路很慢。",
+          "pinyin": "Yéye suìshu dà le, zǒulù hěn màn.",
+          "vi": "Ông cao tuổi, đi chậm.",
+          "en": "Grandpa is old and walks slowly."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.dinghun",
+      "conceptId": "zh-dinghun",
+      "hanzi": "订婚",
+      "pinyin": "dìnghūn",
+      "hanViet": "đính hôn",
+      "vi": "đính hôn",
+      "en": "to get engaged",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们上个月订婚了。",
+          "pinyin": "Tāmen shànggèyuè dìnghūn le.",
+          "vi": "Tháng trước họ đính hôn.",
+          "en": "They got engaged last month."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.qiuhun",
+      "conceptId": "zh-qiuhun",
+      "hanzi": "求婚",
+      "pinyin": "qiúhūn",
+      "hanViet": "cầu hôn",
+      "vi": "cầu hôn",
+      "en": "to propose",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他在海边向她求婚。",
+          "pinyin": "Tā zài hǎibiān xiàng tā qiúhūn.",
+          "vi": "Anh ấy cầu hôn cô bên bờ biển.",
+          "en": "He proposed to her by the sea."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jia-5",
+      "conceptId": "zh-jia-5",
+      "hanzi": "嫁",
+      "pinyin": "jià",
+      "hanViet": "giá",
+      "vi": "lấy chồng",
+      "en": "to marry (a man)",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她嫁给了一位军人。",
+          "pinyin": "Tā jià gěi le yí wèi jūnrén.",
+          "vi": "Cô ấy lấy một quân nhân.",
+          "en": "She married a soldier."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.qu-4",
+      "conceptId": "zh-qu-4",
+      "hanzi": "娶",
+      "pinyin": "qǔ",
+      "hanViet": "thú",
+      "vi": "lấy vợ",
+      "en": "to marry (a woman)",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他娶了一位小学老师。",
+          "pinyin": "Tā qǔ le yí wèi xiǎoxué lǎoshī.",
+          "vi": "Anh ấy cưới một cô giáo tiểu học.",
+          "en": "He married a primary teacher."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.hunyin",
+      "conceptId": "zh-hunyin",
+      "hanzi": "婚姻",
+      "pinyin": "hūnyīn",
+      "hanViet": "hôn nhân",
+      "vi": "hôn nhân",
+      "en": "marriage",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "好的婚姻需要互相理解。",
+          "pinyin": "Hǎo de hūnyīn xūyào hùxiāng lǐjiě.",
+          "vi": "Hôn nhân tốt cần hiểu nhau.",
+          "en": "A good marriage needs understanding."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.huaiyun",
+      "conceptId": "zh-huaiyun",
+      "hanzi": "怀孕",
+      "pinyin": "huáiyùn",
+      "hanViet": "hoài dựng",
+      "vi": "mang thai",
+      "en": "to be pregnant",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "姐姐怀孕了，全家都很高兴。",
+          "pinyin": "Jiějie huáiyùn le, quánjiā dōu hěn gāoxìng.",
+          "vi": "Chị gái có thai, cả nhà vui.",
+          "en": "My sister is pregnant and all are glad."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.qinmi",
+      "conceptId": "zh-qinmi",
+      "hanzi": "亲密",
+      "pinyin": "qīnmì",
+      "hanViet": "thân mật",
+      "vi": "thân thiết",
+      "en": "intimate",
+      "pos": "adjective",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她们是很亲密的朋友。",
+          "pinyin": "Tāmen shì hěn qīnmì de péngyou.",
+          "vi": "Họ là bạn rất thân.",
+          "en": "They are close friends."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.tongban",
+      "conceptId": "zh-tongban",
+      "hanzi": "同伴",
+      "pinyin": "tóngbàn",
+      "hanViet": "đồng bạn",
+      "vi": "bạn đồng hành",
+      "en": "companion",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他和同伴走散了。",
+          "pinyin": "Tā hé tóngbàn zǒu sàn le.",
+          "vi": "Anh ấy lạc bạn đồng hành.",
+          "en": "He got separated from his companions."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.tongbao",
+      "conceptId": "zh-tongbao",
+      "hanzi": "同胞",
+      "pinyin": "tóngbāo",
+      "hanViet": "đồng bào",
+      "vi": "đồng bào",
+      "en": "compatriot",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "在国外遇到同胞很亲切。",
+          "pinyin": "Zài guówài yùdào tóngbāo hěn qīnqiè.",
+          "vi": "Ở nước ngoài gặp đồng bào thấy thân.",
+          "en": "Meeting compatriots abroad feels warm."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.renjia",
+      "conceptId": "zh-renjia",
+      "hanzi": "人家",
+      "pinyin": "rénjiā",
+      "hanViet": "nhân gia",
+      "vi": "người ta",
+      "en": "others, someone",
+      "pos": "phrase",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "人家帮了你，你应该感谢。",
+          "pinyin": "Rénjiā bāng le nǐ, nǐ yīnggāi gǎnxiè.",
+          "vi": "Người ta giúp bạn thì nên cảm ơn.",
+          "en": "If someone helps you, thank them."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.guan-ai",
+      "conceptId": "zh-guan-ai",
+      "hanzi": "关爱",
+      "pinyin": "guān’ài",
+      "hanViet": "quan ái",
+      "vi": "quan tâm yêu thương",
+      "en": "loving care",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "老人需要家人的关爱。",
+          "pinyin": "Lǎorén xūyào jiārén de guān’ài.",
+          "vi": "Người già cần gia đình yêu thương.",
+          "en": "The elderly need their family's care."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.guanhuai",
+      "conceptId": "zh-guanhuai",
+      "hanzi": "关怀",
+      "pinyin": "guānhuái",
+      "hanViet": "quan hoài",
+      "vi": "chăm lo",
+      "en": "to show concern",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他从小得到老师的关怀。",
+          "pinyin": "Tā cóngxiǎo dédào lǎoshī de guānhuái.",
+          "vi": "Từ nhỏ cậu được thầy cô chăm lo.",
+          "en": "He has had his teachers' care since childhood."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.guanlian",
+      "conceptId": "zh-guanlian",
+      "hanzi": "关联",
+      "pinyin": "guānlián",
+      "hanViet": "quan liên",
+      "vi": "liên quan",
+      "en": "to be connected",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这两件事没有关联。",
+          "pinyin": "Zhè liǎng jiàn shì méiyǒu guānlián.",
+          "vi": "Hai việc này không liên quan.",
+          "en": "The two matters are unrelated."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.lianxiang",
+      "conceptId": "zh-lianxiang",
+      "hanzi": "联想",
+      "pinyin": "liánxiǎng",
+      "hanViet": "liên tưởng",
+      "vi": "liên tưởng",
+      "en": "to associate",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "看到月亮，我就联想到家乡。",
+          "pinyin": "Kàndào yuèliang, wǒ jiù liánxiǎng dào jiāxiāng.",
+          "vi": "Thấy trăng là tôi liên tưởng đến quê.",
+          "en": "The moon makes me think of home."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.peitong",
+      "conceptId": "zh-peitong",
+      "hanzi": "陪同",
+      "pinyin": "péitóng",
+      "hanViet": "bồi đồng",
+      "vi": "đi cùng",
+      "en": "to accompany",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "女儿陪同母亲去医院。",
+          "pinyin": "Nǚ’ér péitóng mǔqīn qù yīyuàn.",
+          "vi": "Con gái đi cùng mẹ đến viện.",
+          "en": "The daughter accompanied her mother to hospital."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.laiwang",
+      "conceptId": "zh-laiwang",
+      "hanzi": "来往",
+      "pinyin": "láiwǎng",
+      "hanViet": "lai vãng",
+      "vi": "qua lại",
+      "en": "to have dealings",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "两家人经常来往。",
+          "pinyin": "Liǎng jiārén jīngcháng láiwǎng.",
+          "vi": "Hai nhà hay qua lại.",
+          "en": "The two families visit each other often."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jiaotan",
+      "conceptId": "zh-jiaotan",
+      "hanzi": "交谈",
+      "pinyin": "jiāotán",
+      "hanViet": "giao đàm",
+      "vi": "trò chuyện",
+      "en": "to converse",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们在咖啡店交谈了很久。",
+          "pinyin": "Tāmen zài kāfēi diàn jiāotán le hěn jiǔ.",
+          "vi": "Họ trò chuyện lâu ở quán cà phê.",
+          "en": "They talked for a long while in a café."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jiaoji",
+      "conceptId": "zh-jiaoji",
+      "hanzi": "交际",
+      "pinyin": "jiāojì",
+      "hanViet": "giao tế",
+      "vi": "giao tiếp xã hội",
+      "en": "social interaction",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她很会交际。",
+          "pinyin": "Tā hěn huì jiāojì.",
+          "vi": "Cô ấy giỏi giao thiệp.",
+          "en": "She is good with people."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.qingting",
+      "conceptId": "zh-qingting",
+      "hanzi": "倾听",
+      "pinyin": "qīngtīng",
+      "hanViet": "khuynh thính",
+      "vi": "lắng nghe",
+      "en": "to listen attentively",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "父母应该倾听孩子的想法。",
+          "pinyin": "Fùmǔ yīnggāi qīngtīng háizi de xiǎngfǎ.",
+          "vi": "Bố mẹ nên lắng nghe con.",
+          "en": "Parents should listen to their children."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.tingqu",
+      "conceptId": "zh-tingqu",
+      "hanzi": "听取",
+      "pinyin": "tīngqǔ",
+      "hanViet": "thính thủ",
+      "vi": "nghe ý kiến",
+      "en": "to hear (views)",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "经理认真听取了大家的建议。",
+          "pinyin": "Jīnglǐ rènzhēn tīngqǔ le dàjiā de jiànyì.",
+          "vi": "Giám đốc chăm chú nghe đề xuất.",
+          "en": "The manager listened to suggestions."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zantong",
+      "conceptId": "zh-zantong",
+      "hanzi": "赞同",
+      "pinyin": "zàntóng",
+      "hanViet": "tán đồng",
+      "vi": "tán thành",
+      "en": "to agree",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我很赞同你的看法。",
+          "pinyin": "Wǒ hěn zàntóng nǐ de kànfǎ.",
+          "vi": "Tôi rất tán thành ý bạn.",
+          "en": "I quite agree with you."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.rentong",
+      "conceptId": "zh-rentong",
+      "hanzi": "认同",
+      "pinyin": "rèntóng",
+      "hanViet": "nhận đồng",
+      "vi": "đồng tình",
+      "en": "to identify with",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这种做法得到了大家认同。",
+          "pinyin": "Zhè zhǒng zuòfǎ dédào le dàjiā rèntóng.",
+          "vi": "Cách làm này được mọi người đồng tình.",
+          "en": "This approach won general acceptance."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.renke",
+      "conceptId": "zh-renke",
+      "hanzi": "认可",
+      "pinyin": "rènkě",
+      "hanViet": "nhận khả",
+      "vi": "công nhận",
+      "en": "to approve",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的努力得到了老师认可。",
+          "pinyin": "Tā de nǔlì dédào le lǎoshī rènkě.",
+          "vi": "Nỗ lực của cậu được thầy công nhận.",
+          "en": "His effort was recognised."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.huzhu",
+      "conceptId": "zh-huzhu",
+      "hanzi": "互助",
+      "pinyin": "hùzhù",
+      "hanViet": "hỗ trợ",
+      "vi": "giúp nhau",
+      "en": "mutual help",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "邻居之间应该互助。",
+          "pinyin": "Línjū zhījiān yīnggāi hùzhù.",
+          "vi": "Hàng xóm nên giúp đỡ nhau.",
+          "en": "Neighbours should help one another."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zhaoliao",
+      "conceptId": "zh-zhaoliao",
+      "hanzi": "照料",
+      "pinyin": "zhàoliào",
+      "hanViet": "chiếu liệu",
+      "vi": "chăm nom",
+      "en": "to look after",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她在家照料生病的父亲。",
+          "pinyin": "Tā zàijiā zhàoliào shēngbìng de fùqīn.",
+          "vi": "Cô ấy ở nhà chăm bố ốm.",
+          "en": "She looks after her sick father at home."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.yilai-2",
+      "conceptId": "zh-yilai-2",
+      "hanzi": "依赖",
+      "pinyin": "yīlài",
+      "hanViet": "y lại",
+      "vi": "ỷ lại",
+      "en": "to depend on",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "孩子不能太依赖父母。",
+          "pinyin": "Háizi bù néng tài yīlài fùmǔ.",
+          "vi": "Con không nên quá ỷ lại bố mẹ.",
+          "en": "Children shouldn't depend too much on parents."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.teng-ai",
+      "conceptId": "zh-teng-ai",
+      "hanzi": "疼爱",
+      "pinyin": "téng’ài",
+      "hanViet": "đông ái",
+      "vi": "thương yêu",
+      "en": "to love dearly",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "爷爷最疼爱小孙女。",
+          "pinyin": "Yéye zuì téng’ài xiǎo sūnnǚ.",
+          "vi": "Ông thương nhất cháu gái út.",
+          "en": "Grandpa dotes on his youngest granddaughter."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk6.g.gei-bu",
+      "title": {
+        "vi": "Gả cho, giao cho: V + 给",
+        "en": "Verb + 给"
+      },
+      "pattern": "动词 + 给 + người nhận",
+      "explain": {
+        "vi": "给 sau động từ chỉ người nhận hành động.",
+        "en": "给 after a verb marks the recipient."
+      },
+      "examples": [
+        {
+          "text": "她嫁给了自己的大学同学。",
+          "pinyin": "Tā jià gěi le zìjǐ de dàxué tóngxué.",
+          "vi": "Cô ấy lấy bạn đại học.",
+          "en": "She married a university classmate."
+        },
+        {
+          "text": "舅舅把车借给了我。",
+          "pinyin": "Jiùjiu bǎ chē jiè gěi le wǒ.",
+          "vi": "Cậu cho tôi mượn xe.",
+          "en": "My uncle lent me his car."
+        },
+        {
+          "text": "他把房子留给了女儿。",
+          "pinyin": "Tā bǎ fángzi liú gěi le nǚ’ér.",
+          "vi": "Ông để nhà lại cho con gái.",
+          "en": "He left the house to his daughter."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "姑姑把照片寄",
+          "after": "奶奶。",
+          "answer": "给",
+          "options": [
+            "给",
+            "对",
+            "向"
+          ],
+          "vi": "Cô gửi ảnh cho bà.",
+          "en": "My aunt sent Grandma the photos."
+        },
+        {
+          "type": "cloze",
+          "before": "请把这本书交",
+          "after": "你媳妇。",
+          "answer": "给",
+          "options": [
+            "给",
+            "跟",
+            "被"
+          ],
+          "vi": "Xin đưa sách này cho vợ anh.",
+          "en": "Please give this book to your wife."
+        },
+        {
+          "type": "cloze",
+          "before": "爷爷把故事讲",
+          "after": "孙子听。",
+          "answer": "给",
+          "options": [
+            "给",
+            "让",
+            "使"
+          ],
+          "vi": "Ông kể chuyện cho cháu nghe.",
+          "en": "Grandpa tells his grandson stories."
+        },
+        {
+          "type": "order",
+          "text": "他把礼物送给了长辈。",
+          "vi": "Anh ấy tặng quà cho người lớn.",
+          "en": "He gave the gift to his elders."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk6.g.zhi-suoyi",
+      "title": {
+        "vi": "Sở dĩ… là vì: 之所以…是因为…",
+        "en": "The reason why: 之所以…"
+      },
+      "pattern": "之所以 A，是因为 B",
+      "explain": {
+        "vi": "Nêu kết quả trước, nguyên nhân sau.",
+        "en": "Result first, reason after."
+      },
+      "examples": [
+        {
+          "text": "他之所以很独立，是因为父母从不让他依赖别人。",
+          "pinyin": "Tā zhīsuǒyǐ hěn dúlì, shì yīnwèi fùmǔ cóngbú ràng tā yīlài biéren.",
+          "vi": "Anh ấy tự lập là vì bố mẹ không cho ỷ lại.",
+          "en": "He is independent because his parents never let him rely on others."
+        },
+        {
+          "text": "她之所以辞职，是因为要照料母亲。",
+          "pinyin": "Tā zhīsuǒyǐ cízhí, shì yīnwèi yào zhàoliào mǔqīn.",
+          "vi": "Cô ấy nghỉ việc là để chăm mẹ.",
+          "en": "She quit in order to care for her mother."
+        },
+        {
+          "text": "两家之所以亲密，是因为常常来往。",
+          "pinyin": "Liǎng jiā zhīsuǒyǐ qīnmì, shì yīnwèi chángcháng láiwǎng.",
+          "vi": "Hai nhà thân là vì hay qua lại.",
+          "en": "The families are close because they visit often."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我",
+          "after": "没去，是因为要陪长辈。",
+          "answer": "之所以",
+          "options": [
+            "之所以",
+            "所以",
+            "之间"
+          ],
+          "vi": "Tôi không đi là vì phải tiếp người lớn.",
+          "en": "I didn't go because I had to stay with elders."
+        },
+        {
+          "type": "cloze",
+          "before": "孩子之所以快乐，",
+          "after": "得到了关爱。",
+          "answer": "是因为",
+          "options": [
+            "是因为",
+            "所以",
+            "于是"
+          ],
+          "vi": "Trẻ vui là vì được yêu thương.",
+          "en": "The child is happy because of the love received."
+        },
+        {
+          "type": "cloze",
+          "before": "他之所以",
+          "after": "，是因为不想再等了。",
+          "answer": "求婚",
+          "options": [
+            "求婚",
+            "结果",
+            "请求婚姻"
+          ],
+          "vi": "Anh ấy cầu hôn là vì không muốn chờ nữa.",
+          "en": "He proposed because he didn't want to wait."
+        },
+        {
+          "type": "order",
+          "text": "我之所以回来是因为想家。",
+          "vi": "Tôi về là vì nhớ nhà.",
+          "en": "I came back because I was homesick."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk6.g.buzeng",
+      "title": {
+        "vi": "Chưa từng: 不曾 / 从未",
+        "en": "Never: 从未"
+      },
+      "pattern": "从未 / 不曾 + 动词 + 过",
+      "explain": {
+        "vi": "Văn viết: chưa bao giờ.",
+        "en": "Written style for never."
+      },
+      "examples": [
+        {
+          "text": "我从未见过这位亲属。",
+          "pinyin": "Wǒ cóngwèi jiànguò zhè wèi qīnshǔ.",
+          "vi": "Tôi chưa từng gặp người họ hàng này.",
+          "en": "I have never met this relative."
+        },
+        {
+          "text": "他们结婚十年，从未吵过架。",
+          "pinyin": "Tāmen jiéhūn shí nián, cóngwèi chǎo guò jià.",
+          "vi": "Cưới mười năm họ chưa từng cãi nhau.",
+          "en": "In ten years they have never quarrelled."
+        },
+        {
+          "text": "这样的事，我不曾听说过。",
+          "pinyin": "Zhèyàng de shì, wǒ bùcéng tīngshuō guò.",
+          "vi": "Chuyện thế này tôi chưa từng nghe.",
+          "en": "I have never heard of such a thing."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "她",
+          "after": "离开过父母。",
+          "answer": "从未",
+          "options": [
+            "从未",
+            "从此",
+            "从来是"
+          ],
+          "vi": "Cô ấy chưa từng xa bố mẹ.",
+          "en": "She has never left her parents."
+        },
+        {
+          "type": "cloze",
+          "before": "爷爷",
+          "after": "忘记过那一天。",
+          "answer": "从未",
+          "options": [
+            "从未",
+            "将来",
+            "未来"
+          ],
+          "vi": "Ông chưa từng quên ngày đó.",
+          "en": "Grandpa has never forgotten that day."
+        },
+        {
+          "type": "cloze",
+          "before": "我不曾",
+          "after": "这么可爱的婴儿。",
+          "answer": "看过",
+          "options": [
+            "看过",
+            "看着",
+            "看了吗"
+          ],
+          "vi": "Tôi chưa từng thấy em bé đáng yêu thế.",
+          "en": "I have never seen such a cute baby."
+        },
+        {
+          "type": "order",
+          "text": "他从未向别人借过钱。",
+          "vi": "Anh ấy chưa từng vay ai.",
+          "en": "He has never borrowed money."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk6.r.jiating",
+      "title": {
+        "vi": "Một ngày sum họp",
+        "en": "A family gathering"
+      },
+      "lines": [
+        {
+          "text": "舅舅订婚了，周末全家人在奶奶家吃饭。",
+          "pinyin": "Jiùjiu dìnghūn le, zhōumò quánjiā rén zài nǎinai jiā chīfàn.",
+          "vi": "Cậu đính hôn, cuối tuần cả nhà ăn ở nhà bà.",
+          "en": "My uncle got engaged, so we ate at Grandma's."
+        },
+        {
+          "text": "姑姑抱着刚出生三个月的婴儿，长辈们围着看。",
+          "pinyin": "Gūgu bào zhe gāng chūshēng sān gè yuè de yīng’ér, zhǎngbèi men wéi zhe kàn.",
+          "vi": "Cô bế em bé ba tháng, người lớn xúm lại xem.",
+          "en": "Everyone crowded round my aunt's three-month baby."
+        },
+        {
+          "text": "奶奶笑着说，家人之间一定要常来往。",
+          "pinyin": "Nǎinai xiào zhe shuō, jiārén zhījiān yídìng yào cháng láiwǎng.",
+          "vi": "Bà cười bảo người nhà phải năng qua lại.",
+          "en": "Grandma said family must keep visiting."
+        },
+        {
+          "text": "我们交谈到很晚，每个人都很开心。",
+          "pinyin": "Wǒmen jiāotán dào hěn wǎn, měi gè rén dōu hěn kāixīn.",
+          "vi": "Chúng tôi trò chuyện đến khuya, ai cũng vui.",
+          "en": "We talked late and all were happy."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "为什么聚在一起？",
+            "en": "Why the gathering?"
+          },
+          "options": [
+            {
+              "vi": "cậu đính hôn",
+              "en": "the uncle got engaged"
+            },
+            {
+              "vi": "bà ốm",
+              "en": "Grandma was ill"
+            },
+            {
+              "vi": "đón năm mới",
+              "en": "New Year"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "奶奶说什么？",
+            "en": "What did Grandma say?"
+          },
+          "options": [
+            {
+              "vi": "phải năng qua lại",
+              "en": "keep in touch"
+            },
+            {
+              "vi": "phải kết hôn sớm",
+              "en": "marry early"
+            },
+            {
+              "vi": "đừng đến nữa",
+              "en": "stay away"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

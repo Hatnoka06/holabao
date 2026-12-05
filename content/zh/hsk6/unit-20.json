@@ -1,0 +1,1154 @@
+{
+  "id": "zh.hsk6.u20",
+  "lang": "zh",
+  "level": 6,
+  "unit": 20,
+  "title": {
+    "vi": "Nhà cửa và đồ dùng",
+    "en": "Home and household things"
+  },
+  "words": [
+    {
+      "id": "zh.hsk6.zhuzhai",
+      "conceptId": "zh-zhuzhai",
+      "hanzi": "住宅",
+      "pinyin": "zhùzhái",
+      "hanViet": "trú trạch",
+      "vi": "nhà ở",
+      "en": "residence",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这一带是住宅区。",
+          "pinyin": "Zhè yídài shì zhùzhái qū.",
+          "vi": "Vùng này là khu nhà ở.",
+          "en": "This is a residential area."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.dong-6",
+      "conceptId": "zh-dong-6",
+      "hanzi": "栋",
+      "pinyin": "dòng",
+      "hanViet": "đống",
+      "vi": "tòa (nhà)",
+      "en": "measure for buildings",
+      "pos": "measure",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我家住在那栋楼里。",
+          "pinyin": "Wǒ jiā zhù zài nà dòng lóu lǐ.",
+          "vi": "Nhà tôi ở trong tòa nhà kia.",
+          "en": "We live in that building."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.gebi",
+      "conceptId": "zh-gebi",
+      "hanzi": "隔壁",
+      "pinyin": "gébì",
+      "hanViet": "cách bích",
+      "vi": "nhà bên cạnh",
+      "en": "next door",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "隔壁住着一位老太太。",
+          "pinyin": "Gébì zhù zhe yí wèi lǎotàitai.",
+          "vi": "Nhà bên có một cụ bà.",
+          "en": "An old lady lives next door."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.loudao",
+      "conceptId": "zh-loudao",
+      "hanzi": "楼道",
+      "pinyin": "lóudào",
+      "hanViet": "lâu đạo",
+      "vi": "hành lang cầu thang",
+      "en": "corridor, stairwell",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请不要把东西放在楼道里。",
+          "pinyin": "Qǐng búyào bǎ dōngxī fàng zài lóudào lǐ.",
+          "vi": "Xin đừng để đồ ở hành lang.",
+          "en": "Please don't leave things in the stairwell."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zoulang",
+      "conceptId": "zh-zoulang",
+      "hanzi": "走廊",
+      "pinyin": "zǒuláng",
+      "hanViet": "tẩu lang",
+      "vi": "hành lang",
+      "en": "corridor",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "教室外面有一条长走廊。",
+          "pinyin": "Jiàoshì wàimiàn yǒu yì tiáo cháng zǒuláng.",
+          "vi": "Ngoài lớp có hành lang dài.",
+          "en": "A long corridor runs outside the classroom."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.chuangkou",
+      "conceptId": "zh-chuangkou",
+      "hanzi": "窗口",
+      "pinyin": "chuāngkǒu",
+      "hanViet": "song khẩu",
+      "vi": "cửa sổ, quầy",
+      "en": "window, counter",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请到三号窗口办理。",
+          "pinyin": "Qǐng dào sān hào chuāngkǒu bànlǐ.",
+          "vi": "Xin đến quầy số ba làm thủ tục.",
+          "en": "Please go to counter three."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.qiangbi",
+      "conceptId": "zh-qiangbi",
+      "hanzi": "墙壁",
+      "pinyin": "qiángbì",
+      "hanViet": "tường bích",
+      "vi": "bức tường",
+      "en": "wall",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "墙壁上挂着一张照片。",
+          "pinyin": "Qiángbì shàng guà zhe yì zhāng zhàopiàn.",
+          "vi": "Trên tường treo một tấm ảnh.",
+          "en": "A photo hangs on the wall."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zhuan-3",
+      "conceptId": "zh-zhuan-3",
+      "hanzi": "砖",
+      "pinyin": "zhuān",
+      "hanViet": "chuyên",
+      "vi": "gạch",
+      "en": "brick",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这些房子是用砖盖的。",
+          "pinyin": "Zhèxiē fángzi shì yòng zhuān gài de.",
+          "vi": "Những nhà này xây bằng gạch.",
+          "en": "These houses are built of brick."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.shuini",
+      "conceptId": "zh-shuini",
+      "hanzi": "水泥",
+      "pinyin": "shuǐní",
+      "hanViet": "thủy nê",
+      "vi": "xi măng",
+      "en": "cement",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "工人正在运水泥。",
+          "pinyin": "Gōngrén zhèngzài yùn shuǐní.",
+          "vi": "Công nhân đang chở xi măng.",
+          "en": "Workers are hauling cement."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.mucai",
+      "conceptId": "zh-mucai",
+      "hanzi": "木材",
+      "pinyin": "mùcái",
+      "hanViet": "mộc tài",
+      "vi": "gỗ",
+      "en": "timber",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这种木材很结实。",
+          "pinyin": "Zhè zhǒng mùcái hěn jiēshí.",
+          "vi": "Loại gỗ này rất chắc.",
+          "en": "This timber is strong."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jinshu",
+      "conceptId": "zh-jinshu",
+      "hanzi": "金属",
+      "pinyin": "jīnshǔ",
+      "hanViet": "kim thuộc",
+      "vi": "kim loại",
+      "en": "metal",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个盒子是金属做的。",
+          "pinyin": "Zhè ge hézi shì jīnshǔ zuò de.",
+          "vi": "Cái hộp này làm bằng kim loại.",
+          "en": "This box is made of metal."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.tong-5",
+      "conceptId": "zh-tong-5",
+      "hanzi": "铜",
+      "pinyin": "tóng",
+      "hanViet": "đồng",
+      "vi": "đồng",
+      "en": "copper",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是一个铜做的盘子。",
+          "pinyin": "Zhè shì yí gè tóng zuò de pánzi.",
+          "vi": "Đây là cái đĩa bằng đồng.",
+          "en": "This is a copper plate."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.yin-2",
+      "conceptId": "zh-yin-2",
+      "hanzi": "银",
+      "pinyin": "yín",
+      "hanViet": "ngân",
+      "vi": "bạc",
+      "en": "silver",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她戴着一对银耳环。",
+          "pinyin": "Tā dài zhe yí duì yín ěrhuán.",
+          "vi": "Cô ấy đeo đôi hoa tai bạc.",
+          "en": "She wears silver earrings."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jinzi",
+      "conceptId": "zh-jinzi",
+      "hanzi": "金子",
+      "pinyin": "jīnzi",
+      "hanViet": "kim tử",
+      "vi": "vàng",
+      "en": "gold",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "时间像金子一样宝贵。",
+          "pinyin": "Shíjiān xiàng jīnzi yíyàng bǎoguì.",
+          "vi": "Thời gian quý như vàng.",
+          "en": "Time is as precious as gold."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jieshi-2",
+      "conceptId": "zh-jieshi-2",
+      "hanzi": "结实",
+      "pinyin": "jiēshí",
+      "hanViet": "kết thực",
+      "vi": "chắc bền",
+      "en": "sturdy",
+      "pos": "adjective",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这张桌子很结实。",
+          "pinyin": "Zhè zhāng zhuōzi hěn jiēshí.",
+          "vi": "Cái bàn này rất chắc.",
+          "en": "This table is sturdy."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zhanxin",
+      "conceptId": "zh-zhanxin",
+      "hanzi": "崭新",
+      "pinyin": "zhǎnxīn",
+      "hanViet": "triển tân",
+      "vi": "mới tinh",
+      "en": "brand new",
+      "pos": "adjective",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他穿着一件崭新的衬衫。",
+          "pinyin": "Tā chuānzhe yí jiàn zhǎnxīn de chènshān.",
+          "vi": "Anh ấy mặc áo sơ mi mới tinh.",
+          "en": "He wears a brand-new shirt."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.chicun",
+      "conceptId": "zh-chicun",
+      "hanzi": "尺寸",
+      "pinyin": "chǐcun",
+      "hanViet": "xích thốn",
+      "vi": "kích thước",
+      "en": "size, measurements",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请量一下窗户的尺寸。",
+          "pinyin": "Qǐng liáng yí xià chuānghu de chǐcun.",
+          "vi": "Xin đo kích thước cửa sổ.",
+          "en": "Please measure the window."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.che-2",
+      "conceptId": "zh-che-2",
+      "hanzi": "尺",
+      "pinyin": "chě",
+      "hanViet": "xích",
+      "vi": "thước",
+      "en": "ruler",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "用尺画一条直线。",
+          "pinyin": "Yòng chǐ huà yì tiáo zhíxiàn.",
+          "vi": "Dùng thước kẻ một đường thẳng.",
+          "en": "Draw a straight line with a ruler."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.cun-3",
+      "conceptId": "zh-cun-3",
+      "hanzi": "寸",
+      "pinyin": "cùn",
+      "hanViet": "thốn",
+      "vi": "tấc",
+      "en": "Chinese inch",
+      "pos": "measure",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是一个六寸的蛋糕。",
+          "pinyin": "Zhè shì yí gè liù cùn de dàngāo.",
+          "vi": "Đây là cái bánh sáu tấc.",
+          "en": "This is a six-inch cake."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.haomi",
+      "conceptId": "zh-haomi",
+      "hanzi": "毫米",
+      "pinyin": "háomǐ",
+      "hanViet": "hào mễ",
+      "vi": "mi li mét",
+      "en": "millimetre",
+      "pos": "measure",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这张纸厚不到一毫米。",
+          "pinyin": "Zhè zhāng zhǐ hòu bú dào yì háomǐ.",
+          "vi": "Tờ giấy này dày chưa đến một mi li mét.",
+          "en": "This sheet is under a millimetre thick."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.haosheng",
+      "conceptId": "zh-haosheng",
+      "hanzi": "毫升",
+      "pinyin": "háoshēng",
+      "hanViet": "hào thăng",
+      "vi": "mi li lít",
+      "en": "millilitre",
+      "pos": "measure",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这杯水大约三百毫升。",
+          "pinyin": "Zhè bēi shuǐ dàyuē sān bǎi háoshēng.",
+          "vi": "Cốc nước này khoảng ba trăm mi li lít.",
+          "en": "This cup holds about 300 ml."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.pingfang",
+      "conceptId": "zh-pingfang",
+      "hanzi": "平方",
+      "pinyin": "píngfāng",
+      "hanViet": "bình phương",
+      "vi": "bình phương",
+      "en": "square",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个房间有二十个平方。",
+          "pinyin": "Zhè ge fángjiān yǒu èr shí gè píngfāng.",
+          "vi": "Phòng này hai mươi mét vuông.",
+          "en": "This room is twenty square metres."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.pingfangmi",
+      "conceptId": "zh-pingfangmi",
+      "hanzi": "平方米",
+      "pinyin": "píngfāngmǐ",
+      "hanViet": "bình phương mễ",
+      "vi": "mét vuông",
+      "en": "square metre",
+      "pos": "measure",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "新房子一百平方米。",
+          "pinyin": "Xīnfáng zi yì bǎi píngfāngmǐ.",
+          "vi": "Nhà mới trăm mét vuông.",
+          "en": "The new flat is 100 square metres."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.tiji",
+      "conceptId": "zh-tiji",
+      "hanzi": "体积",
+      "pinyin": "tǐjī",
+      "hanViet": "thể tích",
+      "vi": "thể tích",
+      "en": "volume",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个箱子体积太大。",
+          "pinyin": "Zhè ge xiāngzi tǐjī tài dà.",
+          "vi": "Cái thùng này thể tích quá lớn.",
+          "en": "This box is too bulky."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.dianfanguo",
+      "conceptId": "zh-dianfanguo",
+      "hanzi": "电饭锅",
+      "pinyin": "diànfànguō",
+      "hanViet": "điện phạn oa",
+      "vi": "nồi cơm điện",
+      "en": "rice cooker",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "电饭锅里的米饭好了。",
+          "pinyin": "Diànfànguō lǐ de mǐfàn hǎo le.",
+          "vi": "Cơm trong nồi đã chín.",
+          "en": "The rice in the cooker is ready."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.reshuiqi",
+      "conceptId": "zh-reshuiqi",
+      "hanzi": "热水器",
+      "pinyin": "rèshuǐqì",
+      "hanViet": "nhiệt thủy khí",
+      "vi": "bình nước nóng",
+      "en": "water heater",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "热水器坏了，没有热水了。",
+          "pinyin": "Rèshuǐqì huài le, méiyǒu rèshuǐ le.",
+          "vi": "Bình nóng lạnh hỏng, hết nước nóng.",
+          "en": "The heater is broken; no hot water."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.nuanqi",
+      "conceptId": "zh-nuanqi",
+      "hanzi": "暖气",
+      "pinyin": "nuǎnqì",
+      "hanViet": "noãn khí",
+      "vi": "hệ thống sưởi",
+      "en": "heating",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "冬天家里有暖气很舒服。",
+          "pinyin": "Dōngtiān jiālǐ yǒu nuǎnqì hěn shūfu.",
+          "vi": "Mùa đông trong nhà có sưởi rất dễ chịu.",
+          "en": "Heating makes winter comfortable."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.nuan",
+      "conceptId": "zh-nuan",
+      "hanzi": "暖",
+      "pinyin": "nuǎn",
+      "hanViet": "noãn",
+      "vi": "ấm",
+      "en": "warm",
+      "pos": "adjective",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "喝一杯热水，身体就暖了。",
+          "pinyin": "Hē yì bēi rèshuǐ, shēntǐ jiù nuǎn le.",
+          "vi": "Uống cốc nước nóng là ấm người.",
+          "en": "A cup of hot water warms you up."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zhaoming",
+      "conceptId": "zh-zhaoming",
+      "hanzi": "照明",
+      "pinyin": "zhàomíng",
+      "hanViet": "chiếu minh",
+      "vi": "chiếu sáng",
+      "en": "lighting",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "停电时我们用手机照明。",
+          "pinyin": "Tíngdiàn shí wǒmen yòng shǒujī zhàomíng.",
+          "vi": "Mất điện chúng tôi lấy điện thoại soi.",
+          "en": "We light up with our phones in a power cut."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.huichen",
+      "conceptId": "zh-huichen",
+      "hanzi": "灰尘",
+      "pinyin": "huīchén",
+      "hanViet": "hôi trần",
+      "vi": "bụi",
+      "en": "dust",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "桌子上有很多灰尘。",
+          "pinyin": "Zhuōzi shàng yǒu hěn duō huīchén.",
+          "vi": "Trên bàn nhiều bụi.",
+          "en": "The table is dusty."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.qingjie-2",
+      "conceptId": "zh-qingjie-2",
+      "hanzi": "清洁",
+      "pinyin": "qīngjié",
+      "hanViet": "thanh khiết",
+      "vi": "sạch sẽ",
+      "en": "clean",
+      "pos": "adjective",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请保持房间清洁。",
+          "pinyin": "Qǐng bǎochí fángjiān qīngjié.",
+          "vi": "Xin giữ phòng sạch.",
+          "en": "Keep the room clean."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.qingli",
+      "conceptId": "zh-qingli",
+      "hanzi": "清理",
+      "pinyin": "qīnglǐ",
+      "hanViet": "thanh lý",
+      "vi": "dọn dẹp",
+      "en": "to clear up",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "周末我清理了一下书架。",
+          "pinyin": "Zhōumò wǒ qīnglǐ le yí xià shūjià.",
+          "vi": "Cuối tuần tôi dọn giá sách.",
+          "en": "I cleared my bookshelf at the weekend."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.qingxi",
+      "conceptId": "zh-qingxi",
+      "hanzi": "清洗",
+      "pinyin": "qīngxǐ",
+      "hanViet": "thanh tẩy",
+      "vi": "cọ rửa",
+      "en": "to wash clean",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这些窗户需要清洗。",
+          "pinyin": "Zhèxiē chuānghu xūyào qīngxǐ.",
+          "vi": "Cửa sổ này cần lau rửa.",
+          "en": "These windows need washing."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.buzhi",
+      "conceptId": "zh-buzhi",
+      "hanzi": "布置",
+      "pinyin": "bùzhì",
+      "hanViet": "bố trí",
+      "vi": "bài trí",
+      "en": "to decorate, arrange",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们一起布置了客厅。",
+          "pinyin": "Wǒmen yìqǐ bùzhì le kètīng.",
+          "vi": "Chúng tôi cùng trang trí phòng khách.",
+          "en": "We decorated the living room together."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.baifang-2",
+      "conceptId": "zh-baifang-2",
+      "hanzi": "摆放",
+      "pinyin": "bǎifàng",
+      "hanViet": "bãi phóng",
+      "vi": "bày biện",
+      "en": "to place",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这盆花摆放在桌子中间。",
+          "pinyin": "Zhè pén huā bǎifàng zài zhuōzi zhōngjiān.",
+          "vi": "Chậu hoa đặt giữa bàn.",
+          "en": "The potted flower sits in the middle of the table."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.shoucang",
+      "conceptId": "zh-shoucang",
+      "hanzi": "收藏",
+      "pinyin": "shōucáng",
+      "hanViet": "thu tàng",
+      "vi": "sưu tầm",
+      "en": "to collect",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他喜欢收藏老照片。",
+          "pinyin": "Tā xǐhuan shōucáng lǎo zhàopiàn.",
+          "vi": "Anh ấy thích sưu tầm ảnh cũ.",
+          "en": "He collects old photos."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.chaichu",
+      "conceptId": "zh-chaichu",
+      "hanzi": "拆除",
+      "pinyin": "chāichú",
+      "hanViet": "sách trừ",
+      "vi": "tháo dỡ",
+      "en": "to demolish",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "那栋旧楼已经拆除了。",
+          "pinyin": "Nà dòng jiù lóu yǐjīng chāichú le.",
+          "vi": "Tòa nhà cũ đó đã bị dỡ.",
+          "en": "The old building has been demolished."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.chongjian",
+      "conceptId": "zh-chongjian",
+      "hanzi": "重建",
+      "pinyin": "chóngjiàn",
+      "hanViet": "trùng kiến",
+      "vi": "xây lại",
+      "en": "to rebuild",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "灾后他们重建了家园。",
+          "pinyin": "Zāi hòu tāmen chóngjiàn le jiāyuán.",
+          "vi": "Sau thiên tai họ dựng lại nhà cửa.",
+          "en": "They rebuilt their homes after the disaster."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jiayuan",
+      "conceptId": "zh-jiayuan",
+      "hanzi": "家园",
+      "pinyin": "jiāyuán",
+      "hanViet": "gia viên",
+      "vi": "quê nhà, nhà cửa",
+      "en": "homeland, home",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "地球是我们共同的家园。",
+          "pinyin": "Dìqiú shì wǒmen gòngtóng de jiāyuán.",
+          "vi": "Trái đất là ngôi nhà chung.",
+          "en": "Earth is our common home."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jiachang",
+      "conceptId": "zh-jiachang",
+      "hanzi": "家常",
+      "pinyin": "jiācháng",
+      "hanViet": "gia thường",
+      "vi": "chuyện nhà, cơm nhà",
+      "en": "homely",
+      "pos": "adjective",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "妈妈做的家常菜最好吃。",
+          "pinyin": "Māma zuò de jiācháng cài zuìhǎo chī.",
+          "vi": "Món nhà mẹ nấu ngon nhất.",
+          "en": "Mum's home cooking is best."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.fangjia-2",
+      "conceptId": "zh-fangjia-2",
+      "hanzi": "房价",
+      "pinyin": "fángjià",
+      "hanViet": "phòng giá",
+      "vi": "giá nhà",
+      "en": "house price",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "大城市的房价很高。",
+          "pinyin": "Dài chéngshì de fángjià hěn gāo.",
+          "vi": "Giá nhà thành phố lớn rất cao.",
+          "en": "House prices in big cities are high."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk6.g.yong-zuo",
+      "title": {
+        "vi": "Làm bằng gì: 用…做的",
+        "en": "Made of: 用…做的"
+      },
+      "pattern": "(是) 用 + vật liệu + 做 / 盖的",
+      "explain": {
+        "vi": "Nói chất liệu.",
+        "en": "States the material."
+      },
+      "examples": [
+        {
+          "text": "这张桌子是用木材做的。",
+          "pinyin": "Zhè zhāng zhuōzi shì yòng mùcái zuò de.",
+          "vi": "Bàn này làm bằng gỗ.",
+          "en": "This table is made of timber."
+        },
+        {
+          "text": "这座房子是用砖盖的。",
+          "pinyin": "Zhè zuò fángzi shì yòng zhuān gài de.",
+          "vi": "Nhà này xây bằng gạch.",
+          "en": "This house is built of brick."
+        },
+        {
+          "text": "耳环是用银做的。",
+          "pinyin": "Ěrhuán shì yòng yín zuò de.",
+          "vi": "Hoa tai làm bằng bạc.",
+          "en": "The earrings are silver."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "这个盘子是",
+          "after": "铜做的。",
+          "answer": "用",
+          "options": [
+            "用",
+            "把",
+            "被"
+          ],
+          "vi": "Đĩa này làm bằng đồng.",
+          "en": "This plate is copper."
+        },
+        {
+          "type": "cloze",
+          "before": "墙壁是用水泥和砖盖",
+          "after": "。",
+          "answer": "的",
+          "options": [
+            "的",
+            "得",
+            "地"
+          ],
+          "vi": "Tường xây bằng xi măng và gạch.",
+          "en": "The wall is cement and brick."
+        },
+        {
+          "type": "cloze",
+          "before": "这些玩具是用金属",
+          "after": "的。",
+          "answer": "做",
+          "options": [
+            "做",
+            "看",
+            "想"
+          ],
+          "vi": "Đồ chơi này làm bằng kim loại.",
+          "en": "These toys are metal."
+        },
+        {
+          "type": "order",
+          "text": "这把尺是用木头做的。",
+          "vi": "Cây thước này bằng gỗ.",
+          "en": "This ruler is wooden."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk6.g.li-yijing",
+      "title": {
+        "vi": "Giữ cho: 保持",
+        "en": "Keep: 保持"
+      },
+      "pattern": "保持 + 状态",
+      "explain": {
+        "vi": "Giữ nguyên một trạng thái.",
+        "en": "Maintain a state."
+      },
+      "examples": [
+        {
+          "text": "请保持楼道清洁。",
+          "pinyin": "Qǐng bǎochí lóudào qīngjié.",
+          "vi": "Xin giữ hành lang sạch.",
+          "en": "Keep the stairwell clean."
+        },
+        {
+          "text": "晚上请保持安静。",
+          "pinyin": "Wǎnshang qǐng bǎochí ānjìng.",
+          "vi": "Buổi tối xin giữ yên lặng.",
+          "en": "Please keep quiet at night."
+        },
+        {
+          "text": "邻居之间保持着很好的关系。",
+          "pinyin": "Línjū zhījiān bǎochí zhe hěn hǎo de guānxi.",
+          "vi": "Hàng xóm giữ quan hệ tốt.",
+          "en": "Neighbours stay on good terms."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "请",
+          "after": "房间干燥。",
+          "answer": "保持",
+          "options": [
+            "保持",
+            "保护着手",
+            "坚持到"
+          ],
+          "vi": "Xin giữ phòng khô.",
+          "en": "Keep the room dry."
+        },
+        {
+          "type": "cloze",
+          "before": "他每天锻炼，",
+          "after": "健康。",
+          "answer": "保持",
+          "options": [
+            "保持",
+            "保证书",
+            "支持"
+          ],
+          "vi": "Ngày nào cũng tập để giữ sức khỏe.",
+          "en": "He exercises daily to stay healthy."
+        },
+        {
+          "type": "cloze",
+          "before": "虽然搬家了，我们还",
+          "after": "联系。",
+          "answer": "保持",
+          "options": [
+            "保持",
+            "主持",
+            "维修"
+          ],
+          "vi": "Tuy chuyển nhà ta vẫn liên lạc.",
+          "en": "We keep in touch after moving."
+        },
+        {
+          "type": "order",
+          "text": "冬天要保持室内温暖。",
+          "vi": "Mùa đông phải giữ trong nhà ấm.",
+          "en": "Keep indoors warm in winter."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk6.g.lian-yong",
+      "title": {
+        "vi": "Dùng để: 用来",
+        "en": "Used for: 用来"
+      },
+      "pattern": "(vật) + 用来 + 动词",
+      "explain": {
+        "vi": "Nói công dụng.",
+        "en": "States a purpose."
+      },
+      "examples": [
+        {
+          "text": "电饭锅是用来做饭的。",
+          "pinyin": "Diànfànguō shì yònglái zuòfàn de.",
+          "vi": "Nồi cơm điện dùng để nấu cơm.",
+          "en": "A rice cooker is for cooking rice."
+        },
+        {
+          "text": "这个房间用来放书。",
+          "pinyin": "Zhè ge fángjiān yònglái fàng shū.",
+          "vi": "Phòng này để sách.",
+          "en": "This room is for books."
+        },
+        {
+          "text": "尺可以用来量尺寸。",
+          "pinyin": "Chǐ kěyǐ yònglái liáng chǐcun.",
+          "vi": "Thước dùng để đo kích thước.",
+          "en": "A ruler is used to measure."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "热水器是",
+          "after": "烧水的。",
+          "answer": "用来",
+          "options": [
+            "用来",
+            "用心",
+            "利用的"
+          ],
+          "vi": "Bình nóng lạnh để đun nước.",
+          "en": "A heater is for heating water."
+        },
+        {
+          "type": "cloze",
+          "before": "这块空地",
+          "after": "停车。",
+          "answer": "用来",
+          "options": [
+            "用来",
+            "来用着",
+            "作用"
+          ],
+          "vi": "Khoảng đất này để đỗ xe.",
+          "en": "This space is for parking."
+        },
+        {
+          "type": "cloze",
+          "before": "灯是用来",
+          "after": "的。",
+          "answer": "照明",
+          "options": [
+            "照明",
+            "照顾",
+            "照片"
+          ],
+          "vi": "Đèn để chiếu sáng.",
+          "en": "Lamps are for lighting."
+        },
+        {
+          "type": "order",
+          "text": "这些钱是用来买家具的。",
+          "vi": "Số tiền này để mua đồ đạc.",
+          "en": "This money is for furniture."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk6.r.banjia",
+      "title": {
+        "vi": "Dọn về nhà mới",
+        "en": "Moving in"
+      },
+      "lines": [
+        {
+          "text": "上个月，我们搬进了一栋新的住宅楼。",
+          "pinyin": "Shànggèyuè, wǒmen bān jìn le yí dòng xīn de zhùzhái lóu.",
+          "vi": "Tháng trước chúng tôi dọn vào tòa nhà ở mới.",
+          "en": "Last month we moved into a new block."
+        },
+        {
+          "text": "房子有九十平方米，阳光很好，冬天还有暖气。",
+          "pinyin": "Fángzi yǒu jiǔ shí píngfāngmǐ, yángguāng hěn hǎo, dōngtiān háiyǒu nuǎnqì.",
+          "vi": "Nhà chín mươi mét vuông, nắng tốt, mùa đông có sưởi.",
+          "en": "It is 90 square metres, sunny, with heating."
+        },
+        {
+          "text": "我们花了一个周末清理灰尘，布置房间。",
+          "pinyin": "Wǒmen huā le yí gè zhōumò qīnglǐ huīchén, bùzhì fángjiān.",
+          "vi": "Chúng tôi mất một cuối tuần quét bụi, bài trí.",
+          "en": "We spent a weekend cleaning and decorating."
+        },
+        {
+          "text": "隔壁的邻居很热情，还送来了自己做的家常菜。",
+          "pinyin": "Gébì de línjū hěn rèqíng, hái sòng lái le zìjǐ zuò de jiācháng cài.",
+          "vi": "Hàng xóm nhiệt tình còn mang sang món nhà nấu.",
+          "en": "Our neighbour even brought home cooking."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "新房子有多大？",
+            "en": "How big is the flat?"
+          },
+          "options": [
+            {
+              "vi": "90 mét vuông",
+              "en": "90 sq m"
+            },
+            {
+              "vi": "20 mét vuông",
+              "en": "20 sq m"
+            },
+            {
+              "vi": "200 mét vuông",
+              "en": "200 sq m"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "邻居做了什么？",
+            "en": "What did the neighbour do?"
+          },
+          "options": [
+            {
+              "vi": "mang món ăn sang",
+              "en": "brought food"
+            },
+            {
+              "vi": "phàn nàn tiếng ồn",
+              "en": "complained"
+            },
+            {
+              "vi": "mượn đồ",
+              "en": "borrowed things"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
