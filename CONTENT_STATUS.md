@@ -17,3 +17,4 @@
 - Unit 13–15 ZH (bổ sung HSK 1) soạn 05/12/2026 theo danh sách chính thức HSK 3.0 (bản 2026, cấp 1 = 294 từ; nguồn drkameleon/complete-hsk-vocabulary, MIT, dựa trên danh sách của Bộ Giáo dục TQ). Sau Unit 15, HSK 1 đủ 294/294 từ chính thức. Một số mục trong danh sách viết hoa hoặc thiếu biến điệu (Chē, yīxiē) và 读 bị ghi dòu: mình đã sửa tay. Cảnh báo còn lại là thanh nhẹ (duìbuqǐ, méiguānxi) — đúng cách đọc chuẩn.
 - HSK 2 Unit 1 (đi lại, phương hướng) soạn 05/12/2026: 40 từ, 3 điểm ngữ pháp (bổ ngữ 来/去, 往, 离), 1 hội thoại + 1 bài đọc, `needsReview: true`. HSK 2 chuẩn 2026 có 197 từ; 35 từ đã dạy sớm trong HSK 1 Unit 1–12, còn 122 từ cho Unit 2–4.
 - Phiên âm cách đọc tiếng TBN sinh tự động bằng luật (src/lib/esPron.ts), không lưu trong JSON.
+- HSK 2 Unit 2 (con người, sức khỏe, sở thích) soạn 05/12/2026: 41 từ, 3 điểm ngữ pháp (V得 + tính từ, 从, giới thiệu tên), 1 hội thoại + 1 bài đọc. Còn 81 từ HSK 2 cho Unit 3–4.

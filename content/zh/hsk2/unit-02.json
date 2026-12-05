@@ -1,0 +1,1198 @@
+{
+  "id": "zh.hsk2.u02",
+  "lang": "zh",
+  "level": 2,
+  "unit": 2,
+  "title": {
+    "vi": "Con người, sức khỏe, sở thích",
+    "en": "People, health and hobbies"
+  },
+  "words": [
+    {
+      "id": "zh.hsk2.shenti",
+      "conceptId": "zh-shenti",
+      "hanzi": "身体",
+      "pinyin": "shēntǐ",
+      "hanViet": "thân thể",
+      "vi": "cơ thể, sức khỏe",
+      "en": "body; health",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你身体好吗？",
+          "pinyin": "Nǐ shēntǐ hǎo ma?",
+          "vi": "Bạn có khỏe không?",
+          "en": "How is your health?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"thân thể\". 身体好 = khỏe mạnh.",
+        "en": "身体好 = healthy."
+      }
+    },
+    {
+      "id": "zh.hsk2.tou",
+      "conceptId": "zh-tou",
+      "hanzi": "头",
+      "pinyin": "tóu",
+      "hanViet": "đầu",
+      "vi": "đầu",
+      "en": "head",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我头疼。",
+          "pinyin": "Wǒ tóu téng.",
+          "vi": "Tôi đau đầu.",
+          "en": "I have a headache."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.shou",
+      "conceptId": "zh-shou",
+      "hanzi": "手",
+      "pinyin": "shǒu",
+      "hanViet": "thủ",
+      "vi": "tay",
+      "en": "hand",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "吃饭前要洗手。",
+          "pinyin": "Chī fàn qián yào xǐ shǒu.",
+          "vi": "Trước khi ăn phải rửa tay.",
+          "en": "Wash your hands before eating."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.teng",
+      "conceptId": "zh-teng",
+      "hanzi": "疼",
+      "pinyin": "téng",
+      "hanViet": "đông",
+      "vi": "đau",
+      "en": "to hurt",
+      "pos": "adjective",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的手很疼。",
+          "pinyin": "Wǒ de shǒu hěn téng.",
+          "vi": "Tay tôi đau lắm.",
+          "en": "My hand hurts a lot."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.yao-2",
+      "conceptId": "zh-yao-2",
+      "hanzi": "药",
+      "pinyin": "yào",
+      "hanViet": "dược",
+      "vi": "thuốc",
+      "en": "medicine",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你吃药了吗？",
+          "pinyin": "Nǐ chī yào le ma?",
+          "vi": "Bạn uống thuốc chưa?",
+          "en": "Have you taken your medicine?"
+        }
+      ],
+      "bridge": {
+        "vi": "Tiếng Trung nói \"ăn thuốc\" 吃药, không phải \"uống\".",
+        "en": "Chinese says 吃药 \"eat medicine\"."
+      }
+    },
+    {
+      "id": "zh.hsk2.yaodian",
+      "conceptId": "zh-yaodian",
+      "hanzi": "药店",
+      "pinyin": "yàodiàn",
+      "hanViet": "dược điếm",
+      "vi": "hiệu thuốc",
+      "en": "pharmacy",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "药店在医院旁边。",
+          "pinyin": "Yàodiàn zài yīyuàn pángbiān.",
+          "vi": "Hiệu thuốc ở cạnh bệnh viện.",
+          "en": "The pharmacy is next to the hospital."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.shufu",
+      "conceptId": "zh-shufu",
+      "hanzi": "舒服",
+      "pinyin": "shūfu",
+      "hanViet": "thư phục",
+      "vi": "dễ chịu, khỏe",
+      "en": "comfortable; well",
+      "pos": "adjective",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我今天不舒服。",
+          "pinyin": "Wǒ jīntiān bù shūfu.",
+          "vi": "Hôm nay tôi thấy không khỏe.",
+          "en": "I don't feel well today."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.gezi",
+      "conceptId": "zh-gezi",
+      "hanzi": "个子",
+      "pinyin": "gèzi",
+      "hanViet": "cá tử",
+      "vi": "vóc dáng, chiều cao",
+      "en": "height, build",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他个子很高。",
+          "pinyin": "Tā gèzi hěn gāo.",
+          "vi": "Anh ấy cao.",
+          "en": "He is tall."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.yeye",
+      "conceptId": "zh-yeye",
+      "hanzi": "爷爷",
+      "pinyin": "yéye",
+      "hanViet": "gia gia",
+      "vi": "ông nội",
+      "en": "grandfather (paternal)",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我爷爷七十岁了。",
+          "pinyin": "Wǒ yéye qīshí suì le.",
+          "vi": "Ông nội tôi bảy mươi tuổi rồi.",
+          "en": "My grandfather is seventy."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.nainai",
+      "conceptId": "zh-nainai",
+      "hanzi": "奶奶",
+      "pinyin": "nǎinai",
+      "hanViet": "nãi nãi",
+      "vi": "bà nội",
+      "en": "grandmother (paternal)",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "奶奶做的饭很好吃。",
+          "pinyin": "Nǎinai zuò de fàn hěn hǎochī.",
+          "vi": "Cơm bà nấu rất ngon.",
+          "en": "Grandma's cooking is delicious."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.zhangfu",
+      "conceptId": "zh-zhangfu",
+      "hanzi": "丈夫",
+      "pinyin": "zhàngfu",
+      "hanViet": "trượng phu",
+      "vi": "chồng",
+      "en": "husband",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她丈夫是医生。",
+          "pinyin": "Tā zhàngfu shì yīshēng.",
+          "vi": "Chồng cô ấy là bác sĩ.",
+          "en": "Her husband is a doctor."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.qizi",
+      "conceptId": "zh-qizi",
+      "hanzi": "妻子",
+      "pinyin": "qīzi",
+      "hanViet": "thê tử",
+      "vi": "vợ",
+      "en": "wife",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的妻子是老师。",
+          "pinyin": "Tā de qīzi shì lǎoshī.",
+          "vi": "Vợ anh ấy là giáo viên.",
+          "en": "His wife is a teacher."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.nanhair",
+      "conceptId": "zh-nanhair",
+      "hanzi": "男孩儿",
+      "pinyin": "nánháir",
+      "hanViet": "nam hài nhi",
+      "vi": "cậu bé",
+      "en": "boy",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "那个男孩儿是我弟弟。",
+          "pinyin": "Nàge nánháir shì wǒ dìdi.",
+          "vi": "Cậu bé kia là em trai tôi.",
+          "en": "That boy is my younger brother."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.nuhair",
+      "conceptId": "zh-nuhair",
+      "hanzi": "女孩儿",
+      "pinyin": "nǚháir",
+      "hanViet": "nữ hài nhi",
+      "vi": "cô bé",
+      "en": "girl",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个女孩儿很漂亮。",
+          "pinyin": "Zhège nǚháir hěn piàoliang.",
+          "vi": "Cô bé này rất xinh.",
+          "en": "This girl is pretty."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.xiaohair",
+      "conceptId": "zh-xiaohair",
+      "hanzi": "小孩儿",
+      "pinyin": "xiǎoháir",
+      "hanViet": "tiểu hài nhi",
+      "vi": "trẻ con",
+      "en": "child",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "小孩儿喜欢玩。",
+          "pinyin": "Xiǎoháir xǐhuan wán.",
+          "vi": "Trẻ con thích chơi.",
+          "en": "Kids like to play."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.ziji",
+      "conceptId": "zh-ziji",
+      "hanzi": "自己",
+      "pinyin": "zìjǐ",
+      "hanViet": "tự kỷ",
+      "vi": "tự mình, bản thân",
+      "en": "oneself",
+      "pos": "other",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我自己做饭。",
+          "pinyin": "Wǒ zìjǐ zuò fàn.",
+          "vi": "Tôi tự nấu cơm.",
+          "en": "I cook for myself."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.xing",
+      "conceptId": "zh-xing",
+      "hanzi": "姓",
+      "pinyin": "xìng",
+      "hanViet": "tính",
+      "vi": "họ; mang họ",
+      "en": "surname; to be surnamed",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "您贵姓？我姓张。",
+          "pinyin": "Nín guìxìng? Wǒ xìng Zhāng.",
+          "vi": "Ông họ gì ạ? Tôi họ Trương.",
+          "en": "May I ask your surname? My surname is Zhang."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.xingming",
+      "conceptId": "zh-xingming",
+      "hanzi": "姓名",
+      "pinyin": "xìngmíng",
+      "hanViet": "tính danh",
+      "vi": "họ tên",
+      "en": "full name",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请写你的姓名。",
+          "pinyin": "Qǐng xiě nǐ de xìngmíng.",
+          "vi": "Xin viết họ tên của bạn.",
+          "en": "Please write your full name."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.ming",
+      "conceptId": "zh-ming",
+      "hanzi": "名",
+      "pinyin": "míng",
+      "hanViet": "danh",
+      "vi": "tên",
+      "en": "name",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你的中文名是什么？",
+          "pinyin": "Nǐ de Zhōngwén míng shì shénme?",
+          "vi": "Tên tiếng Trung của bạn là gì?",
+          "en": "What's your Chinese name?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.jieshao",
+      "conceptId": "zh-jieshao",
+      "hanzi": "介绍",
+      "pinyin": "jièshào",
+      "hanViet": "giới thiệu",
+      "vi": "giới thiệu",
+      "en": "to introduce",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我来介绍一下，这是我朋友。",
+          "pinyin": "Wǒ lái jièshào yíxià, zhè shì wǒ péngyou.",
+          "vi": "Để tôi giới thiệu, đây là bạn tôi.",
+          "en": "Let me introduce my friend."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"giới thiệu\".",
+        "en": "Same as \"giới thiệu\"."
+      }
+    },
+    {
+      "id": "zh.hsk2.cong",
+      "conceptId": "zh-cong",
+      "hanzi": "从",
+      "pinyin": "cóng",
+      "hanViet": "tòng",
+      "vi": "từ (nơi, lúc)",
+      "en": "from",
+      "pos": "other",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我从越南来。",
+          "pinyin": "Wǒ cóng Yuènán lái.",
+          "vi": "Tôi đến từ Việt Nam.",
+          "en": "I come from Vietnam."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.congxiao",
+      "conceptId": "zh-congxiao",
+      "hanzi": "从小",
+      "pinyin": "cóngxiǎo",
+      "hanViet": "tòng tiểu",
+      "vi": "từ nhỏ",
+      "en": "since childhood",
+      "pos": "adverb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我从小喜欢唱歌。",
+          "pinyin": "Wǒ cóngxiǎo xǐhuan chàng gē.",
+          "vi": "Từ nhỏ tôi đã thích hát.",
+          "en": "I've loved singing since I was little."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.xiaoshihou",
+      "conceptId": "zh-xiaoshihou",
+      "hanzi": "小时候",
+      "pinyin": "xiǎoshíhou",
+      "hanViet": "tiểu thời hậu",
+      "vi": "hồi nhỏ",
+      "en": "in childhood",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "小时候我住在北京。",
+          "pinyin": "Xiǎo shíhou wǒ zhù zài Běijīng.",
+          "vi": "Hồi nhỏ tôi sống ở Bắc Kinh.",
+          "en": "As a child I lived in Beijing."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.gaozhong",
+      "conceptId": "zh-gaozhong",
+      "hanzi": "高中",
+      "pinyin": "gāozhōng",
+      "hanViet": "cao trung",
+      "vi": "trung học phổ thông",
+      "en": "senior high school",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我弟弟在上高中。",
+          "pinyin": "Wǒ dìdi zài shàng gāozhōng.",
+          "vi": "Em trai tôi đang học cấp ba.",
+          "en": "My brother is in high school."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.aihao",
+      "conceptId": "zh-aihao",
+      "hanzi": "爱好",
+      "pinyin": "àihào",
+      "hanViet": "ái hiếu",
+      "vi": "sở thích",
+      "en": "hobby",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你有什么爱好？",
+          "pinyin": "Nǐ yǒu shénme àihào?",
+          "vi": "Bạn có sở thích gì?",
+          "en": "What are your hobbies?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.pao",
+      "conceptId": "zh-pao",
+      "hanzi": "跑",
+      "pinyin": "pǎo",
+      "hanViet": "bào",
+      "vi": "chạy",
+      "en": "to run",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他跑得很快。",
+          "pinyin": "Tā pǎo de hěn kuài.",
+          "vi": "Anh ấy chạy rất nhanh.",
+          "en": "He runs fast."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.kuai-2",
+      "conceptId": "zh-kuai-2",
+      "hanzi": "快",
+      "pinyin": "kuài",
+      "hanViet": "khoái",
+      "vi": "nhanh",
+      "en": "fast",
+      "pos": "adjective",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "快走吧，要下雨了。",
+          "pinyin": "Kuài zǒu ba, yào xià yǔ le.",
+          "vi": "Đi nhanh lên, sắp mưa rồi.",
+          "en": "Hurry, it's going to rain."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.paobu",
+      "conceptId": "zh-paobu",
+      "hanzi": "跑步",
+      "pinyin": "pǎobù",
+      "hanViet": "bào bộ",
+      "vi": "chạy bộ",
+      "en": "to jog",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我每天早上跑步。",
+          "pinyin": "Wǒ měi tiān zǎoshang pǎobù.",
+          "vi": "Sáng nào tôi cũng chạy bộ.",
+          "en": "I jog every morning."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.ti",
+      "conceptId": "zh-ti",
+      "hanzi": "踢",
+      "pinyin": "tī",
+      "hanViet": "thích",
+      "vi": "đá",
+      "en": "to kick",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们去踢球吧。",
+          "pinyin": "Wǒmen qù tī qiú ba.",
+          "vi": "Mình đi đá bóng đi.",
+          "en": "Let's go play football."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.zuqiu",
+      "conceptId": "zh-zuqiu",
+      "hanzi": "足球",
+      "pinyin": "zúqiú",
+      "hanViet": "túc cầu",
+      "vi": "bóng đá",
+      "en": "football, soccer",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他很喜欢踢足球。",
+          "pinyin": "Tā hěn xǐhuan tī zúqiú.",
+          "vi": "Anh ấy rất thích đá bóng.",
+          "en": "He loves playing football."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.lanqiu",
+      "conceptId": "zh-lanqiu",
+      "hanzi": "篮球",
+      "pinyin": "lánqiú",
+      "hanViet": "lam cầu",
+      "vi": "bóng rổ",
+      "en": "basketball",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "下午我们打篮球。",
+          "pinyin": "Xiàwǔ wǒmen dǎ lánqiú.",
+          "vi": "Chiều nay mình chơi bóng rổ.",
+          "en": "We're playing basketball this afternoon."
+        }
+      ],
+      "bridge": {
+        "vi": "Bóng rổ dùng 打 (đánh), bóng đá dùng 踢 (đá).",
+        "en": "打篮球 but 踢足球."
+      }
+    },
+    {
+      "id": "zh.hsk2.xiao-2",
+      "conceptId": "zh-xiao-2",
+      "hanzi": "笑",
+      "pinyin": "xiào",
+      "hanViet": "tiếu",
+      "vi": "cười",
+      "en": "to laugh, to smile",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她笑得很好看。",
+          "pinyin": "Tā xiào de hěn hǎokàn.",
+          "vi": "Cô ấy cười rất đẹp.",
+          "en": "She has a lovely smile."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.xi",
+      "conceptId": "zh-xi",
+      "hanzi": "洗",
+      "pinyin": "xǐ",
+      "hanViet": "tẩy",
+      "vi": "rửa, giặt",
+      "en": "to wash",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我在洗衣服。",
+          "pinyin": "Wǒ zài xǐ yīfu.",
+          "vi": "Tôi đang giặt quần áo.",
+          "en": "I'm washing clothes."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.xishoujian",
+      "conceptId": "zh-xishoujian",
+      "hanzi": "洗手间",
+      "pinyin": "xǐshǒujiān",
+      "hanViet": "tẩy thủ gian",
+      "vi": "nhà vệ sinh",
+      "en": "restroom",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请问，洗手间在哪儿？",
+          "pinyin": "Qǐngwèn, xǐshǒujiān zài nǎr?",
+          "vi": "Xin hỏi, nhà vệ sinh ở đâu?",
+          "en": "Excuse me, where is the restroom?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.chuang",
+      "conceptId": "zh-chuang",
+      "hanzi": "床",
+      "pinyin": "chuáng",
+      "hanViet": "sàng",
+      "vi": "giường",
+      "en": "bed",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我十一点上床睡觉。",
+          "pinyin": "Wǒ shíyī diǎn shàng chuáng shuìjiào.",
+          "vi": "Mười một giờ tôi lên giường ngủ.",
+          "en": "I go to bed at eleven."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.kuaile",
+      "conceptId": "zh-kuaile",
+      "hanzi": "快乐",
+      "pinyin": "kuàilè",
+      "hanViet": "khoái lạc",
+      "vi": "vui vẻ",
+      "en": "happy",
+      "pos": "adjective",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "生日快乐！",
+          "pinyin": "Shēngrì kuàilè!",
+          "vi": "Chúc mừng sinh nhật!",
+          "en": "Happy birthday!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.xiwang",
+      "conceptId": "zh-xiwang",
+      "hanzi": "希望",
+      "pinyin": "xīwàng",
+      "hanViet": "hy vọng",
+      "vi": "hy vọng, mong",
+      "en": "to hope",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我希望明年去中国。",
+          "pinyin": "Wǒ xīwàng míngnián qù Zhōngguó.",
+          "vi": "Tôi mong năm sau đi Trung Quốc.",
+          "en": "I hope to go to China next year."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"hy vọng\".",
+        "en": "Same as \"hy vọng\"."
+      }
+    },
+    {
+      "id": "zh.hsk2.jide",
+      "conceptId": "zh-jide",
+      "hanzi": "记得",
+      "pinyin": "jìde",
+      "hanViet": "ký đắc",
+      "vi": "nhớ (điều gì)",
+      "en": "to remember",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你还记得我吗？",
+          "pinyin": "Nǐ hái jìde wǒ ma?",
+          "vi": "Bạn còn nhớ tôi không?",
+          "en": "Do you still remember me?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.wang-2",
+      "conceptId": "zh-wang-2",
+      "hanzi": "忘",
+      "pinyin": "wàng",
+      "hanViet": "vong",
+      "vi": "quên",
+      "en": "to forget",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我忘了他的名字。",
+          "pinyin": "Wǒ wàng le tā de míngzi.",
+          "vi": "Tôi quên tên anh ấy rồi.",
+          "en": "I forgot his name."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.song",
+      "conceptId": "zh-song",
+      "hanzi": "送",
+      "pinyin": "sòng",
+      "hanViet": "tống",
+      "vi": "tặng; tiễn",
+      "en": "to give; to see off",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我送你一本书。",
+          "pinyin": "Wǒ sòng nǐ yì běn shū.",
+          "vi": "Tôi tặng bạn một quyển sách.",
+          "en": "I'll give you a book."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.dong",
+      "conceptId": "zh-dong",
+      "hanzi": "动",
+      "pinyin": "dòng",
+      "hanViet": "động",
+      "vi": "động, cử động",
+      "en": "to move",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的手不能动了。",
+          "pinyin": "Wǒ de shǒu bù néng dòng le.",
+          "vi": "Tay tôi không cử động được.",
+          "en": "I can't move my hand."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk2.g.de-degree2",
+      "title": {
+        "vi": "Mức độ: Động từ + 得 + tính từ",
+        "en": "Degree complement: V + 得 + adj"
+      },
+      "pattern": "Chủ ngữ + động từ + 得 + (很) + tính từ · có tân ngữ: (động từ +) tân ngữ + động từ + 得 + tính từ",
+      "explain": {
+        "vi": "Muốn khen hay chê cách làm, đặt 得 sau động từ: 他跑得很快 = anh ấy chạy nhanh. Có tân ngữ thì lặp động từ hoặc đưa tân ngữ lên trước: 他踢足球踢得很好 / 他足球踢得很好.",
+        "en": "得 after the verb describes how well/fast it is done."
+      },
+      "examples": [
+        {
+          "text": "她唱得很好。",
+          "pinyin": "Tā chàng de hěn hǎo.",
+          "vi": "Cô ấy hát hay.",
+          "en": "She sings well."
+        },
+        {
+          "text": "他篮球打得不好。",
+          "pinyin": "Tā lánqiú dǎ de bù hǎo.",
+          "vi": "Anh ấy chơi bóng rổ không giỏi.",
+          "en": "He's not good at basketball."
+        },
+        {
+          "text": "你中文说得很好！",
+          "pinyin": "Nǐ Zhōngwén shuō de hěn hǎo!",
+          "vi": "Bạn nói tiếng Trung giỏi quá!",
+          "en": "Your Chinese is great!"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "他跑",
+          "after": "很快。",
+          "answer": "得",
+          "options": [
+            "得",
+            "的",
+            "了"
+          ],
+          "vi": "Anh ấy chạy rất nhanh.",
+          "en": "He runs fast."
+        },
+        {
+          "type": "order",
+          "text": "我妹妹笑得很好看。",
+          "vi": "Em gái tôi cười rất xinh.",
+          "en": "My sister has a lovely smile."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk2.g.cong",
+      "title": {
+        "vi": "Từ đâu đến: 从 … 来 / 从 … 到 …",
+        "en": "From: 从 … 来 / 从 … 到 …"
+      },
+      "pattern": "从 + nơi chốn + 来 · 从 + A + 到 + B",
+      "explain": {
+        "vi": "从 nghĩa là \"từ\": 我从越南来 = tôi đến từ Việt Nam. 从 A 到 B = từ A đến B, dùng cho nơi chốn hoặc thời gian: 从八点到十二点.",
+        "en": "从 marks the starting point; 从 A 到 B = from A to B."
+      },
+      "examples": [
+        {
+          "text": "他从机场回来了。",
+          "pinyin": "Tā cóng jīchǎng huílai le.",
+          "vi": "Anh ấy từ sân bay về rồi.",
+          "en": "He's back from the airport."
+        },
+        {
+          "text": "我从八点到十二点上课。",
+          "pinyin": "Wǒ cóng bā diǎn dào shí'èr diǎn shàngkè.",
+          "vi": "Tôi học từ tám giờ đến mười hai giờ.",
+          "en": "I have class from eight to twelve."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "你",
+          "after": "哪儿来？",
+          "answer": "从",
+          "options": [
+            "从",
+            "往",
+            "离"
+          ],
+          "vi": "Bạn từ đâu đến?",
+          "en": "Where are you from?"
+        },
+        {
+          "type": "order",
+          "text": "我从家走路去学校。",
+          "vi": "Tôi đi bộ từ nhà đến trường.",
+          "en": "I walk from home to school."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk2.g.ziji",
+      "title": {
+        "vi": "Gọi tên và giới thiệu: 姓, 叫, 介绍",
+        "en": "Names and introductions"
+      },
+      "pattern": "我姓 + họ · 我叫 + họ tên · 我来介绍一下 + người",
+      "explain": {
+        "vi": "Hỏi họ lịch sự: 您贵姓？ Đáp 我姓… Hỏi tên: 你叫什么名字？ Giới thiệu người khác: 我来介绍一下，这是…",
+        "en": "Polite surname question 您贵姓; 我来介绍一下 to introduce someone."
+      },
+      "examples": [
+        {
+          "text": "您贵姓？我姓张。",
+          "pinyin": "Nín guìxìng? Wǒ xìng Zhāng.",
+          "vi": "Ông họ gì ạ? Tôi họ Trương.",
+          "en": "Your surname? Zhang."
+        },
+        {
+          "text": "我来介绍一下，这是我丈夫。",
+          "pinyin": "Wǒ lái jièshào yíxià, zhè shì wǒ zhàngfu.",
+          "vi": "Để tôi giới thiệu, đây là chồng tôi.",
+          "en": "Let me introduce my husband."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我",
+          "after": "张。",
+          "answer": "姓",
+          "options": [
+            "姓",
+            "叫",
+            "是"
+          ],
+          "vi": "Tôi họ Trương.",
+          "en": "My surname is Zhang."
+        },
+        {
+          "type": "order",
+          "text": "我来介绍一下我自己。",
+          "vi": "Để tôi tự giới thiệu.",
+          "en": "Let me introduce myself."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk2.r.kanbing",
+      "title": {
+        "vi": "Hội thoại: Không khỏe",
+        "en": "Dialogue: I don't feel well"
+      },
+      "lines": [
+        {
+          "text": "你怎么了？不舒服吗？",
+          "pinyin": "Nǐ zěnme le? Bù shūfu ma?",
+          "vi": "Anh sao vậy? Không khỏe à?",
+          "en": "What's wrong? Not feeling well?",
+          "speaker": "妻子"
+        },
+        {
+          "text": "我头疼，身体也不舒服。",
+          "pinyin": "Wǒ tóu téng, shēntǐ yě bù shūfu.",
+          "vi": "Anh đau đầu, người cũng mệt.",
+          "en": "I've got a headache and feel unwell.",
+          "speaker": "丈夫"
+        },
+        {
+          "text": "你吃药了吗？",
+          "pinyin": "Nǐ chī yào le ma?",
+          "vi": "Anh uống thuốc chưa?",
+          "en": "Have you taken anything?",
+          "speaker": "妻子"
+        },
+        {
+          "text": "没有，我忘了买药。",
+          "pinyin": "Méiyǒu, wǒ wàng le mǎi yào.",
+          "vi": "Chưa, anh quên mua thuốc.",
+          "en": "No, I forgot to buy medicine.",
+          "speaker": "丈夫"
+        },
+        {
+          "text": "药店离这儿不远，我去买。你上床休息吧。",
+          "pinyin": "Yàodiàn lí zhèr bù yuǎn, wǒ qù mǎi. Nǐ shàng chuáng xiūxi ba.",
+          "vi": "Hiệu thuốc không xa, em đi mua. Anh lên giường nghỉ đi.",
+          "en": "The pharmacy's close, I'll go. Go and lie down.",
+          "speaker": "妻子"
+        },
+        {
+          "text": "谢谢你！",
+          "pinyin": "Xièxie nǐ!",
+          "vi": "Cảm ơn em!",
+          "en": "Thank you!",
+          "speaker": "丈夫"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Người chồng bị gì?",
+            "en": "What's wrong with the husband?"
+          },
+          "options": [
+            {
+              "vi": "Đau đầu",
+              "en": "Headache"
+            },
+            {
+              "vi": "Đau tay",
+              "en": "Sore hand"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Vì sao chưa uống thuốc?",
+            "en": "Why hasn't he taken medicine?"
+          },
+          "options": [
+            {
+              "vi": "Quên mua",
+              "en": "Forgot to buy it"
+            },
+            {
+              "vi": "Không thích",
+              "en": "Doesn't like it"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Ai đi mua thuốc?",
+            "en": "Who goes to buy medicine?"
+          },
+          "options": [
+            {
+              "vi": "Người vợ",
+              "en": "The wife"
+            },
+            {
+              "vi": "Người chồng",
+              "en": "The husband"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk2.r.aihao",
+      "title": {
+        "vi": "Gia đình và sở thích",
+        "en": "Family and hobbies"
+      },
+      "lines": [
+        {
+          "text": "我来介绍一下我的家。",
+          "pinyin": "Wǒ lái jièshào yíxià wǒ de jiā.",
+          "vi": "Tôi xin giới thiệu gia đình tôi.",
+          "en": "Let me introduce my family."
+        },
+        {
+          "text": "我爷爷奶奶七十多岁了，身体很好，每天早上去公园跑步。",
+          "pinyin": "Wǒ yéye nǎinai qīshí duō suì le, shēntǐ hěn hǎo, měi tiān zǎoshang qù gōngyuán pǎobù.",
+          "vi": "Ông bà tôi hơn bảy mươi tuổi, rất khỏe, sáng nào cũng ra công viên chạy bộ.",
+          "en": "My grandparents are over seventy, healthy, and jog in the park every morning."
+        },
+        {
+          "text": "我弟弟个子很高，他从小喜欢打篮球，打得很好。",
+          "pinyin": "Wǒ dìdi gèzi hěn gāo, tā cóngxiǎo xǐhuan dǎ lánqiú, dǎ de hěn hǎo.",
+          "vi": "Em trai tôi cao, từ nhỏ đã thích bóng rổ, chơi rất giỏi.",
+          "en": "My tall brother has loved basketball since childhood and plays well."
+        },
+        {
+          "text": "我的爱好是唱歌。我希望明年能去中国学习。",
+          "pinyin": "Wǒ de àihào shì chàng gē. Wǒ xīwàng míngnián néng qù Zhōngguó xuéxí.",
+          "vi": "Sở thích của tôi là hát. Tôi mong năm sau được đi Trung Quốc học.",
+          "en": "My hobby is singing. I hope to study in China next year."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Ông bà làm gì mỗi sáng?",
+            "en": "What do the grandparents do each morning?"
+          },
+          "options": [
+            {
+              "vi": "Chạy bộ",
+              "en": "Jog"
+            },
+            {
+              "vi": "Đá bóng",
+              "en": "Play football"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Em trai thích gì?",
+            "en": "What does the brother like?"
+          },
+          "options": [
+            {
+              "vi": "Bóng rổ",
+              "en": "Basketball"
+            },
+            {
+              "vi": "Hát",
+              "en": "Singing"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Sở thích của người viết là gì?",
+            "en": "What is the writer's hobby?"
+          },
+          "options": [
+            {
+              "vi": "Hát",
+              "en": "Singing"
+            },
+            {
+              "vi": "Chạy bộ",
+              "en": "Jogging"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
