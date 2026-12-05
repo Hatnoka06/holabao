@@ -1,0 +1,1946 @@
+{
+  "id": "es.c1.u07",
+  "lang": "es",
+  "level": "C1",
+  "unit": 7,
+  "title": {
+    "vi": "Tâm trí và hành vi",
+    "en": "Mind and behaviour"
+  },
+  "words": [
+    {
+      "id": "es.c1.cognicion",
+      "conceptId": "es-c1-cognicion",
+      "word": "cognición",
+      "vi": "nhận thức",
+      "en": "cognition",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Estudian la cognición animal.",
+          "vi": "Họ nghiên cứu nhận thức động vật.",
+          "en": "They study animal cognition."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.percepcion",
+      "conceptId": "es-c1-percepcion",
+      "word": "percepción",
+      "vi": "tri giác, cảm nhận",
+      "en": "perception",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es una percepción subjetiva.",
+          "vi": "Cảm nhận chủ quan.",
+          "en": "It is a subjective perception."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.subconsciente",
+      "conceptId": "es-c1-subconsciente",
+      "word": "subconsciente",
+      "vi": "tiềm thức",
+      "en": "subconscious",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Quedó en el subconsciente.",
+          "vi": "Lắng vào tiềm thức.",
+          "en": "It stayed in the subconscious."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.conducta",
+      "conceptId": "es-c1-conducta",
+      "word": "conducta",
+      "vi": "hành vi",
+      "en": "behaviour, conduct",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Observan la conducta infantil.",
+          "vi": "Họ quan sát hành vi trẻ.",
+          "en": "They observe children's behaviour."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.estimulo",
+      "conceptId": "es-c1-estimulo",
+      "word": "estímulo",
+      "vi": "tác nhân kích thích",
+      "en": "stimulus",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Responde al estímulo.",
+          "vi": "Phản ứng với kích thích.",
+          "en": "It responds to the stimulus."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.refuerzo",
+      "conceptId": "es-c1-refuerzo",
+      "word": "refuerzo",
+      "vi": "sự củng cố, tăng cường",
+      "en": "reinforcement",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El refuerzo positivo funciona.",
+          "vi": "Khen thưởng có tác dụng.",
+          "en": "Positive reinforcement works."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.sesgo",
+      "conceptId": "es-c1-sesgo",
+      "word": "sesgo",
+      "vi": "thiên kiến",
+      "en": "bias",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Todos tenemos sesgos.",
+          "vi": "Ai cũng có thiên kiến.",
+          "en": "We all have biases."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.aversion",
+      "conceptId": "es-c1-aversion",
+      "word": "aversión",
+      "vi": "sự ác cảm",
+      "en": "aversion",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Siente aversión al riesgo.",
+          "vi": "Ngại rủi ro.",
+          "en": "He is risk-averse."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.afecto",
+      "conceptId": "es-c1-afecto",
+      "word": "afecto",
+      "vi": "tình cảm trìu mến",
+      "en": "affection",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Necesita afecto.",
+          "vi": "Cần tình thương.",
+          "en": "She needs affection."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.desapego",
+      "conceptId": "es-c1-desapego",
+      "word": "desapego",
+      "vi": "sự lạnh nhạt, buông bỏ",
+      "en": "detachment",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Habla con desapego.",
+          "vi": "Nói dửng dưng.",
+          "en": "He speaks with detachment."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.empatia",
+      "conceptId": "es-c1-empatia",
+      "word": "empatía",
+      "vi": "sự đồng cảm",
+      "en": "empathy",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La empatía se aprende.",
+          "vi": "Đồng cảm học được.",
+          "en": "Empathy can be learned."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.asertividad",
+      "conceptId": "es-c1-asertividad",
+      "word": "asertividad",
+      "vi": "sự quyết đoán đúng mực",
+      "en": "assertiveness",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Trabaja su asertividad.",
+          "vi": "Cô rèn tính dám nói.",
+          "en": "She works on her assertiveness."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.resiliencia",
+      "conceptId": "es-c1-resiliencia",
+      "word": "resiliencia",
+      "vi": "sức bật sau khó khăn",
+      "en": "resilience",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Mostró una gran resiliencia.",
+          "vi": "Tỏ ra rất kiên cường.",
+          "en": "He showed great resilience."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.temeridad",
+      "conceptId": "es-c1-temeridad",
+      "word": "temeridad",
+      "vi": "sự liều lĩnh",
+      "en": "recklessness",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Eso no es valor, es temeridad.",
+          "vi": "Không phải can đảm mà là liều.",
+          "en": "That's not courage, it's recklessness."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.timidez",
+      "conceptId": "es-c1-timidez",
+      "word": "timidez",
+      "vi": "tính nhút nhát",
+      "en": "shyness",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Venció su timidez.",
+          "vi": "Vượt qua nhút nhát.",
+          "en": "He overcame his shyness."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.desidia",
+      "conceptId": "es-c1-desidia",
+      "word": "desidia",
+      "vi": "sự bê trễ, chểnh mảng",
+      "en": "apathy, slackness",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La casa muestra desidia.",
+          "vi": "Nhà cửa bỏ bê.",
+          "en": "The house shows neglect."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.teson",
+      "conceptId": "es-c1-teson",
+      "word": "tesón",
+      "vi": "sự kiên trì",
+      "en": "tenacity",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Estudia con tesón.",
+          "vi": "Học kiên trì.",
+          "en": "She studies tenaciously."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.templado",
+      "conceptId": "es-c1-templado",
+      "word": "templado",
+      "vi": "điềm tĩnh; ôn hòa",
+      "en": "calm, temperate",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es un hombre templado.",
+          "vi": "Người điềm tĩnh.",
+          "en": "He is a level-headed man."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.pusilanime",
+      "conceptId": "es-c1-pusilanime",
+      "word": "pusilánime",
+      "vi": "nhu nhược",
+      "en": "faint-hearted",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "No seas pusilánime.",
+          "vi": "Đừng nhu nhược.",
+          "en": "Don't be faint-hearted."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.temerario",
+      "conceptId": "es-c1-temerario",
+      "word": "temerario",
+      "vi": "liều lĩnh",
+      "en": "reckless",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Conducción temeraria.",
+          "vi": "Lái ẩu liều.",
+          "en": "Reckless driving."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.obstinado",
+      "conceptId": "es-c1-obstinado",
+      "word": "obstinado",
+      "vi": "ngoan cố",
+      "en": "obstinate",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es obstinado en sus ideas.",
+          "vi": "Cố chấp.",
+          "en": "He is obstinate in his views."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.voluble",
+      "conceptId": "es-c1-voluble",
+      "word": "voluble",
+      "vi": "hay thay đổi",
+      "en": "fickle",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Tiene un carácter voluble.",
+          "vi": "Tính đổi thất thường.",
+          "en": "He is fickle."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.taciturno",
+      "conceptId": "es-c1-taciturno",
+      "word": "taciturno",
+      "vi": "lầm lì",
+      "en": "taciturn",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Volvió taciturno.",
+          "vi": "Trở về lầm lì.",
+          "en": "He came back taciturn."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.huranyo",
+      "conceptId": "es-c1-huranyo",
+      "word": "huraño",
+      "vi": "khó gần",
+      "en": "unsociable",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El gato es huraño.",
+          "vi": "Mèo khó gần.",
+          "en": "The cat is unsociable."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.afable",
+      "conceptId": "es-c1-afable",
+      "word": "afable",
+      "vi": "hòa nhã",
+      "en": "affable",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es un jefe afable.",
+          "vi": "Sếp dễ chịu.",
+          "en": "He is an affable boss."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.perspicaz",
+      "conceptId": "es-c1-perspicaz",
+      "word": "perspicaz",
+      "vi": "sắc sảo",
+      "en": "perceptive",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Hizo una observación perspicaz.",
+          "vi": "Nhận xét sắc bén.",
+          "en": "She made a perceptive remark."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.sagaz",
+      "conceptId": "es-c1-sagaz",
+      "word": "sagaz",
+      "vi": "tinh khôn",
+      "en": "astute",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un negociador sagaz.",
+          "vi": "Nhà đàm phán khôn ngoan.",
+          "en": "A shrewd negotiator."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.impasible",
+      "conceptId": "es-c1-impasible",
+      "word": "impasible",
+      "vi": "thản nhiên",
+      "en": "impassive",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Escuchó impasible.",
+          "vi": "Nghe mặt không đổi.",
+          "en": "He listened impassively."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.ensimismado",
+      "conceptId": "es-c1-ensimismado",
+      "word": "ensimismado",
+      "vi": "trầm tư, mải mê",
+      "en": "lost in thought",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Iba ensimismado.",
+          "vi": "Đi mà đầu để đâu.",
+          "en": "He walked along lost in thought."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.percibir",
+      "conceptId": "es-c1-percibir",
+      "word": "percibir",
+      "vi": "nhận thấy; lĩnh (lương)",
+      "en": "to perceive; to receive",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Percibo cierta tensión.",
+          "vi": "Tôi thấy hơi căng.",
+          "en": "I sense some tension."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "percibo",
+          "percibes",
+          "percibe",
+          "percibimos",
+          "percibís",
+          "perciben"
+        ],
+        "indefinido": [
+          "percibí",
+          "percibiste",
+          "percibió",
+          "percibimos",
+          "percibisteis",
+          "percibieron"
+        ],
+        "imperfecto": [
+          "percibía",
+          "percibías",
+          "percibía",
+          "percibíamos",
+          "percibíais",
+          "percibían"
+        ],
+        "perfecto": [
+          "he percibido",
+          "has percibido",
+          "ha percibido",
+          "hemos percibido",
+          "habéis percibido",
+          "han percibido"
+        ],
+        "futuro": [
+          "percibiré",
+          "percibirás",
+          "percibirá",
+          "percibiremos",
+          "percibiréis",
+          "percibirán"
+        ],
+        "condicional": [
+          "percibiría",
+          "percibirías",
+          "percibiría",
+          "percibiríamos",
+          "percibiríais",
+          "percibirían"
+        ],
+        "subjuntivo": [
+          "perciba",
+          "percibas",
+          "perciba",
+          "percibamos",
+          "percibáis",
+          "perciban"
+        ],
+        "imperfecto de subjuntivo": [
+          "percibiera",
+          "percibieras",
+          "percibiera",
+          "percibiéramos",
+          "percibierais",
+          "percibieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera percibido",
+          "hubieras percibido",
+          "hubiera percibido",
+          "hubiéramos percibido",
+          "hubierais percibido",
+          "hubieran percibido"
+        ],
+        "condicional compuesto": [
+          "habría percibido",
+          "habrías percibido",
+          "habría percibido",
+          "habríamos percibido",
+          "habríais percibido",
+          "habrían percibido"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.interiorizar",
+      "conceptId": "es-c1-interiorizar",
+      "word": "interiorizar",
+      "vi": "tiếp thu thành của mình",
+      "en": "to internalise",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Interiorizó las normas.",
+          "vi": "Ngấm quy tắc.",
+          "en": "He internalised the rules."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "interiorizo",
+          "interiorizas",
+          "interioriza",
+          "interiorizamos",
+          "interiorizáis",
+          "interiorizan"
+        ],
+        "indefinido": [
+          "interioricé",
+          "interiorizaste",
+          "interiorizó",
+          "interiorizamos",
+          "interiorizasteis",
+          "interiorizaron"
+        ],
+        "imperfecto": [
+          "interiorizaba",
+          "interiorizabas",
+          "interiorizaba",
+          "interiorizábamos",
+          "interiorizabais",
+          "interiorizaban"
+        ],
+        "perfecto": [
+          "he interiorizado",
+          "has interiorizado",
+          "ha interiorizado",
+          "hemos interiorizado",
+          "habéis interiorizado",
+          "han interiorizado"
+        ],
+        "futuro": [
+          "interiorizaré",
+          "interiorizarás",
+          "interiorizará",
+          "interiorizaremos",
+          "interiorizaréis",
+          "interiorizarán"
+        ],
+        "condicional": [
+          "interiorizaría",
+          "interiorizarías",
+          "interiorizaría",
+          "interiorizaríamos",
+          "interiorizaríais",
+          "interiorizarían"
+        ],
+        "subjuntivo": [
+          "interiorice",
+          "interiorices",
+          "interiorice",
+          "interioricemos",
+          "interioricéis",
+          "interioricen"
+        ],
+        "imperfecto de subjuntivo": [
+          "interiorizara",
+          "interiorizaras",
+          "interiorizara",
+          "interiorizáramos",
+          "interiorizarais",
+          "interiorizaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera interiorizado",
+          "hubieras interiorizado",
+          "hubiera interiorizado",
+          "hubiéramos interiorizado",
+          "hubierais interiorizado",
+          "hubieran interiorizado"
+        ],
+        "condicional compuesto": [
+          "habría interiorizado",
+          "habrías interiorizado",
+          "habría interiorizado",
+          "habríamos interiorizado",
+          "habríais interiorizado",
+          "habrían interiorizado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.condicionar",
+      "conceptId": "es-c1-condicionar",
+      "word": "condicionar",
+      "vi": "chi phối",
+      "en": "to condition",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El miedo condiciona.",
+          "vi": "Nỗi sợ chi phối.",
+          "en": "Fear conditions behaviour."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "condiciono",
+          "condicionas",
+          "condiciona",
+          "condicionamos",
+          "condicionáis",
+          "condicionan"
+        ],
+        "indefinido": [
+          "condicioné",
+          "condicionaste",
+          "condicionó",
+          "condicionamos",
+          "condicionasteis",
+          "condicionaron"
+        ],
+        "imperfecto": [
+          "condicionaba",
+          "condicionabas",
+          "condicionaba",
+          "condicionábamos",
+          "condicionabais",
+          "condicionaban"
+        ],
+        "perfecto": [
+          "he condicionado",
+          "has condicionado",
+          "ha condicionado",
+          "hemos condicionado",
+          "habéis condicionado",
+          "han condicionado"
+        ],
+        "futuro": [
+          "condicionaré",
+          "condicionarás",
+          "condicionará",
+          "condicionaremos",
+          "condicionaréis",
+          "condicionarán"
+        ],
+        "condicional": [
+          "condicionaría",
+          "condicionarías",
+          "condicionaría",
+          "condicionaríamos",
+          "condicionaríais",
+          "condicionarían"
+        ],
+        "subjuntivo": [
+          "condicione",
+          "condiciones",
+          "condicione",
+          "condicionemos",
+          "condicionéis",
+          "condicionen"
+        ],
+        "imperfecto de subjuntivo": [
+          "condicionara",
+          "condicionaras",
+          "condicionara",
+          "condicionáramos",
+          "condicionarais",
+          "condicionaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera condicionado",
+          "hubieras condicionado",
+          "hubiera condicionado",
+          "hubiéramos condicionado",
+          "hubierais condicionado",
+          "hubieran condicionado"
+        ],
+        "condicional compuesto": [
+          "habría condicionado",
+          "habrías condicionado",
+          "habría condicionado",
+          "habríamos condicionado",
+          "habríais condicionado",
+          "habrían condicionado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.inhibir",
+      "conceptId": "es-c1-inhibir",
+      "word": "inhibir",
+      "vi": "kìm hãm",
+      "en": "to inhibit",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El estrés inhibe la memoria.",
+          "vi": "Căng thẳng ức chế trí nhớ.",
+          "en": "Stress inhibits memory."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "inhibo",
+          "inhibes",
+          "inhibe",
+          "inhibimos",
+          "inhibís",
+          "inhiben"
+        ],
+        "indefinido": [
+          "inhibí",
+          "inhibiste",
+          "inhibió",
+          "inhibimos",
+          "inhibisteis",
+          "inhibieron"
+        ],
+        "imperfecto": [
+          "inhibía",
+          "inhibías",
+          "inhibía",
+          "inhibíamos",
+          "inhibíais",
+          "inhibían"
+        ],
+        "perfecto": [
+          "he inhibido",
+          "has inhibido",
+          "ha inhibido",
+          "hemos inhibido",
+          "habéis inhibido",
+          "han inhibido"
+        ],
+        "futuro": [
+          "inhibiré",
+          "inhibirás",
+          "inhibirá",
+          "inhibiremos",
+          "inhibiréis",
+          "inhibirán"
+        ],
+        "condicional": [
+          "inhibiría",
+          "inhibirías",
+          "inhibiría",
+          "inhibiríamos",
+          "inhibiríais",
+          "inhibirían"
+        ],
+        "subjuntivo": [
+          "inhiba",
+          "inhibas",
+          "inhiba",
+          "inhibamos",
+          "inhibáis",
+          "inhiban"
+        ],
+        "imperfecto de subjuntivo": [
+          "inhibiera",
+          "inhibieras",
+          "inhibiera",
+          "inhibiéramos",
+          "inhibierais",
+          "inhibieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera inhibido",
+          "hubieras inhibido",
+          "hubiera inhibido",
+          "hubiéramos inhibido",
+          "hubierais inhibido",
+          "hubieran inhibido"
+        ],
+        "condicional compuesto": [
+          "habría inhibido",
+          "habrías inhibido",
+          "habría inhibido",
+          "habríamos inhibido",
+          "habríais inhibido",
+          "habrían inhibido"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.desinhibirse",
+      "conceptId": "es-c1-desinhibirse",
+      "word": "desinhibirse",
+      "vi": "bớt ngại ngùng",
+      "en": "to lose inhibitions",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Con el grupo se desinhibe.",
+          "vi": "Vào nhóm thì bớt ngại.",
+          "en": "With the group she loses her inhibitions."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me desinhibo",
+          "te desinhibes",
+          "se desinhibe",
+          "nos desinhibimos",
+          "os desinhibís",
+          "se desinhiben"
+        ],
+        "indefinido": [
+          "me desinhibí",
+          "te desinhibiste",
+          "se desinhibió",
+          "nos desinhibimos",
+          "os desinhibisteis",
+          "se desinhibieron"
+        ],
+        "imperfecto": [
+          "me desinhibía",
+          "te desinhibías",
+          "se desinhibía",
+          "nos desinhibíamos",
+          "os desinhibíais",
+          "se desinhibían"
+        ],
+        "perfecto": [
+          "me he desinhibido",
+          "te has desinhibido",
+          "se ha desinhibido",
+          "nos hemos desinhibido",
+          "os habéis desinhibido",
+          "se han desinhibido"
+        ],
+        "futuro": [
+          "me desinhibiré",
+          "te desinhibirás",
+          "se desinhibirá",
+          "nos desinhibiremos",
+          "os desinhibiréis",
+          "se desinhibirán"
+        ],
+        "condicional": [
+          "me desinhibiría",
+          "te desinhibirías",
+          "se desinhibiría",
+          "nos desinhibiríamos",
+          "os desinhibiríais",
+          "se desinhibirían"
+        ],
+        "subjuntivo": [
+          "me desinhiba",
+          "te desinhibas",
+          "se desinhiba",
+          "nos desinhibamos",
+          "os desinhibáis",
+          "se desinhiban"
+        ],
+        "imperfecto de subjuntivo": [
+          "me desinhibiera",
+          "te desinhibieras",
+          "se desinhibiera",
+          "nos desinhibiéramos",
+          "os desinhibierais",
+          "se desinhibieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera desinhibido",
+          "te hubieras desinhibido",
+          "se hubiera desinhibido",
+          "nos hubiéramos desinhibido",
+          "os hubierais desinhibido",
+          "se hubieran desinhibido"
+        ],
+        "condicional compuesto": [
+          "me habría desinhibido",
+          "te habrías desinhibido",
+          "se habría desinhibido",
+          "nos habríamos desinhibido",
+          "os habríais desinhibido",
+          "se habrían desinhibido"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.recapacitar",
+      "conceptId": "es-c1-recapacitar",
+      "word": "recapacitar",
+      "vi": "suy nghĩ lại",
+      "en": "to reconsider",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Recapacita antes de decidir.",
+          "vi": "Nghĩ lại trước khi quyết.",
+          "en": "Think again before deciding."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "recapacito",
+          "recapacitas",
+          "recapacita",
+          "recapacitamos",
+          "recapacitáis",
+          "recapacitan"
+        ],
+        "indefinido": [
+          "recapacité",
+          "recapacitaste",
+          "recapacitó",
+          "recapacitamos",
+          "recapacitasteis",
+          "recapacitaron"
+        ],
+        "imperfecto": [
+          "recapacitaba",
+          "recapacitabas",
+          "recapacitaba",
+          "recapacitábamos",
+          "recapacitabais",
+          "recapacitaban"
+        ],
+        "perfecto": [
+          "he recapacitado",
+          "has recapacitado",
+          "ha recapacitado",
+          "hemos recapacitado",
+          "habéis recapacitado",
+          "han recapacitado"
+        ],
+        "futuro": [
+          "recapacitaré",
+          "recapacitarás",
+          "recapacitará",
+          "recapacitaremos",
+          "recapacitaréis",
+          "recapacitarán"
+        ],
+        "condicional": [
+          "recapacitaría",
+          "recapacitarías",
+          "recapacitaría",
+          "recapacitaríamos",
+          "recapacitaríais",
+          "recapacitarían"
+        ],
+        "subjuntivo": [
+          "recapacite",
+          "recapacites",
+          "recapacite",
+          "recapacitemos",
+          "recapacitéis",
+          "recapaciten"
+        ],
+        "imperfecto de subjuntivo": [
+          "recapacitara",
+          "recapacitaras",
+          "recapacitara",
+          "recapacitáramos",
+          "recapacitarais",
+          "recapacitaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera recapacitado",
+          "hubieras recapacitado",
+          "hubiera recapacitado",
+          "hubiéramos recapacitado",
+          "hubierais recapacitado",
+          "hubieran recapacitado"
+        ],
+        "condicional compuesto": [
+          "habría recapacitado",
+          "habrías recapacitado",
+          "habría recapacitado",
+          "habríamos recapacitado",
+          "habríais recapacitado",
+          "habrían recapacitado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.cavilar",
+      "conceptId": "es-c1-cavilar",
+      "word": "cavilar",
+      "vi": "nghiền ngẫm",
+      "en": "to ponder, brood",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Pasó la noche cavilando.",
+          "vi": "Trằn trọc suy tính cả đêm.",
+          "en": "He spent the night brooding."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "cavilo",
+          "cavilas",
+          "cavila",
+          "cavilamos",
+          "caviláis",
+          "cavilan"
+        ],
+        "indefinido": [
+          "cavilé",
+          "cavilaste",
+          "caviló",
+          "cavilamos",
+          "cavilasteis",
+          "cavilaron"
+        ],
+        "imperfecto": [
+          "cavilaba",
+          "cavilabas",
+          "cavilaba",
+          "cavilábamos",
+          "cavilabais",
+          "cavilaban"
+        ],
+        "perfecto": [
+          "he cavilado",
+          "has cavilado",
+          "ha cavilado",
+          "hemos cavilado",
+          "habéis cavilado",
+          "han cavilado"
+        ],
+        "futuro": [
+          "cavilaré",
+          "cavilarás",
+          "cavilará",
+          "cavilaremos",
+          "cavilaréis",
+          "cavilarán"
+        ],
+        "condicional": [
+          "cavilaría",
+          "cavilarías",
+          "cavilaría",
+          "cavilaríamos",
+          "cavilaríais",
+          "cavilarían"
+        ],
+        "subjuntivo": [
+          "cavile",
+          "caviles",
+          "cavile",
+          "cavilemos",
+          "caviléis",
+          "cavilen"
+        ],
+        "imperfecto de subjuntivo": [
+          "cavilara",
+          "cavilaras",
+          "cavilara",
+          "caviláramos",
+          "cavilarais",
+          "cavilaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera cavilado",
+          "hubieras cavilado",
+          "hubiera cavilado",
+          "hubiéramos cavilado",
+          "hubierais cavilado",
+          "hubieran cavilado"
+        ],
+        "condicional compuesto": [
+          "habría cavilado",
+          "habrías cavilado",
+          "habría cavilado",
+          "habríamos cavilado",
+          "habríais cavilado",
+          "habrían cavilado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.ofuscarse",
+      "conceptId": "es-c1-ofuscarse",
+      "word": "ofuscarse",
+      "vi": "mụ đi vì giận",
+      "en": "to become blinded",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "No te ofusques.",
+          "vi": "Đừng để giận làm mờ mắt.",
+          "en": "Don't let it cloud your judgement."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me ofusco",
+          "te ofuscas",
+          "se ofusca",
+          "nos ofuscamos",
+          "os ofuscáis",
+          "se ofuscan"
+        ],
+        "indefinido": [
+          "me ofusqué",
+          "te ofuscaste",
+          "se ofuscó",
+          "nos ofuscamos",
+          "os ofuscasteis",
+          "se ofuscaron"
+        ],
+        "imperfecto": [
+          "me ofuscaba",
+          "te ofuscabas",
+          "se ofuscaba",
+          "nos ofuscábamos",
+          "os ofuscabais",
+          "se ofuscaban"
+        ],
+        "perfecto": [
+          "me he ofuscado",
+          "te has ofuscado",
+          "se ha ofuscado",
+          "nos hemos ofuscado",
+          "os habéis ofuscado",
+          "se han ofuscado"
+        ],
+        "futuro": [
+          "me ofuscaré",
+          "te ofuscarás",
+          "se ofuscará",
+          "nos ofuscaremos",
+          "os ofuscaréis",
+          "se ofuscarán"
+        ],
+        "condicional": [
+          "me ofuscaría",
+          "te ofuscarías",
+          "se ofuscaría",
+          "nos ofuscaríamos",
+          "os ofuscaríais",
+          "se ofuscarían"
+        ],
+        "subjuntivo": [
+          "me ofusque",
+          "te ofusques",
+          "se ofusque",
+          "nos ofusquemos",
+          "os ofusquéis",
+          "se ofusquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "me ofuscara",
+          "te ofuscaras",
+          "se ofuscara",
+          "nos ofuscáramos",
+          "os ofuscarais",
+          "se ofuscaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera ofuscado",
+          "te hubieras ofuscado",
+          "se hubiera ofuscado",
+          "nos hubiéramos ofuscado",
+          "os hubierais ofuscado",
+          "se hubieran ofuscado"
+        ],
+        "condicional compuesto": [
+          "me habría ofuscado",
+          "te habrías ofuscado",
+          "se habría ofuscado",
+          "nos habríamos ofuscado",
+          "os habríais ofuscado",
+          "se habrían ofuscado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.sobreponerse",
+      "conceptId": "es-c1-sobreponerse",
+      "word": "sobreponerse",
+      "vi": "vượt lên",
+      "en": "to overcome, recover",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Se sobrepuso al golpe.",
+          "vi": "Gượng dậy sau cú sốc.",
+          "en": "She recovered from the blow."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me sobrepono",
+          "te sobrepones",
+          "se sobrepone",
+          "nos sobreponemos",
+          "os sobreponéis",
+          "se sobreponen"
+        ],
+        "indefinido": [
+          "me sobreponí",
+          "te sobreponiste",
+          "se sobreponió",
+          "nos sobreponimos",
+          "os sobreponisteis",
+          "se sobreponieron"
+        ],
+        "imperfecto": [
+          "me sobreponía",
+          "te sobreponías",
+          "se sobreponía",
+          "nos sobreponíamos",
+          "os sobreponíais",
+          "se sobreponían"
+        ],
+        "perfecto": [
+          "me he sobreponido",
+          "te has sobreponido",
+          "se ha sobreponido",
+          "nos hemos sobreponido",
+          "os habéis sobreponido",
+          "se han sobreponido"
+        ],
+        "futuro": [
+          "me sobreponeré",
+          "te sobreponerás",
+          "se sobreponerá",
+          "nos sobreponeremos",
+          "os sobreponeréis",
+          "se sobreponerán"
+        ],
+        "condicional": [
+          "me sobreponería",
+          "te sobreponerías",
+          "se sobreponería",
+          "nos sobreponeríamos",
+          "os sobreponeríais",
+          "se sobreponerían"
+        ],
+        "subjuntivo": [
+          "me sobrepona",
+          "te sobreponas",
+          "se sobrepona",
+          "nos sobreponamos",
+          "os sobreponáis",
+          "se sobreponan"
+        ],
+        "imperfecto de subjuntivo": [
+          "me sobreponiera",
+          "te sobreponieras",
+          "se sobreponiera",
+          "nos sobreponiéramos",
+          "os sobreponierais",
+          "se sobreponieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera sobreponido",
+          "te hubieras sobreponido",
+          "se hubiera sobreponido",
+          "nos hubiéramos sobreponido",
+          "os hubierais sobreponido",
+          "se hubieran sobreponido"
+        ],
+        "condicional compuesto": [
+          "me habría sobreponido",
+          "te habrías sobreponido",
+          "se habría sobreponido",
+          "nos habríamos sobreponido",
+          "os habríais sobreponido",
+          "se habrían sobreponido"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.claudicar",
+      "conceptId": "es-c1-claudicar",
+      "word": "claudicar",
+      "vi": "đầu hàng, buông xuôi",
+      "en": "to give in",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Nunca claudicó.",
+          "vi": "Không bao giờ buông xuôi.",
+          "en": "He never gave in."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "claudico",
+          "claudicas",
+          "claudica",
+          "claudicamos",
+          "claudicáis",
+          "claudican"
+        ],
+        "indefinido": [
+          "claudiqué",
+          "claudicaste",
+          "claudicó",
+          "claudicamos",
+          "claudicasteis",
+          "claudicaron"
+        ],
+        "imperfecto": [
+          "claudicaba",
+          "claudicabas",
+          "claudicaba",
+          "claudicábamos",
+          "claudicabais",
+          "claudicaban"
+        ],
+        "perfecto": [
+          "he claudicado",
+          "has claudicado",
+          "ha claudicado",
+          "hemos claudicado",
+          "habéis claudicado",
+          "han claudicado"
+        ],
+        "futuro": [
+          "claudicaré",
+          "claudicarás",
+          "claudicará",
+          "claudicaremos",
+          "claudicaréis",
+          "claudicarán"
+        ],
+        "condicional": [
+          "claudicaría",
+          "claudicarías",
+          "claudicaría",
+          "claudicaríamos",
+          "claudicaríais",
+          "claudicarían"
+        ],
+        "subjuntivo": [
+          "claudique",
+          "claudiques",
+          "claudique",
+          "claudiquemos",
+          "claudiquéis",
+          "claudiquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "claudicara",
+          "claudicaras",
+          "claudicara",
+          "claudicáramos",
+          "claudicarais",
+          "claudicaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera claudicado",
+          "hubieras claudicado",
+          "hubiera claudicado",
+          "hubiéramos claudicado",
+          "hubierais claudicado",
+          "hubieran claudicado"
+        ],
+        "condicional compuesto": [
+          "habría claudicado",
+          "habrías claudicado",
+          "habría claudicado",
+          "habríamos claudicado",
+          "habríais claudicado",
+          "habrían claudicado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.recelar",
+      "conceptId": "es-c1-recelar",
+      "word": "recelar",
+      "vi": "nghi ngại",
+      "en": "to be wary",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Recela de los extraños.",
+          "vi": "Ngờ vực người lạ.",
+          "en": "He is wary of strangers."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "recelo",
+          "recelas",
+          "recela",
+          "recelamos",
+          "receláis",
+          "recelan"
+        ],
+        "indefinido": [
+          "recelé",
+          "recelaste",
+          "receló",
+          "recelamos",
+          "recelasteis",
+          "recelaron"
+        ],
+        "imperfecto": [
+          "recelaba",
+          "recelabas",
+          "recelaba",
+          "recelábamos",
+          "recelabais",
+          "recelaban"
+        ],
+        "perfecto": [
+          "he recelado",
+          "has recelado",
+          "ha recelado",
+          "hemos recelado",
+          "habéis recelado",
+          "han recelado"
+        ],
+        "futuro": [
+          "recelaré",
+          "recelarás",
+          "recelará",
+          "recelaremos",
+          "recelaréis",
+          "recelarán"
+        ],
+        "condicional": [
+          "recelaría",
+          "recelarías",
+          "recelaría",
+          "recelaríamos",
+          "recelaríais",
+          "recelarían"
+        ],
+        "subjuntivo": [
+          "recele",
+          "receles",
+          "recele",
+          "recelemos",
+          "receléis",
+          "recelen"
+        ],
+        "imperfecto de subjuntivo": [
+          "recelara",
+          "recelaras",
+          "recelara",
+          "receláramos",
+          "recelarais",
+          "recelaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera recelado",
+          "hubieras recelado",
+          "hubiera recelado",
+          "hubiéramos recelado",
+          "hubierais recelado",
+          "hubieran recelado"
+        ],
+        "condicional compuesto": [
+          "habría recelado",
+          "habrías recelado",
+          "habría recelado",
+          "habríamos recelado",
+          "habríais recelado",
+          "habrían recelado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.anyoranza",
+      "conceptId": "es-c1-anyoranza",
+      "word": "añoranza",
+      "vi": "nỗi nhớ tiếc",
+      "en": "longing, nostalgia",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Siente añoranza de la niñez.",
+          "vi": "Nhớ tiếc tuổi thơ.",
+          "en": "He longs for his childhood."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c1.g.verbos-cambio-avanzado",
+      "title": {
+        "vi": "Động từ biến đổi nâng cao",
+        "en": "Advanced verbs of change"
+      },
+      "pattern": "convertirse en, llegar a ser, tornarse, quedarse, resultar",
+      "explain": {
+        "vi": "tornarse (trang trọng) = trở nên; llegar a ser: đạt tới sau quá trình.",
+        "en": "Fine distinctions between verbs of becoming."
+      },
+      "examples": [
+        {
+          "text": "El debate se tornó violento.",
+          "vi": "Cuộc tranh luận trở nên gay gắt.",
+          "en": "The debate turned violent."
+        },
+        {
+          "text": "Llegó a ser una eminencia.",
+          "vi": "Ông thành bậc thầy.",
+          "en": "He came to be a leading authority."
+        },
+        {
+          "text": "La timidez se convirtió en aislamiento.",
+          "vi": "Nhút nhát thành cô lập.",
+          "en": "Shyness turned into isolation."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "El ambiente se",
+          "after": "tenso.",
+          "answer": "tornó",
+          "options": [
+            "tornó",
+            "hizo en",
+            "convirtió"
+          ],
+          "vi": "Không khí trở nên căng.",
+          "en": "The atmosphere grew tense."
+        },
+        {
+          "type": "cloze",
+          "before": "La duda se convirtió",
+          "after": "obsesión.",
+          "answer": "en",
+          "options": [
+            "en",
+            "a",
+            "de"
+          ],
+          "vi": "Nghi ngờ thành ám ảnh.",
+          "en": "Doubt turned into obsession."
+        },
+        {
+          "type": "cloze",
+          "before": "Llegó a",
+          "after": "directora.",
+          "answer": "ser",
+          "options": [
+            "ser",
+            "estar",
+            "volverse a"
+          ],
+          "vi": "Cô lên đến giám đốc.",
+          "en": "She rose to be director."
+        },
+        {
+          "type": "order",
+          "text": "Con la edad se ha tornado más afable.",
+          "vi": "Có tuổi ông hòa nhã hơn.",
+          "en": "With age he has grown more affable."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.condicional-cortesia",
+      "title": {
+        "vi": "Giảm nhẹ lời nhận xét",
+        "en": "Diplomatic criticism"
+      },
+      "pattern": "yo diría, habría que, no estaría de más que + imperf. subj.",
+      "explain": {
+        "vi": "Góp ý khéo léo.",
+        "en": "Tactful ways to suggest and criticise."
+      },
+      "examples": [
+        {
+          "text": "Yo diría que exagera.",
+          "vi": "Tôi thì cho là anh ấy nói quá.",
+          "en": "I'd say he is exaggerating."
+        },
+        {
+          "text": "No estaría de más que descansaras.",
+          "vi": "Bạn nghỉ chút cũng không thừa.",
+          "en": "It wouldn't hurt if you rested."
+        },
+        {
+          "text": "Habría que matizar esa idea.",
+          "vi": "Ý ấy cần nói rõ hơn.",
+          "en": "That idea would need qualifying."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "No estaría de más que",
+          "after": "a un experto.",
+          "answer": "consultaras",
+          "options": [
+            "consultas",
+            "consultaras",
+            "consultarás"
+          ],
+          "vi": "Hỏi chuyên gia cũng không thừa.",
+          "en": "It wouldn't hurt to consult an expert."
+        },
+        {
+          "type": "cloze",
+          "before": "Yo",
+          "after": "que hay un sesgo.",
+          "answer": "diría",
+          "options": [
+            "diría",
+            "dijera",
+            "diga"
+          ],
+          "vi": "Tôi cho là có thiên kiến.",
+          "en": "I'd say there is a bias."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "que pensarlo dos veces.",
+          "answer": "Habría",
+          "options": [
+            "Habría",
+            "Hubiera de",
+            "Tendría"
+          ],
+          "vi": "Có lẽ nên nghĩ kỹ.",
+          "en": "We ought to think twice."
+        },
+        {
+          "type": "order",
+          "text": "Quizá convendría que recapacitaras.",
+          "vi": "Có lẽ bạn nên nghĩ lại.",
+          "en": "Perhaps you should reconsider."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.causa-negativa",
+      "title": {
+        "vi": "por culpa de, gracias a, a fuerza de",
+        "en": "Causes with attitude"
+      },
+      "pattern": "por culpa de, merced a, a fuerza de, de tanto + inf",
+      "explain": {
+        "vi": "Nguyên nhân kèm thái độ: lỗi tại, nhờ, nhờ cố mãi.",
+        "en": "Causes that carry an evaluation."
+      },
+      "examples": [
+        {
+          "text": "A fuerza de insistir, lo logró.",
+          "vi": "Nài mãi rồi cũng được.",
+          "en": "By sheer persistence, he managed it."
+        },
+        {
+          "text": "De tanto cavilar, no durmió.",
+          "vi": "Nghĩ nhiều quá nên không ngủ.",
+          "en": "He brooded so much he did not sleep."
+        },
+        {
+          "text": "Merced a su tesón, aprobó.",
+          "vi": "Nhờ kiên trì mà đỗ.",
+          "en": "Thanks to her tenacity, she passed."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "De",
+          "after": "preocuparse, enfermó.",
+          "answer": "tanto",
+          "options": [
+            "tanto",
+            "mucho",
+            "tan"
+          ],
+          "vi": "Lo quá nên ốm.",
+          "en": "He worried himself ill."
+        },
+        {
+          "type": "cloze",
+          "before": "A",
+          "after": "de repetir, se aprende.",
+          "answer": "fuerza",
+          "options": [
+            "fuerza",
+            "poder",
+            "fuerte"
+          ],
+          "vi": "Lặp mãi thì thuộc.",
+          "en": "Repetition makes you learn."
+        },
+        {
+          "type": "cloze",
+          "before": "Perdimos por",
+          "after": "de su desidia.",
+          "answer": "culpa",
+          "options": [
+            "culpa",
+            "gracia",
+            "fuerza"
+          ],
+          "vi": "Thua vì sự bê trễ của anh ta.",
+          "en": "We lost because of his slackness."
+        },
+        {
+          "type": "order",
+          "text": "Merced a la terapia, ha recuperado la confianza.",
+          "vi": "Nhờ trị liệu, cô lấy lại tự tin.",
+          "en": "Thanks to therapy, she has regained confidence."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c1.r.sesgos",
+      "title": {
+        "vi": "Những cái bẫy của trí óc",
+        "en": "Traps of the mind"
+      },
+      "lines": [
+        {
+          "text": "Creemos decidir con frialdad, pero el cerebro toma atajos sin avisarnos.",
+          "vi": "Ta tưởng mình quyết định tỉnh táo, nhưng não đi đường tắt mà không báo.",
+          "en": "We think we decide coolly, but the brain takes shortcuts without telling us."
+        },
+        {
+          "text": "Por el sesgo de confirmación, buscamos lo que respalda nuestras ideas y pasamos por alto lo demás.",
+          "vi": "Do thiên kiến xác nhận, ta tìm điều ủng hộ ý mình và bỏ qua phần còn lại.",
+          "en": "Through confirmation bias we seek what backs our ideas and overlook the rest."
+        },
+        {
+          "text": "Conocer estas trampas no nos hace inmunes, aunque sí más cautos.",
+          "vi": "Biết những bẫy này không làm ta miễn nhiễm, nhưng giúp thận trọng hơn.",
+          "en": "Knowing these traps does not make us immune, though it does make us warier."
+        },
+        {
+          "text": "No estaría de más, antes de opinar, preguntarnos qué nos haría cambiar de parecer.",
+          "vi": "Trước khi nêu ý kiến, tự hỏi điều gì sẽ khiến ta đổi ý cũng không thừa.",
+          "en": "Before giving an opinion, it would not hurt to ask what would change our mind."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Thiên kiến xác nhận là gì?",
+            "en": "What is confirmation bias?"
+          },
+          "options": [
+            {
+              "vi": "Tìm điều ủng hộ ý mình",
+              "en": "Seeking what supports our ideas"
+            },
+            {
+              "vi": "Quên nhanh",
+              "en": "Forgetting quickly"
+            },
+            {
+              "vi": "Sợ rủi ro",
+              "en": "Fear of risk"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Biết về thiên kiến giúp gì?",
+            "en": "What does knowing about biases do?"
+          },
+          "options": [
+            {
+              "vi": "Làm ta cẩn trọng hơn",
+              "en": "Makes us warier"
+            },
+            {
+              "vi": "Làm ta miễn nhiễm",
+              "en": "Makes us immune"
+            },
+            {
+              "vi": "Không giúp gì",
+              "en": "Nothing"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

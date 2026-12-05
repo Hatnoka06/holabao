@@ -1,0 +1,1532 @@
+{
+  "id": "es.c1.u08",
+  "lang": "es",
+  "level": "C1",
+  "unit": 8,
+  "title": {
+    "vi": "Đô thị và kiến trúc",
+    "en": "Cities and architecture"
+  },
+  "words": [
+    {
+      "id": "es.c1.urbanizacion",
+      "conceptId": "es-c1-urbanizacion",
+      "word": "urbanización",
+      "vi": "khu dân cư; đô thị hóa",
+      "en": "housing estate; urbanisation",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Vive en una urbanización.",
+          "vi": "Cô sống trong khu dân cư.",
+          "en": "She lives on an estate."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.ensanche",
+      "conceptId": "es-c1-ensanche",
+      "word": "ensanche",
+      "vi": "khu mở rộng đô thị",
+      "en": "city extension district",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Alquiló en el ensanche.",
+          "vi": "Anh thuê ở khu mới.",
+          "en": "He rented in the new district."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.arrabal",
+      "conceptId": "es-c1-arrabal",
+      "word": "arrabal",
+      "vi": "vùng ven nghèo",
+      "en": "outskirts (poor)",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Nació en un arrabal.",
+          "vi": "Sinh ở xóm ven.",
+          "en": "He was born on the outskirts."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.extrarradio",
+      "conceptId": "es-c1-extrarradio",
+      "word": "extrarradio",
+      "vi": "vùng ngoại thành",
+      "en": "outer suburbs",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Viven en el extrarradio.",
+          "vi": "Họ ở ngoại thành.",
+          "en": "They live in the outer suburbs."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.mobiliario-urbano",
+      "conceptId": "es-c1-mobiliario-urbano",
+      "word": "mobiliario urbano",
+      "vi": "đồ dùng công cộng ngoài phố",
+      "en": "street furniture",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Renuevan el mobiliario urbano.",
+          "vi": "Họ thay ghế, đèn phố.",
+          "en": "Street furniture is being renewed."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.alumbrado",
+      "conceptId": "es-c1-alumbrado",
+      "word": "alumbrado",
+      "vi": "hệ thống chiếu sáng",
+      "en": "street lighting",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Falló el alumbrado.",
+          "vi": "Đèn đường hỏng.",
+          "en": "The street lighting failed."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.alcantarillado",
+      "conceptId": "es-c1-alcantarillado",
+      "word": "alcantarillado",
+      "vi": "hệ thống cống",
+      "en": "sewerage",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El alcantarillado es antiguo.",
+          "vi": "Cống đã cũ.",
+          "en": "The sewers are old."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.pavimento",
+      "conceptId": "es-c1-pavimento",
+      "word": "pavimento",
+      "vi": "mặt đường, mặt lát",
+      "en": "paving",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El pavimento está levantado.",
+          "vi": "Mặt đường bong.",
+          "en": "The paving is broken up."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.adoquin",
+      "conceptId": "es-c1-adoquin",
+      "word": "adoquín",
+      "vi": "đá lát đường",
+      "en": "cobblestone",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Calles de adoquines.",
+          "vi": "Phố lát đá.",
+          "en": "Cobbled streets."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.soportal",
+      "conceptId": "es-c1-soportal",
+      "word": "soportal",
+      "vi": "hiên vòm trước nhà",
+      "en": "arcade, portico",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Nos refugiamos en los soportales.",
+          "vi": "Chúng tôi trú dưới hiên vòm.",
+          "en": "We sheltered in the arcades."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.boveda",
+      "conceptId": "es-c1-boveda",
+      "word": "bóveda",
+      "vi": "trần vòm",
+      "en": "vault",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La bóveda es de piedra.",
+          "vi": "Trần vòm bằng đá.",
+          "en": "The vault is stone."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.arco",
+      "conceptId": "es-c1-arco",
+      "word": "arco",
+      "vi": "vòm, cung",
+      "en": "arch, bow",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Pasamos bajo un arco.",
+          "vi": "Đi dưới một cổng vòm.",
+          "en": "We walked under an arch."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.promotor",
+      "conceptId": "es-c1-promotor",
+      "word": "promotor",
+      "vi": "nhà đầu tư dự án; người cổ vũ",
+      "en": "developer; promoter",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El promotor quebró.",
+          "vi": "Chủ đầu tư phá sản.",
+          "en": "The developer went bust."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.recalificacion",
+      "conceptId": "es-c1-recalificacion",
+      "word": "recalificación",
+      "vi": "chuyển mục đích đất",
+      "en": "rezoning",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La recalificación fue polémica.",
+          "vi": "Việc đổi quy hoạch gây cãi.",
+          "en": "The rezoning was controversial."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.gentrificacion",
+      "conceptId": "es-c1-gentrificacion",
+      "word": "gentrificación",
+      "vi": "quý tộc hóa khu phố",
+      "en": "gentrification",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La gentrificación expulsa vecinos.",
+          "vi": "Quý tộc hóa đẩy dân đi.",
+          "en": "Gentrification drives residents out."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.hacinamiento",
+      "conceptId": "es-c1-hacinamiento",
+      "word": "hacinamiento",
+      "vi": "chen chúc quá tải",
+      "en": "overcrowding",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Hay hacinamiento en los pisos.",
+          "vi": "Căn hộ chật chội quá tải.",
+          "en": "The flats are overcrowded."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.peatonalizacion",
+      "conceptId": "es-c1-peatonalizacion",
+      "word": "peatonalización",
+      "vi": "chuyển thành phố đi bộ",
+      "en": "pedestrianisation",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La peatonalización revive el centro.",
+          "vi": "Phố đi bộ làm trung tâm sống lại.",
+          "en": "Pedestrianisation revives the centre."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.rehabilitar",
+      "conceptId": "es-c1-rehabilitar",
+      "word": "rehabilitar",
+      "vi": "cải tạo; phục hồi",
+      "en": "to renovate; rehabilitate",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Rehabilitan edificios antiguos.",
+          "vi": "Họ tu sửa nhà cổ.",
+          "en": "They are renovating old buildings."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "rehabilito",
+          "rehabilitas",
+          "rehabilita",
+          "rehabilitamos",
+          "rehabilitáis",
+          "rehabilitan"
+        ],
+        "indefinido": [
+          "rehabilité",
+          "rehabilitaste",
+          "rehabilitó",
+          "rehabilitamos",
+          "rehabilitasteis",
+          "rehabilitaron"
+        ],
+        "imperfecto": [
+          "rehabilitaba",
+          "rehabilitabas",
+          "rehabilitaba",
+          "rehabilitábamos",
+          "rehabilitabais",
+          "rehabilitaban"
+        ],
+        "perfecto": [
+          "he rehabilitado",
+          "has rehabilitado",
+          "ha rehabilitado",
+          "hemos rehabilitado",
+          "habéis rehabilitado",
+          "han rehabilitado"
+        ],
+        "futuro": [
+          "rehabilitaré",
+          "rehabilitarás",
+          "rehabilitará",
+          "rehabilitaremos",
+          "rehabilitaréis",
+          "rehabilitarán"
+        ],
+        "condicional": [
+          "rehabilitaría",
+          "rehabilitarías",
+          "rehabilitaría",
+          "rehabilitaríamos",
+          "rehabilitaríais",
+          "rehabilitarían"
+        ],
+        "subjuntivo": [
+          "rehabilite",
+          "rehabilites",
+          "rehabilite",
+          "rehabilitemos",
+          "rehabilitéis",
+          "rehabiliten"
+        ],
+        "imperfecto de subjuntivo": [
+          "rehabilitara",
+          "rehabilitaras",
+          "rehabilitara",
+          "rehabilitáramos",
+          "rehabilitarais",
+          "rehabilitaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera rehabilitado",
+          "hubieras rehabilitado",
+          "hubiera rehabilitado",
+          "hubiéramos rehabilitado",
+          "hubierais rehabilitado",
+          "hubieran rehabilitado"
+        ],
+        "condicional compuesto": [
+          "habría rehabilitado",
+          "habrías rehabilitado",
+          "habría rehabilitado",
+          "habríamos rehabilitado",
+          "habríais rehabilitado",
+          "habrían rehabilitado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.demoler",
+      "conceptId": "es-c1-demoler",
+      "word": "demoler",
+      "vi": "phá dỡ",
+      "en": "to demolish",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Van a demoler el puente.",
+          "vi": "Họ sẽ phá cầu.",
+          "en": "The bridge is to be demolished."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "demuelo",
+          "demueles",
+          "demuele",
+          "demolemos",
+          "demoléis",
+          "demuelen"
+        ],
+        "indefinido": [
+          "demolí",
+          "demoliste",
+          "demolió",
+          "demolimos",
+          "demolisteis",
+          "demolieron"
+        ],
+        "imperfecto": [
+          "demolía",
+          "demolías",
+          "demolía",
+          "demolíamos",
+          "demolíais",
+          "demolían"
+        ],
+        "perfecto": [
+          "he demolido",
+          "has demolido",
+          "ha demolido",
+          "hemos demolido",
+          "habéis demolido",
+          "han demolido"
+        ],
+        "futuro": [
+          "demoleré",
+          "demolerás",
+          "demolerá",
+          "demoleremos",
+          "demoleréis",
+          "demolerán"
+        ],
+        "condicional": [
+          "demolería",
+          "demolerías",
+          "demolería",
+          "demoleríamos",
+          "demoleríais",
+          "demolerían"
+        ],
+        "subjuntivo": [
+          "demuela",
+          "demuelas",
+          "demuela",
+          "demolamos",
+          "demoláis",
+          "demuelan"
+        ],
+        "imperfecto de subjuntivo": [
+          "demoliera",
+          "demolieras",
+          "demoliera",
+          "demoliéramos",
+          "demolierais",
+          "demolieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera demolido",
+          "hubieras demolido",
+          "hubiera demolido",
+          "hubiéramos demolido",
+          "hubierais demolido",
+          "hubieran demolido"
+        ],
+        "condicional compuesto": [
+          "habría demolido",
+          "habrías demolido",
+          "habría demolido",
+          "habríamos demolido",
+          "habríais demolido",
+          "habrían demolido"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.erigir",
+      "conceptId": "es-c1-erigir",
+      "word": "erigir",
+      "vi": "dựng lên",
+      "en": "to erect",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Erigieron un monumento.",
+          "vi": "Họ dựng tượng đài.",
+          "en": "They erected a monument."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "irijo",
+          "iriges",
+          "irige",
+          "erigimos",
+          "erigís",
+          "irigen"
+        ],
+        "indefinido": [
+          "erigí",
+          "erigiste",
+          "irigió",
+          "erigimos",
+          "erigisteis",
+          "irigieron"
+        ],
+        "imperfecto": [
+          "erigía",
+          "erigías",
+          "erigía",
+          "erigíamos",
+          "erigíais",
+          "erigían"
+        ],
+        "perfecto": [
+          "he erigido",
+          "has erigido",
+          "ha erigido",
+          "hemos erigido",
+          "habéis erigido",
+          "han erigido"
+        ],
+        "futuro": [
+          "erigiré",
+          "erigirás",
+          "erigirá",
+          "erigiremos",
+          "erigiréis",
+          "erigirán"
+        ],
+        "condicional": [
+          "erigiría",
+          "erigirías",
+          "erigiría",
+          "erigiríamos",
+          "erigiríais",
+          "erigirían"
+        ],
+        "subjuntivo": [
+          "irija",
+          "irijas",
+          "irija",
+          "irijamos",
+          "irijáis",
+          "irijan"
+        ],
+        "imperfecto de subjuntivo": [
+          "irigiera",
+          "irigieras",
+          "irigiera",
+          "irigiéramos",
+          "irigierais",
+          "irigieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera erigido",
+          "hubieras erigido",
+          "hubiera erigido",
+          "hubiéramos erigido",
+          "hubierais erigido",
+          "hubieran erigido"
+        ],
+        "condicional compuesto": [
+          "habría erigido",
+          "habrías erigido",
+          "habría erigido",
+          "habríamos erigido",
+          "habríais erigido",
+          "habrían erigido"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.peatonalizar",
+      "conceptId": "es-c1-peatonalizar",
+      "word": "peatonalizar",
+      "vi": "chuyển thành đường đi bộ",
+      "en": "to pedestrianise",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Peatonalizaron la calle.",
+          "vi": "Con phố thành phố đi bộ.",
+          "en": "The street was pedestrianised."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "peatonalizo",
+          "peatonalizas",
+          "peatonaliza",
+          "peatonalizamos",
+          "peatonalizáis",
+          "peatonalizan"
+        ],
+        "indefinido": [
+          "peatonalicé",
+          "peatonalizaste",
+          "peatonalizó",
+          "peatonalizamos",
+          "peatonalizasteis",
+          "peatonalizaron"
+        ],
+        "imperfecto": [
+          "peatonalizaba",
+          "peatonalizabas",
+          "peatonalizaba",
+          "peatonalizábamos",
+          "peatonalizabais",
+          "peatonalizaban"
+        ],
+        "perfecto": [
+          "he peatonalizado",
+          "has peatonalizado",
+          "ha peatonalizado",
+          "hemos peatonalizado",
+          "habéis peatonalizado",
+          "han peatonalizado"
+        ],
+        "futuro": [
+          "peatonalizaré",
+          "peatonalizarás",
+          "peatonalizará",
+          "peatonalizaremos",
+          "peatonalizaréis",
+          "peatonalizarán"
+        ],
+        "condicional": [
+          "peatonalizaría",
+          "peatonalizarías",
+          "peatonalizaría",
+          "peatonalizaríamos",
+          "peatonalizaríais",
+          "peatonalizarían"
+        ],
+        "subjuntivo": [
+          "peatonalice",
+          "peatonalices",
+          "peatonalice",
+          "peatonalicemos",
+          "peatonalicéis",
+          "peatonalicen"
+        ],
+        "imperfecto de subjuntivo": [
+          "peatonalizara",
+          "peatonalizaras",
+          "peatonalizara",
+          "peatonalizáramos",
+          "peatonalizarais",
+          "peatonalizaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera peatonalizado",
+          "hubieras peatonalizado",
+          "hubiera peatonalizado",
+          "hubiéramos peatonalizado",
+          "hubierais peatonalizado",
+          "hubieran peatonalizado"
+        ],
+        "condicional compuesto": [
+          "habría peatonalizado",
+          "habrías peatonalizado",
+          "habría peatonalizado",
+          "habríamos peatonalizado",
+          "habríais peatonalizado",
+          "habrían peatonalizado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.urbanizar",
+      "conceptId": "es-c1-urbanizar",
+      "word": "urbanizar",
+      "vi": "đô thị hóa đất",
+      "en": "to develop (land)",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Quieren urbanizar la huerta.",
+          "vi": "Họ muốn xây trên vườn.",
+          "en": "They want to build over the farmland."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "urbanizo",
+          "urbanizas",
+          "urbaniza",
+          "urbanizamos",
+          "urbanizáis",
+          "urbanizan"
+        ],
+        "indefinido": [
+          "urbanicé",
+          "urbanizaste",
+          "urbanizó",
+          "urbanizamos",
+          "urbanizasteis",
+          "urbanizaron"
+        ],
+        "imperfecto": [
+          "urbanizaba",
+          "urbanizabas",
+          "urbanizaba",
+          "urbanizábamos",
+          "urbanizabais",
+          "urbanizaban"
+        ],
+        "perfecto": [
+          "he urbanizado",
+          "has urbanizado",
+          "ha urbanizado",
+          "hemos urbanizado",
+          "habéis urbanizado",
+          "han urbanizado"
+        ],
+        "futuro": [
+          "urbanizaré",
+          "urbanizarás",
+          "urbanizará",
+          "urbanizaremos",
+          "urbanizaréis",
+          "urbanizarán"
+        ],
+        "condicional": [
+          "urbanizaría",
+          "urbanizarías",
+          "urbanizaría",
+          "urbanizaríamos",
+          "urbanizaríais",
+          "urbanizarían"
+        ],
+        "subjuntivo": [
+          "urbanice",
+          "urbanices",
+          "urbanice",
+          "urbanicemos",
+          "urbanicéis",
+          "urbanicen"
+        ],
+        "imperfecto de subjuntivo": [
+          "urbanizara",
+          "urbanizaras",
+          "urbanizara",
+          "urbanizáramos",
+          "urbanizarais",
+          "urbanizaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera urbanizado",
+          "hubieras urbanizado",
+          "hubiera urbanizado",
+          "hubiéramos urbanizado",
+          "hubierais urbanizado",
+          "hubieran urbanizado"
+        ],
+        "condicional compuesto": [
+          "habría urbanizado",
+          "habrías urbanizado",
+          "habría urbanizado",
+          "habríamos urbanizado",
+          "habríais urbanizado",
+          "habrían urbanizado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.masificar",
+      "conceptId": "es-c1-masificar",
+      "word": "masificar",
+      "vi": "làm quá đông",
+      "en": "to overcrowd",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El turismo masifica el barrio.",
+          "vi": "Du lịch làm khu phố đông nghẹt.",
+          "en": "Tourism swamps the neighbourhood."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "masifico",
+          "masificas",
+          "masifica",
+          "masificamos",
+          "masificáis",
+          "masifican"
+        ],
+        "indefinido": [
+          "masifiqué",
+          "masificaste",
+          "masificó",
+          "masificamos",
+          "masificasteis",
+          "masificaron"
+        ],
+        "imperfecto": [
+          "masificaba",
+          "masificabas",
+          "masificaba",
+          "masificábamos",
+          "masificabais",
+          "masificaban"
+        ],
+        "perfecto": [
+          "he masificado",
+          "has masificado",
+          "ha masificado",
+          "hemos masificado",
+          "habéis masificado",
+          "han masificado"
+        ],
+        "futuro": [
+          "masificaré",
+          "masificarás",
+          "masificará",
+          "masificaremos",
+          "masificaréis",
+          "masificarán"
+        ],
+        "condicional": [
+          "masificaría",
+          "masificarías",
+          "masificaría",
+          "masificaríamos",
+          "masificaríais",
+          "masificarían"
+        ],
+        "subjuntivo": [
+          "masifique",
+          "masifiques",
+          "masifique",
+          "masifiquemos",
+          "masifiquéis",
+          "masifiquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "masificara",
+          "masificaras",
+          "masificara",
+          "masificáramos",
+          "masificarais",
+          "masificaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera masificado",
+          "hubieras masificado",
+          "hubiera masificado",
+          "hubiéramos masificado",
+          "hubierais masificado",
+          "hubieran masificado"
+        ],
+        "condicional compuesto": [
+          "habría masificado",
+          "habrías masificado",
+          "habría masificado",
+          "habríamos masificado",
+          "habríais masificado",
+          "habrían masificado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.emplazar",
+      "conceptId": "es-c1-emplazar",
+      "word": "emplazar",
+      "vi": "đặt ở vị trí; triệu tập",
+      "en": "to site; to summon",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Emplazaron la estación al norte.",
+          "vi": "Đặt ga ở phía bắc.",
+          "en": "The station was sited to the north."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "emplazo",
+          "emplazas",
+          "emplaza",
+          "emplazamos",
+          "emplazáis",
+          "emplazan"
+        ],
+        "indefinido": [
+          "emplacé",
+          "emplazaste",
+          "emplazó",
+          "emplazamos",
+          "emplazasteis",
+          "emplazaron"
+        ],
+        "imperfecto": [
+          "emplazaba",
+          "emplazabas",
+          "emplazaba",
+          "emplazábamos",
+          "emplazabais",
+          "emplazaban"
+        ],
+        "perfecto": [
+          "he emplazado",
+          "has emplazado",
+          "ha emplazado",
+          "hemos emplazado",
+          "habéis emplazado",
+          "han emplazado"
+        ],
+        "futuro": [
+          "emplazaré",
+          "emplazarás",
+          "emplazará",
+          "emplazaremos",
+          "emplazaréis",
+          "emplazarán"
+        ],
+        "condicional": [
+          "emplazaría",
+          "emplazarías",
+          "emplazaría",
+          "emplazaríamos",
+          "emplazaríais",
+          "emplazarían"
+        ],
+        "subjuntivo": [
+          "emplace",
+          "emplaces",
+          "emplace",
+          "emplacemos",
+          "emplacéis",
+          "emplacen"
+        ],
+        "imperfecto de subjuntivo": [
+          "emplazara",
+          "emplazaras",
+          "emplazara",
+          "emplazáramos",
+          "emplazarais",
+          "emplazaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera emplazado",
+          "hubieras emplazado",
+          "hubiera emplazado",
+          "hubiéramos emplazado",
+          "hubierais emplazado",
+          "hubieran emplazado"
+        ],
+        "condicional compuesto": [
+          "habría emplazado",
+          "habrías emplazado",
+          "habría emplazado",
+          "habríamos emplazado",
+          "habríais emplazado",
+          "habrían emplazado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.vertebrar",
+      "conceptId": "es-c1-vertebrar",
+      "word": "vertebrar",
+      "vi": "làm trục liên kết",
+      "en": "to structure, hold together",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La avenida vertebra la ciudad.",
+          "vi": "Đại lộ là xương sống thành phố.",
+          "en": "The avenue structures the city."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "vertebro",
+          "vertebras",
+          "vertebra",
+          "vertebramos",
+          "vertebráis",
+          "vertebran"
+        ],
+        "indefinido": [
+          "vertebré",
+          "vertebraste",
+          "vertebró",
+          "vertebramos",
+          "vertebrasteis",
+          "vertebraron"
+        ],
+        "imperfecto": [
+          "vertebraba",
+          "vertebrabas",
+          "vertebraba",
+          "vertebrábamos",
+          "vertebrabais",
+          "vertebraban"
+        ],
+        "perfecto": [
+          "he vertebrado",
+          "has vertebrado",
+          "ha vertebrado",
+          "hemos vertebrado",
+          "habéis vertebrado",
+          "han vertebrado"
+        ],
+        "futuro": [
+          "vertebraré",
+          "vertebrarás",
+          "vertebrará",
+          "vertebraremos",
+          "vertebraréis",
+          "vertebrarán"
+        ],
+        "condicional": [
+          "vertebraría",
+          "vertebrarías",
+          "vertebraría",
+          "vertebraríamos",
+          "vertebraríais",
+          "vertebrarían"
+        ],
+        "subjuntivo": [
+          "vertebre",
+          "vertebres",
+          "vertebre",
+          "vertebremos",
+          "vertebréis",
+          "vertebren"
+        ],
+        "imperfecto de subjuntivo": [
+          "vertebrara",
+          "vertebraras",
+          "vertebrara",
+          "vertebráramos",
+          "vertebrarais",
+          "vertebraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera vertebrado",
+          "hubieras vertebrado",
+          "hubiera vertebrado",
+          "hubiéramos vertebrado",
+          "hubierais vertebrado",
+          "hubieran vertebrado"
+        ],
+        "condicional compuesto": [
+          "habría vertebrado",
+          "habrías vertebrado",
+          "habría vertebrado",
+          "habríamos vertebrado",
+          "habríais vertebrado",
+          "habrían vertebrado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.senyorial",
+      "conceptId": "es-c1-senyorial",
+      "word": "señorial",
+      "vi": "bề thế, quý phái",
+      "en": "stately",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Una casa señorial.",
+          "vi": "Dinh thự bề thế.",
+          "en": "A stately house."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.colindante",
+      "conceptId": "es-c1-colindante",
+      "word": "colindante",
+      "vi": "liền kề",
+      "en": "adjoining",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El solar colindante.",
+          "vi": "Lô đất bên cạnh.",
+          "en": "The adjoining plot."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.diafano",
+      "conceptId": "es-c1-diafano",
+      "word": "diáfano",
+      "vi": "thoáng, không vách ngăn",
+      "en": "open-plan, clear",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es una planta diáfana.",
+          "vi": "Mặt sàn thông thoáng.",
+          "en": "It's an open-plan floor."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.decrepito",
+      "conceptId": "es-c1-decrepito",
+      "word": "decrépito",
+      "vi": "mục nát",
+      "en": "decrepit",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un caserón decrépito.",
+          "vi": "Căn nhà lớn mục nát.",
+          "en": "A decrepit old house."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.emblematico",
+      "conceptId": "es-c1-emblematico",
+      "word": "emblemático",
+      "vi": "mang tính biểu tượng",
+      "en": "emblematic",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es un edificio emblemático.",
+          "vi": "Công trình biểu tượng.",
+          "en": "It is a landmark building."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.vecindad",
+      "conceptId": "es-c1-vecindad",
+      "word": "vecindad",
+      "vi": "tình láng giềng; vùng lân cận",
+      "en": "neighbourhood, vicinity",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Hay buena vecindad.",
+          "vi": "Láng giềng hòa thuận.",
+          "en": "There is good neighbourliness."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c1.g.donde-adonde",
+      "title": {
+        "vi": "Quan hệ chỉ nơi chốn và cách thức",
+        "en": "Relatives of place and manner"
+      },
+      "pattern": "donde, adonde, por donde, desde donde, tal como",
+      "explain": {
+        "vi": "Chọn giới từ theo động từ của mệnh đề phụ.",
+        "en": "The preposition follows the verb in the relative clause."
+      },
+      "examples": [
+        {
+          "text": "El barrio por donde paseo.",
+          "vi": "Khu phố tôi hay dạo qua.",
+          "en": "The area I stroll through."
+        },
+        {
+          "text": "El mirador desde donde se ve todo.",
+          "vi": "Đài ngắm nơi thấy hết.",
+          "en": "The viewpoint from which you see everything."
+        },
+        {
+          "text": "La plaza adonde vamos.",
+          "vi": "Quảng trường ta đang đến.",
+          "en": "The square we are going to."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "El puente",
+          "after": "cruzo está cerrado.",
+          "answer": "por donde",
+          "options": [
+            "donde",
+            "por donde",
+            "adonde"
+          ],
+          "vi": "Cây cầu tôi đi qua đã đóng.",
+          "en": "The bridge I cross is closed."
+        },
+        {
+          "type": "cloze",
+          "before": "La torre",
+          "after": "se divisa el mar.",
+          "answer": "desde la que",
+          "options": [
+            "la que",
+            "desde la que",
+            "cuya"
+          ],
+          "vi": "Tháp nơi nhìn thấy biển.",
+          "en": "The tower from which the sea can be seen."
+        },
+        {
+          "type": "cloze",
+          "before": "Lo rehabilitaron tal",
+          "after": "era.",
+          "answer": "como",
+          "options": [
+            "como",
+            "cual de",
+            "que"
+          ],
+          "vi": "Phục chế đúng như cũ.",
+          "en": "They restored it just as it was."
+        },
+        {
+          "type": "order",
+          "text": "No hay plaza donde sentarse a la sombra.",
+          "vi": "Không có quảng trường nào ngồi bóng mát.",
+          "en": "There is no square where you can sit in the shade."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.lejos-de",
+      "title": {
+        "vi": "lejos de, en vez de, más que",
+        "en": "Contrasting alternatives"
+      },
+      "pattern": "lejos de + inf; más que + inf; antes que + inf",
+      "explain": {
+        "vi": "lejos de mejorar = chẳng những không cải thiện.",
+        "en": "Far from; rather than."
+      },
+      "examples": [
+        {
+          "text": "Lejos de resolverlo, lo agravó.",
+          "vi": "Không những không giải quyết mà còn làm nặng thêm.",
+          "en": "Far from solving it, he made it worse."
+        },
+        {
+          "text": "Antes que demoler, rehabilitemos.",
+          "vi": "Cải tạo còn hơn phá.",
+          "en": "Let's renovate rather than demolish."
+        },
+        {
+          "text": "Más que una casa, es un palacio.",
+          "vi": "Chẳng phải nhà mà là cung điện.",
+          "en": "It's more a palace than a house."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "de bajar, los alquileres suben.",
+          "answer": "Lejos",
+          "options": [
+            "Lejos",
+            "Antes",
+            "Fuera"
+          ],
+          "vi": "Chẳng những không giảm, tiền thuê còn tăng.",
+          "en": "Far from falling, rents are rising."
+        },
+        {
+          "type": "cloze",
+          "before": "Antes",
+          "after": "vender, prefiere arreglarlo.",
+          "answer": "que",
+          "options": [
+            "que",
+            "de que",
+            "a"
+          ],
+          "vi": "Thà sửa còn hơn bán.",
+          "en": "He would rather fix it than sell."
+        },
+        {
+          "type": "cloze",
+          "before": "Más que",
+          "after": ", es un estruendo.",
+          "answer": "ruido",
+          "options": [
+            "ruido",
+            "el ruido de",
+            "ruidoso de"
+          ],
+          "vi": "Không chỉ ồn mà là ầm ầm.",
+          "en": "It's not so much noise as a din."
+        },
+        {
+          "type": "order",
+          "text": "Lejos de molestarse, agradeció la crítica.",
+          "vi": "Không bực mà còn cảm ơn lời phê.",
+          "en": "Far from taking offence, she welcomed the criticism."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.reciprocidad",
+      "title": {
+        "vi": "Tương hỗ và nhấn mạnh",
+        "en": "Reciprocal forms"
+      },
+      "pattern": "el uno al otro, entre sí, mutuamente",
+      "explain": {
+        "vi": "Làm rõ nghĩa \"lẫn nhau\" khi dùng se, nos.",
+        "en": "Clarifies reciprocal se."
+      },
+      "examples": [
+        {
+          "text": "Los vecinos se ayudan entre sí.",
+          "vi": "Láng giềng giúp lẫn nhau.",
+          "en": "The neighbours help one another."
+        },
+        {
+          "text": "Se miraron el uno al otro.",
+          "vi": "Hai người nhìn nhau.",
+          "en": "They looked at each other."
+        },
+        {
+          "text": "Se respetan mutuamente.",
+          "vi": "Họ tôn trọng nhau.",
+          "en": "They respect each other."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Se culpan el uno",
+          "after": "otro.",
+          "answer": "al",
+          "options": [
+            "al",
+            "del",
+            "el"
+          ],
+          "vi": "Họ đổ lỗi cho nhau.",
+          "en": "They blame each other."
+        },
+        {
+          "type": "cloze",
+          "before": "Las dos calles se comunican entre",
+          "after": ".",
+          "answer": "sí",
+          "options": [
+            "sí",
+            "ellos",
+            "se"
+          ],
+          "vi": "Hai phố thông nhau.",
+          "en": "The two streets connect with each other."
+        },
+        {
+          "type": "cloze",
+          "before": "Nos felicitamos",
+          "after": ".",
+          "answer": "mutuamente",
+          "options": [
+            "mutuamente",
+            "mutuo",
+            "ambos de"
+          ],
+          "vi": "Chúng tôi chúc mừng nhau.",
+          "en": "We congratulated each other."
+        },
+        {
+          "type": "order",
+          "text": "Los edificios se dan sombra unos a otros.",
+          "vi": "Các tòa nhà che bóng cho nhau.",
+          "en": "The buildings shade one another."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c1.r.barrio",
+      "title": {
+        "vi": "Khu phố đổi thay",
+        "en": "A neighbourhood transformed"
+      },
+      "lines": [
+        {
+          "text": "Hace quince años nadie quería instalarse en el casco antiguo: las casas se caían y el alumbrado apenas funcionaba.",
+          "vi": "Mười lăm năm trước không ai muốn ở phố cổ: nhà sắp đổ, đèn đường chập chờn.",
+          "en": "Fifteen years ago no one wanted to settle in the old town: houses were falling down and the lighting barely worked."
+        },
+        {
+          "text": "La rehabilitación y la peatonalización le devolvieron la vida.",
+          "vi": "Cải tạo và làm phố đi bộ trả lại sức sống.",
+          "en": "Renovation and pedestrianisation brought it back to life."
+        },
+        {
+          "text": "Sin embargo, con los cafés de moda llegaron los alquileres desorbitados.",
+          "vi": "Thế nhưng cùng quán xá thời thượng là tiền thuê cắt cổ.",
+          "en": "But along with the trendy cafés came exorbitant rents."
+        },
+        {
+          "text": "Muchos de quienes resistieron los años duros se han tenido que marchar al extrarradio.",
+          "vi": "Nhiều người từng bám trụ qua năm khó nay phải ra ngoại thành.",
+          "en": "Many who stuck it out through the hard years have had to move to the suburbs."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Điều gì trả lại sức sống?",
+            "en": "What revived the area?"
+          },
+          "options": [
+            {
+              "vi": "Cải tạo và phố đi bộ",
+              "en": "Renovation and pedestrianisation"
+            },
+            {
+              "vi": "Một nhà máy",
+              "en": "A factory"
+            },
+            {
+              "vi": "Một sân bay",
+              "en": "An airport"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Hệ quả tiêu cực là gì?",
+            "en": "What was the downside?"
+          },
+          "options": [
+            {
+              "vi": "Dân cũ phải rời đi",
+              "en": "Long-time residents had to leave"
+            },
+            {
+              "vi": "Tội phạm tăng",
+              "en": "More crime"
+            },
+            {
+              "vi": "Quán đóng cửa",
+              "en": "Cafés closed"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

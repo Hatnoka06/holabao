@@ -71,3 +71,4 @@
 - Tiếng TBN B2 Unit 24–26 (tranh luận/bài luận, thành ngữ, thay đổi): needsReview.
 - Tiếng TBN B2 Unit 27–28 (tả đồ vật, động tác): B2 = 28 Unit, 1.398 từ, tích lũy A1–B2 = 3.842 (mục tiêu SPEC khoảng 4.000, còn thiếu khoảng 160). Danh sách từ tự chọn, chưa đối chiếu PCIC/DELE; needsReview.
 - Tiếng TBN C1 Unit 1–4 (hùng biện, lãnh đạo, triết học, khoa học đời sống): needsReview. SPEC không ghi số từ mục tiêu cho C1.
+- Tiếng TBN C1 Unit 5–8 (kinh tế, tư pháp, tâm lý, đô thị): needsReview.

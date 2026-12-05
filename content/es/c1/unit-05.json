@@ -1,0 +1,1600 @@
+{
+  "id": "es.c1.u05",
+  "lang": "es",
+  "level": "C1",
+  "unit": 5,
+  "title": {
+    "vi": "Kinh tế vĩ mô và toàn cầu hóa",
+    "en": "Macroeconomics and globalisation"
+  },
+  "words": [
+    {
+      "id": "es.c1.globalizacion",
+      "conceptId": "es-c1-globalizacion",
+      "word": "globalización",
+      "vi": "toàn cầu hóa",
+      "en": "globalisation",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La globalización es imparable.",
+          "vi": "Toàn cầu hóa khó đảo ngược.",
+          "en": "Globalisation is unstoppable."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.coyuntura",
+      "conceptId": "es-c1-coyuntura",
+      "word": "coyuntura",
+      "vi": "tình thế hiện thời",
+      "en": "economic situation",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La coyuntura es favorable.",
+          "vi": "Tình thế đang thuận.",
+          "en": "The current climate is favourable."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.tejido-productivo",
+      "conceptId": "es-c1-tejido-productivo",
+      "word": "tejido productivo",
+      "vi": "hệ thống sản xuất",
+      "en": "productive fabric",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Hay que proteger el tejido productivo.",
+          "vi": "Phải bảo vệ nền sản xuất.",
+          "en": "The productive base must be protected."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.deslocalizacion",
+      "conceptId": "es-c1-deslocalizacion",
+      "word": "deslocalización",
+      "vi": "chuyển sản xuất ra nước ngoài",
+      "en": "offshoring",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La deslocalización destruye empleo.",
+          "vi": "Chuyển xưởng đi làm mất việc.",
+          "en": "Offshoring destroys jobs."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.proteccionismo",
+      "conceptId": "es-c1-proteccionismo",
+      "word": "proteccionismo",
+      "vi": "chủ nghĩa bảo hộ",
+      "en": "protectionism",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Resurge el proteccionismo.",
+          "vi": "Bảo hộ trỗi dậy.",
+          "en": "Protectionism is resurging."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.librecambio",
+      "conceptId": "es-c1-librecambio",
+      "word": "librecambio",
+      "vi": "tự do mậu dịch",
+      "en": "free trade",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Defienden el librecambio.",
+          "vi": "Họ bênh tự do thương mại.",
+          "en": "They defend free trade."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.volatilidad",
+      "conceptId": "es-c1-volatilidad",
+      "word": "volatilidad",
+      "vi": "độ biến động",
+      "en": "volatility",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La volatilidad asusta.",
+          "vi": "Biến động làm sợ.",
+          "en": "Volatility is frightening."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.liquidez",
+      "conceptId": "es-c1-liquidez",
+      "word": "liquidez",
+      "vi": "tính thanh khoản",
+      "en": "liquidity",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La empresa carece de liquidez.",
+          "vi": "Công ty thiếu thanh khoản.",
+          "en": "The firm lacks liquidity."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.endeudamiento",
+      "conceptId": "es-c1-endeudamiento",
+      "word": "endeudamiento",
+      "vi": "mức nợ",
+      "en": "indebtedness",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El endeudamiento es excesivo.",
+          "vi": "Nợ quá cao.",
+          "en": "Debt levels are excessive."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.austeridad",
+      "conceptId": "es-c1-austeridad",
+      "word": "austeridad",
+      "vi": "thắt lưng buộc bụng",
+      "en": "austerity",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Se impuso la austeridad.",
+          "vi": "Chính sách khắc khổ được áp.",
+          "en": "Austerity was imposed."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.recorte",
+      "conceptId": "es-c1-recorte",
+      "word": "recorte",
+      "vi": "sự cắt giảm; mẩu cắt",
+      "en": "cut; cutting",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Protestan contra los recortes.",
+          "vi": "Họ phản đối cắt giảm.",
+          "en": "They protest against the cuts."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.gravamen",
+      "conceptId": "es-c1-gravamen",
+      "word": "gravamen",
+      "vi": "khoản thuế, gánh",
+      "en": "levy, tax",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Crean un nuevo gravamen.",
+          "vi": "Đặt khoản thuế mới.",
+          "en": "A new levy is being created."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.evasion-fiscal",
+      "conceptId": "es-c1-evasion-fiscal",
+      "word": "evasión fiscal",
+      "vi": "trốn thuế",
+      "en": "tax evasion",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Combaten la evasión fiscal.",
+          "vi": "Họ chống trốn thuế.",
+          "en": "They fight tax evasion."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.paraiso-fiscal",
+      "conceptId": "es-c1-paraiso-fiscal",
+      "word": "paraíso fiscal",
+      "vi": "thiên đường thuế",
+      "en": "tax haven",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Tenía cuentas en un paraíso fiscal.",
+          "vi": "Có tài khoản ở thiên đường thuế.",
+          "en": "He had accounts in a tax haven."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.burbuja",
+      "conceptId": "es-c1-burbuja",
+      "word": "burbuja",
+      "vi": "bong bóng",
+      "en": "bubble",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Estalló la burbuja inmobiliaria.",
+          "vi": "Bong bóng nhà đất vỡ.",
+          "en": "The property bubble burst."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.especulacion",
+      "conceptId": "es-c1-especulacion",
+      "word": "especulación",
+      "vi": "đầu cơ; suy đoán",
+      "en": "speculation",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La especulación infla los precios.",
+          "vi": "Đầu cơ thổi giá.",
+          "en": "Speculation inflates prices."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.monopolio",
+      "conceptId": "es-c1-monopolio",
+      "word": "monopolio",
+      "vi": "độc quyền",
+      "en": "monopoly",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Rompieron el monopolio.",
+          "vi": "Họ phá thế độc quyền.",
+          "en": "The monopoly was broken."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.oligopolio",
+      "conceptId": "es-c1-oligopolio",
+      "word": "oligopolio",
+      "vi": "độc quyền nhóm",
+      "en": "oligopoly",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El sector es un oligopolio.",
+          "vi": "Ngành bị vài hãng thao túng.",
+          "en": "The sector is an oligopoly."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.patrimonio-neto",
+      "conceptId": "es-c1-patrimonio-neto",
+      "word": "patrimonio neto",
+      "vi": "giá trị tài sản ròng",
+      "en": "net worth",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Su patrimonio neto creció.",
+          "vi": "Tài sản ròng tăng.",
+          "en": "His net worth grew."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.plusvalia",
+      "conceptId": "es-c1-plusvalia",
+      "word": "plusvalía",
+      "vi": "lãi vốn; giá trị thặng dư",
+      "en": "capital gain",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Obtuvo una plusvalía.",
+          "vi": "Anh thu lãi vốn.",
+          "en": "He made a capital gain."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.morosidad",
+      "conceptId": "es-c1-morosidad",
+      "word": "morosidad",
+      "vi": "nợ quá hạn",
+      "en": "bad debt, arrears",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La morosidad baja.",
+          "vi": "Nợ xấu giảm.",
+          "en": "Arrears are falling."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.reestructuracion",
+      "conceptId": "es-c1-reestructuracion",
+      "word": "reestructuración",
+      "vi": "tái cơ cấu",
+      "en": "restructuring",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Anunciaron una reestructuración.",
+          "vi": "Họ thông báo tái cơ cấu.",
+          "en": "A restructuring was announced."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.desaceleracion",
+      "conceptId": "es-c1-desaceleracion",
+      "word": "desaceleración",
+      "vi": "sự chậm lại",
+      "en": "slowdown",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Hay una desaceleración.",
+          "vi": "Kinh tế chậm lại.",
+          "en": "There is a slowdown."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.repunte",
+      "conceptId": "es-c1-repunte",
+      "word": "repunte",
+      "vi": "đợt tăng trở lại",
+      "en": "upturn",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Se prevé un repunte.",
+          "vi": "Dự báo phục hồi.",
+          "en": "An upturn is forecast."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.desplome",
+      "conceptId": "es-c1-desplome",
+      "word": "desplome",
+      "vi": "cú sụp",
+      "en": "collapse, crash",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El desplome de la bolsa.",
+          "vi": "Cú sập sàn chứng khoán.",
+          "en": "The stock market crash."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.rescate-financiero",
+      "conceptId": "es-c1-rescate-financiero",
+      "word": "rescate financiero",
+      "vi": "gói giải cứu",
+      "en": "bailout",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Pidieron un rescate financiero.",
+          "vi": "Họ xin giải cứu.",
+          "en": "They asked for a bailout."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.embargo",
+      "conceptId": "es-c1-embargo",
+      "word": "embargo",
+      "vi": "tịch biên; cấm vận",
+      "en": "seizure; embargo",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Pesa un embargo sobre la cuenta.",
+          "vi": "Tài khoản bị phong tỏa.",
+          "en": "The account has been seized."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.gravar",
+      "conceptId": "es-c1-gravar",
+      "word": "gravar",
+      "vi": "đánh thuế",
+      "en": "to tax, levy",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Gravan el tabaco.",
+          "vi": "Họ đánh thuế thuốc lá.",
+          "en": "Tobacco is taxed."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "gravo",
+          "gravas",
+          "grava",
+          "gravamos",
+          "graváis",
+          "gravan"
+        ],
+        "indefinido": [
+          "gravé",
+          "gravaste",
+          "gravó",
+          "gravamos",
+          "gravasteis",
+          "gravaron"
+        ],
+        "imperfecto": [
+          "gravaba",
+          "gravabas",
+          "gravaba",
+          "gravábamos",
+          "gravabais",
+          "gravaban"
+        ],
+        "perfecto": [
+          "he gravado",
+          "has gravado",
+          "ha gravado",
+          "hemos gravado",
+          "habéis gravado",
+          "han gravado"
+        ],
+        "futuro": [
+          "gravaré",
+          "gravarás",
+          "gravará",
+          "gravaremos",
+          "gravaréis",
+          "gravarán"
+        ],
+        "condicional": [
+          "gravaría",
+          "gravarías",
+          "gravaría",
+          "gravaríamos",
+          "gravaríais",
+          "gravarían"
+        ],
+        "subjuntivo": [
+          "grave",
+          "graves",
+          "grave",
+          "gravemos",
+          "gravéis",
+          "graven"
+        ],
+        "imperfecto de subjuntivo": [
+          "gravara",
+          "gravaras",
+          "gravara",
+          "graváramos",
+          "gravarais",
+          "gravaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera gravado",
+          "hubieras gravado",
+          "hubiera gravado",
+          "hubiéramos gravado",
+          "hubierais gravado",
+          "hubieran gravado"
+        ],
+        "condicional compuesto": [
+          "habría gravado",
+          "habrías gravado",
+          "habría gravado",
+          "habríamos gravado",
+          "habríais gravado",
+          "habrían gravado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.sufragar",
+      "conceptId": "es-c1-sufragar",
+      "word": "sufragar",
+      "vi": "chi trả, đài thọ",
+      "en": "to defray",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Sufragó los gastos.",
+          "vi": "Ông đài thọ chi phí.",
+          "en": "He paid the expenses."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "sufrago",
+          "sufragas",
+          "sufraga",
+          "sufragamos",
+          "sufragáis",
+          "sufragan"
+        ],
+        "indefinido": [
+          "sufragué",
+          "sufragaste",
+          "sufragó",
+          "sufragamos",
+          "sufragasteis",
+          "sufragaron"
+        ],
+        "imperfecto": [
+          "sufragaba",
+          "sufragabas",
+          "sufragaba",
+          "sufragábamos",
+          "sufragabais",
+          "sufragaban"
+        ],
+        "perfecto": [
+          "he sufragado",
+          "has sufragado",
+          "ha sufragado",
+          "hemos sufragado",
+          "habéis sufragado",
+          "han sufragado"
+        ],
+        "futuro": [
+          "sufragaré",
+          "sufragarás",
+          "sufragará",
+          "sufragaremos",
+          "sufragaréis",
+          "sufragarán"
+        ],
+        "condicional": [
+          "sufragaría",
+          "sufragarías",
+          "sufragaría",
+          "sufragaríamos",
+          "sufragaríais",
+          "sufragarían"
+        ],
+        "subjuntivo": [
+          "sufrague",
+          "sufragues",
+          "sufrague",
+          "sufraguemos",
+          "sufraguéis",
+          "sufraguen"
+        ],
+        "imperfecto de subjuntivo": [
+          "sufragara",
+          "sufragaras",
+          "sufragara",
+          "sufragáramos",
+          "sufragarais",
+          "sufragaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera sufragado",
+          "hubieras sufragado",
+          "hubiera sufragado",
+          "hubiéramos sufragado",
+          "hubierais sufragado",
+          "hubieran sufragado"
+        ],
+        "condicional compuesto": [
+          "habría sufragado",
+          "habrías sufragado",
+          "habría sufragado",
+          "habríamos sufragado",
+          "habríais sufragado",
+          "habrían sufragado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.sanear",
+      "conceptId": "es-c1-sanear",
+      "word": "sanear",
+      "vi": "làm lành mạnh (tài chính)",
+      "en": "to clean up (finances)",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Sanearon las cuentas.",
+          "vi": "Họ chấn chỉnh sổ sách.",
+          "en": "They put the accounts in order."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "saneo",
+          "saneas",
+          "sanea",
+          "saneamos",
+          "saneáis",
+          "sanean"
+        ],
+        "indefinido": [
+          "saneé",
+          "saneaste",
+          "saneó",
+          "saneamos",
+          "saneasteis",
+          "sanearon"
+        ],
+        "imperfecto": [
+          "saneaba",
+          "saneabas",
+          "saneaba",
+          "saneábamos",
+          "saneabais",
+          "saneaban"
+        ],
+        "perfecto": [
+          "he saneado",
+          "has saneado",
+          "ha saneado",
+          "hemos saneado",
+          "habéis saneado",
+          "han saneado"
+        ],
+        "futuro": [
+          "sanearé",
+          "sanearás",
+          "saneará",
+          "sanearemos",
+          "sanearéis",
+          "sanearán"
+        ],
+        "condicional": [
+          "sanearía",
+          "sanearías",
+          "sanearía",
+          "sanearíamos",
+          "sanearíais",
+          "sanearían"
+        ],
+        "subjuntivo": [
+          "sanee",
+          "sanees",
+          "sanee",
+          "saneemos",
+          "saneéis",
+          "saneen"
+        ],
+        "imperfecto de subjuntivo": [
+          "saneara",
+          "sanearas",
+          "saneara",
+          "saneáramos",
+          "sanearais",
+          "sanearan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera saneado",
+          "hubieras saneado",
+          "hubiera saneado",
+          "hubiéramos saneado",
+          "hubierais saneado",
+          "hubieran saneado"
+        ],
+        "condicional compuesto": [
+          "habría saneado",
+          "habrías saneado",
+          "habría saneado",
+          "habríamos saneado",
+          "habríais saneado",
+          "habrían saneado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.inyectar",
+      "conceptId": "es-c1-inyectar",
+      "word": "inyectar",
+      "vi": "bơm, tiêm",
+      "en": "to inject",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Inyectaron capital.",
+          "vi": "Họ bơm vốn.",
+          "en": "Capital was injected."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "inyecto",
+          "inyectas",
+          "inyecta",
+          "inyectamos",
+          "inyectáis",
+          "inyectan"
+        ],
+        "indefinido": [
+          "inyecté",
+          "inyectaste",
+          "inyectó",
+          "inyectamos",
+          "inyectasteis",
+          "inyectaron"
+        ],
+        "imperfecto": [
+          "inyectaba",
+          "inyectabas",
+          "inyectaba",
+          "inyectábamos",
+          "inyectabais",
+          "inyectaban"
+        ],
+        "perfecto": [
+          "he inyectado",
+          "has inyectado",
+          "ha inyectado",
+          "hemos inyectado",
+          "habéis inyectado",
+          "han inyectado"
+        ],
+        "futuro": [
+          "inyectaré",
+          "inyectarás",
+          "inyectará",
+          "inyectaremos",
+          "inyectaréis",
+          "inyectarán"
+        ],
+        "condicional": [
+          "inyectaría",
+          "inyectarías",
+          "inyectaría",
+          "inyectaríamos",
+          "inyectaríais",
+          "inyectarían"
+        ],
+        "subjuntivo": [
+          "inyecte",
+          "inyectes",
+          "inyecte",
+          "inyectemos",
+          "inyectéis",
+          "inyecten"
+        ],
+        "imperfecto de subjuntivo": [
+          "inyectara",
+          "inyectaras",
+          "inyectara",
+          "inyectáramos",
+          "inyectarais",
+          "inyectaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera inyectado",
+          "hubieras inyectado",
+          "hubiera inyectado",
+          "hubiéramos inyectado",
+          "hubierais inyectado",
+          "hubieran inyectado"
+        ],
+        "condicional compuesto": [
+          "habría inyectado",
+          "habrías inyectado",
+          "habría inyectado",
+          "habríamos inyectado",
+          "habríais inyectado",
+          "habrían inyectado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.acaparar",
+      "conceptId": "es-c1-acaparar",
+      "word": "acaparar",
+      "vi": "gom, chiếm hết",
+      "en": "to hoard, monopolise",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Acaparan el mercado.",
+          "vi": "Họ thâu tóm thị trường.",
+          "en": "They corner the market."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "acaparo",
+          "acaparas",
+          "acapara",
+          "acaparamos",
+          "acaparáis",
+          "acaparan"
+        ],
+        "indefinido": [
+          "acaparé",
+          "acaparaste",
+          "acaparó",
+          "acaparamos",
+          "acaparasteis",
+          "acapararon"
+        ],
+        "imperfecto": [
+          "acaparaba",
+          "acaparabas",
+          "acaparaba",
+          "acaparábamos",
+          "acaparabais",
+          "acaparaban"
+        ],
+        "perfecto": [
+          "he acaparado",
+          "has acaparado",
+          "ha acaparado",
+          "hemos acaparado",
+          "habéis acaparado",
+          "han acaparado"
+        ],
+        "futuro": [
+          "acapararé",
+          "acapararás",
+          "acaparará",
+          "acapararemos",
+          "acapararéis",
+          "acapararán"
+        ],
+        "condicional": [
+          "acapararía",
+          "acapararías",
+          "acapararía",
+          "acapararíamos",
+          "acapararíais",
+          "acapararían"
+        ],
+        "subjuntivo": [
+          "acapare",
+          "acapares",
+          "acapare",
+          "acaparemos",
+          "acaparéis",
+          "acaparen"
+        ],
+        "imperfecto de subjuntivo": [
+          "acaparara",
+          "acapararas",
+          "acaparara",
+          "acaparáramos",
+          "acapararais",
+          "acapararan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera acaparado",
+          "hubieras acaparado",
+          "hubiera acaparado",
+          "hubiéramos acaparado",
+          "hubierais acaparado",
+          "hubieran acaparado"
+        ],
+        "condicional compuesto": [
+          "habría acaparado",
+          "habrías acaparado",
+          "habría acaparado",
+          "habríamos acaparado",
+          "habríais acaparado",
+          "habrían acaparado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.despilfarrar",
+      "conceptId": "es-c1-despilfarrar",
+      "word": "despilfarrar",
+      "vi": "phung phí",
+      "en": "to squander",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Despilfarró la herencia.",
+          "vi": "Tiêu tán gia tài.",
+          "en": "He squandered his inheritance."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "despilfarro",
+          "despilfarras",
+          "despilfarra",
+          "despilfarramos",
+          "despilfarráis",
+          "despilfarran"
+        ],
+        "indefinido": [
+          "despilfarré",
+          "despilfarraste",
+          "despilfarró",
+          "despilfarramos",
+          "despilfarrasteis",
+          "despilfarraron"
+        ],
+        "imperfecto": [
+          "despilfarraba",
+          "despilfarrabas",
+          "despilfarraba",
+          "despilfarrábamos",
+          "despilfarrabais",
+          "despilfarraban"
+        ],
+        "perfecto": [
+          "he despilfarrado",
+          "has despilfarrado",
+          "ha despilfarrado",
+          "hemos despilfarrado",
+          "habéis despilfarrado",
+          "han despilfarrado"
+        ],
+        "futuro": [
+          "despilfarraré",
+          "despilfarrarás",
+          "despilfarrará",
+          "despilfarraremos",
+          "despilfarraréis",
+          "despilfarrarán"
+        ],
+        "condicional": [
+          "despilfarraría",
+          "despilfarrarías",
+          "despilfarraría",
+          "despilfarraríamos",
+          "despilfarraríais",
+          "despilfarrarían"
+        ],
+        "subjuntivo": [
+          "despilfarre",
+          "despilfarres",
+          "despilfarre",
+          "despilfarremos",
+          "despilfarréis",
+          "despilfarren"
+        ],
+        "imperfecto de subjuntivo": [
+          "despilfarrara",
+          "despilfarraras",
+          "despilfarrara",
+          "despilfarráramos",
+          "despilfarrarais",
+          "despilfarraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera despilfarrado",
+          "hubieras despilfarrado",
+          "hubiera despilfarrado",
+          "hubiéramos despilfarrado",
+          "hubierais despilfarrado",
+          "hubieran despilfarrado"
+        ],
+        "condicional compuesto": [
+          "habría despilfarrado",
+          "habrías despilfarrado",
+          "habría despilfarrado",
+          "habríamos despilfarrado",
+          "habríais despilfarrado",
+          "habrían despilfarrado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.menoscabar",
+      "conceptId": "es-c1-menoscabar",
+      "word": "menoscabar",
+      "vi": "làm tổn hại",
+      "en": "to undermine",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Menoscaba la confianza.",
+          "vi": "Làm xói mòn lòng tin.",
+          "en": "It undermines trust."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "menoscabo",
+          "menoscabas",
+          "menoscaba",
+          "menoscabamos",
+          "menoscabáis",
+          "menoscaban"
+        ],
+        "indefinido": [
+          "menoscabé",
+          "menoscabaste",
+          "menoscabó",
+          "menoscabamos",
+          "menoscabasteis",
+          "menoscabaron"
+        ],
+        "imperfecto": [
+          "menoscababa",
+          "menoscababas",
+          "menoscababa",
+          "menoscabábamos",
+          "menoscababais",
+          "menoscababan"
+        ],
+        "perfecto": [
+          "he menoscabado",
+          "has menoscabado",
+          "ha menoscabado",
+          "hemos menoscabado",
+          "habéis menoscabado",
+          "han menoscabado"
+        ],
+        "futuro": [
+          "menoscabaré",
+          "menoscabarás",
+          "menoscabará",
+          "menoscabaremos",
+          "menoscabaréis",
+          "menoscabarán"
+        ],
+        "condicional": [
+          "menoscabaría",
+          "menoscabarías",
+          "menoscabaría",
+          "menoscabaríamos",
+          "menoscabaríais",
+          "menoscabarían"
+        ],
+        "subjuntivo": [
+          "menoscabe",
+          "menoscabes",
+          "menoscabe",
+          "menoscabemos",
+          "menoscabéis",
+          "menoscaben"
+        ],
+        "imperfecto de subjuntivo": [
+          "menoscabara",
+          "menoscabaras",
+          "menoscabara",
+          "menoscabáramos",
+          "menoscabarais",
+          "menoscabaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera menoscabado",
+          "hubieras menoscabado",
+          "hubiera menoscabado",
+          "hubiéramos menoscabado",
+          "hubierais menoscabado",
+          "hubieran menoscabado"
+        ],
+        "condicional compuesto": [
+          "habría menoscabado",
+          "habrías menoscabado",
+          "habría menoscabado",
+          "habríamos menoscabado",
+          "habríais menoscabado",
+          "habrían menoscabado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.paulatino",
+      "conceptId": "es-c1-paulatino",
+      "word": "paulatino",
+      "vi": "dần dần",
+      "en": "gradual",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es una mejora paulatina.",
+          "vi": "Cải thiện từ từ.",
+          "en": "It's a gradual improvement."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.vertiginoso",
+      "conceptId": "es-c1-vertiginoso",
+      "word": "vertiginoso",
+      "vi": "chóng mặt",
+      "en": "dizzying",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El ritmo es vertiginoso.",
+          "vi": "Nhịp độ chóng mặt.",
+          "en": "The pace is dizzying."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.boyante",
+      "conceptId": "es-c1-boyante",
+      "word": "boyante",
+      "vi": "phát đạt",
+      "en": "buoyant",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La economía está boyante.",
+          "vi": "Kinh tế đang phất.",
+          "en": "The economy is buoyant."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.deficitario",
+      "conceptId": "es-c1-deficitario",
+      "word": "deficitario",
+      "vi": "thâm hụt",
+      "en": "loss-making",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es una línea deficitaria.",
+          "vi": "Tuyến lỗ vốn.",
+          "en": "It's a loss-making line."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.lucrativo",
+      "conceptId": "es-c1-lucrativo",
+      "word": "lucrativo",
+      "vi": "hái ra tiền",
+      "en": "lucrative",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es un negocio lucrativo.",
+          "vi": "Việc làm ăn béo bở.",
+          "en": "It's a lucrative business."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c1.g.voz-media-cambios",
+      "title": {
+        "vi": "Diễn đạt xu hướng",
+        "en": "Describing trends"
+      },
+      "pattern": "ir + gerundio; venir + gerundio; tender a",
+      "explain": {
+        "vi": "ir + gerundio: tiến triển dần; venir + gerundio: kéo dài từ trước đến nay.",
+        "en": "Periphrases for gradual and ongoing change."
+      },
+      "examples": [
+        {
+          "text": "La deuda va aumentando.",
+          "vi": "Nợ đang tăng dần.",
+          "en": "Debt is gradually rising."
+        },
+        {
+          "text": "Venimos advirtiéndolo desde hace años.",
+          "vi": "Chúng tôi cảnh báo nhiều năm nay.",
+          "en": "We have been warning about it for years."
+        },
+        {
+          "text": "Los precios tienden a bajar.",
+          "vi": "Giá có xu hướng giảm.",
+          "en": "Prices tend to fall."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "La situación",
+          "after": "mejorando poco a poco.",
+          "answer": "va",
+          "options": [
+            "va",
+            "viene de",
+            "anda a"
+          ],
+          "vi": "Tình hình dần khá hơn.",
+          "en": "Things are gradually improving."
+        },
+        {
+          "type": "cloze",
+          "before": "Se",
+          "after": "observando un repunte desde enero.",
+          "answer": "viene",
+          "options": [
+            "viene",
+            "va a",
+            "tiene"
+          ],
+          "vi": "Từ tháng Một đã thấy phục hồi.",
+          "en": "An upturn has been observed since January."
+        },
+        {
+          "type": "cloze",
+          "before": "El consumo tiende",
+          "after": "estancarse.",
+          "answer": "a",
+          "options": [
+            "a",
+            "de",
+            "en"
+          ],
+          "vi": "Tiêu dùng có xu hướng chững.",
+          "en": "Consumption tends to stagnate."
+        },
+        {
+          "type": "order",
+          "text": "La brecha ha ido ampliándose.",
+          "vi": "Khoảng cách đã rộng dần.",
+          "en": "The gap has been widening."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.si-no-sino",
+      "title": {
+        "vi": "de no ser que, salvo que, siempre y cuando",
+        "en": "Formal conditions"
+      },
+      "pattern": "salvo que / siempre y cuando / a menos que + subjuntivo",
+      "explain": {
+        "vi": "Điều kiện loại trừ hoặc hạn định trong văn trang trọng.",
+        "en": "Formal exception and proviso clauses."
+      },
+      "examples": [
+        {
+          "text": "Habrá acuerdo siempre y cuando cedan.",
+          "vi": "Sẽ có thỏa thuận miễn họ nhượng.",
+          "en": "There will be a deal provided they give way."
+        },
+        {
+          "text": "No invertirán a menos que baje el riesgo.",
+          "vi": "Không đầu tư trừ khi rủi ro giảm.",
+          "en": "They won't invest unless the risk falls."
+        },
+        {
+          "text": "Se aprobará, salvo que haya veto.",
+          "vi": "Sẽ thông qua trừ khi bị phủ quyết.",
+          "en": "It will pass unless there is a veto."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Siempre y",
+          "after": "haya liquidez, pagarán.",
+          "answer": "cuando",
+          "options": [
+            "cuando",
+            "como",
+            "que"
+          ],
+          "vi": "Miễn có tiền, họ sẽ trả.",
+          "en": "As long as there is cash, they will pay."
+        },
+        {
+          "type": "cloze",
+          "before": "A menos que",
+          "after": "los tipos, no habrá crédito.",
+          "answer": "bajen",
+          "options": [
+            "bajan",
+            "bajen",
+            "bajarán"
+          ],
+          "vi": "Trừ khi hạ lãi, không có tín dụng.",
+          "en": "Unless rates fall, there will be no credit."
+        },
+        {
+          "type": "cloze",
+          "before": "Salvo que se",
+          "after": "lo contrario.",
+          "answer": "demuestre",
+          "options": [
+            "demuestra",
+            "demuestre",
+            "demostrará"
+          ],
+          "vi": "Trừ khi chứng minh ngược lại.",
+          "en": "Unless proven otherwise."
+        },
+        {
+          "type": "order",
+          "text": "El rescate llegará siempre que se saneen las cuentas.",
+          "vi": "Cứu trợ sẽ đến nếu sổ sách được chỉnh đốn.",
+          "en": "The bailout will come provided the accounts are cleaned up."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.cuantificadores",
+      "title": {
+        "vi": "Lượng từ trang trọng",
+        "en": "Formal quantifiers"
+      },
+      "pattern": "buena parte de, la inmensa mayoría, apenas, sendos",
+      "explain": {
+        "vi": "sendos: mỗi người một cái; apenas: hầu như không.",
+        "en": "sendos means \"one each\"; apenas \"hardly\"."
+      },
+      "examples": [
+        {
+          "text": "Buena parte del capital se perdió.",
+          "vi": "Phần lớn vốn mất.",
+          "en": "Much of the capital was lost."
+        },
+        {
+          "text": "Apenas queda margen.",
+          "vi": "Hầu như không còn dư địa.",
+          "en": "There is hardly any leeway."
+        },
+        {
+          "text": "Firmaron sendos acuerdos.",
+          "vi": "Mỗi bên ký một thỏa thuận.",
+          "en": "Each signed an agreement."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "La inmensa",
+          "after": "está en contra.",
+          "answer": "mayoría",
+          "options": [
+            "mayoría",
+            "mayor",
+            "mayoridad"
+          ],
+          "vi": "Đại đa số phản đối.",
+          "en": "The vast majority are against."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "hubo inversión.",
+          "answer": "Apenas",
+          "options": [
+            "Apenas",
+            "A penas de",
+            "Poco de"
+          ],
+          "vi": "Hầu như không có đầu tư.",
+          "en": "There was hardly any investment."
+        },
+        {
+          "type": "cloze",
+          "before": "Los dos países recibieron",
+          "after": "préstamos.",
+          "answer": "sendos",
+          "options": [
+            "sendos",
+            "ambos de",
+            "cada"
+          ],
+          "vi": "Hai nước mỗi nước nhận một khoản vay.",
+          "en": "The two countries each received a loan."
+        },
+        {
+          "type": "order",
+          "text": "Gran parte de las pymes carece de liquidez.",
+          "vi": "Phần lớn doanh nghiệp nhỏ thiếu tiền mặt.",
+          "en": "Most SMEs lack liquidity."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c1.r.deslocalizacion",
+      "title": {
+        "vi": "Khi nhà máy rời đi",
+        "en": "When the factory leaves"
+      },
+      "lines": [
+        {
+          "text": "Durante cuarenta años, la fábrica sostuvo buena parte de la economía del valle.",
+          "vi": "Suốt bốn mươi năm, nhà máy gánh phần lớn kinh tế thung lũng.",
+          "en": "For forty years the factory sustained much of the valley's economy."
+        },
+        {
+          "text": "La dirección alega que producir fuera abarata los costes y que, de no hacerlo, perderían competitividad.",
+          "vi": "Ban giám đốc cho rằng sản xuất ở ngoài rẻ hơn, không làm thì mất sức cạnh tranh.",
+          "en": "Management argues that producing abroad is cheaper and that otherwise they would lose competitiveness."
+        },
+        {
+          "text": "Los sindicatos replican que las ganancias del año pasado desmienten tal urgencia.",
+          "vi": "Công đoàn đáp rằng lãi năm ngoái cho thấy chẳng gấp đến thế.",
+          "en": "The unions reply that last year's profits belie any such urgency."
+        },
+        {
+          "text": "Sea como fuere, el cierre menoscabaría un tejido productivo difícil de reconstruir.",
+          "vi": "Dù sao, đóng cửa sẽ làm tổn hại một nền sản xuất khó dựng lại.",
+          "en": "Be that as it may, closure would damage a productive base that would be hard to rebuild."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Ban giám đốc viện lý do gì?",
+            "en": "What reason does management give?"
+          },
+          "options": [
+            {
+              "vi": "Chi phí rẻ hơn ở ngoài",
+              "en": "Cheaper production abroad"
+            },
+            {
+              "vi": "Nhà máy bị cháy",
+              "en": "A factory fire"
+            },
+            {
+              "vi": "Thiếu công nhân",
+              "en": "A lack of workers"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Công đoàn phản bác bằng gì?",
+            "en": "How do the unions reply?"
+          },
+          "options": [
+            {
+              "vi": "Lãi năm ngoái",
+              "en": "Last year's profits"
+            },
+            {
+              "vi": "Một vụ kiện",
+              "en": "A lawsuit"
+            },
+            {
+              "vi": "Số lượng đơn hàng giảm",
+              "en": "Falling orders"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
