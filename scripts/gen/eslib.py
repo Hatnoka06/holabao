@@ -113,7 +113,7 @@ def write_unit(level, n, tvi, ten, data, grammar, readings):
             if guess != gender:
                 w['gender'] = gender
         if pos == 'v':
-            w['conjugation'] = tenses(word, change or None)
+            w['conjugation'] = tenses(word, change or None, level not in ('A1', 'A2'))
         words.append(w)
     unit = {'id': f'es.{low}.u{n:02d}', 'lang': 'es', 'level': level, 'unit': n, 'title': {'vi': tvi, 'en': ten},
             'words': words, 'grammar': grammar, 'readings': readings}

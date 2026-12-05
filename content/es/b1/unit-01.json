@@ -1,0 +1,3247 @@
+{
+  "id": "es.b1.u01",
+  "lang": "es",
+  "level": "B1",
+  "unit": 1,
+  "title": {
+    "vi": "Chuyện đời mình",
+    "en": "Life stories"
+  },
+  "words": [
+    {
+      "id": "es.b1.biografia",
+      "conceptId": "es-b1-biografia",
+      "word": "biografía",
+      "vi": "tiểu sử",
+      "en": "biography",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Leí la biografía de una pintora.",
+          "vi": "Tôi đọc tiểu sử một nữ họa sĩ.",
+          "en": "I read a painter's biography."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.nacimiento",
+      "conceptId": "es-b1-nacimiento",
+      "word": "nacimiento",
+      "vi": "sự ra đời",
+      "en": "birth",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El nacimiento de mi hija fue en abril.",
+          "vi": "Con gái tôi sinh tháng Tư.",
+          "en": "My daughter's birth was in April."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.muerte",
+      "conceptId": "es-b1-muerte",
+      "word": "muerte",
+      "vi": "cái chết",
+      "en": "death",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Su muerte fue una gran pérdida.",
+          "vi": "Cái chết của ông là mất mát lớn.",
+          "en": "His death was a great loss."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.morir",
+      "conceptId": "zh-si-2",
+      "word": "morir",
+      "vi": "qua đời",
+      "en": "to die",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mi bisabuelo murió muy mayor.",
+          "vi": "Cụ tôi mất khi đã rất già.",
+          "en": "My great-grandfather died very old."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "muero",
+          "mueres",
+          "muere",
+          "morimos",
+          "morís",
+          "mueren"
+        ],
+        "indefinido": [
+          "morí",
+          "moriste",
+          "murió",
+          "morimos",
+          "moristeis",
+          "murieron"
+        ],
+        "imperfecto": [
+          "moría",
+          "morías",
+          "moría",
+          "moríamos",
+          "moríais",
+          "morían"
+        ],
+        "perfecto": [
+          "he muerto",
+          "has muerto",
+          "ha muerto",
+          "hemos muerto",
+          "habéis muerto",
+          "han muerto"
+        ],
+        "futuro": [
+          "moriré",
+          "morirás",
+          "morirá",
+          "moriremos",
+          "moriréis",
+          "morirán"
+        ],
+        "condicional": [
+          "moriría",
+          "morirías",
+          "moriría",
+          "moriríamos",
+          "moriríais",
+          "morirían"
+        ],
+        "subjuntivo": [
+          "muera",
+          "mueras",
+          "muera",
+          "muramos",
+          "muráis",
+          "mueran"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.epoca",
+      "conceptId": "es-b1-epoca",
+      "word": "época",
+      "vi": "thời kỳ",
+      "en": "period, era",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Fue una época difícil.",
+          "vi": "Đó là thời kỳ khó khăn.",
+          "en": "It was a hard time."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.etapa",
+      "conceptId": "es-b1-etapa",
+      "word": "etapa",
+      "vi": "giai đoạn",
+      "en": "stage, phase",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Empieza una nueva etapa.",
+          "vi": "Một giai đoạn mới bắt đầu.",
+          "en": "A new stage is beginning."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.adolescencia",
+      "conceptId": "es-b1-adolescencia",
+      "word": "adolescencia",
+      "vi": "tuổi thiếu niên",
+      "en": "adolescence",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "En la adolescencia era muy rebelde.",
+          "vi": "Thời niên thiếu tôi rất ngỗ nghịch.",
+          "en": "I was very rebellious as a teenager."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.madurez",
+      "conceptId": "es-b1-madurez",
+      "word": "madurez",
+      "vi": "sự chín chắn",
+      "en": "maturity",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La madurez llega con los años.",
+          "vi": "Chín chắn đến theo năm tháng.",
+          "en": "Maturity comes with the years."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.vejez",
+      "conceptId": "zh-laonian",
+      "word": "vejez",
+      "vi": "tuổi già",
+      "en": "old age",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Quiero una vejez tranquila.",
+          "vi": "Tôi muốn tuổi già bình yên.",
+          "en": "I want a quiet old age."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.generacion",
+      "conceptId": "es-b1-generacion",
+      "word": "generación",
+      "vi": "thế hệ",
+      "en": "generation",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Cada generación es distinta.",
+          "vi": "Mỗi thế hệ một khác.",
+          "en": "Each generation is different."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.antepasado",
+      "conceptId": "es-b1-antepasado",
+      "word": "antepasado",
+      "vi": "tổ tiên",
+      "en": "ancestor",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mis antepasados eran pescadores.",
+          "vi": "Tổ tiên tôi làm nghề cá.",
+          "en": "My ancestors were fishermen."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.heredar",
+      "conceptId": "es-b1-heredar",
+      "word": "heredar",
+      "vi": "thừa hưởng",
+      "en": "to inherit",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Heredé los ojos de mi padre.",
+          "vi": "Tôi thừa hưởng đôi mắt của bố.",
+          "en": "I got my father's eyes."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "heredo",
+          "heredas",
+          "hereda",
+          "heredamos",
+          "heredáis",
+          "heredan"
+        ],
+        "indefinido": [
+          "heredé",
+          "heredaste",
+          "heredó",
+          "heredamos",
+          "heredasteis",
+          "heredaron"
+        ],
+        "imperfecto": [
+          "heredaba",
+          "heredabas",
+          "heredaba",
+          "heredábamos",
+          "heredabais",
+          "heredaban"
+        ],
+        "perfecto": [
+          "he heredado",
+          "has heredado",
+          "ha heredado",
+          "hemos heredado",
+          "habéis heredado",
+          "han heredado"
+        ],
+        "futuro": [
+          "heredaré",
+          "heredarás",
+          "heredará",
+          "heredaremos",
+          "heredaréis",
+          "heredarán"
+        ],
+        "condicional": [
+          "heredaría",
+          "heredarías",
+          "heredaría",
+          "heredaríamos",
+          "heredaríais",
+          "heredarían"
+        ],
+        "subjuntivo": [
+          "herede",
+          "heredes",
+          "herede",
+          "heredemos",
+          "heredéis",
+          "hereden"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.criarse",
+      "conceptId": "es-b1-criarse",
+      "word": "criarse",
+      "vi": "được nuôi lớn",
+      "en": "to be brought up",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me crié con mis abuelos.",
+          "vi": "Tôi lớn lên với ông bà.",
+          "en": "I was brought up by my grandparents."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me crío",
+          "te crías",
+          "se cría",
+          "nos criamos",
+          "os criáis",
+          "se crían"
+        ],
+        "indefinido": [
+          "me crié",
+          "te criaste",
+          "se crió",
+          "nos criamos",
+          "os criasteis",
+          "se criaron"
+        ],
+        "imperfecto": [
+          "me criaba",
+          "te criabas",
+          "se criaba",
+          "nos criábamos",
+          "os criabais",
+          "se criaban"
+        ],
+        "perfecto": [
+          "me he criado",
+          "te has criado",
+          "se ha criado",
+          "nos hemos criado",
+          "os habéis criado",
+          "se han criado"
+        ],
+        "futuro": [
+          "me criaré",
+          "te criarás",
+          "se criará",
+          "nos criaremos",
+          "os criaréis",
+          "se criarán"
+        ],
+        "condicional": [
+          "me criaría",
+          "te criarías",
+          "se criaría",
+          "nos criaríamos",
+          "os criaríais",
+          "se criarían"
+        ],
+        "subjuntivo": [
+          "me críe",
+          "te críes",
+          "se críe",
+          "nos criemos",
+          "os criéis",
+          "se críen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.educar",
+      "conceptId": "es-b1-educar",
+      "word": "educar",
+      "vi": "giáo dục, nuôi dạy",
+      "en": "to educate, to bring up",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Nos educaron con cariño.",
+          "vi": "Chúng tôi được dạy dỗ bằng tình thương.",
+          "en": "They brought us up with affection."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "educo",
+          "educas",
+          "educa",
+          "educamos",
+          "educáis",
+          "educan"
+        ],
+        "indefinido": [
+          "eduqué",
+          "educaste",
+          "educó",
+          "educamos",
+          "educasteis",
+          "educaron"
+        ],
+        "imperfecto": [
+          "educaba",
+          "educabas",
+          "educaba",
+          "educábamos",
+          "educabais",
+          "educaban"
+        ],
+        "perfecto": [
+          "he educado",
+          "has educado",
+          "ha educado",
+          "hemos educado",
+          "habéis educado",
+          "han educado"
+        ],
+        "futuro": [
+          "educaré",
+          "educarás",
+          "educará",
+          "educaremos",
+          "educaréis",
+          "educarán"
+        ],
+        "condicional": [
+          "educaría",
+          "educarías",
+          "educaría",
+          "educaríamos",
+          "educaríais",
+          "educarían"
+        ],
+        "subjuntivo": [
+          "eduque",
+          "eduques",
+          "eduque",
+          "eduquemos",
+          "eduquéis",
+          "eduquen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.emigrar",
+      "conceptId": "es-b1-emigrar",
+      "word": "emigrar",
+      "vi": "di cư",
+      "en": "to emigrate",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Su familia emigró a Argentina.",
+          "vi": "Gia đình anh di cư sang Argentina.",
+          "en": "His family emigrated to Argentina."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "emigro",
+          "emigras",
+          "emigra",
+          "emigramos",
+          "emigráis",
+          "emigran"
+        ],
+        "indefinido": [
+          "emigré",
+          "emigraste",
+          "emigró",
+          "emigramos",
+          "emigrasteis",
+          "emigraron"
+        ],
+        "imperfecto": [
+          "emigraba",
+          "emigrabas",
+          "emigraba",
+          "emigrábamos",
+          "emigrabais",
+          "emigraban"
+        ],
+        "perfecto": [
+          "he emigrado",
+          "has emigrado",
+          "ha emigrado",
+          "hemos emigrado",
+          "habéis emigrado",
+          "han emigrado"
+        ],
+        "futuro": [
+          "emigraré",
+          "emigrarás",
+          "emigrará",
+          "emigraremos",
+          "emigraréis",
+          "emigrarán"
+        ],
+        "condicional": [
+          "emigraría",
+          "emigrarías",
+          "emigraría",
+          "emigraríamos",
+          "emigraríais",
+          "emigrarían"
+        ],
+        "subjuntivo": [
+          "emigre",
+          "emigres",
+          "emigre",
+          "emigremos",
+          "emigréis",
+          "emigren"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.inmigrante",
+      "conceptId": "es-b1-inmigrante",
+      "word": "inmigrante",
+      "vi": "người nhập cư",
+      "en": "immigrant",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Muchos inmigrantes trabajan aquí.",
+          "vi": "Nhiều người nhập cư làm ở đây.",
+          "en": "Many immigrants work here."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.establecerse",
+      "conceptId": "es-b1-establecerse",
+      "word": "establecerse",
+      "vi": "định cư",
+      "en": "to settle",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Se establecieron en Madrid.",
+          "vi": "Họ định cư ở Madrid.",
+          "en": "They settled in Madrid."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me establezco",
+          "te estableces",
+          "se establece",
+          "nos establecemos",
+          "os establecéis",
+          "se establecen"
+        ],
+        "indefinido": [
+          "me establecí",
+          "te estableciste",
+          "se estableció",
+          "nos establecimos",
+          "os establecisteis",
+          "se establecieron"
+        ],
+        "imperfecto": [
+          "me establecía",
+          "te establecías",
+          "se establecía",
+          "nos establecíamos",
+          "os establecíais",
+          "se establecían"
+        ],
+        "perfecto": [
+          "me he establecido",
+          "te has establecido",
+          "se ha establecido",
+          "nos hemos establecido",
+          "os habéis establecido",
+          "se han establecido"
+        ],
+        "futuro": [
+          "me estableceré",
+          "te establecerás",
+          "se establecerá",
+          "nos estableceremos",
+          "os estableceréis",
+          "se establecerán"
+        ],
+        "condicional": [
+          "me establecería",
+          "te establecerías",
+          "se establecería",
+          "nos estableceríamos",
+          "os estableceríais",
+          "se establecerían"
+        ],
+        "subjuntivo": [
+          "me establezca",
+          "te establezcas",
+          "se establezca",
+          "nos establezcamos",
+          "os establezcáis",
+          "se establezcan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.regresar",
+      "conceptId": "es-b1-regresar",
+      "word": "regresar",
+      "vi": "trở về",
+      "en": "to return",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Regresó diez años después.",
+          "vi": "Mười năm sau anh trở về.",
+          "en": "He returned ten years later."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "regreso",
+          "regresas",
+          "regresa",
+          "regresamos",
+          "regresáis",
+          "regresan"
+        ],
+        "indefinido": [
+          "regresé",
+          "regresaste",
+          "regresó",
+          "regresamos",
+          "regresasteis",
+          "regresaron"
+        ],
+        "imperfecto": [
+          "regresaba",
+          "regresabas",
+          "regresaba",
+          "regresábamos",
+          "regresabais",
+          "regresaban"
+        ],
+        "perfecto": [
+          "he regresado",
+          "has regresado",
+          "ha regresado",
+          "hemos regresado",
+          "habéis regresado",
+          "han regresado"
+        ],
+        "futuro": [
+          "regresaré",
+          "regresarás",
+          "regresará",
+          "regresaremos",
+          "regresaréis",
+          "regresarán"
+        ],
+        "condicional": [
+          "regresaría",
+          "regresarías",
+          "regresaría",
+          "regresaríamos",
+          "regresaríais",
+          "regresarían"
+        ],
+        "subjuntivo": [
+          "regrese",
+          "regreses",
+          "regrese",
+          "regresemos",
+          "regreséis",
+          "regresen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.abandonar",
+      "conceptId": "es-b1-abandonar",
+      "word": "abandonar",
+      "vi": "rời bỏ",
+      "en": "to abandon, to leave",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Abandonó los estudios muy joven.",
+          "vi": "Anh bỏ học khi còn rất trẻ.",
+          "en": "He left school very young."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "abandono",
+          "abandonas",
+          "abandona",
+          "abandonamos",
+          "abandonáis",
+          "abandonan"
+        ],
+        "indefinido": [
+          "abandoné",
+          "abandonaste",
+          "abandonó",
+          "abandonamos",
+          "abandonasteis",
+          "abandonaron"
+        ],
+        "imperfecto": [
+          "abandonaba",
+          "abandonabas",
+          "abandonaba",
+          "abandonábamos",
+          "abandonabais",
+          "abandonaban"
+        ],
+        "perfecto": [
+          "he abandonado",
+          "has abandonado",
+          "ha abandonado",
+          "hemos abandonado",
+          "habéis abandonado",
+          "han abandonado"
+        ],
+        "futuro": [
+          "abandonaré",
+          "abandonarás",
+          "abandonará",
+          "abandonaremos",
+          "abandonaréis",
+          "abandonarán"
+        ],
+        "condicional": [
+          "abandonaría",
+          "abandonarías",
+          "abandonaría",
+          "abandonaríamos",
+          "abandonaríais",
+          "abandonarían"
+        ],
+        "subjuntivo": [
+          "abandone",
+          "abandones",
+          "abandone",
+          "abandonemos",
+          "abandonéis",
+          "abandonen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.iniciar",
+      "conceptId": "es-b1-iniciar",
+      "word": "iniciar",
+      "vi": "khởi đầu",
+      "en": "to start",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Inició su carrera en 2010.",
+          "vi": "Cô khởi nghiệp năm 2010.",
+          "en": "She started her career in 2010."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "inicio",
+          "inicias",
+          "inicia",
+          "iniciamos",
+          "iniciáis",
+          "inician"
+        ],
+        "indefinido": [
+          "inicié",
+          "iniciaste",
+          "inició",
+          "iniciamos",
+          "iniciasteis",
+          "iniciaron"
+        ],
+        "imperfecto": [
+          "iniciaba",
+          "iniciabas",
+          "iniciaba",
+          "iniciábamos",
+          "iniciabais",
+          "iniciaban"
+        ],
+        "perfecto": [
+          "he iniciado",
+          "has iniciado",
+          "ha iniciado",
+          "hemos iniciado",
+          "habéis iniciado",
+          "han iniciado"
+        ],
+        "futuro": [
+          "iniciaré",
+          "iniciarás",
+          "iniciará",
+          "iniciaremos",
+          "iniciaréis",
+          "iniciarán"
+        ],
+        "condicional": [
+          "iniciaría",
+          "iniciarías",
+          "iniciaría",
+          "iniciaríamos",
+          "iniciaríais",
+          "iniciarían"
+        ],
+        "subjuntivo": [
+          "inicie",
+          "inicies",
+          "inicie",
+          "iniciemos",
+          "iniciéis",
+          "inicien"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.fundar",
+      "conceptId": "es-b1-fundar",
+      "word": "fundar",
+      "vi": "thành lập",
+      "en": "to found",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Fundó una pequeña empresa.",
+          "vi": "Ông lập một công ty nhỏ.",
+          "en": "He founded a small company."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "fundo",
+          "fundas",
+          "funda",
+          "fundamos",
+          "fundáis",
+          "fundan"
+        ],
+        "indefinido": [
+          "fundé",
+          "fundaste",
+          "fundó",
+          "fundamos",
+          "fundasteis",
+          "fundaron"
+        ],
+        "imperfecto": [
+          "fundaba",
+          "fundabas",
+          "fundaba",
+          "fundábamos",
+          "fundabais",
+          "fundaban"
+        ],
+        "perfecto": [
+          "he fundado",
+          "has fundado",
+          "ha fundado",
+          "hemos fundado",
+          "habéis fundado",
+          "han fundado"
+        ],
+        "futuro": [
+          "fundaré",
+          "fundarás",
+          "fundará",
+          "fundaremos",
+          "fundaréis",
+          "fundarán"
+        ],
+        "condicional": [
+          "fundaría",
+          "fundarías",
+          "fundaría",
+          "fundaríamos",
+          "fundaríais",
+          "fundarían"
+        ],
+        "subjuntivo": [
+          "funde",
+          "fundes",
+          "funde",
+          "fundemos",
+          "fundéis",
+          "funden"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.crear",
+      "conceptId": "es-b1-crear",
+      "word": "crear",
+      "vi": "tạo ra",
+      "en": "to create",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Crearon una escuela rural.",
+          "vi": "Họ lập một trường làng.",
+          "en": "They set up a rural school."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "creo",
+          "creas",
+          "crea",
+          "creamos",
+          "creáis",
+          "crean"
+        ],
+        "indefinido": [
+          "creé",
+          "creaste",
+          "creó",
+          "creamos",
+          "creasteis",
+          "crearon"
+        ],
+        "imperfecto": [
+          "creaba",
+          "creabas",
+          "creaba",
+          "creábamos",
+          "creabais",
+          "creaban"
+        ],
+        "perfecto": [
+          "he creado",
+          "has creado",
+          "ha creado",
+          "hemos creado",
+          "habéis creado",
+          "han creado"
+        ],
+        "futuro": [
+          "crearé",
+          "crearás",
+          "creará",
+          "crearemos",
+          "crearéis",
+          "crearán"
+        ],
+        "condicional": [
+          "crearía",
+          "crearías",
+          "crearía",
+          "crearíamos",
+          "crearíais",
+          "crearían"
+        ],
+        "subjuntivo": [
+          "cree",
+          "crees",
+          "cree",
+          "creemos",
+          "creéis",
+          "creen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.publicar",
+      "conceptId": "es-b1-publicar",
+      "word": "publicar",
+      "vi": "xuất bản, đăng",
+      "en": "to publish",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Publicó su primera novela.",
+          "vi": "Cô in tiểu thuyết đầu tay.",
+          "en": "She published her first novel."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "publico",
+          "publicas",
+          "publica",
+          "publicamos",
+          "publicáis",
+          "publican"
+        ],
+        "indefinido": [
+          "publiqué",
+          "publicaste",
+          "publicó",
+          "publicamos",
+          "publicasteis",
+          "publicaron"
+        ],
+        "imperfecto": [
+          "publicaba",
+          "publicabas",
+          "publicaba",
+          "publicábamos",
+          "publicabais",
+          "publicaban"
+        ],
+        "perfecto": [
+          "he publicado",
+          "has publicado",
+          "ha publicado",
+          "hemos publicado",
+          "habéis publicado",
+          "han publicado"
+        ],
+        "futuro": [
+          "publicaré",
+          "publicarás",
+          "publicará",
+          "publicaremos",
+          "publicaréis",
+          "publicarán"
+        ],
+        "condicional": [
+          "publicaría",
+          "publicarías",
+          "publicaría",
+          "publicaríamos",
+          "publicaríais",
+          "publicarían"
+        ],
+        "subjuntivo": [
+          "publique",
+          "publiques",
+          "publique",
+          "publiquemos",
+          "publiquéis",
+          "publiquen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.premio",
+      "conceptId": "es-b1-premio",
+      "word": "premio",
+      "vi": "giải thưởng",
+      "en": "prize, award",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Ganó un premio importante.",
+          "vi": "Anh giành giải lớn.",
+          "en": "He won a major prize."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.exito",
+      "conceptId": "es-b1-exito",
+      "word": "éxito",
+      "vi": "thành công",
+      "en": "success",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El libro tuvo mucho éxito.",
+          "vi": "Cuốn sách rất thành công.",
+          "en": "The book was very successful."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.fracaso",
+      "conceptId": "es-b1-fracaso",
+      "word": "fracaso",
+      "vi": "thất bại",
+      "en": "failure",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Del fracaso también se aprende.",
+          "vi": "Thất bại cũng dạy ta.",
+          "en": "You also learn from failure."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.fracasar",
+      "conceptId": "zh-shibai",
+      "word": "fracasar",
+      "vi": "thất bại",
+      "en": "to fail",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El proyecto fracasó.",
+          "vi": "Dự án thất bại.",
+          "en": "The project failed."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "fracaso",
+          "fracasas",
+          "fracasa",
+          "fracasamos",
+          "fracasáis",
+          "fracasan"
+        ],
+        "indefinido": [
+          "fracasé",
+          "fracasaste",
+          "fracasó",
+          "fracasamos",
+          "fracasasteis",
+          "fracasaron"
+        ],
+        "imperfecto": [
+          "fracasaba",
+          "fracasabas",
+          "fracasaba",
+          "fracasábamos",
+          "fracasabais",
+          "fracasaban"
+        ],
+        "perfecto": [
+          "he fracasado",
+          "has fracasado",
+          "ha fracasado",
+          "hemos fracasado",
+          "habéis fracasado",
+          "han fracasado"
+        ],
+        "futuro": [
+          "fracasaré",
+          "fracasarás",
+          "fracasará",
+          "fracasaremos",
+          "fracasaréis",
+          "fracasarán"
+        ],
+        "condicional": [
+          "fracasaría",
+          "fracasarías",
+          "fracasaría",
+          "fracasaríamos",
+          "fracasaríais",
+          "fracasarían"
+        ],
+        "subjuntivo": [
+          "fracase",
+          "fracases",
+          "fracase",
+          "fracasemos",
+          "fracaséis",
+          "fracasen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.triunfar",
+      "conceptId": "es-b1-triunfar",
+      "word": "triunfar",
+      "vi": "thành công, chiến thắng",
+      "en": "to triumph, to succeed",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Triunfó fuera de su país.",
+          "vi": "Anh thành danh ở nước ngoài.",
+          "en": "He succeeded abroad."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "triunfo",
+          "triunfas",
+          "triunfa",
+          "triunfamos",
+          "triunfáis",
+          "triunfan"
+        ],
+        "indefinido": [
+          "triunfé",
+          "triunfaste",
+          "triunfó",
+          "triunfamos",
+          "triunfasteis",
+          "triunfaron"
+        ],
+        "imperfecto": [
+          "triunfaba",
+          "triunfabas",
+          "triunfaba",
+          "triunfábamos",
+          "triunfabais",
+          "triunfaban"
+        ],
+        "perfecto": [
+          "he triunfado",
+          "has triunfado",
+          "ha triunfado",
+          "hemos triunfado",
+          "habéis triunfado",
+          "han triunfado"
+        ],
+        "futuro": [
+          "triunfaré",
+          "triunfarás",
+          "triunfará",
+          "triunfaremos",
+          "triunfaréis",
+          "triunfarán"
+        ],
+        "condicional": [
+          "triunfaría",
+          "triunfarías",
+          "triunfaría",
+          "triunfaríamos",
+          "triunfaríais",
+          "triunfarían"
+        ],
+        "subjuntivo": [
+          "triunfe",
+          "triunfes",
+          "triunfe",
+          "triunfemos",
+          "triunféis",
+          "triunfen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.esfuerzo",
+      "conceptId": "es-b1-esfuerzo",
+      "word": "esfuerzo",
+      "vi": "nỗ lực",
+      "en": "effort",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Todo requiere esfuerzo.",
+          "vi": "Mọi thứ đều cần cố gắng.",
+          "en": "Everything takes effort."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.esforzarse",
+      "conceptId": "es-b1-esforzarse",
+      "word": "esforzarse",
+      "vi": "cố gắng hết sức",
+      "en": "to make an effort",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Se esforzó muchísimo.",
+          "vi": "Cô ấy cố gắng rất nhiều.",
+          "en": "She tried really hard."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me esfuerzo",
+          "te esfuerzas",
+          "se esfuerza",
+          "nos esforzamos",
+          "os esforzáis",
+          "se esfuerzan"
+        ],
+        "indefinido": [
+          "me esforcé",
+          "te esforzaste",
+          "se esforzó",
+          "nos esforzamos",
+          "os esforzasteis",
+          "se esforzaron"
+        ],
+        "imperfecto": [
+          "me esforzaba",
+          "te esforzabas",
+          "se esforzaba",
+          "nos esforzábamos",
+          "os esforzabais",
+          "se esforzaban"
+        ],
+        "perfecto": [
+          "me he esforzado",
+          "te has esforzado",
+          "se ha esforzado",
+          "nos hemos esforzado",
+          "os habéis esforzado",
+          "se han esforzado"
+        ],
+        "futuro": [
+          "me esforzaré",
+          "te esforzarás",
+          "se esforzará",
+          "nos esforzaremos",
+          "os esforzaréis",
+          "se esforzarán"
+        ],
+        "condicional": [
+          "me esforzaría",
+          "te esforzarías",
+          "se esforzaría",
+          "nos esforzaríamos",
+          "os esforzaríais",
+          "se esforzarían"
+        ],
+        "subjuntivo": [
+          "me esfuerce",
+          "te esfuerces",
+          "se esfuerce",
+          "nos esforcemos",
+          "os esforcéis",
+          "se esfuercen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.superar",
+      "conceptId": "es-b1-superar",
+      "word": "superar",
+      "vi": "vượt qua",
+      "en": "to overcome",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Superó una enfermedad grave.",
+          "vi": "Anh vượt qua bệnh nặng.",
+          "en": "He overcame a serious illness."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "supero",
+          "superas",
+          "supera",
+          "superamos",
+          "superáis",
+          "superan"
+        ],
+        "indefinido": [
+          "superé",
+          "superaste",
+          "superó",
+          "superamos",
+          "superasteis",
+          "superaron"
+        ],
+        "imperfecto": [
+          "superaba",
+          "superabas",
+          "superaba",
+          "superábamos",
+          "superabais",
+          "superaban"
+        ],
+        "perfecto": [
+          "he superado",
+          "has superado",
+          "ha superado",
+          "hemos superado",
+          "habéis superado",
+          "han superado"
+        ],
+        "futuro": [
+          "superaré",
+          "superarás",
+          "superará",
+          "superaremos",
+          "superaréis",
+          "superarán"
+        ],
+        "condicional": [
+          "superaría",
+          "superarías",
+          "superaría",
+          "superaríamos",
+          "superaríais",
+          "superarían"
+        ],
+        "subjuntivo": [
+          "supere",
+          "superes",
+          "supere",
+          "superemos",
+          "superéis",
+          "superen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.dificultad",
+      "conceptId": "zh-kunnan",
+      "word": "dificultad",
+      "vi": "khó khăn",
+      "en": "difficulty",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Pasamos muchas dificultades.",
+          "vi": "Chúng tôi trải qua nhiều khó khăn.",
+          "en": "We went through many difficulties."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.obstaculo",
+      "conceptId": "es-b1-obstaculo",
+      "word": "obstáculo",
+      "vi": "trở ngại",
+      "en": "obstacle",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El idioma fue un obstáculo.",
+          "vi": "Ngôn ngữ từng là trở ngại.",
+          "en": "The language was an obstacle."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.destino-final",
+      "conceptId": "es-b1-destino-final",
+      "word": "destino final",
+      "vi": "điểm đến cuối cùng",
+      "en": "final destination",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Valencia fue su destino final.",
+          "vi": "Valencia là điểm dừng cuối.",
+          "en": "Valencia was their final destination."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.acontecimiento",
+      "conceptId": "es-b1-acontecimiento",
+      "word": "acontecimiento",
+      "vi": "sự kiện",
+      "en": "event",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Fue un acontecimiento histórico.",
+          "vi": "Đó là sự kiện lịch sử.",
+          "en": "It was a historic event."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.suceso",
+      "conceptId": "es-b1-suceso",
+      "word": "suceso",
+      "vi": "vụ việc",
+      "en": "incident, event",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El suceso cambió su vida.",
+          "vi": "Vụ việc đổi đời anh.",
+          "en": "The incident changed his life."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.suceder",
+      "conceptId": "es-b1-suceder",
+      "word": "suceder",
+      "vi": "xảy ra",
+      "en": "to happen",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Nadie sabe qué sucedió.",
+          "vi": "Không ai biết chuyện gì xảy ra.",
+          "en": "Nobody knows what happened."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "sucedo",
+          "sucedes",
+          "sucede",
+          "sucedemos",
+          "sucedéis",
+          "suceden"
+        ],
+        "indefinido": [
+          "sucedí",
+          "sucediste",
+          "sucedió",
+          "sucedimos",
+          "sucedisteis",
+          "sucedieron"
+        ],
+        "imperfecto": [
+          "sucedía",
+          "sucedías",
+          "sucedía",
+          "sucedíamos",
+          "sucedíais",
+          "sucedían"
+        ],
+        "perfecto": [
+          "he sucedido",
+          "has sucedido",
+          "ha sucedido",
+          "hemos sucedido",
+          "habéis sucedido",
+          "han sucedido"
+        ],
+        "futuro": [
+          "sucederé",
+          "sucederás",
+          "sucederá",
+          "sucederemos",
+          "sucederéis",
+          "sucederán"
+        ],
+        "condicional": [
+          "sucedería",
+          "sucederías",
+          "sucedería",
+          "sucederíamos",
+          "sucederíais",
+          "sucederían"
+        ],
+        "subjuntivo": [
+          "suceda",
+          "sucedas",
+          "suceda",
+          "sucedamos",
+          "sucedáis",
+          "sucedan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.cambio",
+      "conceptId": "zh-bianhua",
+      "word": "cambio",
+      "vi": "sự thay đổi",
+      "en": "change",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Fue un cambio enorme.",
+          "vi": "Đó là thay đổi lớn.",
+          "en": "It was a huge change."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.convertirse-en",
+      "conceptId": "zh-chengwei",
+      "word": "convertirse en",
+      "vi": "trở thành",
+      "en": "to become",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Quería convertirse en actriz.",
+          "vi": "Cô muốn thành diễn viên.",
+          "en": "She wanted to become an actress."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.llegar-a-ser",
+      "conceptId": "es-b1-llegar-a-ser",
+      "word": "llegar a ser",
+      "vi": "rốt cuộc trở thành",
+      "en": "to end up becoming",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Llegó a ser directora.",
+          "vi": "Chị lên tới giám đốc.",
+          "en": "She became a director."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.hacerse",
+      "conceptId": "es-b1-hacerse",
+      "word": "hacerse",
+      "vi": "trở nên, làm nghề",
+      "en": "to become",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mi primo se hizo médico.",
+          "vi": "Anh họ tôi thành bác sĩ.",
+          "en": "My cousin became a doctor."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me hago",
+          "te haces",
+          "se hace",
+          "nos hacemos",
+          "os hacéis",
+          "se hacen"
+        ],
+        "indefinido": [
+          "me hice",
+          "te hiciste",
+          "se hizo",
+          "nos hicimos",
+          "os hicisteis",
+          "se hicieron"
+        ],
+        "imperfecto": [
+          "me hacía",
+          "te hacías",
+          "se hacía",
+          "nos hacíamos",
+          "os hacíais",
+          "se hacían"
+        ],
+        "perfecto": [
+          "me he hecho",
+          "te has hecho",
+          "se ha hecho",
+          "nos hemos hecho",
+          "os habéis hecho",
+          "se han hecho"
+        ],
+        "futuro": [
+          "me haré",
+          "te harás",
+          "se hará",
+          "nos haremos",
+          "os haréis",
+          "se harán"
+        ],
+        "condicional": [
+          "me haría",
+          "te harías",
+          "se haría",
+          "nos haríamos",
+          "os haríais",
+          "se harían"
+        ],
+        "subjuntivo": [
+          "me haga",
+          "te hagas",
+          "se haga",
+          "nos hagamos",
+          "os hagáis",
+          "se hagan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.enamorarse",
+      "conceptId": "es-b1-enamorarse",
+      "word": "enamorarse",
+      "vi": "yêu, phải lòng",
+      "en": "to fall in love",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Se enamoraron en la universidad.",
+          "vi": "Họ yêu nhau thời đại học.",
+          "en": "They fell in love at university."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me enamoro",
+          "te enamoras",
+          "se enamora",
+          "nos enamoramos",
+          "os enamoráis",
+          "se enamoran"
+        ],
+        "indefinido": [
+          "me enamoré",
+          "te enamoraste",
+          "se enamoró",
+          "nos enamoramos",
+          "os enamorasteis",
+          "se enamoraron"
+        ],
+        "imperfecto": [
+          "me enamoraba",
+          "te enamorabas",
+          "se enamoraba",
+          "nos enamorábamos",
+          "os enamorabais",
+          "se enamoraban"
+        ],
+        "perfecto": [
+          "me he enamorado",
+          "te has enamorado",
+          "se ha enamorado",
+          "nos hemos enamorado",
+          "os habéis enamorado",
+          "se han enamorado"
+        ],
+        "futuro": [
+          "me enamoraré",
+          "te enamorarás",
+          "se enamorará",
+          "nos enamoraremos",
+          "os enamoraréis",
+          "se enamorarán"
+        ],
+        "condicional": [
+          "me enamoraría",
+          "te enamorarías",
+          "se enamoraría",
+          "nos enamoraríamos",
+          "os enamoraríais",
+          "se enamorarían"
+        ],
+        "subjuntivo": [
+          "me enamore",
+          "te enamores",
+          "se enamore",
+          "nos enamoremos",
+          "os enamoréis",
+          "se enamoren"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.casarse",
+      "conceptId": "es-b1-casarse",
+      "word": "casarse",
+      "vi": "kết hôn",
+      "en": "to get married",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Se casaron muy jóvenes.",
+          "vi": "Họ cưới rất trẻ.",
+          "en": "They married very young."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me caso",
+          "te casas",
+          "se casa",
+          "nos casamos",
+          "os casáis",
+          "se casan"
+        ],
+        "indefinido": [
+          "me casé",
+          "te casaste",
+          "se casó",
+          "nos casamos",
+          "os casasteis",
+          "se casaron"
+        ],
+        "imperfecto": [
+          "me casaba",
+          "te casabas",
+          "se casaba",
+          "nos casábamos",
+          "os casabais",
+          "se casaban"
+        ],
+        "perfecto": [
+          "me he casado",
+          "te has casado",
+          "se ha casado",
+          "nos hemos casado",
+          "os habéis casado",
+          "se han casado"
+        ],
+        "futuro": [
+          "me casaré",
+          "te casarás",
+          "se casará",
+          "nos casaremos",
+          "os casaréis",
+          "se casarán"
+        ],
+        "condicional": [
+          "me casaría",
+          "te casarías",
+          "se casaría",
+          "nos casaríamos",
+          "os casaríais",
+          "se casarían"
+        ],
+        "subjuntivo": [
+          "me case",
+          "te cases",
+          "se case",
+          "nos casemos",
+          "os caséis",
+          "se casen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.divorciarse",
+      "conceptId": "es-b1-divorciarse",
+      "word": "divorciarse",
+      "vi": "ly hôn",
+      "en": "to get divorced",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Sus padres se divorciaron.",
+          "vi": "Bố mẹ anh ly hôn.",
+          "en": "His parents got divorced."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me divorcio",
+          "te divorcias",
+          "se divorcia",
+          "nos divorciamos",
+          "os divorciáis",
+          "se divorcian"
+        ],
+        "indefinido": [
+          "me divorcié",
+          "te divorciaste",
+          "se divorció",
+          "nos divorciamos",
+          "os divorciasteis",
+          "se divorciaron"
+        ],
+        "imperfecto": [
+          "me divorciaba",
+          "te divorciabas",
+          "se divorciaba",
+          "nos divorciábamos",
+          "os divorciabais",
+          "se divorciaban"
+        ],
+        "perfecto": [
+          "me he divorciado",
+          "te has divorciado",
+          "se ha divorciado",
+          "nos hemos divorciado",
+          "os habéis divorciado",
+          "se han divorciado"
+        ],
+        "futuro": [
+          "me divorciaré",
+          "te divorciarás",
+          "se divorciará",
+          "nos divorciaremos",
+          "os divorciaréis",
+          "se divorciarán"
+        ],
+        "condicional": [
+          "me divorciaría",
+          "te divorciarías",
+          "se divorciaría",
+          "nos divorciaríamos",
+          "os divorciaríais",
+          "se divorciarían"
+        ],
+        "subjuntivo": [
+          "me divorcie",
+          "te divorcies",
+          "se divorcie",
+          "nos divorciemos",
+          "os divorciéis",
+          "se divorcien"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.viudo",
+      "conceptId": "es-b1-viudo",
+      "word": "viudo",
+      "vi": "người góa vợ",
+      "en": "widower",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mi abuelo es viudo.",
+          "vi": "Ông tôi góa vợ.",
+          "en": "My grandad is a widower."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.huerfano",
+      "conceptId": "es-b1-huerfano",
+      "word": "huérfano",
+      "vi": "trẻ mồ côi",
+      "en": "orphan",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El protagonista es un huérfano.",
+          "vi": "Nhân vật chính là trẻ mồ côi.",
+          "en": "The hero is an orphan."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.testimonio",
+      "conceptId": "es-b1-testimonio",
+      "word": "testimonio",
+      "vi": "lời chứng, lời kể",
+      "en": "testimony, account",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Su testimonio es muy valioso.",
+          "vi": "Lời kể của bà rất quý.",
+          "en": "Her account is very valuable."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.memoria",
+      "conceptId": "es-b1-memoria",
+      "word": "memoria",
+      "vi": "trí nhớ",
+      "en": "memory (faculty)",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mi abuela tiene buena memoria.",
+          "vi": "Bà tôi nhớ tốt.",
+          "en": "My gran has a good memory."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.olvido",
+      "conceptId": "es-b1-olvido",
+      "word": "olvido",
+      "vi": "sự lãng quên",
+      "en": "oblivion, forgetting",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La historia cayó en el olvido.",
+          "vi": "Câu chuyện bị lãng quên.",
+          "en": "The story fell into oblivion."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.nostalgia",
+      "conceptId": "es-b1-nostalgia",
+      "word": "nostalgia",
+      "vi": "nỗi hoài niệm",
+      "en": "nostalgia",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Siento nostalgia de mi pueblo.",
+          "vi": "Tôi nhớ làng quê.",
+          "en": "I feel nostalgic for my village."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.echar-de-menos",
+      "conceptId": "zh-xiangnian",
+      "word": "echar de menos",
+      "vi": "nhớ (ai, gì)",
+      "en": "to miss",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Echo de menos a mi familia.",
+          "vi": "Tôi nhớ gia đình.",
+          "en": "I miss my family."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.acordarse-de",
+      "conceptId": "es-b1-acordarse-de",
+      "word": "acordarse de",
+      "vi": "nhớ đến",
+      "en": "to remember",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me acuerdo de aquel verano.",
+          "vi": "Tôi nhớ mùa hè ấy.",
+          "en": "I remember that summer."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.por-aquel-entonces",
+      "conceptId": "zh-dangshi",
+      "word": "por aquel entonces",
+      "vi": "vào thời đó",
+      "en": "at that time",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Por aquel entonces no tenía coche.",
+          "vi": "Thời đó tôi chưa có xe.",
+          "en": "At that time I had no car."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.a-los-veinte-anyos",
+      "conceptId": "es-b1-a-los-veinte-anyos",
+      "word": "a los veinte años",
+      "vi": "năm hai mươi tuổi",
+      "en": "at the age of twenty",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "A los veinte años se fue de casa.",
+          "vi": "Hai mươi tuổi anh rời nhà.",
+          "en": "At twenty he left home."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.al-cabo-de",
+      "conceptId": "es-b1-al-cabo-de",
+      "word": "al cabo de",
+      "vi": "sau (một khoảng)",
+      "en": "after (a period)",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Al cabo de un año volvió.",
+          "vi": "Một năm sau anh về.",
+          "en": "After a year he came back."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.desde-entonces",
+      "conceptId": "es-b1-desde-entonces",
+      "word": "desde entonces",
+      "vi": "từ đó",
+      "en": "since then",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Desde entonces vive solo.",
+          "vi": "Từ đó anh sống một mình.",
+          "en": "Since then he has lived alone."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.hasta-que",
+      "conceptId": "es-b1-hasta-que",
+      "word": "hasta que",
+      "vi": "cho đến khi",
+      "en": "until",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Trabajó allí hasta que se jubiló.",
+          "vi": "Ông làm đó tới khi hưu.",
+          "en": "He worked there until he retired."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.siglo",
+      "conceptId": "zh-shiji-2",
+      "word": "siglo",
+      "vi": "thế kỷ",
+      "en": "century",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Nació el siglo pasado.",
+          "vi": "Ông sinh thế kỷ trước.",
+          "en": "He was born last century."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.decada",
+      "conceptId": "es-b1-decada",
+      "word": "década",
+      "vi": "thập kỷ",
+      "en": "decade",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "En la década de los noventa.",
+          "vi": "Vào thập niên chín mươi.",
+          "en": "In the nineties."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.actualidad",
+      "conceptId": "es-b1-actualidad",
+      "word": "actualidad",
+      "vi": "thời nay",
+      "en": "the present day",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "En la actualidad vive en Bilbao.",
+          "vi": "Hiện nay ông sống ở Bilbao.",
+          "en": "At present he lives in Bilbao."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.protagonista",
+      "conceptId": "es-b1-protagonista",
+      "word": "protagonista",
+      "vi": "nhân vật chính",
+      "en": "main character",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El protagonista cuenta su vida.",
+          "vi": "Nhân vật chính kể đời mình.",
+          "en": "The main character tells his life."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.valiente",
+      "conceptId": "zh-yonggan",
+      "word": "valiente",
+      "vi": "dũng cảm",
+      "en": "brave",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Fue una decisión valiente.",
+          "vi": "Đó là quyết định dũng cảm.",
+          "en": "It was a brave decision."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.rebelde",
+      "conceptId": "es-b1-rebelde",
+      "word": "rebelde",
+      "vi": "nổi loạn, bướng",
+      "en": "rebellious",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "De joven era rebelde.",
+          "vi": "Hồi trẻ ông bướng.",
+          "en": "He was rebellious when young."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.humilde",
+      "conceptId": "es-b1-humilde",
+      "word": "humilde",
+      "vi": "khiêm tốn, nghèo",
+      "en": "humble",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Nació en una familia humilde.",
+          "vi": "Bà sinh trong gia đình nghèo.",
+          "en": "She was born into a humble family."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.ambicioso",
+      "conceptId": "es-b1-ambicioso",
+      "word": "ambicioso",
+      "vi": "tham vọng",
+      "en": "ambitious",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es un joven ambicioso.",
+          "vi": "Cậu ấy đầy tham vọng.",
+          "en": "He is an ambitious young man."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.constante",
+      "conceptId": "es-b1-constante",
+      "word": "constante",
+      "vi": "kiên trì",
+      "en": "persevering, constant",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Hay que ser constante.",
+          "vi": "Phải kiên trì.",
+          "en": "You have to persevere."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.admirar",
+      "conceptId": "es-b1-admirar",
+      "word": "admirar",
+      "vi": "ngưỡng mộ",
+      "en": "to admire",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Admiro a mi madre.",
+          "vi": "Tôi ngưỡng mộ mẹ.",
+          "en": "I admire my mother."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "admiro",
+          "admiras",
+          "admira",
+          "admiramos",
+          "admiráis",
+          "admiran"
+        ],
+        "indefinido": [
+          "admiré",
+          "admiraste",
+          "admiró",
+          "admiramos",
+          "admirasteis",
+          "admiraron"
+        ],
+        "imperfecto": [
+          "admiraba",
+          "admirabas",
+          "admiraba",
+          "admirábamos",
+          "admirabais",
+          "admiraban"
+        ],
+        "perfecto": [
+          "he admirado",
+          "has admirado",
+          "ha admirado",
+          "hemos admirado",
+          "habéis admirado",
+          "han admirado"
+        ],
+        "futuro": [
+          "admiraré",
+          "admirarás",
+          "admirará",
+          "admiraremos",
+          "admiraréis",
+          "admirarán"
+        ],
+        "condicional": [
+          "admiraría",
+          "admirarías",
+          "admiraría",
+          "admiraríamos",
+          "admiraríais",
+          "admirarían"
+        ],
+        "subjuntivo": [
+          "admire",
+          "admires",
+          "admire",
+          "admiremos",
+          "admiréis",
+          "admiren"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.influir",
+      "conceptId": "es-b1-influir",
+      "word": "influir",
+      "vi": "ảnh hưởng",
+      "en": "to influence",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Su maestro influyó mucho en él.",
+          "vi": "Thầy ảnh hưởng lớn tới anh.",
+          "en": "His teacher influenced him a lot."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "influyo",
+          "influyes",
+          "influye",
+          "influimos",
+          "influís",
+          "influyen"
+        ],
+        "indefinido": [
+          "influí",
+          "influiste",
+          "influyó",
+          "influimos",
+          "influisteis",
+          "influyeron"
+        ],
+        "imperfecto": [
+          "influía",
+          "influías",
+          "influía",
+          "influíamos",
+          "influíais",
+          "influían"
+        ],
+        "perfecto": [
+          "he influido",
+          "has influido",
+          "ha influido",
+          "hemos influido",
+          "habéis influido",
+          "han influido"
+        ],
+        "futuro": [
+          "influiré",
+          "influirás",
+          "influirá",
+          "influiremos",
+          "influiréis",
+          "influirán"
+        ],
+        "condicional": [
+          "influiría",
+          "influirías",
+          "influiría",
+          "influiríamos",
+          "influiríais",
+          "influirían"
+        ],
+        "subjuntivo": [
+          "influya",
+          "influyas",
+          "influya",
+          "influyamos",
+          "influyáis",
+          "influyan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.apoyar",
+      "conceptId": "zh-zhichi",
+      "word": "apoyar",
+      "vi": "ủng hộ",
+      "en": "to support",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mi familia siempre me apoyó.",
+          "vi": "Gia đình luôn ủng hộ tôi.",
+          "en": "My family always supported me."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "apoyo",
+          "apoyas",
+          "apoya",
+          "apoyamos",
+          "apoyáis",
+          "apoyan"
+        ],
+        "indefinido": [
+          "apoyé",
+          "apoyaste",
+          "apoyó",
+          "apoyamos",
+          "apoyasteis",
+          "apoyaron"
+        ],
+        "imperfecto": [
+          "apoyaba",
+          "apoyabas",
+          "apoyaba",
+          "apoyábamos",
+          "apoyabais",
+          "apoyaban"
+        ],
+        "perfecto": [
+          "he apoyado",
+          "has apoyado",
+          "ha apoyado",
+          "hemos apoyado",
+          "habéis apoyado",
+          "han apoyado"
+        ],
+        "futuro": [
+          "apoyaré",
+          "apoyarás",
+          "apoyará",
+          "apoyaremos",
+          "apoyaréis",
+          "apoyarán"
+        ],
+        "condicional": [
+          "apoyaría",
+          "apoyarías",
+          "apoyaría",
+          "apoyaríamos",
+          "apoyaríais",
+          "apoyarían"
+        ],
+        "subjuntivo": [
+          "apoye",
+          "apoyes",
+          "apoye",
+          "apoyemos",
+          "apoyéis",
+          "apoyen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.apoyo",
+      "conceptId": "es-b1-apoyo",
+      "word": "apoyo",
+      "vi": "sự ủng hộ",
+      "en": "support",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Gracias por tu apoyo.",
+          "vi": "Cảm ơn bạn đã ủng hộ.",
+          "en": "Thanks for your support."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.oportunidad",
+      "conceptId": "zh-jihui",
+      "word": "oportunidad",
+      "vi": "cơ hội",
+      "en": "opportunity",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me dieron una oportunidad.",
+          "vi": "Họ cho tôi cơ hội.",
+          "en": "They gave me a chance."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.aprovechar",
+      "conceptId": "es-b1-aprovechar",
+      "word": "aprovechar",
+      "vi": "tận dụng",
+      "en": "to make the most of",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Aprovechó la oportunidad.",
+          "vi": "Anh nắm lấy cơ hội.",
+          "en": "He took the opportunity."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "aprovecho",
+          "aprovechas",
+          "aprovecha",
+          "aprovechamos",
+          "aprovecháis",
+          "aprovechan"
+        ],
+        "indefinido": [
+          "aproveché",
+          "aprovechaste",
+          "aprovechó",
+          "aprovechamos",
+          "aprovechasteis",
+          "aprovecharon"
+        ],
+        "imperfecto": [
+          "aprovechaba",
+          "aprovechabas",
+          "aprovechaba",
+          "aprovechábamos",
+          "aprovechabais",
+          "aprovechaban"
+        ],
+        "perfecto": [
+          "he aprovechado",
+          "has aprovechado",
+          "ha aprovechado",
+          "hemos aprovechado",
+          "habéis aprovechado",
+          "han aprovechado"
+        ],
+        "futuro": [
+          "aprovecharé",
+          "aprovecharás",
+          "aprovechará",
+          "aprovecharemos",
+          "aprovecharéis",
+          "aprovecharán"
+        ],
+        "condicional": [
+          "aprovecharía",
+          "aprovecharías",
+          "aprovecharía",
+          "aprovecharíamos",
+          "aprovecharíais",
+          "aprovecharían"
+        ],
+        "subjuntivo": [
+          "aproveche",
+          "aproveches",
+          "aproveche",
+          "aprovechemos",
+          "aprovechéis",
+          "aprovechen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.arriesgarse",
+      "conceptId": "es-b1-arriesgarse",
+      "word": "arriesgarse",
+      "vi": "mạo hiểm",
+      "en": "to take a risk",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Se arriesgó y ganó.",
+          "vi": "Anh liều và thắng.",
+          "en": "He took a risk and won."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me arriesgo",
+          "te arriesgas",
+          "se arriesga",
+          "nos arriesgamos",
+          "os arriesgáis",
+          "se arriesgan"
+        ],
+        "indefinido": [
+          "me arriesgué",
+          "te arriesgaste",
+          "se arriesgó",
+          "nos arriesgamos",
+          "os arriesgasteis",
+          "se arriesgaron"
+        ],
+        "imperfecto": [
+          "me arriesgaba",
+          "te arriesgabas",
+          "se arriesgaba",
+          "nos arriesgábamos",
+          "os arriesgabais",
+          "se arriesgaban"
+        ],
+        "perfecto": [
+          "me he arriesgado",
+          "te has arriesgado",
+          "se ha arriesgado",
+          "nos hemos arriesgado",
+          "os habéis arriesgado",
+          "se han arriesgado"
+        ],
+        "futuro": [
+          "me arriesgaré",
+          "te arriesgarás",
+          "se arriesgará",
+          "nos arriesgaremos",
+          "os arriesgaréis",
+          "se arriesgarán"
+        ],
+        "condicional": [
+          "me arriesgaría",
+          "te arriesgarías",
+          "se arriesgaría",
+          "nos arriesgaríamos",
+          "os arriesgaríais",
+          "se arriesgarían"
+        ],
+        "subjuntivo": [
+          "me arriesgue",
+          "te arriesgues",
+          "se arriesgue",
+          "nos arriesguemos",
+          "os arriesguéis",
+          "se arriesguen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.arrepentirse",
+      "conceptId": "zh-houhui",
+      "word": "arrepentirse",
+      "vi": "hối hận",
+      "en": "to regret",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No me arrepiento de nada.",
+          "vi": "Tôi chẳng hối tiếc gì.",
+          "en": "I regret nothing."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me arrepiento",
+          "te arrepientes",
+          "se arrepiente",
+          "nos arrepentimos",
+          "os arrepentís",
+          "se arrepienten"
+        ],
+        "indefinido": [
+          "me arrepentí",
+          "te arrepentiste",
+          "se arrepintió",
+          "nos arrepentimos",
+          "os arrepentisteis",
+          "se arrepintieron"
+        ],
+        "imperfecto": [
+          "me arrepentía",
+          "te arrepentías",
+          "se arrepentía",
+          "nos arrepentíamos",
+          "os arrepentíais",
+          "se arrepentían"
+        ],
+        "perfecto": [
+          "me he arrepentido",
+          "te has arrepentido",
+          "se ha arrepentido",
+          "nos hemos arrepentido",
+          "os habéis arrepentido",
+          "se han arrepentido"
+        ],
+        "futuro": [
+          "me arrepentiré",
+          "te arrepentirás",
+          "se arrepentirá",
+          "nos arrepentiremos",
+          "os arrepentiréis",
+          "se arrepentirán"
+        ],
+        "condicional": [
+          "me arrepentiría",
+          "te arrepentirías",
+          "se arrepentiría",
+          "nos arrepentiríamos",
+          "os arrepentiríais",
+          "se arrepentirían"
+        ],
+        "subjuntivo": [
+          "me arrepienta",
+          "te arrepientas",
+          "se arrepienta",
+          "nos arrepintamos",
+          "os arrepintáis",
+          "se arrepientan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.orgullo",
+      "conceptId": "es-b1-orgullo",
+      "word": "orgullo",
+      "vi": "niềm tự hào",
+      "en": "pride",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Habla de su hija con orgullo.",
+          "vi": "Ông kể về con đầy tự hào.",
+          "en": "He speaks of his daughter with pride."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.sacrificio",
+      "conceptId": "es-b1-sacrificio",
+      "word": "sacrificio",
+      "vi": "sự hy sinh",
+      "en": "sacrifice",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Hicieron muchos sacrificios.",
+          "vi": "Họ hy sinh nhiều.",
+          "en": "They made many sacrifices."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.destacar",
+      "conceptId": "es-b1-destacar",
+      "word": "destacar",
+      "vi": "nổi bật",
+      "en": "to stand out",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Destacó en los deportes.",
+          "vi": "Cậu nổi bật về thể thao.",
+          "en": "He stood out at sport."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "destaco",
+          "destacas",
+          "destaca",
+          "destacamos",
+          "destacáis",
+          "destacan"
+        ],
+        "indefinido": [
+          "destaqué",
+          "destacaste",
+          "destacó",
+          "destacamos",
+          "destacasteis",
+          "destacaron"
+        ],
+        "imperfecto": [
+          "destacaba",
+          "destacabas",
+          "destacaba",
+          "destacábamos",
+          "destacabais",
+          "destacaban"
+        ],
+        "perfecto": [
+          "he destacado",
+          "has destacado",
+          "ha destacado",
+          "hemos destacado",
+          "habéis destacado",
+          "han destacado"
+        ],
+        "futuro": [
+          "destacaré",
+          "destacarás",
+          "destacará",
+          "destacaremos",
+          "destacaréis",
+          "destacarán"
+        ],
+        "condicional": [
+          "destacaría",
+          "destacarías",
+          "destacaría",
+          "destacaríamos",
+          "destacaríais",
+          "destacarían"
+        ],
+        "subjuntivo": [
+          "destaque",
+          "destaques",
+          "destaque",
+          "destaquemos",
+          "destaquéis",
+          "destaquen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.dedicarse-a",
+      "conceptId": "es-b1-dedicarse-a",
+      "word": "dedicarse a",
+      "vi": "làm nghề, chuyên tâm",
+      "en": "to work as, to devote oneself to",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Se dedica a la enseñanza.",
+          "vi": "Chị làm nghề dạy học.",
+          "en": "She works in teaching."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.recorrido",
+      "conceptId": "es-b1-recorrido",
+      "word": "recorrido",
+      "vi": "hành trình, quá trình",
+      "en": "journey, career path",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tiene un largo recorrido.",
+          "vi": "Ông có bề dày sự nghiệp.",
+          "en": "He has a long track record."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b1.g.pasados",
+      "title": {
+        "vi": "Chọn thì quá khứ: ba thì",
+        "en": "Choosing among past tenses"
+      },
+      "pattern": "perfecto (liên quan hiện tại) · indefinido (đã đóng) · imperfecto (bối cảnh, thói quen)",
+      "explain": {
+        "vi": "Hỏi: khung thời gian đã đóng chưa (indefinido) hay còn mở (perfecto)? Đang tả cảnh hay thói quen thì dùng imperfecto.",
+        "en": "Closed time takes the preterite, open time the perfect, background the imperfect."
+      },
+      "examples": [
+        {
+          "text": "De joven vivía en Hue, pero en 2015 se mudó.",
+          "vi": "Hồi trẻ chị sống ở Huế, nhưng năm 2015 chuyển đi.",
+          "en": "As a young woman she lived in Hue, but in 2015 she moved."
+        },
+        {
+          "text": "Este año he cambiado de trabajo.",
+          "vi": "Năm nay tôi đã đổi việc.",
+          "en": "This year I have changed jobs."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "En 1998 mi padre ",
+          "after": " la empresa.",
+          "answer": "fundó",
+          "options": [
+            "fundó",
+            "fundaba",
+            "ha fundado"
+          ],
+          "vi": "Năm 1998 bố tôi lập công ty.",
+          "en": "In 1998 my father founded the company."
+        },
+        {
+          "type": "cloze",
+          "before": "Cuando era niña, ",
+          "after": " ser piloto.",
+          "answer": "quería",
+          "options": [
+            "quería",
+            "quiso",
+            "ha querido"
+          ],
+          "vi": "Hồi nhỏ cô muốn làm phi công.",
+          "en": "As a child she wanted to be a pilot."
+        },
+        {
+          "type": "order",
+          "text": "Todavía no he publicado ningún libro.",
+          "vi": "Tôi chưa xuất bản cuốn nào.",
+          "en": "I have not published any book yet."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.cambio-significado",
+      "title": {
+        "vi": "Động từ đổi nghĩa theo thì",
+        "en": "Verbs whose meaning shifts"
+      },
+      "pattern": "sabía (biết) / supe (biết được) · conocía (quen) / conocí (gặp lần đầu) · no quería (không muốn) / no quiso (từ chối)",
+      "explain": {
+        "vi": "Ở indefinido, vài động từ trạng thái chỉ khoảnh khắc: supe = tôi phát hiện ra; conocí = tôi làm quen.",
+        "en": "Some state verbs become events in the preterite."
+      },
+      "examples": [
+        {
+          "text": "Conocí a mi pareja en 2019; ya conocía a su hermano.",
+          "vi": "Tôi gặp người yêu năm 2019; trước đó đã quen anh trai họ.",
+          "en": "I met my partner in 2019; I already knew their brother."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Ayer ",
+          "after": " la verdad.",
+          "answer": "supe",
+          "options": [
+            "supe",
+            "sabía",
+            "sé"
+          ],
+          "vi": "Hôm qua tôi mới biết sự thật.",
+          "en": "Yesterday I found out the truth."
+        },
+        {
+          "type": "cloze",
+          "before": "Le ofrecieron ayuda, pero no ",
+          "after": " aceptarla.",
+          "answer": "quiso",
+          "options": [
+            "quiso",
+            "quería",
+            "quiere"
+          ],
+          "vi": "Họ đề nghị giúp nhưng anh từ chối.",
+          "en": "They offered help, but he refused to accept it."
+        },
+        {
+          "type": "order",
+          "text": "Antes no sabía cocinar.",
+          "vi": "Trước đây tôi không biết nấu.",
+          "en": "I did not know how to cook before."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.marcadores",
+      "title": {
+        "vi": "Mốc thời gian trong tiểu sử",
+        "en": "Time expressions for biographies"
+      },
+      "pattern": "a los ... años · al cabo de · desde entonces · hasta que · dos años más tarde",
+      "explain": {
+        "vi": "Giúp kể đời một người theo thứ tự rõ ràng.",
+        "en": "Phrases that order the events of a life."
+      },
+      "examples": [
+        {
+          "text": "A los treinta años se casó y, al cabo de un año, emigró.",
+          "vi": "Ba mươi tuổi anh cưới, một năm sau thì di cư.",
+          "en": "He married at thirty and emigrated a year later."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": " los dieciocho años empezó a trabajar.",
+          "answer": "A",
+          "options": [
+            "A",
+            "En",
+            "Con de"
+          ],
+          "vi": "Mười tám tuổi cô đi làm.",
+          "en": "At eighteen she started work."
+        },
+        {
+          "type": "order",
+          "text": "Desde entonces no ha vuelto a su pueblo.",
+          "vi": "Từ đó ông chưa về lại làng.",
+          "en": "He has not been back to his village since then."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b1.r.abuelo",
+      "title": {
+        "vi": "Bài đọc: Đời ông ngoại",
+        "en": "Reading: My grandfather's life"
+      },
+      "lines": [
+        {
+          "text": "Mi abuelo nació en un pueblo muy humilde.",
+          "vi": "Ông tôi sinh ở một làng rất nghèo.",
+          "en": "My grandfather was born in a very humble village."
+        },
+        {
+          "text": "A los quince años tuvo que abandonar la escuela porque su padre estaba enfermo.",
+          "vi": "Mười lăm tuổi ông phải bỏ học vì cụ bị bệnh.",
+          "en": "At fifteen he had to leave school because his father was ill."
+        },
+        {
+          "text": "Trabajaba de día y estudiaba por la noche.",
+          "vi": "Ban ngày ông làm, đêm ông học.",
+          "en": "He worked by day and studied at night."
+        },
+        {
+          "text": "Al cabo de diez años abrió su propio taller y desde entonces la familia vivió mejor.",
+          "vi": "Mười năm sau ông mở xưởng riêng, từ đó cả nhà khá hơn.",
+          "en": "Ten years later he opened his own workshop, and the family lived better from then on."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Vì sao ông bỏ học?",
+            "en": "Why did he leave school?"
+          },
+          "options": [
+            {
+              "vi": "Bố bị bệnh",
+              "en": "His father was ill"
+            },
+            {
+              "vi": "Ông không thích học",
+              "en": "He disliked school"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Mười năm sau ông làm gì?",
+            "en": "What did he do ten years later?"
+          },
+          "options": [
+            {
+              "vi": "Mở xưởng",
+              "en": "Opened a workshop"
+            },
+            {
+              "vi": "Đi nước ngoài",
+              "en": "Went abroad"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

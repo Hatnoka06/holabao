@@ -1,0 +1,2620 @@
+{
+  "id": "es.b1.u03",
+  "lang": "es",
+  "level": "B1",
+  "unit": 3,
+  "title": {
+    "vi": "Công nghệ và tương lai",
+    "en": "Technology and the future"
+  },
+  "words": [
+    {
+      "id": "es.b1.tecnologia",
+      "conceptId": "es-b1-tecnologia",
+      "word": "tecnología",
+      "vi": "công nghệ",
+      "en": "technology",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La tecnología avanza muy rápido.",
+          "vi": "Công nghệ tiến rất nhanh.",
+          "en": "Technology moves very fast."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.avance",
+      "conceptId": "es-b1-avance",
+      "word": "avance",
+      "vi": "bước tiến",
+      "en": "advance",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es un gran avance médico.",
+          "vi": "Đó là bước tiến y học lớn.",
+          "en": "It is a great medical advance."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.avanzar",
+      "conceptId": "es-b1-avanzar",
+      "word": "avanzar",
+      "vi": "tiến lên",
+      "en": "to advance",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La ciencia avanzará más.",
+          "vi": "Khoa học sẽ tiến xa hơn.",
+          "en": "Science will advance further."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "avanzo",
+          "avanzas",
+          "avanza",
+          "avanzamos",
+          "avanzáis",
+          "avanzan"
+        ],
+        "indefinido": [
+          "avancé",
+          "avanzaste",
+          "avanzó",
+          "avanzamos",
+          "avanzasteis",
+          "avanzaron"
+        ],
+        "imperfecto": [
+          "avanzaba",
+          "avanzabas",
+          "avanzaba",
+          "avanzábamos",
+          "avanzabais",
+          "avanzaban"
+        ],
+        "perfecto": [
+          "he avanzado",
+          "has avanzado",
+          "ha avanzado",
+          "hemos avanzado",
+          "habéis avanzado",
+          "han avanzado"
+        ],
+        "futuro": [
+          "avanzaré",
+          "avanzarás",
+          "avanzará",
+          "avanzaremos",
+          "avanzaréis",
+          "avanzarán"
+        ],
+        "condicional": [
+          "avanzaría",
+          "avanzarías",
+          "avanzaría",
+          "avanzaríamos",
+          "avanzaríais",
+          "avanzarían"
+        ],
+        "subjuntivo": [
+          "avance",
+          "avances",
+          "avance",
+          "avancemos",
+          "avancéis",
+          "avancen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.progreso",
+      "conceptId": "es-b1-progreso",
+      "word": "progreso",
+      "vi": "sự tiến bộ",
+      "en": "progress",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El progreso trae cambios.",
+          "vi": "Tiến bộ mang lại thay đổi.",
+          "en": "Progress brings change."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.ciencia",
+      "conceptId": "zh-kexue",
+      "word": "ciencia",
+      "vi": "khoa học",
+      "en": "science",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me interesa la ciencia.",
+          "vi": "Tôi quan tâm khoa học.",
+          "en": "I am interested in science."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.cientifico",
+      "conceptId": "es-b1-cientifico",
+      "word": "científico",
+      "vi": "nhà khoa học",
+      "en": "scientist",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Los científicos lo estudiarán.",
+          "vi": "Các nhà khoa học sẽ nghiên cứu.",
+          "en": "Scientists will study it."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.investigacion",
+      "conceptId": "es-b1-investigacion",
+      "word": "investigación",
+      "vi": "nghiên cứu, điều tra",
+      "en": "research",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La investigación es cara.",
+          "vi": "Nghiên cứu tốn kém.",
+          "en": "Research is expensive."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.investigar",
+      "conceptId": "zh-yanjiu",
+      "word": "investigar",
+      "vi": "nghiên cứu",
+      "en": "to research",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Investigarán nuevas vacunas.",
+          "vi": "Họ sẽ nghiên cứu vắc-xin mới.",
+          "en": "They will research new vaccines."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "investigo",
+          "investigas",
+          "investiga",
+          "investigamos",
+          "investigáis",
+          "investigan"
+        ],
+        "indefinido": [
+          "investigué",
+          "investigaste",
+          "investigó",
+          "investigamos",
+          "investigasteis",
+          "investigaron"
+        ],
+        "imperfecto": [
+          "investigaba",
+          "investigabas",
+          "investigaba",
+          "investigábamos",
+          "investigabais",
+          "investigaban"
+        ],
+        "perfecto": [
+          "he investigado",
+          "has investigado",
+          "ha investigado",
+          "hemos investigado",
+          "habéis investigado",
+          "han investigado"
+        ],
+        "futuro": [
+          "investigaré",
+          "investigarás",
+          "investigará",
+          "investigaremos",
+          "investigaréis",
+          "investigarán"
+        ],
+        "condicional": [
+          "investigaría",
+          "investigarías",
+          "investigaría",
+          "investigaríamos",
+          "investigaríais",
+          "investigarían"
+        ],
+        "subjuntivo": [
+          "investigue",
+          "investigues",
+          "investigue",
+          "investiguemos",
+          "investiguéis",
+          "investiguen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.descubrimiento",
+      "conceptId": "es-b1-descubrimiento",
+      "word": "descubrimiento",
+      "vi": "phát hiện",
+      "en": "discovery",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Fue un descubrimiento clave.",
+          "vi": "Đó là phát hiện then chốt.",
+          "en": "It was a key discovery."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.invento",
+      "conceptId": "es-b1-invento",
+      "word": "invento",
+      "vi": "phát minh",
+      "en": "invention",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El teléfono fue un gran invento.",
+          "vi": "Điện thoại là phát minh lớn.",
+          "en": "The telephone was a great invention."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.inventar",
+      "conceptId": "es-b1-inventar",
+      "word": "inventar",
+      "vi": "phát minh",
+      "en": "to invent",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Alguien inventará un coche volador.",
+          "vi": "Ai đó sẽ chế ra xe bay.",
+          "en": "Someone will invent a flying car."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "invento",
+          "inventas",
+          "inventa",
+          "inventamos",
+          "inventáis",
+          "inventan"
+        ],
+        "indefinido": [
+          "inventé",
+          "inventaste",
+          "inventó",
+          "inventamos",
+          "inventasteis",
+          "inventaron"
+        ],
+        "imperfecto": [
+          "inventaba",
+          "inventabas",
+          "inventaba",
+          "inventábamos",
+          "inventabais",
+          "inventaban"
+        ],
+        "perfecto": [
+          "he inventado",
+          "has inventado",
+          "ha inventado",
+          "hemos inventado",
+          "habéis inventado",
+          "han inventado"
+        ],
+        "futuro": [
+          "inventaré",
+          "inventarás",
+          "inventará",
+          "inventaremos",
+          "inventaréis",
+          "inventarán"
+        ],
+        "condicional": [
+          "inventaría",
+          "inventarías",
+          "inventaría",
+          "inventaríamos",
+          "inventaríais",
+          "inventarían"
+        ],
+        "subjuntivo": [
+          "invente",
+          "inventes",
+          "invente",
+          "inventemos",
+          "inventéis",
+          "inventen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.maquina",
+      "conceptId": "es-b1-maquina",
+      "word": "máquina",
+      "vi": "máy móc",
+      "en": "machine",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Las máquinas harán ese trabajo.",
+          "vi": "Máy sẽ làm việc đó.",
+          "en": "Machines will do that job."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.robot",
+      "conceptId": "es-b1-robot",
+      "word": "robot",
+      "vi": "rô-bốt",
+      "en": "robot",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Un robot limpiará la casa.",
+          "vi": "Rô-bốt sẽ dọn nhà.",
+          "en": "A robot will clean the house."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.inteligencia-artificial",
+      "conceptId": "es-b1-inteligencia-artificial",
+      "word": "inteligencia artificial",
+      "vi": "trí tuệ nhân tạo",
+      "en": "artificial intelligence",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La inteligencia artificial cambiará todo.",
+          "vi": "AI sẽ thay đổi mọi thứ.",
+          "en": "AI will change everything."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.aparato",
+      "conceptId": "es-b1-aparato",
+      "word": "aparato",
+      "vi": "thiết bị",
+      "en": "device, appliance",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Este aparato no sirve.",
+          "vi": "Thiết bị này vô dụng.",
+          "en": "This device is no good."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.dispositivo",
+      "conceptId": "es-b1-dispositivo",
+      "word": "dispositivo",
+      "vi": "thiết bị điện tử",
+      "en": "device",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Conecta el dispositivo.",
+          "vi": "Cắm thiết bị vào.",
+          "en": "Connect the device."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.pantalla",
+      "conceptId": "es-b1-pantalla",
+      "word": "pantalla",
+      "vi": "màn hình",
+      "en": "screen",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La pantalla está rota.",
+          "vi": "Màn hình vỡ.",
+          "en": "The screen is broken."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.teclado",
+      "conceptId": "es-b1-teclado",
+      "word": "teclado",
+      "vi": "bàn phím",
+      "en": "keyboard",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El teclado no responde.",
+          "vi": "Bàn phím không ăn.",
+          "en": "The keyboard is not responding."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.raton",
+      "conceptId": "es-b1-raton",
+      "word": "ratón",
+      "vi": "chuột (máy tính, con chuột)",
+      "en": "mouse",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Compré un ratón nuevo.",
+          "vi": "Tôi mua chuột mới.",
+          "en": "I bought a new mouse."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.portatil",
+      "conceptId": "es-b1-portatil",
+      "word": "portátil",
+      "vi": "máy tính xách tay",
+      "en": "laptop",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Llevo el portátil a clase.",
+          "vi": "Tôi mang laptop đi học.",
+          "en": "I take my laptop to class."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.cargador",
+      "conceptId": "es-b1-cargador",
+      "word": "cargador",
+      "vi": "bộ sạc",
+      "en": "charger",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "¿Me prestas tu cargador?",
+          "vi": "Cho mượn sạc nhé?",
+          "en": "Can I borrow your charger?"
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.cargar",
+      "conceptId": "es-b1-cargar",
+      "word": "cargar",
+      "vi": "sạc, chất tải",
+      "en": "to charge, to load",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Cargaré el móvil esta noche.",
+          "vi": "Tối nay tôi sạc máy.",
+          "en": "I will charge my phone tonight."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "cargo",
+          "cargas",
+          "carga",
+          "cargamos",
+          "cargáis",
+          "cargan"
+        ],
+        "indefinido": [
+          "cargué",
+          "cargaste",
+          "cargó",
+          "cargamos",
+          "cargasteis",
+          "cargaron"
+        ],
+        "imperfecto": [
+          "cargaba",
+          "cargabas",
+          "cargaba",
+          "cargábamos",
+          "cargabais",
+          "cargaban"
+        ],
+        "perfecto": [
+          "he cargado",
+          "has cargado",
+          "ha cargado",
+          "hemos cargado",
+          "habéis cargado",
+          "han cargado"
+        ],
+        "futuro": [
+          "cargaré",
+          "cargarás",
+          "cargará",
+          "cargaremos",
+          "cargaréis",
+          "cargarán"
+        ],
+        "condicional": [
+          "cargaría",
+          "cargarías",
+          "cargaría",
+          "cargaríamos",
+          "cargaríais",
+          "cargarían"
+        ],
+        "subjuntivo": [
+          "cargue",
+          "cargues",
+          "cargue",
+          "carguemos",
+          "carguéis",
+          "carguen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.bateria",
+      "conceptId": "es-b1-bateria",
+      "word": "batería",
+      "vi": "pin",
+      "en": "battery",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Se acabó la batería.",
+          "vi": "Hết pin.",
+          "en": "The battery has run out."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.enchufe",
+      "conceptId": "es-b1-enchufe",
+      "word": "enchufe",
+      "vi": "ổ cắm",
+      "en": "socket, plug",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No hay ningún enchufe libre.",
+          "vi": "Không còn ổ cắm trống.",
+          "en": "There is no free socket."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.enchufar",
+      "conceptId": "es-b1-enchufar",
+      "word": "enchufar",
+      "vi": "cắm điện",
+      "en": "to plug in",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Enchufa la lámpara.",
+          "vi": "Cắm đèn vào.",
+          "en": "Plug in the lamp."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "enchufo",
+          "enchufas",
+          "enchufa",
+          "enchufamos",
+          "enchufáis",
+          "enchufan"
+        ],
+        "indefinido": [
+          "enchufé",
+          "enchufaste",
+          "enchufó",
+          "enchufamos",
+          "enchufasteis",
+          "enchufaron"
+        ],
+        "imperfecto": [
+          "enchufaba",
+          "enchufabas",
+          "enchufaba",
+          "enchufábamos",
+          "enchufabais",
+          "enchufaban"
+        ],
+        "perfecto": [
+          "he enchufado",
+          "has enchufado",
+          "ha enchufado",
+          "hemos enchufado",
+          "habéis enchufado",
+          "han enchufado"
+        ],
+        "futuro": [
+          "enchufaré",
+          "enchufarás",
+          "enchufará",
+          "enchufaremos",
+          "enchufaréis",
+          "enchufarán"
+        ],
+        "condicional": [
+          "enchufaría",
+          "enchufarías",
+          "enchufaría",
+          "enchufaríamos",
+          "enchufaríais",
+          "enchufarían"
+        ],
+        "subjuntivo": [
+          "enchufe",
+          "enchufes",
+          "enchufe",
+          "enchufemos",
+          "enchuféis",
+          "enchufen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.conectar",
+      "conceptId": "es-b1-conectar",
+      "word": "conectar",
+      "vi": "kết nối",
+      "en": "to connect",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No puedo conectar el teléfono.",
+          "vi": "Tôi không kết nối điện thoại được.",
+          "en": "I cannot connect the phone."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "conecto",
+          "conectas",
+          "conecta",
+          "conectamos",
+          "conectáis",
+          "conectan"
+        ],
+        "indefinido": [
+          "conecté",
+          "conectaste",
+          "conectó",
+          "conectamos",
+          "conectasteis",
+          "conectaron"
+        ],
+        "imperfecto": [
+          "conectaba",
+          "conectabas",
+          "conectaba",
+          "conectábamos",
+          "conectabais",
+          "conectaban"
+        ],
+        "perfecto": [
+          "he conectado",
+          "has conectado",
+          "ha conectado",
+          "hemos conectado",
+          "habéis conectado",
+          "han conectado"
+        ],
+        "futuro": [
+          "conectaré",
+          "conectarás",
+          "conectará",
+          "conectaremos",
+          "conectaréis",
+          "conectarán"
+        ],
+        "condicional": [
+          "conectaría",
+          "conectarías",
+          "conectaría",
+          "conectaríamos",
+          "conectaríais",
+          "conectarían"
+        ],
+        "subjuntivo": [
+          "conecte",
+          "conectes",
+          "conecte",
+          "conectemos",
+          "conectéis",
+          "conecten"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.conexion",
+      "conceptId": "es-b1-conexion",
+      "word": "conexión",
+      "vi": "sự kết nối",
+      "en": "connection",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La conexión es muy lenta.",
+          "vi": "Mạng rất chậm.",
+          "en": "The connection is very slow."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.actualizar",
+      "conceptId": "es-b1-actualizar",
+      "word": "actualizar",
+      "vi": "cập nhật",
+      "en": "to update",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Actualizaré el programa.",
+          "vi": "Tôi sẽ cập nhật phần mềm.",
+          "en": "I will update the program."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "actualizo",
+          "actualizas",
+          "actualiza",
+          "actualizamos",
+          "actualizáis",
+          "actualizan"
+        ],
+        "indefinido": [
+          "actualicé",
+          "actualizaste",
+          "actualizó",
+          "actualizamos",
+          "actualizasteis",
+          "actualizaron"
+        ],
+        "imperfecto": [
+          "actualizaba",
+          "actualizabas",
+          "actualizaba",
+          "actualizábamos",
+          "actualizabais",
+          "actualizaban"
+        ],
+        "perfecto": [
+          "he actualizado",
+          "has actualizado",
+          "ha actualizado",
+          "hemos actualizado",
+          "habéis actualizado",
+          "han actualizado"
+        ],
+        "futuro": [
+          "actualizaré",
+          "actualizarás",
+          "actualizará",
+          "actualizaremos",
+          "actualizaréis",
+          "actualizarán"
+        ],
+        "condicional": [
+          "actualizaría",
+          "actualizarías",
+          "actualizaría",
+          "actualizaríamos",
+          "actualizaríais",
+          "actualizarían"
+        ],
+        "subjuntivo": [
+          "actualice",
+          "actualices",
+          "actualice",
+          "actualicemos",
+          "actualicéis",
+          "actualicen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.aplicacion",
+      "conceptId": "es-b1-aplicacion",
+      "word": "aplicación",
+      "vi": "ứng dụng",
+      "en": "app, application",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Esta aplicación es gratis.",
+          "vi": "Ứng dụng này miễn phí.",
+          "en": "This app is free."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.programa",
+      "conceptId": "zh-jiemu",
+      "word": "programa",
+      "vi": "chương trình, phần mềm",
+      "en": "programme",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El programa funciona bien.",
+          "vi": "Phần mềm chạy tốt.",
+          "en": "The program works well."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.usuario",
+      "conceptId": "es-b1-usuario",
+      "word": "usuario",
+      "vi": "người dùng",
+      "en": "user",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Millones de usuarios la usan.",
+          "vi": "Hàng triệu người dùng nó.",
+          "en": "Millions of users use it."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.navegar",
+      "conceptId": "es-b1-navegar",
+      "word": "navegar",
+      "vi": "lướt mạng; đi tàu",
+      "en": "to browse; to sail",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Navego por internet cada día.",
+          "vi": "Ngày nào tôi cũng lướt mạng.",
+          "en": "I browse the internet every day."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "navego",
+          "navegas",
+          "navega",
+          "navegamos",
+          "navegáis",
+          "navegan"
+        ],
+        "indefinido": [
+          "navegué",
+          "navegaste",
+          "navegó",
+          "navegamos",
+          "navegasteis",
+          "navegaron"
+        ],
+        "imperfecto": [
+          "navegaba",
+          "navegabas",
+          "navegaba",
+          "navegábamos",
+          "navegabais",
+          "navegaban"
+        ],
+        "perfecto": [
+          "he navegado",
+          "has navegado",
+          "ha navegado",
+          "hemos navegado",
+          "habéis navegado",
+          "han navegado"
+        ],
+        "futuro": [
+          "navegaré",
+          "navegarás",
+          "navegará",
+          "navegaremos",
+          "navegaréis",
+          "navegarán"
+        ],
+        "condicional": [
+          "navegaría",
+          "navegarías",
+          "navegaría",
+          "navegaríamos",
+          "navegaríais",
+          "navegarían"
+        ],
+        "subjuntivo": [
+          "navegue",
+          "navegues",
+          "navegue",
+          "naveguemos",
+          "naveguéis",
+          "naveguen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.buscador",
+      "conceptId": "es-b1-buscador",
+      "word": "buscador",
+      "vi": "công cụ tìm kiếm",
+      "en": "search engine",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Búscalo en el buscador.",
+          "vi": "Tra trên công cụ tìm kiếm.",
+          "en": "Look it up in the search engine."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.borrar",
+      "conceptId": "es-b1-borrar",
+      "word": "borrar",
+      "vi": "xóa",
+      "en": "to delete, to rub out",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Borré el archivo sin querer.",
+          "vi": "Tôi lỡ xóa tệp.",
+          "en": "I deleted the file by accident."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "borro",
+          "borras",
+          "borra",
+          "borramos",
+          "borráis",
+          "borran"
+        ],
+        "indefinido": [
+          "borré",
+          "borraste",
+          "borró",
+          "borramos",
+          "borrasteis",
+          "borraron"
+        ],
+        "imperfecto": [
+          "borraba",
+          "borrabas",
+          "borraba",
+          "borrábamos",
+          "borrabais",
+          "borraban"
+        ],
+        "perfecto": [
+          "he borrado",
+          "has borrado",
+          "ha borrado",
+          "hemos borrado",
+          "habéis borrado",
+          "han borrado"
+        ],
+        "futuro": [
+          "borraré",
+          "borrarás",
+          "borrará",
+          "borraremos",
+          "borraréis",
+          "borrarán"
+        ],
+        "condicional": [
+          "borraría",
+          "borrarías",
+          "borraría",
+          "borraríamos",
+          "borraríais",
+          "borrarían"
+        ],
+        "subjuntivo": [
+          "borre",
+          "borres",
+          "borre",
+          "borremos",
+          "borréis",
+          "borren"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.copiar",
+      "conceptId": "es-b1-copiar",
+      "word": "copiar",
+      "vi": "sao chép",
+      "en": "to copy",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Copia la dirección.",
+          "vi": "Sao chép địa chỉ.",
+          "en": "Copy the address."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "copio",
+          "copias",
+          "copia",
+          "copiamos",
+          "copiáis",
+          "copian"
+        ],
+        "indefinido": [
+          "copié",
+          "copiaste",
+          "copió",
+          "copiamos",
+          "copiasteis",
+          "copiaron"
+        ],
+        "imperfecto": [
+          "copiaba",
+          "copiabas",
+          "copiaba",
+          "copiábamos",
+          "copiabais",
+          "copiaban"
+        ],
+        "perfecto": [
+          "he copiado",
+          "has copiado",
+          "ha copiado",
+          "hemos copiado",
+          "habéis copiado",
+          "han copiado"
+        ],
+        "futuro": [
+          "copiaré",
+          "copiarás",
+          "copiará",
+          "copiaremos",
+          "copiaréis",
+          "copiarán"
+        ],
+        "condicional": [
+          "copiaría",
+          "copiarías",
+          "copiaría",
+          "copiaríamos",
+          "copiaríais",
+          "copiarían"
+        ],
+        "subjuntivo": [
+          "copie",
+          "copies",
+          "copie",
+          "copiemos",
+          "copiéis",
+          "copien"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.pegar",
+      "conceptId": "es-b1-pegar",
+      "word": "pegar",
+      "vi": "dán; đánh",
+      "en": "to paste; to hit",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Pega el texto aquí.",
+          "vi": "Dán văn bản vào đây.",
+          "en": "Paste the text here."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "pego",
+          "pegas",
+          "pega",
+          "pegamos",
+          "pegáis",
+          "pegan"
+        ],
+        "indefinido": [
+          "pegué",
+          "pegaste",
+          "pegó",
+          "pegamos",
+          "pegasteis",
+          "pegaron"
+        ],
+        "imperfecto": [
+          "pegaba",
+          "pegabas",
+          "pegaba",
+          "pegábamos",
+          "pegabais",
+          "pegaban"
+        ],
+        "perfecto": [
+          "he pegado",
+          "has pegado",
+          "ha pegado",
+          "hemos pegado",
+          "habéis pegado",
+          "han pegado"
+        ],
+        "futuro": [
+          "pegaré",
+          "pegarás",
+          "pegará",
+          "pegaremos",
+          "pegaréis",
+          "pegarán"
+        ],
+        "condicional": [
+          "pegaría",
+          "pegarías",
+          "pegaría",
+          "pegaríamos",
+          "pegaríais",
+          "pegarían"
+        ],
+        "subjuntivo": [
+          "pegue",
+          "pegues",
+          "pegue",
+          "peguemos",
+          "peguéis",
+          "peguen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.pulsar",
+      "conceptId": "zh-an",
+      "word": "pulsar",
+      "vi": "bấm",
+      "en": "to press",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Pulse el botón verde.",
+          "vi": "Bấm nút xanh.",
+          "en": "Press the green button."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "pulso",
+          "pulsas",
+          "pulsa",
+          "pulsamos",
+          "pulsáis",
+          "pulsan"
+        ],
+        "indefinido": [
+          "pulsé",
+          "pulsaste",
+          "pulsó",
+          "pulsamos",
+          "pulsasteis",
+          "pulsaron"
+        ],
+        "imperfecto": [
+          "pulsaba",
+          "pulsabas",
+          "pulsaba",
+          "pulsábamos",
+          "pulsabais",
+          "pulsaban"
+        ],
+        "perfecto": [
+          "he pulsado",
+          "has pulsado",
+          "ha pulsado",
+          "hemos pulsado",
+          "habéis pulsado",
+          "han pulsado"
+        ],
+        "futuro": [
+          "pulsaré",
+          "pulsarás",
+          "pulsará",
+          "pulsaremos",
+          "pulsaréis",
+          "pulsarán"
+        ],
+        "condicional": [
+          "pulsaría",
+          "pulsarías",
+          "pulsaría",
+          "pulsaríamos",
+          "pulsaríais",
+          "pulsarían"
+        ],
+        "subjuntivo": [
+          "pulse",
+          "pulses",
+          "pulse",
+          "pulsemos",
+          "pulséis",
+          "pulsen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.boton",
+      "conceptId": "es-b1-boton",
+      "word": "botón",
+      "vi": "nút bấm, cúc áo",
+      "en": "button",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El botón no funciona.",
+          "vi": "Nút không ăn.",
+          "en": "The button does not work."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.virus",
+      "conceptId": "es-b1-virus",
+      "word": "virus",
+      "vi": "vi-rút",
+      "en": "virus",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El ordenador tiene un virus.",
+          "vi": "Máy tính nhiễm vi-rút.",
+          "en": "The computer has a virus."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.seguridad",
+      "conceptId": "es-b1-seguridad",
+      "word": "seguridad",
+      "vi": "sự an toàn, bảo mật",
+      "en": "security, safety",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La seguridad es importante.",
+          "vi": "Bảo mật quan trọng.",
+          "en": "Security is important."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.privacidad",
+      "conceptId": "es-b1-privacidad",
+      "word": "privacidad",
+      "vi": "quyền riêng tư",
+      "en": "privacy",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me preocupa mi privacidad.",
+          "vi": "Tôi lo về quyền riêng tư.",
+          "en": "I worry about my privacy."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.dato",
+      "conceptId": "es-b1-dato",
+      "word": "dato",
+      "vi": "dữ liệu",
+      "en": "piece of data",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No compartas tus datos.",
+          "vi": "Đừng chia sẻ dữ liệu.",
+          "en": "Do not share your data."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.red-social",
+      "conceptId": "es-b1-red-social",
+      "word": "red social",
+      "vi": "mạng xã hội",
+      "en": "social network",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Paso mucho tiempo en las redes sociales.",
+          "vi": "Tôi dùng mạng xã hội nhiều.",
+          "en": "I spend a lot of time on social networks."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.publicacion",
+      "conceptId": "es-b1-publicacion",
+      "word": "publicación",
+      "vi": "bài đăng",
+      "en": "post, publication",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Borró la publicación.",
+          "vi": "Anh xóa bài đăng.",
+          "en": "He deleted the post."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.seguidor",
+      "conceptId": "es-b1-seguidor",
+      "word": "seguidor",
+      "vi": "người theo dõi",
+      "en": "follower",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tiene miles de seguidores.",
+          "vi": "Cô có hàng nghìn người theo dõi.",
+          "en": "She has thousands of followers."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.adicto",
+      "conceptId": "es-b1-adicto",
+      "word": "adicto",
+      "vi": "nghiện",
+      "en": "addicted",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Está adicto al móvil.",
+          "vi": "Cậu nghiện điện thoại.",
+          "en": "He is addicted to his phone."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.depender-de",
+      "conceptId": "es-b1-depender-de",
+      "word": "depender de",
+      "vi": "phụ thuộc vào",
+      "en": "to depend on",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Dependemos de la electricidad.",
+          "vi": "Chúng ta phụ thuộc điện.",
+          "en": "We depend on electricity."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.sustituir",
+      "conceptId": "es-b1-sustituir",
+      "word": "sustituir",
+      "vi": "thay thế",
+      "en": "to replace",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Los robots no sustituirán a los maestros.",
+          "vi": "Rô-bốt sẽ không thay được thầy cô.",
+          "en": "Robots will not replace teachers."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "sustituyo",
+          "sustituyes",
+          "sustituye",
+          "sustituimos",
+          "sustituís",
+          "sustituyen"
+        ],
+        "indefinido": [
+          "sustituí",
+          "sustituiste",
+          "sustituyó",
+          "sustituimos",
+          "sustituisteis",
+          "sustituyeron"
+        ],
+        "imperfecto": [
+          "sustituía",
+          "sustituías",
+          "sustituía",
+          "sustituíamos",
+          "sustituíais",
+          "sustituían"
+        ],
+        "perfecto": [
+          "he sustituido",
+          "has sustituido",
+          "ha sustituido",
+          "hemos sustituido",
+          "habéis sustituido",
+          "han sustituido"
+        ],
+        "futuro": [
+          "sustituiré",
+          "sustituirás",
+          "sustituirá",
+          "sustituiremos",
+          "sustituiréis",
+          "sustituirán"
+        ],
+        "condicional": [
+          "sustituiría",
+          "sustituirías",
+          "sustituiría",
+          "sustituiríamos",
+          "sustituiríais",
+          "sustituirían"
+        ],
+        "subjuntivo": [
+          "sustituya",
+          "sustituyas",
+          "sustituya",
+          "sustituyamos",
+          "sustituyáis",
+          "sustituyan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.facilitar",
+      "conceptId": "es-b1-facilitar",
+      "word": "facilitar",
+      "vi": "làm cho dễ hơn",
+      "en": "to make easier",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La tecnología facilita la vida.",
+          "vi": "Công nghệ làm đời dễ hơn.",
+          "en": "Technology makes life easier."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "facilito",
+          "facilitas",
+          "facilita",
+          "facilitamos",
+          "facilitáis",
+          "facilitan"
+        ],
+        "indefinido": [
+          "facilité",
+          "facilitaste",
+          "facilitó",
+          "facilitamos",
+          "facilitasteis",
+          "facilitaron"
+        ],
+        "imperfecto": [
+          "facilitaba",
+          "facilitabas",
+          "facilitaba",
+          "facilitábamos",
+          "facilitabais",
+          "facilitaban"
+        ],
+        "perfecto": [
+          "he facilitado",
+          "has facilitado",
+          "ha facilitado",
+          "hemos facilitado",
+          "habéis facilitado",
+          "han facilitado"
+        ],
+        "futuro": [
+          "facilitaré",
+          "facilitarás",
+          "facilitará",
+          "facilitaremos",
+          "facilitaréis",
+          "facilitarán"
+        ],
+        "condicional": [
+          "facilitaría",
+          "facilitarías",
+          "facilitaría",
+          "facilitaríamos",
+          "facilitaríais",
+          "facilitarían"
+        ],
+        "subjuntivo": [
+          "facilite",
+          "facilites",
+          "facilite",
+          "facilitemos",
+          "facilitéis",
+          "faciliten"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.permitir",
+      "conceptId": "es-b1-permitir",
+      "word": "permitir",
+      "vi": "cho phép",
+      "en": "to allow",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Esto permitirá ahorrar tiempo.",
+          "vi": "Cái này sẽ giúp tiết kiệm thời gian.",
+          "en": "This will allow us to save time."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "permito",
+          "permites",
+          "permite",
+          "permitimos",
+          "permitís",
+          "permiten"
+        ],
+        "indefinido": [
+          "permití",
+          "permitiste",
+          "permitió",
+          "permitimos",
+          "permitisteis",
+          "permitieron"
+        ],
+        "imperfecto": [
+          "permitía",
+          "permitías",
+          "permitía",
+          "permitíamos",
+          "permitíais",
+          "permitían"
+        ],
+        "perfecto": [
+          "he permitido",
+          "has permitido",
+          "ha permitido",
+          "hemos permitido",
+          "habéis permitido",
+          "han permitido"
+        ],
+        "futuro": [
+          "permitiré",
+          "permitirás",
+          "permitirá",
+          "permitiremos",
+          "permitiréis",
+          "permitirán"
+        ],
+        "condicional": [
+          "permitiría",
+          "permitirías",
+          "permitiría",
+          "permitiríamos",
+          "permitiríais",
+          "permitirían"
+        ],
+        "subjuntivo": [
+          "permita",
+          "permitas",
+          "permita",
+          "permitamos",
+          "permitáis",
+          "permitan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.desarrollar",
+      "conceptId": "zh-fazhan",
+      "word": "desarrollar",
+      "vi": "phát triển",
+      "en": "to develop",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Desarrollan un nuevo motor.",
+          "vi": "Họ phát triển động cơ mới.",
+          "en": "They are developing a new engine."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "desarrollo",
+          "desarrollas",
+          "desarrolla",
+          "desarrollamos",
+          "desarrolláis",
+          "desarrollan"
+        ],
+        "indefinido": [
+          "desarrollé",
+          "desarrollaste",
+          "desarrolló",
+          "desarrollamos",
+          "desarrollasteis",
+          "desarrollaron"
+        ],
+        "imperfecto": [
+          "desarrollaba",
+          "desarrollabas",
+          "desarrollaba",
+          "desarrollábamos",
+          "desarrollabais",
+          "desarrollaban"
+        ],
+        "perfecto": [
+          "he desarrollado",
+          "has desarrollado",
+          "ha desarrollado",
+          "hemos desarrollado",
+          "habéis desarrollado",
+          "han desarrollado"
+        ],
+        "futuro": [
+          "desarrollaré",
+          "desarrollarás",
+          "desarrollará",
+          "desarrollaremos",
+          "desarrollaréis",
+          "desarrollarán"
+        ],
+        "condicional": [
+          "desarrollaría",
+          "desarrollarías",
+          "desarrollaría",
+          "desarrollaríamos",
+          "desarrollaríais",
+          "desarrollarían"
+        ],
+        "subjuntivo": [
+          "desarrolle",
+          "desarrolles",
+          "desarrolle",
+          "desarrollemos",
+          "desarrolléis",
+          "desarrollen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.desarrollo",
+      "conceptId": "es-b1-desarrollo",
+      "word": "desarrollo",
+      "vi": "sự phát triển",
+      "en": "development",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El desarrollo es muy rápido.",
+          "vi": "Phát triển rất nhanh.",
+          "en": "Development is very fast."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.producir",
+      "conceptId": "es-b1-producir",
+      "word": "producir",
+      "vi": "sản xuất",
+      "en": "to produce",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La fábrica producirá baterías.",
+          "vi": "Nhà máy sẽ sản xuất pin.",
+          "en": "The factory will produce batteries."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "produzco",
+          "produces",
+          "produce",
+          "producimos",
+          "producís",
+          "producen"
+        ],
+        "indefinido": [
+          "produje",
+          "produjiste",
+          "produjo",
+          "produjimos",
+          "produjisteis",
+          "produjeron"
+        ],
+        "imperfecto": [
+          "producía",
+          "producías",
+          "producía",
+          "producíamos",
+          "producíais",
+          "producían"
+        ],
+        "perfecto": [
+          "he producido",
+          "has producido",
+          "ha producido",
+          "hemos producido",
+          "habéis producido",
+          "han producido"
+        ],
+        "futuro": [
+          "produciré",
+          "producirás",
+          "producirá",
+          "produciremos",
+          "produciréis",
+          "producirán"
+        ],
+        "condicional": [
+          "produciría",
+          "producirías",
+          "produciría",
+          "produciríamos",
+          "produciríais",
+          "producirían"
+        ],
+        "subjuntivo": [
+          "produzca",
+          "produzcas",
+          "produzca",
+          "produzcamos",
+          "produzcáis",
+          "produzcan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.fabrica",
+      "conceptId": "zh-chang-6",
+      "word": "fábrica",
+      "vi": "nhà máy",
+      "en": "factory",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mi tío trabaja en una fábrica.",
+          "vi": "Chú tôi làm ở nhà máy.",
+          "en": "My uncle works in a factory."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.industria",
+      "conceptId": "es-b1-industria",
+      "word": "industria",
+      "vi": "ngành công nghiệp",
+      "en": "industry",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La industria está cambiando.",
+          "vi": "Công nghiệp đang đổi.",
+          "en": "Industry is changing."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.motor",
+      "conceptId": "es-b1-motor",
+      "word": "motor",
+      "vi": "động cơ",
+      "en": "engine",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El motor hace ruido.",
+          "vi": "Động cơ kêu.",
+          "en": "The engine is noisy."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.electrico",
+      "conceptId": "es-b1-electrico",
+      "word": "eléctrico",
+      "vi": "chạy điện",
+      "en": "electric",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Compraré un coche eléctrico.",
+          "vi": "Tôi sẽ mua xe điện.",
+          "en": "I will buy an electric car."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.digital",
+      "conceptId": "es-b1-digital",
+      "word": "digital",
+      "vi": "kỹ thuật số",
+      "en": "digital",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Vivimos en un mundo digital.",
+          "vi": "Ta sống trong thế giới số.",
+          "en": "We live in a digital world."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.virtual",
+      "conceptId": "es-b1-virtual",
+      "word": "virtual",
+      "vi": "ảo",
+      "en": "virtual",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es una reunión virtual.",
+          "vi": "Đó là họp trực tuyến.",
+          "en": "It is a virtual meeting."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.automatico",
+      "conceptId": "es-b1-automatico",
+      "word": "automático",
+      "vi": "tự động",
+      "en": "automatic",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La puerta es automática.",
+          "vi": "Cửa tự động.",
+          "en": "The door is automatic."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.eficaz",
+      "conceptId": "es-b1-eficaz",
+      "word": "eficaz",
+      "vi": "hiệu quả",
+      "en": "effective",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es un método eficaz.",
+          "vi": "Đó là cách hiệu quả.",
+          "en": "It is an effective method."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.imprescindible",
+      "conceptId": "es-b1-imprescindible",
+      "word": "imprescindible",
+      "vi": "không thể thiếu",
+      "en": "essential",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El móvil es imprescindible.",
+          "vi": "Điện thoại không thể thiếu.",
+          "en": "The mobile is essential."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.innovador",
+      "conceptId": "es-b1-innovador",
+      "word": "innovador",
+      "vi": "đổi mới, sáng tạo",
+      "en": "innovative",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tienen una idea innovadora.",
+          "vi": "Họ có ý tưởng mới mẻ.",
+          "en": "They have an innovative idea."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.humanidad",
+      "conceptId": "es-b1-humanidad",
+      "word": "humanidad",
+      "vi": "nhân loại",
+      "en": "humanity",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El futuro de la humanidad.",
+          "vi": "Tương lai nhân loại.",
+          "en": "The future of humanity."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.espacio",
+      "conceptId": "es-b1-espacio",
+      "word": "espacio",
+      "vi": "không gian, vũ trụ",
+      "en": "space",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Viajaremos al espacio.",
+          "vi": "Ta sẽ du hành vũ trụ.",
+          "en": "We will travel into space."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.universo",
+      "conceptId": "es-b1-universo",
+      "word": "universo",
+      "vi": "vũ trụ",
+      "en": "universe",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El universo es inmenso.",
+          "vi": "Vũ trụ mênh mông.",
+          "en": "The universe is immense."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.nave",
+      "conceptId": "es-b1-nave",
+      "word": "nave",
+      "vi": "tàu vũ trụ",
+      "en": "spaceship, craft",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La nave llegará a Marte.",
+          "vi": "Tàu sẽ tới sao Hỏa.",
+          "en": "The craft will reach Mars."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.satelite",
+      "conceptId": "es-b1-satelite",
+      "word": "satélite",
+      "vi": "vệ tinh",
+      "en": "satellite",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Lanzaron un satélite.",
+          "vi": "Họ phóng vệ tinh.",
+          "en": "They launched a satellite."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.lanzar",
+      "conceptId": "es-b1-lanzar",
+      "word": "lanzar",
+      "vi": "phóng, ném",
+      "en": "to launch, to throw",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Lanzarán el producto en mayo.",
+          "vi": "Họ sẽ ra mắt sản phẩm tháng Năm.",
+          "en": "They will launch the product in May."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "lanzo",
+          "lanzas",
+          "lanza",
+          "lanzamos",
+          "lanzáis",
+          "lanzan"
+        ],
+        "indefinido": [
+          "lancé",
+          "lanzaste",
+          "lanzó",
+          "lanzamos",
+          "lanzasteis",
+          "lanzaron"
+        ],
+        "imperfecto": [
+          "lanzaba",
+          "lanzabas",
+          "lanzaba",
+          "lanzábamos",
+          "lanzabais",
+          "lanzaban"
+        ],
+        "perfecto": [
+          "he lanzado",
+          "has lanzado",
+          "ha lanzado",
+          "hemos lanzado",
+          "habéis lanzado",
+          "han lanzado"
+        ],
+        "futuro": [
+          "lanzaré",
+          "lanzarás",
+          "lanzará",
+          "lanzaremos",
+          "lanzaréis",
+          "lanzarán"
+        ],
+        "condicional": [
+          "lanzaría",
+          "lanzarías",
+          "lanzaría",
+          "lanzaríamos",
+          "lanzaríais",
+          "lanzarían"
+        ],
+        "subjuntivo": [
+          "lance",
+          "lances",
+          "lance",
+          "lancemos",
+          "lancéis",
+          "lancen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.prediccion",
+      "conceptId": "es-b1-prediccion",
+      "word": "predicción",
+      "vi": "dự đoán",
+      "en": "prediction",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mi predicción es optimista.",
+          "vi": "Dự đoán của tôi lạc quan.",
+          "en": "My prediction is optimistic."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.optimista",
+      "conceptId": "es-b1-optimista",
+      "word": "optimista",
+      "vi": "lạc quan",
+      "en": "optimistic",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Soy optimista.",
+          "vi": "Tôi lạc quan.",
+          "en": "I am optimistic."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.pesimista",
+      "conceptId": "es-b1-pesimista",
+      "word": "pesimista",
+      "vi": "bi quan",
+      "en": "pessimistic",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No seas pesimista.",
+          "vi": "Đừng bi quan.",
+          "en": "Do not be pessimistic."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.probablemente",
+      "conceptId": "es-b1-probablemente",
+      "word": "probablemente",
+      "vi": "có lẽ, nhiều khả năng",
+      "en": "probably",
+      "pos": "adverb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Probablemente lloverá.",
+          "vi": "Nhiều khả năng sẽ mưa.",
+          "en": "It will probably rain."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.dentro-de-poco",
+      "conceptId": "es-b1-dentro-de-poco",
+      "word": "dentro de poco",
+      "vi": "chẳng bao lâu nữa",
+      "en": "before long",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Dentro de poco lo sabremos.",
+          "vi": "Sắp biết thôi.",
+          "en": "We will know before long."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.en-el-futuro",
+      "conceptId": "es-b1-en-el-futuro",
+      "word": "en el futuro",
+      "vi": "trong tương lai",
+      "en": "in the future",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "En el futuro trabajaremos menos.",
+          "vi": "Tương lai ta làm ít hơn.",
+          "en": "In the future we will work less."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b1.g.futuro",
+      "title": {
+        "vi": "Futuro simple: sẽ",
+        "en": "The simple future"
+      },
+      "pattern": "infinitivo + -é, -ás, -á, -emos, -éis, -án",
+      "explain": {
+        "vi": "Giữ nguyên động từ nguyên mẫu rồi thêm đuôi, ba nhóm dùng chung: hablaré, comeré, viviré.",
+        "en": "Add one set of endings to the infinitive."
+      },
+      "examples": [
+        {
+          "text": "En veinte años los coches serán eléctricos.",
+          "vi": "Hai mươi năm nữa xe sẽ chạy điện.",
+          "en": "In twenty years cars will be electric."
+        },
+        {
+          "text": "Te llamaré mañana.",
+          "vi": "Mai mình sẽ gọi bạn.",
+          "en": "I will call you tomorrow."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Los robots ",
+          "after": " en casa.",
+          "answer": "ayudarán",
+          "options": [
+            "ayudarán",
+            "ayudaran",
+            "ayudan a"
+          ],
+          "vi": "Rô-bốt sẽ giúp việc nhà.",
+          "en": "Robots will help at home."
+        },
+        {
+          "type": "cloze",
+          "before": "Yo no ",
+          "after": " en la Luna.",
+          "answer": "viviré",
+          "options": [
+            "viviré",
+            "vivaré",
+            "vivré"
+          ],
+          "vi": "Tôi sẽ không sống trên Mặt Trăng.",
+          "en": "I will not live on the Moon."
+        },
+        {
+          "type": "order",
+          "text": "Mañana te enviaré el archivo.",
+          "vi": "Mai mình gửi bạn tệp.",
+          "en": "I will send you the file tomorrow."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.futuro-irregular",
+      "title": {
+        "vi": "Gốc bất quy tắc ở futuro",
+        "en": "Irregular future stems"
+      },
+      "pattern": "tener → tendr- · poder → podr- · hacer → har- · decir → dir- · saber → sabr- · venir → vendr- · salir → saldr- · poner → pondr- · querer → querr- · haber → habr-",
+      "explain": {
+        "vi": "Đuôi vẫn như cũ, chỉ gốc thay đổi. \"habrá\" = sẽ có.",
+        "en": "Same endings, changed stem."
+      },
+      "examples": [
+        {
+          "text": "Habrá más máquinas y tendremos más tiempo.",
+          "vi": "Sẽ có nhiều máy hơn và ta có nhiều thời gian hơn.",
+          "en": "There will be more machines and we will have more time."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Mañana no ",
+          "after": " ir.",
+          "answer": "podré",
+          "options": [
+            "podré",
+            "poderé",
+            "puedré"
+          ],
+          "vi": "Mai tôi không đi được.",
+          "en": "I will not be able to go tomorrow."
+        },
+        {
+          "type": "cloze",
+          "before": "Ellos ",
+          "after": " la investigación.",
+          "answer": "harán",
+          "options": [
+            "harán",
+            "hacerán",
+            "hagarán"
+          ],
+          "vi": "Họ sẽ làm nghiên cứu.",
+          "en": "They will do the research."
+        },
+        {
+          "type": "order",
+          "text": "Vendrán a vernos en verano.",
+          "vi": "Hè này họ sẽ đến thăm.",
+          "en": "They will come to see us in summer."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.suposicion",
+      "title": {
+        "vi": "Futuro để đoán chuyện hiện tại",
+        "en": "The future for guesses about now"
+      },
+      "pattern": "¿Dónde estará? · Serán las dos.",
+      "explain": {
+        "vi": "Thì tương lai còn dùng để phỏng đoán: \"Estará en casa\" = chắc đang ở nhà.",
+        "en": "The future can express present probability."
+      },
+      "examples": [
+        {
+          "text": "Luis no contesta. Estará durmiendo.",
+          "vi": "Luis không bắt máy. Chắc đang ngủ.",
+          "en": "Luis is not answering. He is probably asleep."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "No tengo reloj, pero ",
+          "after": " las tres.",
+          "answer": "serán",
+          "options": [
+            "serán",
+            "fueron",
+            "sean"
+          ],
+          "vi": "Tôi không đeo đồng hồ, nhưng chắc ba giờ.",
+          "en": "I have no watch, but it must be about three."
+        },
+        {
+          "type": "order",
+          "text": "¿Cuánto costará ese portátil?",
+          "vi": "Cái laptop đó chắc giá bao nhiêu nhỉ?",
+          "en": "I wonder how much that laptop costs."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b1.r.2050",
+      "title": {
+        "vi": "Bài đọc: Một ngày năm 2050",
+        "en": "Reading: A day in 2050"
+      },
+      "lines": [
+        {
+          "text": "En 2050 muchas casas tendrán un robot que preparará el desayuno.",
+          "vi": "Năm 2050 nhiều nhà sẽ có rô-bốt làm bữa sáng.",
+          "en": "In 2050 many homes will have a robot that makes breakfast."
+        },
+        {
+          "text": "La gente trabajará menos horas, aunque habrá profesiones nuevas.",
+          "vi": "Người ta làm ít giờ hơn, dù sẽ có nghề mới.",
+          "en": "People will work fewer hours, although there will be new professions."
+        },
+        {
+          "text": "Los coches serán eléctricos y conducirán solos.",
+          "vi": "Xe chạy điện và tự lái.",
+          "en": "Cars will be electric and drive themselves."
+        },
+        {
+          "text": "Pero seguiremos necesitando amigos de verdad.",
+          "vi": "Nhưng ta vẫn sẽ cần bạn bè thật sự.",
+          "en": "But we will still need real friends."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Rô-bốt làm gì?",
+            "en": "What will the robot do?"
+          },
+          "options": [
+            {
+              "vi": "Làm bữa sáng",
+              "en": "Make breakfast"
+            },
+            {
+              "vi": "Lái xe",
+              "en": "Drive"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Điều gì vẫn không đổi?",
+            "en": "What will not change?"
+          },
+          "options": [
+            {
+              "vi": "Cần bạn bè",
+              "en": "The need for friends"
+            },
+            {
+              "vi": "Giờ làm",
+              "en": "Working hours"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

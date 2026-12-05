@@ -1,0 +1,2166 @@
+{
+  "id": "es.b1.u04",
+  "lang": "es",
+  "level": "B1",
+  "unit": 4,
+  "title": {
+    "vi": "Tiền bạc và lời khuyên",
+    "en": "Money and advice"
+  },
+  "words": [
+    {
+      "id": "es.b1.economia",
+      "conceptId": "zh-jingji",
+      "word": "economía",
+      "vi": "kinh tế",
+      "en": "economy",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La economía va mejor.",
+          "vi": "Kinh tế khá hơn.",
+          "en": "The economy is doing better."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.cuenta-corriente",
+      "conceptId": "es-b1-cuenta-corriente",
+      "word": "cuenta corriente",
+      "vi": "tài khoản thanh toán",
+      "en": "current account",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Abrí una cuenta corriente.",
+          "vi": "Tôi mở tài khoản.",
+          "en": "I opened a current account."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.ahorros",
+      "conceptId": "es-b1-ahorros",
+      "word": "ahorros",
+      "vi": "tiền tiết kiệm",
+      "en": "savings",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Gasté todos mis ahorros.",
+          "vi": "Tôi tiêu sạch tiền dành dụm.",
+          "en": "I spent all my savings."
+        }
+      ],
+      "needsReview": true,
+      "article": "los",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.ingresos",
+      "conceptId": "zh-shouru",
+      "word": "ingresos",
+      "vi": "thu nhập",
+      "en": "income",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mis ingresos son bajos.",
+          "vi": "Thu nhập của tôi thấp.",
+          "en": "My income is low."
+        }
+      ],
+      "needsReview": true,
+      "article": "los",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.gasto",
+      "conceptId": "zh-feiyong",
+      "word": "gasto",
+      "vi": "khoản chi",
+      "en": "expense",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tenemos muchos gastos.",
+          "vi": "Chúng tôi nhiều khoản chi.",
+          "en": "We have many expenses."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.presupuesto",
+      "conceptId": "es-b1-presupuesto",
+      "word": "presupuesto",
+      "vi": "ngân sách, báo giá",
+      "en": "budget, quote",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Haría un presupuesto cada mes.",
+          "vi": "Tôi sẽ lập ngân sách mỗi tháng.",
+          "en": "I would make a budget each month."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.deuda",
+      "conceptId": "es-b1-deuda",
+      "word": "deuda",
+      "vi": "món nợ",
+      "en": "debt",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tiene muchas deudas.",
+          "vi": "Anh ấy nợ nhiều.",
+          "en": "He has a lot of debt."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.deber-dinero",
+      "conceptId": "es-b1-deber-dinero",
+      "word": "deber dinero",
+      "vi": "nợ tiền",
+      "en": "to owe money",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Le debo dinero a mi hermano.",
+          "vi": "Tôi nợ anh trai tiền.",
+          "en": "I owe my brother money."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.prestamo",
+      "conceptId": "es-b1-prestamo",
+      "word": "préstamo",
+      "vi": "khoản vay",
+      "en": "loan",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Pidieron un préstamo.",
+          "vi": "Họ xin vay.",
+          "en": "They asked for a loan."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.hipoteca",
+      "conceptId": "es-b1-hipoteca",
+      "word": "hipoteca",
+      "vi": "vay mua nhà",
+      "en": "mortgage",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La hipoteca dura veinte años.",
+          "vi": "Khoản vay nhà hai mươi năm.",
+          "en": "The mortgage lasts twenty years."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.interes",
+      "conceptId": "zh-xingqu",
+      "word": "interés",
+      "vi": "lãi; sự quan tâm",
+      "en": "interest",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El banco cobra mucho interés.",
+          "vi": "Ngân hàng tính lãi cao.",
+          "en": "The bank charges high interest."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.cobrar",
+      "conceptId": "es-b1-cobrar",
+      "word": "cobrar",
+      "vi": "thu tiền, nhận lương",
+      "en": "to charge, to get paid",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Cobro a final de mes.",
+          "vi": "Cuối tháng tôi nhận lương.",
+          "en": "I get paid at the end of the month."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "cobro",
+          "cobras",
+          "cobra",
+          "cobramos",
+          "cobráis",
+          "cobran"
+        ],
+        "indefinido": [
+          "cobré",
+          "cobraste",
+          "cobró",
+          "cobramos",
+          "cobrasteis",
+          "cobraron"
+        ],
+        "imperfecto": [
+          "cobraba",
+          "cobrabas",
+          "cobraba",
+          "cobrábamos",
+          "cobrabais",
+          "cobraban"
+        ],
+        "perfecto": [
+          "he cobrado",
+          "has cobrado",
+          "ha cobrado",
+          "hemos cobrado",
+          "habéis cobrado",
+          "han cobrado"
+        ],
+        "futuro": [
+          "cobraré",
+          "cobrarás",
+          "cobrará",
+          "cobraremos",
+          "cobraréis",
+          "cobrarán"
+        ],
+        "condicional": [
+          "cobraría",
+          "cobrarías",
+          "cobraría",
+          "cobraríamos",
+          "cobraríais",
+          "cobrarían"
+        ],
+        "subjuntivo": [
+          "cobre",
+          "cobres",
+          "cobre",
+          "cobremos",
+          "cobréis",
+          "cobren"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.invertir",
+      "conceptId": "es-b1-invertir",
+      "word": "invertir",
+      "vi": "đầu tư",
+      "en": "to invest",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Yo no invertiría todo en un solo negocio.",
+          "vi": "Tôi sẽ không dồn hết vào một mối.",
+          "en": "I would not invest everything in one business."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "invierto",
+          "inviertes",
+          "invierte",
+          "invertimos",
+          "invertís",
+          "invierten"
+        ],
+        "indefinido": [
+          "invertí",
+          "invertiste",
+          "invirtió",
+          "invertimos",
+          "invertisteis",
+          "invirtieron"
+        ],
+        "imperfecto": [
+          "invertía",
+          "invertías",
+          "invertía",
+          "invertíamos",
+          "invertíais",
+          "invertían"
+        ],
+        "perfecto": [
+          "he invertido",
+          "has invertido",
+          "ha invertido",
+          "hemos invertido",
+          "habéis invertido",
+          "han invertido"
+        ],
+        "futuro": [
+          "invertiré",
+          "invertirás",
+          "invertirá",
+          "invertiremos",
+          "invertiréis",
+          "invertirán"
+        ],
+        "condicional": [
+          "invertiría",
+          "invertirías",
+          "invertiría",
+          "invertiríamos",
+          "invertiríais",
+          "invertirían"
+        ],
+        "subjuntivo": [
+          "invierta",
+          "inviertas",
+          "invierta",
+          "invirtamos",
+          "invirtáis",
+          "inviertan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.inversion",
+      "conceptId": "es-b1-inversion",
+      "word": "inversión",
+      "vi": "khoản đầu tư",
+      "en": "investment",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Fue una buena inversión.",
+          "vi": "Đó là khoản đầu tư tốt.",
+          "en": "It was a good investment."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.negocio",
+      "conceptId": "zh-shengyi",
+      "word": "negocio",
+      "vi": "việc kinh doanh",
+      "en": "business",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me gustaría montar un negocio.",
+          "vi": "Tôi muốn mở cơ sở kinh doanh.",
+          "en": "I would like to set up a business."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.montar-un-negocio",
+      "conceptId": "es-b1-montar-un-negocio",
+      "word": "montar un negocio",
+      "vi": "mở cơ sở kinh doanh",
+      "en": "to set up a business",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Quieren montar un negocio juntos.",
+          "vi": "Họ muốn cùng mở tiệm.",
+          "en": "They want to set up a business together."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.socio",
+      "conceptId": "es-b1-socio",
+      "word": "socio",
+      "vi": "đối tác, hội viên",
+      "en": "partner, member",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mi socio es de confianza.",
+          "vi": "Đối tác của tôi đáng tin.",
+          "en": "My partner is trustworthy."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.beneficio",
+      "conceptId": "es-b1-beneficio",
+      "word": "beneficio",
+      "vi": "lợi nhuận, lợi ích",
+      "en": "profit, benefit",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El negocio da beneficios.",
+          "vi": "Việc làm ăn có lãi.",
+          "en": "The business makes a profit."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.perdida",
+      "conceptId": "es-b1-perdida",
+      "word": "pérdida",
+      "vi": "sự thua lỗ, mất mát",
+      "en": "loss",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tuvieron grandes pérdidas.",
+          "vi": "Họ lỗ nặng.",
+          "en": "They had heavy losses."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.subir-de-precio",
+      "conceptId": "es-b1-subir-de-precio",
+      "word": "subir de precio",
+      "vi": "tăng giá",
+      "en": "to go up in price",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La fruta ha subido de precio.",
+          "vi": "Trái cây tăng giá.",
+          "en": "Fruit has gone up in price."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.coste",
+      "conceptId": "es-b1-coste",
+      "word": "coste",
+      "vi": "chi phí",
+      "en": "cost",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El coste de la vida es alto.",
+          "vi": "Chi phí sinh hoạt cao.",
+          "en": "The cost of living is high."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.valer-la-pena",
+      "conceptId": "es-b1-valer-la-pena",
+      "word": "valer la pena",
+      "vi": "đáng công",
+      "en": "to be worth it",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Valdría la pena intentarlo.",
+          "vi": "Đáng để thử.",
+          "en": "It would be worth trying."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.factura",
+      "conceptId": "es-b1-factura",
+      "word": "factura",
+      "vi": "hóa đơn",
+      "en": "bill",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Llegó la factura de la luz.",
+          "vi": "Hóa đơn điện đã về.",
+          "en": "The electricity bill has arrived."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.recibo",
+      "conceptId": "es-b1-recibo",
+      "word": "recibo",
+      "vi": "biên lai",
+      "en": "receipt",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Guarde el recibo.",
+          "vi": "Giữ biên lai nhé.",
+          "en": "Keep the receipt."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.cajero-automatico",
+      "conceptId": "es-b1-cajero-automatico",
+      "word": "cajero automático",
+      "vi": "máy rút tiền",
+      "en": "cash machine",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Saqué dinero del cajero automático.",
+          "vi": "Tôi rút tiền ở máy.",
+          "en": "I got money from the cash machine."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.transferencia",
+      "conceptId": "es-b1-transferencia",
+      "word": "transferencia",
+      "vi": "chuyển khoản",
+      "en": "bank transfer",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Haré una transferencia.",
+          "vi": "Tôi sẽ chuyển khoản.",
+          "en": "I will make a transfer."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.comision",
+      "conceptId": "es-b1-comision",
+      "word": "comisión",
+      "vi": "phí hoa hồng",
+      "en": "fee, commission",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No cobran comisión.",
+          "vi": "Họ không thu phí.",
+          "en": "They charge no fee."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.impuestos-al-dia",
+      "conceptId": "es-b1-impuestos-al-dia",
+      "word": "impuestos al día",
+      "vi": "đóng thuế đúng hạn",
+      "en": "taxes up to date",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tengo los impuestos al día.",
+          "vi": "Tôi đóng thuế đầy đủ.",
+          "en": "My taxes are up to date."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.propina",
+      "conceptId": "es-b1-propina",
+      "word": "propina",
+      "vi": "tiền boa",
+      "en": "tip",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Dejaríamos propina.",
+          "vi": "Chúng tôi sẽ để tiền boa.",
+          "en": "We would leave a tip."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.loteria",
+      "conceptId": "es-b1-loteria",
+      "word": "lotería",
+      "vi": "xổ số",
+      "en": "lottery",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "¿Qué harías si ganaras la lotería?",
+          "vi": "Trúng số bạn sẽ làm gì?",
+          "en": "What would you do if you won the lottery?"
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.herencia",
+      "conceptId": "es-b1-herencia",
+      "word": "herencia",
+      "vi": "gia tài thừa kế",
+      "en": "inheritance",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Recibió una herencia.",
+          "vi": "Anh được thừa kế.",
+          "en": "He received an inheritance."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.riqueza",
+      "conceptId": "es-b1-riqueza",
+      "word": "riqueza",
+      "vi": "sự giàu có",
+      "en": "wealth",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La salud es la mayor riqueza.",
+          "vi": "Sức khỏe là của cải lớn nhất.",
+          "en": "Health is the greatest wealth."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.millonario",
+      "conceptId": "es-b1-millonario",
+      "word": "millonario",
+      "vi": "triệu phú",
+      "en": "millionaire",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No quiero ser millonario.",
+          "vi": "Tôi không cần làm triệu phú.",
+          "en": "I do not want to be a millionaire."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.tacanyo",
+      "conceptId": "es-b1-tacanyo",
+      "word": "tacaño",
+      "vi": "keo kiệt",
+      "en": "stingy",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No seas tacaño.",
+          "vi": "Đừng keo thế.",
+          "en": "Do not be stingy."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.derrochar",
+      "conceptId": "es-b1-derrochar",
+      "word": "derrochar",
+      "vi": "phung phí",
+      "en": "to waste, to squander",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Derrochó la herencia.",
+          "vi": "Anh phung phí gia tài.",
+          "en": "He squandered the inheritance."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "derrocho",
+          "derrochas",
+          "derrocha",
+          "derrochamos",
+          "derrocháis",
+          "derrochan"
+        ],
+        "indefinido": [
+          "derroché",
+          "derrochaste",
+          "derrochó",
+          "derrochamos",
+          "derrochasteis",
+          "derrocharon"
+        ],
+        "imperfecto": [
+          "derrochaba",
+          "derrochabas",
+          "derrochaba",
+          "derrochábamos",
+          "derrochabais",
+          "derrochaban"
+        ],
+        "perfecto": [
+          "he derrochado",
+          "has derrochado",
+          "ha derrochado",
+          "hemos derrochado",
+          "habéis derrochado",
+          "han derrochado"
+        ],
+        "futuro": [
+          "derrocharé",
+          "derrocharás",
+          "derrochará",
+          "derrocharemos",
+          "derrocharéis",
+          "derrocharán"
+        ],
+        "condicional": [
+          "derrocharía",
+          "derrocharías",
+          "derrocharía",
+          "derrocharíamos",
+          "derrocharíais",
+          "derrocharían"
+        ],
+        "subjuntivo": [
+          "derroche",
+          "derroches",
+          "derroche",
+          "derrochemos",
+          "derrochéis",
+          "derrochen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.malgastar",
+      "conceptId": "zh-langfei",
+      "word": "malgastar",
+      "vi": "tiêu hoang",
+      "en": "to waste",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No deberías malgastar el dinero.",
+          "vi": "Bạn không nên tiêu hoang.",
+          "en": "You should not waste money."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "malgasto",
+          "malgastas",
+          "malgasta",
+          "malgastamos",
+          "malgastáis",
+          "malgastan"
+        ],
+        "indefinido": [
+          "malgasté",
+          "malgastaste",
+          "malgastó",
+          "malgastamos",
+          "malgastasteis",
+          "malgastaron"
+        ],
+        "imperfecto": [
+          "malgastaba",
+          "malgastabas",
+          "malgastaba",
+          "malgastábamos",
+          "malgastabais",
+          "malgastaban"
+        ],
+        "perfecto": [
+          "he malgastado",
+          "has malgastado",
+          "ha malgastado",
+          "hemos malgastado",
+          "habéis malgastado",
+          "han malgastado"
+        ],
+        "futuro": [
+          "malgastaré",
+          "malgastarás",
+          "malgastará",
+          "malgastaremos",
+          "malgastaréis",
+          "malgastarán"
+        ],
+        "condicional": [
+          "malgastaría",
+          "malgastarías",
+          "malgastaría",
+          "malgastaríamos",
+          "malgastaríais",
+          "malgastarían"
+        ],
+        "subjuntivo": [
+          "malgaste",
+          "malgastes",
+          "malgaste",
+          "malgastemos",
+          "malgastéis",
+          "malgasten"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.administrar",
+      "conceptId": "zh-guanli",
+      "word": "administrar",
+      "vi": "quản lý",
+      "en": "to manage",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Administra bien su sueldo.",
+          "vi": "Cô quản lương giỏi.",
+          "en": "She manages her salary well."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "administro",
+          "administras",
+          "administra",
+          "administramos",
+          "administráis",
+          "administran"
+        ],
+        "indefinido": [
+          "administré",
+          "administraste",
+          "administró",
+          "administramos",
+          "administrasteis",
+          "administraron"
+        ],
+        "imperfecto": [
+          "administraba",
+          "administrabas",
+          "administraba",
+          "administrábamos",
+          "administrabais",
+          "administraban"
+        ],
+        "perfecto": [
+          "he administrado",
+          "has administrado",
+          "ha administrado",
+          "hemos administrado",
+          "habéis administrado",
+          "han administrado"
+        ],
+        "futuro": [
+          "administraré",
+          "administrarás",
+          "administrará",
+          "administraremos",
+          "administraréis",
+          "administrarán"
+        ],
+        "condicional": [
+          "administraría",
+          "administrarías",
+          "administraría",
+          "administraríamos",
+          "administraríais",
+          "administrarían"
+        ],
+        "subjuntivo": [
+          "administre",
+          "administres",
+          "administre",
+          "administremos",
+          "administréis",
+          "administren"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.apretarse-el-cinturon",
+      "conceptId": "es-b1-apretarse-el-cinturon",
+      "word": "apretarse el cinturón",
+      "vi": "thắt lưng buộc bụng",
+      "en": "to tighten one's belt",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tendríamos que apretarnos el cinturón.",
+          "vi": "Ta sẽ phải thắt lưng buộc bụng.",
+          "en": "We would have to tighten our belts."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.llegar-a-fin-de-mes",
+      "conceptId": "es-b1-llegar-a-fin-de-mes",
+      "word": "llegar a fin de mes",
+      "vi": "đủ sống tới cuối tháng",
+      "en": "to make ends meet",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Cuesta llegar a fin de mes.",
+          "vi": "Khó sống đủ tới cuối tháng.",
+          "en": "It is hard to make ends meet."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.independizarse",
+      "conceptId": "es-b1-independizarse",
+      "word": "independizarse",
+      "vi": "ra ở riêng, tự lập",
+      "en": "to become independent",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me gustaría independizarme.",
+          "vi": "Tôi muốn ra ở riêng.",
+          "en": "I would like to move out."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.mantenerse",
+      "conceptId": "es-b1-mantenerse",
+      "word": "mantenerse",
+      "vi": "tự nuôi sống",
+      "en": "to support oneself",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No podría mantenerme solo.",
+          "vi": "Tôi không tự nuôi mình nổi.",
+          "en": "I could not support myself alone."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me mantengo",
+          "te mantienes",
+          "se mantiene",
+          "nos mantenemos",
+          "os mantenéis",
+          "se mantienen"
+        ],
+        "indefinido": [
+          "me mantuve",
+          "te mantuviste",
+          "se mantuvo",
+          "nos mantuvimos",
+          "os mantuvisteis",
+          "se mantuvieron"
+        ],
+        "imperfecto": [
+          "me mantenía",
+          "te mantenías",
+          "se mantenía",
+          "nos manteníamos",
+          "os manteníais",
+          "se mantenían"
+        ],
+        "perfecto": [
+          "me he mantenido",
+          "te has mantenido",
+          "se ha mantenido",
+          "nos hemos mantenido",
+          "os habéis mantenido",
+          "se han mantenido"
+        ],
+        "futuro": [
+          "me mantendré",
+          "te mantendrás",
+          "se mantendrá",
+          "nos mantendremos",
+          "os mantendréis",
+          "se mantendrán"
+        ],
+        "condicional": [
+          "me mantendría",
+          "te mantendrías",
+          "se mantendría",
+          "nos mantendríamos",
+          "os mantendríais",
+          "se mantendrían"
+        ],
+        "subjuntivo": [
+          "me mantenga",
+          "te mantengas",
+          "se mantenga",
+          "nos mantengamos",
+          "os mantengáis",
+          "se mantengan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.compartir-piso",
+      "conceptId": "es-b1-compartir-piso",
+      "word": "compartir piso",
+      "vi": "ở ghép",
+      "en": "to share a flat",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Yo compartiría piso.",
+          "vi": "Tôi thì sẽ ở ghép.",
+          "en": "I would share a flat."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.consumidor",
+      "conceptId": "es-b1-consumidor",
+      "word": "consumidor",
+      "vi": "người tiêu dùng",
+      "en": "consumer",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El consumidor tiene derechos.",
+          "vi": "Người tiêu dùng có quyền.",
+          "en": "Consumers have rights."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.consumo",
+      "conceptId": "es-b1-consumo",
+      "word": "consumo",
+      "vi": "sự tiêu dùng",
+      "en": "consumption",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Ha bajado el consumo.",
+          "vi": "Tiêu dùng đã giảm.",
+          "en": "Consumption has fallen."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.publicidad",
+      "conceptId": "es-b1-publicidad",
+      "word": "publicidad",
+      "vi": "quảng cáo",
+      "en": "advertising",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La publicidad nos influye.",
+          "vi": "Quảng cáo tác động tới ta.",
+          "en": "Advertising influences us."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.anuncio",
+      "conceptId": "es-b1-anuncio",
+      "word": "anuncio",
+      "vi": "mẩu quảng cáo",
+      "en": "advert",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Vi un anuncio engañoso.",
+          "vi": "Tôi thấy quảng cáo lừa.",
+          "en": "I saw a misleading advert."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.enganyar",
+      "conceptId": "es-b1-enganyar",
+      "word": "engañar",
+      "vi": "lừa dối",
+      "en": "to deceive",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Intentaron engañarme.",
+          "vi": "Họ định lừa tôi.",
+          "en": "They tried to trick me."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "engaño",
+          "engañas",
+          "engaña",
+          "engañamos",
+          "engañáis",
+          "engañan"
+        ],
+        "indefinido": [
+          "engañé",
+          "engañaste",
+          "engañó",
+          "engañamos",
+          "engañasteis",
+          "engañaron"
+        ],
+        "imperfecto": [
+          "engañaba",
+          "engañabas",
+          "engañaba",
+          "engañábamos",
+          "engañabais",
+          "engañaban"
+        ],
+        "perfecto": [
+          "he engañado",
+          "has engañado",
+          "ha engañado",
+          "hemos engañado",
+          "habéis engañado",
+          "han engañado"
+        ],
+        "futuro": [
+          "engañaré",
+          "engañarás",
+          "engañará",
+          "engañaremos",
+          "engañaréis",
+          "engañarán"
+        ],
+        "condicional": [
+          "engañaría",
+          "engañarías",
+          "engañaría",
+          "engañaríamos",
+          "engañaríais",
+          "engañarían"
+        ],
+        "subjuntivo": [
+          "engañe",
+          "engañes",
+          "engañe",
+          "engañemos",
+          "engañéis",
+          "engañen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.estafa",
+      "conceptId": "es-b1-estafa",
+      "word": "estafa",
+      "vi": "vụ lừa đảo",
+      "en": "scam",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Era una estafa.",
+          "vi": "Đó là trò lừa.",
+          "en": "It was a scam."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.garantia",
+      "conceptId": "es-b1-garantia",
+      "word": "garantía",
+      "vi": "bảo hành",
+      "en": "guarantee",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tiene dos años de garantía.",
+          "vi": "Bảo hành hai năm.",
+          "en": "It has a two-year guarantee."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.defectuoso",
+      "conceptId": "es-b1-defectuoso",
+      "word": "defectuoso",
+      "vi": "bị lỗi",
+      "en": "faulty",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El producto estaba defectuoso.",
+          "vi": "Sản phẩm bị lỗi.",
+          "en": "The product was faulty."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.devolucion",
+      "conceptId": "es-b1-devolucion",
+      "word": "devolución",
+      "vi": "việc trả hàng",
+      "en": "return (of goods)",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No admiten devoluciones.",
+          "vi": "Họ không nhận trả hàng.",
+          "en": "They do not accept returns."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.producto",
+      "conceptId": "es-b1-producto",
+      "word": "producto",
+      "vi": "sản phẩm",
+      "en": "product",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es un producto nuevo.",
+          "vi": "Đó là sản phẩm mới.",
+          "en": "It is a new product."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.servicio-al-cliente",
+      "conceptId": "es-b1-servicio-al-cliente",
+      "word": "servicio al cliente",
+      "vi": "chăm sóc khách hàng",
+      "en": "customer service",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Llama al servicio al cliente.",
+          "vi": "Gọi chăm sóc khách hàng.",
+          "en": "Call customer service."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.atender",
+      "conceptId": "es-b1-atender",
+      "word": "atender",
+      "vi": "phục vụ, tiếp",
+      "en": "to serve, to attend to",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me atendieron muy bien.",
+          "vi": "Họ phục vụ tôi rất tốt.",
+          "en": "They looked after me very well."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "atiendo",
+          "atiendes",
+          "atiende",
+          "atendemos",
+          "atendéis",
+          "atienden"
+        ],
+        "indefinido": [
+          "atendí",
+          "atendiste",
+          "atendió",
+          "atendimos",
+          "atendisteis",
+          "atendieron"
+        ],
+        "imperfecto": [
+          "atendía",
+          "atendías",
+          "atendía",
+          "atendíamos",
+          "atendíais",
+          "atendían"
+        ],
+        "perfecto": [
+          "he atendido",
+          "has atendido",
+          "ha atendido",
+          "hemos atendido",
+          "habéis atendido",
+          "han atendido"
+        ],
+        "futuro": [
+          "atenderé",
+          "atenderás",
+          "atenderá",
+          "atenderemos",
+          "atenderéis",
+          "atenderán"
+        ],
+        "condicional": [
+          "atendería",
+          "atenderías",
+          "atendería",
+          "atenderíamos",
+          "atenderíais",
+          "atenderían"
+        ],
+        "subjuntivo": [
+          "atienda",
+          "atiendas",
+          "atienda",
+          "atendamos",
+          "atendáis",
+          "atiendan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.quejarse",
+      "conceptId": "es-b1-quejarse",
+      "word": "quejarse",
+      "vi": "phàn nàn",
+      "en": "to complain",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Yo me quejaría al gerente.",
+          "vi": "Tôi sẽ phàn nàn với quản lý.",
+          "en": "I would complain to the manager."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me quejo",
+          "te quejas",
+          "se queja",
+          "nos quejamos",
+          "os quejáis",
+          "se quejan"
+        ],
+        "indefinido": [
+          "me quejé",
+          "te quejaste",
+          "se quejó",
+          "nos quejamos",
+          "os quejasteis",
+          "se quejaron"
+        ],
+        "imperfecto": [
+          "me quejaba",
+          "te quejabas",
+          "se quejaba",
+          "nos quejábamos",
+          "os quejabais",
+          "se quejaban"
+        ],
+        "perfecto": [
+          "me he quejado",
+          "te has quejado",
+          "se ha quejado",
+          "nos hemos quejado",
+          "os habéis quejado",
+          "se han quejado"
+        ],
+        "futuro": [
+          "me quejaré",
+          "te quejarás",
+          "se quejará",
+          "nos quejaremos",
+          "os quejaréis",
+          "se quejarán"
+        ],
+        "condicional": [
+          "me quejaría",
+          "te quejarías",
+          "se quejaría",
+          "nos quejaríamos",
+          "os quejaríais",
+          "se quejarían"
+        ],
+        "subjuntivo": [
+          "me queje",
+          "te quejes",
+          "se queje",
+          "nos quejemos",
+          "os quejéis",
+          "se quejen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.queja",
+      "conceptId": "es-b1-queja",
+      "word": "queja",
+      "vi": "lời phàn nàn",
+      "en": "complaint",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tengo una queja.",
+          "vi": "Tôi muốn phàn nàn.",
+          "en": "I have a complaint."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.gerente",
+      "conceptId": "zh-jingli",
+      "word": "gerente",
+      "vi": "người quản lý",
+      "en": "manager",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Quiero hablar con el gerente.",
+          "vi": "Tôi muốn gặp quản lý.",
+          "en": "I want to speak to the manager."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.recomendar",
+      "conceptId": "es-b1-recomendar",
+      "word": "recomendar",
+      "vi": "khuyên, giới thiệu",
+      "en": "to recommend",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Yo te recomendaría ahorrar.",
+          "vi": "Mình khuyên bạn nên tiết kiệm.",
+          "en": "I would recommend you save."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "recomiendo",
+          "recomiendas",
+          "recomienda",
+          "recomendamos",
+          "recomendáis",
+          "recomiendan"
+        ],
+        "indefinido": [
+          "recomendé",
+          "recomendaste",
+          "recomendó",
+          "recomendamos",
+          "recomendasteis",
+          "recomendaron"
+        ],
+        "imperfecto": [
+          "recomendaba",
+          "recomendabas",
+          "recomendaba",
+          "recomendábamos",
+          "recomendabais",
+          "recomendaban"
+        ],
+        "perfecto": [
+          "he recomendado",
+          "has recomendado",
+          "ha recomendado",
+          "hemos recomendado",
+          "habéis recomendado",
+          "han recomendado"
+        ],
+        "futuro": [
+          "recomendaré",
+          "recomendarás",
+          "recomendará",
+          "recomendaremos",
+          "recomendaréis",
+          "recomendarán"
+        ],
+        "condicional": [
+          "recomendaría",
+          "recomendarías",
+          "recomendaría",
+          "recomendaríamos",
+          "recomendaríais",
+          "recomendarían"
+        ],
+        "subjuntivo": [
+          "recomiende",
+          "recomiendes",
+          "recomiende",
+          "recomendemos",
+          "recomendéis",
+          "recomienden"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.aconsejar",
+      "conceptId": "es-b1-aconsejar",
+      "word": "aconsejar",
+      "vi": "khuyên bảo",
+      "en": "to advise",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "¿Qué me aconsejarías?",
+          "vi": "Bạn khuyên mình sao?",
+          "en": "What would you advise me?"
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "aconsejo",
+          "aconsejas",
+          "aconseja",
+          "aconsejamos",
+          "aconsejáis",
+          "aconsejan"
+        ],
+        "indefinido": [
+          "aconsejé",
+          "aconsejaste",
+          "aconsejó",
+          "aconsejamos",
+          "aconsejasteis",
+          "aconsejaron"
+        ],
+        "imperfecto": [
+          "aconsejaba",
+          "aconsejabas",
+          "aconsejaba",
+          "aconsejábamos",
+          "aconsejabais",
+          "aconsejaban"
+        ],
+        "perfecto": [
+          "he aconsejado",
+          "has aconsejado",
+          "ha aconsejado",
+          "hemos aconsejado",
+          "habéis aconsejado",
+          "han aconsejado"
+        ],
+        "futuro": [
+          "aconsejaré",
+          "aconsejarás",
+          "aconsejará",
+          "aconsejaremos",
+          "aconsejaréis",
+          "aconsejarán"
+        ],
+        "condicional": [
+          "aconsejaría",
+          "aconsejarías",
+          "aconsejaría",
+          "aconsejaríamos",
+          "aconsejaríais",
+          "aconsejarían"
+        ],
+        "subjuntivo": [
+          "aconseje",
+          "aconsejes",
+          "aconseje",
+          "aconsejemos",
+          "aconsejéis",
+          "aconsejen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.consejo",
+      "conceptId": "es-b1-consejo",
+      "word": "consejo",
+      "vi": "lời khuyên",
+      "en": "piece of advice",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Gracias por el consejo.",
+          "vi": "Cảm ơn lời khuyên.",
+          "en": "Thanks for the advice."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.en-tu-lugar",
+      "conceptId": "es-b1-en-tu-lugar",
+      "word": "en tu lugar",
+      "vi": "nếu ở địa vị bạn",
+      "en": "in your place",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "En tu lugar, esperaría.",
+          "vi": "Nếu là bạn, tôi sẽ đợi.",
+          "en": "In your place, I would wait."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.yo-que-tu",
+      "conceptId": "es-b1-yo-que-tu",
+      "word": "yo que tú",
+      "vi": "nếu mình là bạn",
+      "en": "if I were you",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Yo que tú, no lo compraría.",
+          "vi": "Là mình thì mình không mua.",
+          "en": "If I were you, I would not buy it."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.seria-mejor",
+      "conceptId": "es-b1-seria-mejor",
+      "word": "sería mejor",
+      "vi": "nên thì hơn",
+      "en": "it would be better",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Sería mejor preguntar antes.",
+          "vi": "Hỏi trước thì hơn.",
+          "en": "It would be better to ask first."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.conveniente",
+      "conceptId": "es-b1-conveniente",
+      "word": "conveniente",
+      "vi": "thích hợp, nên",
+      "en": "advisable",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No es conveniente firmar sin leer.",
+          "vi": "Không nên ký khi chưa đọc.",
+          "en": "It is not advisable to sign without reading."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.imprudente",
+      "conceptId": "es-b1-imprudente",
+      "word": "imprudente",
+      "vi": "thiếu thận trọng",
+      "en": "unwise, reckless",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Sería imprudente.",
+          "vi": "Làm vậy là liều.",
+          "en": "It would be unwise."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.razonable",
+      "conceptId": "es-b1-razonable",
+      "word": "razonable",
+      "vi": "hợp lý",
+      "en": "reasonable",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El precio es razonable.",
+          "vi": "Giá hợp lý.",
+          "en": "The price is reasonable."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.gratuito",
+      "conceptId": "zh-mianfei",
+      "word": "gratuito",
+      "vi": "miễn phí",
+      "en": "free of charge",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El curso es gratuito.",
+          "vi": "Khóa học miễn phí.",
+          "en": "The course is free."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.solidario",
+      "conceptId": "es-b1-solidario",
+      "word": "solidario",
+      "vi": "có tinh thần sẻ chia",
+      "en": "supportive, charitable",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es una persona solidaria.",
+          "vi": "Cô ấy hay sẻ chia.",
+          "en": "She is a caring person."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.organizacion",
+      "conceptId": "es-b1-organizacion",
+      "word": "organización",
+      "vi": "tổ chức",
+      "en": "organisation",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Daría dinero a una organización.",
+          "vi": "Tôi sẽ góp tiền cho một tổ chức.",
+          "en": "I would give money to an organisation."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.repartir",
+      "conceptId": "es-b1-repartir",
+      "word": "repartir",
+      "vi": "chia, phân phát",
+      "en": "to share out, to deliver",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Repartiría el premio con mi familia.",
+          "vi": "Tôi sẽ chia thưởng với gia đình.",
+          "en": "I would share the prize with my family."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "reparto",
+          "repartes",
+          "reparte",
+          "repartimos",
+          "repartís",
+          "reparten"
+        ],
+        "indefinido": [
+          "repartí",
+          "repartiste",
+          "repartió",
+          "repartimos",
+          "repartisteis",
+          "repartieron"
+        ],
+        "imperfecto": [
+          "repartía",
+          "repartías",
+          "repartía",
+          "repartíamos",
+          "repartíais",
+          "repartían"
+        ],
+        "perfecto": [
+          "he repartido",
+          "has repartido",
+          "ha repartido",
+          "hemos repartido",
+          "habéis repartido",
+          "han repartido"
+        ],
+        "futuro": [
+          "repartiré",
+          "repartirás",
+          "repartirá",
+          "repartiremos",
+          "repartiréis",
+          "repartirán"
+        ],
+        "condicional": [
+          "repartiría",
+          "repartirías",
+          "repartiría",
+          "repartiríamos",
+          "repartiríais",
+          "repartirían"
+        ],
+        "subjuntivo": [
+          "reparta",
+          "repartas",
+          "reparta",
+          "repartamos",
+          "repartáis",
+          "repartan"
+        ]
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b1.g.condicional",
+      "title": {
+        "vi": "Condicional: sẽ ... (giả định)",
+        "en": "The conditional"
+      },
+      "pattern": "infinitivo + -ía, -ías, -ía, -íamos, -íais, -ían",
+      "explain": {
+        "vi": "Nói điều mình sẽ làm trong tình huống giả định, hoặc nói lịch sự. Gốc bất quy tắc giống futuro: tendría, haría, podría.",
+        "en": "Would. Same stems as the future."
+      },
+      "examples": [
+        {
+          "text": "Con ese dinero viajaría por todo el mundo.",
+          "vi": "Có số tiền đó tôi sẽ đi khắp thế giới.",
+          "en": "With that money I would travel the world."
+        },
+        {
+          "text": "Yo no lo haría.",
+          "vi": "Tôi thì không làm vậy.",
+          "en": "I would not do it."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Yo ",
+          "after": " un poco cada mes.",
+          "answer": "ahorraría",
+          "options": [
+            "ahorraría",
+            "ahorraré",
+            "ahorraba"
+          ],
+          "vi": "Tôi sẽ để dành mỗi tháng một ít.",
+          "en": "I would save a little each month."
+        },
+        {
+          "type": "cloze",
+          "before": "¿Qué ",
+          "after": " tú?",
+          "answer": "harías",
+          "options": [
+            "harías",
+            "hacerías",
+            "harás"
+          ],
+          "vi": "Còn bạn sẽ làm gì?",
+          "en": "What would you do?"
+        },
+        {
+          "type": "order",
+          "text": "Me gustaría montar un negocio.",
+          "vi": "Tôi muốn mở cơ sở kinh doanh.",
+          "en": "I would like to set up a business."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.consejos-cond",
+      "title": {
+        "vi": "Khuyên bằng condicional",
+        "en": "Giving advice with the conditional"
+      },
+      "pattern": "Deberías + inf · Podrías + inf · Yo que tú + condicional · En tu lugar + condicional",
+      "explain": {
+        "vi": "Mềm mại hơn mệnh lệnh.",
+        "en": "Softer than a command."
+      },
+      "examples": [
+        {
+          "text": "Deberías comparar precios. Yo que tú, no firmaría hoy.",
+          "vi": "Bạn nên so giá. Là mình thì mình chưa ký hôm nay.",
+          "en": "You should compare prices. If I were you, I would not sign today."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": " hablar con tu jefe.",
+          "answer": "Deberías",
+          "options": [
+            "Deberías",
+            "Deberás de",
+            "Debes que"
+          ],
+          "vi": "Bạn nên nói với sếp.",
+          "en": "You should talk to your boss."
+        },
+        {
+          "type": "order",
+          "text": "En tu lugar, pediría un préstamo pequeño.",
+          "vi": "Ở địa vị bạn, tôi sẽ vay ít thôi.",
+          "en": "In your place, I would take out a small loan."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.cortesia",
+      "title": {
+        "vi": "Nhờ vả lịch sự",
+        "en": "Polite requests"
+      },
+      "pattern": "¿Podría...? · ¿Le importaría + inf? · Querría...",
+      "explain": {
+        "vi": "Condicional giúp câu hỏi, câu nhờ lịch sự hơn nhiều.",
+        "en": "Conditional for politeness."
+      },
+      "examples": [
+        {
+          "text": "¿Podría explicarme esta factura?",
+          "vi": "Anh/chị giải thích giúp hóa đơn này được không?",
+          "en": "Could you explain this bill to me?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "¿Le ",
+          "after": " esperar un momento?",
+          "answer": "importaría",
+          "options": [
+            "importaría",
+            "importará",
+            "importa de"
+          ],
+          "vi": "Phiền ông/bà chờ một lát được không?",
+          "en": "Would you mind waiting a moment?"
+        },
+        {
+          "type": "order",
+          "text": "Querría abrir una cuenta.",
+          "vi": "Tôi muốn mở tài khoản.",
+          "en": "I would like to open an account."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b1.r.loteria",
+      "title": {
+        "vi": "Hội thoại: Nếu trúng số",
+        "en": "Dialogue: Winning the lottery"
+      },
+      "lines": [
+        {
+          "text": "¿Qué harías con un millón de euros?",
+          "vi": "Có một triệu euro bạn sẽ làm gì?",
+          "en": "What would you do with a million euros?",
+          "speaker": "Mai"
+        },
+        {
+          "text": "Primero pagaría la hipoteca de mis padres.",
+          "vi": "Trước hết mình trả nợ nhà cho bố mẹ.",
+          "en": "First I would pay off my parents' mortgage.",
+          "speaker": "Pau"
+        },
+        {
+          "text": "¿Y dejarías de trabajar?",
+          "vi": "Thế bạn có nghỉ làm không?",
+          "en": "And would you stop working?",
+          "speaker": "Mai"
+        },
+        {
+          "text": "No, montaría una librería pequeña. ¿Y tú?",
+          "vi": "Không, mình sẽ mở tiệm sách nhỏ. Còn bạn?",
+          "en": "No, I would open a small bookshop. And you?",
+          "speaker": "Pau"
+        },
+        {
+          "text": "Yo ahorraría la mitad y con el resto viajaría.",
+          "vi": "Mình để dành một nửa, còn lại đi du lịch.",
+          "en": "I would save half and travel with the rest.",
+          "speaker": "Mai"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Pau sẽ làm gì trước?",
+            "en": "What would Pau do first?"
+          },
+          "options": [
+            {
+              "vi": "Trả nợ nhà cho bố mẹ",
+              "en": "Pay the mortgage"
+            },
+            {
+              "vi": "Mua xe",
+              "en": "Buy a car"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Mai sẽ để dành bao nhiêu?",
+            "en": "How much would Mai save?"
+          },
+          "options": [
+            {
+              "vi": "Một nửa",
+              "en": "Half"
+            },
+            {
+              "vi": "Tất cả",
+              "en": "All"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
