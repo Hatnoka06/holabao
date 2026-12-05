@@ -1,0 +1,1354 @@
+{
+  "id": "zh.hsk6.u09",
+  "lang": "zh",
+  "level": 6,
+  "unit": 9,
+  "title": {
+    "vi": "Công nghệ và mạng",
+    "en": "Technology and the internet"
+  },
+  "words": [
+    {
+      "id": "zh.hsk6.wang-3",
+      "conceptId": "zh-wang-3",
+      "hanzi": "网",
+      "pinyin": "wǎng",
+      "hanViet": "võng",
+      "vi": "mạng, lưới",
+      "en": "net, web",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这儿的网很快。",
+          "pinyin": "Zhè’ér de wǎng hěn kuài.",
+          "vi": "Mạng ở đây rất nhanh.",
+          "en": "The connection here is fast."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.lianwang",
+      "conceptId": "zh-lianwang",
+      "hanzi": "联网",
+      "pinyin": "liánwǎng",
+      "hanViet": "liên võng",
+      "vi": "kết nối mạng",
+      "en": "to connect to a network",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这台电视可以联网。",
+          "pinyin": "Zhè tái diànshì kěyǐ liánwǎng.",
+          "vi": "Ti vi này kết nối mạng được.",
+          "en": "This TV can go online."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.liulanqi",
+      "conceptId": "zh-liulanqi",
+      "hanzi": "浏览器",
+      "pinyin": "liúlǎnqì",
+      "hanViet": "lưu lãm khí",
+      "vi": "trình duyệt",
+      "en": "web browser",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请换一个浏览器试试。",
+          "pinyin": "Qǐng huàn yí gè liúlǎnqì shì shì.",
+          "vi": "Xin đổi trình duyệt khác thử xem.",
+          "en": "Try another browser."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.liuliang",
+      "conceptId": "zh-liuliang",
+      "hanzi": "流量",
+      "pinyin": "liúliàng",
+      "hanViet": "lưu lượng",
+      "vi": "dung lượng mạng, lưu lượng",
+      "en": "data traffic",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我这个月的流量快用完了。",
+          "pinyin": "Wǒ zhè ge yuè de liúliàng kuài yòng wánle.",
+          "vi": "Dung lượng tháng này của tôi sắp hết.",
+          "en": "I'm almost out of data this month."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.tongxin",
+      "conceptId": "zh-tongxin",
+      "hanzi": "通信",
+      "pinyin": "tōngxìn",
+      "hanViet": "thông tín",
+      "vi": "thông tin liên lạc",
+      "en": "communication",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "现代通信技术发展很快。",
+          "pinyin": "Xiàndài tōngxìn jìshù fāzhǎn hěn kuài.",
+          "vi": "Công nghệ liên lạc hiện đại phát triển nhanh.",
+          "en": "Modern communications develop fast."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.tongxun",
+      "conceptId": "zh-tongxun",
+      "hanzi": "通讯",
+      "pinyin": "tōngxùn",
+      "hanViet": "thông tấn",
+      "vi": "liên lạc, truyền tin",
+      "en": "communications",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "山里通讯不太方便。",
+          "pinyin": "Shān lǐ tōngxùn bútài fāngbiàn.",
+          "vi": "Trong núi liên lạc không tiện lắm.",
+          "en": "Communication is poor in the mountains."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.tonghua",
+      "conceptId": "zh-tonghua",
+      "hanzi": "通话",
+      "pinyin": "tōnghuà",
+      "hanViet": "thông thoại",
+      "vi": "nói chuyện điện thoại",
+      "en": "to talk on the phone",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们每个星期视频通话一次。",
+          "pinyin": "Wǒmen měi gè xīngqī shìpín tōnghuà yí cì.",
+          "vi": "Mỗi tuần chúng tôi gọi video một lần.",
+          "en": "We video-call once a week."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.chuanshu",
+      "conceptId": "zh-chuanshu",
+      "hanzi": "传输",
+      "pinyin": "chuánshū",
+      "hanViet": "truyền thâu",
+      "vi": "truyền (dữ liệu)",
+      "en": "to transmit",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "文件正在传输，请不要关电脑。",
+          "pinyin": "Wénjiàn zhèngzài chuánshū, qǐng búyào guān diànnǎo.",
+          "vi": "Tệp đang truyền, xin đừng tắt máy.",
+          "en": "The file is transferring; don't switch off."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.chuanzhen",
+      "conceptId": "zh-chuanzhen",
+      "hanzi": "传真",
+      "pinyin": "chuánzhēn",
+      "hanViet": "truyền chân",
+      "vi": "fax",
+      "en": "fax",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请把合同传真给我。",
+          "pinyin": "Qǐng bǎ hétong chuánzhēn gěi wǒ.",
+          "vi": "Xin fax hợp đồng cho tôi.",
+          "en": "Please fax me the contract."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.pindao",
+      "conceptId": "zh-pindao",
+      "hanzi": "频道",
+      "pinyin": "píndào",
+      "hanViet": "tần đạo",
+      "vi": "kênh",
+      "en": "channel",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个频道每天晚上播新闻。",
+          "pinyin": "Zhè ge píndào měi tiān wǎnshang bō xīnwén.",
+          "vi": "Kênh này tối nào cũng phát thời sự.",
+          "en": "This channel airs news every evening."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.pinlu",
+      "conceptId": "zh-pinlu",
+      "hanzi": "频率",
+      "pinyin": "pínlǜ",
+      "hanViet": "tần suất",
+      "vi": "tần suất, tần số",
+      "en": "frequency",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他看手机的频率太高了。",
+          "pinyin": "Tā kàn shǒujī de pínlǜ tài gāo le.",
+          "vi": "Tần suất xem điện thoại của cậu ấy quá cao.",
+          "en": "He checks his phone far too often."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.saomiao",
+      "conceptId": "zh-saomiao",
+      "hanzi": "扫描",
+      "pinyin": "sǎomiáo",
+      "hanViet": "tảo miêu",
+      "vi": "quét",
+      "en": "to scan",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "扫描二维码就可以付钱。",
+          "pinyin": "Sǎomiáo èrwéimǎ jiù kěyǐ fù qián.",
+          "vi": "Quét mã QR là trả tiền được.",
+          "en": "Scan the QR code to pay."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.shexiang",
+      "conceptId": "zh-shexiang",
+      "hanzi": "摄像",
+      "pinyin": "shèxiàng",
+      "hanViet": "nhiếp tượng",
+      "vi": "quay phim",
+      "en": "to film",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "会议现场有人负责摄像。",
+          "pinyin": "Huìyì xiànchǎng yǒurén fùzé shèxiàng.",
+          "vi": "Tại hội nghị có người phụ trách quay phim.",
+          "en": "Someone is filming the meeting."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.luxiang",
+      "conceptId": "zh-luxiang",
+      "hanzi": "录像",
+      "pinyin": "lùxiàng",
+      "hanViet": "lục tượng",
+      "vi": "ghi hình",
+      "en": "video recording",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们可以看一下当时的录像。",
+          "pinyin": "Wǒmen kěyǐ kàn yí xià dāngshí de lùxiàng.",
+          "vi": "Ta có thể xem lại đoạn ghi hình lúc đó.",
+          "en": "We can check the footage."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.luzhi",
+      "conceptId": "zh-luzhi",
+      "hanzi": "录制",
+      "pinyin": "lùzhì",
+      "hanViet": "lục chế",
+      "vi": "thu, ghi",
+      "en": "to record",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个节目是上个月录制的。",
+          "pinyin": "Zhè ge jiémù shì shànggèyuè lùzhì de.",
+          "vi": "Chương trình này thu từ tháng trước.",
+          "en": "This programme was recorded last month."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.maikefeng",
+      "conceptId": "zh-maikefeng",
+      "hanzi": "麦克风",
+      "pinyin": "màikèfēng",
+      "hanViet": "mạch khắc phong",
+      "vi": "micrô",
+      "en": "microphone",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "麦克风没有声音。",
+          "pinyin": "Màikèfēng méiyǒu shēngyīn.",
+          "vi": "Micrô không có tiếng.",
+          "en": "The microphone isn't working."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.huatong",
+      "conceptId": "zh-huatong",
+      "hanzi": "话筒",
+      "pinyin": "huàtǒng",
+      "hanViet": "thoại đồng",
+      "vi": "ống nói, micrô",
+      "en": "handset, mike",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请把话筒递给下一位。",
+          "pinyin": "Qǐng bǎ huàtǒng dìgěi xià yí wèi.",
+          "vi": "Xin chuyển micrô cho người tiếp theo.",
+          "en": "Pass the mike to the next speaker."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.kaiguan",
+      "conceptId": "zh-kaiguan",
+      "hanzi": "开关",
+      "pinyin": "kāiguān",
+      "hanViet": "khai quan",
+      "vi": "công tắc",
+      "en": "switch",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "电灯开关在门后面。",
+          "pinyin": "Diàndēng kāiguān zài mén hòumian.",
+          "vi": "Công tắc đèn ở sau cửa.",
+          "en": "The light switch is behind the door."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.kaiqi",
+      "conceptId": "zh-kaiqi",
+      "hanzi": "开启",
+      "pinyin": "kāiqǐ",
+      "hanViet": "khai khải",
+      "vi": "mở, bật",
+      "en": "to turn on, open",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "开启手机的定位功能。",
+          "pinyin": "Kāiqǐ shǒujī de dìngwèi gōngnéng.",
+          "vi": "Bật chức năng định vị trên điện thoại.",
+          "en": "Turn on your phone's location."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.qidong",
+      "conceptId": "zh-qidong",
+      "hanzi": "启动",
+      "pinyin": "qǐdòng",
+      "hanViet": "khải động",
+      "vi": "khởi động",
+      "en": "to start up",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "电脑启动得很慢。",
+          "pinyin": "Diànnǎo qǐdòng de hěn màn.",
+          "vi": "Máy tính khởi động rất chậm.",
+          "en": "The computer boots slowly."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.yunxing",
+      "conceptId": "zh-yunxing",
+      "hanzi": "运行",
+      "pinyin": "yùnxíng",
+      "hanViet": "vận hành",
+      "vi": "vận hành",
+      "en": "to run",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "系统运行得很正常。",
+          "pinyin": "Xìtǒng yùnxíng de hěn zhèngcháng.",
+          "vi": "Hệ thống chạy rất bình thường.",
+          "en": "The system is running normally."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.yunying",
+      "conceptId": "zh-yunying",
+      "hanzi": "运营",
+      "pinyin": "yùnyíng",
+      "hanViet": "vận doanh",
+      "vi": "vận hành kinh doanh",
+      "en": "to operate",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这家网站已经运营了五年。",
+          "pinyin": "Zhè jiā wǎngzhàn yǐjīng yùnyíng le wǔ nián.",
+          "vi": "Trang web này đã hoạt động năm năm.",
+          "en": "The site has operated for five years."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.fujian",
+      "conceptId": "zh-fujian",
+      "hanzi": "附件",
+      "pinyin": "fùjiàn",
+      "hanViet": "phụ kiện",
+      "vi": "tệp đính kèm",
+      "en": "attachment",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "报告在邮件附件里。",
+          "pinyin": "Bàogào zài yóujiàn fùjiàn lǐ.",
+          "vi": "Báo cáo ở tệp đính kèm trong thư.",
+          "en": "The report is attached to the email."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zhantie",
+      "conceptId": "zh-zhantie",
+      "hanzi": "粘贴",
+      "pinyin": "zhāntiē",
+      "hanViet": "niêm thiếp",
+      "vi": "dán",
+      "en": "to paste",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "把这句话复制后粘贴过来。",
+          "pinyin": "Bǎ zhè jù huà fùzhì hòu zhāntiē guòlái.",
+          "vi": "Sao chép câu này rồi dán sang đây.",
+          "en": "Copy this sentence and paste it here."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.zimu-2",
+      "conceptId": "zh-zimu-2",
+      "hanzi": "字幕",
+      "pinyin": "zìmù",
+      "hanViet": "tự mạc",
+      "vi": "phụ đề",
+      "en": "subtitles",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "看外国电影时我喜欢看字幕。",
+          "pinyin": "Kàn wàiguó diànyǐng shí wǒ xǐhuan kàn zìmù.",
+          "vi": "Xem phim nước ngoài tôi thích đọc phụ đề.",
+          "en": "I like subtitles for foreign films."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.tuxiang",
+      "conceptId": "zh-tuxiang",
+      "hanzi": "图像",
+      "pinyin": "túxiàng",
+      "hanViet": "đồ tượng",
+      "vi": "hình ảnh",
+      "en": "image",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这台电视的图像很清楚。",
+          "pinyin": "Zhè tái diànshì de túxiàng hěn qīngchu.",
+          "vi": "Hình ti vi này rất nét.",
+          "en": "This TV has a sharp picture."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.tubiao",
+      "conceptId": "zh-tubiao",
+      "hanzi": "图表",
+      "pinyin": "túbiǎo",
+      "hanViet": "đồ biểu",
+      "vi": "biểu đồ",
+      "en": "chart",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请看第一页的图表。",
+          "pinyin": "Qǐng kàn dìyī yè de túbiǎo.",
+          "vi": "Xin xem biểu đồ trang một.",
+          "en": "Look at the chart on page one."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.tu-an",
+      "conceptId": "zh-tu-an",
+      "hanzi": "图案",
+      "pinyin": "tú’àn",
+      "hanViet": "đồ án",
+      "vi": "hoa văn",
+      "en": "pattern",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "杯子上的图案很可爱。",
+          "pinyin": "Bēizi shàng de tú’àn hěn kě’ài.",
+          "vi": "Hoa văn trên cốc rất dễ thương.",
+          "en": "The pattern on the cup is cute."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.duomeiti",
+      "conceptId": "zh-duomeiti",
+      "hanzi": "多媒体",
+      "pinyin": "duōméitǐ",
+      "hanViet": "đa môi thể",
+      "vi": "đa phương tiện",
+      "en": "multimedia",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "老师用多媒体上课。",
+          "pinyin": "Lǎoshī yòng duōméitǐ shàngkè.",
+          "vi": "Thầy dùng đa phương tiện để dạy.",
+          "en": "The teacher uses multimedia in class."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.rengongzhineng",
+      "conceptId": "zh-rengongzhineng",
+      "hanzi": "人工智能",
+      "pinyin": "réngōngzhìnéng",
+      "hanViet": "nhân công trí năng",
+      "vi": "trí tuệ nhân tạo",
+      "en": "artificial intelligence",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "人工智能改变了我们的生活。",
+          "pinyin": "Réngōngzhìnéng gǎibiàn le wǒmen de shēnghuó.",
+          "vi": "Trí tuệ nhân tạo đã thay đổi cuộc sống.",
+          "en": "AI has changed our lives."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.gaoxinjishu",
+      "conceptId": "zh-gaoxinjishu",
+      "hanzi": "高新技术",
+      "pinyin": "gāoxīnjìshù",
+      "hanViet": "cao tân kỹ thuật",
+      "vi": "công nghệ cao",
+      "en": "high tech",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "政府支持高新技术企业。",
+          "pinyin": "Zhèngfǔ zhīchí gāoxīnjìshù qǐyè.",
+          "vi": "Chính phủ hỗ trợ doanh nghiệp công nghệ cao.",
+          "en": "The government backs high-tech firms."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.yiqi-2",
+      "conceptId": "zh-yiqi-2",
+      "hanzi": "仪器",
+      "pinyin": "yíqì",
+      "hanViet": "nghi khí",
+      "vi": "máy móc đo đạc",
+      "en": "instrument",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这些仪器非常贵。",
+          "pinyin": "Zhèxiē yíqì fēicháng guì.",
+          "vi": "Những máy đo này rất đắt.",
+          "en": "These instruments are expensive."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.jixie",
+      "conceptId": "zh-jixie",
+      "hanzi": "机械",
+      "pinyin": "jīxiè",
+      "hanViet": "cơ giới",
+      "vi": "máy móc",
+      "en": "machinery",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他在工厂修理机械。",
+          "pinyin": "Tā zài gōngchǎng xiūlǐ jīxiè.",
+          "vi": "Anh ấy sửa máy ở nhà máy.",
+          "en": "He repairs machinery at the factory."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.moxing",
+      "conceptId": "zh-moxing",
+      "hanzi": "模型",
+      "pinyin": "móxíng",
+      "hanViet": "mô hình",
+      "vi": "mô hình",
+      "en": "model",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他做了一个飞机模型。",
+          "pinyin": "Tā zuò le yí gè fēijī móxíng.",
+          "vi": "Cậu ấy làm một mô hình máy bay.",
+          "en": "He built a model plane."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.moni",
+      "conceptId": "zh-moni",
+      "hanzi": "模拟",
+      "pinyin": "mónǐ",
+      "hanViet": "mô nghĩ",
+      "vi": "mô phỏng",
+      "en": "to simulate",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "电脑可以模拟天气变化。",
+          "pinyin": "Diànnǎo kěyǐ mónǐ tiānqì biànhuà.",
+          "vi": "Máy tính mô phỏng được biến đổi thời tiết.",
+          "en": "Computers can simulate weather."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.banben",
+      "conceptId": "zh-banben",
+      "hanzi": "版本",
+      "pinyin": "bǎnběn",
+      "hanViet": "bản bản",
+      "vi": "phiên bản",
+      "en": "version",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请下载最新版本。",
+          "pinyin": "Qǐng xiàzài zuì xīn bǎnběn.",
+          "vi": "Xin tải phiên bản mới nhất.",
+          "en": "Please download the latest version."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.ban-5",
+      "conceptId": "zh-ban-5",
+      "hanzi": "版",
+      "pinyin": "bǎn",
+      "hanViet": "bản",
+      "vi": "bản, ấn bản",
+      "en": "edition",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这本书出了新版。",
+          "pinyin": "Zhè běn shū chū le xīn bǎn.",
+          "vi": "Cuốn sách này ra bản mới.",
+          "en": "The book has a new edition."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.loudong",
+      "conceptId": "zh-loudong",
+      "hanzi": "漏洞",
+      "pinyin": "lòudòng",
+      "hanViet": "lậu động",
+      "vi": "lỗ hổng",
+      "en": "loophole, bug",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "系统里发现了一个漏洞。",
+          "pinyin": "Xìtǒng lǐ fāxiàn le yí gè lòudòng.",
+          "vi": "Trong hệ thống phát hiện một lỗ hổng.",
+          "en": "A bug was found in the system."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.guzhang-2",
+      "conceptId": "zh-guzhang-2",
+      "hanzi": "故障",
+      "pinyin": "gùzhàng",
+      "hanViet": "cố chướng",
+      "vi": "trục trặc",
+      "en": "breakdown",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "电梯出现了故障。",
+          "pinyin": "Diàntī chūxiàn le gùzhàng.",
+          "vi": "Thang máy bị trục trặc.",
+          "en": "The lift has broken down."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.xiufu",
+      "conceptId": "zh-xiufu",
+      "hanzi": "修复",
+      "pinyin": "xiūfù",
+      "hanViet": "tu phục",
+      "vi": "sửa lại",
+      "en": "to repair",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "工作人员很快修复了网站。",
+          "pinyin": "Gōngzuò rényuán hěn kuài xiūfù le wǎngzhàn.",
+          "vi": "Nhân viên nhanh chóng khắc phục trang web.",
+          "en": "Staff soon fixed the website."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.yinsi",
+      "conceptId": "zh-yinsi",
+      "hanzi": "隐私",
+      "pinyin": "yǐnsī",
+      "hanViet": "ẩn tư",
+      "vi": "đời tư",
+      "en": "privacy",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "上网要注意保护隐私。",
+          "pinyin": "Shàngwǎng yào zhùyì bǎohù yǐnsī.",
+          "vi": "Lên mạng phải chú ý giữ đời tư.",
+          "en": "Protect your privacy online."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.rongliang",
+      "conceptId": "zh-rongliang",
+      "hanzi": "容量",
+      "pinyin": "róngliàng",
+      "hanViet": "dung lượng",
+      "vi": "dung lượng chứa",
+      "en": "capacity",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个手机的容量很大。",
+          "pinyin": "Zhè ge shǒujī de róngliàng hěn dà.",
+          "vi": "Điện thoại này dung lượng lớn.",
+          "en": "This phone has plenty of storage."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.chucun",
+      "conceptId": "zh-chucun",
+      "hanzi": "储存",
+      "pinyin": "chǔcún",
+      "hanViet": "trữ tồn",
+      "vi": "lưu trữ",
+      "en": "to store",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "照片都储存在电脑里。",
+          "pinyin": "Zhàopiàn dōu chǔcún zài diànnǎo lǐ.",
+          "vi": "Ảnh đều lưu trong máy tính.",
+          "en": "The photos are stored on the computer."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.yasuo",
+      "conceptId": "zh-yasuo",
+      "hanzi": "压缩",
+      "pinyin": "yāsuō",
+      "hanViet": "áp súc",
+      "vi": "nén",
+      "en": "to compress",
+      "pos": "verb",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "文件太大，请先压缩一下。",
+          "pinyin": "Wénjiàn tài dà, qǐng xiān yāsuō yí xià.",
+          "vi": "Tệp lớn quá, xin nén lại trước.",
+          "en": "The file is too big; compress it first."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.beiyong",
+      "conceptId": "zh-beiyong",
+      "hanzi": "备用",
+      "pinyin": "bèiyòng",
+      "hanViet": "bị dụng",
+      "vi": "dự phòng",
+      "en": "spare, backup",
+      "pos": "adjective",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请带一个备用电池。",
+          "pinyin": "Qǐng dài yí gè bèiyòng diànchí.",
+          "vi": "Xin mang một cục pin dự phòng.",
+          "en": "Bring a spare battery."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.yuancheng",
+      "conceptId": "zh-yuancheng",
+      "hanzi": "远程",
+      "pinyin": "yuǎnchéng",
+      "hanViet": "viễn trình",
+      "vi": "từ xa",
+      "en": "remote",
+      "pos": "adjective",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "去年他们开始远程办公。",
+          "pinyin": "Qùnián tāmen kāishǐ yuǎnchéng bàngōng.",
+          "vi": "Năm ngoái họ bắt đầu làm việc từ xa.",
+          "en": "They began remote work last year."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.tongyong",
+      "conceptId": "zh-tongyong",
+      "hanzi": "通用",
+      "pinyin": "tōngyòng",
+      "hanViet": "thông dụng",
+      "vi": "dùng chung",
+      "en": "universal",
+      "pos": "adjective",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这种电池很通用。",
+          "pinyin": "Zhè zhǒng diànchí hěn tōngyòng.",
+          "vi": "Loại pin này dùng chung được nhiều máy.",
+          "en": "This battery is universal."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.bianjie",
+      "conceptId": "zh-bianjie",
+      "hanzi": "便捷",
+      "pinyin": "biànjié",
+      "hanViet": "tiện tiệp",
+      "vi": "tiện lợi nhanh gọn",
+      "en": "convenient",
+      "pos": "adjective",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "网上付钱非常便捷。",
+          "pinyin": "Wǎngshàng fù qián fēicháng biànjié.",
+          "vi": "Trả tiền qua mạng rất tiện.",
+          "en": "Paying online is very convenient."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.kuaijie",
+      "conceptId": "zh-kuaijie",
+      "hanzi": "快捷",
+      "pinyin": "kuàijié",
+      "hanViet": "khoái tiệp",
+      "vi": "nhanh chóng",
+      "en": "quick",
+      "pos": "adjective",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是最快捷的办法。",
+          "pinyin": "Zhè shì zuì kuàijié de bànfǎ.",
+          "vi": "Đây là cách nhanh nhất.",
+          "en": "This is the quickest way."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.remen",
+      "conceptId": "zh-remen",
+      "hanzi": "热门",
+      "pinyin": "rèmén",
+      "hanViet": "nhiệt môn",
+      "vi": "ăn khách, được quan tâm",
+      "en": "popular, hot",
+      "pos": "adjective",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "人工智能是现在的热门话题。",
+          "pinyin": "Réngōngzhìnéng shì xiànzài de rèmén huàtí.",
+          "vi": "Trí tuệ nhân tạo đang là đề tài nóng.",
+          "en": "AI is a hot topic now."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk6.luntan",
+      "conceptId": "zh-luntan",
+      "hanzi": "论坛",
+      "pinyin": "lùntán",
+      "hanViet": "luận đàn",
+      "vi": "diễn đàn",
+      "en": "forum",
+      "pos": "noun",
+      "level": 6,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他常在网上论坛发表意见。",
+          "pinyin": "Tā cháng zài wǎngshàng lùntán fābiǎo yìjiàn.",
+          "vi": "Anh ấy hay nêu ý kiến trên diễn đàn.",
+          "en": "He often posts on online forums."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk6.g.jiezhu",
+      "title": {
+        "vi": "Nhờ vào: 借助",
+        "en": "With the help of: 借助"
+      },
+      "pattern": "借助 + công cụ + 动词",
+      "explain": {
+        "vi": "借助 nêu phương tiện giúp làm được việc.",
+        "en": "借助 names the means that helps."
+      },
+      "examples": [
+        {
+          "text": "借助互联网，我们可以远程学习。",
+          "pinyin": "Jièzhù Hùliánwǎng, wǒmen kěyǐ yuǎnchéng xuéxí.",
+          "vi": "Nhờ Internet, ta học từ xa được.",
+          "en": "With the internet we can study remotely."
+        },
+        {
+          "text": "科学家借助仪器观察细胞。",
+          "pinyin": "Kēxuéjiā jièzhù yíqì guānchá xìbāo.",
+          "vi": "Nhà khoa học nhờ máy móc quan sát tế bào.",
+          "en": "Scientists observe cells with instruments."
+        },
+        {
+          "text": "借助字幕，我看懂了电影。",
+          "pinyin": "Jièzhù zìmù, wǒ kàn dǒng le diànyǐng.",
+          "vi": "Nhờ phụ đề, tôi hiểu được phim.",
+          "en": "Subtitles helped me follow the film."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "他",
+          "after": "词典读完了这本书。",
+          "answer": "借助",
+          "options": [
+            "借助",
+            "帮忙",
+            "借口"
+          ],
+          "vi": "Anh ấy nhờ từ điển đọc xong sách.",
+          "en": "He finished the book with a dictionary."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "人工智能，工作快多了。",
+          "answer": "借助",
+          "options": [
+            "借助",
+            "救助",
+            "互助"
+          ],
+          "vi": "Nhờ trí tuệ nhân tạo, việc nhanh hơn nhiều.",
+          "en": "AI makes the work much faster."
+        },
+        {
+          "type": "cloze",
+          "before": "老师借助图表",
+          "after": "问题。",
+          "answer": "说明",
+          "options": [
+            "说明",
+            "发明",
+            "证明是"
+          ],
+          "vi": "Thầy dùng biểu đồ để giải thích.",
+          "en": "The teacher explains with a chart."
+        },
+        {
+          "type": "order",
+          "text": "我们借助电脑完成了设计。",
+          "vi": "Chúng tôi nhờ máy tính hoàn thành thiết kế.",
+          "en": "We completed the design on a computer."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk6.g.wulun-haishi",
+      "title": {
+        "vi": "Dù là… hay…: 无论是…还是…",
+        "en": "Whether… or…: 无论是…还是…"
+      },
+      "pattern": "无论是 A 还是 B，都…",
+      "explain": {
+        "vi": "Cả hai trường hợp đều như nhau.",
+        "en": "The same holds in both cases."
+      },
+      "examples": [
+        {
+          "text": "无论是老人还是孩子，都喜欢用手机。",
+          "pinyin": "Wúlùn shì lǎorén háishi háizi, dōu xǐhuan yòng shǒujī.",
+          "vi": "Dù già hay trẻ đều thích dùng điện thoại.",
+          "en": "Young or old, everyone likes phones."
+        },
+        {
+          "text": "无论是工作还是学习，都离不开网络。",
+          "pinyin": "Wúlùn shì gōngzuò háishi xuéxí, dōu líbukāi wǎngluò.",
+          "vi": "Làm việc hay học tập đều không thể thiếu mạng.",
+          "en": "Work or study, both need the net."
+        },
+        {
+          "text": "无论是白天还是晚上，系统都在运行。",
+          "pinyin": "Wúlùn shì báitiān háishi wǎnshang, xìtǒng dōu zài yùnxíng.",
+          "vi": "Dù ngày hay đêm hệ thống đều chạy.",
+          "en": "The system runs day and night."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "是电话还是邮件，我都会回复。",
+          "answer": "无论",
+          "options": [
+            "无论",
+            "不论是否",
+            "即便"
+          ],
+          "vi": "Điện thoại hay thư tôi đều trả lời.",
+          "en": "Phone or email, I'll reply."
+        },
+        {
+          "type": "cloze",
+          "before": "无论是新版",
+          "after": "旧版，都可以用。",
+          "answer": "还是",
+          "options": [
+            "还是",
+            "或者说",
+            "但是"
+          ],
+          "vi": "Bản mới hay cũ đều dùng được.",
+          "en": "Both new and old versions work."
+        },
+        {
+          "type": "cloze",
+          "before": "无论是城市还是农村，",
+          "after": "能上网了。",
+          "answer": "都",
+          "options": [
+            "都",
+            "就",
+            "才"
+          ],
+          "vi": "Thành thị hay nông thôn đều lên mạng được.",
+          "en": "Town and country are both online."
+        },
+        {
+          "type": "order",
+          "text": "无论是看书还是上网他都很专注。",
+          "vi": "Đọc sách hay lên mạng anh ấy đều tập trung.",
+          "en": "Reading or surfing, he stays focused."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk6.g.yidan-jiu",
+      "title": {
+        "vi": "Chỉ cần… là…: 只需",
+        "en": "Only need to: 只需"
+      },
+      "pattern": "只需 + 动作，就 / 即可…",
+      "explain": {
+        "vi": "Việc làm đơn giản là đủ.",
+        "en": "One simple step is enough."
+      },
+      "examples": [
+        {
+          "text": "只需扫描二维码，就能付钱。",
+          "pinyin": "Zhī xū sǎomiáo èrwéimǎ, jiù néng fù qián.",
+          "vi": "Chỉ cần quét mã là trả được tiền.",
+          "en": "Just scan the code to pay."
+        },
+        {
+          "text": "只需几秒，文件就传输完了。",
+          "pinyin": "Zhī xū jǐ miǎo, wénjiàn jiù chuánshū wánle.",
+          "vi": "Chỉ vài giây là truyền xong tệp.",
+          "en": "The file transfers in seconds."
+        },
+        {
+          "text": "你只需按一下开关。",
+          "pinyin": "Nǐ zhī xū àn yí xià kāiguān.",
+          "vi": "Bạn chỉ cần bấm công tắc.",
+          "en": "You only need to press the switch."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "五分钟，就能下载完。",
+          "answer": "只需",
+          "options": [
+            "只需",
+            "只好",
+            "只顾"
+          ],
+          "vi": "Chỉ cần năm phút là tải xong.",
+          "en": "It downloads in five minutes."
+        },
+        {
+          "type": "cloze",
+          "before": "只需把话筒打开，大家",
+          "after": "能听见。",
+          "answer": "就",
+          "options": [
+            "就",
+            "才",
+            "却"
+          ],
+          "vi": "Chỉ cần mở micrô là mọi người nghe được.",
+          "en": "Just switch the mike on and all can hear."
+        },
+        {
+          "type": "cloze",
+          "before": "办理手续",
+          "after": "带身份证。",
+          "answer": "只需",
+          "options": [
+            "只需",
+            "必须不",
+            "只管是"
+          ],
+          "vi": "Làm thủ tục chỉ cần mang chứng minh thư.",
+          "en": "You only need your ID card."
+        },
+        {
+          "type": "order",
+          "text": "只需一部手机就可以上课。",
+          "vi": "Chỉ cần một điện thoại là học được.",
+          "en": "A phone is all you need for class."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk6.r.yuancheng",
+      "title": {
+        "vi": "Làm việc từ xa",
+        "en": "Working remotely"
+      },
+      "lines": [
+        {
+          "text": "现在很多公司让员工远程办公。",
+          "pinyin": "Xiànzài hěn duō gōngsī ràng yuángōng yuǎnchéng bàngōng.",
+          "vi": "Giờ nhiều công ty cho nhân viên làm từ xa.",
+          "en": "Many firms now let staff work remotely."
+        },
+        {
+          "text": "只需一台可以联网的电脑和一个麦克风，就能开会。",
+          "pinyin": "Zhī xū yì tái kěyǐ liánwǎng de diànnǎo hé yí gè màikèfēng, jiù néng kāihuì.",
+          "vi": "Chỉ cần máy tính nối mạng và micrô là họp được.",
+          "en": "A networked computer and a mike are enough for meetings."
+        },
+        {
+          "text": "这样很便捷，但是系统一旦出现故障，工作就会中断。",
+          "pinyin": "Zhèyàng hěn biànjié, dànshì xìtǒng yīdàn chūxiàn gùzhàng, gōngzuò jiù huì zhōngduàn.",
+          "vi": "Như vậy rất tiện, nhưng hệ thống trục trặc là việc gián đoạn.",
+          "en": "It's convenient, but a breakdown stops the work."
+        },
+        {
+          "text": "另外，大家还要注意保护公司信息和个人隐私。",
+          "pinyin": "Lìngwài, dàjiā hái yào zhùyì bǎohù gōngsī xìnxī hé gèrén yǐnsī.",
+          "vi": "Ngoài ra còn phải giữ thông tin công ty và đời tư.",
+          "en": "Company data and privacy also need protecting."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "开会需要什么？",
+            "en": "What is needed for meetings?"
+          },
+          "options": [
+            {
+              "vi": "máy tính nối mạng và micrô",
+              "en": "a computer and a mike"
+            },
+            {
+              "vi": "máy fax",
+              "en": "a fax machine"
+            },
+            {
+              "vi": "một phòng họp lớn",
+              "en": "a big room"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "有什么问题？",
+            "en": "What is the drawback?"
+          },
+          "options": [
+            {
+              "vi": "hệ thống hỏng thì việc dừng",
+              "en": "work stops if the system fails"
+            },
+            {
+              "vi": "quá đắt",
+              "en": "too expensive"
+            },
+            {
+              "vi": "không ai thích",
+              "en": "nobody likes it"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
