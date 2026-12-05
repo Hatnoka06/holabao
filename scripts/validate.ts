@@ -7,19 +7,17 @@ const PINYIN_CHARS = /^[a-zA-Zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü
 const normalize = (s: string) => s.toLowerCase().replace(/[^a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]/gu, '')
 
 /** Ghép tham lam theo từ đã biết; trả về các chữ Hán không thuộc từ nào */
+/** Chữ Hán không ghép được từ các từ đã biết (chọn cách tách ít chữ lạ nhất, vd 十分钟 = 十 + 分钟) */
 function unknownChars(text: string, known: Set<string>): string[] {
   const chars = [...text]
-  const unknown: string[] = []
-  for (let i = 0; i < chars.length; ) {
-    let length = chars.length - i
-    while (length > 0 && !known.has(chars.slice(i, i + length).join(''))) length--
-    if (length > 0) i += length
-    else {
-      if (/\p{Script=Han}/u.test(chars[i])) unknown.push(chars[i])
-      i++
-    }
+  const best: string[][] = Array.from({ length: chars.length + 1 }, () => [])
+  for (let i = chars.length - 1; i >= 0; i--) {
+    let pick = /\p{Script=Han}/u.test(chars[i]) ? [chars[i], ...best[i + 1]] : best[i + 1]
+    for (let end = i + 1; end <= chars.length; end++)
+      if (best[end].length < pick.length && known.has(chars.slice(i, end).join(''))) pick = best[end]
+    best[i] = pick
   }
-  return unknown
+  return best[0]
 }
 
 export function validate(files: SourceFile[]) {
@@ -49,10 +47,9 @@ export function validate(files: SourceFile[]) {
     }
   }
 
-  // Từ vựng ZH đã học tính đến một cấp/Unit
-  const order = (level: number, unit: number) => level * 1000 + unit
+  // SPEC 8: câu ZH chỉ dùng từ thuộc cấp hiện tại hoặc thấp hơn
   const zhWords = units.flatMap(({ unit }) =>
-    unit.lang === 'zh' ? unit.words.map((w) => ({ hanzi: w.hanzi, at: order(unit.level, unit.unit) })) : [],
+    unit.lang === 'zh' ? unit.words.map((w) => ({ hanzi: w.hanzi, level: unit.level })) : [],
   )
 
   for (const { path, unit } of units) {
@@ -64,7 +61,7 @@ export function validate(files: SourceFile[]) {
     for (const item of [...unit.grammar, ...unit.readings]) claim(item.id, path)
     if (unit.lang !== 'zh') continue
 
-    const known = new Set(zhWords.filter((w) => w.at <= order(unit.level, unit.unit)).map((w) => w.hanzi))
+    const known = new Set(zhWords.filter((w) => w.level <= unit.level).map((w) => w.hanzi))
     const sentences = [...unit.grammar.flatMap((g) => g.examples), ...unit.readings.flatMap((r) => r.lines)]
     for (const s of sentences) {
       if (!s.pinyin || !PINYIN_CHARS.test(s.pinyin)) errors.push(`${path}: câu "${s.text}": thiếu pinyin hoặc dấu thanh không hợp lệ`)
