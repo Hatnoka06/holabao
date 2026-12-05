@@ -65,3 +65,4 @@
 - Tiếng TBN B2 Unit 1–4 (tính cách, tuyển dụng, giáo dục, sức khỏe): needsReview; bảng chia từ B2 thêm imperfecto/pluscuamperfecto de subjuntivo và condicional compuesto.
 - Tiếng TBN B2 Unit 5–8 (môi trường, khoa học, chính trị, pháp luật; câu điều kiện loại 3, bị động): needsReview.
 - Tiếng TBN B2 Unit 9–12 (báo chí, văn học–điện ảnh, nghệ thuật, kinh tế): needsReview.
+- Tiếng TBN B2 Unit 13–16 (di cư, xã hội, công nghệ, giao thông): needsReview.

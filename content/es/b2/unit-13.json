@@ -1,0 +1,1667 @@
+{
+  "id": "es.b2.u13",
+  "lang": "es",
+  "level": "B2",
+  "unit": 13,
+  "title": {
+    "vi": "Di cư và bản sắc",
+    "en": "Migration and identity"
+  },
+  "words": [
+    {
+      "id": "es.b2.migracion",
+      "conceptId": "es-b2-migracion",
+      "word": "migración",
+      "vi": "sự di cư",
+      "en": "migration",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La migración es un fenómeno antiguo.",
+          "vi": "Di cư là chuyện xưa nay.",
+          "en": "Migration is an age-old phenomenon."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.emigrante",
+      "conceptId": "es-b2-emigrante",
+      "word": "emigrante",
+      "vi": "người xuất cư",
+      "en": "emigrant",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Mi abuelo fue emigrante.",
+          "vi": "Ông tôi từng đi xứ người.",
+          "en": "My grandfather was an emigrant."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.inmigrar",
+      "conceptId": "es-b2-inmigrar",
+      "word": "inmigrar",
+      "vi": "nhập cư",
+      "en": "to immigrate",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Inmigraron en los noventa.",
+          "vi": "Họ nhập cư thập niên 90.",
+          "en": "They immigrated in the nineties."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "inmigro",
+          "inmigras",
+          "inmigra",
+          "inmigramos",
+          "inmigráis",
+          "inmigran"
+        ],
+        "indefinido": [
+          "inmigré",
+          "inmigraste",
+          "inmigró",
+          "inmigramos",
+          "inmigrasteis",
+          "inmigraron"
+        ],
+        "imperfecto": [
+          "inmigraba",
+          "inmigrabas",
+          "inmigraba",
+          "inmigrábamos",
+          "inmigrabais",
+          "inmigraban"
+        ],
+        "perfecto": [
+          "he inmigrado",
+          "has inmigrado",
+          "ha inmigrado",
+          "hemos inmigrado",
+          "habéis inmigrado",
+          "han inmigrado"
+        ],
+        "futuro": [
+          "inmigraré",
+          "inmigrarás",
+          "inmigrará",
+          "inmigraremos",
+          "inmigraréis",
+          "inmigrarán"
+        ],
+        "condicional": [
+          "inmigraría",
+          "inmigrarías",
+          "inmigraría",
+          "inmigraríamos",
+          "inmigraríais",
+          "inmigrarían"
+        ],
+        "subjuntivo": [
+          "inmigre",
+          "inmigres",
+          "inmigre",
+          "inmigremos",
+          "inmigréis",
+          "inmigren"
+        ],
+        "imperfecto de subjuntivo": [
+          "inmigrara",
+          "inmigraras",
+          "inmigrara",
+          "inmigráramos",
+          "inmigrarais",
+          "inmigraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera inmigrado",
+          "hubieras inmigrado",
+          "hubiera inmigrado",
+          "hubiéramos inmigrado",
+          "hubierais inmigrado",
+          "hubieran inmigrado"
+        ],
+        "condicional compuesto": [
+          "habría inmigrado",
+          "habrías inmigrado",
+          "habría inmigrado",
+          "habríamos inmigrado",
+          "habríais inmigrado",
+          "habrían inmigrado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.extranjeria",
+      "conceptId": "es-b2-extranjeria",
+      "word": "extranjería",
+      "vi": "cơ quan quản lý ngoại kiều",
+      "en": "immigration affairs",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tengo cita en extranjería.",
+          "vi": "Tôi có hẹn ở sở ngoại kiều.",
+          "en": "I have an appointment at the immigration office."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.permiso-de-residencia",
+      "conceptId": "es-b2-permiso-de-residencia",
+      "word": "permiso de residencia",
+      "vi": "giấy phép cư trú",
+      "en": "residence permit",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Renové el permiso de residencia.",
+          "vi": "Tôi đã gia hạn thẻ cư trú.",
+          "en": "I renewed my residence permit."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.expatriado",
+      "conceptId": "es-b2-expatriado",
+      "word": "expatriado",
+      "vi": "người làm việc xa xứ",
+      "en": "expatriate",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay muchos expatriados en la ciudad.",
+          "vi": "Thành phố nhiều người ngoại quốc.",
+          "en": "There are many expats in the city."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.integracion",
+      "conceptId": "es-b2-integracion",
+      "word": "integración",
+      "vi": "sự hòa nhập",
+      "en": "integration",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La integración lleva tiempo.",
+          "vi": "Hòa nhập cần thời gian.",
+          "en": "Integration takes time."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.discriminacion",
+      "conceptId": "es-b2-discriminacion",
+      "word": "discriminación",
+      "vi": "sự phân biệt đối xử",
+      "en": "discrimination",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Denunció discriminación.",
+          "vi": "Cô tố cáo bị phân biệt.",
+          "en": "She reported discrimination."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.racismo",
+      "conceptId": "es-b2-racismo",
+      "word": "racismo",
+      "vi": "nạn phân biệt chủng tộc",
+      "en": "racism",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay que combatir el racismo.",
+          "vi": "Phải chống phân biệt chủng tộc.",
+          "en": "We must fight racism."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.xenofobia",
+      "conceptId": "es-b2-xenofobia",
+      "word": "xenofobia",
+      "vi": "bài ngoại",
+      "en": "xenophobia",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Rechazan la xenofobia.",
+          "vi": "Họ phản đối bài ngoại.",
+          "en": "They reject xenophobia."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.prejuicio",
+      "conceptId": "es-b2-prejuicio",
+      "word": "prejuicio",
+      "vi": "định kiến",
+      "en": "prejudice",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tenemos muchos prejuicios.",
+          "vi": "Ta có nhiều định kiến.",
+          "en": "We have many prejudices."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.estereotipo",
+      "conceptId": "es-b2-estereotipo",
+      "word": "estereotipo",
+      "vi": "khuôn mẫu rập khuôn",
+      "en": "stereotype",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un estereotipo falso.",
+          "vi": "Đó là khuôn mẫu sai.",
+          "en": "It is a false stereotype."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.topico",
+      "conceptId": "es-b2-topico",
+      "word": "tópico",
+      "vi": "lối nghĩ sáo mòn",
+      "en": "cliché",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No todo son tópicos.",
+          "vi": "Không phải cái gì cũng sáo mòn.",
+          "en": "Not everything is a cliché."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.desarraigo",
+      "conceptId": "es-b2-desarraigo",
+      "word": "desarraigo",
+      "vi": "cảm giác mất gốc",
+      "en": "uprootedness",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Sintió desarraigo al principio.",
+          "vi": "Ban đầu anh thấy lạc lõng.",
+          "en": "At first he felt uprooted."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.arraigo",
+      "conceptId": "es-b2-arraigo",
+      "word": "arraigo",
+      "vi": "sự bám rễ, gắn bó",
+      "en": "roots, attachment",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tiene arraigo en el barrio.",
+          "vi": "Cô đã bén rễ ở khu phố.",
+          "en": "She has roots in the neighbourhood."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.anyorar",
+      "conceptId": "es-b2-anyorar",
+      "word": "añorar",
+      "vi": "nhớ nhung",
+      "en": "to long for",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Añora el mar.",
+          "vi": "Anh nhớ biển.",
+          "en": "He longs for the sea."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "añoro",
+          "añoras",
+          "añora",
+          "añoramos",
+          "añoráis",
+          "añoran"
+        ],
+        "indefinido": [
+          "añoré",
+          "añoraste",
+          "añoró",
+          "añoramos",
+          "añorasteis",
+          "añoraron"
+        ],
+        "imperfecto": [
+          "añoraba",
+          "añorabas",
+          "añoraba",
+          "añorábamos",
+          "añorabais",
+          "añoraban"
+        ],
+        "perfecto": [
+          "he añorado",
+          "has añorado",
+          "ha añorado",
+          "hemos añorado",
+          "habéis añorado",
+          "han añorado"
+        ],
+        "futuro": [
+          "añoraré",
+          "añorarás",
+          "añorará",
+          "añoraremos",
+          "añoraréis",
+          "añorarán"
+        ],
+        "condicional": [
+          "añoraría",
+          "añorarías",
+          "añoraría",
+          "añoraríamos",
+          "añoraríais",
+          "añorarían"
+        ],
+        "subjuntivo": [
+          "añore",
+          "añores",
+          "añore",
+          "añoremos",
+          "añoréis",
+          "añoren"
+        ],
+        "imperfecto de subjuntivo": [
+          "añorara",
+          "añoraras",
+          "añorara",
+          "añoráramos",
+          "añorarais",
+          "añoraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera añorado",
+          "hubieras añorado",
+          "hubiera añorado",
+          "hubiéramos añorado",
+          "hubierais añorado",
+          "hubieran añorado"
+        ],
+        "condicional compuesto": [
+          "habría añorado",
+          "habrías añorado",
+          "habría añorado",
+          "habríamos añorado",
+          "habríais añorado",
+          "habrían añorado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.extranyar",
+      "conceptId": "es-b2-extranyar",
+      "word": "extrañar",
+      "vi": "nhớ; làm lạ",
+      "en": "to miss; to surprise",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Extraño a mi familia.",
+          "vi": "Tôi nhớ gia đình.",
+          "en": "I miss my family."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "extraño",
+          "extrañas",
+          "extraña",
+          "extrañamos",
+          "extrañáis",
+          "extrañan"
+        ],
+        "indefinido": [
+          "extrañé",
+          "extrañaste",
+          "extrañó",
+          "extrañamos",
+          "extrañasteis",
+          "extrañaron"
+        ],
+        "imperfecto": [
+          "extrañaba",
+          "extrañabas",
+          "extrañaba",
+          "extrañábamos",
+          "extrañabais",
+          "extrañaban"
+        ],
+        "perfecto": [
+          "he extrañado",
+          "has extrañado",
+          "ha extrañado",
+          "hemos extrañado",
+          "habéis extrañado",
+          "han extrañado"
+        ],
+        "futuro": [
+          "extrañaré",
+          "extrañarás",
+          "extrañará",
+          "extrañaremos",
+          "extrañaréis",
+          "extrañarán"
+        ],
+        "condicional": [
+          "extrañaría",
+          "extrañarías",
+          "extrañaría",
+          "extrañaríamos",
+          "extrañaríais",
+          "extrañarían"
+        ],
+        "subjuntivo": [
+          "extrañe",
+          "extrañes",
+          "extrañe",
+          "extrañemos",
+          "extrañéis",
+          "extrañen"
+        ],
+        "imperfecto de subjuntivo": [
+          "extrañara",
+          "extrañaras",
+          "extrañara",
+          "extrañáramos",
+          "extrañarais",
+          "extrañaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera extrañado",
+          "hubieras extrañado",
+          "hubiera extrañado",
+          "hubiéramos extrañado",
+          "hubierais extrañado",
+          "hubieran extrañado"
+        ],
+        "condicional compuesto": [
+          "habría extrañado",
+          "habrías extrañado",
+          "habría extrañado",
+          "habríamos extrañado",
+          "habríais extrañado",
+          "habrían extrañado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.choque-cultural",
+      "conceptId": "es-b2-choque-cultural",
+      "word": "choque cultural",
+      "vi": "sốc văn hóa",
+      "en": "culture shock",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Sufrí un choque cultural.",
+          "vi": "Tôi bị sốc văn hóa.",
+          "en": "I had culture shock."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.identidad",
+      "conceptId": "es-b2-identidad",
+      "word": "identidad",
+      "vi": "bản sắc, danh tính",
+      "en": "identity",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La lengua forma la identidad.",
+          "vi": "Ngôn ngữ tạo nên bản sắc.",
+          "en": "Language shapes identity."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.multicultural",
+      "conceptId": "es-b2-multicultural",
+      "word": "multicultural",
+      "vi": "đa văn hóa",
+      "en": "multicultural",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un barrio multicultural.",
+          "vi": "Khu phố đa văn hóa.",
+          "en": "It's a multicultural area."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.mestizaje",
+      "conceptId": "es-b2-mestizaje",
+      "word": "mestizaje",
+      "vi": "sự pha trộn văn hóa, chủng tộc",
+      "en": "cultural mixing",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El país es fruto del mestizaje.",
+          "vi": "Đất nước là kết quả giao thoa.",
+          "en": "The country is a product of mixing."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.patria",
+      "conceptId": "es-b2-patria",
+      "word": "patria",
+      "vi": "tổ quốc",
+      "en": "homeland",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Volvió a su patria.",
+          "vi": "Ông trở về tổ quốc.",
+          "en": "He returned to his homeland."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.exilio",
+      "conceptId": "es-b2-exilio",
+      "word": "exilio",
+      "vi": "sự lưu vong",
+      "en": "exile",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Vivió en el exilio.",
+          "vi": "Ông sống lưu vong.",
+          "en": "He lived in exile."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.repatriar",
+      "conceptId": "es-b2-repatriar",
+      "word": "repatriar",
+      "vi": "hồi hương",
+      "en": "to repatriate",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Repatriaron a los turistas.",
+          "vi": "Họ đưa du khách về nước.",
+          "en": "The tourists were repatriated."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "repatrio",
+          "repatrias",
+          "repatria",
+          "repatriamos",
+          "repatriáis",
+          "repatrian"
+        ],
+        "indefinido": [
+          "repatrié",
+          "repatriaste",
+          "repatrió",
+          "repatriamos",
+          "repatriasteis",
+          "repatriaron"
+        ],
+        "imperfecto": [
+          "repatriaba",
+          "repatriabas",
+          "repatriaba",
+          "repatriábamos",
+          "repatriabais",
+          "repatriaban"
+        ],
+        "perfecto": [
+          "he repatriado",
+          "has repatriado",
+          "ha repatriado",
+          "hemos repatriado",
+          "habéis repatriado",
+          "han repatriado"
+        ],
+        "futuro": [
+          "repatriaré",
+          "repatriarás",
+          "repatriará",
+          "repatriaremos",
+          "repatriaréis",
+          "repatriarán"
+        ],
+        "condicional": [
+          "repatriaría",
+          "repatriarías",
+          "repatriaría",
+          "repatriaríamos",
+          "repatriaríais",
+          "repatriarían"
+        ],
+        "subjuntivo": [
+          "repatrie",
+          "repatries",
+          "repatrie",
+          "repatriemos",
+          "repatriéis",
+          "repatrien"
+        ],
+        "imperfecto de subjuntivo": [
+          "repatriara",
+          "repatriaras",
+          "repatriara",
+          "repatriáramos",
+          "repatriarais",
+          "repatriaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera repatriado",
+          "hubieras repatriado",
+          "hubiera repatriado",
+          "hubiéramos repatriado",
+          "hubierais repatriado",
+          "hubieran repatriado"
+        ],
+        "condicional compuesto": [
+          "habría repatriado",
+          "habrías repatriado",
+          "habría repatriado",
+          "habríamos repatriado",
+          "habríais repatriado",
+          "habrían repatriado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.deportar",
+      "conceptId": "es-b2-deportar",
+      "word": "deportar",
+      "vi": "trục xuất",
+      "en": "to deport",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Temen que los deporten.",
+          "vi": "Họ sợ bị trục xuất.",
+          "en": "They fear being deported."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "deporto",
+          "deportas",
+          "deporta",
+          "deportamos",
+          "deportáis",
+          "deportan"
+        ],
+        "indefinido": [
+          "deporté",
+          "deportaste",
+          "deportó",
+          "deportamos",
+          "deportasteis",
+          "deportaron"
+        ],
+        "imperfecto": [
+          "deportaba",
+          "deportabas",
+          "deportaba",
+          "deportábamos",
+          "deportabais",
+          "deportaban"
+        ],
+        "perfecto": [
+          "he deportado",
+          "has deportado",
+          "ha deportado",
+          "hemos deportado",
+          "habéis deportado",
+          "han deportado"
+        ],
+        "futuro": [
+          "deportaré",
+          "deportarás",
+          "deportará",
+          "deportaremos",
+          "deportaréis",
+          "deportarán"
+        ],
+        "condicional": [
+          "deportaría",
+          "deportarías",
+          "deportaría",
+          "deportaríamos",
+          "deportaríais",
+          "deportarían"
+        ],
+        "subjuntivo": [
+          "deporte",
+          "deportes",
+          "deporte",
+          "deportemos",
+          "deportéis",
+          "deporten"
+        ],
+        "imperfecto de subjuntivo": [
+          "deportara",
+          "deportaras",
+          "deportara",
+          "deportáramos",
+          "deportarais",
+          "deportaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera deportado",
+          "hubieras deportado",
+          "hubiera deportado",
+          "hubiéramos deportado",
+          "hubierais deportado",
+          "hubieran deportado"
+        ],
+        "condicional compuesto": [
+          "habría deportado",
+          "habrías deportado",
+          "habría deportado",
+          "habríamos deportado",
+          "habríais deportado",
+          "habrían deportado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.indocumentado",
+      "conceptId": "es-b2-indocumentado",
+      "word": "indocumentado",
+      "vi": "không giấy tờ",
+      "en": "undocumented",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Ayudan a personas indocumentadas.",
+          "vi": "Họ giúp người không giấy tờ.",
+          "en": "They help undocumented people."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.integrarse",
+      "conceptId": "es-b2-integrarse",
+      "word": "integrarse",
+      "vi": "hòa nhập",
+      "en": "to integrate",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Se integró muy rápido.",
+          "vi": "Anh hòa nhập rất nhanh.",
+          "en": "He integrated very quickly."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me integro",
+          "te integras",
+          "se integra",
+          "nos integramos",
+          "os integráis",
+          "se integran"
+        ],
+        "indefinido": [
+          "me integré",
+          "te integraste",
+          "se integró",
+          "nos integramos",
+          "os integrasteis",
+          "se integraron"
+        ],
+        "imperfecto": [
+          "me integraba",
+          "te integrabas",
+          "se integraba",
+          "nos integrábamos",
+          "os integrabais",
+          "se integraban"
+        ],
+        "perfecto": [
+          "me he integrado",
+          "te has integrado",
+          "se ha integrado",
+          "nos hemos integrado",
+          "os habéis integrado",
+          "se han integrado"
+        ],
+        "futuro": [
+          "me integraré",
+          "te integrarás",
+          "se integrará",
+          "nos integraremos",
+          "os integraréis",
+          "se integrarán"
+        ],
+        "condicional": [
+          "me integraría",
+          "te integrarías",
+          "se integraría",
+          "nos integraríamos",
+          "os integraríais",
+          "se integrarían"
+        ],
+        "subjuntivo": [
+          "me integre",
+          "te integres",
+          "se integre",
+          "nos integremos",
+          "os integréis",
+          "se integren"
+        ],
+        "imperfecto de subjuntivo": [
+          "me integrara",
+          "te integraras",
+          "se integrara",
+          "nos integráramos",
+          "os integrarais",
+          "se integraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera integrado",
+          "te hubieras integrado",
+          "se hubiera integrado",
+          "nos hubiéramos integrado",
+          "os hubierais integrado",
+          "se hubieran integrado"
+        ],
+        "condicional compuesto": [
+          "me habría integrado",
+          "te habrías integrado",
+          "se habría integrado",
+          "nos habríamos integrado",
+          "os habríais integrado",
+          "se habrían integrado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.adaptarse",
+      "conceptId": "es-b2-adaptarse",
+      "word": "adaptarse",
+      "vi": "thích nghi",
+      "en": "to adapt",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Cuesta adaptarse al clima.",
+          "vi": "Khó quen khí hậu.",
+          "en": "It's hard to adapt to the climate."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me adapto",
+          "te adaptas",
+          "se adapta",
+          "nos adaptamos",
+          "os adaptáis",
+          "se adaptan"
+        ],
+        "indefinido": [
+          "me adapté",
+          "te adaptaste",
+          "se adaptó",
+          "nos adaptamos",
+          "os adaptasteis",
+          "se adaptaron"
+        ],
+        "imperfecto": [
+          "me adaptaba",
+          "te adaptabas",
+          "se adaptaba",
+          "nos adaptábamos",
+          "os adaptabais",
+          "se adaptaban"
+        ],
+        "perfecto": [
+          "me he adaptado",
+          "te has adaptado",
+          "se ha adaptado",
+          "nos hemos adaptado",
+          "os habéis adaptado",
+          "se han adaptado"
+        ],
+        "futuro": [
+          "me adaptaré",
+          "te adaptarás",
+          "se adaptará",
+          "nos adaptaremos",
+          "os adaptaréis",
+          "se adaptarán"
+        ],
+        "condicional": [
+          "me adaptaría",
+          "te adaptarías",
+          "se adaptaría",
+          "nos adaptaríamos",
+          "os adaptaríais",
+          "se adaptarían"
+        ],
+        "subjuntivo": [
+          "me adapte",
+          "te adaptes",
+          "se adapte",
+          "nos adaptemos",
+          "os adaptéis",
+          "se adapten"
+        ],
+        "imperfecto de subjuntivo": [
+          "me adaptara",
+          "te adaptaras",
+          "se adaptara",
+          "nos adaptáramos",
+          "os adaptarais",
+          "se adaptaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera adaptado",
+          "te hubieras adaptado",
+          "se hubiera adaptado",
+          "nos hubiéramos adaptado",
+          "os hubierais adaptado",
+          "se hubieran adaptado"
+        ],
+        "condicional compuesto": [
+          "me habría adaptado",
+          "te habrías adaptado",
+          "se habría adaptado",
+          "nos habríamos adaptado",
+          "os habríais adaptado",
+          "se habrían adaptado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.acoger",
+      "conceptId": "es-b2-acoger",
+      "word": "acoger",
+      "vi": "đón nhận",
+      "en": "to take in, welcome",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La ciudad acoge a mucha gente.",
+          "vi": "Thành phố đón nhiều người.",
+          "en": "The city welcomes many people."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "acojo",
+          "acoges",
+          "acoge",
+          "acogemos",
+          "acogéis",
+          "acogen"
+        ],
+        "indefinido": [
+          "acogí",
+          "acogiste",
+          "acogió",
+          "acogimos",
+          "acogisteis",
+          "acogieron"
+        ],
+        "imperfecto": [
+          "acogía",
+          "acogías",
+          "acogía",
+          "acogíamos",
+          "acogíais",
+          "acogían"
+        ],
+        "perfecto": [
+          "he acogido",
+          "has acogido",
+          "ha acogido",
+          "hemos acogido",
+          "habéis acogido",
+          "han acogido"
+        ],
+        "futuro": [
+          "acogeré",
+          "acogerás",
+          "acogerá",
+          "acogeremos",
+          "acogeréis",
+          "acogerán"
+        ],
+        "condicional": [
+          "acogería",
+          "acogerías",
+          "acogería",
+          "acogeríamos",
+          "acogeríais",
+          "acogerían"
+        ],
+        "subjuntivo": [
+          "acoja",
+          "acojas",
+          "acoja",
+          "acojamos",
+          "acojáis",
+          "acojan"
+        ],
+        "imperfecto de subjuntivo": [
+          "acogiera",
+          "acogieras",
+          "acogiera",
+          "acogiéramos",
+          "acogierais",
+          "acogieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera acogido",
+          "hubieras acogido",
+          "hubiera acogido",
+          "hubiéramos acogido",
+          "hubierais acogido",
+          "hubieran acogido"
+        ],
+        "condicional compuesto": [
+          "habría acogido",
+          "habrías acogido",
+          "habría acogido",
+          "habríamos acogido",
+          "habríais acogido",
+          "habrían acogido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.morrinya",
+      "conceptId": "es-b2-morrinya",
+      "word": "morriña",
+      "vi": "nỗi nhớ quê",
+      "en": "homesickness",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "A veces me entra morriña.",
+          "vi": "Đôi khi tôi nhớ quê.",
+          "en": "Sometimes I feel homesick."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.empadronarse",
+      "conceptId": "es-b2-empadronarse",
+      "word": "empadronarse",
+      "vi": "đăng ký tạm trú",
+      "en": "to register as a resident",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay que empadronarse.",
+          "vi": "Phải đăng ký cư trú.",
+          "en": "You have to register with the council."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me empadrono",
+          "te empadronas",
+          "se empadrona",
+          "nos empadronamos",
+          "os empadronáis",
+          "se empadronan"
+        ],
+        "indefinido": [
+          "me empadroné",
+          "te empadronaste",
+          "se empadronó",
+          "nos empadronamos",
+          "os empadronasteis",
+          "se empadronaron"
+        ],
+        "imperfecto": [
+          "me empadronaba",
+          "te empadronabas",
+          "se empadronaba",
+          "nos empadronábamos",
+          "os empadronabais",
+          "se empadronaban"
+        ],
+        "perfecto": [
+          "me he empadronado",
+          "te has empadronado",
+          "se ha empadronado",
+          "nos hemos empadronado",
+          "os habéis empadronado",
+          "se han empadronado"
+        ],
+        "futuro": [
+          "me empadronaré",
+          "te empadronarás",
+          "se empadronará",
+          "nos empadronaremos",
+          "os empadronaréis",
+          "se empadronarán"
+        ],
+        "condicional": [
+          "me empadronaría",
+          "te empadronarías",
+          "se empadronaría",
+          "nos empadronaríamos",
+          "os empadronaríais",
+          "se empadronarían"
+        ],
+        "subjuntivo": [
+          "me empadrone",
+          "te empadrones",
+          "se empadrone",
+          "nos empadronemos",
+          "os empadronéis",
+          "se empadronen"
+        ],
+        "imperfecto de subjuntivo": [
+          "me empadronara",
+          "te empadronaras",
+          "se empadronara",
+          "nos empadronáramos",
+          "os empadronarais",
+          "se empadronaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera empadronado",
+          "te hubieras empadronado",
+          "se hubiera empadronado",
+          "nos hubiéramos empadronado",
+          "os hubierais empadronado",
+          "se hubieran empadronado"
+        ],
+        "condicional compuesto": [
+          "me habría empadronado",
+          "te habrías empadronado",
+          "se habría empadronado",
+          "nos habríamos empadronado",
+          "os habríais empadronado",
+          "se habrían empadronado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.arraigado",
+      "conceptId": "es-b2-arraigado",
+      "word": "arraigado",
+      "vi": "ăn sâu, bám rễ",
+      "en": "deep-rooted",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es una costumbre muy arraigada.",
+          "vi": "Tập tục đã ăn sâu.",
+          "en": "It's a deeply rooted custom."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.forastero",
+      "conceptId": "es-b2-forastero",
+      "word": "forastero",
+      "vi": "người lạ, người nơi khác",
+      "en": "outsider",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Aquí me tratan como a un forastero.",
+          "vi": "Ở đây họ coi tôi như người lạ.",
+          "en": "Here they treat me like an outsider."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.paisano",
+      "conceptId": "es-b2-paisano",
+      "word": "paisano",
+      "vi": "đồng hương",
+      "en": "fellow countryman",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Encontré a un paisano.",
+          "vi": "Tôi gặp đồng hương.",
+          "en": "I met someone from back home."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b2.g.al-infinitivo",
+      "title": {
+        "vi": "al + infinitivo, tras, nada más",
+        "en": "Time expressions with the infinitive"
+      },
+      "pattern": "al + inf; nada más + inf; antes/después de + inf",
+      "explain": {
+        "vi": "al llegar = khi đến; nada más llegar = vừa đến là.",
+        "en": "Compact ways to say when something happens."
+      },
+      "examples": [
+        {
+          "text": "Al llegar, no entendía nada.",
+          "vi": "Khi mới đến, tôi chẳng hiểu gì.",
+          "en": "When I arrived I didn't understand a thing."
+        },
+        {
+          "text": "Nada más aterrizar, llamó a casa.",
+          "vi": "Vừa hạ cánh anh gọi về nhà.",
+          "en": "As soon as he landed, he rang home."
+        },
+        {
+          "text": "Antes de emigrar, estudió el idioma.",
+          "vi": "Trước khi đi, anh học tiếng.",
+          "en": "Before emigrating, he studied the language."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "oír su acento, sentí morriña.",
+          "answer": "Al",
+          "options": [
+            "Al",
+            "En",
+            "A"
+          ],
+          "vi": "Nghe giọng ấy tôi nhớ quê.",
+          "en": "On hearing her accent I felt homesick."
+        },
+        {
+          "type": "cloze",
+          "before": "Nada",
+          "after": "llegar, se empadronó.",
+          "answer": "más",
+          "options": [
+            "más",
+            "menos",
+            "antes"
+          ],
+          "vi": "Vừa đến anh đăng ký cư trú.",
+          "en": "As soon as he arrived, he registered."
+        },
+        {
+          "type": "cloze",
+          "before": "Después de",
+          "after": "allí diez años, volvió.",
+          "answer": "vivir",
+          "options": [
+            "vivir",
+            "viviendo",
+            "vivido"
+          ],
+          "vi": "Sống đó mười năm rồi về.",
+          "en": "After living there ten years, he came back."
+        },
+        {
+          "type": "order",
+          "text": "Nada más conocernos, nos hicimos amigos.",
+          "vi": "Vừa quen đã thành bạn.",
+          "en": "We became friends as soon as we met."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.mientras-cuando-sub",
+      "title": {
+        "vi": "Mệnh đề thời gian tương lai",
+        "en": "Future time clauses"
+      },
+      "pattern": "en cuanto / hasta que / mientras + subjuntivo",
+      "explain": {
+        "vi": "Nói về tương lai sau en cuanto, hasta que, mientras dùng subjuntivo.",
+        "en": "Future time clauses take the subjunctive."
+      },
+      "examples": [
+        {
+          "text": "En cuanto tenga los papeles, viajaré.",
+          "vi": "Có giấy tờ là tôi đi.",
+          "en": "As soon as I have the papers, I'll travel."
+        },
+        {
+          "text": "No volveré hasta que ahorre.",
+          "vi": "Chưa để dành đủ thì chưa về.",
+          "en": "I won't go back until I've saved."
+        },
+        {
+          "text": "Mientras viva aquí, aprenderé la lengua.",
+          "vi": "Còn sống đây tôi còn học tiếng.",
+          "en": "While I live here, I'll learn the language."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "En cuanto me",
+          "after": "el permiso, buscaré trabajo.",
+          "answer": "den",
+          "options": [
+            "dan",
+            "den",
+            "darán"
+          ],
+          "vi": "Được giấy phép là tìm việc.",
+          "en": "As soon as they give me the permit, I'll look for work."
+        },
+        {
+          "type": "cloze",
+          "before": "Espera hasta que",
+          "after": "el trámite.",
+          "answer": "termine",
+          "options": [
+            "termina",
+            "termine",
+            "terminará"
+          ],
+          "vi": "Chờ đến khi xong thủ tục.",
+          "en": "Wait until the procedure is finished."
+        },
+        {
+          "type": "cloze",
+          "before": "Cuando",
+          "after": ", os lo contaré.",
+          "answer": "vuelva",
+          "options": [
+            "vuelvo",
+            "vuelva",
+            "volveré"
+          ],
+          "vi": "Về rồi tôi kể.",
+          "en": "I'll tell you when I get back."
+        },
+        {
+          "type": "order",
+          "text": "No me iré hasta que me echen.",
+          "vi": "Chưa bị đuổi thì tôi chưa đi.",
+          "en": "I won't leave until they throw me out."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.por-para",
+      "title": {
+        "vi": "por và para (nâng cao)",
+        "en": "por and para"
+      },
+      "pattern": "por: nguyên nhân, trao đổi, đường đi; para: mục đích, người nhận, hạn",
+      "explain": {
+        "vi": "Các cách dùng dễ nhầm. estar por: chưa làm; estar para: sắp.",
+        "en": "Advanced contrasts between por and para."
+      },
+      "examples": [
+        {
+          "text": "Se fue por falta de trabajo.",
+          "vi": "Anh đi vì thiếu việc.",
+          "en": "He left for lack of work."
+        },
+        {
+          "text": "Para ser extranjero, habla muy bien.",
+          "vi": "Là người nước ngoài mà nói rất giỏi.",
+          "en": "For a foreigner, he speaks very well."
+        },
+        {
+          "text": "La carta está por escribir.",
+          "vi": "Thư còn chưa viết.",
+          "en": "The letter is yet to be written."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Brindó",
+          "after": "su familia.",
+          "answer": "por",
+          "options": [
+            "por",
+            "para",
+            "de"
+          ],
+          "vi": "Nâng ly vì gia đình.",
+          "en": "He toasted his family."
+        },
+        {
+          "type": "cloze",
+          "before": "Lo necesito",
+          "after": "el lunes.",
+          "answer": "para",
+          "options": [
+            "por",
+            "para",
+            "en"
+          ],
+          "vi": "Tôi cần trước thứ Hai.",
+          "en": "I need it by Monday."
+        },
+        {
+          "type": "cloze",
+          "before": "Cambié euros",
+          "after": "dólares.",
+          "answer": "por",
+          "options": [
+            "por",
+            "para",
+            "a"
+          ],
+          "vi": "Đổi euro lấy đô.",
+          "en": "I changed euros for dollars."
+        },
+        {
+          "type": "order",
+          "text": "Paseamos por el barrio para conocerlo.",
+          "vi": "Dạo quanh khu để làm quen.",
+          "en": "We walked around the area to get to know it."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b2.r.llegada",
+      "title": {
+        "vi": "Một năm ở Madrid",
+        "en": "A year in Madrid"
+      },
+      "lines": [
+        {
+          "text": "Hace un año que llegué a Madrid con dos maletas y muchas dudas.",
+          "vi": "Tôi đến Madrid một năm trước với hai va-li và nhiều hoài nghi.",
+          "en": "A year ago I arrived in Madrid with two suitcases and many doubts."
+        },
+        {
+          "text": "Al principio sentí desarraigo; todo me parecía distinto, hasta la hora de comer.",
+          "vi": "Ban đầu thấy lạc lõng; cái gì cũng khác, cả giờ ăn.",
+          "en": "At first I felt uprooted; everything seemed different, even mealtimes."
+        },
+        {
+          "text": "En cuanto empecé a colaborar con una asociación del barrio, las cosas cambiaron.",
+          "vi": "Từ khi tham gia một hội khu phố, mọi thứ đổi khác.",
+          "en": "Once I started helping a local association, things changed."
+        },
+        {
+          "text": "Sigo echando de menos mi país, pero aquí también me siento en casa.",
+          "vi": "Vẫn nhớ quê, nhưng ở đây cũng thấy như nhà.",
+          "en": "I still miss my country, but I feel at home here too."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Ban đầu người kể thấy thế nào?",
+            "en": "How did the narrator feel at first?"
+          },
+          "options": [
+            {
+              "vi": "Lạc lõng",
+              "en": "Uprooted"
+            },
+            {
+              "vi": "Hào hứng",
+              "en": "Excited"
+            },
+            {
+              "vi": "Chán nản vì thời tiết",
+              "en": "Fed up with the weather"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Điều gì làm mọi thứ thay đổi?",
+            "en": "What changed things?"
+          },
+          "options": [
+            {
+              "vi": "Tham gia hội khu phố",
+              "en": "Joining a local association"
+            },
+            {
+              "vi": "Đổi việc",
+              "en": "Changing jobs"
+            },
+            {
+              "vi": "Về thăm nhà",
+              "en": "A trip home"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

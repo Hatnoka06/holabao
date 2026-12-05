@@ -1,0 +1,1266 @@
+{
+  "id": "es.b2.u16",
+  "lang": "es",
+  "level": "B2",
+  "unit": 16,
+  "title": {
+    "vi": "Du lịch và giao thông",
+    "en": "Travel and transport"
+  },
+  "words": [
+    {
+      "id": "es.b2.turismo-rural",
+      "conceptId": "es-b2-turismo-rural",
+      "word": "turismo rural",
+      "vi": "du lịch nông thôn",
+      "en": "rural tourism",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El turismo rural está de moda.",
+          "vi": "Du lịch miền quê đang thịnh.",
+          "en": "Rural tourism is in fashion."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.parador",
+      "conceptId": "es-b2-parador",
+      "word": "parador",
+      "vi": "khách sạn quốc doanh ở di tích",
+      "en": "state-run historic hotel",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Dormimos en un parador.",
+          "vi": "Chúng tôi ngủ ở parador.",
+          "en": "We stayed in a parador."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.pension-completa",
+      "conceptId": "es-b2-pension-completa",
+      "word": "pensión completa",
+      "vi": "trọn gói ba bữa",
+      "en": "full board",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Reservamos pensión completa.",
+          "vi": "Đặt trọn ba bữa.",
+          "en": "We booked full board."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.media-pension",
+      "conceptId": "es-b2-media-pension",
+      "word": "media pensión",
+      "vi": "gồm hai bữa",
+      "en": "half board",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Con media pensión basta.",
+          "vi": "Hai bữa là đủ.",
+          "en": "Half board is enough."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.temporada-alta",
+      "conceptId": "es-b2-temporada-alta",
+      "word": "temporada alta",
+      "vi": "mùa cao điểm",
+      "en": "high season",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "En temporada alta todo es caro.",
+          "vi": "Cao điểm cái gì cũng đắt.",
+          "en": "Everything is expensive in high season."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.temporada-baja",
+      "conceptId": "es-b2-temporada-baja",
+      "word": "temporada baja",
+      "vi": "mùa thấp điểm",
+      "en": "low season",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Viajo en temporada baja.",
+          "vi": "Tôi đi mùa thấp điểm.",
+          "en": "I travel in low season."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.facturacion",
+      "conceptId": "es-b2-facturacion",
+      "word": "facturación",
+      "vi": "làm thủ tục ký gửi",
+      "en": "check-in (airport)",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La facturación cierra a las ocho.",
+          "vi": "Quầy ký gửi đóng lúc tám giờ.",
+          "en": "Check-in closes at eight."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.tarjeta-de-embarque",
+      "conceptId": "es-b2-tarjeta-de-embarque",
+      "word": "tarjeta de embarque",
+      "vi": "thẻ lên máy bay",
+      "en": "boarding pass",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Muestre la tarjeta de embarque.",
+          "vi": "Xin đưa thẻ lên máy bay.",
+          "en": "Show your boarding pass."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.puerta-de-embarque",
+      "conceptId": "es-b2-puerta-de-embarque",
+      "word": "puerta de embarque",
+      "vi": "cửa lên máy bay",
+      "en": "boarding gate",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La puerta de embarque cambió.",
+          "vi": "Cửa lên máy bay đã đổi.",
+          "en": "The gate has changed."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.cancelacion",
+      "conceptId": "es-b2-cancelacion",
+      "word": "cancelación",
+      "vi": "việc hủy",
+      "en": "cancellation",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hubo cancelaciones por la nieve.",
+          "vi": "Nhiều chuyến hủy vì tuyết.",
+          "en": "There were cancellations due to snow."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.azafata",
+      "conceptId": "es-b2-azafata",
+      "word": "azafata",
+      "vi": "tiếp viên nữ",
+      "en": "flight attendant",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La azafata nos ayudó.",
+          "vi": "Cô tiếp viên giúp chúng tôi.",
+          "en": "The flight attendant helped us."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.tripulacion",
+      "conceptId": "es-b2-tripulacion",
+      "word": "tripulación",
+      "vi": "phi hành đoàn, thủy thủ đoàn",
+      "en": "crew",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La tripulación saluda.",
+          "vi": "Phi hành đoàn kính chào.",
+          "en": "The crew welcomes you."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.via",
+      "conceptId": "es-b2-via",
+      "word": "vía",
+      "vi": "đường ray, làn",
+      "en": "track, way",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El tren sale de la vía dos.",
+          "vi": "Tàu rời đường số hai.",
+          "en": "The train leaves from platform two."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.revisor",
+      "conceptId": "es-b2-revisor",
+      "word": "revisor",
+      "vi": "người soát vé",
+      "en": "ticket inspector",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El revisor pidió el billete.",
+          "vi": "Người soát vé hỏi vé.",
+          "en": "The inspector asked for my ticket."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.arcen",
+      "conceptId": "es-b2-arcen",
+      "word": "arcén",
+      "vi": "lề đường",
+      "en": "hard shoulder",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Paramos en el arcén.",
+          "vi": "Chúng tôi dừng ở lề.",
+          "en": "We stopped on the hard shoulder."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.radar",
+      "conceptId": "es-b2-radar",
+      "word": "radar",
+      "vi": "máy bắn tốc độ",
+      "en": "speed camera, radar",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay un radar en la curva.",
+          "vi": "Khúc cua có máy bắn tốc độ.",
+          "en": "There is a speed camera on the bend."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.pinchazo",
+      "conceptId": "es-b2-pinchazo",
+      "word": "pinchazo",
+      "vi": "thủng lốp",
+      "en": "puncture",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tuvimos un pinchazo.",
+          "vi": "Xe bị thủng lốp.",
+          "en": "We had a puncture."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.rueda-de-repuesto",
+      "conceptId": "es-b2-rueda-de-repuesto",
+      "word": "rueda de repuesto",
+      "vi": "lốp dự phòng",
+      "en": "spare wheel",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No llevo rueda de repuesto.",
+          "vi": "Tôi không có lốp dự phòng.",
+          "en": "I have no spare wheel."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.volante",
+      "conceptId": "es-b2-volante",
+      "word": "volante",
+      "vi": "vô-lăng",
+      "en": "steering wheel",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Agarra bien el volante.",
+          "vi": "Giữ chắc vô-lăng.",
+          "en": "Hold the wheel firmly."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.freno",
+      "conceptId": "es-b2-freno",
+      "word": "freno",
+      "vi": "phanh",
+      "en": "brake",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Fallan los frenos.",
+          "vi": "Phanh bị hỏng.",
+          "en": "The brakes are failing."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.acelerador",
+      "conceptId": "es-b2-acelerador",
+      "word": "acelerador",
+      "vi": "chân ga",
+      "en": "accelerator",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Suelta el acelerador.",
+          "vi": "Nhả ga.",
+          "en": "Ease off the accelerator."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.embrague",
+      "conceptId": "es-b2-embrague",
+      "word": "embrague",
+      "vi": "côn",
+      "en": "clutch",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Pisa el embrague.",
+          "vi": "Đạp côn.",
+          "en": "Press the clutch."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.marcha",
+      "conceptId": "es-b2-marcha",
+      "word": "marcha",
+      "vi": "số xe; cuộc tuần hành",
+      "en": "gear; march",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Mete la primera marcha.",
+          "vi": "Vào số một.",
+          "en": "Put it in first gear."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.retrovisor",
+      "conceptId": "es-b2-retrovisor",
+      "word": "retrovisor",
+      "vi": "gương chiếu hậu",
+      "en": "rear-view mirror",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Mira por el retrovisor.",
+          "vi": "Nhìn gương chiếu hậu.",
+          "en": "Check the mirror."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.parabrisas",
+      "conceptId": "es-b2-parabrisas",
+      "word": "parabrisas",
+      "vi": "kính chắn gió",
+      "en": "windscreen",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El parabrisas está sucio.",
+          "vi": "Kính chắn gió bẩn.",
+          "en": "The windscreen is dirty."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.maletero",
+      "conceptId": "es-b2-maletero",
+      "word": "maletero",
+      "vi": "cốp xe",
+      "en": "boot (car)",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Las maletas van en el maletero.",
+          "vi": "Va-li để cốp.",
+          "en": "The cases go in the boot."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.desembarcar",
+      "conceptId": "es-b2-desembarcar",
+      "word": "desembarcar",
+      "vi": "xuống tàu, máy bay",
+      "en": "to disembark",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Desembarcamos a mediodía.",
+          "vi": "Trưa chúng tôi xuống tàu.",
+          "en": "We disembarked at midday."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "desembarco",
+          "desembarcas",
+          "desembarca",
+          "desembarcamos",
+          "desembarcáis",
+          "desembarcan"
+        ],
+        "indefinido": [
+          "desembarqué",
+          "desembarcaste",
+          "desembarcó",
+          "desembarcamos",
+          "desembarcasteis",
+          "desembarcaron"
+        ],
+        "imperfecto": [
+          "desembarcaba",
+          "desembarcabas",
+          "desembarcaba",
+          "desembarcábamos",
+          "desembarcabais",
+          "desembarcaban"
+        ],
+        "perfecto": [
+          "he desembarcado",
+          "has desembarcado",
+          "ha desembarcado",
+          "hemos desembarcado",
+          "habéis desembarcado",
+          "han desembarcado"
+        ],
+        "futuro": [
+          "desembarcaré",
+          "desembarcarás",
+          "desembarcará",
+          "desembarcaremos",
+          "desembarcaréis",
+          "desembarcarán"
+        ],
+        "condicional": [
+          "desembarcaría",
+          "desembarcarías",
+          "desembarcaría",
+          "desembarcaríamos",
+          "desembarcaríais",
+          "desembarcarían"
+        ],
+        "subjuntivo": [
+          "desembarque",
+          "desembarques",
+          "desembarque",
+          "desembarquemos",
+          "desembarquéis",
+          "desembarquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "desembarcara",
+          "desembarcaras",
+          "desembarcara",
+          "desembarcáramos",
+          "desembarcarais",
+          "desembarcaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera desembarcado",
+          "hubieras desembarcado",
+          "hubiera desembarcado",
+          "hubiéramos desembarcado",
+          "hubierais desembarcado",
+          "hubieran desembarcado"
+        ],
+        "condicional compuesto": [
+          "habría desembarcado",
+          "habrías desembarcado",
+          "habría desembarcado",
+          "habríamos desembarcado",
+          "habríais desembarcado",
+          "habrían desembarcado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.zarpar",
+      "conceptId": "es-b2-zarpar",
+      "word": "zarpar",
+      "vi": "nhổ neo",
+      "en": "to set sail",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El barco zarpa a las seis.",
+          "vi": "Tàu nhổ neo lúc sáu giờ.",
+          "en": "The ship sails at six."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "zarpo",
+          "zarpas",
+          "zarpa",
+          "zarpamos",
+          "zarpáis",
+          "zarpan"
+        ],
+        "indefinido": [
+          "zarpé",
+          "zarpaste",
+          "zarpó",
+          "zarpamos",
+          "zarpasteis",
+          "zarparon"
+        ],
+        "imperfecto": [
+          "zarpaba",
+          "zarpabas",
+          "zarpaba",
+          "zarpábamos",
+          "zarpabais",
+          "zarpaban"
+        ],
+        "perfecto": [
+          "he zarpado",
+          "has zarpado",
+          "ha zarpado",
+          "hemos zarpado",
+          "habéis zarpado",
+          "han zarpado"
+        ],
+        "futuro": [
+          "zarparé",
+          "zarparás",
+          "zarpará",
+          "zarparemos",
+          "zarparéis",
+          "zarparán"
+        ],
+        "condicional": [
+          "zarparía",
+          "zarparías",
+          "zarparía",
+          "zarparíamos",
+          "zarparíais",
+          "zarparían"
+        ],
+        "subjuntivo": [
+          "zarpe",
+          "zarpes",
+          "zarpe",
+          "zarpemos",
+          "zarpéis",
+          "zarpen"
+        ],
+        "imperfecto de subjuntivo": [
+          "zarpara",
+          "zarparas",
+          "zarpara",
+          "zarpáramos",
+          "zarparais",
+          "zarparan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera zarpado",
+          "hubieras zarpado",
+          "hubiera zarpado",
+          "hubiéramos zarpado",
+          "hubierais zarpado",
+          "hubieran zarpado"
+        ],
+        "condicional compuesto": [
+          "habría zarpado",
+          "habrías zarpado",
+          "habría zarpado",
+          "habríamos zarpado",
+          "habríais zarpado",
+          "habrían zarpado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.hospedarse",
+      "conceptId": "es-b2-hospedarse",
+      "word": "hospedarse",
+      "vi": "lưu trú",
+      "en": "to stay, lodge",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Nos hospedamos en el centro.",
+          "vi": "Chúng tôi ở trung tâm.",
+          "en": "We stayed in the centre."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me hospedo",
+          "te hospedas",
+          "se hospeda",
+          "nos hospedamos",
+          "os hospedáis",
+          "se hospedan"
+        ],
+        "indefinido": [
+          "me hospedé",
+          "te hospedaste",
+          "se hospedó",
+          "nos hospedamos",
+          "os hospedasteis",
+          "se hospedaron"
+        ],
+        "imperfecto": [
+          "me hospedaba",
+          "te hospedabas",
+          "se hospedaba",
+          "nos hospedábamos",
+          "os hospedabais",
+          "se hospedaban"
+        ],
+        "perfecto": [
+          "me he hospedado",
+          "te has hospedado",
+          "se ha hospedado",
+          "nos hemos hospedado",
+          "os habéis hospedado",
+          "se han hospedado"
+        ],
+        "futuro": [
+          "me hospedaré",
+          "te hospedarás",
+          "se hospedará",
+          "nos hospedaremos",
+          "os hospedaréis",
+          "se hospedarán"
+        ],
+        "condicional": [
+          "me hospedaría",
+          "te hospedarías",
+          "se hospedaría",
+          "nos hospedaríamos",
+          "os hospedaríais",
+          "se hospedarían"
+        ],
+        "subjuntivo": [
+          "me hospede",
+          "te hospedes",
+          "se hospede",
+          "nos hospedemos",
+          "os hospedéis",
+          "se hospeden"
+        ],
+        "imperfecto de subjuntivo": [
+          "me hospedara",
+          "te hospedaras",
+          "se hospedara",
+          "nos hospedáramos",
+          "os hospedarais",
+          "se hospedaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera hospedado",
+          "te hubieras hospedado",
+          "se hubiera hospedado",
+          "nos hubiéramos hospedado",
+          "os hubierais hospedado",
+          "se hubieran hospedado"
+        ],
+        "condicional compuesto": [
+          "me habría hospedado",
+          "te habrías hospedado",
+          "se habría hospedado",
+          "nos habríamos hospedado",
+          "os habríais hospedado",
+          "se habrían hospedado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.trasbordo",
+      "conceptId": "es-b2-trasbordo",
+      "word": "trasbordo",
+      "vi": "chuyển tàu, xe",
+      "en": "change (of train)",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay que hacer trasbordo.",
+          "vi": "Phải đổi chuyến.",
+          "en": "You have to change."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.itinerario",
+      "conceptId": "es-b2-itinerario",
+      "word": "itinerario",
+      "vi": "lộ trình",
+      "en": "itinerary",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Cambiamos el itinerario.",
+          "vi": "Chúng tôi đổi lộ trình.",
+          "en": "We changed the itinerary."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.mochilero",
+      "conceptId": "es-b2-mochilero",
+      "word": "mochilero",
+      "vi": "khách ba lô",
+      "en": "backpacker",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Viajan como mochileros.",
+          "vi": "Họ đi kiểu ba lô.",
+          "en": "They travel as backpackers."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.folleto",
+      "conceptId": "es-b2-folleto",
+      "word": "folleto",
+      "vi": "tờ giới thiệu",
+      "en": "brochure",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Coge un folleto.",
+          "vi": "Lấy một tờ giới thiệu.",
+          "en": "Take a brochure."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.alcoholemia",
+      "conceptId": "es-b2-alcoholemia",
+      "word": "alcoholemia",
+      "vi": "nồng độ cồn",
+      "en": "blood alcohol level",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Le hicieron la prueba de alcoholemia.",
+          "vi": "Anh bị đo nồng độ cồn.",
+          "en": "He was breathalysed."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.desvio",
+      "conceptId": "es-b2-desvio",
+      "word": "desvío",
+      "vi": "đường vòng",
+      "en": "diversion",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay un desvío por obras.",
+          "vi": "Có đường vòng vì thi công.",
+          "en": "There's a diversion for roadworks."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.saturado",
+      "conceptId": "es-b2-saturado",
+      "word": "saturado",
+      "vi": "quá tải",
+      "en": "overcrowded, saturated",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El aeropuerto está saturado.",
+          "vi": "Sân bay quá tải.",
+          "en": "The airport is overcrowded."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.masificado",
+      "conceptId": "es-b2-masificado",
+      "word": "masificado",
+      "vi": "đông nghẹt khách",
+      "en": "overrun with people",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La playa está masificada.",
+          "vi": "Bãi biển đông nghẹt.",
+          "en": "The beach is overrun."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.inhospito",
+      "conceptId": "es-b2-inhospito",
+      "word": "inhóspito",
+      "vi": "khắc nghiệt",
+      "en": "inhospitable",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es una zona inhóspita.",
+          "vi": "Vùng khắc nghiệt.",
+          "en": "It's an inhospitable area."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b2.g.reclamar",
+      "title": {
+        "vi": "Khiếu nại lịch sự",
+        "en": "Making a complaint"
+      },
+      "pattern": "quisiera poner una reclamación; me gustaría que + imperf. subj.",
+      "explain": {
+        "vi": "Khiếu nại trang trọng dùng condicional + que + imperfecto de subjuntivo.",
+        "en": "Formal complaints combine the conditional with the imperfect subjunctive."
+      },
+      "examples": [
+        {
+          "text": "Me gustaría que me devolvieran el dinero.",
+          "vi": "Tôi mong được hoàn tiền.",
+          "en": "I'd like my money back."
+        },
+        {
+          "text": "Quisiera poner una reclamación.",
+          "vi": "Tôi muốn khiếu nại.",
+          "en": "I'd like to make a complaint."
+        },
+        {
+          "text": "Les agradecería que respondieran pronto.",
+          "vi": "Rất mong quý vị sớm trả lời.",
+          "en": "I would be grateful for a prompt reply."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Me gustaría que me",
+          "after": "de habitación.",
+          "answer": "cambiaran",
+          "options": [
+            "cambian",
+            "cambiaran",
+            "cambien"
+          ],
+          "vi": "Mong được đổi phòng.",
+          "en": "I'd like you to change my room."
+        },
+        {
+          "type": "cloze",
+          "before": "Sería conveniente que",
+          "after": "de los retrasos.",
+          "answer": "avisaran",
+          "options": [
+            "avisan",
+            "avisaran",
+            "avisarán"
+          ],
+          "vi": "Nên báo trước khi trễ.",
+          "en": "It would be advisable to announce delays."
+        },
+        {
+          "type": "cloze",
+          "before": "¿Le importaría",
+          "after": "el justificante?",
+          "answer": "enviarme",
+          "options": [
+            "enviarme",
+            "que envíe",
+            "enviando"
+          ],
+          "vi": "Phiền gửi tôi giấy xác nhận?",
+          "en": "Would you mind sending me the receipt?"
+        },
+        {
+          "type": "order",
+          "text": "Exijo que me reembolsen el importe.",
+          "vi": "Tôi yêu cầu hoàn số tiền.",
+          "en": "I demand a refund of the amount."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.por-mucho-que",
+      "title": {
+        "vi": "por mucho que, por más que",
+        "en": "However much"
+      },
+      "pattern": "por mucho / más que + indicativo hoặc subjuntivo",
+      "explain": {
+        "vi": "\"Dù có… đến mấy\": subjuntivo khi giả định.",
+        "en": "Means \"however much\"; subjunctive for hypothetical cases."
+      },
+      "examples": [
+        {
+          "text": "Por mucho que corras, no llegarás.",
+          "vi": "Chạy mấy cũng không kịp.",
+          "en": "However fast you run, you won't make it."
+        },
+        {
+          "text": "Por más que insistí, no me reembolsaron.",
+          "vi": "Nài mấy họ cũng không hoàn tiền.",
+          "en": "However much I insisted, they didn't refund me."
+        },
+        {
+          "text": "Por cansado que esté, conduce.",
+          "vi": "Mệt mấy anh vẫn lái.",
+          "en": "However tired he is, he drives."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Por mucho que",
+          "after": ", el vuelo está cancelado.",
+          "answer": "protestes",
+          "options": [
+            "protestarás",
+            "protestes",
+            "protestando"
+          ],
+          "vi": "Phản đối mấy chuyến bay vẫn hủy.",
+          "en": "However much you protest, the flight is cancelled."
+        },
+        {
+          "type": "cloze",
+          "before": "Por más que",
+          "after": ", no encontré aparcamiento.",
+          "answer": "busqué",
+          "options": [
+            "busqué",
+            "buscaré",
+            "buscando"
+          ],
+          "vi": "Tìm mãi không ra chỗ đậu.",
+          "en": "However hard I looked, I found no parking."
+        },
+        {
+          "type": "cloze",
+          "before": "Por muy lejos que",
+          "after": ", iremos.",
+          "answer": "esté",
+          "options": [
+            "está",
+            "esté",
+            "estará"
+          ],
+          "vi": "Xa mấy cũng đi.",
+          "en": "However far it is, we'll go."
+        },
+        {
+          "type": "order",
+          "text": "Por mucho que madrugue, siempre hay atasco.",
+          "vi": "Dậy sớm mấy vẫn tắc đường.",
+          "en": "However early I get up, there is always a jam."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.en-vez-de",
+      "title": {
+        "vi": "en vez de, en lugar de, además de",
+        "en": "Instead of, besides"
+      },
+      "pattern": "en vez de / además de + infinitivo; en vez de que + subjuntivo",
+      "explain": {
+        "vi": "Cùng chủ ngữ dùng nguyên mẫu, khác chủ ngữ dùng que + subjuntivo.",
+        "en": "Infinitive for the same subject, que + subjunctive otherwise."
+      },
+      "examples": [
+        {
+          "text": "En vez de volar, fuimos en tren.",
+          "vi": "Thay vì bay, chúng tôi đi tàu.",
+          "en": "Instead of flying, we went by train."
+        },
+        {
+          "text": "Además de caro, es lento.",
+          "vi": "Vừa đắt vừa chậm.",
+          "en": "Besides being expensive, it's slow."
+        },
+        {
+          "text": "En lugar de que vengas tú, iré yo.",
+          "vi": "Thay vì bạn đến, tôi sẽ đi.",
+          "en": "Instead of you coming, I'll go."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "En vez de",
+          "after": "el coche, ve en metro.",
+          "answer": "coger",
+          "options": [
+            "cogiendo",
+            "coger",
+            "cojas"
+          ],
+          "vi": "Thay vì lái xe, đi metro.",
+          "en": "Instead of taking the car, go by metro."
+        },
+        {
+          "type": "cloze",
+          "before": "Además de",
+          "after": "el vuelo, perdí la maleta.",
+          "answer": "perder",
+          "options": [
+            "perder",
+            "perdido",
+            "perdiendo"
+          ],
+          "vi": "Vừa lỡ chuyến vừa mất va-li.",
+          "en": "Besides missing the flight, I lost my case."
+        },
+        {
+          "type": "cloze",
+          "before": "En lugar de que nos",
+          "after": "el dinero, nos dan un bono.",
+          "answer": "devuelvan",
+          "options": [
+            "devuelven",
+            "devuelvan",
+            "devolver"
+          ],
+          "vi": "Thay vì trả tiền, họ đưa phiếu.",
+          "en": "Instead of refunding us, they give us a voucher."
+        },
+        {
+          "type": "order",
+          "text": "En vez de quejarte, busca una solución.",
+          "vi": "Thay vì than, hãy tìm cách.",
+          "en": "Instead of complaining, find a solution."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b2.r.vuelo-cancelado",
+      "title": {
+        "vi": "Chuyến bay bị hủy",
+        "en": "A cancelled flight"
+      },
+      "lines": [
+        {
+          "text": "Acaban de cancelar mi vuelo. ¿Qué opciones tengo?",
+          "vi": "Chuyến của tôi vừa bị hủy. Tôi có lựa chọn nào?",
+          "en": "My flight has just been cancelled. What are my options?",
+          "speaker": "Pasajero"
+        },
+        {
+          "text": "Podemos devolverle el importe o buscarle otro vuelo con escala en Lisboa.",
+          "vi": "Chúng tôi hoàn tiền hoặc xếp chuyến khác quá cảnh Lisbon.",
+          "en": "We can refund you or find another flight with a stopover in Lisbon.",
+          "speaker": "Empleada"
+        },
+        {
+          "text": "Prefiero viajar hoy. Además, me gustaría que me pagaran la cena.",
+          "vi": "Tôi muốn bay hôm nay. Với lại mong được chi bữa tối.",
+          "en": "I'd rather travel today. I'd also like you to cover dinner.",
+          "speaker": "Pasajero"
+        },
+        {
+          "text": "Por supuesto. Aquí tiene el vale y la nueva tarjeta de embarque.",
+          "vi": "Tất nhiên. Phiếu ăn và thẻ lên máy bay mới đây ạ.",
+          "en": "Of course. Here are the voucher and your new boarding pass.",
+          "speaker": "Empleada"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Hành khách chọn gì?",
+            "en": "What does the passenger choose?"
+          },
+          "options": [
+            {
+              "vi": "Bay hôm nay",
+              "en": "To travel today"
+            },
+            {
+              "vi": "Hoàn tiền",
+              "en": "A refund"
+            },
+            {
+              "vi": "Đi tàu",
+              "en": "To take a train"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Chuyến mới quá cảnh ở đâu?",
+            "en": "Where is the stopover?"
+          },
+          "options": [
+            {
+              "vi": "Lisbon",
+              "en": "Lisbon"
+            },
+            {
+              "vi": "Paris",
+              "en": "Paris"
+            },
+            {
+              "vi": "Sevilla",
+              "en": "Seville"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

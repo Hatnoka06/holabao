@@ -1,0 +1,1439 @@
+{
+  "id": "es.b2.u14",
+  "lang": "es",
+  "level": "B2",
+  "unit": 14,
+  "title": {
+    "vi": "Công bằng và đoàn kết",
+    "en": "Equality and solidarity"
+  },
+  "words": [
+    {
+      "id": "es.b2.solidaridad",
+      "conceptId": "es-b2-solidaridad",
+      "word": "solidaridad",
+      "vi": "tình đoàn kết",
+      "en": "solidarity",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Mostraron su solidaridad.",
+          "vi": "Họ thể hiện tình đoàn kết.",
+          "en": "They showed their solidarity."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.voluntariado",
+      "conceptId": "es-b2-voluntariado",
+      "word": "voluntariado",
+      "vi": "hoạt động tình nguyện",
+      "en": "voluntary work",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hago voluntariado los sábados.",
+          "vi": "Thứ Bảy tôi làm tình nguyện.",
+          "en": "I volunteer on Saturdays."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.ong",
+      "conceptId": "es-b2-ong",
+      "word": "ONG",
+      "vi": "tổ chức phi chính phủ",
+      "en": "NGO",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Trabaja en una ONG.",
+          "vi": "Cô làm ở một tổ chức phi chính phủ.",
+          "en": "She works for an NGO."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.donativo",
+      "conceptId": "es-b2-donativo",
+      "word": "donativo",
+      "vi": "khoản quyên góp",
+      "en": "donation",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hizo un donativo.",
+          "vi": "Anh quyên một khoản.",
+          "en": "He made a donation."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.recaudacion",
+      "conceptId": "es-b2-recaudacion",
+      "word": "recaudación",
+      "vi": "số tiền thu được",
+      "en": "takings, collection",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La recaudación fue alta.",
+          "vi": "Số tiền thu được lớn.",
+          "en": "The takings were high."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.beneficencia",
+      "conceptId": "es-b2-beneficencia",
+      "word": "beneficencia",
+      "vi": "công tác từ thiện",
+      "en": "charity",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un concierto de beneficencia.",
+          "vi": "Buổi nhạc từ thiện.",
+          "en": "It's a charity concert."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.sin-techo",
+      "conceptId": "es-b2-sin-techo",
+      "word": "sin techo",
+      "vi": "người vô gia cư",
+      "en": "homeless person",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Reparten comida a los sin techo.",
+          "vi": "Họ phát đồ ăn cho người vô gia cư.",
+          "en": "They hand out food to the homeless."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.albergue",
+      "conceptId": "es-b2-albergue",
+      "word": "albergue",
+      "vi": "nhà tạm trú; nhà nghỉ",
+      "en": "shelter, hostel",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Duerme en un albergue.",
+          "vi": "Ông ngủ ở nhà tạm trú.",
+          "en": "He sleeps in a shelter."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.comedor-social",
+      "conceptId": "es-b2-comedor-social",
+      "word": "comedor social",
+      "vi": "bếp ăn từ thiện",
+      "en": "soup kitchen",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El comedor social abre a la una.",
+          "vi": "Bếp ăn mở lúc một giờ.",
+          "en": "The soup kitchen opens at one."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.exclusion",
+      "conceptId": "es-b2-exclusion",
+      "word": "exclusión",
+      "vi": "sự loại trừ khỏi xã hội",
+      "en": "exclusion",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Luchan contra la exclusión.",
+          "vi": "Họ chống việc gạt ra lề.",
+          "en": "They fight exclusion."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.marginacion",
+      "conceptId": "es-b2-marginacion",
+      "word": "marginación",
+      "vi": "sự bị đẩy ra bên lề",
+      "en": "marginalisation",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La marginación genera conflictos.",
+          "vi": "Bị gạt lề sinh xung đột.",
+          "en": "Marginalisation breeds conflict."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.feminismo",
+      "conceptId": "es-b2-feminismo",
+      "word": "feminismo",
+      "vi": "chủ nghĩa nữ quyền",
+      "en": "feminism",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El feminismo ha logrado avances.",
+          "vi": "Phong trào nữ quyền đạt nhiều tiến bộ.",
+          "en": "Feminism has made progress."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.machismo",
+      "conceptId": "es-b2-machismo",
+      "word": "machismo",
+      "vi": "trọng nam khinh nữ",
+      "en": "male chauvinism",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Todavía hay machismo.",
+          "vi": "Vẫn còn trọng nam khinh nữ.",
+          "en": "There is still sexism."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.brecha-salarial",
+      "conceptId": "es-b2-brecha-salarial",
+      "word": "brecha salarial",
+      "vi": "chênh lệch lương",
+      "en": "pay gap",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La brecha salarial persiste.",
+          "vi": "Chênh lệch lương vẫn còn.",
+          "en": "The pay gap persists."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.diversidad",
+      "conceptId": "es-b2-diversidad",
+      "word": "diversidad",
+      "vi": "sự đa dạng",
+      "en": "diversity",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Celebran la diversidad.",
+          "vi": "Họ tôn vinh sự đa dạng.",
+          "en": "They celebrate diversity."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.inclusion",
+      "conceptId": "es-b2-inclusion",
+      "word": "inclusión",
+      "vi": "sự hòa nhập toàn diện",
+      "en": "inclusion",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Apuestan por la inclusión.",
+          "vi": "Họ ủng hộ hòa nhập.",
+          "en": "They are committed to inclusion."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.discapacidad",
+      "conceptId": "es-b2-discapacidad",
+      "word": "discapacidad",
+      "vi": "khuyết tật",
+      "en": "disability",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tiene una discapacidad visual.",
+          "vi": "Anh bị khiếm thị.",
+          "en": "He has a visual disability."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.accesibilidad",
+      "conceptId": "es-b2-accesibilidad",
+      "word": "accesibilidad",
+      "vi": "khả năng tiếp cận",
+      "en": "accessibility",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Mejoran la accesibilidad.",
+          "vi": "Họ cải thiện lối tiếp cận.",
+          "en": "They are improving accessibility."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.envejecimiento",
+      "conceptId": "es-b2-envejecimiento",
+      "word": "envejecimiento",
+      "vi": "sự già hóa",
+      "en": "ageing",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El envejecimiento es un reto.",
+          "vi": "Già hóa là thách thức.",
+          "en": "Ageing is a challenge."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.natalidad",
+      "conceptId": "es-b2-natalidad",
+      "word": "natalidad",
+      "vi": "tỷ lệ sinh",
+      "en": "birth rate",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La natalidad ha caído.",
+          "vi": "Tỷ lệ sinh đã giảm.",
+          "en": "The birth rate has fallen."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.mortalidad",
+      "conceptId": "es-b2-mortalidad",
+      "word": "mortalidad",
+      "vi": "tỷ lệ tử vong",
+      "en": "mortality",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La mortalidad infantil es baja.",
+          "vi": "Tử vong trẻ sơ sinh thấp.",
+          "en": "Infant mortality is low."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.esperanza-de-vida",
+      "conceptId": "es-b2-esperanza-de-vida",
+      "word": "esperanza de vida",
+      "vi": "tuổi thọ trung bình",
+      "en": "life expectancy",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La esperanza de vida supera los 80.",
+          "vi": "Tuổi thọ trên 80.",
+          "en": "Life expectancy is over 80."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.censo",
+      "conceptId": "es-b2-censo",
+      "word": "censo",
+      "vi": "cuộc điều tra dân số",
+      "en": "census",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Según el censo, somos más.",
+          "vi": "Theo điều tra, dân đã đông hơn.",
+          "en": "According to the census, there are more of us."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.exodo-rural",
+      "conceptId": "es-b2-exodo-rural",
+      "word": "éxodo rural",
+      "vi": "làn sóng bỏ quê ra phố",
+      "en": "rural exodus",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El éxodo rural vació los pueblos.",
+          "vi": "Làn sóng ly hương làm làng trống.",
+          "en": "The rural exodus emptied villages."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.suburbio",
+      "conceptId": "es-b2-suburbio",
+      "word": "suburbio",
+      "vi": "khu ngoại ô nghèo",
+      "en": "poor suburb",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Creció en un suburbio.",
+          "vi": "Anh lớn lên ở ngoại ô nghèo.",
+          "en": "He grew up in a poor suburb."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.chabola",
+      "conceptId": "es-b2-chabola",
+      "word": "chabola",
+      "vi": "lều ổ chuột",
+      "en": "shack",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Vivían en chabolas.",
+          "vi": "Họ sống trong lều lụp xụp.",
+          "en": "They lived in shacks."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.discriminar",
+      "conceptId": "es-b2-discriminar",
+      "word": "discriminar",
+      "vi": "phân biệt đối xử",
+      "en": "to discriminate",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No se puede discriminar por edad.",
+          "vi": "Không được phân biệt tuổi tác.",
+          "en": "You can't discriminate by age."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "discrimino",
+          "discriminas",
+          "discrimina",
+          "discriminamos",
+          "discrimináis",
+          "discriminan"
+        ],
+        "indefinido": [
+          "discriminé",
+          "discriminaste",
+          "discriminó",
+          "discriminamos",
+          "discriminasteis",
+          "discriminaron"
+        ],
+        "imperfecto": [
+          "discriminaba",
+          "discriminabas",
+          "discriminaba",
+          "discriminábamos",
+          "discriminabais",
+          "discriminaban"
+        ],
+        "perfecto": [
+          "he discriminado",
+          "has discriminado",
+          "ha discriminado",
+          "hemos discriminado",
+          "habéis discriminado",
+          "han discriminado"
+        ],
+        "futuro": [
+          "discriminaré",
+          "discriminarás",
+          "discriminará",
+          "discriminaremos",
+          "discriminaréis",
+          "discriminarán"
+        ],
+        "condicional": [
+          "discriminaría",
+          "discriminarías",
+          "discriminaría",
+          "discriminaríamos",
+          "discriminaríais",
+          "discriminarían"
+        ],
+        "subjuntivo": [
+          "discrimine",
+          "discrimines",
+          "discrimine",
+          "discriminemos",
+          "discriminéis",
+          "discriminen"
+        ],
+        "imperfecto de subjuntivo": [
+          "discriminara",
+          "discriminaras",
+          "discriminara",
+          "discrimináramos",
+          "discriminarais",
+          "discriminaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera discriminado",
+          "hubieras discriminado",
+          "hubiera discriminado",
+          "hubiéramos discriminado",
+          "hubierais discriminado",
+          "hubieran discriminado"
+        ],
+        "condicional compuesto": [
+          "habría discriminado",
+          "habrías discriminado",
+          "habría discriminado",
+          "habríamos discriminado",
+          "habríais discriminado",
+          "habrían discriminado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.marginar",
+      "conceptId": "es-b2-marginar",
+      "word": "marginar",
+      "vi": "gạt ra lề",
+      "en": "to marginalise",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No hay que marginar a nadie.",
+          "vi": "Không nên gạt ai ra.",
+          "en": "Nobody should be marginalised."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "margino",
+          "marginas",
+          "margina",
+          "marginamos",
+          "margináis",
+          "marginan"
+        ],
+        "indefinido": [
+          "marginé",
+          "marginaste",
+          "marginó",
+          "marginamos",
+          "marginasteis",
+          "marginaron"
+        ],
+        "imperfecto": [
+          "marginaba",
+          "marginabas",
+          "marginaba",
+          "marginábamos",
+          "marginabais",
+          "marginaban"
+        ],
+        "perfecto": [
+          "he marginado",
+          "has marginado",
+          "ha marginado",
+          "hemos marginado",
+          "habéis marginado",
+          "han marginado"
+        ],
+        "futuro": [
+          "marginaré",
+          "marginarás",
+          "marginará",
+          "marginaremos",
+          "marginaréis",
+          "marginarán"
+        ],
+        "condicional": [
+          "marginaría",
+          "marginarías",
+          "marginaría",
+          "marginaríamos",
+          "marginaríais",
+          "marginarían"
+        ],
+        "subjuntivo": [
+          "margine",
+          "margines",
+          "margine",
+          "marginemos",
+          "marginéis",
+          "marginen"
+        ],
+        "imperfecto de subjuntivo": [
+          "marginara",
+          "marginaras",
+          "marginara",
+          "margináramos",
+          "marginarais",
+          "marginaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera marginado",
+          "hubieras marginado",
+          "hubiera marginado",
+          "hubiéramos marginado",
+          "hubierais marginado",
+          "hubieran marginado"
+        ],
+        "condicional compuesto": [
+          "habría marginado",
+          "habrías marginado",
+          "habría marginado",
+          "habríamos marginado",
+          "habríais marginado",
+          "habrían marginado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.mendigar",
+      "conceptId": "es-b2-mendigar",
+      "word": "mendigar",
+      "vi": "đi ăn xin",
+      "en": "to beg",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Un hombre mendigaba en la puerta.",
+          "vi": "Một người ăn xin ở cửa.",
+          "en": "A man was begging at the door."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "mendigo",
+          "mendigas",
+          "mendiga",
+          "mendigamos",
+          "mendigáis",
+          "mendigan"
+        ],
+        "indefinido": [
+          "mendigué",
+          "mendigaste",
+          "mendigó",
+          "mendigamos",
+          "mendigasteis",
+          "mendigaron"
+        ],
+        "imperfecto": [
+          "mendigaba",
+          "mendigabas",
+          "mendigaba",
+          "mendigábamos",
+          "mendigabais",
+          "mendigaban"
+        ],
+        "perfecto": [
+          "he mendigado",
+          "has mendigado",
+          "ha mendigado",
+          "hemos mendigado",
+          "habéis mendigado",
+          "han mendigado"
+        ],
+        "futuro": [
+          "mendigaré",
+          "mendigarás",
+          "mendigará",
+          "mendigaremos",
+          "mendigaréis",
+          "mendigarán"
+        ],
+        "condicional": [
+          "mendigaría",
+          "mendigarías",
+          "mendigaría",
+          "mendigaríamos",
+          "mendigaríais",
+          "mendigarían"
+        ],
+        "subjuntivo": [
+          "mendigue",
+          "mendigues",
+          "mendigue",
+          "mendiguemos",
+          "mendiguéis",
+          "mendiguen"
+        ],
+        "imperfecto de subjuntivo": [
+          "mendigara",
+          "mendigaras",
+          "mendigara",
+          "mendigáramos",
+          "mendigarais",
+          "mendigaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera mendigado",
+          "hubieras mendigado",
+          "hubiera mendigado",
+          "hubiéramos mendigado",
+          "hubierais mendigado",
+          "hubieran mendigado"
+        ],
+        "condicional compuesto": [
+          "habría mendigado",
+          "habrías mendigado",
+          "habría mendigado",
+          "habríamos mendigado",
+          "habríais mendigado",
+          "habrían mendigado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.apadrinar",
+      "conceptId": "es-b2-apadrinar",
+      "word": "apadrinar",
+      "vi": "đỡ đầu",
+      "en": "to sponsor (a child)",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Apadrina a una niña.",
+          "vi": "Cô đỡ đầu một bé gái.",
+          "en": "She sponsors a girl."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "apadrino",
+          "apadrinas",
+          "apadrina",
+          "apadrinamos",
+          "apadrináis",
+          "apadrinan"
+        ],
+        "indefinido": [
+          "apadriné",
+          "apadrinaste",
+          "apadrinó",
+          "apadrinamos",
+          "apadrinasteis",
+          "apadrinaron"
+        ],
+        "imperfecto": [
+          "apadrinaba",
+          "apadrinabas",
+          "apadrinaba",
+          "apadrinábamos",
+          "apadrinabais",
+          "apadrinaban"
+        ],
+        "perfecto": [
+          "he apadrinado",
+          "has apadrinado",
+          "ha apadrinado",
+          "hemos apadrinado",
+          "habéis apadrinado",
+          "han apadrinado"
+        ],
+        "futuro": [
+          "apadrinaré",
+          "apadrinarás",
+          "apadrinará",
+          "apadrinaremos",
+          "apadrinaréis",
+          "apadrinarán"
+        ],
+        "condicional": [
+          "apadrinaría",
+          "apadrinarías",
+          "apadrinaría",
+          "apadrinaríamos",
+          "apadrinaríais",
+          "apadrinarían"
+        ],
+        "subjuntivo": [
+          "apadrine",
+          "apadrines",
+          "apadrine",
+          "apadrinemos",
+          "apadrinéis",
+          "apadrinen"
+        ],
+        "imperfecto de subjuntivo": [
+          "apadrinara",
+          "apadrinaras",
+          "apadrinara",
+          "apadrináramos",
+          "apadrinarais",
+          "apadrinaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera apadrinado",
+          "hubieras apadrinado",
+          "hubiera apadrinado",
+          "hubiéramos apadrinado",
+          "hubierais apadrinado",
+          "hubieran apadrinado"
+        ],
+        "condicional compuesto": [
+          "habría apadrinado",
+          "habrías apadrinado",
+          "habría apadrinado",
+          "habríamos apadrinado",
+          "habríais apadrinado",
+          "habrían apadrinado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.vulnerable",
+      "conceptId": "es-b2-vulnerable",
+      "word": "vulnerable",
+      "vi": "dễ bị tổn thương",
+      "en": "vulnerable",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Protegen a las personas vulnerables.",
+          "vi": "Họ bảo vệ người yếu thế.",
+          "en": "They protect vulnerable people."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.desfavorecido",
+      "conceptId": "es-b2-desfavorecido",
+      "word": "desfavorecido",
+      "vi": "thiệt thòi",
+      "en": "disadvantaged",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Ayudan a familias desfavorecidas.",
+          "vi": "Họ giúp gia đình khó khăn.",
+          "en": "They help disadvantaged families."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.comprometido",
+      "conceptId": "es-b2-comprometido",
+      "word": "comprometido",
+      "vi": "dấn thân, tận tâm",
+      "en": "committed",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es una artista comprometida.",
+          "vi": "Cô là nghệ sĩ dấn thân.",
+          "en": "She is a committed artist."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.igualitario",
+      "conceptId": "es-b2-igualitario",
+      "word": "igualitario",
+      "vi": "bình đẳng",
+      "en": "egalitarian",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Queremos una sociedad igualitaria.",
+          "vi": "Ta muốn xã hội bình đẳng.",
+          "en": "We want an egalitarian society."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.empoderar",
+      "conceptId": "es-b2-empoderar",
+      "word": "empoderar",
+      "vi": "trao quyền",
+      "en": "to empower",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El programa empodera a las mujeres.",
+          "vi": "Chương trình trao quyền cho phụ nữ.",
+          "en": "The programme empowers women."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "empodero",
+          "empoderas",
+          "empodera",
+          "empoderamos",
+          "empoderáis",
+          "empoderan"
+        ],
+        "indefinido": [
+          "empoderé",
+          "empoderaste",
+          "empoderó",
+          "empoderamos",
+          "empoderasteis",
+          "empoderaron"
+        ],
+        "imperfecto": [
+          "empoderaba",
+          "empoderabas",
+          "empoderaba",
+          "empoderábamos",
+          "empoderabais",
+          "empoderaban"
+        ],
+        "perfecto": [
+          "he empoderado",
+          "has empoderado",
+          "ha empoderado",
+          "hemos empoderado",
+          "habéis empoderado",
+          "han empoderado"
+        ],
+        "futuro": [
+          "empoderaré",
+          "empoderarás",
+          "empoderará",
+          "empoderaremos",
+          "empoderaréis",
+          "empoderarán"
+        ],
+        "condicional": [
+          "empoderaría",
+          "empoderarías",
+          "empoderaría",
+          "empoderaríamos",
+          "empoderaríais",
+          "empoderarían"
+        ],
+        "subjuntivo": [
+          "empodere",
+          "empoderes",
+          "empodere",
+          "empoderemos",
+          "empoderéis",
+          "empoderen"
+        ],
+        "imperfecto de subjuntivo": [
+          "empoderara",
+          "empoderaras",
+          "empoderara",
+          "empoderáramos",
+          "empoderarais",
+          "empoderaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera empoderado",
+          "hubieras empoderado",
+          "hubiera empoderado",
+          "hubiéramos empoderado",
+          "hubierais empoderado",
+          "hubieran empoderado"
+        ],
+        "condicional compuesto": [
+          "habría empoderado",
+          "habrías empoderado",
+          "habría empoderado",
+          "habríamos empoderado",
+          "habríais empoderado",
+          "habrían empoderado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.paliativo",
+      "conceptId": "es-b2-paliativo",
+      "word": "paliativo",
+      "vi": "xoa dịu, tạm thời",
+      "en": "palliative",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Son solo medidas paliativas.",
+          "vi": "Chỉ là biện pháp tạm.",
+          "en": "They are only stopgap measures."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.concienciacion",
+      "conceptId": "es-b2-concienciacion",
+      "word": "concienciación",
+      "vi": "nâng cao nhận thức",
+      "en": "awareness-raising",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es una campaña de concienciación.",
+          "vi": "Chiến dịch nâng nhận thức.",
+          "en": "It's an awareness campaign."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.colectivo",
+      "conceptId": "es-b2-colectivo",
+      "word": "colectivo",
+      "vi": "nhóm cộng đồng",
+      "en": "group, collective",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El colectivo pide cambios.",
+          "vi": "Nhóm này đòi thay đổi.",
+          "en": "The group is calling for change."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.altruismo",
+      "conceptId": "es-b2-altruismo",
+      "word": "altruismo",
+      "vi": "lòng vị tha",
+      "en": "altruism",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Actuó por altruismo.",
+          "vi": "Anh làm vì vị tha.",
+          "en": "He acted out of altruism."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b2.g.valoracion-pasado",
+      "title": {
+        "vi": "Đánh giá trong quá khứ",
+        "en": "Past value judgements"
+      },
+      "pattern": "era importante / fue una pena que + imperfecto de subjuntivo",
+      "explain": {
+        "vi": "Câu chính quá khứ thì mệnh đề sau lùi: imperfecto hoặc pluscuamperfecto de subjuntivo.",
+        "en": "Past main clauses take the imperfect or pluperfect subjunctive."
+      },
+      "examples": [
+        {
+          "text": "Era necesario que alguien ayudara.",
+          "vi": "Cần có người giúp.",
+          "en": "Someone needed to help."
+        },
+        {
+          "text": "Fue una pena que cerraran el comedor.",
+          "vi": "Tiếc là họ đóng bếp ăn.",
+          "en": "It was a shame they closed the kitchen."
+        },
+        {
+          "text": "Me pareció injusto que no lo hubieran contratado.",
+          "vi": "Tôi thấy bất công vì anh không được nhận.",
+          "en": "I thought it unfair that they hadn't hired him."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Era urgente que se",
+          "after": "medidas.",
+          "answer": "tomaran",
+          "options": [
+            "tomen",
+            "tomaran",
+            "toman"
+          ],
+          "vi": "Cần gấp có biện pháp.",
+          "en": "It was urgent that measures be taken."
+        },
+        {
+          "type": "cloze",
+          "before": "Fue increíble que",
+          "after": "tanto dinero.",
+          "answer": "recaudaran",
+          "options": [
+            "recaudaron",
+            "recaudaran",
+            "recauden"
+          ],
+          "vi": "Khó tin họ quyên được chừng ấy.",
+          "en": "It was incredible that they raised so much."
+        },
+        {
+          "type": "cloze",
+          "before": "Me alegró que mi hijo",
+          "after": "participado.",
+          "answer": "hubiera",
+          "options": [
+            "haya",
+            "hubiera",
+            "había"
+          ],
+          "vi": "Tôi vui vì con đã tham gia.",
+          "en": "I was glad my son had taken part."
+        },
+        {
+          "type": "order",
+          "text": "Era justo que todos tuvieran las mismas oportunidades.",
+          "vi": "Mọi người có cơ hội như nhau là công bằng.",
+          "en": "It was fair for everyone to have the same opportunities."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.no-porque",
+      "title": {
+        "vi": "no porque… sino porque…",
+        "en": "Correcting a reason"
+      },
+      "pattern": "no porque + subjuntivo, sino porque + indicativo",
+      "explain": {
+        "vi": "Bác bỏ một lý do (subjuntivo) rồi nêu lý do thật (indicativo).",
+        "en": "The rejected reason is subjunctive; the real one indicative."
+      },
+      "examples": [
+        {
+          "text": "Lo hago no porque me paguen, sino porque creo en ello.",
+          "vi": "Tôi làm không phải vì được trả, mà vì tin vào nó.",
+          "en": "I do it not because I'm paid, but because I believe in it."
+        },
+        {
+          "text": "No es que no quiera, es que no puedo.",
+          "vi": "Không phải không muốn, mà không thể.",
+          "en": "It's not that I don't want to, I can't."
+        },
+        {
+          "text": "No porque sea pobre vale menos.",
+          "vi": "Không phải nghèo thì kém giá trị.",
+          "en": "Being poor doesn't make someone worth less."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Dona no porque le",
+          "after": ", sino porque quiere.",
+          "answer": "sobre",
+          "options": [
+            "sobra",
+            "sobre",
+            "sobrará"
+          ],
+          "vi": "Cho không phải vì thừa mà vì muốn.",
+          "en": "She gives not because she has spare, but because she wants to."
+        },
+        {
+          "type": "cloze",
+          "before": "No es que",
+          "after": "héroes.",
+          "answer": "seamos",
+          "options": [
+            "somos",
+            "seamos",
+            "seremos"
+          ],
+          "vi": "Không phải chúng tôi anh hùng gì.",
+          "en": "It's not that we're heroes."
+        },
+        {
+          "type": "cloze",
+          "before": "No vino, no porque lloviera, sino porque",
+          "after": "enfermo.",
+          "answer": "estaba",
+          "options": [
+            "estaba",
+            "estuviera",
+            "esté"
+          ],
+          "vi": "Không đến không phải vì mưa mà vì ốm.",
+          "en": "He didn't come, not because of the rain but because he was ill."
+        },
+        {
+          "type": "order",
+          "text": "No es que no me importe, es que no sé cómo ayudar.",
+          "vi": "Không phải không quan tâm, mà không biết giúp sao.",
+          "en": "It's not that I don't care, I don't know how to help."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.sino",
+      "title": {
+        "vi": "pero, sino, sino que",
+        "en": "but"
+      },
+      "pattern": "no… sino + từ; no… sino que + mệnh đề",
+      "explain": {
+        "vi": "Sau phủ định, sửa lại bằng sino (từ) hoặc sino que (động từ chia).",
+        "en": "After a negative, use sino for a correction and sino que before a conjugated verb."
+      },
+      "examples": [
+        {
+          "text": "No es caridad sino justicia.",
+          "vi": "Không phải bố thí mà là công bằng.",
+          "en": "It isn't charity but justice."
+        },
+        {
+          "text": "No solo donan, sino que además ayudan.",
+          "vi": "Không chỉ quyên mà còn giúp.",
+          "en": "They not only donate but also help."
+        },
+        {
+          "text": "Es pobre, pero generoso.",
+          "vi": "Nghèo nhưng hào phóng.",
+          "en": "He is poor but generous."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "No quiero dinero",
+          "after": "tiempo.",
+          "answer": "sino",
+          "options": [
+            "pero",
+            "sino",
+            "sino que"
+          ],
+          "vi": "Tôi không cần tiền mà cần thời gian.",
+          "en": "I don't want money but time."
+        },
+        {
+          "type": "cloze",
+          "before": "No se queja,",
+          "after": "actúa.",
+          "answer": "sino que",
+          "options": [
+            "pero",
+            "sino",
+            "sino que"
+          ],
+          "vi": "Không than mà hành động.",
+          "en": "He doesn't complain; he acts."
+        },
+        {
+          "type": "cloze",
+          "before": "No tengo mucho,",
+          "after": "puedo ayudar.",
+          "answer": "pero",
+          "options": [
+            "pero",
+            "sino",
+            "sino que"
+          ],
+          "vi": "Không có nhiều nhưng giúp được.",
+          "en": "I haven't got much, but I can help."
+        },
+        {
+          "type": "order",
+          "text": "No solo recogen comida, sino que la reparten.",
+          "vi": "Không chỉ gom mà còn phát đồ ăn.",
+          "en": "They not only collect food but hand it out."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b2.r.comedor",
+      "title": {
+        "vi": "Một buổi ở bếp ăn từ thiện",
+        "en": "A day at the soup kitchen"
+      },
+      "lines": [
+        {
+          "text": "Empecé a ir al comedor social porque mi vecina insistió en que la acompañara.",
+          "vi": "Tôi bắt đầu đến bếp ăn vì chị hàng xóm nài đi cùng.",
+          "en": "I started going to the soup kitchen because my neighbour insisted I go with her."
+        },
+        {
+          "text": "Pensaba que solo serviría platos, pero lo más importante es escuchar.",
+          "vi": "Tưởng chỉ bưng đĩa, nhưng quan trọng nhất là lắng nghe.",
+          "en": "I thought I would just serve food, but listening matters most."
+        },
+        {
+          "text": "Muchas personas no están en la calle porque quieran, sino porque perdieron el trabajo o la salud.",
+          "vi": "Nhiều người ra đường không phải vì muốn mà vì mất việc, mất sức khỏe.",
+          "en": "Many people aren't on the street by choice, but because they lost their job or health."
+        },
+        {
+          "text": "Ahora voy cada semana.",
+          "vi": "Giờ tuần nào tôi cũng đi.",
+          "en": "Now I go every week."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Ai rủ người kể đi?",
+            "en": "Who got the narrator to go?"
+          },
+          "options": [
+            {
+              "vi": "Chị hàng xóm",
+              "en": "A neighbour"
+            },
+            {
+              "vi": "Sếp",
+              "en": "The boss"
+            },
+            {
+              "vi": "Con trai",
+              "en": "Their son"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Theo người kể, điều quan trọng nhất là gì?",
+            "en": "What matters most?"
+          },
+          "options": [
+            {
+              "vi": "Lắng nghe",
+              "en": "Listening"
+            },
+            {
+              "vi": "Nấu ngon",
+              "en": "Good cooking"
+            },
+            {
+              "vi": "Quyên tiền",
+              "en": "Donating money"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
