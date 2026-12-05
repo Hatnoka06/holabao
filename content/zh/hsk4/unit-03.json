@@ -1,0 +1,1203 @@
+{
+  "id": "zh.hsk4.u03",
+  "lang": "zh",
+  "level": 4,
+  "unit": 3,
+  "title": {
+    "vi": "Công việc và nghề nghiệp",
+    "en": "Work and careers"
+  },
+  "words": [
+    {
+      "id": "zh.hsk4.zhiye",
+      "conceptId": "zh-zhiye",
+      "hanzi": "职业",
+      "pinyin": "zhíyè",
+      "hanViet": "chức nghiệp",
+      "vi": "nghề nghiệp",
+      "en": "occupation",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你喜欢什么职业？",
+          "pinyin": "Nǐ xǐhuan shénme zhíyè?",
+          "vi": "Bạn thích nghề gì?",
+          "en": "What occupation appeals to you?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zhuanye",
+      "conceptId": "zh-zhuanye",
+      "hanzi": "专业",
+      "pinyin": "zhuānyè",
+      "hanViet": "chuyên nghiệp",
+      "vi": "chuyên ngành; chuyên nghiệp",
+      "en": "major; professional",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你的专业是什么？",
+          "pinyin": "Nǐ de zhuānyè shì shénme?",
+          "vi": "Chuyên ngành của bạn là gì?",
+          "en": "What's your major?"
+        }
+      ],
+      "bridge": {
+        "vi": "专业 vừa là \"chuyên ngành\" vừa là \"chuyên nghiệp\".",
+        "en": "Both \"major\" and \"professional\"."
+      }
+    },
+    {
+      "id": "zh.hsk4.zhaopin",
+      "conceptId": "zh-zhaopin",
+      "hanzi": "招聘",
+      "pinyin": "zhāopìn",
+      "hanViet": "chiêu sính",
+      "vi": "tuyển dụng",
+      "en": "to recruit",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这家公司正在招聘。",
+          "pinyin": "Zhè jiā gōngsī zhèngzài zhāopìn.",
+          "vi": "Công ty này đang tuyển người.",
+          "en": "This company is hiring."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.yingpin",
+      "conceptId": "zh-yingpin",
+      "hanzi": "应聘",
+      "pinyin": "yìngpìn",
+      "hanViet": "ứng sính",
+      "vi": "ứng tuyển",
+      "en": "to apply for a job",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "很多人来应聘。",
+          "pinyin": "Hěn duō rén lái yìngpìn.",
+          "vi": "Nhiều người đến ứng tuyển.",
+          "en": "Many people came to apply."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shenqing",
+      "conceptId": "zh-shenqing",
+      "hanzi": "申请",
+      "pinyin": "shēnqǐng",
+      "hanViet": "thân thỉnh",
+      "vi": "xin, nộp đơn",
+      "en": "to apply",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我想申请这个工作。",
+          "pinyin": "Wǒ xiǎng shēnqǐng zhège gōngzuò.",
+          "vi": "Tôi muốn xin công việc này.",
+          "en": "I want to apply for this job."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.tiaojian",
+      "conceptId": "zh-tiaojian",
+      "hanzi": "条件",
+      "pinyin": "tiáojiàn",
+      "hanViet": "điều kiện",
+      "vi": "điều kiện",
+      "en": "condition; requirement",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们的工作条件很好。",
+          "pinyin": "Tāmen de gōngzuò tiáojiàn hěn hǎo.",
+          "vi": "Điều kiện làm việc của họ rất tốt.",
+          "en": "Their working conditions are good."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jingyan",
+      "conceptId": "zh-jingyan",
+      "hanzi": "经验",
+      "pinyin": "jīngyàn",
+      "hanViet": "kinh nghiệm",
+      "vi": "kinh nghiệm",
+      "en": "experience",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他有五年的工作经验。",
+          "pinyin": "Tā yǒu wǔ nián de gōngzuò jīngyàn.",
+          "vi": "Anh ấy có năm năm kinh nghiệm làm việc.",
+          "en": "He has five years of work experience."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jingli-2",
+      "conceptId": "zh-jingli-2",
+      "hanzi": "经历",
+      "pinyin": "jīnglì",
+      "hanViet": "kinh lịch",
+      "vi": "trải nghiệm; trải qua",
+      "en": "experience (event)",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "那是一次难忘的经历。",
+          "pinyin": "Nà shì yí cì nánwàng de jīnglì.",
+          "vi": "Đó là một trải nghiệm khó quên.",
+          "en": "It was an unforgettable experience."
+        }
+      ],
+      "bridge": {
+        "vi": "经验 là kinh nghiệm tích lũy; 经历 là chuyện đã trải qua.",
+        "en": "经验 = know-how; 经历 = something you went through."
+      }
+    },
+    {
+      "id": "zh.hsk4.nanwang",
+      "conceptId": "zh-nanwang",
+      "hanzi": "难忘",
+      "pinyin": "nánwàng",
+      "hanViet": "nan vong",
+      "vi": "khó quên",
+      "en": "unforgettable",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是一个难忘的夏天。",
+          "pinyin": "Zhè shì yí gè nánwàng de xiàtiān.",
+          "vi": "Đây là một mùa hè khó quên.",
+          "en": "It was a summer to remember."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.nengli",
+      "conceptId": "zh-nengli",
+      "hanzi": "能力",
+      "pinyin": "nénglì",
+      "hanViet": "năng lực",
+      "vi": "năng lực",
+      "en": "ability",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她的工作能力很强。",
+          "pinyin": "Tā de gōngzuò nénglì hěn qiáng.",
+          "vi": "Năng lực làm việc của cô ấy rất tốt.",
+          "en": "She is very capable."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.qiang",
+      "conceptId": "zh-qiang",
+      "hanzi": "强",
+      "pinyin": "qiáng",
+      "hanViet": "cường",
+      "vi": "mạnh, giỏi",
+      "en": "strong",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的能力比我强。",
+          "pinyin": "Tā de nénglì bǐ wǒ qiáng.",
+          "vi": "Năng lực anh ấy hơn tôi.",
+          "en": "He is more capable than me."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.youxiu",
+      "conceptId": "zh-youxiu",
+      "hanzi": "优秀",
+      "pinyin": "yōuxiù",
+      "hanViet": "ưu tú",
+      "vi": "xuất sắc",
+      "en": "outstanding",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她是一个优秀的学生。",
+          "pinyin": "Tā shì yí gè yōuxiù de xuésheng.",
+          "vi": "Cô ấy là một học sinh xuất sắc.",
+          "en": "She is an outstanding student."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.tigong",
+      "conceptId": "zh-tigong",
+      "hanzi": "提供",
+      "pinyin": "tígōng",
+      "hanViet": "đề cung",
+      "vi": "cung cấp",
+      "en": "to provide",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公司给我们提供午饭。",
+          "pinyin": "Gōngsī gěi wǒmen tígōng wǔfàn.",
+          "vi": "Công ty cung cấp bữa trưa cho chúng tôi.",
+          "en": "The company provides lunch."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.gongzi",
+      "conceptId": "zh-gongzi",
+      "hanzi": "工资",
+      "pinyin": "gōngzī",
+      "hanViet": "công tư (lương)",
+      "vi": "tiền lương",
+      "en": "wages; salary",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的工资不太高。",
+          "pinyin": "Tā de gōngzī bú tài gāo.",
+          "vi": "Lương anh ấy không cao lắm.",
+          "en": "His pay is not very high."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shouru",
+      "conceptId": "zh-shouru",
+      "hanzi": "收入",
+      "pinyin": "shōurù",
+      "hanViet": "thu nhập",
+      "vi": "thu nhập",
+      "en": "income",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今年家里的收入增加了。",
+          "pinyin": "Jīnnián jiālǐ de shōurù zēngjiā le.",
+          "vi": "Năm nay thu nhập gia đình tăng.",
+          "en": "Our household income rose this year."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zengjia",
+      "conceptId": "zh-zengjia",
+      "hanzi": "增加",
+      "pinyin": "zēngjiā",
+      "hanViet": "tăng gia",
+      "vi": "tăng lên",
+      "en": "to increase",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "来旅游的人增加了很多。",
+          "pinyin": "Lái lǚyóu de rén zēngjiā le hěn duō.",
+          "vi": "Khách du lịch tăng lên nhiều.",
+          "en": "Far more tourists are coming."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jiaban",
+      "conceptId": "zh-jiaban",
+      "hanzi": "加班",
+      "pinyin": "jiābān",
+      "hanViet": "gia ban",
+      "vi": "làm thêm giờ",
+      "en": "to work overtime",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天晚上我又要加班。",
+          "pinyin": "Jīntiān wǎnshang wǒ yòu yào jiābān.",
+          "vi": "Tối nay tôi lại phải tăng ca.",
+          "en": "I'm working late again tonight."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.chuchai",
+      "conceptId": "zh-chuchai",
+      "hanzi": "出差",
+      "pinyin": "chūchāi",
+      "hanViet": "xuất sai",
+      "vi": "đi công tác",
+      "en": "to go on a business trip",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "爸爸去上海出差了。",
+          "pinyin": "Bàba qù Shànghǎi chūchāi le.",
+          "vi": "Bố đi công tác ở Thượng Hải rồi.",
+          "en": "Dad is away on business in Shanghai."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.dagong",
+      "conceptId": "zh-dagong",
+      "hanzi": "打工",
+      "pinyin": "dǎgōng",
+      "hanViet": "đả công",
+      "vi": "đi làm thêm",
+      "en": "to work part-time",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "暑假他在饭馆打工。",
+          "pinyin": "Shǔjià tā zài fànguǎn dǎgōng.",
+          "vi": "Nghỉ hè cậu ấy làm thêm ở quán ăn.",
+          "en": "He works at a restaurant over summer."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.danwei",
+      "conceptId": "zh-danwei",
+      "hanzi": "单位",
+      "pinyin": "dānwèi",
+      "hanViet": "đơn vị",
+      "vi": "cơ quan",
+      "en": "workplace; unit",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你在哪个单位工作？",
+          "pinyin": "Nǐ zài nǎge dānwèi gōngzuò?",
+          "vi": "Bạn làm ở cơ quan nào?",
+          "en": "Which organisation do you work for?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.bumen",
+      "conceptId": "zh-bumen",
+      "hanzi": "部门",
+      "pinyin": "bùmén",
+      "hanViet": "bộ môn",
+      "vi": "phòng ban",
+      "en": "department",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们部门有十个人。",
+          "pinyin": "Wǒmen bùmén yǒu shí gè rén.",
+          "vi": "Phòng chúng tôi có mười người.",
+          "en": "There are ten people in our department."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.bangong",
+      "conceptId": "zh-bangong",
+      "hanzi": "办公",
+      "pinyin": "bàngōng",
+      "hanViet": "bàn công",
+      "vi": "làm việc (văn phòng)",
+      "en": "to work (in an office)",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "现在很多人在家办公。",
+          "pinyin": "Xiànzài hěn duō rén zài jiā bàngōng.",
+          "vi": "Giờ nhiều người làm việc tại nhà.",
+          "en": "Many people work from home now."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.banshi",
+      "conceptId": "zh-banshi",
+      "hanzi": "办事",
+      "pinyin": "bànshì",
+      "hanViet": "bàn sự",
+      "vi": "giải quyết công việc",
+      "en": "to handle affairs",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他办事很认真。",
+          "pinyin": "Tā bànshì hěn rènzhēn.",
+          "vi": "Anh ấy làm việc rất cẩn thận.",
+          "en": "He handles things conscientiously."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.banli",
+      "conceptId": "zh-banli",
+      "hanzi": "办理",
+      "pinyin": "bànlǐ",
+      "hanViet": "bàn lý",
+      "vi": "làm thủ tục",
+      "en": "to process",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请到二层办理。",
+          "pinyin": "Qǐng dào èr céng bànlǐ.",
+          "vi": "Mời lên tầng hai làm thủ tục.",
+          "en": "Please go to the second floor to process it."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.guanli",
+      "conceptId": "zh-guanli",
+      "hanzi": "管理",
+      "pinyin": "guǎnlǐ",
+      "hanViet": "quản lý",
+      "vi": "quản lý",
+      "en": "to manage",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他管理这家商店。",
+          "pinyin": "Tā guǎnlǐ zhè jiā shāngdiàn.",
+          "vi": "Anh ấy quản lý cửa hàng này.",
+          "en": "He manages this shop."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.fuze",
+      "conceptId": "zh-fuze",
+      "hanzi": "负责",
+      "pinyin": "fùzé",
+      "hanViet": "phụ trách",
+      "vi": "phụ trách; có trách nhiệm",
+      "en": "to be responsible for",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这件事由我负责。",
+          "pinyin": "Zhè jiàn shì yóu wǒ fùzé.",
+          "vi": "Việc này tôi phụ trách.",
+          "en": "I'm in charge of this."
+        }
+      ],
+      "bridge": {
+        "vi": "由 ai 负责 = do ai phụ trách.",
+        "en": "由 + person + 负责."
+      }
+    },
+    {
+      "id": "zh.hsk4.you-5",
+      "conceptId": "zh-you-5",
+      "hanzi": "由",
+      "pinyin": "yóu",
+      "hanViet": "do",
+      "vi": "do, bởi; từ",
+      "en": "by; from",
+      "pos": "other",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "晚饭由爸爸做。",
+          "pinyin": "Wǎnfàn yóu bàba zuò.",
+          "vi": "Bữa tối do bố nấu.",
+          "en": "Dad is the one making dinner."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.fuzeren",
+      "conceptId": "zh-fuzeren",
+      "hanzi": "负责人",
+      "pinyin": "fùzérén",
+      "hanViet": "phụ trách nhân",
+      "vi": "người phụ trách",
+      "en": "person in charge",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请问，这里的负责人是谁？",
+          "pinyin": "Qǐngwèn, zhèlǐ de fùzérén shì shéi?",
+          "vi": "Xin hỏi người phụ trách ở đây là ai?",
+          "en": "Excuse me, who is in charge here?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zeren",
+      "conceptId": "zh-zeren",
+      "hanzi": "责任",
+      "pinyin": "zérèn",
+      "hanViet": "trách nhiệm",
+      "vi": "trách nhiệm",
+      "en": "responsibility",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "照顾老人是我们的责任。",
+          "pinyin": "Zhàogù lǎorén shì wǒmen de zérèn.",
+          "vi": "Chăm sóc người già là trách nhiệm của chúng ta.",
+          "en": "Looking after the elderly is our duty."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.renwu",
+      "conceptId": "zh-renwu",
+      "hanzi": "任务",
+      "pinyin": "rènwu",
+      "hanViet": "nhiệm vụ",
+      "vi": "nhiệm vụ",
+      "en": "task",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天的任务完成了。",
+          "pinyin": "Jīntiān de rènwu wánchéng le.",
+          "vi": "Nhiệm vụ hôm nay xong rồi.",
+          "en": "Today's task is done."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jingji",
+      "conceptId": "zh-jingji",
+      "hanzi": "经济",
+      "pinyin": "jīngjì",
+      "hanViet": "kinh tế",
+      "vi": "kinh tế",
+      "en": "economy",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个城市的经济发展很快。",
+          "pinyin": "Zhège chéngshì de jīngjì fāzhǎn hěn kuài.",
+          "vi": "Kinh tế thành phố này phát triển nhanh.",
+          "en": "The city's economy is growing fast."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.gongchang",
+      "conceptId": "zh-gongchang",
+      "hanzi": "工厂",
+      "pinyin": "gōngchǎng",
+      "hanViet": "công xưởng",
+      "vi": "nhà máy",
+      "en": "factory",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这家工厂很大。",
+          "pinyin": "Zhè jiā gōngchǎng hěn dà.",
+          "vi": "Nhà máy này rất lớn.",
+          "en": "This factory is large."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.gongren",
+      "conceptId": "zh-gongren",
+      "hanzi": "工人",
+      "pinyin": "gōngrén",
+      "hanViet": "công nhân",
+      "vi": "công nhân",
+      "en": "worker",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他父亲是一名工人。",
+          "pinyin": "Tā fùqīn shì yì míng gōngrén.",
+          "vi": "Bố anh ấy là công nhân.",
+          "en": "His father is a factory worker."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shifu",
+      "conceptId": "zh-shifu",
+      "hanzi": "师傅",
+      "pinyin": "shīfu",
+      "hanViet": "sư phó",
+      "vi": "bác tài; thợ cả",
+      "en": "master worker (address)",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "师傅，请在前面停车。",
+          "pinyin": "Shīfu, qǐng zài qiánmiàn tíngchē.",
+          "vi": "Bác tài, cho dừng phía trước.",
+          "en": "Driver, please stop up ahead."
+        }
+      ],
+      "bridge": {
+        "vi": "师傅 dùng để gọi tài xế, thợ sửa chữa một cách lịch sự.",
+        "en": "Polite address for drivers and tradespeople."
+      }
+    },
+    {
+      "id": "zh.hsk4.tingche",
+      "conceptId": "zh-tingche",
+      "hanzi": "停车",
+      "pinyin": "tíngchē",
+      "hanViet": "đình xa",
+      "vi": "dừng, đỗ xe",
+      "en": "to stop or park",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这里不能停车。",
+          "pinyin": "Zhèlǐ bù néng tíngchē.",
+          "vi": "Chỗ này không được đỗ xe.",
+          "en": "No parking here."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.lushi",
+      "conceptId": "zh-lushi",
+      "hanzi": "律师",
+      "pinyin": "lǜshī",
+      "hanViet": "luật sư",
+      "vi": "luật sư",
+      "en": "lawyer",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她想当律师。",
+          "pinyin": "Tā xiǎng dāng lǜshī.",
+          "vi": "Cô ấy muốn làm luật sư.",
+          "en": "She wants to be a lawyer."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.dang",
+      "conceptId": "zh-dang",
+      "hanzi": "当",
+      "pinyin": "dāng",
+      "hanViet": "đương",
+      "vi": "làm (nghề); khi",
+      "en": "to work as; when",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我哥哥长大想当大夫。",
+          "pinyin": "Wǒ gēge zhǎngdà xiǎng dāng dàifu.",
+          "vi": "Anh tôi lớn lên muốn làm bác sĩ.",
+          "en": "My brother wants to be a doctor."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.daifu",
+      "conceptId": "zh-daifu",
+      "hanzi": "大夫",
+      "pinyin": "dàifu",
+      "hanViet": "đại phu",
+      "vi": "bác sĩ (khẩu ngữ)",
+      "en": "doctor",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "大夫让我多喝水。",
+          "pinyin": "Dàifu ràng wǒ duō hē shuǐ.",
+          "vi": "Bác sĩ bảo tôi uống nhiều nước.",
+          "en": "The doctor told me to drink more water."
+        }
+      ],
+      "bridge": {
+        "vi": "Đọc dàifu, không đọc dàfū.",
+        "en": "Read dàifu."
+      }
+    },
+    {
+      "id": "zh.hsk4.hushi",
+      "conceptId": "zh-hushi",
+      "hanzi": "护士",
+      "pinyin": "hùshi",
+      "hanViet": "hộ sĩ",
+      "vi": "y tá",
+      "en": "nurse",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "护士对病人很有耐心。",
+          "pinyin": "Hùshi duì bìngrén hěn yǒu nàixīn.",
+          "vi": "Y tá rất kiên nhẫn với bệnh nhân.",
+          "en": "The nurse is very patient with patients."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.naixin",
+      "conceptId": "zh-naixin",
+      "hanzi": "耐心",
+      "pinyin": "nàixīn",
+      "hanViet": "nại tâm",
+      "vi": "kiên nhẫn",
+      "en": "patient; patience",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "老师很耐心地回答我们的问题。",
+          "pinyin": "Lǎoshī hěn nàixīn de huídá wǒmen de wèntí.",
+          "vi": "Thầy kiên nhẫn trả lời câu hỏi của chúng tôi.",
+          "en": "The teacher answers us patiently."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.daoyou",
+      "conceptId": "zh-daoyou",
+      "hanzi": "导游",
+      "pinyin": "dǎoyóu",
+      "hanViet": "đạo du",
+      "vi": "hướng dẫn viên du lịch",
+      "en": "tour guide",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "导游正在介绍这个地方。",
+          "pinyin": "Dǎoyóu zhèngzài jièshào zhège dìfang.",
+          "vi": "Hướng dẫn viên đang giới thiệu nơi này.",
+          "en": "The guide is introducing the place."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jizhe",
+      "conceptId": "zh-jizhe",
+      "hanzi": "记者",
+      "pinyin": "jìzhě",
+      "hanViet": "ký giả",
+      "vi": "phóng viên",
+      "en": "journalist",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "记者问了他很多问题。",
+          "pinyin": "Jìzhě wèn le tā hěn duō wèntí.",
+          "vi": "Phóng viên hỏi anh ấy nhiều câu.",
+          "en": "The reporter asked him many questions."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jingcha",
+      "conceptId": "zh-jingcha",
+      "hanzi": "警察",
+      "pinyin": "jǐngchá",
+      "hanViet": "cảnh sát",
+      "vi": "cảnh sát",
+      "en": "police",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你可以问警察怎么走。",
+          "pinyin": "Nǐ kěyǐ wèn jǐngchá zěnme zǒu.",
+          "vi": "Bạn có thể hỏi đường cảnh sát.",
+          "en": "You can ask a police officer for directions."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.anzhao",
+      "conceptId": "zh-anzhao",
+      "hanzi": "按照",
+      "pinyin": "ànzhào",
+      "hanViet": "án chiếu",
+      "vi": "theo, dựa theo",
+      "en": "according to",
+      "pos": "other",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请按照老师的要求做。",
+          "pinyin": "Qǐng ànzhào lǎoshī de yāoqiú zuò.",
+          "vi": "Hãy làm theo yêu cầu của thầy.",
+          "en": "Do it as the teacher asks."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.duiyu",
+      "conceptId": "zh-duiyu",
+      "hanzi": "对于",
+      "pinyin": "duìyú",
+      "hanViet": "đối ư",
+      "vi": "đối với",
+      "en": "regarding",
+      "pos": "other",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "对于这个问题，我还要想一想。",
+          "pinyin": "Duìyú zhège wèntí, wǒ hái yào xiǎng yi xiǎng.",
+          "vi": "Về vấn đề này, tôi còn phải nghĩ.",
+          "en": "I need to think more about this question."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jishi",
+      "conceptId": "zh-jishi",
+      "hanzi": "即使",
+      "pinyin": "jíshǐ",
+      "hanViet": "tức sử",
+      "vi": "cho dù",
+      "en": "even if",
+      "pos": "other",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "即使加班，我也要学中文。",
+          "pinyin": "Jíshǐ jiābān, wǒ yě yào xué Zhōngwén.",
+          "vi": "Dù phải tăng ca, tôi vẫn học tiếng Trung.",
+          "en": "Even if I work late, I'll study Chinese."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jihua",
+      "conceptId": "zh-jihua",
+      "hanzi": "计划",
+      "pinyin": "jìhuà",
+      "hanViet": "kế hoạch",
+      "vi": "kế hoạch",
+      "en": "plan",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你暑假有什么计划？",
+          "pinyin": "Nǐ shǔjià yǒu shénme jìhuà?",
+          "vi": "Nghỉ hè bạn có kế hoạch gì?",
+          "en": "What are your summer plans?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.kanfa",
+      "conceptId": "zh-kanfa",
+      "hanzi": "看法",
+      "pinyin": "kànfǎ",
+      "hanViet": "khán pháp",
+      "vi": "cách nhìn, ý kiến",
+      "en": "view; opinion",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你对这件事有什么看法？",
+          "pinyin": "Nǐ duì zhè jiàn shì yǒu shénme kànfǎ?",
+          "vi": "Bạn nghĩ gì về chuyện này?",
+          "en": "What is your view on this?"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk4.g.jishi",
+      "title": {
+        "vi": "Cho dù … cũng …: 即使 … 也",
+        "en": "Even if … still"
+      },
+      "pattern": "即使 + giả thiết，(chủ ngữ) + 也 + kết quả",
+      "explain": {
+        "vi": "即使 nói một giả thiết (chưa chắc xảy ra) và khẳng định kết quả không đổi. Khác 尽管: 尽管 nói việc đã có thật.",
+        "en": "A hypothetical concession; 尽管 concedes a real fact."
+      },
+      "examples": [
+        {
+          "text": "即使明天下雨，我们也要去。",
+          "pinyin": "Jíshǐ míngtiān xià yǔ, wǒmen yě yào qù.",
+          "vi": "Dù mai mưa chúng tôi vẫn đi.",
+          "en": "We'll go even if it rains tomorrow."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "工资不高，我也想做这个工作。",
+          "answer": "即使",
+          "options": [
+            "即使",
+            "因为",
+            "既然"
+          ],
+          "vi": "Dù lương không cao, tôi vẫn muốn làm việc này.",
+          "en": "I want this job even if the pay isn't high."
+        },
+        {
+          "type": "order",
+          "text": "即使很忙，他也每天锻炼。",
+          "vi": "Dù bận, ngày nào anh ấy cũng tập.",
+          "en": "Busy or not, he exercises daily."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk4.g.anzhao",
+      "title": {
+        "vi": "Dựa theo: 按照 / 按",
+        "en": "According to: 按照 / 按"
+      },
+      "pattern": "按照 + quy định/yêu cầu + động từ",
+      "explain": {
+        "vi": "Làm theo một chuẩn có sẵn. 按 là dạng ngắn, đi với danh từ ngắn: 按时 (đúng giờ). 按照 đi với cụm dài hơn.",
+        "en": "Follow a given standard."
+      },
+      "examples": [
+        {
+          "text": "我们按照计划出发了。",
+          "pinyin": "Wǒmen ànzhào jìhuà chūfā le.",
+          "vi": "Chúng tôi xuất phát theo kế hoạch.",
+          "en": "We set off according to plan."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "请",
+          "after": "这个要求写作文。",
+          "answer": "按照",
+          "options": [
+            "按照",
+            "对于",
+            "由于"
+          ],
+          "vi": "Hãy viết bài theo yêu cầu này.",
+          "en": "Write the essay following this requirement."
+        },
+        {
+          "type": "order",
+          "text": "请按照老师说的做。",
+          "vi": "Hãy làm theo lời thầy.",
+          "en": "Do as the teacher says."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk4.g.duiyu",
+      "title": {
+        "vi": "Đối với, về: 对于",
+        "en": "Regarding: 对于"
+      },
+      "pattern": "对于 + đối tượng，chủ ngữ + nhận xét",
+      "explain": {
+        "vi": "Nêu đối tượng đang bàn tới. Thường đặt đầu câu. Không dùng 对于 để chỉ người nhận hành động: nói 对我很好, không nói 对于我很好.",
+        "en": "Introduces the topic; not for treatment of people."
+      },
+      "examples": [
+        {
+          "text": "对于学生来说，时间很重要。",
+          "pinyin": "Duìyú xuésheng lái shuō, shíjiān hěn zhòngyào.",
+          "vi": "Đối với học sinh, thời gian rất quan trọng.",
+          "en": "For students, time matters a lot."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "这件事，大家有不同的看法。",
+          "answer": "对于",
+          "options": [
+            "对于",
+            "按照",
+            "为了"
+          ],
+          "vi": "Về chuyện này, mọi người có ý kiến khác nhau.",
+          "en": "People see this differently."
+        },
+        {
+          "type": "order",
+          "text": "对于我来说，家人最重要。",
+          "vi": "Với tôi, gia đình quan trọng nhất.",
+          "en": "For me, family matters most."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk4.r.yingpin",
+      "title": {
+        "vi": "Hội thoại: Đi phỏng vấn",
+        "en": "Dialogue: A job interview"
+      },
+      "lines": [
+        {
+          "text": "请介绍一下你的专业和工作经验。",
+          "pinyin": "Qǐng jièshào yíxià nǐ de zhuānyè hé gōngzuò jīngyàn.",
+          "vi": "Mời bạn giới thiệu chuyên ngành và kinh nghiệm.",
+          "en": "Tell us about your major and experience.",
+          "speaker": "经理"
+        },
+        {
+          "text": "我的专业是中文，在旅游公司工作过。",
+          "pinyin": "Wǒ de zhuānyè shì Zhōngwén, zài lǚyóu gōngsī gōngzuò guo.",
+          "vi": "Em học tiếng Trung, từng làm ở công ty du lịch.",
+          "en": "I majored in Chinese and have worked at a travel company.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "这个工作有时要加班和出差，你可以吗？",
+          "pinyin": "Zhège gōngzuò yǒushí yào jiābān hé chūchāi, nǐ kěyǐ ma?",
+          "vi": "Việc này đôi khi phải tăng ca và đi công tác, được không?",
+          "en": "The job sometimes means overtime and travel. Is that all right?",
+          "speaker": "经理"
+        },
+        {
+          "text": "可以。即使很忙，我也会认真完成任务。",
+          "pinyin": "Kěyǐ. Jíshǐ hěn máng, wǒ yě huì rènzhēn wánchéng rènwu.",
+          "vi": "Được ạ. Dù bận em vẫn làm tốt nhiệm vụ.",
+          "en": "Yes. However busy it gets, I'll do my tasks properly.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "好，下个星期给你回电话。",
+          "pinyin": "Hǎo, xià gè xīngqī gěi nǐ huí diànhuà.",
+          "vi": "Tốt, tuần sau chúng tôi gọi lại.",
+          "en": "Good. We'll call you next week.",
+          "speaker": "经理"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Lan học chuyên ngành gì?",
+            "en": "What was Lan's major?"
+          },
+          "options": [
+            {
+              "vi": "Tiếng Trung",
+              "en": "Chinese"
+            },
+            {
+              "vi": "Kinh tế",
+              "en": "Economics"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Công việc này đôi khi cần gì?",
+            "en": "What does the job sometimes require?"
+          },
+          "options": [
+            {
+              "vi": "Tăng ca và đi công tác",
+              "en": "Overtime and travel"
+            },
+            {
+              "vi": "Nghỉ thứ Hai",
+              "en": "Mondays off"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

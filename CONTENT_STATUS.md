@@ -34,3 +34,4 @@
 - HSK 3 Unit 12 (cách nói thường dùng) soạn 05/12/2026: 25 từ, 3 điểm ngữ pháp (一边…一边, 挺…的/可…了, 向/为). HSK 3 đủ 487/487 từ chuẩn 2026.
 - HSK 4 Unit 1 (gia đình, tình cảm): 43 từ, 3 ngữ pháp, 2 bài đọc; needsReview.
 - HSK 4 Unit 2 (học tập, thi cử): 47 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
+- HSK 4 Unit 3 (công việc, nghề nghiệp): 48 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
