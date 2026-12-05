@@ -349,7 +349,7 @@ audiencia|la|khán thính giả|audience|n|El programa tiene mucha audiencia.|Ch
 espectador|el|khán giả|viewer, spectator|n|El espectador decide.|Khán giả quyết định.|The viewer decides.
 oyente|el|thính giả|listener|n|Llamó un oyente.|Một thính giả gọi đến.|A listener phoned in.
 lector|el|độc giả|reader|n|Es un gran lector.|Anh đọc rất nhiều.|He is a great reader.
-suscribirse||đăng ký (báo, kênh)|to subscribe|p|Quiero suscribirme.|Tôi muốn đăng ký.|I want to subscribe.
+suscribirse||đăng ký (báo, kênh)|to subscribe|v|Quiero suscribirme.|Tôi muốn đăng ký.|I want to subscribe.
 difundir||phổ biến, lan truyền|to spread, to broadcast|v|No difundas rumores.|Đừng lan tin đồn.|Do not spread rumours.
 rumor|el|tin đồn|rumour|n|Es solo un rumor.|Chỉ là tin đồn.|It is only a rumour.
 bulo|el|tin giả|hoax|n|Ese mensaje es un bulo.|Tin nhắn đó là giả.|That message is a hoax.

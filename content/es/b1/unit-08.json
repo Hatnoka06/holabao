@@ -961,7 +961,7 @@
       "word": "suscribirse",
       "vi": "đăng ký (báo, kênh)",
       "en": "to subscribe",
-      "pos": "phrase",
+      "pos": "verb",
       "level": "B1",
       "examples": [
         {
@@ -970,7 +970,65 @@
           "en": "I want to subscribe."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me suscribo",
+          "te suscribes",
+          "se suscribe",
+          "nos suscribimos",
+          "os suscribís",
+          "se suscriben"
+        ],
+        "indefinido": [
+          "me suscribí",
+          "te suscribiste",
+          "se suscribió",
+          "nos suscribimos",
+          "os suscribisteis",
+          "se suscribieron"
+        ],
+        "imperfecto": [
+          "me suscribía",
+          "te suscribías",
+          "se suscribía",
+          "nos suscribíamos",
+          "os suscribíais",
+          "se suscribían"
+        ],
+        "perfecto": [
+          "me he suscrito",
+          "te has suscrito",
+          "se ha suscrito",
+          "nos hemos suscrito",
+          "os habéis suscrito",
+          "se han suscrito"
+        ],
+        "futuro": [
+          "me suscribiré",
+          "te suscribirás",
+          "se suscribirá",
+          "nos suscribiremos",
+          "os suscribiréis",
+          "se suscribirán"
+        ],
+        "condicional": [
+          "me suscribiría",
+          "te suscribirías",
+          "se suscribiría",
+          "nos suscribiríamos",
+          "os suscribiríais",
+          "se suscribirían"
+        ],
+        "subjuntivo": [
+          "me suscriba",
+          "te suscribas",
+          "se suscriba",
+          "nos suscribamos",
+          "os suscribáis",
+          "se suscriban"
+        ]
+      }
     },
     {
       "id": "es.b1.difundir",

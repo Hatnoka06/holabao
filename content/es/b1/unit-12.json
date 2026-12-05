@@ -1,0 +1,1607 @@
+{
+  "id": "es.b1.u12",
+  "lang": "es",
+  "level": "B1",
+  "unit": 12,
+  "title": {
+    "vi": "Thành phố và nơi chốn",
+    "en": "The city and its places"
+  },
+  "words": [
+    {
+      "id": "es.b1.urbanismo",
+      "conceptId": "es-b1-urbanismo",
+      "word": "urbanismo",
+      "vi": "quy hoạch đô thị",
+      "en": "town planning",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El urbanismo mejora la vida.",
+          "vi": "Quy hoạch giúp đời tốt hơn.",
+          "en": "Planning improves life."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.urbano",
+      "conceptId": "es-b1-urbano",
+      "word": "urbano",
+      "vi": "thuộc đô thị",
+      "en": "urban",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La vida urbana es rápida.",
+          "vi": "Đời sống đô thị vội.",
+          "en": "Urban life is fast."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.rural",
+      "conceptId": "es-b1-rural",
+      "word": "rural",
+      "vi": "thuộc nông thôn",
+      "en": "rural",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Prefiero el turismo rural.",
+          "vi": "Tôi thích du lịch đồng quê.",
+          "en": "I prefer rural tourism."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.metropoli",
+      "conceptId": "es-b1-metropoli",
+      "word": "metrópoli",
+      "vi": "đại đô thị",
+      "en": "metropolis",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es una gran metrópoli.",
+          "vi": "Đó là đại đô thị.",
+          "en": "It is a great metropolis."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.casco-antiguo",
+      "conceptId": "es-b1-casco-antiguo",
+      "word": "casco antiguo",
+      "vi": "khu phố cổ",
+      "en": "old town",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El casco antiguo, que es precioso, está cerrado a los coches.",
+          "vi": "Phố cổ, vốn rất đẹp, cấm ô tô.",
+          "en": "The old town, which is lovely, is closed to cars."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.barrio-residencial",
+      "conceptId": "es-b1-barrio-residencial",
+      "word": "barrio residencial",
+      "vi": "khu dân cư",
+      "en": "residential area",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Vivo en un barrio residencial.",
+          "vi": "Tôi ở khu dân cư.",
+          "en": "I live in a residential area."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.poligono-industrial",
+      "conceptId": "es-b1-poligono-industrial",
+      "word": "polígono industrial",
+      "vi": "khu công nghiệp",
+      "en": "industrial estate",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La fábrica está en un polígono industrial.",
+          "vi": "Nhà máy ở khu công nghiệp.",
+          "en": "The factory is on an industrial estate."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.periferia",
+      "conceptId": "es-b1-periferia",
+      "word": "periferia",
+      "vi": "vùng ven",
+      "en": "outskirts, periphery",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mucha gente vive en la periferia.",
+          "vi": "Nhiều người ở vùng ven.",
+          "en": "Many people live on the outskirts."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.acera",
+      "conceptId": "es-b1-acera",
+      "word": "acera",
+      "vi": "vỉa hè",
+      "en": "pavement",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Camina por la acera.",
+          "vi": "Đi trên vỉa hè.",
+          "en": "Walk on the pavement."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.calzada",
+      "conceptId": "es-b1-calzada",
+      "word": "calzada",
+      "vi": "lòng đường",
+      "en": "roadway",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No cruces por la calzada así.",
+          "vi": "Đừng băng lòng đường kiểu đó.",
+          "en": "Do not cross the road like that."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.carril-bici",
+      "conceptId": "es-b1-carril-bici",
+      "word": "carril bici",
+      "vi": "làn xe đạp",
+      "en": "cycle lane",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Han hecho un carril bici.",
+          "vi": "Họ đã làm làn xe đạp.",
+          "en": "They have built a cycle lane."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.peaton",
+      "conceptId": "es-b1-peaton",
+      "word": "peatón",
+      "vi": "người đi bộ",
+      "en": "pedestrian",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El peatón tiene preferencia.",
+          "vi": "Người đi bộ được ưu tiên.",
+          "en": "The pedestrian has priority."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.peatonal",
+      "conceptId": "es-b1-peatonal",
+      "word": "peatonal",
+      "vi": "dành cho đi bộ",
+      "en": "pedestrian (adj)",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es una calle peatonal.",
+          "vi": "Đó là phố đi bộ.",
+          "en": "It is a pedestrian street."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.farola",
+      "conceptId": "es-b1-farola",
+      "word": "farola",
+      "vi": "cột đèn đường",
+      "en": "street lamp",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La farola no se enciende.",
+          "vi": "Đèn đường không sáng.",
+          "en": "The street lamp does not come on."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.papelera",
+      "conceptId": "es-b1-papelera",
+      "word": "papelera",
+      "vi": "thùng rác nhỏ",
+      "en": "litter bin",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tíralo a la papelera.",
+          "vi": "Vứt vào thùng.",
+          "en": "Put it in the bin."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.fuente-publica",
+      "conceptId": "es-b1-fuente-publica",
+      "word": "fuente pública",
+      "vi": "vòi nước công cộng",
+      "en": "drinking fountain",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Hay una fuente pública en la plaza.",
+          "vi": "Quảng trường có vòi nước.",
+          "en": "There is a fountain in the square."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.estatua",
+      "conceptId": "es-b1-estatua",
+      "word": "estatua",
+      "vi": "bức tượng",
+      "en": "statue",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La estatua que está en el centro es antigua.",
+          "vi": "Bức tượng ở giữa rất cổ.",
+          "en": "The statue in the middle is old."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.rascacielos",
+      "conceptId": "es-b1-rascacielos",
+      "word": "rascacielos",
+      "vi": "nhà chọc trời",
+      "en": "skyscraper",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Construyen un rascacielos.",
+          "vi": "Họ đang xây nhà chọc trời.",
+          "en": "They are building a skyscraper."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.bloque-de-pisos",
+      "conceptId": "es-b1-bloque-de-pisos",
+      "word": "bloque de pisos",
+      "vi": "tòa chung cư",
+      "en": "block of flats",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Vivo en un bloque de pisos.",
+          "vi": "Tôi ở chung cư.",
+          "en": "I live in a block of flats."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.portal",
+      "conceptId": "es-b1-portal",
+      "word": "portal",
+      "vi": "sảnh vào tòa nhà",
+      "en": "entrance hall",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Te espero en el portal.",
+          "vi": "Mình đợi ở sảnh.",
+          "en": "I will wait in the entrance."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.portero",
+      "conceptId": "es-b1-portero",
+      "word": "portero",
+      "vi": "người gác cổng; thủ môn",
+      "en": "doorman; goalkeeper",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El portero, que es muy amable, guarda los paquetes.",
+          "vi": "Bác bảo vệ tốt bụng giữ bưu kiện.",
+          "en": "The doorman, who is very kind, keeps parcels."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.azotea",
+      "conceptId": "es-b1-azotea",
+      "word": "azotea",
+      "vi": "sân thượng (mái bằng)",
+      "en": "flat roof",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Subimos a la azotea.",
+          "vi": "Chúng tôi lên sân thượng.",
+          "en": "We went up to the roof."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.sotano",
+      "conceptId": "es-b1-sotano",
+      "word": "sótano",
+      "vi": "tầng hầm",
+      "en": "basement",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El trastero está en el sótano.",
+          "vi": "Kho ở tầng hầm.",
+          "en": "The storeroom is in the basement."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.trastero",
+      "conceptId": "es-b1-trastero",
+      "word": "trastero",
+      "vi": "phòng kho",
+      "en": "storeroom",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Guardo la bici en el trastero.",
+          "vi": "Tôi cất xe đạp trong kho.",
+          "en": "I keep the bike in the storeroom."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.comunidad-de-vecinos",
+      "conceptId": "es-b1-comunidad-de-vecinos",
+      "word": "comunidad de vecinos",
+      "vi": "ban quản lý cư dân",
+      "en": "residents' association",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La comunidad de vecinos se reúne hoy.",
+          "vi": "Cư dân họp hôm nay.",
+          "en": "The residents meet today."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.vivienda",
+      "conceptId": "es-b1-vivienda",
+      "word": "vivienda",
+      "vi": "nhà ở",
+      "en": "housing, dwelling",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La vivienda está carísima.",
+          "vi": "Nhà ở đắt kinh khủng.",
+          "en": "Housing is extremely expensive."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.inmobiliaria",
+      "conceptId": "es-b1-inmobiliaria",
+      "word": "inmobiliaria",
+      "vi": "công ty địa ốc",
+      "en": "estate agency",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La inmobiliaria que me ayudó es seria.",
+          "vi": "Công ty địa ốc giúp tôi làm ăn đàng hoàng.",
+          "en": "The agency that helped me is reliable."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.fianza",
+      "conceptId": "es-b1-fianza",
+      "word": "fianza",
+      "vi": "tiền đặt cọc",
+      "en": "deposit",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Pagué un mes de fianza.",
+          "vi": "Tôi đặt cọc một tháng.",
+          "en": "I paid a month's deposit."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.inquilino",
+      "conceptId": "es-b1-inquilino",
+      "word": "inquilino",
+      "vi": "người thuê nhà",
+      "en": "tenant",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El inquilino que vive arriba hace ruido.",
+          "vi": "Người thuê tầng trên làm ồn.",
+          "en": "The tenant upstairs is noisy."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.casero",
+      "conceptId": "es-b1-casero",
+      "word": "casero",
+      "vi": "chủ nhà trọ; đồ nhà làm",
+      "en": "landlord; homemade",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mi casero lo arregla todo.",
+          "vi": "Chủ nhà sửa mọi thứ.",
+          "en": "My landlord fixes everything."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.amueblado",
+      "conceptId": "es-b1-amueblado",
+      "word": "amueblado",
+      "vi": "có sẵn đồ đạc",
+      "en": "furnished",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Busco un piso amueblado.",
+          "vi": "Tôi tìm căn có đồ.",
+          "en": "I am looking for a furnished flat."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.reforma",
+      "conceptId": "es-b1-reforma",
+      "word": "reforma",
+      "vi": "việc cải tạo",
+      "en": "renovation, reform",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Estamos de reformas.",
+          "vi": "Nhà đang sửa.",
+          "en": "We are renovating."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.reformar",
+      "conceptId": "es-b1-reformar",
+      "word": "reformar",
+      "vi": "cải tạo",
+      "en": "to renovate",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Reformaron la cocina.",
+          "vi": "Họ sửa bếp.",
+          "en": "They redid the kitchen."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "reformo",
+          "reformas",
+          "reforma",
+          "reformamos",
+          "reformáis",
+          "reforman"
+        ],
+        "indefinido": [
+          "reformé",
+          "reformaste",
+          "reformó",
+          "reformamos",
+          "reformasteis",
+          "reformaron"
+        ],
+        "imperfecto": [
+          "reformaba",
+          "reformabas",
+          "reformaba",
+          "reformábamos",
+          "reformabais",
+          "reformaban"
+        ],
+        "perfecto": [
+          "he reformado",
+          "has reformado",
+          "ha reformado",
+          "hemos reformado",
+          "habéis reformado",
+          "han reformado"
+        ],
+        "futuro": [
+          "reformaré",
+          "reformarás",
+          "reformará",
+          "reformaremos",
+          "reformaréis",
+          "reformarán"
+        ],
+        "condicional": [
+          "reformaría",
+          "reformarías",
+          "reformaría",
+          "reformaríamos",
+          "reformaríais",
+          "reformarían"
+        ],
+        "subjuntivo": [
+          "reforme",
+          "reformes",
+          "reforme",
+          "reformemos",
+          "reforméis",
+          "reformen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.obra",
+      "conceptId": "es-b1-obra",
+      "word": "obra",
+      "vi": "công trình; tác phẩm",
+      "en": "building work; work (art)",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La calle está en obras.",
+          "vi": "Đường đang thi công.",
+          "en": "There are roadworks."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.construccion",
+      "conceptId": "es-b1-construccion",
+      "word": "construcción",
+      "vi": "xây dựng",
+      "en": "construction",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La construcción durará un año.",
+          "vi": "Xây mất một năm.",
+          "en": "Building will take a year."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.construir",
+      "conceptId": "es-b1-construir",
+      "word": "construir",
+      "vi": "xây",
+      "en": "to build",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Aquí construirán un parque.",
+          "vi": "Chỗ này sẽ làm công viên.",
+          "en": "They will build a park here."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "construyo",
+          "construyes",
+          "construye",
+          "construimos",
+          "construís",
+          "construyen"
+        ],
+        "indefinido": [
+          "construí",
+          "construiste",
+          "construyó",
+          "construimos",
+          "construisteis",
+          "construyeron"
+        ],
+        "imperfecto": [
+          "construía",
+          "construías",
+          "construía",
+          "construíamos",
+          "construíais",
+          "construían"
+        ],
+        "perfecto": [
+          "he construido",
+          "has construido",
+          "ha construido",
+          "hemos construido",
+          "habéis construido",
+          "han construido"
+        ],
+        "futuro": [
+          "construiré",
+          "construirás",
+          "construirá",
+          "construiremos",
+          "construiréis",
+          "construirán"
+        ],
+        "condicional": [
+          "construiría",
+          "construirías",
+          "construiría",
+          "construiríamos",
+          "construiríais",
+          "construirían"
+        ],
+        "subjuntivo": [
+          "construya",
+          "construyas",
+          "construya",
+          "construyamos",
+          "construyáis",
+          "construyan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.derribar",
+      "conceptId": "es-b1-derribar",
+      "word": "derribar",
+      "vi": "phá dỡ",
+      "en": "to demolish",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Derribaron el edificio que estaba vacío.",
+          "vi": "Họ phá tòa nhà bỏ trống.",
+          "en": "They demolished the empty building."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "derribo",
+          "derribas",
+          "derriba",
+          "derribamos",
+          "derribáis",
+          "derriban"
+        ],
+        "indefinido": [
+          "derribé",
+          "derribaste",
+          "derribó",
+          "derribamos",
+          "derribasteis",
+          "derribaron"
+        ],
+        "imperfecto": [
+          "derribaba",
+          "derribabas",
+          "derribaba",
+          "derribábamos",
+          "derribabais",
+          "derribaban"
+        ],
+        "perfecto": [
+          "he derribado",
+          "has derribado",
+          "ha derribado",
+          "hemos derribado",
+          "habéis derribado",
+          "han derribado"
+        ],
+        "futuro": [
+          "derribaré",
+          "derribarás",
+          "derribará",
+          "derribaremos",
+          "derribaréis",
+          "derribarán"
+        ],
+        "condicional": [
+          "derribaría",
+          "derribarías",
+          "derribaría",
+          "derribaríamos",
+          "derribaríais",
+          "derribarían"
+        ],
+        "subjuntivo": [
+          "derribe",
+          "derribes",
+          "derribe",
+          "derribemos",
+          "derribéis",
+          "derriben"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.restaurar",
+      "conceptId": "es-b1-restaurar",
+      "word": "restaurar",
+      "vi": "phục dựng",
+      "en": "to restore",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Restauran la iglesia.",
+          "vi": "Họ đang phục dựng nhà thờ.",
+          "en": "They are restoring the church."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "restauro",
+          "restauras",
+          "restaura",
+          "restauramos",
+          "restauráis",
+          "restauran"
+        ],
+        "indefinido": [
+          "restauré",
+          "restauraste",
+          "restauró",
+          "restauramos",
+          "restaurasteis",
+          "restauraron"
+        ],
+        "imperfecto": [
+          "restauraba",
+          "restaurabas",
+          "restauraba",
+          "restaurábamos",
+          "restaurabais",
+          "restauraban"
+        ],
+        "perfecto": [
+          "he restaurado",
+          "has restaurado",
+          "ha restaurado",
+          "hemos restaurado",
+          "habéis restaurado",
+          "han restaurado"
+        ],
+        "futuro": [
+          "restauraré",
+          "restaurarás",
+          "restaurará",
+          "restauraremos",
+          "restauraréis",
+          "restaurarán"
+        ],
+        "condicional": [
+          "restauraría",
+          "restaurarías",
+          "restauraría",
+          "restauraríamos",
+          "restauraríais",
+          "restaurarían"
+        ],
+        "subjuntivo": [
+          "restaure",
+          "restaures",
+          "restaure",
+          "restauremos",
+          "restauréis",
+          "restauren"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.equipamiento",
+      "conceptId": "es-b1-equipamiento",
+      "word": "equipamiento",
+      "vi": "trang bị, tiện ích",
+      "en": "facilities",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El barrio tiene buen equipamiento.",
+          "vi": "Khu này đủ tiện ích.",
+          "en": "The area has good facilities."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.polideportivo",
+      "conceptId": "es-b1-polideportivo",
+      "word": "polideportivo",
+      "vi": "trung tâm thể thao",
+      "en": "sports centre",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Juego en el polideportivo.",
+          "vi": "Tôi chơi ở trung tâm thể thao.",
+          "en": "I play at the sports centre."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.ambulatorio",
+      "conceptId": "es-b1-ambulatorio",
+      "word": "ambulatorio",
+      "vi": "trạm y tế",
+      "en": "health centre",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El ambulatorio donde voy abre pronto.",
+          "vi": "Trạm y tế tôi hay đến mở sớm.",
+          "en": "The health centre I go to opens early."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.comisaria",
+      "conceptId": "es-b1-comisaria",
+      "word": "comisaría",
+      "vi": "đồn cảnh sát",
+      "en": "police station",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Fui a la comisaría.",
+          "vi": "Tôi đến đồn.",
+          "en": "I went to the police station."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.juzgado",
+      "conceptId": "es-b1-juzgado",
+      "word": "juzgado",
+      "vi": "tòa án (cấp địa phương)",
+      "en": "court",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El juzgado está cerrado.",
+          "vi": "Tòa đóng cửa.",
+          "en": "The court is closed."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.cementerio",
+      "conceptId": "es-b1-cementerio",
+      "word": "cementerio",
+      "vi": "nghĩa trang",
+      "en": "cemetery",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El cementerio está en una colina.",
+          "vi": "Nghĩa trang trên đồi.",
+          "en": "The cemetery is on a hill."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.colina",
+      "conceptId": "es-b1-colina",
+      "word": "colina",
+      "vi": "ngọn đồi",
+      "en": "hill",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La ciudad está entre colinas.",
+          "vi": "Thành phố giữa các ngọn đồi.",
+          "en": "The city lies among hills."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.mirador",
+      "conceptId": "es-b1-mirador",
+      "word": "mirador",
+      "vi": "đài ngắm cảnh",
+      "en": "viewpoint",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El mirador desde donde se ve el mar es famoso.",
+          "vi": "Đài ngắm biển ấy nổi tiếng.",
+          "en": "The viewpoint with the sea view is famous."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.muelle",
+      "conceptId": "es-b1-muelle",
+      "word": "muelle",
+      "vi": "bến tàu",
+      "en": "dock, pier",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Paseamos por el muelle.",
+          "vi": "Chúng tôi dạo bến tàu.",
+          "en": "We walked along the pier."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.barrera",
+      "conceptId": "es-b1-barrera",
+      "word": "barrera",
+      "vi": "rào chắn",
+      "en": "barrier",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Hay una barrera en la entrada.",
+          "vi": "Lối vào có rào.",
+          "en": "There is a barrier at the entrance."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.accesible",
+      "conceptId": "es-b1-accesible",
+      "word": "accesible",
+      "vi": "dễ tiếp cận",
+      "en": "accessible",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El edificio no es accesible.",
+          "vi": "Tòa nhà khó cho người khuyết tật.",
+          "en": "The building is not accessible."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.aglomeracion",
+      "conceptId": "es-b1-aglomeracion",
+      "word": "aglomeración",
+      "vi": "sự chen chúc",
+      "en": "crowding",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Odio las aglomeraciones.",
+          "vi": "Tôi ghét chen chúc.",
+          "en": "I hate crowds."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.bullicio",
+      "conceptId": "es-b1-bullicio",
+      "word": "bullicio",
+      "vi": "sự náo nhiệt",
+      "en": "hustle and bustle",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Echo de menos el bullicio.",
+          "vi": "Tôi nhớ cái náo nhiệt.",
+          "en": "I miss the bustle."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.bullicioso",
+      "conceptId": "es-b1-bullicioso",
+      "word": "bullicioso",
+      "vi": "náo nhiệt",
+      "en": "bustling",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es un mercado bullicioso.",
+          "vi": "Khu chợ náo nhiệt.",
+          "en": "It is a bustling market."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.acogedor",
+      "conceptId": "es-b1-acogedor",
+      "word": "acogedor",
+      "vi": "ấm cúng, hiếu khách",
+      "en": "cosy, welcoming",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es un pueblo acogedor.",
+          "vi": "Làng rất hiếu khách.",
+          "en": "It is a welcoming village."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.pintoresco",
+      "conceptId": "es-b1-pintoresco",
+      "word": "pintoresco",
+      "vi": "đẹp như tranh",
+      "en": "picturesque",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Las calles son pintorescas.",
+          "vi": "Phố đẹp như tranh.",
+          "en": "The streets are picturesque."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.habitable",
+      "conceptId": "es-b1-habitable",
+      "word": "habitable",
+      "vi": "ở được, đáng sống",
+      "en": "liveable",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Queremos una ciudad más habitable.",
+          "vi": "Ta muốn thành phố đáng sống hơn.",
+          "en": "We want a more liveable city."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.transporte",
+      "conceptId": "es-b1-transporte",
+      "word": "transporte",
+      "vi": "phương tiện, vận tải",
+      "en": "transport",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El transporte que uso es el metro.",
+          "vi": "Tôi đi tàu điện ngầm.",
+          "en": "The transport I use is the underground."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.trayecto",
+      "conceptId": "es-b1-trayecto",
+      "word": "trayecto",
+      "vi": "quãng đường đi",
+      "en": "journey, route",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El trayecto dura media hora.",
+          "vi": "Đi mất nửa tiếng.",
+          "en": "The journey takes half an hour."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.abono",
+      "conceptId": "es-b1-abono",
+      "word": "abono",
+      "vi": "vé tháng",
+      "en": "season ticket",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Compro el abono mensual.",
+          "vi": "Tôi mua vé tháng.",
+          "en": "I buy a monthly pass."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.mensual",
+      "conceptId": "es-b1-mensual",
+      "word": "mensual",
+      "vi": "hàng tháng",
+      "en": "monthly",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El gasto mensual es alto.",
+          "vi": "Chi hàng tháng cao.",
+          "en": "Monthly costs are high."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.hora-punta",
+      "conceptId": "es-b1-hora-punta",
+      "word": "hora punta",
+      "vi": "giờ cao điểm",
+      "en": "rush hour",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "En hora punta no cabe nadie.",
+          "vi": "Giờ cao điểm không còn chỗ.",
+          "en": "In rush hour nobody fits."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.caber",
+      "conceptId": "es-b1-caber",
+      "word": "caber",
+      "vi": "vừa, chứa được",
+      "en": "to fit",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El sofá no cabe en el salón.",
+          "vi": "Sofa không vừa phòng khách.",
+          "en": "The sofa does not fit in the living room."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "quepo",
+          "cabes",
+          "cabe",
+          "cabemos",
+          "cabéis",
+          "caben"
+        ],
+        "indefinido": [
+          "cupe",
+          "cupiste",
+          "cupo",
+          "cupimos",
+          "cupisteis",
+          "cupieron"
+        ],
+        "imperfecto": [
+          "cabía",
+          "cabías",
+          "cabía",
+          "cabíamos",
+          "cabíais",
+          "cabían"
+        ],
+        "perfecto": [
+          "he cabido",
+          "has cabido",
+          "ha cabido",
+          "hemos cabido",
+          "habéis cabido",
+          "han cabido"
+        ],
+        "futuro": [
+          "cabré",
+          "cabrás",
+          "cabrá",
+          "cabremos",
+          "cabréis",
+          "cabrán"
+        ],
+        "condicional": [
+          "cabría",
+          "cabrías",
+          "cabría",
+          "cabríamos",
+          "cabríais",
+          "cabrían"
+        ],
+        "subjuntivo": [
+          "quepa",
+          "quepas",
+          "quepa",
+          "quepamos",
+          "quepáis",
+          "quepan"
+        ]
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b1.g.relativos",
+      "title": {
+        "vi": "Đại từ quan hệ: que, donde",
+        "en": "Relative que and donde"
+      },
+      "pattern": "danh từ + que + mệnh đề · lugar + donde · quien (sau dấu phẩy hoặc giới từ)",
+      "explain": {
+        "vi": "\"que\" dùng cho cả người và vật; \"donde\" cho nơi chốn.",
+        "en": "Que for people and things, donde for places."
+      },
+      "examples": [
+        {
+          "text": "El piso que alquilé tiene terraza.",
+          "vi": "Căn tôi thuê có sân.",
+          "en": "The flat I rented has a terrace."
+        },
+        {
+          "text": "El barrio donde crecí ha cambiado.",
+          "vi": "Khu tôi lớn lên đã đổi.",
+          "en": "The area where I grew up has changed."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "La señora ",
+          "after": " vive arriba es médica.",
+          "answer": "que",
+          "options": [
+            "que",
+            "donde",
+            "cual"
+          ],
+          "vi": "Bà ở tầng trên là bác sĩ.",
+          "en": "The woman who lives upstairs is a doctor."
+        },
+        {
+          "type": "cloze",
+          "before": "Esta es la plaza ",
+          "after": " nos conocimos.",
+          "answer": "donde",
+          "options": [
+            "donde",
+            "que",
+            "quien"
+          ],
+          "vi": "Đây là quảng trường nơi ta quen nhau.",
+          "en": "This is the square where we met."
+        },
+        {
+          "type": "order",
+          "text": "El amigo con quien vivo cocina bien.",
+          "vi": "Bạn ở cùng tôi nấu ngon.",
+          "en": "The friend I live with cooks well."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.lo-que",
+      "title": {
+        "vi": "Lo que: cái điều mà",
+        "en": "Lo que"
+      },
+      "pattern": "lo que + mệnh đề · lo + tính từ",
+      "explain": {
+        "vi": "\"lo que\" chỉ một ý chung chung, không phải danh từ cụ thể. \"Lo mejor\" = điều hay nhất.",
+        "en": "What, the thing that."
+      },
+      "examples": [
+        {
+          "text": "Lo que más me gusta es el bullicio.",
+          "vi": "Cái tôi thích nhất là sự náo nhiệt.",
+          "en": "What I like most is the bustle."
+        },
+        {
+          "text": "Lo malo es el ruido.",
+          "vi": "Điều dở là tiếng ồn.",
+          "en": "The bad thing is the noise."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "No entiendo ",
+          "after": " dices.",
+          "answer": "lo que",
+          "options": [
+            "lo que",
+            "que",
+            "el que de"
+          ],
+          "vi": "Tôi không hiểu bạn nói gì.",
+          "en": "I do not understand what you are saying."
+        },
+        {
+          "type": "order",
+          "text": "Lo mejor del barrio es el parque.",
+          "vi": "Điều hay nhất của khu là công viên.",
+          "en": "The best thing about the area is the park."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.relativo-subj",
+      "title": {
+        "vi": "Tìm thứ chưa biết: que + subjuntivo",
+        "en": "Unknown antecedents"
+      },
+      "pattern": "busco / quiero / necesito + danh từ + que + subjuntivo · conozco / tengo + que + indicativo",
+      "explain": {
+        "vi": "Chưa biết có tồn tại không thì dùng subjuntivo.",
+        "en": "Subjunctive when the thing may not exist."
+      },
+      "examples": [
+        {
+          "text": "Busco un piso que tenga ascensor.",
+          "vi": "Tôi tìm căn có thang máy.",
+          "en": "I am looking for a flat that has a lift."
+        },
+        {
+          "text": "Tengo un piso que tiene ascensor.",
+          "vi": "Tôi có căn có thang máy.",
+          "en": "I have a flat that has a lift."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Necesitamos a alguien que ",
+          "after": " español.",
+          "answer": "sepa",
+          "options": [
+            "sepa",
+            "sabe",
+            "sabrá"
+          ],
+          "vi": "Cần người biết tiếng TBN.",
+          "en": "We need someone who knows Spanish."
+        },
+        {
+          "type": "order",
+          "text": "No hay nadie que quiera vivir allí.",
+          "vi": "Không ai muốn sống ở đó.",
+          "en": "There is nobody who wants to live there."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b1.r.barrio",
+      "title": {
+        "vi": "Bài đọc: Khu phố của tôi",
+        "en": "Reading: My neighbourhood"
+      },
+      "lines": [
+        {
+          "text": "Vivo en un barrio que está cerca del casco antiguo.",
+          "vi": "Tôi sống ở khu gần phố cổ.",
+          "en": "I live in an area near the old town."
+        },
+        {
+          "text": "Hay una plaza donde los niños juegan por la tarde.",
+          "vi": "Có quảng trường nơi trẻ con chơi buổi chiều.",
+          "en": "There is a square where children play in the afternoon."
+        },
+        {
+          "text": "Lo que más me gusta es la panadería de la esquina.",
+          "vi": "Tôi thích nhất tiệm bánh ở góc phố.",
+          "en": "What I like best is the bakery on the corner."
+        },
+        {
+          "text": "Ahora necesitamos un carril bici que llegue hasta la estación.",
+          "vi": "Giờ cần làn xe đạp chạy tới ga.",
+          "en": "Now we need a cycle lane that reaches the station."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Trẻ con chơi ở đâu?",
+            "en": "Where do children play?"
+          },
+          "options": [
+            {
+              "vi": "Ở quảng trường",
+              "en": "In the square"
+            },
+            {
+              "vi": "Ở bến tàu",
+              "en": "On the pier"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Khu phố cần gì?",
+            "en": "What does the area need?"
+          },
+          "options": [
+            {
+              "vi": "Làn xe đạp",
+              "en": "A cycle lane"
+            },
+            {
+              "vi": "Bệnh viện",
+              "en": "A hospital"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

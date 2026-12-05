@@ -41,7 +41,7 @@ STRONG = {'estar': 'estuv', 'tener': 'tuv', 'poder': 'pud', 'poner': 'pus', 'ven
 PARTICIPLE = {'hacer': 'hecho', 'decir': 'dicho', 'ver': 'visto', 'poner': 'puesto', 'volver': 'vuelto', 'devolver': 'devuelto', 'escribir': 'escrito',
               'abrir': 'abierto', 'morir': 'muerto', 'romper': 'roto', 'descubrir': 'descubierto', 'resolver': 'resuelto', 'ir': 'ido',
               'envolver': 'envuelto', 'freír': 'frito',
-              'describir': 'descrito', 'cubrir': 'cubierto', 'inscribir': 'inscrito', 'revolver': 'revuelto'}
+              'describir': 'descrito', 'cubrir': 'cubierto', 'inscribir': 'inscrito', 'suscribir': 'suscrito', 'revolver': 'revuelto'}
 # Động từ ghép chia theo động từ gốc
 COMPOUND = {'mantener': 'tener', 'obtener': 'tener', 'contener': 'tener', 'proponer': 'poner', 'suponer': 'poner', 'componer': 'poner',
             'imponer': 'poner', 'exponer': 'poner', 'disponer': 'poner', 'oponer': 'poner', 'detener': 'tener', 'sostener': 'tener',
