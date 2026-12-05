@@ -1,0 +1,1824 @@
+{
+  "id": "es.c1.u01",
+  "lang": "es",
+  "level": "C1",
+  "unit": 1,
+  "title": {
+    "vi": "Ngôn ngữ và hùng biện",
+    "en": "Language and rhetoric"
+  },
+  "words": [
+    {
+      "id": "es.c1.oratoria",
+      "conceptId": "es-c1-oratoria",
+      "word": "oratoria",
+      "vi": "thuật hùng biện",
+      "en": "oratory",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Domina la oratoria.",
+          "vi": "Anh giỏi hùng biện.",
+          "en": "He has mastered public speaking."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.elocuencia",
+      "conceptId": "es-c1-elocuencia",
+      "word": "elocuencia",
+      "vi": "tài ăn nói",
+      "en": "eloquence",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Habló con elocuencia.",
+          "vi": "Nói lưu loát, thuyết phục.",
+          "en": "She spoke eloquently."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.alocucion",
+      "conceptId": "es-c1-alocucion",
+      "word": "alocución",
+      "vi": "lời phát biểu trang trọng",
+      "en": "address (formal)",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La alocución fue televisada.",
+          "vi": "Bài phát biểu được truyền hình.",
+          "en": "The address was televised."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.auditorio",
+      "conceptId": "es-c1-auditorio",
+      "word": "auditorio",
+      "vi": "cử tọa; khán phòng",
+      "en": "audience; auditorium",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Cautivó al auditorio.",
+          "vi": "Ông lôi cuốn cử tọa.",
+          "en": "He captivated the audience."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.interlocutor",
+      "conceptId": "es-c1-interlocutor",
+      "word": "interlocutor",
+      "vi": "người đối thoại",
+      "en": "interlocutor",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Mi interlocutor asintió.",
+          "vi": "Người đối thoại gật đầu.",
+          "en": "My interlocutor nodded."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.registro",
+      "conceptId": "es-c1-registro",
+      "word": "registro",
+      "vi": "sắc thái lời nói; sổ ghi",
+      "en": "register; record",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Adapta el registro.",
+          "vi": "Điều chỉnh văn phong.",
+          "en": "Adjust your register."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.jerga",
+      "conceptId": "es-c1-jerga",
+      "word": "jerga",
+      "vi": "tiếng lóng, biệt ngữ",
+      "en": "jargon, slang",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "No entiendo la jerga médica.",
+          "vi": "Tôi không hiểu tiếng chuyên ngành y.",
+          "en": "I don't understand medical jargon."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.muletilla",
+      "conceptId": "es-c1-muletilla",
+      "word": "muletilla",
+      "vi": "câu đệm cửa miệng",
+      "en": "filler phrase",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "\"O sea\" es su muletilla.",
+          "vi": "\"O sea\" là câu cửa miệng của anh.",
+          "en": "\"O sea\" is his filler."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.circunloquio",
+      "conceptId": "es-c1-circunloquio",
+      "word": "circunloquio",
+      "vi": "lối nói vòng vo",
+      "en": "circumlocution",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Basta de circunloquios.",
+          "vi": "Thôi vòng vo.",
+          "en": "Enough beating about the bush."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.eufemismo",
+      "conceptId": "es-c1-eufemismo",
+      "word": "eufemismo",
+      "vi": "uyển ngữ",
+      "en": "euphemism",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "\"Reajuste\" es un eufemismo.",
+          "vi": "\"Điều chỉnh\" là nói giảm.",
+          "en": "\"Readjustment\" is a euphemism."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.hiperbole",
+      "conceptId": "es-c1-hiperbole",
+      "word": "hipérbole",
+      "vi": "phép nói quá",
+      "en": "hyperbole",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es pura hipérbole.",
+          "vi": "Thuần túy phóng đại.",
+          "en": "It's pure hyperbole."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.analogia",
+      "conceptId": "es-c1-analogia",
+      "word": "analogía",
+      "vi": "phép loại suy",
+      "en": "analogy",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Usó una analogía eficaz.",
+          "vi": "Dùng phép so sánh đắt.",
+          "en": "He used an effective analogy."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.paradoja",
+      "conceptId": "es-c1-paradoja",
+      "word": "paradoja",
+      "vi": "nghịch lý",
+      "en": "paradox",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es una curiosa paradoja.",
+          "vi": "Một nghịch lý lạ.",
+          "en": "It's a curious paradox."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.ambiguedad",
+      "conceptId": "es-c1-ambiguedad",
+      "word": "ambigüedad",
+      "vi": "sự mơ hồ, đa nghĩa",
+      "en": "ambiguity",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El texto tiene ambigüedades.",
+          "vi": "Văn bản có chỗ mơ hồ.",
+          "en": "The text contains ambiguities."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.connotacion",
+      "conceptId": "es-c1-connotacion",
+      "word": "connotación",
+      "vi": "nghĩa hàm ẩn",
+      "en": "connotation",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Tiene una connotación negativa.",
+          "vi": "Mang hàm ý xấu.",
+          "en": "It has a negative connotation."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.acepcion",
+      "conceptId": "es-c1-acepcion",
+      "word": "acepción",
+      "vi": "nghĩa (của một từ)",
+      "en": "sense (of a word)",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La palabra tiene varias acepciones.",
+          "vi": "Từ này nhiều nghĩa.",
+          "en": "The word has several senses."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.modismo",
+      "conceptId": "es-c1-modismo",
+      "word": "modismo",
+      "vi": "thành ngữ đặc ngữ",
+      "en": "idiom",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Aprende modismos.",
+          "vi": "Học đặc ngữ.",
+          "en": "Learn idioms."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.refran",
+      "conceptId": "es-c1-refran",
+      "word": "refrán",
+      "vi": "tục ngữ",
+      "en": "proverb",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Mi abuela decía muchos refranes.",
+          "vi": "Bà tôi hay nói tục ngữ.",
+          "en": "My gran used lots of proverbs."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.lema",
+      "conceptId": "es-c1-lema",
+      "word": "lema",
+      "vi": "khẩu hiệu, châm ngôn",
+      "en": "motto, slogan",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Su lema es claro.",
+          "vi": "Khẩu hiệu rõ ràng.",
+          "en": "Their motto is clear."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.alusion",
+      "conceptId": "es-c1-alusion",
+      "word": "alusión",
+      "vi": "lời ám chỉ",
+      "en": "allusion",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Hizo una alusión velada.",
+          "vi": "Ông ám chỉ kín đáo.",
+          "en": "He made a veiled allusion."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.sarcasmo",
+      "conceptId": "es-c1-sarcasmo",
+      "word": "sarcasmo",
+      "vi": "lời châm chọc",
+      "en": "sarcasm",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Respondió con sarcasmo.",
+          "vi": "Đáp đầy châm biếm.",
+          "en": "She replied sarcastically."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.labia",
+      "conceptId": "es-c1-labia",
+      "word": "labia",
+      "vi": "tài dẻo mép",
+      "en": "gift of the gab",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Tiene mucha labia.",
+          "vi": "Anh dẻo mép lắm.",
+          "en": "He has the gift of the gab."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.verborrea",
+      "conceptId": "es-c1-verborrea",
+      "word": "verborrea",
+      "vi": "nói huyên thuyên",
+      "en": "verbosity",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Su verborrea cansa.",
+          "vi": "Nói nhiều phát mệt.",
+          "en": "His wordiness is tiring."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.concision",
+      "conceptId": "es-c1-concision",
+      "word": "concisión",
+      "vi": "sự súc tích",
+      "en": "concision",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Se agradece la concisión.",
+          "vi": "Súc tích thì quý.",
+          "en": "Brevity is appreciated."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.persuasivo",
+      "conceptId": "es-c1-persuasivo",
+      "word": "persuasivo",
+      "vi": "có sức thuyết phục",
+      "en": "persuasive",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es un orador persuasivo.",
+          "vi": "Diễn giả thuyết phục.",
+          "en": "He is a persuasive speaker."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.elocuente",
+      "conceptId": "es-c1-elocuente",
+      "word": "elocuente",
+      "vi": "hùng hồn, biểu cảm",
+      "en": "eloquent",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Fue un silencio elocuente.",
+          "vi": "Sự im lặng nói lên nhiều.",
+          "en": "It was an eloquent silence."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.prolijo",
+      "conceptId": "es-c1-prolijo",
+      "word": "prolijo",
+      "vi": "dài dòng",
+      "en": "long-winded",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El informe es prolijo.",
+          "vi": "Báo cáo dài dòng.",
+          "en": "The report is long-winded."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.escueto",
+      "conceptId": "es-c1-escueto",
+      "word": "escueto",
+      "vi": "cụt ngủn, vắn tắt",
+      "en": "succinct, bare",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Dio una respuesta escueta.",
+          "vi": "Trả lời cụt.",
+          "en": "She gave a terse reply."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.mordaz",
+      "conceptId": "es-c1-mordaz",
+      "word": "mordaz",
+      "vi": "cay độc",
+      "en": "scathing",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es un crítico mordaz.",
+          "vi": "Nhà phê bình cay.",
+          "en": "He is a scathing critic."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.tajante",
+      "conceptId": "es-c1-tajante",
+      "word": "tajante",
+      "vi": "dứt khoát",
+      "en": "categorical",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Su negativa fue tajante.",
+          "vi": "Từ chối thẳng thừng.",
+          "en": "Her refusal was categorical."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.ambiguo",
+      "conceptId": "es-c1-ambiguo",
+      "word": "ambiguo",
+      "vi": "mơ hồ",
+      "en": "ambiguous",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La cláusula es ambigua.",
+          "vi": "Điều khoản mơ hồ.",
+          "en": "The clause is ambiguous."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.soez",
+      "conceptId": "es-c1-soez",
+      "word": "soez",
+      "vi": "tục tĩu",
+      "en": "crude, vulgar",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Evita el lenguaje soez.",
+          "vi": "Tránh lời tục.",
+          "en": "Avoid crude language."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.coloquial",
+      "conceptId": "es-c1-coloquial",
+      "word": "coloquial",
+      "vi": "khẩu ngữ",
+      "en": "colloquial",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es una expresión coloquial.",
+          "vi": "Cách nói thân mật.",
+          "en": "It is a colloquial expression."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.culto",
+      "conceptId": "es-c1-culto",
+      "word": "culto",
+      "vi": "trang nhã; có học",
+      "en": "learned, formal",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es un término culto.",
+          "vi": "Từ trang trọng.",
+          "en": "It is a formal term."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.enunciar",
+      "conceptId": "es-c1-enunciar",
+      "word": "enunciar",
+      "vi": "phát biểu, nêu",
+      "en": "to state, enunciate",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Enunció tres principios.",
+          "vi": "Ông nêu ba nguyên tắc.",
+          "en": "He set out three principles."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "enuncio",
+          "enuncias",
+          "enuncia",
+          "enunciamos",
+          "enunciáis",
+          "enuncian"
+        ],
+        "indefinido": [
+          "enuncié",
+          "enunciaste",
+          "enunció",
+          "enunciamos",
+          "enunciasteis",
+          "enunciaron"
+        ],
+        "imperfecto": [
+          "enunciaba",
+          "enunciabas",
+          "enunciaba",
+          "enunciábamos",
+          "enunciabais",
+          "enunciaban"
+        ],
+        "perfecto": [
+          "he enunciado",
+          "has enunciado",
+          "ha enunciado",
+          "hemos enunciado",
+          "habéis enunciado",
+          "han enunciado"
+        ],
+        "futuro": [
+          "enunciaré",
+          "enunciarás",
+          "enunciará",
+          "enunciaremos",
+          "enunciaréis",
+          "enunciarán"
+        ],
+        "condicional": [
+          "enunciaría",
+          "enunciarías",
+          "enunciaría",
+          "enunciaríamos",
+          "enunciaríais",
+          "enunciarían"
+        ],
+        "subjuntivo": [
+          "enuncie",
+          "enuncies",
+          "enuncie",
+          "enunciemos",
+          "enunciéis",
+          "enuncien"
+        ],
+        "imperfecto de subjuntivo": [
+          "enunciara",
+          "enunciaras",
+          "enunciara",
+          "enunciáramos",
+          "enunciarais",
+          "enunciaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera enunciado",
+          "hubieras enunciado",
+          "hubiera enunciado",
+          "hubiéramos enunciado",
+          "hubierais enunciado",
+          "hubieran enunciado"
+        ],
+        "condicional compuesto": [
+          "habría enunciado",
+          "habrías enunciado",
+          "habría enunciado",
+          "habríamos enunciado",
+          "habríais enunciado",
+          "habrían enunciado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.disertar",
+      "conceptId": "es-c1-disertar",
+      "word": "disertar",
+      "vi": "thuyết giảng",
+      "en": "to discourse",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Disertó sobre ética.",
+          "vi": "Ông bàn về đạo đức.",
+          "en": "He spoke on ethics."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "diserto",
+          "disertas",
+          "diserta",
+          "disertamos",
+          "disertáis",
+          "disertan"
+        ],
+        "indefinido": [
+          "diserté",
+          "disertaste",
+          "disertó",
+          "disertamos",
+          "disertasteis",
+          "disertaron"
+        ],
+        "imperfecto": [
+          "disertaba",
+          "disertabas",
+          "disertaba",
+          "disertábamos",
+          "disertabais",
+          "disertaban"
+        ],
+        "perfecto": [
+          "he disertado",
+          "has disertado",
+          "ha disertado",
+          "hemos disertado",
+          "habéis disertado",
+          "han disertado"
+        ],
+        "futuro": [
+          "disertaré",
+          "disertarás",
+          "disertará",
+          "disertaremos",
+          "disertaréis",
+          "disertarán"
+        ],
+        "condicional": [
+          "disertaría",
+          "disertarías",
+          "disertaría",
+          "disertaríamos",
+          "disertaríais",
+          "disertarían"
+        ],
+        "subjuntivo": [
+          "diserte",
+          "disertes",
+          "diserte",
+          "disertemos",
+          "disertéis",
+          "diserten"
+        ],
+        "imperfecto de subjuntivo": [
+          "disertara",
+          "disertaras",
+          "disertara",
+          "disertáramos",
+          "disertarais",
+          "disertaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera disertado",
+          "hubieras disertado",
+          "hubiera disertado",
+          "hubiéramos disertado",
+          "hubierais disertado",
+          "hubieran disertado"
+        ],
+        "condicional compuesto": [
+          "habría disertado",
+          "habrías disertado",
+          "habría disertado",
+          "habríamos disertado",
+          "habríais disertado",
+          "habrían disertado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.arengar",
+      "conceptId": "es-c1-arengar",
+      "word": "arengar",
+      "vi": "hô hào",
+      "en": "to harangue, rally",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Arengó a la multitud.",
+          "vi": "Hô hào đám đông.",
+          "en": "He rallied the crowd."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "arengo",
+          "arengas",
+          "arenga",
+          "arengamos",
+          "arengáis",
+          "arengan"
+        ],
+        "indefinido": [
+          "arengué",
+          "arengaste",
+          "arengó",
+          "arengamos",
+          "arengasteis",
+          "arengaron"
+        ],
+        "imperfecto": [
+          "arengaba",
+          "arengabas",
+          "arengaba",
+          "arengábamos",
+          "arengabais",
+          "arengaban"
+        ],
+        "perfecto": [
+          "he arengado",
+          "has arengado",
+          "ha arengado",
+          "hemos arengado",
+          "habéis arengado",
+          "han arengado"
+        ],
+        "futuro": [
+          "arengaré",
+          "arengarás",
+          "arengará",
+          "arengaremos",
+          "arengaréis",
+          "arengarán"
+        ],
+        "condicional": [
+          "arengaría",
+          "arengarías",
+          "arengaría",
+          "arengaríamos",
+          "arengaríais",
+          "arengarían"
+        ],
+        "subjuntivo": [
+          "arengue",
+          "arengues",
+          "arengue",
+          "arenguemos",
+          "arenguéis",
+          "arenguen"
+        ],
+        "imperfecto de subjuntivo": [
+          "arengara",
+          "arengaras",
+          "arengara",
+          "arengáramos",
+          "arengarais",
+          "arengaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera arengado",
+          "hubieras arengado",
+          "hubiera arengado",
+          "hubiéramos arengado",
+          "hubierais arengado",
+          "hubieran arengado"
+        ],
+        "condicional compuesto": [
+          "habría arengado",
+          "habrías arengado",
+          "habría arengado",
+          "habríamos arengado",
+          "habríais arengado",
+          "habrían arengado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.tergiversar",
+      "conceptId": "es-c1-tergiversar",
+      "word": "tergiversar",
+      "vi": "xuyên tạc",
+      "en": "to twist, distort",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Tergiversaron mis palabras.",
+          "vi": "Họ xuyên tạc lời tôi.",
+          "en": "They twisted my words."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "tergiverso",
+          "tergiversas",
+          "tergiversa",
+          "tergiversamos",
+          "tergiversáis",
+          "tergiversan"
+        ],
+        "indefinido": [
+          "tergiversé",
+          "tergiversaste",
+          "tergiversó",
+          "tergiversamos",
+          "tergiversasteis",
+          "tergiversaron"
+        ],
+        "imperfecto": [
+          "tergiversaba",
+          "tergiversabas",
+          "tergiversaba",
+          "tergiversábamos",
+          "tergiversabais",
+          "tergiversaban"
+        ],
+        "perfecto": [
+          "he tergiversado",
+          "has tergiversado",
+          "ha tergiversado",
+          "hemos tergiversado",
+          "habéis tergiversado",
+          "han tergiversado"
+        ],
+        "futuro": [
+          "tergiversaré",
+          "tergiversarás",
+          "tergiversará",
+          "tergiversaremos",
+          "tergiversaréis",
+          "tergiversarán"
+        ],
+        "condicional": [
+          "tergiversaría",
+          "tergiversarías",
+          "tergiversaría",
+          "tergiversaríamos",
+          "tergiversaríais",
+          "tergiversarían"
+        ],
+        "subjuntivo": [
+          "tergiverse",
+          "tergiverses",
+          "tergiverse",
+          "tergiversemos",
+          "tergiverséis",
+          "tergiversen"
+        ],
+        "imperfecto de subjuntivo": [
+          "tergiversara",
+          "tergiversaras",
+          "tergiversara",
+          "tergiversáramos",
+          "tergiversarais",
+          "tergiversaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera tergiversado",
+          "hubieras tergiversado",
+          "hubiera tergiversado",
+          "hubiéramos tergiversado",
+          "hubierais tergiversado",
+          "hubieran tergiversado"
+        ],
+        "condicional compuesto": [
+          "habría tergiversado",
+          "habrías tergiversado",
+          "habría tergiversado",
+          "habríamos tergiversado",
+          "habríais tergiversado",
+          "habrían tergiversado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.vaticinar",
+      "conceptId": "es-c1-vaticinar",
+      "word": "vaticinar",
+      "vi": "tiên đoán",
+      "en": "to predict",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Vaticinó la crisis.",
+          "vi": "Ông đoán trước khủng hoảng.",
+          "en": "He predicted the crisis."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "vaticino",
+          "vaticinas",
+          "vaticina",
+          "vaticinamos",
+          "vaticináis",
+          "vaticinan"
+        ],
+        "indefinido": [
+          "vaticiné",
+          "vaticinaste",
+          "vaticinó",
+          "vaticinamos",
+          "vaticinasteis",
+          "vaticinaron"
+        ],
+        "imperfecto": [
+          "vaticinaba",
+          "vaticinabas",
+          "vaticinaba",
+          "vaticinábamos",
+          "vaticinabais",
+          "vaticinaban"
+        ],
+        "perfecto": [
+          "he vaticinado",
+          "has vaticinado",
+          "ha vaticinado",
+          "hemos vaticinado",
+          "habéis vaticinado",
+          "han vaticinado"
+        ],
+        "futuro": [
+          "vaticinaré",
+          "vaticinarás",
+          "vaticinará",
+          "vaticinaremos",
+          "vaticinaréis",
+          "vaticinarán"
+        ],
+        "condicional": [
+          "vaticinaría",
+          "vaticinarías",
+          "vaticinaría",
+          "vaticinaríamos",
+          "vaticinaríais",
+          "vaticinarían"
+        ],
+        "subjuntivo": [
+          "vaticine",
+          "vaticines",
+          "vaticine",
+          "vaticinemos",
+          "vaticinéis",
+          "vaticinen"
+        ],
+        "imperfecto de subjuntivo": [
+          "vaticinara",
+          "vaticinaras",
+          "vaticinara",
+          "vaticináramos",
+          "vaticinarais",
+          "vaticinaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera vaticinado",
+          "hubieras vaticinado",
+          "hubiera vaticinado",
+          "hubiéramos vaticinado",
+          "hubierais vaticinado",
+          "hubieran vaticinado"
+        ],
+        "condicional compuesto": [
+          "habría vaticinado",
+          "habrías vaticinado",
+          "habría vaticinado",
+          "habríamos vaticinado",
+          "habríais vaticinado",
+          "habrían vaticinado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.balbucear",
+      "conceptId": "es-c1-balbucear",
+      "word": "balbucear",
+      "vi": "lắp bắp",
+      "en": "to stammer, babble",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Balbuceó una excusa.",
+          "vi": "Lắp bắp cái cớ.",
+          "en": "He stammered an excuse."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "balbuceo",
+          "balbuceas",
+          "balbucea",
+          "balbuceamos",
+          "balbuceáis",
+          "balbucean"
+        ],
+        "indefinido": [
+          "balbuceé",
+          "balbuceaste",
+          "balbuceó",
+          "balbuceamos",
+          "balbuceasteis",
+          "balbucearon"
+        ],
+        "imperfecto": [
+          "balbuceaba",
+          "balbuceabas",
+          "balbuceaba",
+          "balbuceábamos",
+          "balbuceabais",
+          "balbuceaban"
+        ],
+        "perfecto": [
+          "he balbuceado",
+          "has balbuceado",
+          "ha balbuceado",
+          "hemos balbuceado",
+          "habéis balbuceado",
+          "han balbuceado"
+        ],
+        "futuro": [
+          "balbucearé",
+          "balbucearás",
+          "balbuceará",
+          "balbucearemos",
+          "balbucearéis",
+          "balbucearán"
+        ],
+        "condicional": [
+          "balbucearía",
+          "balbucearías",
+          "balbucearía",
+          "balbucearíamos",
+          "balbucearíais",
+          "balbucearían"
+        ],
+        "subjuntivo": [
+          "balbucee",
+          "balbucees",
+          "balbucee",
+          "balbuceemos",
+          "balbuceéis",
+          "balbuceen"
+        ],
+        "imperfecto de subjuntivo": [
+          "balbuceara",
+          "balbucearas",
+          "balbuceara",
+          "balbuceáramos",
+          "balbucearais",
+          "balbucearan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera balbuceado",
+          "hubieras balbuceado",
+          "hubiera balbuceado",
+          "hubiéramos balbuceado",
+          "hubierais balbuceado",
+          "hubieran balbuceado"
+        ],
+        "condicional compuesto": [
+          "habría balbuceado",
+          "habrías balbuceado",
+          "habría balbuceado",
+          "habríamos balbuceado",
+          "habríais balbuceado",
+          "habrían balbuceado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.vociferar",
+      "conceptId": "es-c1-vociferar",
+      "word": "vociferar",
+      "vi": "la lối",
+      "en": "to shout, bellow",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "No hace falta vociferar.",
+          "vi": "Không cần la lối.",
+          "en": "There's no need to shout."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "vocifero",
+          "vociferas",
+          "vocifera",
+          "vociferamos",
+          "vociferáis",
+          "vociferan"
+        ],
+        "indefinido": [
+          "vociferé",
+          "vociferaste",
+          "vociferó",
+          "vociferamos",
+          "vociferasteis",
+          "vociferaron"
+        ],
+        "imperfecto": [
+          "vociferaba",
+          "vociferabas",
+          "vociferaba",
+          "vociferábamos",
+          "vociferabais",
+          "vociferaban"
+        ],
+        "perfecto": [
+          "he vociferado",
+          "has vociferado",
+          "ha vociferado",
+          "hemos vociferado",
+          "habéis vociferado",
+          "han vociferado"
+        ],
+        "futuro": [
+          "vociferaré",
+          "vociferarás",
+          "vociferará",
+          "vociferaremos",
+          "vociferaréis",
+          "vociferarán"
+        ],
+        "condicional": [
+          "vociferaría",
+          "vociferarías",
+          "vociferaría",
+          "vociferaríamos",
+          "vociferaríais",
+          "vociferarían"
+        ],
+        "subjuntivo": [
+          "vocifere",
+          "vociferes",
+          "vocifere",
+          "vociferemos",
+          "vociferéis",
+          "vociferen"
+        ],
+        "imperfecto de subjuntivo": [
+          "vociferara",
+          "vociferaras",
+          "vociferara",
+          "vociferáramos",
+          "vociferarais",
+          "vociferaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera vociferado",
+          "hubieras vociferado",
+          "hubiera vociferado",
+          "hubiéramos vociferado",
+          "hubierais vociferado",
+          "hubieran vociferado"
+        ],
+        "condicional compuesto": [
+          "habría vociferado",
+          "habrías vociferado",
+          "habría vociferado",
+          "habríamos vociferado",
+          "habríais vociferado",
+          "habrían vociferado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.improvisar",
+      "conceptId": "es-c1-improvisar",
+      "word": "improvisar",
+      "vi": "ứng khẩu",
+      "en": "to improvise",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Improvisó unas palabras.",
+          "vi": "Ứng khẩu vài lời.",
+          "en": "He improvised a few words."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "improviso",
+          "improvisas",
+          "improvisa",
+          "improvisamos",
+          "improvisáis",
+          "improvisan"
+        ],
+        "indefinido": [
+          "improvisé",
+          "improvisaste",
+          "improvisó",
+          "improvisamos",
+          "improvisasteis",
+          "improvisaron"
+        ],
+        "imperfecto": [
+          "improvisaba",
+          "improvisabas",
+          "improvisaba",
+          "improvisábamos",
+          "improvisabais",
+          "improvisaban"
+        ],
+        "perfecto": [
+          "he improvisado",
+          "has improvisado",
+          "ha improvisado",
+          "hemos improvisado",
+          "habéis improvisado",
+          "han improvisado"
+        ],
+        "futuro": [
+          "improvisaré",
+          "improvisarás",
+          "improvisará",
+          "improvisaremos",
+          "improvisaréis",
+          "improvisarán"
+        ],
+        "condicional": [
+          "improvisaría",
+          "improvisarías",
+          "improvisaría",
+          "improvisaríamos",
+          "improvisaríais",
+          "improvisarían"
+        ],
+        "subjuntivo": [
+          "improvise",
+          "improvises",
+          "improvise",
+          "improvisemos",
+          "improviséis",
+          "improvisen"
+        ],
+        "imperfecto de subjuntivo": [
+          "improvisara",
+          "improvisaras",
+          "improvisara",
+          "improvisáramos",
+          "improvisarais",
+          "improvisaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera improvisado",
+          "hubieras improvisado",
+          "hubiera improvisado",
+          "hubiéramos improvisado",
+          "hubierais improvisado",
+          "hubieran improvisado"
+        ],
+        "condicional compuesto": [
+          "habría improvisado",
+          "habrías improvisado",
+          "habría improvisado",
+          "habríamos improvisado",
+          "habríais improvisado",
+          "habrían improvisado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.parafrasear",
+      "conceptId": "es-c1-parafrasear",
+      "word": "parafrasear",
+      "vi": "diễn đạt lại",
+      "en": "to paraphrase",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Parafrasea la cita.",
+          "vi": "Diễn lại câu trích.",
+          "en": "Paraphrase the quotation."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "parafraseo",
+          "parafraseas",
+          "parafrasea",
+          "parafraseamos",
+          "parafraseáis",
+          "parafrasean"
+        ],
+        "indefinido": [
+          "parafraseé",
+          "parafraseaste",
+          "parafraseó",
+          "parafraseamos",
+          "parafraseasteis",
+          "parafrasearon"
+        ],
+        "imperfecto": [
+          "parafraseaba",
+          "parafraseabas",
+          "parafraseaba",
+          "parafraseábamos",
+          "parafraseabais",
+          "parafraseaban"
+        ],
+        "perfecto": [
+          "he parafraseado",
+          "has parafraseado",
+          "ha parafraseado",
+          "hemos parafraseado",
+          "habéis parafraseado",
+          "han parafraseado"
+        ],
+        "futuro": [
+          "parafrasearé",
+          "parafrasearás",
+          "parafraseará",
+          "parafrasearemos",
+          "parafrasearéis",
+          "parafrasearán"
+        ],
+        "condicional": [
+          "parafrasearía",
+          "parafrasearías",
+          "parafrasearía",
+          "parafrasearíamos",
+          "parafrasearíais",
+          "parafrasearían"
+        ],
+        "subjuntivo": [
+          "parafrasee",
+          "parafrasees",
+          "parafrasee",
+          "parafraseemos",
+          "parafraseéis",
+          "parafraseen"
+        ],
+        "imperfecto de subjuntivo": [
+          "parafraseara",
+          "parafrasearas",
+          "parafraseara",
+          "parafraseáramos",
+          "parafrasearais",
+          "parafrasearan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera parafraseado",
+          "hubieras parafraseado",
+          "hubiera parafraseado",
+          "hubiéramos parafraseado",
+          "hubierais parafraseado",
+          "hubieran parafraseado"
+        ],
+        "condicional compuesto": [
+          "habría parafraseado",
+          "habrías parafraseado",
+          "habría parafraseado",
+          "habríamos parafraseado",
+          "habríais parafraseado",
+          "habrían parafraseado"
+        ]
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c1.g.imperfecto-se",
+      "title": {
+        "vi": "Imperfecto de subjuntivo dạng -se",
+        "en": "The -se imperfect subjunctive"
+      },
+      "pattern": "hablase, comiese, viviese (= hablara…)",
+      "explain": {
+        "vi": "Dạng -se tương đương -ra, hay gặp trong văn viết trang trọng. Không thay được -ra trong \"quisiera\".",
+        "en": "The -se forms equal the -ra forms and are common in formal writing."
+      },
+      "examples": [
+        {
+          "text": "Pidió que se guardase silencio.",
+          "vi": "Ông yêu cầu giữ im lặng.",
+          "en": "He asked for silence to be kept."
+        },
+        {
+          "text": "Si tuviese tiempo, lo haría.",
+          "vi": "Nếu có thời gian tôi sẽ làm.",
+          "en": "If I had time, I'd do it."
+        },
+        {
+          "text": "No había nadie que lo supiese.",
+          "vi": "Không ai biết điều đó.",
+          "en": "There was no one who knew it."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Exigieron que se",
+          "after": "el texto íntegro.",
+          "answer": "publicase",
+          "options": [
+            "publica",
+            "publicase",
+            "publicará"
+          ],
+          "vi": "Họ đòi công bố toàn văn.",
+          "en": "They demanded the full text be published."
+        },
+        {
+          "type": "cloze",
+          "before": "Aunque lo",
+          "after": ", callaron.",
+          "answer": "supiesen",
+          "options": [
+            "supiesen",
+            "sabían de",
+            "sepan que"
+          ],
+          "vi": "Dù có biết, họ im lặng.",
+          "en": "Even if they knew, they kept quiet."
+        },
+        {
+          "type": "cloze",
+          "before": "Si",
+          "after": "hablado claro, lo habríamos entendido.",
+          "answer": "hubiese",
+          "options": [
+            "habría",
+            "hubiese",
+            "haya"
+          ],
+          "vi": "Nói rõ thì chúng tôi đã hiểu.",
+          "en": "Had he spoken clearly, we would have understood."
+        },
+        {
+          "type": "order",
+          "text": "Le rogué que no tergiversase mis palabras.",
+          "vi": "Tôi xin ông đừng xuyên tạc lời tôi.",
+          "en": "I begged him not to twist my words."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.estructuras-enfaticas",
+      "title": {
+        "vi": "Câu nhấn mạnh (ser … quien / lo que)",
+        "en": "Cleft sentences"
+      },
+      "pattern": "es X quien / lo que / cuando / donde…",
+      "explain": {
+        "vi": "Tách thành phần cần nhấn bằng ser + từ quan hệ tương ứng.",
+        "en": "Focus an element with ser plus a matching relative."
+      },
+      "examples": [
+        {
+          "text": "Fue ella quien lo dijo.",
+          "vi": "Chính cô ấy nói.",
+          "en": "It was she who said it."
+        },
+        {
+          "text": "Lo que importa es el tono.",
+          "vi": "Điều quan trọng là giọng điệu.",
+          "en": "What matters is the tone."
+        },
+        {
+          "text": "Fue así como aprendí.",
+          "vi": "Tôi học được là như thế.",
+          "en": "That is how I learnt."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Fue en Salamanca",
+          "after": "pronunció el discurso.",
+          "answer": "donde",
+          "options": [
+            "que",
+            "donde",
+            "cuando"
+          ],
+          "vi": "Chính ở Salamanca ông đọc diễn văn.",
+          "en": "It was in Salamanca that he gave the speech."
+        },
+        {
+          "type": "cloze",
+          "before": "Son los detalles",
+          "after": "convencen.",
+          "answer": "los que",
+          "options": [
+            "lo que",
+            "los que",
+            "quien"
+          ],
+          "vi": "Chính chi tiết mới thuyết phục.",
+          "en": "It is the details that convince."
+        },
+        {
+          "type": "cloze",
+          "before": "Fue entonces",
+          "after": "lo comprendí.",
+          "answer": "cuando",
+          "options": [
+            "donde",
+            "cuando",
+            "que es"
+          ],
+          "vi": "Chính lúc đó tôi hiểu.",
+          "en": "It was then that I understood."
+        },
+        {
+          "type": "order",
+          "text": "No es lo que dijo, sino cómo lo dijo.",
+          "vi": "Không phải nói gì mà nói thế nào.",
+          "en": "It isn't what he said but how he said it."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.marcadores-reformulacion",
+      "title": {
+        "vi": "Từ nối diễn đạt lại",
+        "en": "Reformulation markers"
+      },
+      "pattern": "es decir, o sea, mejor dicho, en otras palabras, a saber",
+      "explain": {
+        "vi": "Giải thích, đính chính hoặc liệt kê ý vừa nói.",
+        "en": "Used to explain, correct or list."
+      },
+      "examples": [
+        {
+          "text": "Es bilingüe, es decir, domina dos lenguas.",
+          "vi": "Cô song ngữ, tức là thạo hai thứ tiếng.",
+          "en": "She is bilingual, that is, fluent in two languages."
+        },
+        {
+          "text": "Llegó tarde; mejor dicho, no llegó.",
+          "vi": "Anh đến trễ; đúng hơn là không đến.",
+          "en": "He was late; or rather, he never came."
+        },
+        {
+          "text": "Hay dos vías, a saber: negociar o recurrir.",
+          "vi": "Có hai cách, cụ thể: thương lượng hoặc kiện.",
+          "en": "There are two options, namely: negotiate or appeal."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Cerrado por reformas, es",
+          "after": ", no se puede entrar.",
+          "answer": "decir",
+          "options": [
+            "decir",
+            "dicho",
+            "diciendo"
+          ],
+          "vi": "Đóng cửa sửa chữa, tức là không vào được.",
+          "en": "Closed for works, that is, you can't go in."
+        },
+        {
+          "type": "cloze",
+          "before": "Somos tres; mejor",
+          "after": ", cuatro.",
+          "answer": "dicho",
+          "options": [
+            "dicho",
+            "decir",
+            "diciendo"
+          ],
+          "vi": "Ba người; đúng ra là bốn.",
+          "en": "There are three of us; or rather, four."
+        },
+        {
+          "type": "cloze",
+          "before": "En otras",
+          "after": ", no hay trato.",
+          "answer": "palabras",
+          "options": [
+            "palabras",
+            "frases dichas",
+            "voces de"
+          ],
+          "vi": "Nói cách khác, không thỏa thuận.",
+          "en": "In other words, there's no deal."
+        },
+        {
+          "type": "order",
+          "text": "Existen dos registros, a saber, el culto y el coloquial.",
+          "vi": "Có hai phong cách: trang trọng và thân mật.",
+          "en": "There are two registers, namely formal and colloquial."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c1.r.oratoria",
+      "title": {
+        "vi": "Nói trước đám đông",
+        "en": "On public speaking"
+      },
+      "lines": [
+        {
+          "text": "Se suele creer que la elocuencia es un don, cuando en realidad es una destreza que se entrena.",
+          "vi": "Người ta hay tưởng hùng biện là năng khiếu, thực ra là kỹ năng luyện được.",
+          "en": "Eloquence is often thought a gift, when it is really a trainable skill."
+        },
+        {
+          "text": "Un buen orador no es quien más palabras emplea, sino quien elige las precisas.",
+          "vi": "Diễn giả giỏi không phải người nói nhiều nhất mà là người chọn đúng từ.",
+          "en": "A good speaker is not the one who uses most words but the one who chooses the right ones."
+        },
+        {
+          "text": "Las muletillas y los circunloquios distraen al auditorio y restan credibilidad.",
+          "vi": "Câu đệm và lối vòng vo làm cử tọa xao nhãng, giảm tin cậy.",
+          "en": "Fillers and circumlocutions distract the audience and cost credibility."
+        },
+        {
+          "text": "De ahí que convenga ensayar en voz alta y, sobre todo, escucharse.",
+          "vi": "Vì thế nên tập nói to và nhất là nghe lại mình.",
+          "en": "Hence it is worth rehearsing aloud and, above all, listening to yourself."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Theo bài, hùng biện là gì?",
+            "en": "What is eloquence, according to the text?"
+          },
+          "options": [
+            {
+              "vi": "Kỹ năng luyện được",
+              "en": "A trainable skill"
+            },
+            {
+              "vi": "Năng khiếu bẩm sinh",
+              "en": "An inborn gift"
+            },
+            {
+              "vi": "Nói thật nhiều",
+              "en": "Speaking a lot"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Điều gì làm giảm tin cậy?",
+            "en": "What reduces credibility?"
+          },
+          "options": [
+            {
+              "vi": "Câu đệm và vòng vo",
+              "en": "Fillers and circumlocutions"
+            },
+            {
+              "vi": "Giọng trầm",
+              "en": "A deep voice"
+            },
+            {
+              "vi": "Nói ngắn",
+              "en": "Brevity"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

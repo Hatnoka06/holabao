@@ -1,0 +1,1500 @@
+{
+  "id": "es.c1.u04",
+  "lang": "es",
+  "level": "C1",
+  "unit": 4,
+  "title": {
+    "vi": "Khoa học đời sống",
+    "en": "Life sciences"
+  },
+  "words": [
+    {
+      "id": "es.c1.biologia",
+      "conceptId": "es-c1-biologia",
+      "word": "biología",
+      "vi": "sinh học",
+      "en": "biology",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Estudia biología.",
+          "vi": "Cô học sinh.",
+          "en": "She studies biology."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.organismo",
+      "conceptId": "es-c1-organismo",
+      "word": "organismo",
+      "vi": "sinh vật; tổ chức",
+      "en": "organism; body",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El organismo se defiende.",
+          "vi": "Cơ thể tự vệ.",
+          "en": "The body defends itself."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.metabolismo",
+      "conceptId": "es-c1-metabolismo",
+      "word": "metabolismo",
+      "vi": "sự trao đổi chất",
+      "en": "metabolism",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Tiene un metabolismo lento.",
+          "vi": "Trao đổi chất chậm.",
+          "en": "He has a slow metabolism."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.neurona",
+      "conceptId": "es-c1-neurona",
+      "word": "neurona",
+      "vi": "nơ-ron",
+      "en": "neuron",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Las neuronas se conectan.",
+          "vi": "Nơ-ron nối với nhau.",
+          "en": "Neurons connect."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.cerebro",
+      "conceptId": "es-c1-cerebro",
+      "word": "cerebro",
+      "vi": "bộ não",
+      "en": "brain",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El cerebro consume mucha energía.",
+          "vi": "Não tốn nhiều năng lượng.",
+          "en": "The brain uses lots of energy."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.sistema-inmunitario",
+      "conceptId": "es-c1-sistema-inmunitario",
+      "word": "sistema inmunitario",
+      "vi": "hệ miễn dịch",
+      "en": "immune system",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Refuerza el sistema inmunitario.",
+          "vi": "Tăng cường miễn dịch.",
+          "en": "It strengthens the immune system."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.anticuerpo",
+      "conceptId": "es-c1-anticuerpo",
+      "word": "anticuerpo",
+      "vi": "kháng thể",
+      "en": "antibody",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Generó anticuerpos.",
+          "vi": "Sinh ra kháng thể.",
+          "en": "She produced antibodies."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.globulo",
+      "conceptId": "es-c1-globulo",
+      "word": "glóbulo",
+      "vi": "huyết cầu",
+      "en": "blood cell",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Faltan glóbulos rojos.",
+          "vi": "Thiếu hồng cầu.",
+          "en": "Red blood cells are low."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.hormona",
+      "conceptId": "es-c1-hormona",
+      "word": "hormona",
+      "vi": "hoóc-môn",
+      "en": "hormone",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Las hormonas influyen en el humor.",
+          "vi": "Hoóc-môn ảnh hưởng tâm trạng.",
+          "en": "Hormones affect mood."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.enzima",
+      "conceptId": "es-c1-enzima",
+      "word": "enzima",
+      "vi": "enzym",
+      "en": "enzyme",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La enzima acelera la reacción.",
+          "vi": "Enzym thúc phản ứng.",
+          "en": "The enzyme speeds up the reaction."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.cromosoma",
+      "conceptId": "es-c1-cromosoma",
+      "word": "cromosoma",
+      "vi": "nhiễm sắc thể",
+      "en": "chromosome",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Tenemos 46 cromosomas.",
+          "vi": "Ta có 46 nhiễm sắc thể.",
+          "en": "We have 46 chromosomes."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.mutacion",
+      "conceptId": "es-c1-mutacion",
+      "word": "mutación",
+      "vi": "đột biến",
+      "en": "mutation",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El virus sufrió una mutación.",
+          "vi": "Vi-rút đột biến.",
+          "en": "The virus mutated."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.cepa",
+      "conceptId": "es-c1-cepa",
+      "word": "cepa",
+      "vi": "chủng; gốc nho",
+      "en": "strain; vine stock",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Detectan una cepa nueva.",
+          "vi": "Phát hiện chủng mới.",
+          "en": "A new strain has been detected."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.patogeno",
+      "conceptId": "es-c1-patogeno",
+      "word": "patógeno",
+      "vi": "mầm bệnh",
+      "en": "pathogen",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Aislaron el patógeno.",
+          "vi": "Họ phân lập mầm bệnh.",
+          "en": "They isolated the pathogen."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.brote",
+      "conceptId": "es-c1-brote",
+      "word": "brote",
+      "vi": "đợt bùng phát; chồi",
+      "en": "outbreak; shoot",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Hubo un brote de gripe.",
+          "vi": "Có đợt cúm bùng phát.",
+          "en": "There was a flu outbreak."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.epidemia",
+      "conceptId": "es-c1-epidemia",
+      "word": "epidemia",
+      "vi": "dịch bệnh",
+      "en": "epidemic",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La epidemia remite.",
+          "vi": "Dịch đang lui.",
+          "en": "The epidemic is receding."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.pandemia",
+      "conceptId": "es-c1-pandemia",
+      "word": "pandemia",
+      "vi": "đại dịch",
+      "en": "pandemic",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La pandemia cambió hábitos.",
+          "vi": "Đại dịch đổi thói quen.",
+          "en": "The pandemic changed habits."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.inmunidad",
+      "conceptId": "es-c1-inmunidad",
+      "word": "inmunidad",
+      "vi": "sự miễn dịch",
+      "en": "immunity",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La vacuna da inmunidad.",
+          "vi": "Vắc-xin tạo miễn dịch.",
+          "en": "The vaccine gives immunity."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.evolucion",
+      "conceptId": "es-c1-evolucion",
+      "word": "evolución",
+      "vi": "sự tiến hóa",
+      "en": "evolution",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Estudia la evolución humana.",
+          "vi": "Nghiên cứu tiến hóa loài người.",
+          "en": "He studies human evolution."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.seleccion-natural",
+      "conceptId": "es-c1-seleccion-natural",
+      "word": "selección natural",
+      "vi": "chọn lọc tự nhiên",
+      "en": "natural selection",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Darwin explicó la selección natural.",
+          "vi": "Darwin giải thích chọn lọc tự nhiên.",
+          "en": "Darwin explained natural selection."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.mamifero",
+      "conceptId": "es-c1-mamifero",
+      "word": "mamífero",
+      "vi": "động vật có vú",
+      "en": "mammal",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La ballena es un mamífero.",
+          "vi": "Cá voi là thú.",
+          "en": "The whale is a mammal."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.anfibio",
+      "conceptId": "es-c1-anfibio",
+      "word": "anfibio",
+      "vi": "lưỡng cư",
+      "en": "amphibian",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La rana es un anfibio.",
+          "vi": "Ếch là lưỡng cư.",
+          "en": "The frog is an amphibian."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.invertebrado",
+      "conceptId": "es-c1-invertebrado",
+      "word": "invertebrado",
+      "vi": "động vật không xương sống",
+      "en": "invertebrate",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El pulpo es un invertebrado.",
+          "vi": "Bạch tuộc không xương sống.",
+          "en": "The octopus is an invertebrate."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.fotosintesis",
+      "conceptId": "es-c1-fotosintesis",
+      "word": "fotosíntesis",
+      "vi": "quang hợp",
+      "en": "photosynthesis",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La fotosíntesis libera oxígeno.",
+          "vi": "Quang hợp thải oxy.",
+          "en": "Photosynthesis releases oxygen."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.embrion",
+      "conceptId": "es-c1-embrion",
+      "word": "embrión",
+      "vi": "phôi",
+      "en": "embryo",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El embrión se desarrolla.",
+          "vi": "Phôi phát triển.",
+          "en": "The embryo develops."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.fecundacion",
+      "conceptId": "es-c1-fecundacion",
+      "word": "fecundación",
+      "vi": "sự thụ tinh",
+      "en": "fertilisation",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La fecundación in vitro.",
+          "vi": "Thụ tinh trong ống nghiệm.",
+          "en": "In vitro fertilisation."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.longevidad",
+      "conceptId": "es-c1-longevidad",
+      "word": "longevidad",
+      "vi": "sự trường thọ",
+      "en": "longevity",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La longevidad aumenta.",
+          "vi": "Tuổi thọ tăng.",
+          "en": "Longevity is increasing."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.celula-madre",
+      "conceptId": "es-c1-celula-madre",
+      "word": "célula madre",
+      "vi": "tế bào gốc",
+      "en": "stem cell",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Investigan con células madre.",
+          "vi": "Họ nghiên cứu tế bào gốc.",
+          "en": "They research with stem cells."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.secuenciar",
+      "conceptId": "es-c1-secuenciar",
+      "word": "secuenciar",
+      "vi": "giải trình tự",
+      "en": "to sequence",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Secuenciaron el genoma.",
+          "vi": "Họ giải trình tự bộ gen.",
+          "en": "They sequenced the genome."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "secuencio",
+          "secuencias",
+          "secuencia",
+          "secuenciamos",
+          "secuenciáis",
+          "secuencian"
+        ],
+        "indefinido": [
+          "secuencié",
+          "secuenciaste",
+          "secuenció",
+          "secuenciamos",
+          "secuenciasteis",
+          "secuenciaron"
+        ],
+        "imperfecto": [
+          "secuenciaba",
+          "secuenciabas",
+          "secuenciaba",
+          "secuenciábamos",
+          "secuenciabais",
+          "secuenciaban"
+        ],
+        "perfecto": [
+          "he secuenciado",
+          "has secuenciado",
+          "ha secuenciado",
+          "hemos secuenciado",
+          "habéis secuenciado",
+          "han secuenciado"
+        ],
+        "futuro": [
+          "secuenciaré",
+          "secuenciarás",
+          "secuenciará",
+          "secuenciaremos",
+          "secuenciaréis",
+          "secuenciarán"
+        ],
+        "condicional": [
+          "secuenciaría",
+          "secuenciarías",
+          "secuenciaría",
+          "secuenciaríamos",
+          "secuenciaríais",
+          "secuenciarían"
+        ],
+        "subjuntivo": [
+          "secuencie",
+          "secuencies",
+          "secuencie",
+          "secuenciemos",
+          "secuenciéis",
+          "secuencien"
+        ],
+        "imperfecto de subjuntivo": [
+          "secuenciara",
+          "secuenciaras",
+          "secuenciara",
+          "secuenciáramos",
+          "secuenciarais",
+          "secuenciaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera secuenciado",
+          "hubieras secuenciado",
+          "hubiera secuenciado",
+          "hubiéramos secuenciado",
+          "hubierais secuenciado",
+          "hubieran secuenciado"
+        ],
+        "condicional compuesto": [
+          "habría secuenciado",
+          "habrías secuenciado",
+          "habría secuenciado",
+          "habríamos secuenciado",
+          "habríais secuenciado",
+          "habrían secuenciado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.genoma",
+      "conceptId": "es-c1-genoma",
+      "word": "genoma",
+      "vi": "bộ gen",
+      "en": "genome",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El genoma humano.",
+          "vi": "Bộ gen người.",
+          "en": "The human genome."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.inocular",
+      "conceptId": "es-c1-inocular",
+      "word": "inocular",
+      "vi": "tiêm chủng, cấy vào",
+      "en": "to inoculate",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Inocularon el virus a ratones.",
+          "vi": "Họ cấy vi-rút vào chuột.",
+          "en": "They inoculated mice with the virus."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "inoculo",
+          "inoculas",
+          "inocula",
+          "inoculamos",
+          "inoculáis",
+          "inoculan"
+        ],
+        "indefinido": [
+          "inoculé",
+          "inoculaste",
+          "inoculó",
+          "inoculamos",
+          "inoculasteis",
+          "inocularon"
+        ],
+        "imperfecto": [
+          "inoculaba",
+          "inoculabas",
+          "inoculaba",
+          "inoculábamos",
+          "inoculabais",
+          "inoculaban"
+        ],
+        "perfecto": [
+          "he inoculado",
+          "has inoculado",
+          "ha inoculado",
+          "hemos inoculado",
+          "habéis inoculado",
+          "han inoculado"
+        ],
+        "futuro": [
+          "inocularé",
+          "inocularás",
+          "inoculará",
+          "inocularemos",
+          "inocularéis",
+          "inocularán"
+        ],
+        "condicional": [
+          "inocularía",
+          "inocularías",
+          "inocularía",
+          "inocularíamos",
+          "inocularíais",
+          "inocularían"
+        ],
+        "subjuntivo": [
+          "inocule",
+          "inocules",
+          "inocule",
+          "inoculemos",
+          "inoculéis",
+          "inoculen"
+        ],
+        "imperfecto de subjuntivo": [
+          "inoculara",
+          "inocularas",
+          "inoculara",
+          "inoculáramos",
+          "inocularais",
+          "inocularan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera inoculado",
+          "hubieras inoculado",
+          "hubiera inoculado",
+          "hubiéramos inoculado",
+          "hubierais inoculado",
+          "hubieran inoculado"
+        ],
+        "condicional compuesto": [
+          "habría inoculado",
+          "habrías inoculado",
+          "habría inoculado",
+          "habríamos inoculado",
+          "habríais inoculado",
+          "habrían inoculado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.mutar",
+      "conceptId": "es-c1-mutar",
+      "word": "mutar",
+      "vi": "đột biến",
+      "en": "to mutate",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El virus muta rápido.",
+          "vi": "Vi-rút đột biến nhanh.",
+          "en": "The virus mutates quickly."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "muto",
+          "mutas",
+          "muta",
+          "mutamos",
+          "mutáis",
+          "mutan"
+        ],
+        "indefinido": [
+          "muté",
+          "mutaste",
+          "mutó",
+          "mutamos",
+          "mutasteis",
+          "mutaron"
+        ],
+        "imperfecto": [
+          "mutaba",
+          "mutabas",
+          "mutaba",
+          "mutábamos",
+          "mutabais",
+          "mutaban"
+        ],
+        "perfecto": [
+          "he mutado",
+          "has mutado",
+          "ha mutado",
+          "hemos mutado",
+          "habéis mutado",
+          "han mutado"
+        ],
+        "futuro": [
+          "mutaré",
+          "mutarás",
+          "mutará",
+          "mutaremos",
+          "mutaréis",
+          "mutarán"
+        ],
+        "condicional": [
+          "mutaría",
+          "mutarías",
+          "mutaría",
+          "mutaríamos",
+          "mutaríais",
+          "mutarían"
+        ],
+        "subjuntivo": [
+          "mute",
+          "mutes",
+          "mute",
+          "mutemos",
+          "mutéis",
+          "muten"
+        ],
+        "imperfecto de subjuntivo": [
+          "mutara",
+          "mutaras",
+          "mutara",
+          "mutáramos",
+          "mutarais",
+          "mutaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera mutado",
+          "hubieras mutado",
+          "hubiera mutado",
+          "hubiéramos mutado",
+          "hubierais mutado",
+          "hubieran mutado"
+        ],
+        "condicional compuesto": [
+          "habría mutado",
+          "habrías mutado",
+          "habría mutado",
+          "habríamos mutado",
+          "habríais mutado",
+          "habrían mutado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.propagarse",
+      "conceptId": "es-c1-propagarse",
+      "word": "propagarse",
+      "vi": "lan truyền",
+      "en": "to spread",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El fuego se propagó.",
+          "vi": "Lửa lan.",
+          "en": "The fire spread."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me propago",
+          "te propagas",
+          "se propaga",
+          "nos propagamos",
+          "os propagáis",
+          "se propagan"
+        ],
+        "indefinido": [
+          "me propagué",
+          "te propagaste",
+          "se propagó",
+          "nos propagamos",
+          "os propagasteis",
+          "se propagaron"
+        ],
+        "imperfecto": [
+          "me propagaba",
+          "te propagabas",
+          "se propagaba",
+          "nos propagábamos",
+          "os propagabais",
+          "se propagaban"
+        ],
+        "perfecto": [
+          "me he propagado",
+          "te has propagado",
+          "se ha propagado",
+          "nos hemos propagado",
+          "os habéis propagado",
+          "se han propagado"
+        ],
+        "futuro": [
+          "me propagaré",
+          "te propagarás",
+          "se propagará",
+          "nos propagaremos",
+          "os propagaréis",
+          "se propagarán"
+        ],
+        "condicional": [
+          "me propagaría",
+          "te propagarías",
+          "se propagaría",
+          "nos propagaríamos",
+          "os propagaríais",
+          "se propagarían"
+        ],
+        "subjuntivo": [
+          "me propague",
+          "te propagues",
+          "se propague",
+          "nos propaguemos",
+          "os propaguéis",
+          "se propaguen"
+        ],
+        "imperfecto de subjuntivo": [
+          "me propagara",
+          "te propagaras",
+          "se propagara",
+          "nos propagáramos",
+          "os propagarais",
+          "se propagaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera propagado",
+          "te hubieras propagado",
+          "se hubiera propagado",
+          "nos hubiéramos propagado",
+          "os hubierais propagado",
+          "se hubieran propagado"
+        ],
+        "condicional compuesto": [
+          "me habría propagado",
+          "te habrías propagado",
+          "se habría propagado",
+          "nos habríamos propagado",
+          "os habríais propagado",
+          "se habrían propagado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.erradicar",
+      "conceptId": "es-c1-erradicar",
+      "word": "erradicar",
+      "vi": "xóa sổ",
+      "en": "to eradicate",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Erradicaron la viruela.",
+          "vi": "Họ xóa sổ đậu mùa.",
+          "en": "Smallpox was eradicated."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "erradico",
+          "erradicas",
+          "erradica",
+          "erradicamos",
+          "erradicáis",
+          "erradican"
+        ],
+        "indefinido": [
+          "erradiqué",
+          "erradicaste",
+          "erradicó",
+          "erradicamos",
+          "erradicasteis",
+          "erradicaron"
+        ],
+        "imperfecto": [
+          "erradicaba",
+          "erradicabas",
+          "erradicaba",
+          "erradicábamos",
+          "erradicabais",
+          "erradicaban"
+        ],
+        "perfecto": [
+          "he erradicado",
+          "has erradicado",
+          "ha erradicado",
+          "hemos erradicado",
+          "habéis erradicado",
+          "han erradicado"
+        ],
+        "futuro": [
+          "erradicaré",
+          "erradicarás",
+          "erradicará",
+          "erradicaremos",
+          "erradicaréis",
+          "erradicarán"
+        ],
+        "condicional": [
+          "erradicaría",
+          "erradicarías",
+          "erradicaría",
+          "erradicaríamos",
+          "erradicaríais",
+          "erradicarían"
+        ],
+        "subjuntivo": [
+          "erradique",
+          "erradiques",
+          "erradique",
+          "erradiquemos",
+          "erradiquéis",
+          "erradiquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "erradicara",
+          "erradicaras",
+          "erradicara",
+          "erradicáramos",
+          "erradicarais",
+          "erradicaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera erradicado",
+          "hubieras erradicado",
+          "hubiera erradicado",
+          "hubiéramos erradicado",
+          "hubierais erradicado",
+          "hubieran erradicado"
+        ],
+        "condicional compuesto": [
+          "habría erradicado",
+          "habrías erradicado",
+          "habría erradicado",
+          "habríamos erradicado",
+          "habríais erradicado",
+          "habrían erradicado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.proliferar",
+      "conceptId": "es-c1-proliferar",
+      "word": "proliferar",
+      "vi": "sinh sôi",
+      "en": "to proliferate",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Proliferan las algas.",
+          "vi": "Tảo sinh sôi.",
+          "en": "Algae are proliferating."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "prolifero",
+          "proliferas",
+          "prolifera",
+          "proliferamos",
+          "proliferáis",
+          "proliferan"
+        ],
+        "indefinido": [
+          "proliferé",
+          "proliferaste",
+          "proliferó",
+          "proliferamos",
+          "proliferasteis",
+          "proliferaron"
+        ],
+        "imperfecto": [
+          "proliferaba",
+          "proliferabas",
+          "proliferaba",
+          "proliferábamos",
+          "proliferabais",
+          "proliferaban"
+        ],
+        "perfecto": [
+          "he proliferado",
+          "has proliferado",
+          "ha proliferado",
+          "hemos proliferado",
+          "habéis proliferado",
+          "han proliferado"
+        ],
+        "futuro": [
+          "proliferaré",
+          "proliferarás",
+          "proliferará",
+          "proliferaremos",
+          "proliferaréis",
+          "proliferarán"
+        ],
+        "condicional": [
+          "proliferaría",
+          "proliferarías",
+          "proliferaría",
+          "proliferaríamos",
+          "proliferaríais",
+          "proliferarían"
+        ],
+        "subjuntivo": [
+          "prolifere",
+          "proliferes",
+          "prolifere",
+          "proliferemos",
+          "proliferéis",
+          "proliferen"
+        ],
+        "imperfecto de subjuntivo": [
+          "proliferara",
+          "proliferaras",
+          "proliferara",
+          "proliferáramos",
+          "proliferarais",
+          "proliferaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera proliferado",
+          "hubieras proliferado",
+          "hubiera proliferado",
+          "hubiéramos proliferado",
+          "hubierais proliferado",
+          "hubieran proliferado"
+        ],
+        "condicional compuesto": [
+          "habría proliferado",
+          "habrías proliferado",
+          "habría proliferado",
+          "habríamos proliferado",
+          "habríais proliferado",
+          "habrían proliferado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.inmune",
+      "conceptId": "es-c1-inmune",
+      "word": "inmune",
+      "vi": "miễn nhiễm",
+      "en": "immune",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Nadie es inmune.",
+          "vi": "Không ai miễn nhiễm.",
+          "en": "Nobody is immune."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.hereditario",
+      "conceptId": "es-c1-hereditario",
+      "word": "hereditario",
+      "vi": "di truyền",
+      "en": "hereditary",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es una enfermedad hereditaria.",
+          "vi": "Bệnh di truyền.",
+          "en": "It is a hereditary disease."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.congenito",
+      "conceptId": "es-c1-congenito",
+      "word": "congénito",
+      "vi": "bẩm sinh",
+      "en": "congenital",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Tiene un defecto congénito.",
+          "vi": "Có dị tật bẩm sinh.",
+          "en": "He has a congenital defect."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c1.g.pasiva-refleja-modal",
+      "title": {
+        "vi": "se + modal trong văn khoa học",
+        "en": "Scientific passive"
+      },
+      "pattern": "se puede / se ha de / cabe + infinitivo",
+      "explain": {
+        "vi": "\"cabe destacar\" = đáng lưu ý. se pueden hợp số với danh từ.",
+        "en": "Impersonal expressions of academic writing."
+      },
+      "examples": [
+        {
+          "text": "Se pueden observar dos cepas.",
+          "vi": "Có thể quan sát hai chủng.",
+          "en": "Two strains can be observed."
+        },
+        {
+          "text": "Cabe destacar el papel de las enzimas.",
+          "vi": "Đáng lưu ý vai trò của enzym.",
+          "en": "The role of enzymes is worth noting."
+        },
+        {
+          "text": "Conviene señalar que son datos provisionales.",
+          "vi": "Nên nói rõ đây là số liệu tạm.",
+          "en": "It should be noted that the data are provisional."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Se",
+          "after": "distinguir tres fases.",
+          "answer": "pueden",
+          "options": [
+            "puede",
+            "pueden",
+            "podemos"
+          ],
+          "vi": "Có thể phân ba giai đoạn.",
+          "en": "Three phases can be distinguished."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "preguntarse si es ético.",
+          "answer": "Cabe",
+          "options": [
+            "Cabe",
+            "Cae",
+            "Queda de"
+          ],
+          "vi": "Đáng tự hỏi liệu có đạo đức.",
+          "en": "One may ask whether it is ethical."
+        },
+        {
+          "type": "cloze",
+          "before": "Se ha de",
+          "after": "en cuenta la edad.",
+          "answer": "tener",
+          "options": [
+            "tener",
+            "tenido",
+            "teniendo"
+          ],
+          "vi": "Phải tính đến tuổi.",
+          "en": "Age must be taken into account."
+        },
+        {
+          "type": "order",
+          "text": "No se puede descartar una nueva mutación.",
+          "vi": "Không thể loại trừ đột biến mới.",
+          "en": "A new mutation cannot be ruled out."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.gerundio-compuesto",
+      "title": {
+        "vi": "Gerundio compuesto và mệnh đề rút gọn",
+        "en": "Compound gerund"
+      },
+      "pattern": "habiendo + participio",
+      "explain": {
+        "vi": "\"Sau khi đã / vì đã…\".",
+        "en": "Having done something."
+      },
+      "examples": [
+        {
+          "text": "Habiendo analizado las muestras, concluyeron.",
+          "vi": "Phân tích mẫu xong, họ kết luận.",
+          "en": "Having analysed the samples, they concluded."
+        },
+        {
+          "text": "No habiendo pruebas, se archivó.",
+          "vi": "Không có chứng cứ nên xếp lại.",
+          "en": "There being no evidence, it was shelved."
+        },
+        {
+          "text": "Habiéndose vacunado, viajó.",
+          "vi": "Tiêm phòng xong anh đi.",
+          "en": "Having been vaccinated, he travelled."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "terminado el ensayo, publicaron los datos.",
+          "answer": "Habiendo",
+          "options": [
+            "Habiendo",
+            "Haber",
+            "Habido"
+          ],
+          "vi": "Xong thử nghiệm, họ công bố.",
+          "en": "Having finished the trial, they published the data."
+        },
+        {
+          "type": "cloze",
+          "before": "Habiéndose",
+          "after": "el virus, cerraron.",
+          "answer": "propagado",
+          "options": [
+            "propagado",
+            "propagar",
+            "propagando"
+          ],
+          "vi": "Vi-rút lan nên họ đóng cửa.",
+          "en": "The virus having spread, they closed."
+        },
+        {
+          "type": "cloze",
+          "before": "Aun",
+          "after": "el riesgo, siguió.",
+          "answer": "sabiendo",
+          "options": [
+            "saber",
+            "sabiendo",
+            "sabido"
+          ],
+          "vi": "Dù biết rủi ro vẫn làm.",
+          "en": "Even knowing the risk, he went on."
+        },
+        {
+          "type": "order",
+          "text": "Habiendo secuenciado el genoma, empezaron las pruebas.",
+          "vi": "Giải trình tự xong, họ bắt đầu thử.",
+          "en": "Having sequenced the genome, they began testing."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.posibilidad-grados",
+      "title": {
+        "vi": "Mức độ chắc chắn",
+        "en": "Degrees of certainty"
+      },
+      "pattern": "es probable / posible que + subj.; a buen seguro, al parecer + ind.",
+      "explain": {
+        "vi": "Tính từ chỉ khả năng đi subjuntivo; trạng ngữ đi indicativo.",
+        "en": "Adjectives of likelihood take the subjunctive; adverbials the indicative."
+      },
+      "examples": [
+        {
+          "text": "Es probable que mute.",
+          "vi": "Có thể nó sẽ đột biến.",
+          "en": "It is likely to mutate."
+        },
+        {
+          "text": "A buen seguro habrá más brotes.",
+          "vi": "Chắc chắn còn đợt bùng phát.",
+          "en": "There will surely be more outbreaks."
+        },
+        {
+          "text": "Difícilmente se erradicará.",
+          "vi": "Khó mà xóa sổ.",
+          "en": "It will hardly be eradicated."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Es poco probable que se",
+          "after": ".",
+          "answer": "extinga",
+          "options": [
+            "extingue",
+            "extinga",
+            "extinguirá"
+          ],
+          "vi": "Ít khả năng tuyệt chủng.",
+          "en": "It is unlikely to die out."
+        },
+        {
+          "type": "cloze",
+          "before": "A buen seguro lo",
+          "after": "ya.",
+          "answer": "sabrán",
+          "options": [
+            "sabrán",
+            "sepan",
+            "supieran"
+          ],
+          "vi": "Chắc chắn họ biết rồi.",
+          "en": "They'll surely know by now."
+        },
+        {
+          "type": "cloze",
+          "before": "Cabe la posibilidad de que",
+          "after": "hereditario.",
+          "answer": "sea",
+          "options": [
+            "es",
+            "sea",
+            "será"
+          ],
+          "vi": "Có khả năng là di truyền.",
+          "en": "It may be hereditary."
+        },
+        {
+          "type": "order",
+          "text": "Todo apunta a que habrá una vacuna.",
+          "vi": "Mọi dấu hiệu cho thấy sẽ có vắc-xin.",
+          "en": "Everything suggests there will be a vaccine."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c1.r.microbiota",
+      "title": {
+        "vi": "Những cư dân vô hình",
+        "en": "The invisible residents"
+      },
+      "lines": [
+        {
+          "text": "En nuestro intestino viven billones de bacterias que, lejos de dañarnos, nos resultan imprescindibles.",
+          "vi": "Trong ruột ta có hàng nghìn tỷ vi khuẩn, không những không hại mà còn thiết yếu.",
+          "en": "Trillions of bacteria live in our gut which, far from harming us, are essential."
+        },
+        {
+          "text": "Intervienen en la digestión, entrenan el sistema inmunitario e incluso podrían influir en el estado de ánimo.",
+          "vi": "Chúng tham gia tiêu hóa, rèn hệ miễn dịch, thậm chí có thể ảnh hưởng tâm trạng.",
+          "en": "They take part in digestion, train the immune system and may even affect mood."
+        },
+        {
+          "text": "De ahí que se desaconseje tomar antibióticos sin necesidad.",
+          "vi": "Vì thế không nên uống kháng sinh khi không cần.",
+          "en": "Hence taking antibiotics unnecessarily is discouraged."
+        },
+        {
+          "text": "Habiendo tanto por descubrir, conviene desconfiar de quienes prometen curas milagrosas.",
+          "vi": "Còn bao điều chưa biết, nên cảnh giác kẻ hứa chữa bách bệnh.",
+          "en": "With so much still unknown, be wary of those promising miracle cures."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Vi khuẩn đường ruột làm gì?",
+            "en": "What do gut bacteria do?"
+          },
+          "options": [
+            {
+              "vi": "Giúp tiêu hóa và miễn dịch",
+              "en": "Aid digestion and immunity"
+            },
+            {
+              "vi": "Chỉ gây bệnh",
+              "en": "Only cause disease"
+            },
+            {
+              "vi": "Không làm gì",
+              "en": "Nothing"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Bài khuyên gì?",
+            "en": "What does the text advise?"
+          },
+          "options": [
+            {
+              "vi": "Không dùng kháng sinh vô cớ",
+              "en": "Avoid needless antibiotics"
+            },
+            {
+              "vi": "Uống kháng sinh hằng ngày",
+              "en": "Take antibiotics daily"
+            },
+            {
+              "vi": "Tin thuốc thần",
+              "en": "Trust miracle cures"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

@@ -1,0 +1,1484 @@
+{
+  "id": "es.c1.u03",
+  "lang": "es",
+  "level": "C1",
+  "unit": 3,
+  "title": {
+    "vi": "Triết học và đạo đức",
+    "en": "Philosophy and ethics"
+  },
+  "words": [
+    {
+      "id": "es.c1.filosofia",
+      "conceptId": "es-c1-filosofia",
+      "word": "filosofía",
+      "vi": "triết học",
+      "en": "philosophy",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Estudió filosofía.",
+          "vi": "Anh học triết.",
+          "en": "He studied philosophy."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.etica",
+      "conceptId": "es-c1-etica",
+      "word": "ética",
+      "vi": "đạo đức học",
+      "en": "ethics",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es una cuestión de ética.",
+          "vi": "Là chuyện đạo đức.",
+          "en": "It is a matter of ethics."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.moral",
+      "conceptId": "es-c1-moral",
+      "word": "moral",
+      "vi": "luân lý; tinh thần",
+      "en": "morals; morale",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La moral del equipo está alta.",
+          "vi": "Tinh thần đội cao.",
+          "en": "Team morale is high."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.virtud",
+      "conceptId": "es-c1-virtud",
+      "word": "virtud",
+      "vi": "đức tính",
+      "en": "virtue",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La paciencia es una virtud.",
+          "vi": "Kiên nhẫn là đức tính.",
+          "en": "Patience is a virtue."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.dignidad",
+      "conceptId": "es-c1-dignidad",
+      "word": "dignidad",
+      "vi": "phẩm giá",
+      "en": "dignity",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Toda persona tiene dignidad.",
+          "vi": "Ai cũng có phẩm giá.",
+          "en": "Every person has dignity."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.integridad",
+      "conceptId": "es-c1-integridad",
+      "word": "integridad",
+      "vi": "sự chính trực; toàn vẹn",
+      "en": "integrity",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es un hombre de gran integridad.",
+          "vi": "Ông rất chính trực.",
+          "en": "He is a man of great integrity."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.honradez",
+      "conceptId": "es-c1-honradez",
+      "word": "honradez",
+      "vi": "sự lương thiện",
+      "en": "honesty",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Nadie duda de su honradez.",
+          "vi": "Không ai nghi sự lương thiện.",
+          "en": "No one doubts her honesty."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.altivez",
+      "conceptId": "es-c1-altivez",
+      "word": "altivez",
+      "vi": "sự kiêu căng",
+      "en": "haughtiness",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Habló con altivez.",
+          "vi": "Nói giọng kiêu.",
+          "en": "He spoke haughtily."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.soberbia",
+      "conceptId": "es-c1-soberbia",
+      "word": "soberbia",
+      "vi": "tính kiêu ngạo",
+      "en": "arrogance",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La soberbia lo perdió.",
+          "vi": "Kiêu ngạo hại anh.",
+          "en": "Arrogance was his downfall."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.codicia",
+      "conceptId": "es-c1-codicia",
+      "word": "codicia",
+      "vi": "lòng tham",
+      "en": "greed",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La codicia no tiene límites.",
+          "vi": "Lòng tham không đáy.",
+          "en": "Greed knows no bounds."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.avaricia",
+      "conceptId": "es-c1-avaricia",
+      "word": "avaricia",
+      "vi": "tính hà tiện, tham lam",
+      "en": "avarice",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La avaricia rompe el saco.",
+          "vi": "Tham thì thâm.",
+          "en": "Greed bursts the sack."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.lujuria",
+      "conceptId": "es-c1-lujuria",
+      "word": "lujuria",
+      "vi": "sắc dục",
+      "en": "lust",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es un tema sobre la lujuria.",
+          "vi": "Đề tài về sắc dục.",
+          "en": "It deals with lust."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.templanza",
+      "conceptId": "es-c1-templanza",
+      "word": "templanza",
+      "vi": "sự điều độ",
+      "en": "temperance",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Actuó con templanza.",
+          "vi": "Hành xử chừng mực.",
+          "en": "He acted with restraint."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.benevolencia",
+      "conceptId": "es-c1-benevolencia",
+      "word": "benevolencia",
+      "vi": "lòng nhân từ",
+      "en": "benevolence",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El juez mostró benevolencia.",
+          "vi": "Thẩm phán tỏ lòng khoan.",
+          "en": "The judge showed leniency."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.equidad",
+      "conceptId": "es-c1-equidad",
+      "word": "equidad",
+      "vi": "sự công bằng",
+      "en": "equity, fairness",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Piden equidad en el reparto.",
+          "vi": "Họ đòi chia công bằng.",
+          "en": "They ask for fair distribution."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.albedrio",
+      "conceptId": "es-c1-albedrio",
+      "word": "albedrío",
+      "vi": "ý chí tự do",
+      "en": "free will",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Lo hizo por libre albedrío.",
+          "vi": "Anh làm theo ý chí tự do.",
+          "en": "He did it of his own free will."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.determinismo",
+      "conceptId": "es-c1-determinismo",
+      "word": "determinismo",
+      "vi": "thuyết quyết định",
+      "en": "determinism",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Rechaza el determinismo.",
+          "vi": "Bà bác thuyết định mệnh.",
+          "en": "She rejects determinism."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.existencia",
+      "conceptId": "es-c1-existencia",
+      "word": "existencia",
+      "vi": "sự tồn tại; hàng trong kho",
+      "en": "existence; stock",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Reflexiona sobre la existencia.",
+          "vi": "Suy ngẫm về tồn tại.",
+          "en": "He reflects on existence."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.trascendencia",
+      "conceptId": "es-c1-trascendencia",
+      "word": "trascendencia",
+      "vi": "tầm quan trọng; sự siêu việt",
+      "en": "significance; transcendence",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es un hecho de gran trascendencia.",
+          "vi": "Sự kiện hệ trọng.",
+          "en": "It is a momentous event."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.precepto",
+      "conceptId": "es-c1-precepto",
+      "word": "precepto",
+      "vi": "giới luật",
+      "en": "precept",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Cumple los preceptos.",
+          "vi": "Giữ giới luật.",
+          "en": "He observes the precepts."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.creencia",
+      "conceptId": "es-c1-creencia",
+      "word": "creencia",
+      "vi": "niềm tin",
+      "en": "belief",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Respeta todas las creencias.",
+          "vi": "Tôn trọng mọi niềm tin.",
+          "en": "Respect all beliefs."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.dogma",
+      "conceptId": "es-c1-dogma",
+      "word": "dogma",
+      "vi": "giáo điều",
+      "en": "dogma",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "No lo aceptes como un dogma.",
+          "vi": "Đừng coi là giáo điều.",
+          "en": "Don't accept it as dogma."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.escepticismo",
+      "conceptId": "es-c1-escepticismo",
+      "word": "escepticismo",
+      "vi": "chủ nghĩa hoài nghi",
+      "en": "scepticism",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Reaccionó con escepticismo.",
+          "vi": "Phản ứng hoài nghi.",
+          "en": "He reacted with scepticism."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.razonamiento",
+      "conceptId": "es-c1-razonamiento",
+      "word": "razonamiento",
+      "vi": "lập luận",
+      "en": "reasoning",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El razonamiento es impecable.",
+          "vi": "Lập luận không chê được.",
+          "en": "The reasoning is flawless."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.falacia",
+      "conceptId": "es-c1-falacia",
+      "word": "falacia",
+      "vi": "ngụy biện",
+      "en": "fallacy",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Eso es una falacia.",
+          "vi": "Đó là ngụy biện.",
+          "en": "That is a fallacy."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.silogismo",
+      "conceptId": "es-c1-silogismo",
+      "word": "silogismo",
+      "vi": "tam đoạn luận",
+      "en": "syllogism",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Construyó un silogismo.",
+          "vi": "Dựng một tam đoạn luận.",
+          "en": "He built a syllogism."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.introspeccion",
+      "conceptId": "es-c1-introspeccion",
+      "word": "introspección",
+      "vi": "sự tự vấn",
+      "en": "introspection",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Exige introspección.",
+          "vi": "Cần tự xét.",
+          "en": "It requires introspection."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.lucidez",
+      "conceptId": "es-c1-lucidez",
+      "word": "lucidez",
+      "vi": "sự sáng suốt",
+      "en": "lucidity",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Analiza con lucidez.",
+          "vi": "Phân tích sáng suốt.",
+          "en": "She analyses lucidly."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.sabiduria",
+      "conceptId": "es-c1-sabiduria",
+      "word": "sabiduría",
+      "vi": "trí tuệ, sự thông thái",
+      "en": "wisdom",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La sabiduría llega con los años.",
+          "vi": "Khôn ngoan đến theo tuổi.",
+          "en": "Wisdom comes with age."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.ecuanime",
+      "conceptId": "es-c1-ecuanime",
+      "word": "ecuánime",
+      "vi": "điềm đạm, công tâm",
+      "en": "even-handed",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es un juez ecuánime.",
+          "vi": "Thẩm phán công tâm.",
+          "en": "He is an even-handed judge."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.integro",
+      "conceptId": "es-c1-integro",
+      "word": "íntegro",
+      "vi": "chính trực; trọn vẹn",
+      "en": "upright; whole",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Publicó el texto íntegro.",
+          "vi": "Đăng toàn văn.",
+          "en": "They published the full text."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.mezquino",
+      "conceptId": "es-c1-mezquino",
+      "word": "mezquino",
+      "vi": "nhỏ nhen",
+      "en": "petty, mean",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Fue un gesto mezquino.",
+          "vi": "Hành động nhỏ nhen.",
+          "en": "It was a petty gesture."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.abnegado",
+      "conceptId": "es-c1-abnegado",
+      "word": "abnegado",
+      "vi": "hy sinh quên mình",
+      "en": "selfless",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es una madre abnegada.",
+          "vi": "Người mẹ hy sinh.",
+          "en": "She is a selfless mother."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.inmutable",
+      "conceptId": "es-c1-inmutable",
+      "word": "inmutable",
+      "vi": "bất biến",
+      "en": "unchanging",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Ninguna norma es inmutable.",
+          "vi": "Không luật nào bất biến.",
+          "en": "No rule is immutable."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.efimero",
+      "conceptId": "es-c1-efimero",
+      "word": "efímero",
+      "vi": "phù du",
+      "en": "fleeting",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La fama es efímera.",
+          "vi": "Danh tiếng phù du.",
+          "en": "Fame is fleeting."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.inherente",
+      "conceptId": "es-c1-inherente",
+      "word": "inherente",
+      "vi": "vốn có",
+      "en": "inherent",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El riesgo es inherente al cargo.",
+          "vi": "Rủi ro gắn liền chức vụ.",
+          "en": "Risk is inherent in the post."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.intrinseco",
+      "conceptId": "es-c1-intrinseco",
+      "word": "intrínseco",
+      "vi": "nội tại",
+      "en": "intrinsic",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Tiene un valor intrínseco.",
+          "vi": "Có giá trị tự thân.",
+          "en": "It has intrinsic value."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.discernir",
+      "conceptId": "es-c1-discernir",
+      "word": "discernir",
+      "vi": "phân định",
+      "en": "to discern",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Cuesta discernir la verdad.",
+          "vi": "Khó phân định thật giả.",
+          "en": "It is hard to discern the truth."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "discierno",
+          "disciernes",
+          "discierne",
+          "discernimos",
+          "discernís",
+          "disciernen"
+        ],
+        "indefinido": [
+          "discerní",
+          "discerniste",
+          "discirnió",
+          "discernimos",
+          "discernisteis",
+          "discirnieron"
+        ],
+        "imperfecto": [
+          "discernía",
+          "discernías",
+          "discernía",
+          "discerníamos",
+          "discerníais",
+          "discernían"
+        ],
+        "perfecto": [
+          "he discernido",
+          "has discernido",
+          "ha discernido",
+          "hemos discernido",
+          "habéis discernido",
+          "han discernido"
+        ],
+        "futuro": [
+          "discerniré",
+          "discernirás",
+          "discernirá",
+          "discerniremos",
+          "discerniréis",
+          "discernirán"
+        ],
+        "condicional": [
+          "discerniría",
+          "discernirías",
+          "discerniría",
+          "discerniríamos",
+          "discerniríais",
+          "discernirían"
+        ],
+        "subjuntivo": [
+          "discierna",
+          "disciernas",
+          "discierna",
+          "discirnamos",
+          "discirnáis",
+          "disciernan"
+        ],
+        "imperfecto de subjuntivo": [
+          "discirniera",
+          "discirnieras",
+          "discirniera",
+          "discirniéramos",
+          "discirnierais",
+          "discirnieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera discernido",
+          "hubieras discernido",
+          "hubiera discernido",
+          "hubiéramos discernido",
+          "hubierais discernido",
+          "hubieran discernido"
+        ],
+        "condicional compuesto": [
+          "habría discernido",
+          "habrías discernido",
+          "habría discernido",
+          "habríamos discernido",
+          "habríais discernido",
+          "habrían discernido"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.dilucidar",
+      "conceptId": "es-c1-dilucidar",
+      "word": "dilucidar",
+      "vi": "làm sáng tỏ",
+      "en": "to elucidate",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Quiere dilucidar la cuestión.",
+          "vi": "Muốn làm rõ vấn đề.",
+          "en": "He wants to clarify the question."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "dilucido",
+          "dilucidas",
+          "dilucida",
+          "dilucidamos",
+          "dilucidáis",
+          "dilucidan"
+        ],
+        "indefinido": [
+          "dilucidé",
+          "dilucidaste",
+          "dilucidó",
+          "dilucidamos",
+          "dilucidasteis",
+          "dilucidaron"
+        ],
+        "imperfecto": [
+          "dilucidaba",
+          "dilucidabas",
+          "dilucidaba",
+          "dilucidábamos",
+          "dilucidabais",
+          "dilucidaban"
+        ],
+        "perfecto": [
+          "he dilucidado",
+          "has dilucidado",
+          "ha dilucidado",
+          "hemos dilucidado",
+          "habéis dilucidado",
+          "han dilucidado"
+        ],
+        "futuro": [
+          "dilucidaré",
+          "dilucidarás",
+          "dilucidará",
+          "dilucidaremos",
+          "dilucidaréis",
+          "dilucidarán"
+        ],
+        "condicional": [
+          "dilucidaría",
+          "dilucidarías",
+          "dilucidaría",
+          "dilucidaríamos",
+          "dilucidaríais",
+          "dilucidarían"
+        ],
+        "subjuntivo": [
+          "dilucide",
+          "dilucides",
+          "dilucide",
+          "dilucidemos",
+          "dilucidéis",
+          "diluciden"
+        ],
+        "imperfecto de subjuntivo": [
+          "dilucidara",
+          "dilucidaras",
+          "dilucidara",
+          "dilucidáramos",
+          "dilucidarais",
+          "dilucidaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera dilucidado",
+          "hubieras dilucidado",
+          "hubiera dilucidado",
+          "hubiéramos dilucidado",
+          "hubierais dilucidado",
+          "hubieran dilucidado"
+        ],
+        "condicional compuesto": [
+          "habría dilucidado",
+          "habrías dilucidado",
+          "habría dilucidado",
+          "habríamos dilucidado",
+          "habríais dilucidado",
+          "habrían dilucidado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.vislumbrar",
+      "conceptId": "es-c1-vislumbrar",
+      "word": "vislumbrar",
+      "vi": "thoáng thấy",
+      "en": "to glimpse",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Se vislumbra una salida.",
+          "vi": "Thoáng thấy lối ra.",
+          "en": "A way out is in sight."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "vislumbro",
+          "vislumbras",
+          "vislumbra",
+          "vislumbramos",
+          "vislumbráis",
+          "vislumbran"
+        ],
+        "indefinido": [
+          "vislumbré",
+          "vislumbraste",
+          "vislumbró",
+          "vislumbramos",
+          "vislumbrasteis",
+          "vislumbraron"
+        ],
+        "imperfecto": [
+          "vislumbraba",
+          "vislumbrabas",
+          "vislumbraba",
+          "vislumbrábamos",
+          "vislumbrabais",
+          "vislumbraban"
+        ],
+        "perfecto": [
+          "he vislumbrado",
+          "has vislumbrado",
+          "ha vislumbrado",
+          "hemos vislumbrado",
+          "habéis vislumbrado",
+          "han vislumbrado"
+        ],
+        "futuro": [
+          "vislumbraré",
+          "vislumbrarás",
+          "vislumbrará",
+          "vislumbraremos",
+          "vislumbraréis",
+          "vislumbrarán"
+        ],
+        "condicional": [
+          "vislumbraría",
+          "vislumbrarías",
+          "vislumbraría",
+          "vislumbraríamos",
+          "vislumbraríais",
+          "vislumbrarían"
+        ],
+        "subjuntivo": [
+          "vislumbre",
+          "vislumbres",
+          "vislumbre",
+          "vislumbremos",
+          "vislumbréis",
+          "vislumbren"
+        ],
+        "imperfecto de subjuntivo": [
+          "vislumbrara",
+          "vislumbraras",
+          "vislumbrara",
+          "vislumbráramos",
+          "vislumbrarais",
+          "vislumbraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera vislumbrado",
+          "hubieras vislumbrado",
+          "hubiera vislumbrado",
+          "hubiéramos vislumbrado",
+          "hubierais vislumbrado",
+          "hubieran vislumbrado"
+        ],
+        "condicional compuesto": [
+          "habría vislumbrado",
+          "habrías vislumbrado",
+          "habría vislumbrado",
+          "habríamos vislumbrado",
+          "habríais vislumbrado",
+          "habrían vislumbrado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.transgredir",
+      "conceptId": "es-c1-transgredir",
+      "word": "transgredir",
+      "vi": "vi phạm chuẩn mực",
+      "en": "to transgress",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Transgredió un tabú.",
+          "vi": "Anh phá điều cấm kỵ.",
+          "en": "He broke a taboo."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "transgredo",
+          "transgredes",
+          "transgrede",
+          "transgredimos",
+          "transgredís",
+          "transgreden"
+        ],
+        "indefinido": [
+          "transgredí",
+          "transgrediste",
+          "transgredió",
+          "transgredimos",
+          "transgredisteis",
+          "transgredieron"
+        ],
+        "imperfecto": [
+          "transgredía",
+          "transgredías",
+          "transgredía",
+          "transgredíamos",
+          "transgredíais",
+          "transgredían"
+        ],
+        "perfecto": [
+          "he transgredido",
+          "has transgredido",
+          "ha transgredido",
+          "hemos transgredido",
+          "habéis transgredido",
+          "han transgredido"
+        ],
+        "futuro": [
+          "transgrediré",
+          "transgredirás",
+          "transgredirá",
+          "transgrediremos",
+          "transgrediréis",
+          "transgredirán"
+        ],
+        "condicional": [
+          "transgrediría",
+          "transgredirías",
+          "transgrediría",
+          "transgrediríamos",
+          "transgrediríais",
+          "transgredirían"
+        ],
+        "subjuntivo": [
+          "transgreda",
+          "transgredas",
+          "transgreda",
+          "transgredamos",
+          "transgredáis",
+          "transgredan"
+        ],
+        "imperfecto de subjuntivo": [
+          "transgrediera",
+          "transgredieras",
+          "transgrediera",
+          "transgrediéramos",
+          "transgredierais",
+          "transgredieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera transgredido",
+          "hubieras transgredido",
+          "hubiera transgredido",
+          "hubiéramos transgredido",
+          "hubierais transgredido",
+          "hubieran transgredido"
+        ],
+        "condicional compuesto": [
+          "habría transgredido",
+          "habrías transgredido",
+          "habría transgredido",
+          "habríamos transgredido",
+          "habríais transgredido",
+          "habrían transgredido"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.enaltecer",
+      "conceptId": "es-c1-enaltecer",
+      "word": "enaltecer",
+      "vi": "tôn vinh",
+      "en": "to exalt",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El gesto lo enaltece.",
+          "vi": "Cử chỉ làm anh đáng trọng.",
+          "en": "The gesture does him credit."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "enaltezco",
+          "enalteces",
+          "enaltece",
+          "enaltecemos",
+          "enaltecéis",
+          "enaltecen"
+        ],
+        "indefinido": [
+          "enaltecí",
+          "enalteciste",
+          "enalteció",
+          "enaltecimos",
+          "enaltecisteis",
+          "enaltecieron"
+        ],
+        "imperfecto": [
+          "enaltecía",
+          "enaltecías",
+          "enaltecía",
+          "enaltecíamos",
+          "enaltecíais",
+          "enaltecían"
+        ],
+        "perfecto": [
+          "he enaltecido",
+          "has enaltecido",
+          "ha enaltecido",
+          "hemos enaltecido",
+          "habéis enaltecido",
+          "han enaltecido"
+        ],
+        "futuro": [
+          "enalteceré",
+          "enaltecerás",
+          "enaltecerá",
+          "enalteceremos",
+          "enalteceréis",
+          "enaltecerán"
+        ],
+        "condicional": [
+          "enaltecería",
+          "enaltecerías",
+          "enaltecería",
+          "enalteceríamos",
+          "enalteceríais",
+          "enaltecerían"
+        ],
+        "subjuntivo": [
+          "enaltezca",
+          "enaltezcas",
+          "enaltezca",
+          "enaltezcamos",
+          "enaltezcáis",
+          "enaltezcan"
+        ],
+        "imperfecto de subjuntivo": [
+          "enalteciera",
+          "enaltecieras",
+          "enalteciera",
+          "enalteciéramos",
+          "enaltecierais",
+          "enaltecieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera enaltecido",
+          "hubieras enaltecido",
+          "hubiera enaltecido",
+          "hubiéramos enaltecido",
+          "hubierais enaltecido",
+          "hubieran enaltecido"
+        ],
+        "condicional compuesto": [
+          "habría enaltecido",
+          "habrías enaltecido",
+          "habría enaltecido",
+          "habríamos enaltecido",
+          "habríais enaltecido",
+          "habrían enaltecido"
+        ]
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c1.g.relativos-avanzados",
+      "title": {
+        "vi": "quien, cuanto, como quantificador",
+        "en": "Advanced relatives"
+      },
+      "pattern": "quien (= el que), todo cuanto, la manera como",
+      "explain": {
+        "vi": "quien mở đầu câu nghĩa \"ai mà\"; cuanto = tất cả những gì.",
+        "en": "Generalising relatives."
+      },
+      "examples": [
+        {
+          "text": "Quien calla otorga.",
+          "vi": "Im lặng là đồng ý.",
+          "en": "Silence gives consent."
+        },
+        {
+          "text": "Hizo cuanto pudo.",
+          "vi": "Anh làm hết sức có thể.",
+          "en": "He did all he could."
+        },
+        {
+          "text": "No hay quien lo entienda.",
+          "vi": "Không ai hiểu nổi.",
+          "en": "Nobody can understand it."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "bien te quiere te hará llorar.",
+          "answer": "Quien",
+          "options": [
+            "Que",
+            "Quien",
+            "Cual"
+          ],
+          "vi": "Thương cho roi cho vọt.",
+          "en": "Those who love you will make you cry."
+        },
+        {
+          "type": "cloze",
+          "before": "Le di todo",
+          "after": "tenía.",
+          "answer": "cuanto",
+          "options": [
+            "cuanto",
+            "cual",
+            "quien"
+          ],
+          "vi": "Tôi cho tất cả những gì có.",
+          "en": "I gave him all I had."
+        },
+        {
+          "type": "cloze",
+          "before": "No hay quien",
+          "after": "este calor.",
+          "answer": "aguante",
+          "options": [
+            "aguanta",
+            "aguante",
+            "aguantará"
+          ],
+          "vi": "Không ai chịu nổi nóng này.",
+          "en": "Nobody can stand this heat."
+        },
+        {
+          "type": "order",
+          "text": "Quienes obran con honradez duermen tranquilos.",
+          "vi": "Người sống ngay thẳng ngủ yên.",
+          "en": "Those who act honestly sleep soundly."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.lo-adjetivo-subjuntivo",
+      "title": {
+        "vi": "por + adj + que + subjuntivo",
+        "en": "However + adjective"
+      },
+      "pattern": "por (muy) + adj / adv + que + subjuntivo",
+      "explain": {
+        "vi": "\"Dù … đến đâu\".",
+        "en": "Means \"however … it may be\"."
+      },
+      "examples": [
+        {
+          "text": "Por paradójico que parezca, es cierto.",
+          "vi": "Dù nghe nghịch lý, vẫn đúng.",
+          "en": "Paradoxical as it may seem, it is true."
+        },
+        {
+          "text": "Por muy sabio que sea, se equivoca.",
+          "vi": "Khôn mấy cũng có lúc sai.",
+          "en": "However wise he is, he errs."
+        },
+        {
+          "text": "Por poco que sepas, opina.",
+          "vi": "Biết ít mấy cũng cứ nêu ý kiến.",
+          "en": "However little you know, give your view."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Por extraño que",
+          "after": ", nadie protestó.",
+          "answer": "parezca",
+          "options": [
+            "parece",
+            "parezca",
+            "parecerá"
+          ],
+          "vi": "Lạ là không ai phản đối.",
+          "en": "Strange as it may seem, no one protested."
+        },
+        {
+          "type": "cloze",
+          "before": "Por muy tarde que",
+          "after": ", seguían discutiendo.",
+          "answer": "fuese",
+          "options": [
+            "era",
+            "fuese",
+            "sería"
+          ],
+          "vi": "Dù đã muộn, họ vẫn cãi.",
+          "en": "Late as it was, they went on arguing."
+        },
+        {
+          "type": "cloze",
+          "before": "Por",
+          "after": "que lo niegue, es culpable.",
+          "answer": "mucho",
+          "options": [
+            "mucho",
+            "muy",
+            "tanto como"
+          ],
+          "vi": "Chối mấy vẫn có tội.",
+          "en": "However much he denies it, he is guilty."
+        },
+        {
+          "type": "order",
+          "text": "Por noble que sea el fin, no justifica los medios.",
+          "vi": "Mục đích cao đẹp mấy cũng không biện minh cho phương tiện.",
+          "en": "However noble the end, it does not justify the means."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.de-ahi-que",
+      "title": {
+        "vi": "de ahí que, de modo que, hasta el punto de que",
+        "en": "Consequence"
+      },
+      "pattern": "de ahí que + subjuntivo; hasta el punto de que + indicativo",
+      "explain": {
+        "vi": "\"Vì thế mà\" (de ahí que) đi với subjuntivo.",
+        "en": "de ahí que takes the subjunctive."
+      },
+      "examples": [
+        {
+          "text": "Mintió; de ahí que nadie lo crea.",
+          "vi": "Anh đã nói dối; vì thế không ai tin.",
+          "en": "He lied; hence nobody believes him."
+        },
+        {
+          "text": "Dudaba tanto, hasta el punto de que no actuaba.",
+          "vi": "Do dự đến mức không làm gì.",
+          "en": "He doubted to the point of not acting."
+        },
+        {
+          "text": "Somos libres, de modo que somos responsables.",
+          "vi": "Ta tự do nên ta chịu trách nhiệm.",
+          "en": "We are free, so we are responsible."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Carece de pruebas; de ahí que",
+          "after": ".",
+          "answer": "dude",
+          "options": [
+            "dudo",
+            "dude",
+            "dudaré"
+          ],
+          "vi": "Thiếu chứng cứ nên tôi ngờ.",
+          "en": "There is no proof, hence my doubts."
+        },
+        {
+          "type": "cloze",
+          "before": "Insistió hasta el punto de que",
+          "after": ".",
+          "answer": "cedimos",
+          "options": [
+            "cedimos",
+            "cediéramos",
+            "ceder"
+          ],
+          "vi": "Nài đến mức chúng tôi nhượng.",
+          "en": "He insisted so much that we gave in."
+        },
+        {
+          "type": "cloze",
+          "before": "De",
+          "after": "que el dilema siga abierto.",
+          "answer": "ahí",
+          "options": [
+            "ahí",
+            "allí de",
+            "aquí a"
+          ],
+          "vi": "Vì thế thế khó vẫn còn đó.",
+          "en": "Hence the dilemma remains open."
+        },
+        {
+          "type": "order",
+          "text": "La norma es ambigua; de ahí que haya disputas.",
+          "vi": "Quy tắc mơ hồ nên mới tranh chấp.",
+          "en": "The rule is ambiguous, hence the disputes."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c1.r.tranvia",
+      "title": {
+        "vi": "Một thế khó đạo đức",
+        "en": "A moral dilemma"
+      },
+      "lines": [
+        {
+          "text": "Un tranvía sin frenos va a atropellar a cinco personas; usted puede desviarlo, pero entonces morirá una.",
+          "vi": "Một tàu điện mất phanh sắp cán năm người; bạn có thể bẻ ghi nhưng một người sẽ chết.",
+          "en": "A runaway tram is about to kill five; you can divert it, but then one will die."
+        },
+        {
+          "text": "Para algunos, lo ético es salvar al mayor número.",
+          "vi": "Với một số người, đạo đức là cứu được nhiều nhất.",
+          "en": "For some, the ethical choice is to save the most."
+        },
+        {
+          "text": "Otros sostienen que intervenir nos convierte en responsables de una muerte que no habríamos causado.",
+          "vi": "Số khác cho rằng can thiệp khiến ta chịu trách nhiệm về cái chết ta vốn không gây ra.",
+          "en": "Others argue that intervening makes us responsible for a death we would not have caused."
+        },
+        {
+          "text": "Por teórico que parezca, el dilema reaparece al programar los coches autónomos.",
+          "vi": "Tưởng chỉ là lý thuyết, thế khó này trở lại khi lập trình xe tự lái.",
+          "en": "Theoretical as it may seem, the dilemma returns when programming self-driving cars."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Nếu bẻ ghi thì sao?",
+            "en": "What happens if you divert the tram?"
+          },
+          "options": [
+            {
+              "vi": "Một người chết",
+              "en": "One person dies"
+            },
+            {
+              "vi": "Không ai chết",
+              "en": "Nobody dies"
+            },
+            {
+              "vi": "Năm người chết",
+              "en": "Five die"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Thế khó này liên quan gì ngày nay?",
+            "en": "Where does the dilemma reappear?"
+          },
+          "options": [
+            {
+              "vi": "Xe tự lái",
+              "en": "Self-driving cars"
+            },
+            {
+              "vi": "Đường sắt cao tốc",
+              "en": "High-speed rail"
+            },
+            {
+              "vi": "Bầu cử",
+              "en": "Elections"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

@@ -1,0 +1,1910 @@
+{
+  "id": "es.c1.u02",
+  "lang": "es",
+  "level": "C1",
+  "unit": 2,
+  "title": {
+    "vi": "Tổ chức và lãnh đạo",
+    "en": "Organisations and leadership"
+  },
+  "words": [
+    {
+      "id": "es.c1.liderazgo",
+      "conceptId": "es-c1-liderazgo",
+      "word": "liderazgo",
+      "vi": "khả năng lãnh đạo",
+      "en": "leadership",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Ejerce un liderazgo sereno.",
+          "vi": "Ông lãnh đạo điềm tĩnh.",
+          "en": "He shows calm leadership."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.cupula",
+      "conceptId": "es-c1-cupula",
+      "word": "cúpula",
+      "vi": "ban chóp bu; mái vòm",
+      "en": "top leadership; dome",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La cúpula dimitió.",
+          "vi": "Ban lãnh đạo từ chức.",
+          "en": "The leadership resigned."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.junta-directiva",
+      "conceptId": "es-c1-junta-directiva",
+      "word": "junta directiva",
+      "vi": "ban giám đốc",
+      "en": "board of directors",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La junta directiva se reúne hoy.",
+          "vi": "Ban giám đốc họp hôm nay.",
+          "en": "The board meets today."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.consejero-delegado",
+      "conceptId": "es-c1-consejero-delegado",
+      "word": "consejero delegado",
+      "vi": "tổng giám đốc điều hành",
+      "en": "chief executive officer",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El consejero delegado anunció cambios.",
+          "vi": "CEO thông báo thay đổi.",
+          "en": "The CEO announced changes."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.organigrama",
+      "conceptId": "es-c1-organigrama",
+      "word": "organigrama",
+      "vi": "sơ đồ tổ chức",
+      "en": "organisation chart",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Mira el organigrama.",
+          "vi": "Xem sơ đồ tổ chức.",
+          "en": "Look at the org chart."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.jerarquia",
+      "conceptId": "es-c1-jerarquia",
+      "word": "jerarquía",
+      "vi": "thứ bậc",
+      "en": "hierarchy",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La jerarquía es muy rígida.",
+          "vi": "Thứ bậc cứng nhắc.",
+          "en": "The hierarchy is very rigid."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.plantel",
+      "conceptId": "es-c1-plantel",
+      "word": "plantel",
+      "vi": "đội ngũ tuyển chọn",
+      "en": "staff, squad",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Tiene un plantel de expertos.",
+          "vi": "Có đội ngũ chuyên gia.",
+          "en": "It has a team of experts."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.directriz",
+      "conceptId": "es-c1-directriz",
+      "word": "directriz",
+      "vi": "chỉ đạo, đường lối",
+      "en": "guideline, directive",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Seguimos las directrices.",
+          "vi": "Chúng tôi theo chỉ đạo.",
+          "en": "We follow the guidelines."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.pauta",
+      "conceptId": "es-c1-pauta",
+      "word": "pauta",
+      "vi": "quy tắc hướng dẫn",
+      "en": "guideline, pattern",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Marca las pautas.",
+          "vi": "Đặt ra khuôn mẫu.",
+          "en": "It sets the guidelines."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.hoja-de-ruta",
+      "conceptId": "es-c1-hoja-de-ruta",
+      "word": "hoja de ruta",
+      "vi": "lộ trình hành động",
+      "en": "roadmap",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Aprobaron la hoja de ruta.",
+          "vi": "Họ thông qua lộ trình.",
+          "en": "They approved the roadmap."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.estrategia",
+      "conceptId": "es-c1-estrategia",
+      "word": "estrategia",
+      "vi": "chiến lược",
+      "en": "strategy",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Cambiaron de estrategia.",
+          "vi": "Họ đổi chiến lược.",
+          "en": "They changed strategy."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.sinergia",
+      "conceptId": "es-c1-sinergia",
+      "word": "sinergia",
+      "vi": "sự cộng hưởng",
+      "en": "synergy",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Buscan sinergias.",
+          "vi": "Họ tìm cộng hưởng.",
+          "en": "They are looking for synergies."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.optimizacion",
+      "conceptId": "es-c1-optimizacion",
+      "word": "optimización",
+      "vi": "sự tối ưu hóa",
+      "en": "optimisation",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La optimización ahorra costes.",
+          "vi": "Tối ưu giúp tiết kiệm.",
+          "en": "Optimisation saves costs."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.rendicion-de-cuentas",
+      "conceptId": "es-c1-rendicion-de-cuentas",
+      "word": "rendición de cuentas",
+      "vi": "trách nhiệm giải trình",
+      "en": "accountability",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Exigen rendición de cuentas.",
+          "vi": "Họ đòi giải trình.",
+          "en": "They demand accountability."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.transparencia",
+      "conceptId": "es-c1-transparencia",
+      "word": "transparencia",
+      "vi": "sự minh bạch",
+      "en": "transparency",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Falta transparencia.",
+          "vi": "Thiếu minh bạch.",
+          "en": "There's a lack of transparency."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.fiabilidad",
+      "conceptId": "es-c1-fiabilidad",
+      "word": "fiabilidad",
+      "vi": "độ tin cậy",
+      "en": "reliability",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La fiabilidad es esencial.",
+          "vi": "Độ tin cậy là cốt yếu.",
+          "en": "Reliability is essential."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.solvencia",
+      "conceptId": "es-c1-solvencia",
+      "word": "solvencia",
+      "vi": "khả năng chi trả; năng lực",
+      "en": "solvency; competence",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Actuó con solvencia.",
+          "vi": "Anh làm việc chắc tay.",
+          "en": "He performed competently."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.idoneidad",
+      "conceptId": "es-c1-idoneidad",
+      "word": "idoneidad",
+      "vi": "sự phù hợp",
+      "en": "suitability",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Valoran la idoneidad del candidato.",
+          "vi": "Họ xét độ phù hợp.",
+          "en": "They assess the candidate's suitability."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.desempenyo",
+      "conceptId": "es-c1-desempenyo",
+      "word": "desempeño",
+      "vi": "hiệu quả công việc",
+      "en": "performance (job)",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Evalúan el desempeño.",
+          "vi": "Họ đánh giá hiệu suất.",
+          "en": "They appraise performance."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.cometido",
+      "conceptId": "es-c1-cometido",
+      "word": "cometido",
+      "vi": "nhiệm vụ",
+      "en": "task, remit",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Cumplió su cometido.",
+          "vi": "Anh hoàn thành phận sự.",
+          "en": "He did his job."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.incumbencia",
+      "conceptId": "es-c1-incumbencia",
+      "word": "incumbencia",
+      "vi": "phận sự, trách nhiệm",
+      "en": "concern, responsibility",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "No es de mi incumbencia.",
+          "vi": "Không phải việc của tôi.",
+          "en": "It's none of my concern."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.atribucion",
+      "conceptId": "es-c1-atribucion",
+      "word": "atribución",
+      "vi": "thẩm quyền",
+      "en": "power, remit",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Excede sus atribuciones.",
+          "vi": "Vượt thẩm quyền.",
+          "en": "It exceeds his powers."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.potestad",
+      "conceptId": "es-c1-potestad",
+      "word": "potestad",
+      "vi": "quyền hạn",
+      "en": "authority",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Tiene potestad para decidir.",
+          "vi": "Có quyền quyết.",
+          "en": "She has the authority to decide."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.nombramiento",
+      "conceptId": "es-c1-nombramiento",
+      "word": "nombramiento",
+      "vi": "sự bổ nhiệm",
+      "en": "appointment",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Su nombramiento sorprendió.",
+          "vi": "Việc bổ nhiệm gây ngạc nhiên.",
+          "en": "His appointment came as a surprise."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.relevo",
+      "conceptId": "es-c1-relevo",
+      "word": "relevo",
+      "vi": "sự thay thế, tiếp quản",
+      "en": "handover, replacement",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Prepara el relevo.",
+          "vi": "Chuẩn bị người kế.",
+          "en": "He is preparing the handover."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.cese",
+      "conceptId": "es-c1-cese",
+      "word": "cese",
+      "vi": "sự thôi chức; chấm dứt",
+      "en": "dismissal, cessation",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Anunciaron su cese.",
+          "vi": "Họ công bố ông thôi chức.",
+          "en": "His dismissal was announced."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.dimision",
+      "conceptId": "es-c1-dimision",
+      "word": "dimisión",
+      "vi": "đơn từ chức",
+      "en": "resignation",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Presentó su dimisión.",
+          "vi": "Bà nộp đơn từ chức.",
+          "en": "She handed in her resignation."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.encomendar",
+      "conceptId": "es-c1-encomendar",
+      "word": "encomendar",
+      "vi": "giao phó",
+      "en": "to entrust",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Le encomendaron el proyecto.",
+          "vi": "Họ giao anh dự án.",
+          "en": "They entrusted him with the project."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "encomiendo",
+          "encomiendas",
+          "encomienda",
+          "encomendamos",
+          "encomendáis",
+          "encomiendan"
+        ],
+        "indefinido": [
+          "encomendé",
+          "encomendaste",
+          "encomendó",
+          "encomendamos",
+          "encomendasteis",
+          "encomendaron"
+        ],
+        "imperfecto": [
+          "encomendaba",
+          "encomendabas",
+          "encomendaba",
+          "encomendábamos",
+          "encomendabais",
+          "encomendaban"
+        ],
+        "perfecto": [
+          "he encomendado",
+          "has encomendado",
+          "ha encomendado",
+          "hemos encomendado",
+          "habéis encomendado",
+          "han encomendado"
+        ],
+        "futuro": [
+          "encomendaré",
+          "encomendarás",
+          "encomendará",
+          "encomendaremos",
+          "encomendaréis",
+          "encomendarán"
+        ],
+        "condicional": [
+          "encomendaría",
+          "encomendarías",
+          "encomendaría",
+          "encomendaríamos",
+          "encomendaríais",
+          "encomendarían"
+        ],
+        "subjuntivo": [
+          "encomiende",
+          "encomiendes",
+          "encomiende",
+          "encomendemos",
+          "encomendéis",
+          "encomienden"
+        ],
+        "imperfecto de subjuntivo": [
+          "encomendara",
+          "encomendaras",
+          "encomendara",
+          "encomendáramos",
+          "encomendarais",
+          "encomendaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera encomendado",
+          "hubieras encomendado",
+          "hubiera encomendado",
+          "hubiéramos encomendado",
+          "hubierais encomendado",
+          "hubieran encomendado"
+        ],
+        "condicional compuesto": [
+          "habría encomendado",
+          "habrías encomendado",
+          "habría encomendado",
+          "habríamos encomendado",
+          "habríais encomendado",
+          "habrían encomendado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.nombrar",
+      "conceptId": "es-c1-nombrar",
+      "word": "nombrar",
+      "vi": "bổ nhiệm; kể tên",
+      "en": "to appoint; to name",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La nombraron directora.",
+          "vi": "Cô được cử làm giám đốc.",
+          "en": "She was appointed director."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "nombro",
+          "nombras",
+          "nombra",
+          "nombramos",
+          "nombráis",
+          "nombran"
+        ],
+        "indefinido": [
+          "nombré",
+          "nombraste",
+          "nombró",
+          "nombramos",
+          "nombrasteis",
+          "nombraron"
+        ],
+        "imperfecto": [
+          "nombraba",
+          "nombrabas",
+          "nombraba",
+          "nombrábamos",
+          "nombrabais",
+          "nombraban"
+        ],
+        "perfecto": [
+          "he nombrado",
+          "has nombrado",
+          "ha nombrado",
+          "hemos nombrado",
+          "habéis nombrado",
+          "han nombrado"
+        ],
+        "futuro": [
+          "nombraré",
+          "nombrarás",
+          "nombrará",
+          "nombraremos",
+          "nombraréis",
+          "nombrarán"
+        ],
+        "condicional": [
+          "nombraría",
+          "nombrarías",
+          "nombraría",
+          "nombraríamos",
+          "nombraríais",
+          "nombrarían"
+        ],
+        "subjuntivo": [
+          "nombre",
+          "nombres",
+          "nombre",
+          "nombremos",
+          "nombréis",
+          "nombren"
+        ],
+        "imperfecto de subjuntivo": [
+          "nombrara",
+          "nombraras",
+          "nombrara",
+          "nombráramos",
+          "nombrarais",
+          "nombraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera nombrado",
+          "hubieras nombrado",
+          "hubiera nombrado",
+          "hubiéramos nombrado",
+          "hubierais nombrado",
+          "hubieran nombrado"
+        ],
+        "condicional compuesto": [
+          "habría nombrado",
+          "habrías nombrado",
+          "habría nombrado",
+          "habríamos nombrado",
+          "habríais nombrado",
+          "habrían nombrado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.cesar",
+      "conceptId": "es-c1-cesar",
+      "word": "cesar",
+      "vi": "cho thôi chức; ngừng",
+      "en": "to dismiss; to cease",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Cesó la lluvia.",
+          "vi": "Mưa tạnh.",
+          "en": "The rain stopped."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "ceso",
+          "cesas",
+          "cesa",
+          "cesamos",
+          "cesáis",
+          "cesan"
+        ],
+        "indefinido": [
+          "cesé",
+          "cesaste",
+          "cesó",
+          "cesamos",
+          "cesasteis",
+          "cesaron"
+        ],
+        "imperfecto": [
+          "cesaba",
+          "cesabas",
+          "cesaba",
+          "cesábamos",
+          "cesabais",
+          "cesaban"
+        ],
+        "perfecto": [
+          "he cesado",
+          "has cesado",
+          "ha cesado",
+          "hemos cesado",
+          "habéis cesado",
+          "han cesado"
+        ],
+        "futuro": [
+          "cesaré",
+          "cesarás",
+          "cesará",
+          "cesaremos",
+          "cesaréis",
+          "cesarán"
+        ],
+        "condicional": [
+          "cesaría",
+          "cesarías",
+          "cesaría",
+          "cesaríamos",
+          "cesaríais",
+          "cesarían"
+        ],
+        "subjuntivo": [
+          "cese",
+          "ceses",
+          "cese",
+          "cesemos",
+          "ceséis",
+          "cesen"
+        ],
+        "imperfecto de subjuntivo": [
+          "cesara",
+          "cesaras",
+          "cesara",
+          "cesáramos",
+          "cesarais",
+          "cesaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera cesado",
+          "hubieras cesado",
+          "hubiera cesado",
+          "hubiéramos cesado",
+          "hubierais cesado",
+          "hubieran cesado"
+        ],
+        "condicional compuesto": [
+          "habría cesado",
+          "habrías cesado",
+          "habría cesado",
+          "habríamos cesado",
+          "habríais cesado",
+          "habrían cesado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.acatar",
+      "conceptId": "es-c1-acatar",
+      "word": "acatar",
+      "vi": "tuân theo",
+      "en": "to comply with",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Acatan la decisión.",
+          "vi": "Họ chấp hành.",
+          "en": "They abide by the decision."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "acato",
+          "acatas",
+          "acata",
+          "acatamos",
+          "acatáis",
+          "acatan"
+        ],
+        "indefinido": [
+          "acaté",
+          "acataste",
+          "acató",
+          "acatamos",
+          "acatasteis",
+          "acataron"
+        ],
+        "imperfecto": [
+          "acataba",
+          "acatabas",
+          "acataba",
+          "acatábamos",
+          "acatabais",
+          "acataban"
+        ],
+        "perfecto": [
+          "he acatado",
+          "has acatado",
+          "ha acatado",
+          "hemos acatado",
+          "habéis acatado",
+          "han acatado"
+        ],
+        "futuro": [
+          "acataré",
+          "acatarás",
+          "acatará",
+          "acataremos",
+          "acataréis",
+          "acatarán"
+        ],
+        "condicional": [
+          "acataría",
+          "acatarías",
+          "acataría",
+          "acataríamos",
+          "acataríais",
+          "acatarían"
+        ],
+        "subjuntivo": [
+          "acate",
+          "acates",
+          "acate",
+          "acatemos",
+          "acatéis",
+          "acaten"
+        ],
+        "imperfecto de subjuntivo": [
+          "acatara",
+          "acataras",
+          "acatara",
+          "acatáramos",
+          "acatarais",
+          "acataran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera acatado",
+          "hubieras acatado",
+          "hubiera acatado",
+          "hubiéramos acatado",
+          "hubierais acatado",
+          "hubieran acatado"
+        ],
+        "condicional compuesto": [
+          "habría acatado",
+          "habrías acatado",
+          "habría acatado",
+          "habríamos acatado",
+          "habríais acatado",
+          "habrían acatado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.incumplir",
+      "conceptId": "es-c1-incumplir",
+      "word": "incumplir",
+      "vi": "không thực hiện",
+      "en": "to breach",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Incumplieron el contrato.",
+          "vi": "Họ vi phạm hợp đồng.",
+          "en": "They breached the contract."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "incumplo",
+          "incumples",
+          "incumple",
+          "incumplimos",
+          "incumplís",
+          "incumplen"
+        ],
+        "indefinido": [
+          "incumplí",
+          "incumpliste",
+          "incumplió",
+          "incumplimos",
+          "incumplisteis",
+          "incumplieron"
+        ],
+        "imperfecto": [
+          "incumplía",
+          "incumplías",
+          "incumplía",
+          "incumplíamos",
+          "incumplíais",
+          "incumplían"
+        ],
+        "perfecto": [
+          "he incumplido",
+          "has incumplido",
+          "ha incumplido",
+          "hemos incumplido",
+          "habéis incumplido",
+          "han incumplido"
+        ],
+        "futuro": [
+          "incumpliré",
+          "incumplirás",
+          "incumplirá",
+          "incumpliremos",
+          "incumpliréis",
+          "incumplirán"
+        ],
+        "condicional": [
+          "incumpliría",
+          "incumplirías",
+          "incumpliría",
+          "incumpliríamos",
+          "incumpliríais",
+          "incumplirían"
+        ],
+        "subjuntivo": [
+          "incumpla",
+          "incumplas",
+          "incumpla",
+          "incumplamos",
+          "incumpláis",
+          "incumplan"
+        ],
+        "imperfecto de subjuntivo": [
+          "incumpliera",
+          "incumplieras",
+          "incumpliera",
+          "incumpliéramos",
+          "incumplierais",
+          "incumplieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera incumplido",
+          "hubieras incumplido",
+          "hubiera incumplido",
+          "hubiéramos incumplido",
+          "hubierais incumplido",
+          "hubieran incumplido"
+        ],
+        "condicional compuesto": [
+          "habría incumplido",
+          "habrías incumplido",
+          "habría incumplido",
+          "habríamos incumplido",
+          "habríais incumplido",
+          "habrían incumplido"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.agilizar",
+      "conceptId": "es-c1-agilizar",
+      "word": "agilizar",
+      "vi": "làm nhanh gọn",
+      "en": "to speed up, streamline",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Quieren agilizar los trámites.",
+          "vi": "Muốn rút gọn thủ tục.",
+          "en": "They want to streamline procedures."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "agilizo",
+          "agilizas",
+          "agiliza",
+          "agilizamos",
+          "agilizáis",
+          "agilizan"
+        ],
+        "indefinido": [
+          "agilicé",
+          "agilizaste",
+          "agilizó",
+          "agilizamos",
+          "agilizasteis",
+          "agilizaron"
+        ],
+        "imperfecto": [
+          "agilizaba",
+          "agilizabas",
+          "agilizaba",
+          "agilizábamos",
+          "agilizabais",
+          "agilizaban"
+        ],
+        "perfecto": [
+          "he agilizado",
+          "has agilizado",
+          "ha agilizado",
+          "hemos agilizado",
+          "habéis agilizado",
+          "han agilizado"
+        ],
+        "futuro": [
+          "agilizaré",
+          "agilizarás",
+          "agilizará",
+          "agilizaremos",
+          "agilizaréis",
+          "agilizarán"
+        ],
+        "condicional": [
+          "agilizaría",
+          "agilizarías",
+          "agilizaría",
+          "agilizaríamos",
+          "agilizaríais",
+          "agilizarían"
+        ],
+        "subjuntivo": [
+          "agilice",
+          "agilices",
+          "agilice",
+          "agilicemos",
+          "agilicéis",
+          "agilicen"
+        ],
+        "imperfecto de subjuntivo": [
+          "agilizara",
+          "agilizaras",
+          "agilizara",
+          "agilizáramos",
+          "agilizarais",
+          "agilizaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera agilizado",
+          "hubieras agilizado",
+          "hubiera agilizado",
+          "hubiéramos agilizado",
+          "hubierais agilizado",
+          "hubieran agilizado"
+        ],
+        "condicional compuesto": [
+          "habría agilizado",
+          "habrías agilizado",
+          "habría agilizado",
+          "habríamos agilizado",
+          "habríais agilizado",
+          "habrían agilizado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.rentabilizar",
+      "conceptId": "es-c1-rentabilizar",
+      "word": "rentabilizar",
+      "vi": "khai thác cho có lãi",
+      "en": "to make profitable",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Rentabilizan la inversión.",
+          "vi": "Họ khai thác vốn sinh lời.",
+          "en": "They get a return on the investment."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "rentabilizo",
+          "rentabilizas",
+          "rentabiliza",
+          "rentabilizamos",
+          "rentabilizáis",
+          "rentabilizan"
+        ],
+        "indefinido": [
+          "rentabilicé",
+          "rentabilizaste",
+          "rentabilizó",
+          "rentabilizamos",
+          "rentabilizasteis",
+          "rentabilizaron"
+        ],
+        "imperfecto": [
+          "rentabilizaba",
+          "rentabilizabas",
+          "rentabilizaba",
+          "rentabilizábamos",
+          "rentabilizabais",
+          "rentabilizaban"
+        ],
+        "perfecto": [
+          "he rentabilizado",
+          "has rentabilizado",
+          "ha rentabilizado",
+          "hemos rentabilizado",
+          "habéis rentabilizado",
+          "han rentabilizado"
+        ],
+        "futuro": [
+          "rentabilizaré",
+          "rentabilizarás",
+          "rentabilizará",
+          "rentabilizaremos",
+          "rentabilizaréis",
+          "rentabilizarán"
+        ],
+        "condicional": [
+          "rentabilizaría",
+          "rentabilizarías",
+          "rentabilizaría",
+          "rentabilizaríamos",
+          "rentabilizaríais",
+          "rentabilizarían"
+        ],
+        "subjuntivo": [
+          "rentabilice",
+          "rentabilices",
+          "rentabilice",
+          "rentabilicemos",
+          "rentabilicéis",
+          "rentabilicen"
+        ],
+        "imperfecto de subjuntivo": [
+          "rentabilizara",
+          "rentabilizaras",
+          "rentabilizara",
+          "rentabilizáramos",
+          "rentabilizarais",
+          "rentabilizaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera rentabilizado",
+          "hubieras rentabilizado",
+          "hubiera rentabilizado",
+          "hubiéramos rentabilizado",
+          "hubierais rentabilizado",
+          "hubieran rentabilizado"
+        ],
+        "condicional compuesto": [
+          "habría rentabilizado",
+          "habrías rentabilizado",
+          "habría rentabilizado",
+          "habríamos rentabilizado",
+          "habríais rentabilizado",
+          "habrían rentabilizado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.externalizar",
+      "conceptId": "es-c1-externalizar",
+      "word": "externalizar",
+      "vi": "thuê ngoài",
+      "en": "to outsource",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Externalizaron el servicio.",
+          "vi": "Họ thuê ngoài dịch vụ.",
+          "en": "They outsourced the service."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "externalizo",
+          "externalizas",
+          "externaliza",
+          "externalizamos",
+          "externalizáis",
+          "externalizan"
+        ],
+        "indefinido": [
+          "externalicé",
+          "externalizaste",
+          "externalizó",
+          "externalizamos",
+          "externalizasteis",
+          "externalizaron"
+        ],
+        "imperfecto": [
+          "externalizaba",
+          "externalizabas",
+          "externalizaba",
+          "externalizábamos",
+          "externalizabais",
+          "externalizaban"
+        ],
+        "perfecto": [
+          "he externalizado",
+          "has externalizado",
+          "ha externalizado",
+          "hemos externalizado",
+          "habéis externalizado",
+          "han externalizado"
+        ],
+        "futuro": [
+          "externalizaré",
+          "externalizarás",
+          "externalizará",
+          "externalizaremos",
+          "externalizaréis",
+          "externalizarán"
+        ],
+        "condicional": [
+          "externalizaría",
+          "externalizarías",
+          "externalizaría",
+          "externalizaríamos",
+          "externalizaríais",
+          "externalizarían"
+        ],
+        "subjuntivo": [
+          "externalice",
+          "externalices",
+          "externalice",
+          "externalicemos",
+          "externalicéis",
+          "externalicen"
+        ],
+        "imperfecto de subjuntivo": [
+          "externalizara",
+          "externalizaras",
+          "externalizara",
+          "externalizáramos",
+          "externalizarais",
+          "externalizaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera externalizado",
+          "hubieras externalizado",
+          "hubiera externalizado",
+          "hubiéramos externalizado",
+          "hubierais externalizado",
+          "hubieran externalizado"
+        ],
+        "condicional compuesto": [
+          "habría externalizado",
+          "habrías externalizado",
+          "habría externalizado",
+          "habríamos externalizado",
+          "habríais externalizado",
+          "habrían externalizado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.fiscalizar",
+      "conceptId": "es-c1-fiscalizar",
+      "word": "fiscalizar",
+      "vi": "giám sát, thanh tra",
+      "en": "to oversee, audit",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La oposición fiscaliza el gasto.",
+          "vi": "Phe đối lập giám sát chi tiêu.",
+          "en": "The opposition scrutinises spending."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "fiscalizo",
+          "fiscalizas",
+          "fiscaliza",
+          "fiscalizamos",
+          "fiscalizáis",
+          "fiscalizan"
+        ],
+        "indefinido": [
+          "fiscalicé",
+          "fiscalizaste",
+          "fiscalizó",
+          "fiscalizamos",
+          "fiscalizasteis",
+          "fiscalizaron"
+        ],
+        "imperfecto": [
+          "fiscalizaba",
+          "fiscalizabas",
+          "fiscalizaba",
+          "fiscalizábamos",
+          "fiscalizabais",
+          "fiscalizaban"
+        ],
+        "perfecto": [
+          "he fiscalizado",
+          "has fiscalizado",
+          "ha fiscalizado",
+          "hemos fiscalizado",
+          "habéis fiscalizado",
+          "han fiscalizado"
+        ],
+        "futuro": [
+          "fiscalizaré",
+          "fiscalizarás",
+          "fiscalizará",
+          "fiscalizaremos",
+          "fiscalizaréis",
+          "fiscalizarán"
+        ],
+        "condicional": [
+          "fiscalizaría",
+          "fiscalizarías",
+          "fiscalizaría",
+          "fiscalizaríamos",
+          "fiscalizaríais",
+          "fiscalizarían"
+        ],
+        "subjuntivo": [
+          "fiscalice",
+          "fiscalices",
+          "fiscalice",
+          "fiscalicemos",
+          "fiscalicéis",
+          "fiscalicen"
+        ],
+        "imperfecto de subjuntivo": [
+          "fiscalizara",
+          "fiscalizaras",
+          "fiscalizara",
+          "fiscalizáramos",
+          "fiscalizarais",
+          "fiscalizaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera fiscalizado",
+          "hubieras fiscalizado",
+          "hubiera fiscalizado",
+          "hubiéramos fiscalizado",
+          "hubierais fiscalizado",
+          "hubieran fiscalizado"
+        ],
+        "condicional compuesto": [
+          "habría fiscalizado",
+          "habrías fiscalizado",
+          "habría fiscalizado",
+          "habríamos fiscalizado",
+          "habríais fiscalizado",
+          "habrían fiscalizado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.auditar",
+      "conceptId": "es-c1-auditar",
+      "word": "auditar",
+      "vi": "kiểm toán",
+      "en": "to audit",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Auditaron las cuentas.",
+          "vi": "Họ kiểm toán sổ sách.",
+          "en": "The accounts were audited."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "audito",
+          "auditas",
+          "audita",
+          "auditamos",
+          "auditáis",
+          "auditan"
+        ],
+        "indefinido": [
+          "audité",
+          "auditaste",
+          "auditó",
+          "auditamos",
+          "auditasteis",
+          "auditaron"
+        ],
+        "imperfecto": [
+          "auditaba",
+          "auditabas",
+          "auditaba",
+          "auditábamos",
+          "auditabais",
+          "auditaban"
+        ],
+        "perfecto": [
+          "he auditado",
+          "has auditado",
+          "ha auditado",
+          "hemos auditado",
+          "habéis auditado",
+          "han auditado"
+        ],
+        "futuro": [
+          "auditaré",
+          "auditarás",
+          "auditará",
+          "auditaremos",
+          "auditaréis",
+          "auditarán"
+        ],
+        "condicional": [
+          "auditaría",
+          "auditarías",
+          "auditaría",
+          "auditaríamos",
+          "auditaríais",
+          "auditarían"
+        ],
+        "subjuntivo": [
+          "audite",
+          "audites",
+          "audite",
+          "auditemos",
+          "auditéis",
+          "auditen"
+        ],
+        "imperfecto de subjuntivo": [
+          "auditara",
+          "auditaras",
+          "auditara",
+          "auditáramos",
+          "auditarais",
+          "auditaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera auditado",
+          "hubieras auditado",
+          "hubiera auditado",
+          "hubiéramos auditado",
+          "hubierais auditado",
+          "hubieran auditado"
+        ],
+        "condicional compuesto": [
+          "habría auditado",
+          "habrías auditado",
+          "habría auditado",
+          "habríamos auditado",
+          "habríais auditado",
+          "habrían auditado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.sopesado",
+      "conceptId": "es-c1-sopesado",
+      "word": "sopesado",
+      "vi": "đã cân nhắc kỹ",
+      "en": "well-considered",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Fue una decisión sopesada.",
+          "vi": "Quyết định đã cân kỹ.",
+          "en": "It was a considered decision."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.resolutivo",
+      "conceptId": "es-c1-resolutivo",
+      "word": "resolutivo",
+      "vi": "quyết đoán, được việc",
+      "en": "decisive",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es muy resolutiva.",
+          "vi": "Cô rất được việc.",
+          "en": "She is very decisive."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.diligente",
+      "conceptId": "es-c1-diligente",
+      "word": "diligente",
+      "vi": "cần mẫn",
+      "en": "diligent",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es un empleado diligente.",
+          "vi": "Nhân viên cần mẫn.",
+          "en": "He is a diligent employee."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.negligente",
+      "conceptId": "es-c1-negligente",
+      "word": "negligente",
+      "vi": "cẩu thả",
+      "en": "negligent",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Fue una gestión negligente.",
+          "vi": "Quản lý cẩu thả.",
+          "en": "The management was negligent."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.carismatico",
+      "conceptId": "es-c1-carismatico",
+      "word": "carismático",
+      "vi": "có sức hút",
+      "en": "charismatic",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es un líder carismático.",
+          "vi": "Lãnh đạo lôi cuốn.",
+          "en": "He is a charismatic leader."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.autoritario",
+      "conceptId": "es-c1-autoritario",
+      "word": "autoritario",
+      "vi": "độc đoán",
+      "en": "authoritarian",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Tiene un estilo autoritario.",
+          "vi": "Phong cách độc đoán.",
+          "en": "He has an authoritarian style."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c1.g.subjuntivo-concesivo",
+      "title": {
+        "vi": "Cấu trúc nhượng bộ lặp động từ",
+        "en": "Reduplicated concessives"
+      },
+      "pattern": "diga lo que diga / pase lo que pase / sea como sea",
+      "explain": {
+        "vi": "\"Dù… thế nào\": lặp subjuntivo quanh đại từ quan hệ.",
+        "en": "Repeating the subjunctive means \"whatever, however\"."
+      },
+      "examples": [
+        {
+          "text": "Diga lo que diga, no cambiaré.",
+          "vi": "Ông nói gì tôi cũng không đổi.",
+          "en": "Whatever he says, I won't change."
+        },
+        {
+          "text": "Pase lo que pase, avísame.",
+          "vi": "Có chuyện gì cũng báo tôi.",
+          "en": "Whatever happens, let me know."
+        },
+        {
+          "text": "Quieran o no, habrá relevo.",
+          "vi": "Muốn hay không cũng sẽ thay người.",
+          "en": "Like it or not, there will be a handover."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Sea como",
+          "after": ", hay que terminar.",
+          "answer": "sea",
+          "options": [
+            "sea",
+            "es",
+            "fuera"
+          ],
+          "vi": "Bằng cách nào cũng phải xong.",
+          "en": "One way or another, we must finish."
+        },
+        {
+          "type": "cloze",
+          "before": "Cueste lo que",
+          "after": ", lo lograremos.",
+          "answer": "cueste",
+          "options": [
+            "cuesta",
+            "cueste",
+            "costará"
+          ],
+          "vi": "Giá nào cũng làm được.",
+          "en": "Whatever it takes, we'll do it."
+        },
+        {
+          "type": "cloze",
+          "before": "Hiciera lo que",
+          "after": ", lo criticaban.",
+          "answer": "hiciera",
+          "options": [
+            "hacía",
+            "hiciera",
+            "haga"
+          ],
+          "vi": "Làm gì anh cũng bị chê.",
+          "en": "Whatever he did, they criticised him."
+        },
+        {
+          "type": "order",
+          "text": "Les guste o no, la junta ha decidido.",
+          "vi": "Thích hay không, ban giám đốc đã quyết.",
+          "en": "Like it or not, the board has decided."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.perifrasis-obligacion",
+      "title": {
+        "vi": "Sắc thái nghĩa vụ và phỏng đoán",
+        "en": "Obligation and conjecture"
+      },
+      "pattern": "haber de, deber de, tener a bien, venir a",
+      "explain": {
+        "vi": "haber de + inf: phải (trang trọng); deber de + inf: chắc là; venir a + inf: xấp xỉ.",
+        "en": "Formal obligation, probability and approximation."
+      },
+      "examples": [
+        {
+          "text": "Ha de presentarse antes del lunes.",
+          "vi": "Phải trình diện trước thứ Hai.",
+          "en": "He must report before Monday."
+        },
+        {
+          "text": "Deben de ser las once.",
+          "vi": "Chắc là mười một giờ.",
+          "en": "It must be about eleven."
+        },
+        {
+          "text": "El coste viene a ser el mismo.",
+          "vi": "Chi phí xấp xỉ như nhau.",
+          "en": "The cost works out about the same."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "El informe",
+          "after": "de entregarse hoy.",
+          "answer": "ha",
+          "options": [
+            "ha",
+            "he",
+            "hay"
+          ],
+          "vi": "Báo cáo phải nộp hôm nay.",
+          "en": "The report must be handed in today."
+        },
+        {
+          "type": "cloze",
+          "before": "No está; debe",
+          "after": "haber salido.",
+          "answer": "de",
+          "options": [
+            "de",
+            "a",
+            "que"
+          ],
+          "vi": "Không có; chắc ra ngoài rồi.",
+          "en": "He's not here; he must have gone out."
+        },
+        {
+          "type": "cloze",
+          "before": "Viene",
+          "after": "costar unos mil euros.",
+          "answer": "a",
+          "options": [
+            "de",
+            "a",
+            "por"
+          ],
+          "vi": "Tốn cỡ một nghìn euro.",
+          "en": "It costs somewhere around a thousand euros."
+        },
+        {
+          "type": "order",
+          "text": "Hemos de reconocer que nos equivocamos.",
+          "vi": "Ta phải nhận là đã sai.",
+          "en": "We must acknowledge that we were wrong."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.gerundio-posterior",
+      "title": {
+        "vi": "Từ nối văn hành chính",
+        "en": "Administrative connectors"
+      },
+      "pattern": "en virtud de, a efectos de, con miras a, en aras de",
+      "explain": {
+        "vi": "Cụm giới từ trang trọng trong văn bản công việc.",
+        "en": "Formal prepositional phrases."
+      },
+      "examples": [
+        {
+          "text": "En virtud del contrato, deben pagar.",
+          "vi": "Theo hợp đồng, họ phải trả.",
+          "en": "Under the contract, they must pay."
+        },
+        {
+          "text": "Con miras a 2030, se invertirá más.",
+          "vi": "Hướng tới 2030 sẽ đầu tư thêm.",
+          "en": "Looking ahead to 2030, more will be invested."
+        },
+        {
+          "text": "En aras de la transparencia, publicamos las cuentas.",
+          "vi": "Vì minh bạch, chúng tôi công bố sổ sách.",
+          "en": "For the sake of transparency we publish the accounts."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "En",
+          "after": "de la ley, queda anulado.",
+          "answer": "virtud",
+          "options": [
+            "virtud",
+            "verdad",
+            "vista a"
+          ],
+          "vi": "Theo luật, nó bị hủy.",
+          "en": "By virtue of the law, it is void."
+        },
+        {
+          "type": "cloze",
+          "before": "Con",
+          "after": "a ampliar la plantilla.",
+          "answer": "miras",
+          "options": [
+            "miras",
+            "vistas de",
+            "fin"
+          ],
+          "vi": "Nhằm mở rộng nhân sự.",
+          "en": "With a view to expanding the staff."
+        },
+        {
+          "type": "cloze",
+          "before": "En aras",
+          "after": "la eficacia, se simplifica.",
+          "answer": "de",
+          "options": [
+            "de",
+            "a",
+            "por"
+          ],
+          "vi": "Vì hiệu quả, đơn giản hóa.",
+          "en": "For the sake of efficiency, it is simplified."
+        },
+        {
+          "type": "order",
+          "text": "A efectos legales, el plazo ha vencido.",
+          "vi": "Về mặt pháp lý, hạn đã hết.",
+          "en": "For legal purposes, the deadline has passed."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c1.r.relevo",
+      "title": {
+        "vi": "Cuộc chuyển giao lãnh đạo",
+        "en": "A change at the top"
+      },
+      "lines": [
+        {
+          "text": "Tras veinte años al frente de la compañía, la consejera delegada anunció su relevo.",
+          "vi": "Sau hai mươi năm đứng đầu công ty, nữ CEO công bố chuyển giao.",
+          "en": "After twenty years heading the company, the chief executive announced her handover."
+        },
+        {
+          "text": "Lejos de nombrar a un sucesor de fuera, la junta apostó por alguien de la casa.",
+          "vi": "Thay vì cử người ngoài, ban giám đốc chọn người trong nhà.",
+          "en": "Far from appointing an outsider, the board backed an insider."
+        },
+        {
+          "text": "El nuevo director heredó una hoja de rumbo clara, pero también una plantilla cansada.",
+          "vi": "Giám đốc mới nhận lộ trình rõ ràng, nhưng cũng một đội ngũ mệt mỏi.",
+          "en": "The new director inherited a clear course, but also a tired workforce."
+        },
+        {
+          "text": "Su primer cometido, dijo, sería escuchar.",
+          "vi": "Ông nói nhiệm vụ đầu tiên là lắng nghe.",
+          "en": "His first task, he said, would be to listen."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Người kế nhiệm đến từ đâu?",
+            "en": "Where did the successor come from?"
+          },
+          "options": [
+            {
+              "vi": "Trong công ty",
+              "en": "From within"
+            },
+            {
+              "vi": "Công ty đối thủ",
+              "en": "A rival"
+            },
+            {
+              "vi": "Chính phủ",
+              "en": "The government"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Nhiệm vụ đầu tiên là gì?",
+            "en": "What is the first task?"
+          },
+          "options": [
+            {
+              "vi": "Lắng nghe",
+              "en": "To listen"
+            },
+            {
+              "vi": "Cắt giảm",
+              "en": "To cut costs"
+            },
+            {
+              "vi": "Bán công ty",
+              "en": "To sell the firm"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
