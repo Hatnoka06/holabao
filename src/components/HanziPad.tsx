@@ -21,12 +21,21 @@ export default function HanziPad({ char, mode, onComplete }: { char: string; mod
   const done = useRef(onComplete)
   done.current = onComplete
   const [failed, setFailed] = useState(false)
+  // Xoay iPad hoặc đổi cỡ cửa sổ thì vẽ lại khung cho vừa
+  const [width, setWidth] = useState(0)
+  useEffect(() => {
+    const target = box.current!
+    if (typeof ResizeObserver === 'undefined') return
+    const observer = new ResizeObserver(() => setWidth(Math.round(target.clientWidth)))
+    observer.observe(target)
+    return () => observer.disconnect()
+  }, [])
 
   useEffect(() => {
     const target = box.current!
     target.replaceChildren()
     setFailed(false)
-    const size = Math.min(target.clientWidth || 300, 460)
+    const size = Math.min(width || target.clientWidth || 300, 460)
     const writer = HanziWriter.create(target, char, {
       width: size,
       height: size,
@@ -53,11 +62,11 @@ export default function HanziPad({ char, mode, onComplete }: { char: string; mod
       writer.cancelQuiz()
       void writer.pauseAnimation()
     }
-  }, [char, mode])
+  }, [char, mode, width])
 
   return (
     <div className="flex w-full flex-col items-center gap-2">
-      <div ref={box} role="img" aria-label={`${t('writing')}: ${char}`} className="hanzi-pad aspect-square w-full max-w-[460px] rounded-card border-2 border-line bg-card" />
+      <div ref={box} role="img" aria-label={`${t('writing')}: ${char}`} className="hanzi-pad aspect-square w-full max-w-[min(460px,max(240px,100dvh_-_340px))] rounded-card border-2 border-line bg-card" />
       {failed && <p role="alert">{t('strokeMissing')}</p>}
     </div>
   )

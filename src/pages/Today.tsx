@@ -146,7 +146,7 @@ export default function Today() {
           <h2 className="text-xl font-semibold">{t('whatToday')}</h2>
           <p className="text-sm text-text-muted">{t('whatTodayHelp')}</p>
         </div>
-        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-8">
+        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 2xl:grid-cols-8">
           {features.map((f) => (
             <li key={f.title}>
               <FeatureCard {...f} />

@@ -127,7 +127,7 @@ export default function Reading({ unit }: { unit: Unit }) {
         </div>
       </Card>
       {word && (
-        <div role="status" className="rise sticky bottom-36 z-10 flex items-center gap-3 rounded-card border-2 border-accent bg-card p-3 shadow-lg md:bottom-20">
+        <div role="status" className="rise sticky bottom-36 z-10 flex items-center gap-3 rounded-card border-2 border-accent bg-card p-3 shadow-lg lg:bottom-20">
           <Speak text={word.display} lang={word.lang} />
           <p className="flex-1">
             <b lang={htmlLang(word.lang)} className="text-xl">{word.display}</b>{' '}
@@ -138,7 +138,7 @@ export default function Reading({ unit }: { unit: Unit }) {
           <button type="button" className="min-h-11 min-w-11 rounded-button border-2 border-line font-bold" aria-label={t('close')} onClick={() => setWord(undefined)}>×</button>
         </div>
       )}
-      <button type="button" className={`${primary} sticky bottom-20 md:bottom-4`} onClick={() => {
+      <button type="button" className={`${primary} sticky bottom-20 lg:bottom-4`} onClick={() => {
         setPractising(true)
         window.scrollTo?.(0, 0)
       }}>{t('practise')}</button>

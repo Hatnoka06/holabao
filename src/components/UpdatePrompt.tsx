@@ -20,7 +20,7 @@ export default function UpdatePrompt() {
   } = useRegisterSW({ onRegisteredSW: watch })
   if (!needRefresh) return null
   return (
-    <div role="status" className="rise fixed inset-x-0 bottom-20 z-20 flex justify-center px-4 md:bottom-6">
+    <div role="status" className="rise fixed inset-x-0 bottom-20 z-20 flex justify-center px-4 lg:bottom-6">
       <button type="button" className={`${primary} shadow-lg`} onClick={() => updateServiceWorker(true)}>
         {t('updateReload')}
       </button>

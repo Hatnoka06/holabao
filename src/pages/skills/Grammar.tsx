@@ -57,7 +57,7 @@ export default function Grammar({ unit }: { unit: Unit }) {
           </div>
         </Card>
       ))}
-      <button type="button" className={`${primary} sticky bottom-20 md:bottom-4`} onClick={() => {
+      <button type="button" className={`${primary} sticky bottom-20 lg:bottom-4`} onClick={() => {
         setPractising(true)
         window.scrollTo?.(0, 0)
       }}>{t('practise')}</button>

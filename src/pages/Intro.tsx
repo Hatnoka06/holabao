@@ -61,7 +61,7 @@ function Section({ title, help, children }: { title: string; help?: string; chil
 function Finish({ id, done, check }: { id: string; done: boolean; check?: () => void }) {
   const { t } = useSettings()
   return (
-    <div className="sticky bottom-20 flex flex-col gap-2 sm:flex-row md:bottom-4">
+    <div className="sticky bottom-20 flex flex-col gap-2 sm:flex-row lg:bottom-4">
       {check && <button type="button" className={`${primary} flex-1`} onClick={check}>{t('introCheck')}</button>}
       {!check && !done && <button type="button" className={`${primary} flex-1`} onClick={() => void finishSkill(id, 'intro')}>{t('understood')}</button>}
       {done && <Link to="/path" className={`${outline} flex-1 bg-card`}>{t('path')}</Link>}

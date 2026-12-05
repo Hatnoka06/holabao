@@ -51,7 +51,7 @@ export default function Layout() {
   const active = (item: Item) => (item.match ? item.match(pathname) : here === item.to)
   return (
     <div className="min-h-dvh">
-      <main className="min-w-0 px-4 pt-4 pb-32 md:ml-64 md:px-8 md:pt-6 md:pb-10">
+      <main className="min-w-0 px-4 pt-4 pb-32 lg:ml-64 md:px-8 md:pt-6 lg:pb-10">
         {/* Đổi màn thì hiện nhẹ vào */}
         <div key={pathname} className="page-in mx-auto max-w-[1600px]">
           <Suspense fallback={<Loading />}>
@@ -60,7 +60,7 @@ export default function Layout() {
         </div>
       </main>
       <nav aria-label={t('mainNav')}>
-        <ul className="fixed inset-x-0 bottom-0 z-10 grid grid-cols-5 gap-1 border-t border-line bg-card px-1 pt-1 pb-[max(0.25rem,env(safe-area-inset-bottom))] md:hidden">
+        <ul className="fixed inset-x-0 bottom-0 z-10 grid grid-cols-5 gap-1 border-t border-line bg-card px-1 pt-1 pb-[max(0.25rem,env(safe-area-inset-bottom))] md:px-[max(0.25rem,calc(50%-18rem))] lg:hidden">
           {PHONE.map((item) => (
             <li key={item.to}>
               <Link to={item.to} aria-current={active(item) ? 'page' : undefined} className="navlink flex min-h-14 flex-col items-center justify-center gap-0.5 rounded-2xl text-xs font-bold">
@@ -70,7 +70,7 @@ export default function Layout() {
             </li>
           ))}
         </ul>
-        <div className="fixed inset-y-0 left-0 z-10 hidden w-64 flex-col gap-1 overflow-y-auto border-r border-line bg-card px-3 py-4 md:flex">
+        <div className="fixed inset-y-0 left-0 z-10 hidden w-64 flex-col gap-1 overflow-y-auto border-r border-line bg-card px-3 py-4 lg:flex">
           <Link to="/" className="mb-3 block px-2 pt-1" aria-label="Holabao">
             <Art name="logo/holabao-lockup" size={170} />
           </Link>
