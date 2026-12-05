@@ -1,0 +1,1960 @@
+{
+  "id": "es.b2.u12",
+  "lang": "es",
+  "level": "B2",
+  "unit": 12,
+  "title": {
+    "vi": "Kinh tế và tài chính",
+    "en": "Economics and finance"
+  },
+  "words": [
+    {
+      "id": "es.b2.bolsa",
+      "conceptId": "es-b2-bolsa",
+      "word": "bolsa",
+      "vi": "sàn chứng khoán; túi",
+      "en": "stock exchange; bag",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La bolsa cayó ayer.",
+          "vi": "Chứng khoán hôm qua giảm.",
+          "en": "The stock market fell yesterday."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.accion",
+      "conceptId": "es-b2-accion",
+      "word": "acción",
+      "vi": "cổ phiếu; hành động",
+      "en": "share; action",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Compró acciones de la empresa.",
+          "vi": "Anh mua cổ phiếu công ty.",
+          "en": "He bought shares in the company."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.inversor",
+      "conceptId": "es-b2-inversor",
+      "word": "inversor",
+      "vi": "nhà đầu tư",
+      "en": "investor",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los inversores están nerviosos.",
+          "vi": "Nhà đầu tư lo lắng.",
+          "en": "Investors are nervous."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.deflacion",
+      "conceptId": "es-b2-deflacion",
+      "word": "deflación",
+      "vi": "giảm phát",
+      "en": "deflation",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La deflación preocupa al banco.",
+          "vi": "Giảm phát khiến ngân hàng lo.",
+          "en": "Deflation worries the bank."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.recesion",
+      "conceptId": "es-b2-recesion",
+      "word": "recesión",
+      "vi": "suy thoái",
+      "en": "recession",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El país entró en recesión.",
+          "vi": "Nước rơi vào suy thoái.",
+          "en": "The country went into recession."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.crecimiento",
+      "conceptId": "es-b2-crecimiento",
+      "word": "crecimiento",
+      "vi": "tăng trưởng",
+      "en": "growth",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El crecimiento es lento.",
+          "vi": "Tăng trưởng chậm.",
+          "en": "Growth is slow."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.producto-interior-bruto",
+      "conceptId": "es-b2-producto-interior-bruto",
+      "word": "producto interior bruto",
+      "vi": "tổng sản phẩm quốc nội",
+      "en": "gross domestic product",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El producto interior bruto subió.",
+          "vi": "GDP tăng.",
+          "en": "GDP rose."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.deficit",
+      "conceptId": "es-b2-deficit",
+      "word": "déficit",
+      "vi": "thâm hụt",
+      "en": "deficit",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Quieren reducir el déficit.",
+          "vi": "Họ muốn giảm thâm hụt.",
+          "en": "They want to cut the deficit."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.superavit",
+      "conceptId": "es-b2-superavit",
+      "word": "superávit",
+      "vi": "thặng dư",
+      "en": "surplus",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Cerraron con superávit.",
+          "vi": "Họ chốt sổ có thặng dư.",
+          "en": "They ended with a surplus."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.deuda-publica",
+      "conceptId": "es-b2-deuda-publica",
+      "word": "deuda pública",
+      "vi": "nợ công",
+      "en": "public debt",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La deuda pública crece.",
+          "vi": "Nợ công tăng.",
+          "en": "Public debt is rising."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.tipo-de-interes",
+      "conceptId": "es-b2-tipo-de-interes",
+      "word": "tipo de interés",
+      "vi": "lãi suất",
+      "en": "interest rate",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Subieron el tipo de interés.",
+          "vi": "Họ tăng lãi suất.",
+          "en": "They raised the interest rate."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.credito",
+      "conceptId": "es-b2-credito",
+      "word": "crédito",
+      "vi": "tín dụng; khoản vay",
+      "en": "credit",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Pidió un crédito.",
+          "vi": "Anh vay tín dụng.",
+          "en": "He applied for credit."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.aval",
+      "conceptId": "es-b2-aval",
+      "word": "aval",
+      "vi": "bảo lãnh",
+      "en": "guarantee (loan)",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El banco exige un aval.",
+          "vi": "Ngân hàng đòi bảo lãnh.",
+          "en": "The bank requires a guarantor."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.ahorro",
+      "conceptId": "es-b2-ahorro",
+      "word": "ahorro",
+      "vi": "tiền tiết kiệm",
+      "en": "savings",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Gastó todos sus ahorros.",
+          "vi": "Anh tiêu hết tiền dành dụm.",
+          "en": "He spent all his savings."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.domiciliar",
+      "conceptId": "es-b2-domiciliar",
+      "word": "domiciliar",
+      "vi": "đăng ký trừ tự động",
+      "en": "to set up direct debit",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "He domiciliado la luz.",
+          "vi": "Tôi đã cho trừ tiền điện tự động.",
+          "en": "I've set up a direct debit for electricity."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "domicilio",
+          "domicilias",
+          "domicilia",
+          "domiciliamos",
+          "domiciliáis",
+          "domicilian"
+        ],
+        "indefinido": [
+          "domicilié",
+          "domiciliaste",
+          "domicilió",
+          "domiciliamos",
+          "domiciliasteis",
+          "domiciliaron"
+        ],
+        "imperfecto": [
+          "domiciliaba",
+          "domiciliabas",
+          "domiciliaba",
+          "domiciliábamos",
+          "domiciliabais",
+          "domiciliaban"
+        ],
+        "perfecto": [
+          "he domiciliado",
+          "has domiciliado",
+          "ha domiciliado",
+          "hemos domiciliado",
+          "habéis domiciliado",
+          "han domiciliado"
+        ],
+        "futuro": [
+          "domiciliaré",
+          "domiciliarás",
+          "domiciliará",
+          "domiciliaremos",
+          "domiciliaréis",
+          "domiciliarán"
+        ],
+        "condicional": [
+          "domiciliaría",
+          "domiciliarías",
+          "domiciliaría",
+          "domiciliaríamos",
+          "domiciliaríais",
+          "domiciliarían"
+        ],
+        "subjuntivo": [
+          "domicilie",
+          "domicilies",
+          "domicilie",
+          "domiciliemos",
+          "domiciliéis",
+          "domicilien"
+        ],
+        "imperfecto de subjuntivo": [
+          "domiciliara",
+          "domiciliaras",
+          "domiciliara",
+          "domiciliáramos",
+          "domiciliarais",
+          "domiciliaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera domiciliado",
+          "hubieras domiciliado",
+          "hubiera domiciliado",
+          "hubiéramos domiciliado",
+          "hubierais domiciliado",
+          "hubieran domiciliado"
+        ],
+        "condicional compuesto": [
+          "habría domiciliado",
+          "habrías domiciliado",
+          "habría domiciliado",
+          "habríamos domiciliado",
+          "habríais domiciliado",
+          "habrían domiciliado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.divisa",
+      "conceptId": "es-b2-divisa",
+      "word": "divisa",
+      "vi": "ngoại tệ",
+      "en": "foreign currency",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Cambian divisas en el aeropuerto.",
+          "vi": "Sân bay đổi ngoại tệ.",
+          "en": "They change currency at the airport."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.tipo-de-cambio",
+      "conceptId": "es-b2-tipo-de-cambio",
+      "word": "tipo de cambio",
+      "vi": "tỷ giá",
+      "en": "exchange rate",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El tipo de cambio nos favorece.",
+          "vi": "Tỷ giá có lợi cho ta.",
+          "en": "The exchange rate is in our favour."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.exportacion",
+      "conceptId": "es-b2-exportacion",
+      "word": "exportación",
+      "vi": "xuất khẩu",
+      "en": "export",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Las exportaciones subieron.",
+          "vi": "Xuất khẩu tăng.",
+          "en": "Exports rose."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.importacion",
+      "conceptId": "es-b2-importacion",
+      "word": "importación",
+      "vi": "nhập khẩu",
+      "en": "import",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La importación de petróleo bajó.",
+          "vi": "Nhập dầu giảm.",
+          "en": "Oil imports fell."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.arancel",
+      "conceptId": "es-b2-arancel",
+      "word": "arancel",
+      "vi": "thuế quan",
+      "en": "tariff",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Impusieron nuevos aranceles.",
+          "vi": "Họ áp thuế quan mới.",
+          "en": "They imposed new tariffs."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.aduana",
+      "conceptId": "es-b2-aduana",
+      "word": "aduana",
+      "vi": "hải quan",
+      "en": "customs",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El paquete está en la aduana.",
+          "vi": "Bưu kiện đang ở hải quan.",
+          "en": "The parcel is at customs."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.mayorista",
+      "conceptId": "es-b2-mayorista",
+      "word": "mayorista",
+      "vi": "nhà bán sỉ",
+      "en": "wholesaler",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Compran a un mayorista.",
+          "vi": "Họ lấy hàng từ đại lý sỉ.",
+          "en": "They buy from a wholesaler."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.minorista",
+      "conceptId": "es-b2-minorista",
+      "word": "minorista",
+      "vi": "nhà bán lẻ",
+      "en": "retailer",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los minoristas protestan.",
+          "vi": "Nhà bán lẻ phản đối.",
+          "en": "Retailers are protesting."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.poder-adquisitivo",
+      "conceptId": "es-b2-poder-adquisitivo",
+      "word": "poder adquisitivo",
+      "vi": "sức mua",
+      "en": "purchasing power",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hemos perdido poder adquisitivo.",
+          "vi": "Sức mua của ta giảm.",
+          "en": "We've lost purchasing power."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.nivel-de-vida",
+      "conceptId": "es-b2-nivel-de-vida",
+      "word": "nivel de vida",
+      "vi": "mức sống",
+      "en": "standard of living",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El nivel de vida ha mejorado.",
+          "vi": "Mức sống đã tốt hơn.",
+          "en": "The standard of living has improved."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.quiebra",
+      "conceptId": "es-b2-quiebra",
+      "word": "quiebra",
+      "vi": "phá sản",
+      "en": "bankruptcy",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La empresa está en quiebra.",
+          "vi": "Công ty phá sản.",
+          "en": "The company is bankrupt."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.fusion",
+      "conceptId": "es-b2-fusion",
+      "word": "fusión",
+      "vi": "sáp nhập; hợp hạch",
+      "en": "merger; fusion",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Anunciaron la fusión.",
+          "vi": "Họ công bố sáp nhập.",
+          "en": "They announced the merger."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.multinacional",
+      "conceptId": "es-b2-multinacional",
+      "word": "multinacional",
+      "vi": "công ty đa quốc gia",
+      "en": "multinational",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Trabaja para una multinacional.",
+          "vi": "Cô làm cho tập đoàn đa quốc gia.",
+          "en": "She works for a multinational."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.pyme",
+      "conceptId": "es-b2-pyme",
+      "word": "pyme",
+      "vi": "doanh nghiệp vừa và nhỏ",
+      "en": "SME",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Las pymes crean empleo.",
+          "vi": "Doanh nghiệp nhỏ tạo việc.",
+          "en": "SMEs create jobs."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.renta",
+      "conceptId": "es-b2-renta",
+      "word": "renta",
+      "vi": "thu nhập; tiền thuê",
+      "en": "income; rent",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Declara la renta en mayo.",
+          "vi": "Anh khai thuế thu nhập tháng Năm.",
+          "en": "He files his tax return in May."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.capital",
+      "conceptId": "es-b2-capital",
+      "word": "capital",
+      "vi": "vốn",
+      "en": "capital (money)",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Necesitan capital para crecer.",
+          "vi": "Họ cần vốn để lớn.",
+          "en": "They need capital to grow."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.rentabilidad",
+      "conceptId": "es-b2-rentabilidad",
+      "word": "rentabilidad",
+      "vi": "khả năng sinh lời",
+      "en": "profitability, return",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La rentabilidad es baja.",
+          "vi": "Sinh lời thấp.",
+          "en": "The return is low."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.endeudarse",
+      "conceptId": "es-b2-endeudarse",
+      "word": "endeudarse",
+      "vi": "mắc nợ",
+      "en": "to get into debt",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No quiero endeudarme.",
+          "vi": "Tôi không muốn mắc nợ.",
+          "en": "I don't want to get into debt."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me endeudo",
+          "te endeudas",
+          "se endeuda",
+          "nos endeudamos",
+          "os endeudáis",
+          "se endeudan"
+        ],
+        "indefinido": [
+          "me endeudé",
+          "te endeudaste",
+          "se endeudó",
+          "nos endeudamos",
+          "os endeudasteis",
+          "se endeudaron"
+        ],
+        "imperfecto": [
+          "me endeudaba",
+          "te endeudabas",
+          "se endeudaba",
+          "nos endeudábamos",
+          "os endeudabais",
+          "se endeudaban"
+        ],
+        "perfecto": [
+          "me he endeudado",
+          "te has endeudado",
+          "se ha endeudado",
+          "nos hemos endeudado",
+          "os habéis endeudado",
+          "se han endeudado"
+        ],
+        "futuro": [
+          "me endeudaré",
+          "te endeudarás",
+          "se endeudará",
+          "nos endeudaremos",
+          "os endeudaréis",
+          "se endeudarán"
+        ],
+        "condicional": [
+          "me endeudaría",
+          "te endeudarías",
+          "se endeudaría",
+          "nos endeudaríamos",
+          "os endeudaríais",
+          "se endeudarían"
+        ],
+        "subjuntivo": [
+          "me endeude",
+          "te endeudes",
+          "se endeude",
+          "nos endeudemos",
+          "os endeudéis",
+          "se endeuden"
+        ],
+        "imperfecto de subjuntivo": [
+          "me endeudara",
+          "te endeudaras",
+          "se endeudara",
+          "nos endeudáramos",
+          "os endeudarais",
+          "se endeudaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera endeudado",
+          "te hubieras endeudado",
+          "se hubiera endeudado",
+          "nos hubiéramos endeudado",
+          "os hubierais endeudado",
+          "se hubieran endeudado"
+        ],
+        "condicional compuesto": [
+          "me habría endeudado",
+          "te habrías endeudado",
+          "se habría endeudado",
+          "nos habríamos endeudado",
+          "os habríais endeudado",
+          "se habrían endeudado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.exportar",
+      "conceptId": "es-b2-exportar",
+      "word": "exportar",
+      "vi": "xuất khẩu",
+      "en": "to export",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Exportan vino a Asia.",
+          "vi": "Họ xuất vang sang châu Á.",
+          "en": "They export wine to Asia."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "exporto",
+          "exportas",
+          "exporta",
+          "exportamos",
+          "exportáis",
+          "exportan"
+        ],
+        "indefinido": [
+          "exporté",
+          "exportaste",
+          "exportó",
+          "exportamos",
+          "exportasteis",
+          "exportaron"
+        ],
+        "imperfecto": [
+          "exportaba",
+          "exportabas",
+          "exportaba",
+          "exportábamos",
+          "exportabais",
+          "exportaban"
+        ],
+        "perfecto": [
+          "he exportado",
+          "has exportado",
+          "ha exportado",
+          "hemos exportado",
+          "habéis exportado",
+          "han exportado"
+        ],
+        "futuro": [
+          "exportaré",
+          "exportarás",
+          "exportará",
+          "exportaremos",
+          "exportaréis",
+          "exportarán"
+        ],
+        "condicional": [
+          "exportaría",
+          "exportarías",
+          "exportaría",
+          "exportaríamos",
+          "exportaríais",
+          "exportarían"
+        ],
+        "subjuntivo": [
+          "exporte",
+          "exportes",
+          "exporte",
+          "exportemos",
+          "exportéis",
+          "exporten"
+        ],
+        "imperfecto de subjuntivo": [
+          "exportara",
+          "exportaras",
+          "exportara",
+          "exportáramos",
+          "exportarais",
+          "exportaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera exportado",
+          "hubieras exportado",
+          "hubiera exportado",
+          "hubiéramos exportado",
+          "hubierais exportado",
+          "hubieran exportado"
+        ],
+        "condicional compuesto": [
+          "habría exportado",
+          "habrías exportado",
+          "habría exportado",
+          "habríamos exportado",
+          "habríais exportado",
+          "habrían exportado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.importar",
+      "conceptId": "es-b2-importar",
+      "word": "importar",
+      "vi": "nhập khẩu; quan trọng",
+      "en": "to import; to matter",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Importamos café.",
+          "vi": "Chúng tôi nhập cà phê.",
+          "en": "We import coffee."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "importo",
+          "importas",
+          "importa",
+          "importamos",
+          "importáis",
+          "importan"
+        ],
+        "indefinido": [
+          "importé",
+          "importaste",
+          "importó",
+          "importamos",
+          "importasteis",
+          "importaron"
+        ],
+        "imperfecto": [
+          "importaba",
+          "importabas",
+          "importaba",
+          "importábamos",
+          "importabais",
+          "importaban"
+        ],
+        "perfecto": [
+          "he importado",
+          "has importado",
+          "ha importado",
+          "hemos importado",
+          "habéis importado",
+          "han importado"
+        ],
+        "futuro": [
+          "importaré",
+          "importarás",
+          "importará",
+          "importaremos",
+          "importaréis",
+          "importarán"
+        ],
+        "condicional": [
+          "importaría",
+          "importarías",
+          "importaría",
+          "importaríamos",
+          "importaríais",
+          "importarían"
+        ],
+        "subjuntivo": [
+          "importe",
+          "importes",
+          "importe",
+          "importemos",
+          "importéis",
+          "importen"
+        ],
+        "imperfecto de subjuntivo": [
+          "importara",
+          "importaras",
+          "importara",
+          "importáramos",
+          "importarais",
+          "importaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera importado",
+          "hubieras importado",
+          "hubiera importado",
+          "hubiéramos importado",
+          "hubierais importado",
+          "hubieran importado"
+        ],
+        "condicional compuesto": [
+          "habría importado",
+          "habrías importado",
+          "habría importado",
+          "habríamos importado",
+          "habríais importado",
+          "habrían importado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.abaratar",
+      "conceptId": "es-b2-abaratar",
+      "word": "abaratar",
+      "vi": "làm rẻ đi",
+      "en": "to make cheaper",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La tecnología abarata la producción.",
+          "vi": "Công nghệ làm giảm giá thành.",
+          "en": "Technology makes production cheaper."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "abarato",
+          "abaratas",
+          "abarata",
+          "abaratamos",
+          "abaratáis",
+          "abaratan"
+        ],
+        "indefinido": [
+          "abaraté",
+          "abarataste",
+          "abarató",
+          "abaratamos",
+          "abaratasteis",
+          "abarataron"
+        ],
+        "imperfecto": [
+          "abarataba",
+          "abaratabas",
+          "abarataba",
+          "abaratábamos",
+          "abaratabais",
+          "abarataban"
+        ],
+        "perfecto": [
+          "he abaratado",
+          "has abaratado",
+          "ha abaratado",
+          "hemos abaratado",
+          "habéis abaratado",
+          "han abaratado"
+        ],
+        "futuro": [
+          "abarataré",
+          "abaratarás",
+          "abaratará",
+          "abarataremos",
+          "abarataréis",
+          "abaratarán"
+        ],
+        "condicional": [
+          "abarataría",
+          "abaratarías",
+          "abarataría",
+          "abarataríamos",
+          "abarataríais",
+          "abaratarían"
+        ],
+        "subjuntivo": [
+          "abarate",
+          "abarates",
+          "abarate",
+          "abaratemos",
+          "abaratéis",
+          "abaraten"
+        ],
+        "imperfecto de subjuntivo": [
+          "abaratara",
+          "abarataras",
+          "abaratara",
+          "abaratáramos",
+          "abaratarais",
+          "abarataran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera abaratado",
+          "hubieras abaratado",
+          "hubiera abaratado",
+          "hubiéramos abaratado",
+          "hubierais abaratado",
+          "hubieran abaratado"
+        ],
+        "condicional compuesto": [
+          "habría abaratado",
+          "habrías abaratado",
+          "habría abaratado",
+          "habríamos abaratado",
+          "habríais abaratado",
+          "habrían abaratado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.encarecer",
+      "conceptId": "es-b2-encarecer",
+      "word": "encarecer",
+      "vi": "làm đắt lên",
+      "en": "to make more expensive",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La guerra encarece la energía.",
+          "vi": "Chiến tranh làm năng lượng đắt.",
+          "en": "War pushes up energy prices."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "encarezco",
+          "encareces",
+          "encarece",
+          "encarecemos",
+          "encarecéis",
+          "encarecen"
+        ],
+        "indefinido": [
+          "encarecí",
+          "encareciste",
+          "encareció",
+          "encarecimos",
+          "encarecisteis",
+          "encarecieron"
+        ],
+        "imperfecto": [
+          "encarecía",
+          "encarecías",
+          "encarecía",
+          "encarecíamos",
+          "encarecíais",
+          "encarecían"
+        ],
+        "perfecto": [
+          "he encarecido",
+          "has encarecido",
+          "ha encarecido",
+          "hemos encarecido",
+          "habéis encarecido",
+          "han encarecido"
+        ],
+        "futuro": [
+          "encareceré",
+          "encarecerás",
+          "encarecerá",
+          "encareceremos",
+          "encareceréis",
+          "encarecerán"
+        ],
+        "condicional": [
+          "encarecería",
+          "encarecerías",
+          "encarecería",
+          "encareceríamos",
+          "encareceríais",
+          "encarecerían"
+        ],
+        "subjuntivo": [
+          "encarezca",
+          "encarezcas",
+          "encarezca",
+          "encarezcamos",
+          "encarezcáis",
+          "encarezcan"
+        ],
+        "imperfecto de subjuntivo": [
+          "encareciera",
+          "encarecieras",
+          "encareciera",
+          "encareciéramos",
+          "encarecierais",
+          "encarecieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera encarecido",
+          "hubieras encarecido",
+          "hubiera encarecido",
+          "hubiéramos encarecido",
+          "hubierais encarecido",
+          "hubieran encarecido"
+        ],
+        "condicional compuesto": [
+          "habría encarecido",
+          "habrías encarecido",
+          "habría encarecido",
+          "habríamos encarecido",
+          "habríais encarecido",
+          "habrían encarecido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.devaluar",
+      "conceptId": "es-b2-devaluar",
+      "word": "devaluar",
+      "vi": "phá giá",
+      "en": "to devalue",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Devaluaron la moneda.",
+          "vi": "Họ phá giá tiền.",
+          "en": "They devalued the currency."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "devaluo",
+          "devaluas",
+          "devalua",
+          "devaluamos",
+          "devaluáis",
+          "devaluan"
+        ],
+        "indefinido": [
+          "devalué",
+          "devaluaste",
+          "devaluó",
+          "devaluamos",
+          "devaluasteis",
+          "devaluaron"
+        ],
+        "imperfecto": [
+          "devaluaba",
+          "devaluabas",
+          "devaluaba",
+          "devaluábamos",
+          "devaluabais",
+          "devaluaban"
+        ],
+        "perfecto": [
+          "he devaluado",
+          "has devaluado",
+          "ha devaluado",
+          "hemos devaluado",
+          "habéis devaluado",
+          "han devaluado"
+        ],
+        "futuro": [
+          "devaluaré",
+          "devaluarás",
+          "devaluará",
+          "devaluaremos",
+          "devaluaréis",
+          "devaluarán"
+        ],
+        "condicional": [
+          "devaluaría",
+          "devaluarías",
+          "devaluaría",
+          "devaluaríamos",
+          "devaluaríais",
+          "devaluarían"
+        ],
+        "subjuntivo": [
+          "devalue",
+          "devalues",
+          "devalue",
+          "devaluemos",
+          "devaluéis",
+          "devaluen"
+        ],
+        "imperfecto de subjuntivo": [
+          "devaluara",
+          "devaluaras",
+          "devaluara",
+          "devaluáramos",
+          "devaluarais",
+          "devaluaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera devaluado",
+          "hubieras devaluado",
+          "hubiera devaluado",
+          "hubiéramos devaluado",
+          "hubierais devaluado",
+          "hubieran devaluado"
+        ],
+        "condicional compuesto": [
+          "habría devaluado",
+          "habrías devaluado",
+          "habría devaluado",
+          "habríamos devaluado",
+          "habríais devaluado",
+          "habrían devaluado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.quebrar",
+      "conceptId": "es-b2-quebrar",
+      "word": "quebrar",
+      "vi": "phá sản; làm vỡ",
+      "en": "to go bankrupt; to break",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La tienda quebró.",
+          "vi": "Tiệm phá sản.",
+          "en": "The shop went bust."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "quiebro",
+          "quiebras",
+          "quiebra",
+          "quebramos",
+          "quebráis",
+          "quiebran"
+        ],
+        "indefinido": [
+          "quebré",
+          "quebraste",
+          "quebró",
+          "quebramos",
+          "quebrasteis",
+          "quebraron"
+        ],
+        "imperfecto": [
+          "quebraba",
+          "quebrabas",
+          "quebraba",
+          "quebrábamos",
+          "quebrabais",
+          "quebraban"
+        ],
+        "perfecto": [
+          "he quebrado",
+          "has quebrado",
+          "ha quebrado",
+          "hemos quebrado",
+          "habéis quebrado",
+          "han quebrado"
+        ],
+        "futuro": [
+          "quebraré",
+          "quebrarás",
+          "quebrará",
+          "quebraremos",
+          "quebraréis",
+          "quebrarán"
+        ],
+        "condicional": [
+          "quebraría",
+          "quebrarías",
+          "quebraría",
+          "quebraríamos",
+          "quebraríais",
+          "quebrarían"
+        ],
+        "subjuntivo": [
+          "quiebre",
+          "quiebres",
+          "quiebre",
+          "quebremos",
+          "quebréis",
+          "quiebren"
+        ],
+        "imperfecto de subjuntivo": [
+          "quebrara",
+          "quebraras",
+          "quebrara",
+          "quebráramos",
+          "quebrarais",
+          "quebraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera quebrado",
+          "hubieras quebrado",
+          "hubiera quebrado",
+          "hubiéramos quebrado",
+          "hubierais quebrado",
+          "hubieran quebrado"
+        ],
+        "condicional compuesto": [
+          "habría quebrado",
+          "habrías quebrado",
+          "habría quebrado",
+          "habríamos quebrado",
+          "habríais quebrado",
+          "habrían quebrado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.financiar",
+      "conceptId": "es-b2-financiar",
+      "word": "financiar",
+      "vi": "tài trợ vốn",
+      "en": "to finance",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El banco financia el proyecto.",
+          "vi": "Ngân hàng cấp vốn dự án.",
+          "en": "The bank finances the project."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "financio",
+          "financias",
+          "financia",
+          "financiamos",
+          "financiáis",
+          "financian"
+        ],
+        "indefinido": [
+          "financié",
+          "financiaste",
+          "financió",
+          "financiamos",
+          "financiasteis",
+          "financiaron"
+        ],
+        "imperfecto": [
+          "financiaba",
+          "financiabas",
+          "financiaba",
+          "financiábamos",
+          "financiabais",
+          "financiaban"
+        ],
+        "perfecto": [
+          "he financiado",
+          "has financiado",
+          "ha financiado",
+          "hemos financiado",
+          "habéis financiado",
+          "han financiado"
+        ],
+        "futuro": [
+          "financiaré",
+          "financiarás",
+          "financiará",
+          "financiaremos",
+          "financiaréis",
+          "financiarán"
+        ],
+        "condicional": [
+          "financiaría",
+          "financiarías",
+          "financiaría",
+          "financiaríamos",
+          "financiaríais",
+          "financiarían"
+        ],
+        "subjuntivo": [
+          "financie",
+          "financies",
+          "financie",
+          "financiemos",
+          "financiéis",
+          "financien"
+        ],
+        "imperfecto de subjuntivo": [
+          "financiara",
+          "financiaras",
+          "financiara",
+          "financiáramos",
+          "financiarais",
+          "financiaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera financiado",
+          "hubieras financiado",
+          "hubiera financiado",
+          "hubiéramos financiado",
+          "hubierais financiado",
+          "hubieran financiado"
+        ],
+        "condicional compuesto": [
+          "habría financiado",
+          "habrías financiado",
+          "habría financiado",
+          "habríamos financiado",
+          "habríais financiado",
+          "habrían financiado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.amortizar",
+      "conceptId": "es-b2-amortizar",
+      "word": "amortizar",
+      "vi": "trả dần; khấu hao",
+      "en": "to pay off",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Amortizó la hipoteca.",
+          "vi": "Anh trả xong thế chấp.",
+          "en": "He paid off the mortgage."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "amortizo",
+          "amortizas",
+          "amortiza",
+          "amortizamos",
+          "amortizáis",
+          "amortizan"
+        ],
+        "indefinido": [
+          "amorticé",
+          "amortizaste",
+          "amortizó",
+          "amortizamos",
+          "amortizasteis",
+          "amortizaron"
+        ],
+        "imperfecto": [
+          "amortizaba",
+          "amortizabas",
+          "amortizaba",
+          "amortizábamos",
+          "amortizabais",
+          "amortizaban"
+        ],
+        "perfecto": [
+          "he amortizado",
+          "has amortizado",
+          "ha amortizado",
+          "hemos amortizado",
+          "habéis amortizado",
+          "han amortizado"
+        ],
+        "futuro": [
+          "amortizaré",
+          "amortizarás",
+          "amortizará",
+          "amortizaremos",
+          "amortizaréis",
+          "amortizarán"
+        ],
+        "condicional": [
+          "amortizaría",
+          "amortizarías",
+          "amortizaría",
+          "amortizaríamos",
+          "amortizaríais",
+          "amortizarían"
+        ],
+        "subjuntivo": [
+          "amortice",
+          "amortices",
+          "amortice",
+          "amorticemos",
+          "amorticéis",
+          "amorticen"
+        ],
+        "imperfecto de subjuntivo": [
+          "amortizara",
+          "amortizaras",
+          "amortizara",
+          "amortizáramos",
+          "amortizarais",
+          "amortizaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera amortizado",
+          "hubieras amortizado",
+          "hubiera amortizado",
+          "hubiéramos amortizado",
+          "hubierais amortizado",
+          "hubieran amortizado"
+        ],
+        "condicional compuesto": [
+          "habría amortizado",
+          "habrías amortizado",
+          "habría amortizado",
+          "habríamos amortizado",
+          "habríais amortizado",
+          "habrían amortizado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.solvente",
+      "conceptId": "es-b2-solvente",
+      "word": "solvente",
+      "vi": "có khả năng chi trả",
+      "en": "solvent",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La empresa es solvente.",
+          "vi": "Công ty đủ khả năng trả nợ.",
+          "en": "The company is solvent."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.moroso",
+      "conceptId": "es-b2-moroso",
+      "word": "moroso",
+      "vi": "chây ì trả nợ",
+      "en": "in arrears",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tiene clientes morosos.",
+          "vi": "Anh có khách nợ dai.",
+          "en": "He has clients in arrears."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.asequible",
+      "conceptId": "es-b2-asequible",
+      "word": "asequible",
+      "vi": "vừa túi tiền",
+      "en": "affordable",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un precio asequible.",
+          "vi": "Giá phải chăng.",
+          "en": "It's an affordable price."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.desorbitado",
+      "conceptId": "es-b2-desorbitado",
+      "word": "desorbitado",
+      "vi": "quá đắt, phi lý",
+      "en": "exorbitant",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los alquileres son desorbitados.",
+          "vi": "Tiền thuê đắt vô lý.",
+          "en": "Rents are exorbitant."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b2.g.causa-consecuencia",
+      "title": {
+        "vi": "Từ nối nguyên nhân – hệ quả",
+        "en": "Cause and result connectors"
+      },
+      "pattern": "ya que, puesto que, debido a; por lo tanto, por consiguiente, de modo que",
+      "explain": {
+        "vi": "ya que/puesto que + mệnh đề; debido a + danh từ; por lo tanto dẫn kết luận.",
+        "en": "Connectors for formal argument."
+      },
+      "examples": [
+        {
+          "text": "Ya que los precios suben, consumimos menos.",
+          "vi": "Vì giá tăng, ta tiêu ít đi.",
+          "en": "Since prices are rising, we consume less."
+        },
+        {
+          "text": "Cerró debido a las pérdidas.",
+          "vi": "Đóng cửa vì thua lỗ.",
+          "en": "It closed because of losses."
+        },
+        {
+          "text": "Hay déficit; por consiguiente, habrá recortes.",
+          "vi": "Có thâm hụt; do đó sẽ cắt giảm.",
+          "en": "There is a deficit; consequently there will be cuts."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Subió el paro",
+          "after": "a la crisis.",
+          "answer": "debido",
+          "options": [
+            "debido",
+            "porque",
+            "ya que"
+          ],
+          "vi": "Thất nghiệp tăng do khủng hoảng.",
+          "en": "Unemployment rose because of the crisis."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "que no hay fondos, se cancela.",
+          "answer": "Puesto",
+          "options": [
+            "Debido",
+            "Puesto",
+            "Por"
+          ],
+          "vi": "Vì không có quỹ nên hủy.",
+          "en": "Since there are no funds, it is cancelled."
+        },
+        {
+          "type": "cloze",
+          "before": "Ahorramos poco; por lo",
+          "after": ", no podemos invertir.",
+          "answer": "tanto",
+          "options": [
+            "tanto",
+            "que",
+            "cual"
+          ],
+          "vi": "Để dành ít nên không đầu tư được.",
+          "en": "We save little; therefore we can't invest."
+        },
+        {
+          "type": "order",
+          "text": "La inflación sube, de modo que perdemos poder adquisitivo.",
+          "vi": "Lạm phát tăng nên ta mất sức mua.",
+          "en": "Inflation is rising, so we are losing purchasing power."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.mientras-siempre-que",
+      "title": {
+        "vi": "Điều kiện: siempre que, a condición de que",
+        "en": "Conditions with the subjunctive"
+      },
+      "pattern": "siempre que / a condición de que / en caso de que + subjuntivo",
+      "explain": {
+        "vi": "\"Miễn là, với điều kiện, phòng khi\" đi với subjuntivo.",
+        "en": "Provided that / in case take the subjunctive."
+      },
+      "examples": [
+        {
+          "text": "Te presto dinero siempre que me lo devuelvas.",
+          "vi": "Tôi cho vay miễn là bạn trả.",
+          "en": "I'll lend you money as long as you pay it back."
+        },
+        {
+          "text": "Invertirán a condición de que haya beneficios.",
+          "vi": "Họ đầu tư nếu có lãi.",
+          "en": "They will invest on condition that there are profits."
+        },
+        {
+          "text": "En caso de que quiebre, perderás todo.",
+          "vi": "Lỡ nó phá sản, bạn mất hết.",
+          "en": "If it goes bust, you'll lose everything."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Firmaré a condición de que",
+          "after": "el interés.",
+          "answer": "bajen",
+          "options": [
+            "bajan",
+            "bajen",
+            "bajarán"
+          ],
+          "vi": "Tôi ký nếu họ hạ lãi.",
+          "en": "I'll sign on condition that they lower the rate."
+        },
+        {
+          "type": "cloze",
+          "before": "En caso de que no",
+          "after": "pagar, avíseme.",
+          "answer": "pueda",
+          "options": [
+            "puede",
+            "pueda",
+            "podrá"
+          ],
+          "vi": "Lỡ không trả được, hãy báo.",
+          "en": "In case you can't pay, let me know."
+        },
+        {
+          "type": "cloze",
+          "before": "Siempre que",
+          "after": ", podrás viajar.",
+          "answer": "ahorres",
+          "options": [
+            "ahorras",
+            "ahorres",
+            "ahorrarás"
+          ],
+          "vi": "Miễn bạn để dành, sẽ đi được.",
+          "en": "As long as you save, you can travel."
+        },
+        {
+          "type": "order",
+          "text": "El banco concede el préstamo siempre que haya un aval.",
+          "vi": "Ngân hàng cho vay miễn có bảo lãnh.",
+          "en": "The bank grants the loan provided there is a guarantor."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.cuanto-mas",
+      "title": {
+        "vi": "cuanto más… más…",
+        "en": "The more… the more"
+      },
+      "pattern": "cuanto más/menos + …, más/menos + …",
+      "explain": {
+        "vi": "\"Càng… càng\". Nói về tương lai thì vế đầu dùng subjuntivo.",
+        "en": "Use the subjunctive in the first clause for the future."
+      },
+      "examples": [
+        {
+          "text": "Cuanto más gasto, menos ahorro.",
+          "vi": "Càng tiêu nhiều càng dành ít.",
+          "en": "The more I spend, the less I save."
+        },
+        {
+          "text": "Cuanto antes pagues, mejor.",
+          "vi": "Trả càng sớm càng tốt.",
+          "en": "The sooner you pay, the better."
+        },
+        {
+          "text": "Cuantos más clientes tengamos, más ganaremos.",
+          "vi": "Càng đông khách càng lãi.",
+          "en": "The more clients we have, the more we'll earn."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "más sube el precio, menos se vende.",
+          "answer": "Cuanto",
+          "options": [
+            "Cuando",
+            "Cuanto",
+            "Como"
+          ],
+          "vi": "Giá càng tăng càng bán ít.",
+          "en": "The higher the price, the less it sells."
+        },
+        {
+          "type": "cloze",
+          "before": "Cuanto antes",
+          "after": ", mejor.",
+          "answer": "inviertas",
+          "options": [
+            "inviertes",
+            "inviertas",
+            "invertirás"
+          ],
+          "vi": "Đầu tư càng sớm càng tốt.",
+          "en": "The sooner you invest, the better."
+        },
+        {
+          "type": "cloze",
+          "before": "Cuantas más deudas tiene, más",
+          "after": "está.",
+          "answer": "preocupado",
+          "options": [
+            "preocupado",
+            "preocupar",
+            "preocupa"
+          ],
+          "vi": "Càng nhiều nợ càng lo.",
+          "en": "The more debts he has, the more worried he is."
+        },
+        {
+          "type": "order",
+          "text": "Cuanto menos consumamos, antes saldremos de la deuda.",
+          "vi": "Ta tiêu càng ít càng sớm hết nợ.",
+          "en": "The less we spend, the sooner we'll be out of debt."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b2.r.hipoteca",
+      "title": {
+        "vi": "Mua nhà hay thuê nhà",
+        "en": "Buy or rent"
+      },
+      "lines": [
+        {
+          "text": "El alquiler está desorbitado. Estamos pensando en comprar.",
+          "vi": "Tiền thuê đắt vô lý. Bọn mình đang tính mua.",
+          "en": "Rent is outrageous. We're thinking of buying.",
+          "speaker": "Sofía"
+        },
+        {
+          "text": "Cuidado: los tipos de interés han subido.",
+          "vi": "Cẩn thận: lãi suất đã tăng.",
+          "en": "Careful: interest rates have gone up.",
+          "speaker": "Marcos"
+        },
+        {
+          "text": "Lo sé. El banco nos da la hipoteca siempre que mis padres nos avalen.",
+          "vi": "Mình biết. Ngân hàng cho vay nếu bố mẹ mình bảo lãnh.",
+          "en": "I know. The bank will give us the mortgage provided my parents act as guarantors.",
+          "speaker": "Sofía"
+        },
+        {
+          "text": "Cuanto más ahorréis antes de firmar, menos tendréis que pedir.",
+          "vi": "Càng dành được nhiều trước khi ký, càng phải vay ít.",
+          "en": "The more you save before signing, the less you'll have to borrow.",
+          "speaker": "Marcos"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Vì sao họ muốn mua nhà?",
+            "en": "Why do they want to buy?"
+          },
+          "options": [
+            {
+              "vi": "Tiền thuê quá đắt",
+              "en": "Rent is too high"
+            },
+            {
+              "vi": "Lãi suất giảm",
+              "en": "Rates have fallen"
+            },
+            {
+              "vi": "Chủ nhà đuổi",
+              "en": "Their landlord is evicting them"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Ngân hàng đòi điều kiện gì?",
+            "en": "What does the bank require?"
+          },
+          "options": [
+            {
+              "vi": "Bố mẹ bảo lãnh",
+              "en": "Her parents as guarantors"
+            },
+            {
+              "vi": "Trả hết một lần",
+              "en": "Payment in full"
+            },
+            {
+              "vi": "Hợp đồng dài hạn của Marcos",
+              "en": "A permanent contract for Marcos"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

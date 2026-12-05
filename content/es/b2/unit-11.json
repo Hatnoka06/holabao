@@ -1,0 +1,1579 @@
+{
+  "id": "es.b2.u11",
+  "lang": "es",
+  "level": "B2",
+  "unit": 11,
+  "title": {
+    "vi": "Nghệ thuật và di sản",
+    "en": "Art and heritage"
+  },
+  "words": [
+    {
+      "id": "es.b2.lienzo",
+      "conceptId": "es-b2-lienzo",
+      "word": "lienzo",
+      "vi": "tấm toan, bức vải vẽ",
+      "en": "canvas",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Pintó sobre un lienzo enorme.",
+          "vi": "Ông vẽ trên tấm toan lớn.",
+          "en": "He painted on a huge canvas."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.pincel",
+      "conceptId": "es-b2-pincel",
+      "word": "pincel",
+      "vi": "bút vẽ",
+      "en": "paintbrush",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Limpia los pinceles.",
+          "vi": "Rửa bút vẽ đi.",
+          "en": "Clean the brushes."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.acuarela",
+      "conceptId": "es-b2-acuarela",
+      "word": "acuarela",
+      "vi": "màu nước",
+      "en": "watercolour",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Me regalaron una acuarela.",
+          "vi": "Tôi được tặng tranh màu nước.",
+          "en": "I was given a watercolour."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.oleo",
+      "conceptId": "es-b2-oleo",
+      "word": "óleo",
+      "vi": "sơn dầu",
+      "en": "oil paint",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un óleo del siglo XIX.",
+          "vi": "Tranh sơn dầu thế kỷ XIX.",
+          "en": "It is a nineteenth-century oil painting."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.grabado",
+      "conceptId": "es-b2-grabado",
+      "word": "grabado",
+      "vi": "tranh khắc",
+      "en": "engraving",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Goya hizo muchos grabados.",
+          "vi": "Goya làm nhiều tranh khắc.",
+          "en": "Goya made many engravings."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.boceto",
+      "conceptId": "es-b2-boceto",
+      "word": "boceto",
+      "vi": "bản phác thảo",
+      "en": "sketch",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Enséñame los bocetos.",
+          "vi": "Cho tôi xem phác thảo.",
+          "en": "Show me the sketches."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.retrato",
+      "conceptId": "es-b2-retrato",
+      "word": "retrato",
+      "vi": "chân dung",
+      "en": "portrait",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un retrato de su madre.",
+          "vi": "Chân dung mẹ ông.",
+          "en": "It is a portrait of his mother."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.bodegon",
+      "conceptId": "es-b2-bodegon",
+      "word": "bodegón",
+      "vi": "tranh tĩnh vật",
+      "en": "still life",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El bodegón muestra frutas.",
+          "vi": "Tranh tĩnh vật vẽ trái cây.",
+          "en": "The still life shows fruit."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.comisario",
+      "conceptId": "es-b2-comisario",
+      "word": "comisario",
+      "vi": "giám tuyển; cảnh sát trưởng",
+      "en": "curator; police chief",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La comisaria explicó la muestra.",
+          "vi": "Giám tuyển giới thiệu triển lãm.",
+          "en": "The curator explained the show."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.subasta",
+      "conceptId": "es-b2-subasta",
+      "word": "subasta",
+      "vi": "cuộc đấu giá",
+      "en": "auction",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Lo vendieron en una subasta.",
+          "vi": "Bán qua đấu giá.",
+          "en": "It was sold at auction."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.coleccionista",
+      "conceptId": "es-b2-coleccionista",
+      "word": "coleccionista",
+      "vi": "nhà sưu tầm",
+      "en": "collector",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Un coleccionista lo compró.",
+          "vi": "Một nhà sưu tầm mua.",
+          "en": "A collector bought it."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.mecenas",
+      "conceptId": "es-b2-mecenas",
+      "word": "mecenas",
+      "vi": "người bảo trợ nghệ thuật",
+      "en": "patron of the arts",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Buscó un mecenas.",
+          "vi": "Ông tìm người bảo trợ.",
+          "en": "He looked for a patron."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.restauracion",
+      "conceptId": "es-b2-restauracion",
+      "word": "restauración",
+      "vi": "việc phục chế; nhà hàng ăn uống",
+      "en": "restoration",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La restauración duró un año.",
+          "vi": "Phục chế mất một năm.",
+          "en": "The restoration took a year."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.yacimiento",
+      "conceptId": "es-b2-yacimiento",
+      "word": "yacimiento",
+      "vi": "di chỉ khảo cổ; mỏ",
+      "en": "archaeological site; deposit",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Visitamos el yacimiento romano.",
+          "vi": "Chúng tôi thăm di chỉ La Mã.",
+          "en": "We visited the Roman site."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.arqueologia",
+      "conceptId": "es-b2-arqueologia",
+      "word": "arqueología",
+      "vi": "khảo cổ học",
+      "en": "archaeology",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Estudió arqueología.",
+          "vi": "Cô học khảo cổ.",
+          "en": "She studied archaeology."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.ruinas",
+      "conceptId": "es-b2-ruinas",
+      "word": "ruinas",
+      "vi": "tàn tích",
+      "en": "ruins",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Las ruinas están protegidas.",
+          "vi": "Tàn tích được bảo vệ.",
+          "en": "The ruins are protected."
+        }
+      ],
+      "needsReview": true,
+      "article": "las",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.vanguardia",
+      "conceptId": "es-b2-vanguardia",
+      "word": "vanguardia",
+      "vi": "tiên phong (nghệ thuật)",
+      "en": "avant-garde",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Fue una figura de la vanguardia.",
+          "vi": "Ông thuộc phái tiên phong.",
+          "en": "He was an avant-garde figure."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.surrealismo",
+      "conceptId": "es-b2-surrealismo",
+      "word": "surrealismo",
+      "vi": "chủ nghĩa siêu thực",
+      "en": "surrealism",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Dalí representa el surrealismo.",
+          "vi": "Dalí tiêu biểu cho siêu thực.",
+          "en": "Dalí represents surrealism."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.cubismo",
+      "conceptId": "es-b2-cubismo",
+      "word": "cubismo",
+      "vi": "chủ nghĩa lập thể",
+      "en": "cubism",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Picasso impulsó el cubismo.",
+          "vi": "Picasso thúc đẩy lập thể.",
+          "en": "Picasso drove cubism."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.barroco",
+      "conceptId": "es-b2-barroco",
+      "word": "barroco",
+      "vi": "phong cách Baroque",
+      "en": "baroque",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El barroco es muy decorativo.",
+          "vi": "Baroque rất nhiều trang trí.",
+          "en": "Baroque is highly ornate."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.renacimiento",
+      "conceptId": "es-b2-renacimiento",
+      "word": "renacimiento",
+      "vi": "thời Phục Hưng",
+      "en": "Renaissance",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es una obra del Renacimiento.",
+          "vi": "Tác phẩm thời Phục Hưng.",
+          "en": "It is a Renaissance work."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.gotico",
+      "conceptId": "es-b2-gotico",
+      "word": "gótico",
+      "vi": "thuộc phong cách gô-tích",
+      "en": "Gothic",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La catedral es gótica.",
+          "vi": "Nhà thờ kiểu gô-tích.",
+          "en": "The cathedral is Gothic."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.romanico",
+      "conceptId": "es-b2-romanico",
+      "word": "románico",
+      "vi": "kiến trúc Rô-man",
+      "en": "Romanesque",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es una iglesia románica.",
+          "vi": "Nhà thờ Rô-man.",
+          "en": "It is a Romanesque church."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.mural",
+      "conceptId": "es-b2-mural",
+      "word": "mural",
+      "vi": "bức bích họa",
+      "en": "mural",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Pintaron un mural en la plaza.",
+          "vi": "Họ vẽ bích họa ở quảng trường.",
+          "en": "They painted a mural in the square."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.grafiti",
+      "conceptId": "es-b2-grafiti",
+      "word": "grafiti",
+      "vi": "tranh tường đường phố",
+      "en": "graffiti",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El grafiti divide opiniones.",
+          "vi": "Graffiti gây nhiều ý kiến.",
+          "en": "Graffiti divides opinion."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.composicion",
+      "conceptId": "es-b2-composicion",
+      "word": "composición",
+      "vi": "bố cục; sáng tác",
+      "en": "composition",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Admira la composición.",
+          "vi": "Hãy ngắm bố cục.",
+          "en": "Admire the composition."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.perspectiva",
+      "conceptId": "es-b2-perspectiva",
+      "word": "perspectiva",
+      "vi": "phối cảnh; góc nhìn",
+      "en": "perspective",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Domina la perspectiva.",
+          "vi": "Ông nắm vững phối cảnh.",
+          "en": "He masters perspective."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.trazo",
+      "conceptId": "es-b2-trazo",
+      "word": "trazo",
+      "vi": "nét vẽ",
+      "en": "stroke, line",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Sus trazos son firmes.",
+          "vi": "Nét vẽ chắc tay.",
+          "en": "Her strokes are sure."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.compas",
+      "conceptId": "es-b2-compas",
+      "word": "compás",
+      "vi": "nhịp; com-pa",
+      "en": "beat, bar; compasses",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Marca el compás.",
+          "vi": "Đánh nhịp đi.",
+          "en": "Keep the beat."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.partitura",
+      "conceptId": "es-b2-partitura",
+      "word": "partitura",
+      "vi": "bản nhạc",
+      "en": "sheet music",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No sabe leer partituras.",
+          "vi": "Anh không đọc được nốt.",
+          "en": "He can't read music."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.director-de-orquesta",
+      "conceptId": "es-b2-director-de-orquesta",
+      "word": "director de orquesta",
+      "vi": "nhạc trưởng",
+      "en": "conductor",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El director de orquesta saludó.",
+          "vi": "Nhạc trưởng cúi chào.",
+          "en": "The conductor bowed."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.coro",
+      "conceptId": "es-b2-coro",
+      "word": "coro",
+      "vi": "dàn hợp xướng",
+      "en": "choir",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Canto en un coro.",
+          "vi": "Tôi hát trong hợp xướng.",
+          "en": "I sing in a choir."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.solista",
+      "conceptId": "es-b2-solista",
+      "word": "solista",
+      "vi": "nghệ sĩ độc tấu, hát chính",
+      "en": "soloist",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La solista fue aplaudida.",
+          "vi": "Giọng solo được tán thưởng.",
+          "en": "The soloist was applauded."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.cantautor",
+      "conceptId": "es-b2-cantautor",
+      "word": "cantautor",
+      "vi": "ca sĩ kiêm nhạc sĩ",
+      "en": "singer-songwriter",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un cantautor argentino.",
+          "vi": "Anh là ca nhạc sĩ Argentina.",
+          "en": "He is an Argentine singer-songwriter."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.estribillo",
+      "conceptId": "es-b2-estribillo",
+      "word": "estribillo",
+      "vi": "điệp khúc",
+      "en": "chorus (of a song)",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Todos cantan el estribillo.",
+          "vi": "Ai cũng hát điệp khúc.",
+          "en": "Everyone sings the chorus."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.discografica",
+      "conceptId": "es-b2-discografica",
+      "word": "discográfica",
+      "vi": "hãng đĩa",
+      "en": "record label",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Firmó con una discográfica.",
+          "vi": "Cô ký hãng đĩa.",
+          "en": "She signed with a label."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.afinar",
+      "conceptId": "es-b2-afinar",
+      "word": "afinar",
+      "vi": "lên dây, chỉnh âm",
+      "en": "to tune",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Afina la guitarra.",
+          "vi": "Lên dây đàn.",
+          "en": "Tune the guitar."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "afino",
+          "afinas",
+          "afina",
+          "afinamos",
+          "afináis",
+          "afinan"
+        ],
+        "indefinido": [
+          "afiné",
+          "afinaste",
+          "afinó",
+          "afinamos",
+          "afinasteis",
+          "afinaron"
+        ],
+        "imperfecto": [
+          "afinaba",
+          "afinabas",
+          "afinaba",
+          "afinábamos",
+          "afinabais",
+          "afinaban"
+        ],
+        "perfecto": [
+          "he afinado",
+          "has afinado",
+          "ha afinado",
+          "hemos afinado",
+          "habéis afinado",
+          "han afinado"
+        ],
+        "futuro": [
+          "afinaré",
+          "afinarás",
+          "afinará",
+          "afinaremos",
+          "afinaréis",
+          "afinarán"
+        ],
+        "condicional": [
+          "afinaría",
+          "afinarías",
+          "afinaría",
+          "afinaríamos",
+          "afinaríais",
+          "afinarían"
+        ],
+        "subjuntivo": [
+          "afine",
+          "afines",
+          "afine",
+          "afinemos",
+          "afinéis",
+          "afinen"
+        ],
+        "imperfecto de subjuntivo": [
+          "afinara",
+          "afinaras",
+          "afinara",
+          "afináramos",
+          "afinarais",
+          "afinaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera afinado",
+          "hubieras afinado",
+          "hubiera afinado",
+          "hubiéramos afinado",
+          "hubierais afinado",
+          "hubieran afinado"
+        ],
+        "condicional compuesto": [
+          "habría afinado",
+          "habrías afinado",
+          "habría afinado",
+          "habríamos afinado",
+          "habríais afinado",
+          "habrían afinado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.componer",
+      "conceptId": "es-b2-componer",
+      "word": "componer",
+      "vi": "sáng tác",
+      "en": "to compose",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Compone desde niño.",
+          "vi": "Anh sáng tác từ nhỏ.",
+          "en": "He has composed since childhood."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "compongo",
+          "compones",
+          "compone",
+          "componemos",
+          "componéis",
+          "componen"
+        ],
+        "indefinido": [
+          "compuse",
+          "compusiste",
+          "compuso",
+          "compusimos",
+          "compusisteis",
+          "compusieron"
+        ],
+        "imperfecto": [
+          "componía",
+          "componías",
+          "componía",
+          "componíamos",
+          "componíais",
+          "componían"
+        ],
+        "perfecto": [
+          "he compuesto",
+          "has compuesto",
+          "ha compuesto",
+          "hemos compuesto",
+          "habéis compuesto",
+          "han compuesto"
+        ],
+        "futuro": [
+          "compondré",
+          "compondrás",
+          "compondrá",
+          "compondremos",
+          "compondréis",
+          "compondrán"
+        ],
+        "condicional": [
+          "compondría",
+          "compondrías",
+          "compondría",
+          "compondríamos",
+          "compondríais",
+          "compondrían"
+        ],
+        "subjuntivo": [
+          "componga",
+          "compongas",
+          "componga",
+          "compongamos",
+          "compongáis",
+          "compongan"
+        ],
+        "imperfecto de subjuntivo": [
+          "compusiera",
+          "compusieras",
+          "compusiera",
+          "compusiéramos",
+          "compusierais",
+          "compusieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera compuesto",
+          "hubieras compuesto",
+          "hubiera compuesto",
+          "hubiéramos compuesto",
+          "hubierais compuesto",
+          "hubieran compuesto"
+        ],
+        "condicional compuesto": [
+          "habría compuesto",
+          "habrías compuesto",
+          "habría compuesto",
+          "habríamos compuesto",
+          "habríais compuesto",
+          "habrían compuesto"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.esculpir",
+      "conceptId": "es-b2-esculpir",
+      "word": "esculpir",
+      "vi": "điêu khắc",
+      "en": "to sculpt",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Esculpe en mármol.",
+          "vi": "Cô tạc đá cẩm thạch.",
+          "en": "She sculpts in marble."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "esculpo",
+          "esculpes",
+          "esculpe",
+          "esculpimos",
+          "esculpís",
+          "esculpen"
+        ],
+        "indefinido": [
+          "esculpí",
+          "esculpiste",
+          "esculpió",
+          "esculpimos",
+          "esculpisteis",
+          "esculpieron"
+        ],
+        "imperfecto": [
+          "esculpía",
+          "esculpías",
+          "esculpía",
+          "esculpíamos",
+          "esculpíais",
+          "esculpían"
+        ],
+        "perfecto": [
+          "he esculpido",
+          "has esculpido",
+          "ha esculpido",
+          "hemos esculpido",
+          "habéis esculpido",
+          "han esculpido"
+        ],
+        "futuro": [
+          "esculpiré",
+          "esculpirás",
+          "esculpirá",
+          "esculpiremos",
+          "esculpiréis",
+          "esculpirán"
+        ],
+        "condicional": [
+          "esculpiría",
+          "esculpirías",
+          "esculpiría",
+          "esculpiríamos",
+          "esculpiríais",
+          "esculpirían"
+        ],
+        "subjuntivo": [
+          "esculpa",
+          "esculpas",
+          "esculpa",
+          "esculpamos",
+          "esculpáis",
+          "esculpan"
+        ],
+        "imperfecto de subjuntivo": [
+          "esculpiera",
+          "esculpieras",
+          "esculpiera",
+          "esculpiéramos",
+          "esculpierais",
+          "esculpieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera esculpido",
+          "hubieras esculpido",
+          "hubiera esculpido",
+          "hubiéramos esculpido",
+          "hubierais esculpido",
+          "hubieran esculpido"
+        ],
+        "condicional compuesto": [
+          "habría esculpido",
+          "habrías esculpido",
+          "habría esculpido",
+          "habríamos esculpido",
+          "habríais esculpido",
+          "habrían esculpido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.exhibir",
+      "conceptId": "es-b2-exhibir",
+      "word": "exhibir",
+      "vi": "trưng bày",
+      "en": "to exhibit",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Exhiben sus fotos en París.",
+          "vi": "Ảnh anh trưng bày ở Paris.",
+          "en": "His photos are on show in Paris."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "exhibo",
+          "exhibes",
+          "exhibe",
+          "exhibimos",
+          "exhibís",
+          "exhiben"
+        ],
+        "indefinido": [
+          "exhibí",
+          "exhibiste",
+          "exhibió",
+          "exhibimos",
+          "exhibisteis",
+          "exhibieron"
+        ],
+        "imperfecto": [
+          "exhibía",
+          "exhibías",
+          "exhibía",
+          "exhibíamos",
+          "exhibíais",
+          "exhibían"
+        ],
+        "perfecto": [
+          "he exhibido",
+          "has exhibido",
+          "ha exhibido",
+          "hemos exhibido",
+          "habéis exhibido",
+          "han exhibido"
+        ],
+        "futuro": [
+          "exhibiré",
+          "exhibirás",
+          "exhibirá",
+          "exhibiremos",
+          "exhibiréis",
+          "exhibirán"
+        ],
+        "condicional": [
+          "exhibiría",
+          "exhibirías",
+          "exhibiría",
+          "exhibiríamos",
+          "exhibiríais",
+          "exhibirían"
+        ],
+        "subjuntivo": [
+          "exhiba",
+          "exhibas",
+          "exhiba",
+          "exhibamos",
+          "exhibáis",
+          "exhiban"
+        ],
+        "imperfecto de subjuntivo": [
+          "exhibiera",
+          "exhibieras",
+          "exhibiera",
+          "exhibiéramos",
+          "exhibierais",
+          "exhibieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera exhibido",
+          "hubieras exhibido",
+          "hubiera exhibido",
+          "hubiéramos exhibido",
+          "hubierais exhibido",
+          "hubieran exhibido"
+        ],
+        "condicional compuesto": [
+          "habría exhibido",
+          "habrías exhibido",
+          "habría exhibido",
+          "habríamos exhibido",
+          "habríais exhibido",
+          "habrían exhibido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.subastar",
+      "conceptId": "es-b2-subastar",
+      "word": "subastar",
+      "vi": "đem đấu giá",
+      "en": "to auction",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Subastaron el cuadro.",
+          "vi": "Họ đấu giá bức tranh.",
+          "en": "They auctioned the painting."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "subasto",
+          "subastas",
+          "subasta",
+          "subastamos",
+          "subastáis",
+          "subastan"
+        ],
+        "indefinido": [
+          "subasté",
+          "subastaste",
+          "subastó",
+          "subastamos",
+          "subastasteis",
+          "subastaron"
+        ],
+        "imperfecto": [
+          "subastaba",
+          "subastabas",
+          "subastaba",
+          "subastábamos",
+          "subastabais",
+          "subastaban"
+        ],
+        "perfecto": [
+          "he subastado",
+          "has subastado",
+          "ha subastado",
+          "hemos subastado",
+          "habéis subastado",
+          "han subastado"
+        ],
+        "futuro": [
+          "subastaré",
+          "subastarás",
+          "subastará",
+          "subastaremos",
+          "subastaréis",
+          "subastarán"
+        ],
+        "condicional": [
+          "subastaría",
+          "subastarías",
+          "subastaría",
+          "subastaríamos",
+          "subastaríais",
+          "subastarían"
+        ],
+        "subjuntivo": [
+          "subaste",
+          "subastes",
+          "subaste",
+          "subastemos",
+          "subastéis",
+          "subasten"
+        ],
+        "imperfecto de subjuntivo": [
+          "subastara",
+          "subastaras",
+          "subastara",
+          "subastáramos",
+          "subastarais",
+          "subastaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera subastado",
+          "hubieras subastado",
+          "hubiera subastado",
+          "hubiéramos subastado",
+          "hubierais subastado",
+          "hubieran subastado"
+        ],
+        "condicional compuesto": [
+          "habría subastado",
+          "habrías subastado",
+          "habría subastado",
+          "habríamos subastado",
+          "habríais subastado",
+          "habrían subastado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.vanguardista",
+      "conceptId": "es-b2-vanguardista",
+      "word": "vanguardista",
+      "vi": "tân tiến, tiên phong",
+      "en": "avant-garde",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tiene un diseño vanguardista.",
+          "vi": "Thiết kế tân tiến.",
+          "en": "It has an avant-garde design."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.abstracto",
+      "conceptId": "es-b2-abstracto",
+      "word": "abstracto",
+      "vi": "trừu tượng",
+      "en": "abstract",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No entiendo el arte abstracto.",
+          "vi": "Tôi không hiểu nghệ thuật trừu tượng.",
+          "en": "I don't understand abstract art."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.figurativo",
+      "conceptId": "es-b2-figurativo",
+      "word": "figurativo",
+      "vi": "tượng hình",
+      "en": "figurative",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Prefiere la pintura figurativa.",
+          "vi": "Bà thích tranh tả thực.",
+          "en": "She prefers figurative painting."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.contemporaneo",
+      "conceptId": "es-b2-contemporaneo",
+      "word": "contemporáneo",
+      "vi": "đương đại",
+      "en": "contemporary",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un museo de arte contemporáneo.",
+          "vi": "Bảo tàng nghệ thuật đương đại.",
+          "en": "It is a museum of contemporary art."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.artesania",
+      "conceptId": "es-b2-artesania",
+      "word": "artesanía",
+      "vi": "đồ thủ công",
+      "en": "handicraft",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Compramos artesanía local.",
+          "vi": "Chúng tôi mua đồ thủ công.",
+          "en": "We bought local crafts."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.obra-maestra",
+      "conceptId": "es-b2-obra-maestra",
+      "word": "obra maestra",
+      "vi": "kiệt tác",
+      "en": "masterpiece",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es su obra maestra.",
+          "vi": "Đó là kiệt tác của ông.",
+          "en": "It is his masterpiece."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b2.g.pasado-pasiva",
+      "title": {
+        "vi": "Nói về tác phẩm: fue + participio / se + V",
+        "en": "Talking about artworks"
+      },
+      "pattern": "fue pintado por / se construyó en",
+      "explain": {
+        "vi": "Dùng bị động để đặt tác phẩm làm chủ đề.",
+        "en": "Use the passive to keep the work as the topic."
+      },
+      "examples": [
+        {
+          "text": "El cuadro fue pintado en 1937.",
+          "vi": "Bức tranh được vẽ năm 1937.",
+          "en": "The painting was done in 1937."
+        },
+        {
+          "text": "La catedral se construyó durante siglos.",
+          "vi": "Nhà thờ xây qua nhiều thế kỷ.",
+          "en": "The cathedral was built over centuries."
+        },
+        {
+          "text": "Las ruinas fueron descubiertas por casualidad.",
+          "vi": "Tàn tích được phát hiện tình cờ.",
+          "en": "The ruins were discovered by chance."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "La escultura",
+          "after": "restaurada el año pasado.",
+          "answer": "fue",
+          "options": [
+            "fue",
+            "estuvo",
+            "era"
+          ],
+          "vi": "Tượng được phục chế năm ngoái.",
+          "en": "The sculpture was restored last year."
+        },
+        {
+          "type": "cloze",
+          "before": "Estos murales se",
+          "after": "en los años veinte.",
+          "answer": "pintaron",
+          "options": [
+            "pintó",
+            "pintaron",
+            "pintado"
+          ],
+          "vi": "Các bích họa này vẽ thập niên 20.",
+          "en": "These murals were painted in the twenties."
+        },
+        {
+          "type": "cloze",
+          "before": "Los cuadros serán",
+          "after": "en Londres.",
+          "answer": "subastados",
+          "options": [
+            "subastado",
+            "subastados",
+            "subastadas"
+          ],
+          "vi": "Tranh sẽ đấu giá ở London.",
+          "en": "The paintings will be auctioned in London."
+        },
+        {
+          "type": "order",
+          "text": "La obra fue encargada por un mecenas.",
+          "vi": "Tác phẩm do một người bảo trợ đặt làm.",
+          "en": "The work was commissioned by a patron."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.quiza-subjuntivo",
+      "title": {
+        "vi": "quizá, tal vez, puede que",
+        "en": "Expressing possibility"
+      },
+      "pattern": "quizá / tal vez + ind. o subj.; puede que + subj.",
+      "explain": {
+        "vi": "puede que luôn đi subjuntivo; quizá, tal vez đi cả hai (subjuntivo thể hiện nghi ngờ hơn).",
+        "en": "puede que takes the subjunctive; quizá and tal vez take either."
+      },
+      "examples": [
+        {
+          "text": "Puede que sea una copia.",
+          "vi": "Có thể là bản sao.",
+          "en": "It may be a copy."
+        },
+        {
+          "text": "Quizá el autor fuera un discípulo.",
+          "vi": "Có lẽ tác giả là học trò.",
+          "en": "Perhaps the author was a pupil."
+        },
+        {
+          "text": "A lo mejor vamos mañana al museo.",
+          "vi": "Có thể mai ta đi bảo tàng.",
+          "en": "Maybe we'll go to the museum tomorrow."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Puede que el cuadro",
+          "after": "una fortuna.",
+          "answer": "valga",
+          "options": [
+            "vale",
+            "valga",
+            "valdrá"
+          ],
+          "vi": "Có thể tranh đáng cả gia tài.",
+          "en": "The painting may be worth a fortune."
+        },
+        {
+          "type": "cloze",
+          "before": "A lo mejor",
+          "after": "cerrado el yacimiento.",
+          "answer": "está",
+          "options": [
+            "esté",
+            "está",
+            "estuviera"
+          ],
+          "vi": "Có khi di chỉ đóng cửa.",
+          "en": "Maybe the site is closed."
+        },
+        {
+          "type": "cloze",
+          "before": "Puede que no lo",
+          "after": "firmado.",
+          "answer": "hayan",
+          "options": [
+            "han",
+            "hayan",
+            "habrán"
+          ],
+          "vi": "Có thể họ chưa ký.",
+          "en": "They may not have signed it."
+        },
+        {
+          "type": "order",
+          "text": "Tal vez sea la obra más antigua del museo.",
+          "vi": "Có lẽ là tác phẩm cổ nhất bảo tàng.",
+          "en": "Perhaps it is the oldest work in the museum."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.tanto-que",
+      "title": {
+        "vi": "tan / tanto … que (hệ quả)",
+        "en": "Result clauses"
+      },
+      "pattern": "tan + adj + que; tanto/a + danh từ + que; … tanto que",
+      "explain": {
+        "vi": "\"Đến nỗi mà\". Sau que dùng indicativo.",
+        "en": "So… that, followed by the indicative."
+      },
+      "examples": [
+        {
+          "text": "El cuadro es tan grande que no cabe.",
+          "vi": "Tranh to đến nỗi không lọt.",
+          "en": "The painting is so big that it doesn't fit."
+        },
+        {
+          "text": "Había tanta gente que no entramos.",
+          "vi": "Đông đến nỗi chúng tôi không vào.",
+          "en": "There were so many people we didn't get in."
+        },
+        {
+          "text": "Me gustó tanto que volví.",
+          "vi": "Tôi thích đến nỗi quay lại.",
+          "en": "I liked it so much that I went back."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Es",
+          "after": "realista que parece una foto.",
+          "answer": "tan",
+          "options": [
+            "tan",
+            "tanto",
+            "muy"
+          ],
+          "vi": "Thật đến nỗi như ảnh.",
+          "en": "It's so realistic it looks like a photo."
+        },
+        {
+          "type": "cloze",
+          "before": "Había",
+          "after": "obras que no vimos todas.",
+          "answer": "tantas",
+          "options": [
+            "tan",
+            "tantas",
+            "tantos"
+          ],
+          "vi": "Nhiều tác phẩm đến nỗi không xem hết.",
+          "en": "There were so many works we didn't see them all."
+        },
+        {
+          "type": "cloze",
+          "before": "Tocó",
+          "after": "bien que lloré.",
+          "answer": "tan",
+          "options": [
+            "tan",
+            "tanto",
+            "tal"
+          ],
+          "vi": "Chơi hay đến nỗi tôi khóc.",
+          "en": "He played so well that I cried."
+        },
+        {
+          "type": "order",
+          "text": "La entrada era tan cara que no fuimos.",
+          "vi": "Vé đắt đến nỗi chúng tôi không đi.",
+          "en": "The ticket was so expensive we did not go."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b2.r.museo",
+      "title": {
+        "vi": "Một bức tranh gây tranh cãi",
+        "en": "A disputed painting"
+      },
+      "lines": [
+        {
+          "text": "Un cuadro olvidado en el almacén de un museo podría ser obra de un gran maestro.",
+          "vi": "Một bức tranh bị quên trong kho bảo tàng có thể là của một bậc thầy.",
+          "en": "A painting forgotten in a museum storeroom may be by a great master."
+        },
+        {
+          "text": "Los expertos estudian los trazos y los materiales con rayos X.",
+          "vi": "Chuyên gia nghiên cứu nét vẽ và vật liệu bằng tia X.",
+          "en": "Experts are studying the brushwork and materials with X-rays."
+        },
+        {
+          "text": "Puede que se trate de un boceto para una obra mayor.",
+          "vi": "Có thể đó là phác thảo cho một tác phẩm lớn hơn.",
+          "en": "It may be a study for a larger work."
+        },
+        {
+          "text": "Si se confirma, su valor sería tan alto que habría que reforzar la seguridad.",
+          "vi": "Nếu được xác nhận, giá trị cao đến mức phải tăng an ninh.",
+          "en": "If confirmed, it would be so valuable that security would have to be increased."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Tranh được tìm thấy ở đâu?",
+            "en": "Where was the painting?"
+          },
+          "options": [
+            {
+              "vi": "Trong kho bảo tàng",
+              "en": "In a museum storeroom"
+            },
+            {
+              "vi": "Ở chợ đồ cũ",
+              "en": "At a flea market"
+            },
+            {
+              "vi": "Trong nhà thờ",
+              "en": "In a church"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Chuyên gia dùng gì để nghiên cứu?",
+            "en": "What do the experts use?"
+          },
+          "options": [
+            {
+              "vi": "Tia X",
+              "en": "X-rays"
+            },
+            {
+              "vi": "Kính thiên văn",
+              "en": "A telescope"
+            },
+            {
+              "vi": "Xét nghiệm ADN",
+              "en": "DNA tests"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

@@ -1,0 +1,1635 @@
+{
+  "id": "es.b2.u09",
+  "lang": "es",
+  "level": "B2",
+  "unit": 9,
+  "title": {
+    "vi": "Báo chí và truyền thông",
+    "en": "Journalism and media"
+  },
+  "words": [
+    {
+      "id": "es.b2.periodismo",
+      "conceptId": "es-b2-periodismo",
+      "word": "periodismo",
+      "vi": "nghề báo",
+      "en": "journalism",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Estudia periodismo.",
+          "vi": "Cô học báo chí.",
+          "en": "She studies journalism."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.reportero",
+      "conceptId": "es-b2-reportero",
+      "word": "reportero",
+      "vi": "phóng viên",
+      "en": "reporter",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El reportero llegó primero.",
+          "vi": "Phóng viên đến trước tiên.",
+          "en": "The reporter got there first."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.corresponsal",
+      "conceptId": "es-b2-corresponsal",
+      "word": "corresponsal",
+      "vi": "phóng viên thường trú",
+      "en": "correspondent",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es corresponsal en Roma.",
+          "vi": "Anh thường trú ở Roma.",
+          "en": "He is a correspondent in Rome."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.redactor",
+      "conceptId": "es-b2-redactor",
+      "word": "redactor",
+      "vi": "biên tập viên",
+      "en": "editor, writer",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La redactora revisa el texto.",
+          "vi": "Biên tập viên soát bài.",
+          "en": "The editor checks the text."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.cronica",
+      "conceptId": "es-b2-cronica",
+      "word": "crónica",
+      "vi": "bài tường thuật",
+      "en": "chronicle, report",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Escribió una crónica del partido.",
+          "vi": "Anh viết bài tường thuật trận đấu.",
+          "en": "He wrote a report of the match."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.primicia",
+      "conceptId": "es-b2-primicia",
+      "word": "primicia",
+      "vi": "tin độc đầu tiên",
+      "en": "scoop",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El diario tuvo la primicia.",
+          "vi": "Tờ báo giành tin sốt dẻo.",
+          "en": "The paper got the scoop."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.exclusiva",
+      "conceptId": "es-b2-exclusiva",
+      "word": "exclusiva",
+      "vi": "bài độc quyền",
+      "en": "exclusive",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Vendió la exclusiva.",
+          "vi": "Cô bán bài độc quyền.",
+          "en": "She sold the exclusive."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.televidente",
+      "conceptId": "es-b2-televidente",
+      "word": "televidente",
+      "vi": "khán giả truyền hình",
+      "en": "TV viewer",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los televidentes votan.",
+          "vi": "Khán giả bình chọn.",
+          "en": "Viewers vote."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.suscriptor",
+      "conceptId": "es-b2-suscriptor",
+      "word": "suscriptor",
+      "vi": "người đặt mua",
+      "en": "subscriber",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Soy suscriptora del diario.",
+          "vi": "Tôi đặt mua tờ báo.",
+          "en": "I subscribe to the paper."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.tirada",
+      "conceptId": "es-b2-tirada",
+      "word": "tirada",
+      "vi": "số lượng phát hành",
+      "en": "print run",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La tirada ha caído.",
+          "vi": "Lượng in đã giảm.",
+          "en": "The print run has dropped."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.plato",
+      "conceptId": "es-b2-plato",
+      "word": "plató",
+      "vi": "trường quay",
+      "en": "TV studio set",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El plató está listo.",
+          "vi": "Trường quay sẵn sàng.",
+          "en": "The set is ready."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.locutor",
+      "conceptId": "es-b2-locutor",
+      "word": "locutor",
+      "vi": "phát thanh viên",
+      "en": "radio announcer",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El locutor tiene buena voz.",
+          "vi": "Phát thanh viên giọng hay.",
+          "en": "The announcer has a nice voice."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.presentador",
+      "conceptId": "es-b2-presentador",
+      "word": "presentador",
+      "vi": "người dẫn chương trình",
+      "en": "presenter",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La presentadora saludó.",
+          "vi": "MC chào khán giả.",
+          "en": "The presenter said hello."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.tertulia",
+      "conceptId": "es-b2-tertulia",
+      "word": "tertulia",
+      "vi": "buổi tọa đàm",
+      "en": "talk show, discussion group",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Escucho la tertulia política.",
+          "vi": "Tôi nghe tọa đàm chính trị.",
+          "en": "I listen to the political talk show."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.propaganda",
+      "conceptId": "es-b2-propaganda",
+      "word": "propaganda",
+      "vi": "tuyên truyền; tờ rơi",
+      "en": "propaganda, leaflets",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El buzón está lleno de propaganda.",
+          "vi": "Hòm thư đầy tờ rơi.",
+          "en": "The mailbox is full of junk leaflets."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.noticia-falsa",
+      "conceptId": "es-b2-noticia-falsa",
+      "word": "noticia falsa",
+      "vi": "tin giả",
+      "en": "fake news",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Era una noticia falsa.",
+          "vi": "Đó là tin giả.",
+          "en": "It was fake news."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.desinformacion",
+      "conceptId": "es-b2-desinformacion",
+      "word": "desinformación",
+      "vi": "thông tin sai lệch",
+      "en": "disinformation",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La desinformación se extiende.",
+          "vi": "Tin sai lan rộng.",
+          "en": "Disinformation is spreading."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.libertad-de-expresion",
+      "conceptId": "es-b2-libertad-de-expresion",
+      "word": "libertad de expresión",
+      "vi": "tự do ngôn luận",
+      "en": "freedom of speech",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Defienden la libertad de expresión.",
+          "vi": "Họ bảo vệ tự do ngôn luận.",
+          "en": "They defend free speech."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.sensacionalismo",
+      "conceptId": "es-b2-sensacionalismo",
+      "word": "sensacionalismo",
+      "vi": "báo giật gân",
+      "en": "sensationalism",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Evita el sensacionalismo.",
+          "vi": "Tránh giật gân.",
+          "en": "Avoid sensationalism."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.imparcial",
+      "conceptId": "es-b2-imparcial",
+      "word": "imparcial",
+      "vi": "khách quan, vô tư",
+      "en": "impartial",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El árbitro debe ser imparcial.",
+          "vi": "Trọng tài phải công tâm.",
+          "en": "The referee must be impartial."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.tendencioso",
+      "conceptId": "es-b2-tendencioso",
+      "word": "tendencioso",
+      "vi": "thiên lệch",
+      "en": "biased",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El titular es tendencioso.",
+          "vi": "Tiêu đề thiên lệch.",
+          "en": "The headline is slanted."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.veraz",
+      "conceptId": "es-b2-veraz",
+      "word": "veraz",
+      "vi": "trung thực, đúng sự thật",
+      "en": "truthful",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Queremos información veraz.",
+          "vi": "Ta muốn tin đúng.",
+          "en": "We want truthful information."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.portavoz",
+      "conceptId": "es-b2-portavoz",
+      "word": "portavoz",
+      "vi": "người phát ngôn",
+      "en": "spokesperson",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La portavoz lo negó.",
+          "vi": "Người phát ngôn bác bỏ.",
+          "en": "The spokesperson denied it."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.rueda-de-prensa",
+      "conceptId": "es-b2-rueda-de-prensa",
+      "word": "rueda de prensa",
+      "vi": "cuộc họp báo",
+      "en": "press conference",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Convocan una rueda de prensa.",
+          "vi": "Họ tổ chức họp báo.",
+          "en": "They are calling a press conference."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.comunicado",
+      "conceptId": "es-b2-comunicado",
+      "word": "comunicado",
+      "vi": "thông cáo",
+      "en": "statement",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Publicaron un comunicado.",
+          "vi": "Họ ra thông cáo.",
+          "en": "They issued a statement."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.divulgar",
+      "conceptId": "es-b2-divulgar",
+      "word": "divulgar",
+      "vi": "phổ biến, tiết lộ",
+      "en": "to disseminate, disclose",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Divulgan la ciencia en redes.",
+          "vi": "Họ phổ biến khoa học trên mạng.",
+          "en": "They popularise science online."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "divulgo",
+          "divulgas",
+          "divulga",
+          "divulgamos",
+          "divulgáis",
+          "divulgan"
+        ],
+        "indefinido": [
+          "divulgué",
+          "divulgaste",
+          "divulgó",
+          "divulgamos",
+          "divulgasteis",
+          "divulgaron"
+        ],
+        "imperfecto": [
+          "divulgaba",
+          "divulgabas",
+          "divulgaba",
+          "divulgábamos",
+          "divulgabais",
+          "divulgaban"
+        ],
+        "perfecto": [
+          "he divulgado",
+          "has divulgado",
+          "ha divulgado",
+          "hemos divulgado",
+          "habéis divulgado",
+          "han divulgado"
+        ],
+        "futuro": [
+          "divulgaré",
+          "divulgarás",
+          "divulgará",
+          "divulgaremos",
+          "divulgaréis",
+          "divulgarán"
+        ],
+        "condicional": [
+          "divulgaría",
+          "divulgarías",
+          "divulgaría",
+          "divulgaríamos",
+          "divulgaríais",
+          "divulgarían"
+        ],
+        "subjuntivo": [
+          "divulgue",
+          "divulgues",
+          "divulgue",
+          "divulguemos",
+          "divulguéis",
+          "divulguen"
+        ],
+        "imperfecto de subjuntivo": [
+          "divulgara",
+          "divulgaras",
+          "divulgara",
+          "divulgáramos",
+          "divulgarais",
+          "divulgaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera divulgado",
+          "hubieras divulgado",
+          "hubiera divulgado",
+          "hubiéramos divulgado",
+          "hubierais divulgado",
+          "hubieran divulgado"
+        ],
+        "condicional compuesto": [
+          "habría divulgado",
+          "habrías divulgado",
+          "habría divulgado",
+          "habríamos divulgado",
+          "habríais divulgado",
+          "habrían divulgado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.retransmitir",
+      "conceptId": "es-b2-retransmitir",
+      "word": "retransmitir",
+      "vi": "tường thuật trực tiếp",
+      "en": "to broadcast",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Retransmiten el partido.",
+          "vi": "Họ phát trực tiếp trận đấu.",
+          "en": "They are broadcasting the match."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "retransmito",
+          "retransmites",
+          "retransmite",
+          "retransmitimos",
+          "retransmitís",
+          "retransmiten"
+        ],
+        "indefinido": [
+          "retransmití",
+          "retransmitiste",
+          "retransmitió",
+          "retransmitimos",
+          "retransmitisteis",
+          "retransmitieron"
+        ],
+        "imperfecto": [
+          "retransmitía",
+          "retransmitías",
+          "retransmitía",
+          "retransmitíamos",
+          "retransmitíais",
+          "retransmitían"
+        ],
+        "perfecto": [
+          "he retransmitido",
+          "has retransmitido",
+          "ha retransmitido",
+          "hemos retransmitido",
+          "habéis retransmitido",
+          "han retransmitido"
+        ],
+        "futuro": [
+          "retransmitiré",
+          "retransmitirás",
+          "retransmitirá",
+          "retransmitiremos",
+          "retransmitiréis",
+          "retransmitirán"
+        ],
+        "condicional": [
+          "retransmitiría",
+          "retransmitirías",
+          "retransmitiría",
+          "retransmitiríamos",
+          "retransmitiríais",
+          "retransmitirían"
+        ],
+        "subjuntivo": [
+          "retransmita",
+          "retransmitas",
+          "retransmita",
+          "retransmitamos",
+          "retransmitáis",
+          "retransmitan"
+        ],
+        "imperfecto de subjuntivo": [
+          "retransmitiera",
+          "retransmitieras",
+          "retransmitiera",
+          "retransmitiéramos",
+          "retransmitierais",
+          "retransmitieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera retransmitido",
+          "hubieras retransmitido",
+          "hubiera retransmitido",
+          "hubiéramos retransmitido",
+          "hubierais retransmitido",
+          "hubieran retransmitido"
+        ],
+        "condicional compuesto": [
+          "habría retransmitido",
+          "habrías retransmitido",
+          "habría retransmitido",
+          "habríamos retransmitido",
+          "habríais retransmitido",
+          "habrían retransmitido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.desmentir",
+      "conceptId": "es-b2-desmentir",
+      "word": "desmentir",
+      "vi": "cải chính, bác bỏ",
+      "en": "to deny, refute",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El actor desmintió el rumor.",
+          "vi": "Diễn viên bác tin đồn.",
+          "en": "The actor denied the rumour."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "desmiento",
+          "desmientes",
+          "desmiente",
+          "desmentimos",
+          "desmentís",
+          "desmienten"
+        ],
+        "indefinido": [
+          "desmentí",
+          "desmentiste",
+          "desmintió",
+          "desmentimos",
+          "desmentisteis",
+          "desmintieron"
+        ],
+        "imperfecto": [
+          "desmentía",
+          "desmentías",
+          "desmentía",
+          "desmentíamos",
+          "desmentíais",
+          "desmentían"
+        ],
+        "perfecto": [
+          "he desmentido",
+          "has desmentido",
+          "ha desmentido",
+          "hemos desmentido",
+          "habéis desmentido",
+          "han desmentido"
+        ],
+        "futuro": [
+          "desmentiré",
+          "desmentirás",
+          "desmentirá",
+          "desmentiremos",
+          "desmentiréis",
+          "desmentirán"
+        ],
+        "condicional": [
+          "desmentiría",
+          "desmentirías",
+          "desmentiría",
+          "desmentiríamos",
+          "desmentiríais",
+          "desmentirían"
+        ],
+        "subjuntivo": [
+          "desmienta",
+          "desmientas",
+          "desmienta",
+          "desmintamos",
+          "desmintáis",
+          "desmientan"
+        ],
+        "imperfecto de subjuntivo": [
+          "desmintiera",
+          "desmintieras",
+          "desmintiera",
+          "desmintiéramos",
+          "desmintierais",
+          "desmintieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera desmentido",
+          "hubieras desmentido",
+          "hubiera desmentido",
+          "hubiéramos desmentido",
+          "hubierais desmentido",
+          "hubieran desmentido"
+        ],
+        "condicional compuesto": [
+          "habría desmentido",
+          "habrías desmentido",
+          "habría desmentido",
+          "habríamos desmentido",
+          "habríais desmentido",
+          "habrían desmentido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.filtrar",
+      "conceptId": "es-b2-filtrar",
+      "word": "filtrar",
+      "vi": "rò rỉ; lọc",
+      "en": "to leak; to filter",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Alguien filtró el informe.",
+          "vi": "Ai đó làm rò báo cáo.",
+          "en": "Someone leaked the report."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "filtro",
+          "filtras",
+          "filtra",
+          "filtramos",
+          "filtráis",
+          "filtran"
+        ],
+        "indefinido": [
+          "filtré",
+          "filtraste",
+          "filtró",
+          "filtramos",
+          "filtrasteis",
+          "filtraron"
+        ],
+        "imperfecto": [
+          "filtraba",
+          "filtrabas",
+          "filtraba",
+          "filtrábamos",
+          "filtrabais",
+          "filtraban"
+        ],
+        "perfecto": [
+          "he filtrado",
+          "has filtrado",
+          "ha filtrado",
+          "hemos filtrado",
+          "habéis filtrado",
+          "han filtrado"
+        ],
+        "futuro": [
+          "filtraré",
+          "filtrarás",
+          "filtrará",
+          "filtraremos",
+          "filtraréis",
+          "filtrarán"
+        ],
+        "condicional": [
+          "filtraría",
+          "filtrarías",
+          "filtraría",
+          "filtraríamos",
+          "filtraríais",
+          "filtrarían"
+        ],
+        "subjuntivo": [
+          "filtre",
+          "filtres",
+          "filtre",
+          "filtremos",
+          "filtréis",
+          "filtren"
+        ],
+        "imperfecto de subjuntivo": [
+          "filtrara",
+          "filtraras",
+          "filtrara",
+          "filtráramos",
+          "filtrarais",
+          "filtraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera filtrado",
+          "hubieras filtrado",
+          "hubiera filtrado",
+          "hubiéramos filtrado",
+          "hubierais filtrado",
+          "hubieran filtrado"
+        ],
+        "condicional compuesto": [
+          "habría filtrado",
+          "habrías filtrado",
+          "habría filtrado",
+          "habríamos filtrado",
+          "habríais filtrado",
+          "habrían filtrado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.contrastar",
+      "conceptId": "es-b2-contrastar",
+      "word": "contrastar",
+      "vi": "đối chiếu kiểm chứng",
+      "en": "to cross-check; to contrast",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Contrasta la noticia antes de compartirla.",
+          "vi": "Kiểm chứng tin trước khi chia sẻ.",
+          "en": "Check the story before sharing it."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "contrasto",
+          "contrastas",
+          "contrasta",
+          "contrastamos",
+          "contrastáis",
+          "contrastan"
+        ],
+        "indefinido": [
+          "contrasté",
+          "contrastaste",
+          "contrastó",
+          "contrastamos",
+          "contrastasteis",
+          "contrastaron"
+        ],
+        "imperfecto": [
+          "contrastaba",
+          "contrastabas",
+          "contrastaba",
+          "contrastábamos",
+          "contrastabais",
+          "contrastaban"
+        ],
+        "perfecto": [
+          "he contrastado",
+          "has contrastado",
+          "ha contrastado",
+          "hemos contrastado",
+          "habéis contrastado",
+          "han contrastado"
+        ],
+        "futuro": [
+          "contrastaré",
+          "contrastarás",
+          "contrastará",
+          "contrastaremos",
+          "contrastaréis",
+          "contrastarán"
+        ],
+        "condicional": [
+          "contrastaría",
+          "contrastarías",
+          "contrastaría",
+          "contrastaríamos",
+          "contrastaríais",
+          "contrastarían"
+        ],
+        "subjuntivo": [
+          "contraste",
+          "contrastes",
+          "contraste",
+          "contrastemos",
+          "contrastéis",
+          "contrasten"
+        ],
+        "imperfecto de subjuntivo": [
+          "contrastara",
+          "contrastaras",
+          "contrastara",
+          "contrastáramos",
+          "contrastarais",
+          "contrastaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera contrastado",
+          "hubieras contrastado",
+          "hubiera contrastado",
+          "hubiéramos contrastado",
+          "hubierais contrastado",
+          "hubieran contrastado"
+        ],
+        "condicional compuesto": [
+          "habría contrastado",
+          "habrías contrastado",
+          "habría contrastado",
+          "habríamos contrastado",
+          "habríais contrastado",
+          "habrían contrastado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.resumir",
+      "conceptId": "zh-zongjie",
+      "word": "resumir",
+      "vi": "tóm tắt",
+      "en": "to summarise",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Resume el artículo en tres líneas.",
+          "vi": "Tóm bài trong ba dòng.",
+          "en": "Summarise the article in three lines."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "resumo",
+          "resumes",
+          "resume",
+          "resumimos",
+          "resumís",
+          "resumen"
+        ],
+        "indefinido": [
+          "resumí",
+          "resumiste",
+          "resumió",
+          "resumimos",
+          "resumisteis",
+          "resumieron"
+        ],
+        "imperfecto": [
+          "resumía",
+          "resumías",
+          "resumía",
+          "resumíamos",
+          "resumíais",
+          "resumían"
+        ],
+        "perfecto": [
+          "he resumido",
+          "has resumido",
+          "ha resumido",
+          "hemos resumido",
+          "habéis resumido",
+          "han resumido"
+        ],
+        "futuro": [
+          "resumiré",
+          "resumirás",
+          "resumirá",
+          "resumiremos",
+          "resumiréis",
+          "resumirán"
+        ],
+        "condicional": [
+          "resumiría",
+          "resumirías",
+          "resumiría",
+          "resumiríamos",
+          "resumiríais",
+          "resumirían"
+        ],
+        "subjuntivo": [
+          "resuma",
+          "resumas",
+          "resuma",
+          "resumamos",
+          "resumáis",
+          "resuman"
+        ],
+        "imperfecto de subjuntivo": [
+          "resumiera",
+          "resumieras",
+          "resumiera",
+          "resumiéramos",
+          "resumierais",
+          "resumieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera resumido",
+          "hubieras resumido",
+          "hubiera resumido",
+          "hubiéramos resumido",
+          "hubierais resumido",
+          "hubieran resumido"
+        ],
+        "condicional compuesto": [
+          "habría resumido",
+          "habrías resumido",
+          "habría resumido",
+          "habríamos resumido",
+          "habríais resumido",
+          "habrían resumido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.editar",
+      "conceptId": "es-b2-editar",
+      "word": "editar",
+      "vi": "biên tập, xuất bản",
+      "en": "to edit, publish",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Edita los vídeos de noche.",
+          "vi": "Anh dựng video ban đêm.",
+          "en": "He edits videos at night."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "edito",
+          "editas",
+          "edita",
+          "editamos",
+          "editáis",
+          "editan"
+        ],
+        "indefinido": [
+          "edité",
+          "editaste",
+          "editó",
+          "editamos",
+          "editasteis",
+          "editaron"
+        ],
+        "imperfecto": [
+          "editaba",
+          "editabas",
+          "editaba",
+          "editábamos",
+          "editabais",
+          "editaban"
+        ],
+        "perfecto": [
+          "he editado",
+          "has editado",
+          "ha editado",
+          "hemos editado",
+          "habéis editado",
+          "han editado"
+        ],
+        "futuro": [
+          "editaré",
+          "editarás",
+          "editará",
+          "editaremos",
+          "editaréis",
+          "editarán"
+        ],
+        "condicional": [
+          "editaría",
+          "editarías",
+          "editaría",
+          "editaríamos",
+          "editaríais",
+          "editarían"
+        ],
+        "subjuntivo": [
+          "edite",
+          "edites",
+          "edite",
+          "editemos",
+          "editéis",
+          "editen"
+        ],
+        "imperfecto de subjuntivo": [
+          "editara",
+          "editaras",
+          "editara",
+          "editáramos",
+          "editarais",
+          "editaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera editado",
+          "hubieras editado",
+          "hubiera editado",
+          "hubiéramos editado",
+          "hubierais editado",
+          "hubieran editado"
+        ],
+        "condicional compuesto": [
+          "habría editado",
+          "habrías editado",
+          "habría editado",
+          "habríamos editado",
+          "habríais editado",
+          "habrían editado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.influencer",
+      "conceptId": "es-b2-influencer",
+      "word": "influencer",
+      "vi": "người có ảnh hưởng",
+      "en": "influencer",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El influencer perdió seguidores.",
+          "vi": "Anh influencer mất người theo.",
+          "en": "The influencer lost followers."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.viral",
+      "conceptId": "es-b2-viral",
+      "word": "viral",
+      "vi": "lan truyền mạnh",
+      "en": "viral",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El vídeo se hizo viral.",
+          "vi": "Video lan truyền chóng mặt.",
+          "en": "The video went viral."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.contenido",
+      "conceptId": "zh-neirong",
+      "word": "contenido",
+      "vi": "nội dung",
+      "en": "content",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Crea contenido educativo.",
+          "vi": "Cô làm nội dung giáo dục.",
+          "en": "She creates educational content."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.plataforma",
+      "conceptId": "es-b2-plataforma",
+      "word": "plataforma",
+      "vi": "nền tảng",
+      "en": "platform",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Usan una plataforma nueva.",
+          "vi": "Họ dùng nền tảng mới.",
+          "en": "They use a new platform."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.perfil",
+      "conceptId": "es-b2-perfil",
+      "word": "perfil",
+      "vi": "trang cá nhân; hồ sơ",
+      "en": "profile",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tiene el perfil privado.",
+          "vi": "Trang của anh để riêng tư.",
+          "en": "His profile is private."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.credibilidad",
+      "conceptId": "es-b2-credibilidad",
+      "word": "credibilidad",
+      "vi": "độ tin cậy",
+      "en": "credibility",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El medio perdió credibilidad.",
+          "vi": "Cơ quan báo mất uy tín.",
+          "en": "The outlet lost credibility."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.difusion",
+      "conceptId": "es-b2-difusion",
+      "word": "difusión",
+      "vi": "sự lan truyền",
+      "en": "dissemination",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La noticia tuvo mucha difusión.",
+          "vi": "Tin được lan rộng.",
+          "en": "The story was widely circulated."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.anonimato",
+      "conceptId": "es-b2-anonimato",
+      "word": "anonimato",
+      "vi": "sự ẩn danh",
+      "en": "anonymity",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Pidió mantener el anonimato.",
+          "vi": "Người ấy xin giấu tên.",
+          "en": "He asked to remain anonymous."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.a-pie-de-calle",
+      "conceptId": "es-b2-a-pie-de-calle",
+      "word": "a pie de calle",
+      "vi": "ngay tại hiện trường",
+      "en": "on the street",
+      "pos": "phrase",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Informan a pie de calle.",
+          "vi": "Họ đưa tin ngay tại phố.",
+          "en": "They report from the street."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b2.g.estilo-indirecto-b2",
+      "title": {
+        "vi": "Câu gián tiếp: lùi thì",
+        "en": "Reported speech: backshift"
+      },
+      "pattern": "dijo que + imperfecto / pluscuamperfecto / condicional",
+      "explain": {
+        "vi": "Khi động từ dẫn ở quá khứ: presente → imperfecto, perfecto/indefinido → pluscuamperfecto, futuro → condicional.",
+        "en": "After a past reporting verb, tenses shift back."
+      },
+      "examples": [
+        {
+          "text": "\"Dimito.\" → Dijo que dimitía.",
+          "vi": "Ông nói ông từ chức.",
+          "en": "He said he was resigning."
+        },
+        {
+          "text": "\"Lo he visto.\" → Aseguró que lo había visto.",
+          "vi": "Anh quả quyết đã thấy.",
+          "en": "He insisted he had seen it."
+        },
+        {
+          "text": "\"Habrá cambios.\" → Anunció que habría cambios.",
+          "vi": "Bà thông báo sẽ có thay đổi.",
+          "en": "She announced there would be changes."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "\"Estoy bien.\" Dijo que",
+          "after": "bien.",
+          "answer": "estaba",
+          "options": [
+            "está",
+            "estaba",
+            "estuvo"
+          ],
+          "vi": "Nói rằng mình ổn.",
+          "en": "He said he was fine."
+        },
+        {
+          "type": "cloze",
+          "before": "\"Publicaremos el informe.\" Prometieron que lo",
+          "after": ".",
+          "answer": "publicarían",
+          "options": [
+            "publicarán",
+            "publicarían",
+            "publicaban"
+          ],
+          "vi": "Họ hứa sẽ công bố.",
+          "en": "They promised they would publish it."
+        },
+        {
+          "type": "cloze",
+          "before": "\"No recibí nada.\" Declaró que no",
+          "after": "nada.",
+          "answer": "había recibido",
+          "options": [
+            "ha recibido",
+            "había recibido",
+            "recibiría"
+          ],
+          "vi": "Khai rằng chưa nhận gì.",
+          "en": "He stated he had received nothing."
+        },
+        {
+          "type": "order",
+          "text": "El portavoz explicó que no tenían más datos.",
+          "vi": "Người phát ngôn nói không có thêm số liệu.",
+          "en": "The spokesperson explained they had no more data."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.segun-condicional",
+      "title": {
+        "vi": "Tin chưa xác nhận",
+        "en": "Unconfirmed information"
+      },
+      "pattern": "según… ; condicional de rumor; al parecer",
+      "explain": {
+        "vi": "Báo chí dùng condicional để đưa tin chưa kiểm chứng: \"Habría dos heridos\" = nghe nói có hai người bị thương.",
+        "en": "Journalists use the conditional for unverified reports."
+      },
+      "examples": [
+        {
+          "text": "Según fuentes oficiales, no hay heridos.",
+          "vi": "Theo nguồn chính thức, không ai bị thương.",
+          "en": "According to official sources, nobody is hurt."
+        },
+        {
+          "text": "El ministro estaría pensando en dimitir.",
+          "vi": "Nghe nói bộ trưởng đang tính từ chức.",
+          "en": "The minister is reportedly considering resigning."
+        },
+        {
+          "text": "Al parecer, el actor ya no vive en España.",
+          "vi": "Hình như diễn viên không còn ở Tây Ban Nha.",
+          "en": "Apparently the actor no longer lives in Spain."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "el diario, habrá huelga.",
+          "answer": "Según",
+          "options": [
+            "Segundo",
+            "Según",
+            "Siguiendo"
+          ],
+          "vi": "Theo tờ báo, sẽ có đình công.",
+          "en": "According to the paper, there will be a strike."
+        },
+        {
+          "type": "cloze",
+          "before": "Los detenidos",
+          "after": "tres, según rumores.",
+          "answer": "serían",
+          "options": [
+            "serían",
+            "sean",
+            "fueran"
+          ],
+          "vi": "Nghe đồn có ba người bị bắt.",
+          "en": "Rumour has it three were arrested."
+        },
+        {
+          "type": "cloze",
+          "before": "Al",
+          "after": ", el acuerdo está firmado.",
+          "answer": "parecer",
+          "options": [
+            "parecer",
+            "parece",
+            "parecido"
+          ],
+          "vi": "Hình như đã ký.",
+          "en": "Apparently the deal is signed."
+        },
+        {
+          "type": "order",
+          "text": "La empresa habría perdido millones.",
+          "vi": "Nghe nói công ty lỗ hàng triệu.",
+          "en": "The company has reportedly lost millions."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.sin-que",
+      "title": {
+        "vi": "sin que, antes de que, a no ser que",
+        "en": "Conjunctions that take the subjunctive"
+      },
+      "pattern": "sin que / antes de que / a no ser que / con tal de que + subjuntivo",
+      "explain": {
+        "vi": "Các liên từ này luôn đi với subjuntivo.",
+        "en": "These conjunctions always take the subjunctive."
+      },
+      "examples": [
+        {
+          "text": "La noticia se filtró sin que nadie lo supiera.",
+          "vi": "Tin rò mà không ai biết.",
+          "en": "The news leaked without anyone knowing."
+        },
+        {
+          "text": "Publícalo antes de que lo hagan otros.",
+          "vi": "Đăng trước khi người khác làm.",
+          "en": "Publish it before others do."
+        },
+        {
+          "text": "Iré, a no ser que llueva.",
+          "vi": "Tôi sẽ đi trừ khi mưa.",
+          "en": "I'll go unless it rains."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Salió sin que lo",
+          "after": "las cámaras.",
+          "answer": "vieran",
+          "options": [
+            "vieron",
+            "vieran",
+            "verían"
+          ],
+          "vi": "Anh ra mà máy quay không thấy.",
+          "en": "He left without the cameras seeing him."
+        },
+        {
+          "type": "cloze",
+          "before": "Llama antes de que",
+          "after": "la redacción.",
+          "answer": "cierren",
+          "options": [
+            "cierran",
+            "cierren",
+            "cerrar"
+          ],
+          "vi": "Gọi trước khi tòa soạn đóng.",
+          "en": "Ring before the newsroom closes."
+        },
+        {
+          "type": "cloze",
+          "before": "Hablaré con tal de que no",
+          "after": "mi nombre.",
+          "answer": "digan",
+          "options": [
+            "dicen",
+            "digan",
+            "dirán"
+          ],
+          "vi": "Tôi sẽ nói miễn không nêu tên.",
+          "en": "I'll talk as long as they don't name me."
+        },
+        {
+          "type": "order",
+          "text": "No publicarán nada a no ser que haya pruebas.",
+          "vi": "Họ không đăng trừ khi có bằng chứng.",
+          "en": "They will publish nothing unless there is proof."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b2.r.bulos",
+      "title": {
+        "vi": "Làm sao nhận ra tin giả",
+        "en": "Spotting fake news"
+      },
+      "lines": [
+        {
+          "text": "Antes de compartir una noticia, conviene comprobar quién la publica.",
+          "vi": "Trước khi chia sẻ tin, nên xem ai đăng.",
+          "en": "Before sharing a story, check who published it."
+        },
+        {
+          "text": "Los titulares muy alarmantes suelen buscar clics, no informar.",
+          "vi": "Tiêu đề quá giật gân thường để câu nhấp chứ không để đưa tin.",
+          "en": "Very alarming headlines usually want clicks rather than to inform."
+        },
+        {
+          "text": "Si ningún otro medio la recoge, es probable que sea falsa.",
+          "vi": "Nếu không báo nào khác đưa, có thể là giả.",
+          "en": "If no other outlet carries it, it is probably false."
+        },
+        {
+          "text": "Un lector crítico contrasta antes de que el bulo siga circulando.",
+          "vi": "Người đọc tỉnh táo kiểm chứng trước khi tin đồn lan tiếp.",
+          "en": "A critical reader checks before the hoax spreads further."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Nên kiểm tra gì trước tiên?",
+            "en": "What should you check first?"
+          },
+          "options": [
+            {
+              "vi": "Ai đăng tin",
+              "en": "Who published it"
+            },
+            {
+              "vi": "Số lượt thích",
+              "en": "The number of likes"
+            },
+            {
+              "vi": "Độ dài bài",
+              "en": "The length"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Dấu hiệu nào đáng ngờ?",
+            "en": "What is a warning sign?"
+          },
+          "options": [
+            {
+              "vi": "Không báo nào khác đưa",
+              "en": "No other outlet carries it"
+            },
+            {
+              "vi": "Có ảnh",
+              "en": "It has a photo"
+            },
+            {
+              "vi": "Bài ngắn",
+              "en": "It is short"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

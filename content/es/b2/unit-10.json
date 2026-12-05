@@ -1,0 +1,2149 @@
+{
+  "id": "es.b2.u10",
+  "lang": "es",
+  "level": "B2",
+  "unit": 10,
+  "title": {
+    "vi": "Văn học và điện ảnh",
+    "en": "Literature and cinema"
+  },
+  "words": [
+    {
+      "id": "es.b2.relato",
+      "conceptId": "es-b2-relato",
+      "word": "relato",
+      "vi": "truyện kể",
+      "en": "story, account",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un relato breve.",
+          "vi": "Một truyện ngắn gọn.",
+          "en": "It's a short story."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.ensayo",
+      "conceptId": "es-b2-ensayo",
+      "word": "ensayo",
+      "vi": "tiểu luận; buổi tập",
+      "en": "essay; rehearsal",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Publicó un ensayo sobre la memoria.",
+          "vi": "Ông in tiểu luận về ký ức.",
+          "en": "He published an essay on memory."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.autobiografia",
+      "conceptId": "es-b2-autobiografia",
+      "word": "autobiografía",
+      "vi": "tự truyện",
+      "en": "autobiography",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Escribe su autobiografía.",
+          "vi": "Bà đang viết tự truyện.",
+          "en": "She is writing her autobiography."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.trama",
+      "conceptId": "es-b2-trama",
+      "word": "trama",
+      "vi": "cốt truyện",
+      "en": "plot",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La trama es compleja.",
+          "vi": "Cốt truyện phức tạp.",
+          "en": "The plot is complex."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.desenlace",
+      "conceptId": "es-b2-desenlace",
+      "word": "desenlace",
+      "vi": "đoạn kết",
+      "en": "ending, outcome",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No cuentes el desenlace.",
+          "vi": "Đừng tiết lộ kết.",
+          "en": "Don't give away the ending."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.narrador",
+      "conceptId": "es-b2-narrador",
+      "word": "narrador",
+      "vi": "người kể chuyện",
+      "en": "narrator",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El narrador es un niño.",
+          "vi": "Người kể là một cậu bé.",
+          "en": "The narrator is a child."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.capitulo",
+      "conceptId": "es-b2-capitulo",
+      "word": "capítulo",
+      "vi": "chương; tập phim",
+      "en": "chapter, episode",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Me falta un capítulo.",
+          "vi": "Tôi còn một chương.",
+          "en": "I have one chapter to go."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.verso",
+      "conceptId": "es-b2-verso",
+      "word": "verso",
+      "vi": "câu thơ",
+      "en": "line of verse",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Recuerdo ese verso.",
+          "vi": "Tôi nhớ câu thơ ấy.",
+          "en": "I remember that line."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.estrofa",
+      "conceptId": "es-b2-estrofa",
+      "word": "estrofa",
+      "vi": "khổ thơ",
+      "en": "stanza",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El poema tiene tres estrofas.",
+          "vi": "Bài thơ ba khổ.",
+          "en": "The poem has three stanzas."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.rima",
+      "conceptId": "es-b2-rima",
+      "word": "rima",
+      "vi": "vần",
+      "en": "rhyme",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La rima es asonante.",
+          "vi": "Vần lỏng.",
+          "en": "The rhyme is assonant."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.metafora",
+      "conceptId": "es-b2-metafora",
+      "word": "metáfora",
+      "vi": "ẩn dụ",
+      "en": "metaphor",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Usa una metáfora bonita.",
+          "vi": "Dùng ẩn dụ đẹp.",
+          "en": "It uses a lovely metaphor."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.ironia",
+      "conceptId": "es-b2-ironia",
+      "word": "ironía",
+      "vi": "sự mỉa mai",
+      "en": "irony",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Lo dijo con ironía.",
+          "vi": "Anh nói mỉa.",
+          "en": "He said it ironically."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.estilo",
+      "conceptId": "es-b2-estilo",
+      "word": "estilo",
+      "vi": "phong cách",
+      "en": "style",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Su estilo es sencillo.",
+          "vi": "Văn phong giản dị.",
+          "en": "Her style is plain."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.prologo",
+      "conceptId": "es-b2-prologo",
+      "word": "prólogo",
+      "vi": "lời tựa",
+      "en": "prologue",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El prólogo es de otro autor.",
+          "vi": "Lời tựa do người khác viết.",
+          "en": "The prologue is by another author."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.dramaturgo",
+      "conceptId": "es-b2-dramaturgo",
+      "word": "dramaturgo",
+      "vi": "nhà viết kịch",
+      "en": "playwright",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Lorca fue poeta y dramaturgo.",
+          "vi": "Lorca là nhà thơ và viết kịch.",
+          "en": "Lorca was a poet and playwright."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.guionista",
+      "conceptId": "es-b2-guionista",
+      "word": "guionista",
+      "vi": "biên kịch",
+      "en": "screenwriter",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La guionista ganó un premio.",
+          "vi": "Biên kịch đoạt giải.",
+          "en": "The screenwriter won a prize."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.telon",
+      "conceptId": "es-b2-telon",
+      "word": "telón",
+      "vi": "màn sân khấu",
+      "en": "stage curtain",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Cayó el telón.",
+          "vi": "Màn hạ.",
+          "en": "The curtain fell."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.butaca",
+      "conceptId": "es-b2-butaca",
+      "word": "butaca",
+      "vi": "ghế xem hát; ghế bành",
+      "en": "theatre seat, armchair",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tenemos butacas en la fila tres.",
+          "vi": "Chúng tôi ngồi hàng ba.",
+          "en": "We have seats in row three."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.rodaje",
+      "conceptId": "es-b2-rodaje",
+      "word": "rodaje",
+      "vi": "quá trình quay phim",
+      "en": "filming",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El rodaje duró dos meses.",
+          "vi": "Quay hai tháng.",
+          "en": "Filming took two months."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.plano",
+      "conceptId": "es-b2-plano",
+      "word": "plano",
+      "vi": "cảnh quay; bản đồ",
+      "en": "shot; floor plan",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El primer plano es precioso.",
+          "vi": "Cảnh cận đầu tiên đẹp.",
+          "en": "The opening close-up is beautiful."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.cineasta",
+      "conceptId": "es-b2-cineasta",
+      "word": "cineasta",
+      "vi": "nhà làm phim",
+      "en": "filmmaker",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es una cineasta joven.",
+          "vi": "Cô là đạo diễn trẻ.",
+          "en": "She is a young filmmaker."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.largometraje",
+      "conceptId": "es-b2-largometraje",
+      "word": "largometraje",
+      "vi": "phim dài",
+      "en": "feature film",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es su primer largometraje.",
+          "vi": "Phim dài đầu tay.",
+          "en": "It is his first feature."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.cortometraje",
+      "conceptId": "es-b2-cortometraje",
+      "word": "cortometraje",
+      "vi": "phim ngắn",
+      "en": "short film",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Rodaron un cortometraje.",
+          "vi": "Họ quay phim ngắn.",
+          "en": "They shot a short film."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.banda-sonora",
+      "conceptId": "es-b2-banda-sonora",
+      "word": "banda sonora",
+      "vi": "nhạc phim",
+      "en": "soundtrack",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La banda sonora es inolvidable.",
+          "vi": "Nhạc phim khó quên.",
+          "en": "The soundtrack is unforgettable."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.resenya",
+      "conceptId": "es-b2-resenya",
+      "word": "reseña",
+      "vi": "bài điểm sách, phim",
+      "en": "review",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Leí una reseña positiva.",
+          "vi": "Tôi đọc bài khen.",
+          "en": "I read a positive review."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.galardon",
+      "conceptId": "es-b2-galardon",
+      "word": "galardón",
+      "vi": "giải thưởng",
+      "en": "award",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Recibió un galardón.",
+          "vi": "Anh được trao giải.",
+          "en": "He received an award."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.premiar",
+      "conceptId": "es-b2-premiar",
+      "word": "premiar",
+      "vi": "trao giải",
+      "en": "to award",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Premiaron su primera novela.",
+          "vi": "Tiểu thuyết đầu tay được giải.",
+          "en": "Her first novel won a prize."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "premio",
+          "premias",
+          "premia",
+          "premiamos",
+          "premiáis",
+          "premian"
+        ],
+        "indefinido": [
+          "premié",
+          "premiaste",
+          "premió",
+          "premiamos",
+          "premiasteis",
+          "premiaron"
+        ],
+        "imperfecto": [
+          "premiaba",
+          "premiabas",
+          "premiaba",
+          "premiábamos",
+          "premiabais",
+          "premiaban"
+        ],
+        "perfecto": [
+          "he premiado",
+          "has premiado",
+          "ha premiado",
+          "hemos premiado",
+          "habéis premiado",
+          "han premiado"
+        ],
+        "futuro": [
+          "premiaré",
+          "premiarás",
+          "premiará",
+          "premiaremos",
+          "premiaréis",
+          "premiarán"
+        ],
+        "condicional": [
+          "premiaría",
+          "premiarías",
+          "premiaría",
+          "premiaríamos",
+          "premiaríais",
+          "premiarían"
+        ],
+        "subjuntivo": [
+          "premie",
+          "premies",
+          "premie",
+          "premiemos",
+          "premiéis",
+          "premien"
+        ],
+        "imperfecto de subjuntivo": [
+          "premiara",
+          "premiaras",
+          "premiara",
+          "premiáramos",
+          "premiarais",
+          "premiaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera premiado",
+          "hubieras premiado",
+          "hubiera premiado",
+          "hubiéramos premiado",
+          "hubierais premiado",
+          "hubieran premiado"
+        ],
+        "condicional compuesto": [
+          "habría premiado",
+          "habrías premiado",
+          "habría premiado",
+          "habríamos premiado",
+          "habríais premiado",
+          "habrían premiado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.narrar",
+      "conceptId": "es-b2-narrar",
+      "word": "narrar",
+      "vi": "kể, tường thuật",
+      "en": "to narrate",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La novela narra una huida.",
+          "vi": "Truyện kể một cuộc trốn chạy.",
+          "en": "The novel tells of an escape."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "narro",
+          "narras",
+          "narra",
+          "narramos",
+          "narráis",
+          "narran"
+        ],
+        "indefinido": [
+          "narré",
+          "narraste",
+          "narró",
+          "narramos",
+          "narrasteis",
+          "narraron"
+        ],
+        "imperfecto": [
+          "narraba",
+          "narrabas",
+          "narraba",
+          "narrábamos",
+          "narrabais",
+          "narraban"
+        ],
+        "perfecto": [
+          "he narrado",
+          "has narrado",
+          "ha narrado",
+          "hemos narrado",
+          "habéis narrado",
+          "han narrado"
+        ],
+        "futuro": [
+          "narraré",
+          "narrarás",
+          "narrará",
+          "narraremos",
+          "narraréis",
+          "narrarán"
+        ],
+        "condicional": [
+          "narraría",
+          "narrarías",
+          "narraría",
+          "narraríamos",
+          "narraríais",
+          "narrarían"
+        ],
+        "subjuntivo": [
+          "narre",
+          "narres",
+          "narre",
+          "narremos",
+          "narréis",
+          "narren"
+        ],
+        "imperfecto de subjuntivo": [
+          "narrara",
+          "narraras",
+          "narrara",
+          "narráramos",
+          "narrarais",
+          "narraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera narrado",
+          "hubieras narrado",
+          "hubiera narrado",
+          "hubiéramos narrado",
+          "hubierais narrado",
+          "hubieran narrado"
+        ],
+        "condicional compuesto": [
+          "habría narrado",
+          "habrías narrado",
+          "habría narrado",
+          "habríamos narrado",
+          "habríais narrado",
+          "habrían narrado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.relatar",
+      "conceptId": "es-b2-relatar",
+      "word": "relatar",
+      "vi": "thuật lại",
+      "en": "to recount",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Relató lo que vio.",
+          "vi": "Anh thuật lại điều đã thấy.",
+          "en": "He recounted what he saw."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "relato",
+          "relatas",
+          "relata",
+          "relatamos",
+          "relatáis",
+          "relatan"
+        ],
+        "indefinido": [
+          "relaté",
+          "relataste",
+          "relató",
+          "relatamos",
+          "relatasteis",
+          "relataron"
+        ],
+        "imperfecto": [
+          "relataba",
+          "relatabas",
+          "relataba",
+          "relatábamos",
+          "relatabais",
+          "relataban"
+        ],
+        "perfecto": [
+          "he relatado",
+          "has relatado",
+          "ha relatado",
+          "hemos relatado",
+          "habéis relatado",
+          "han relatado"
+        ],
+        "futuro": [
+          "relataré",
+          "relatarás",
+          "relatará",
+          "relataremos",
+          "relataréis",
+          "relatarán"
+        ],
+        "condicional": [
+          "relataría",
+          "relatarías",
+          "relataría",
+          "relataríamos",
+          "relataríais",
+          "relatarían"
+        ],
+        "subjuntivo": [
+          "relate",
+          "relates",
+          "relate",
+          "relatemos",
+          "relatéis",
+          "relaten"
+        ],
+        "imperfecto de subjuntivo": [
+          "relatara",
+          "relataras",
+          "relatara",
+          "relatáramos",
+          "relatarais",
+          "relataran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera relatado",
+          "hubieras relatado",
+          "hubiera relatado",
+          "hubiéramos relatado",
+          "hubierais relatado",
+          "hubieran relatado"
+        ],
+        "condicional compuesto": [
+          "habría relatado",
+          "habrías relatado",
+          "habría relatado",
+          "habríamos relatado",
+          "habríais relatado",
+          "habrían relatado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.ambientar",
+      "conceptId": "es-b2-ambientar",
+      "word": "ambientar",
+      "vi": "đặt bối cảnh",
+      "en": "to set (a story)",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Ambientó la historia en Sevilla.",
+          "vi": "Đặt truyện ở Sevilla.",
+          "en": "He set the story in Seville."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "ambiento",
+          "ambientas",
+          "ambienta",
+          "ambientamos",
+          "ambientáis",
+          "ambientan"
+        ],
+        "indefinido": [
+          "ambienté",
+          "ambientaste",
+          "ambientó",
+          "ambientamos",
+          "ambientasteis",
+          "ambientaron"
+        ],
+        "imperfecto": [
+          "ambientaba",
+          "ambientabas",
+          "ambientaba",
+          "ambientábamos",
+          "ambientabais",
+          "ambientaban"
+        ],
+        "perfecto": [
+          "he ambientado",
+          "has ambientado",
+          "ha ambientado",
+          "hemos ambientado",
+          "habéis ambientado",
+          "han ambientado"
+        ],
+        "futuro": [
+          "ambientaré",
+          "ambientarás",
+          "ambientará",
+          "ambientaremos",
+          "ambientaréis",
+          "ambientarán"
+        ],
+        "condicional": [
+          "ambientaría",
+          "ambientarías",
+          "ambientaría",
+          "ambientaríamos",
+          "ambientaríais",
+          "ambientarían"
+        ],
+        "subjuntivo": [
+          "ambiente",
+          "ambientes",
+          "ambiente",
+          "ambientemos",
+          "ambientéis",
+          "ambienten"
+        ],
+        "imperfecto de subjuntivo": [
+          "ambientara",
+          "ambientaras",
+          "ambientara",
+          "ambientáramos",
+          "ambientarais",
+          "ambientaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera ambientado",
+          "hubieras ambientado",
+          "hubiera ambientado",
+          "hubiéramos ambientado",
+          "hubierais ambientado",
+          "hubieran ambientado"
+        ],
+        "condicional compuesto": [
+          "habría ambientado",
+          "habrías ambientado",
+          "habría ambientado",
+          "habríamos ambientado",
+          "habríais ambientado",
+          "habrían ambientado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.adaptar",
+      "conceptId": "zh-shiying",
+      "word": "adaptar",
+      "vi": "chuyển thể; thích ứng",
+      "en": "to adapt",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Adaptaron la obra al cine.",
+          "vi": "Họ chuyển kịch thành phim.",
+          "en": "They adapted the play for the screen."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "adapto",
+          "adaptas",
+          "adapta",
+          "adaptamos",
+          "adaptáis",
+          "adaptan"
+        ],
+        "indefinido": [
+          "adapté",
+          "adaptaste",
+          "adaptó",
+          "adaptamos",
+          "adaptasteis",
+          "adaptaron"
+        ],
+        "imperfecto": [
+          "adaptaba",
+          "adaptabas",
+          "adaptaba",
+          "adaptábamos",
+          "adaptabais",
+          "adaptaban"
+        ],
+        "perfecto": [
+          "he adaptado",
+          "has adaptado",
+          "ha adaptado",
+          "hemos adaptado",
+          "habéis adaptado",
+          "han adaptado"
+        ],
+        "futuro": [
+          "adaptaré",
+          "adaptarás",
+          "adaptará",
+          "adaptaremos",
+          "adaptaréis",
+          "adaptarán"
+        ],
+        "condicional": [
+          "adaptaría",
+          "adaptarías",
+          "adaptaría",
+          "adaptaríamos",
+          "adaptaríais",
+          "adaptarían"
+        ],
+        "subjuntivo": [
+          "adapte",
+          "adaptes",
+          "adapte",
+          "adaptemos",
+          "adaptéis",
+          "adapten"
+        ],
+        "imperfecto de subjuntivo": [
+          "adaptara",
+          "adaptaras",
+          "adaptara",
+          "adaptáramos",
+          "adaptarais",
+          "adaptaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera adaptado",
+          "hubieras adaptado",
+          "hubiera adaptado",
+          "hubiéramos adaptado",
+          "hubierais adaptado",
+          "hubieran adaptado"
+        ],
+        "condicional compuesto": [
+          "habría adaptado",
+          "habrías adaptado",
+          "habría adaptado",
+          "habríamos adaptado",
+          "habríais adaptado",
+          "habrían adaptado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.aplaudir",
+      "conceptId": "es-b2-aplaudir",
+      "word": "aplaudir",
+      "vi": "vỗ tay",
+      "en": "to applaud",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El público aplaudió de pie.",
+          "vi": "Khán giả đứng vỗ tay.",
+          "en": "The audience gave a standing ovation."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "aplaudo",
+          "aplaudes",
+          "aplaude",
+          "aplaudimos",
+          "aplaudís",
+          "aplauden"
+        ],
+        "indefinido": [
+          "aplaudí",
+          "aplaudiste",
+          "aplaudió",
+          "aplaudimos",
+          "aplaudisteis",
+          "aplaudieron"
+        ],
+        "imperfecto": [
+          "aplaudía",
+          "aplaudías",
+          "aplaudía",
+          "aplaudíamos",
+          "aplaudíais",
+          "aplaudían"
+        ],
+        "perfecto": [
+          "he aplaudido",
+          "has aplaudido",
+          "ha aplaudido",
+          "hemos aplaudido",
+          "habéis aplaudido",
+          "han aplaudido"
+        ],
+        "futuro": [
+          "aplaudiré",
+          "aplaudirás",
+          "aplaudirá",
+          "aplaudiremos",
+          "aplaudiréis",
+          "aplaudirán"
+        ],
+        "condicional": [
+          "aplaudiría",
+          "aplaudirías",
+          "aplaudiría",
+          "aplaudiríamos",
+          "aplaudiríais",
+          "aplaudirían"
+        ],
+        "subjuntivo": [
+          "aplauda",
+          "aplaudas",
+          "aplauda",
+          "aplaudamos",
+          "aplaudáis",
+          "aplaudan"
+        ],
+        "imperfecto de subjuntivo": [
+          "aplaudiera",
+          "aplaudieras",
+          "aplaudiera",
+          "aplaudiéramos",
+          "aplaudierais",
+          "aplaudieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera aplaudido",
+          "hubieras aplaudido",
+          "hubiera aplaudido",
+          "hubiéramos aplaudido",
+          "hubierais aplaudido",
+          "hubieran aplaudido"
+        ],
+        "condicional compuesto": [
+          "habría aplaudido",
+          "habrías aplaudido",
+          "habría aplaudido",
+          "habríamos aplaudido",
+          "habríais aplaudido",
+          "habrían aplaudido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.abuchear",
+      "conceptId": "es-b2-abuchear",
+      "word": "abuchear",
+      "vi": "la ó",
+      "en": "to boo",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Abuchearon al director.",
+          "vi": "Họ la ó đạo diễn.",
+          "en": "They booed the director."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "abucheo",
+          "abucheas",
+          "abuchea",
+          "abucheamos",
+          "abucheáis",
+          "abuchean"
+        ],
+        "indefinido": [
+          "abucheé",
+          "abucheaste",
+          "abucheó",
+          "abucheamos",
+          "abucheasteis",
+          "abuchearon"
+        ],
+        "imperfecto": [
+          "abucheaba",
+          "abucheabas",
+          "abucheaba",
+          "abucheábamos",
+          "abucheabais",
+          "abucheaban"
+        ],
+        "perfecto": [
+          "he abucheado",
+          "has abucheado",
+          "ha abucheado",
+          "hemos abucheado",
+          "habéis abucheado",
+          "han abucheado"
+        ],
+        "futuro": [
+          "abuchearé",
+          "abuchearás",
+          "abucheará",
+          "abuchearemos",
+          "abuchearéis",
+          "abuchearán"
+        ],
+        "condicional": [
+          "abuchearía",
+          "abuchearías",
+          "abuchearía",
+          "abuchearíamos",
+          "abuchearíais",
+          "abuchearían"
+        ],
+        "subjuntivo": [
+          "abuchee",
+          "abuchees",
+          "abuchee",
+          "abucheemos",
+          "abucheéis",
+          "abucheen"
+        ],
+        "imperfecto de subjuntivo": [
+          "abucheara",
+          "abuchearas",
+          "abucheara",
+          "abucheáramos",
+          "abuchearais",
+          "abuchearan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera abucheado",
+          "hubieras abucheado",
+          "hubiera abucheado",
+          "hubiéramos abucheado",
+          "hubierais abucheado",
+          "hubieran abucheado"
+        ],
+        "condicional compuesto": [
+          "habría abucheado",
+          "habrías abucheado",
+          "habría abucheado",
+          "habríamos abucheado",
+          "habríais abucheado",
+          "habrían abucheado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.conmover",
+      "conceptId": "es-b2-conmover",
+      "word": "conmover",
+      "vi": "làm xúc động",
+      "en": "to move (emotionally)",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El final me conmovió.",
+          "vi": "Đoạn kết làm tôi xúc động.",
+          "en": "The ending moved me."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "conmuevo",
+          "conmueves",
+          "conmueve",
+          "conmovemos",
+          "conmovéis",
+          "conmueven"
+        ],
+        "indefinido": [
+          "conmoví",
+          "conmoviste",
+          "conmovió",
+          "conmovimos",
+          "conmovisteis",
+          "conmovieron"
+        ],
+        "imperfecto": [
+          "conmovía",
+          "conmovías",
+          "conmovía",
+          "conmovíamos",
+          "conmovíais",
+          "conmovían"
+        ],
+        "perfecto": [
+          "he conmovido",
+          "has conmovido",
+          "ha conmovido",
+          "hemos conmovido",
+          "habéis conmovido",
+          "han conmovido"
+        ],
+        "futuro": [
+          "conmoveré",
+          "conmoverás",
+          "conmoverá",
+          "conmoveremos",
+          "conmoveréis",
+          "conmoverán"
+        ],
+        "condicional": [
+          "conmovería",
+          "conmoverías",
+          "conmovería",
+          "conmoveríamos",
+          "conmoveríais",
+          "conmoverían"
+        ],
+        "subjuntivo": [
+          "conmueva",
+          "conmuevas",
+          "conmueva",
+          "conmovamos",
+          "conmováis",
+          "conmuevan"
+        ],
+        "imperfecto de subjuntivo": [
+          "conmoviera",
+          "conmovieras",
+          "conmoviera",
+          "conmoviéramos",
+          "conmovierais",
+          "conmovieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera conmovido",
+          "hubieras conmovido",
+          "hubiera conmovido",
+          "hubiéramos conmovido",
+          "hubierais conmovido",
+          "hubieran conmovido"
+        ],
+        "condicional compuesto": [
+          "habría conmovido",
+          "habrías conmovido",
+          "habría conmovido",
+          "habríamos conmovido",
+          "habríais conmovido",
+          "habrían conmovido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.aburrir",
+      "conceptId": "es-b2-aburrir",
+      "word": "aburrir",
+      "vi": "làm chán",
+      "en": "to bore",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La película me aburrió.",
+          "vi": "Phim làm tôi chán.",
+          "en": "The film bored me."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "aburro",
+          "aburres",
+          "aburre",
+          "aburrimos",
+          "aburrís",
+          "aburren"
+        ],
+        "indefinido": [
+          "aburrí",
+          "aburriste",
+          "aburrió",
+          "aburrimos",
+          "aburristeis",
+          "aburrieron"
+        ],
+        "imperfecto": [
+          "aburría",
+          "aburrías",
+          "aburría",
+          "aburríamos",
+          "aburríais",
+          "aburrían"
+        ],
+        "perfecto": [
+          "he aburrido",
+          "has aburrido",
+          "ha aburrido",
+          "hemos aburrido",
+          "habéis aburrido",
+          "han aburrido"
+        ],
+        "futuro": [
+          "aburriré",
+          "aburrirás",
+          "aburrirá",
+          "aburriremos",
+          "aburriréis",
+          "aburrirán"
+        ],
+        "condicional": [
+          "aburriría",
+          "aburrirías",
+          "aburriría",
+          "aburriríamos",
+          "aburriríais",
+          "aburrirían"
+        ],
+        "subjuntivo": [
+          "aburra",
+          "aburras",
+          "aburra",
+          "aburramos",
+          "aburráis",
+          "aburran"
+        ],
+        "imperfecto de subjuntivo": [
+          "aburriera",
+          "aburrieras",
+          "aburriera",
+          "aburriéramos",
+          "aburrierais",
+          "aburrieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera aburrido",
+          "hubieras aburrido",
+          "hubiera aburrido",
+          "hubiéramos aburrido",
+          "hubierais aburrido",
+          "hubieran aburrido"
+        ],
+        "condicional compuesto": [
+          "habría aburrido",
+          "habrías aburrido",
+          "habría aburrido",
+          "habríamos aburrido",
+          "habríais aburrido",
+          "habrían aburrido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.entretener",
+      "conceptId": "es-b2-entretener",
+      "word": "entretener",
+      "vi": "giải trí; làm mất thời giờ",
+      "en": "to entertain",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La serie entretiene mucho.",
+          "vi": "Phim bộ giải trí tốt.",
+          "en": "The series is very entertaining."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "entretengo",
+          "entretienes",
+          "entretiene",
+          "entretenemos",
+          "entretenéis",
+          "entretienen"
+        ],
+        "indefinido": [
+          "entretuve",
+          "entretuviste",
+          "entretuvo",
+          "entretuvimos",
+          "entretuvisteis",
+          "entretuvieron"
+        ],
+        "imperfecto": [
+          "entretenía",
+          "entretenías",
+          "entretenía",
+          "entreteníamos",
+          "entreteníais",
+          "entretenían"
+        ],
+        "perfecto": [
+          "he entretenido",
+          "has entretenido",
+          "ha entretenido",
+          "hemos entretenido",
+          "habéis entretenido",
+          "han entretenido"
+        ],
+        "futuro": [
+          "entretendré",
+          "entretendrás",
+          "entretendrá",
+          "entretendremos",
+          "entretendréis",
+          "entretendrán"
+        ],
+        "condicional": [
+          "entretendría",
+          "entretendrías",
+          "entretendría",
+          "entretendríamos",
+          "entretendríais",
+          "entretendrían"
+        ],
+        "subjuntivo": [
+          "entretenga",
+          "entretengas",
+          "entretenga",
+          "entretengamos",
+          "entretengáis",
+          "entretengan"
+        ],
+        "imperfecto de subjuntivo": [
+          "entretuviera",
+          "entretuvieras",
+          "entretuviera",
+          "entretuviéramos",
+          "entretuvierais",
+          "entretuvieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera entretenido",
+          "hubieras entretenido",
+          "hubiera entretenido",
+          "hubiéramos entretenido",
+          "hubierais entretenido",
+          "hubieran entretenido"
+        ],
+        "condicional compuesto": [
+          "habría entretenido",
+          "habrías entretenido",
+          "habría entretenido",
+          "habríamos entretenido",
+          "habríais entretenido",
+          "habrían entretenido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.cautivar",
+      "conceptId": "es-b2-cautivar",
+      "word": "cautivar",
+      "vi": "mê hoặc",
+      "en": "to captivate",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Su voz cautivó al público.",
+          "vi": "Giọng hát mê hoặc khán giả.",
+          "en": "Her voice captivated the audience."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "cautivo",
+          "cautivas",
+          "cautiva",
+          "cautivamos",
+          "cautiváis",
+          "cautivan"
+        ],
+        "indefinido": [
+          "cautivé",
+          "cautivaste",
+          "cautivó",
+          "cautivamos",
+          "cautivasteis",
+          "cautivaron"
+        ],
+        "imperfecto": [
+          "cautivaba",
+          "cautivabas",
+          "cautivaba",
+          "cautivábamos",
+          "cautivabais",
+          "cautivaban"
+        ],
+        "perfecto": [
+          "he cautivado",
+          "has cautivado",
+          "ha cautivado",
+          "hemos cautivado",
+          "habéis cautivado",
+          "han cautivado"
+        ],
+        "futuro": [
+          "cautivaré",
+          "cautivarás",
+          "cautivará",
+          "cautivaremos",
+          "cautivaréis",
+          "cautivarán"
+        ],
+        "condicional": [
+          "cautivaría",
+          "cautivarías",
+          "cautivaría",
+          "cautivaríamos",
+          "cautivaríais",
+          "cautivarían"
+        ],
+        "subjuntivo": [
+          "cautive",
+          "cautives",
+          "cautive",
+          "cautivemos",
+          "cautivéis",
+          "cautiven"
+        ],
+        "imperfecto de subjuntivo": [
+          "cautivara",
+          "cautivaras",
+          "cautivara",
+          "cautiváramos",
+          "cautivarais",
+          "cautivaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera cautivado",
+          "hubieras cautivado",
+          "hubiera cautivado",
+          "hubiéramos cautivado",
+          "hubierais cautivado",
+          "hubieran cautivado"
+        ],
+        "condicional compuesto": [
+          "habría cautivado",
+          "habrías cautivado",
+          "habría cautivado",
+          "habríamos cautivado",
+          "habríais cautivado",
+          "habrían cautivado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.enganchar",
+      "conceptId": "es-b2-enganchar",
+      "word": "enganchar",
+      "vi": "cuốn hút; móc",
+      "en": "to hook",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El libro engancha desde el principio.",
+          "vi": "Sách cuốn ngay từ đầu.",
+          "en": "The book hooks you from the start."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "engancho",
+          "enganchas",
+          "engancha",
+          "enganchamos",
+          "engancháis",
+          "enganchan"
+        ],
+        "indefinido": [
+          "enganché",
+          "enganchaste",
+          "enganchó",
+          "enganchamos",
+          "enganchasteis",
+          "engancharon"
+        ],
+        "imperfecto": [
+          "enganchaba",
+          "enganchabas",
+          "enganchaba",
+          "enganchábamos",
+          "enganchabais",
+          "enganchaban"
+        ],
+        "perfecto": [
+          "he enganchado",
+          "has enganchado",
+          "ha enganchado",
+          "hemos enganchado",
+          "habéis enganchado",
+          "han enganchado"
+        ],
+        "futuro": [
+          "engancharé",
+          "engancharás",
+          "enganchará",
+          "engancharemos",
+          "engancharéis",
+          "engancharán"
+        ],
+        "condicional": [
+          "engancharía",
+          "engancharías",
+          "engancharía",
+          "engancharíamos",
+          "engancharíais",
+          "engancharían"
+        ],
+        "subjuntivo": [
+          "enganche",
+          "enganches",
+          "enganche",
+          "enganchemos",
+          "enganchéis",
+          "enganchen"
+        ],
+        "imperfecto de subjuntivo": [
+          "enganchara",
+          "engancharas",
+          "enganchara",
+          "engancháramos",
+          "engancharais",
+          "engancharan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera enganchado",
+          "hubieras enganchado",
+          "hubiera enganchado",
+          "hubiéramos enganchado",
+          "hubierais enganchado",
+          "hubieran enganchado"
+        ],
+        "condicional compuesto": [
+          "habría enganchado",
+          "habrías enganchado",
+          "habría enganchado",
+          "habríamos enganchado",
+          "habríais enganchado",
+          "habrían enganchado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.conmovedor",
+      "conceptId": "es-b2-conmovedor",
+      "word": "conmovedor",
+      "vi": "cảm động",
+      "en": "moving",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es una historia conmovedora.",
+          "vi": "Câu chuyện cảm động.",
+          "en": "It's a moving story."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.entretenido",
+      "conceptId": "es-b2-entretenido",
+      "word": "entretenido",
+      "vi": "thú vị, vui",
+      "en": "entertaining",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Fue una tarde entretenida.",
+          "vi": "Buổi chiều vui.",
+          "en": "It was an entertaining afternoon."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.apasionante",
+      "conceptId": "es-b2-apasionante",
+      "word": "apasionante",
+      "vi": "hấp dẫn mê say",
+      "en": "thrilling",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El argumento es apasionante.",
+          "vi": "Cốt truyện hấp dẫn.",
+          "en": "The plot is thrilling."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.previsible",
+      "conceptId": "es-b2-previsible",
+      "word": "previsible",
+      "vi": "dễ đoán",
+      "en": "predictable",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El final era previsible.",
+          "vi": "Kết dễ đoán.",
+          "en": "The ending was predictable."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.verosimil",
+      "conceptId": "es-b2-verosimil",
+      "word": "verosímil",
+      "vi": "hợp lý, như thật",
+      "en": "believable",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El personaje no es verosímil.",
+          "vi": "Nhân vật không thuyết phục.",
+          "en": "The character isn't believable."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.bibliofilo",
+      "conceptId": "es-b2-bibliofilo",
+      "word": "bibliófilo",
+      "vi": "người mê sách",
+      "en": "book lover",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Mi tío es un bibliófilo.",
+          "vi": "Chú tôi mê sách.",
+          "en": "My uncle is a bibliophile."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.exito-de-ventas",
+      "conceptId": "es-b2-exito-de-ventas",
+      "word": "éxito de ventas",
+      "vi": "sách bán chạy",
+      "en": "best-seller",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Su novela fue un éxito de ventas.",
+          "vi": "Truyện anh bán chạy.",
+          "en": "His novel was a best-seller."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.ficcion",
+      "conceptId": "es-b2-ficcion",
+      "word": "ficción",
+      "vi": "hư cấu",
+      "en": "fiction",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Prefiero la ficción.",
+          "vi": "Tôi thích hư cấu.",
+          "en": "I prefer fiction."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.intriga",
+      "conceptId": "es-b2-intriga",
+      "word": "intriga",
+      "vi": "sự hồi hộp, âm mưu",
+      "en": "suspense, intrigue",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La intriga se mantiene hasta el final.",
+          "vi": "Hồi hộp đến phút cuối.",
+          "en": "The suspense lasts to the end."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b2.g.valorar-obra",
+      "title": {
+        "vi": "Nhận xét tác phẩm",
+        "en": "Reviewing a work"
+      },
+      "pattern": "me ha parecido + adj; lo que más me ha gustado es…; me sorprendió que + subj",
+      "explain": {
+        "vi": "Nêu cảm nhận về phim, sách. Sau \"me sorprendió que\" dùng subjuntivo quá khứ.",
+        "en": "Useful frames for reviews; emotion verbs take the subjunctive."
+      },
+      "examples": [
+        {
+          "text": "La película me ha parecido previsible.",
+          "vi": "Tôi thấy phim dễ đoán.",
+          "en": "I found the film predictable."
+        },
+        {
+          "text": "Lo que más me gustó fue la música.",
+          "vi": "Tôi thích nhất là nhạc.",
+          "en": "What I liked most was the music."
+        },
+        {
+          "text": "Me sorprendió que el narrador fuera un perro.",
+          "vi": "Tôi bất ngờ vì người kể là con chó.",
+          "en": "I was surprised the narrator was a dog."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Me ha",
+          "after": "una obra genial.",
+          "answer": "parecido",
+          "options": [
+            "parecido",
+            "parecida",
+            "parece"
+          ],
+          "vi": "Tôi thấy đó là tác phẩm tuyệt.",
+          "en": "I thought it was a brilliant work."
+        },
+        {
+          "type": "cloze",
+          "before": "Me encantó que el final",
+          "after": "abierto.",
+          "answer": "fuera",
+          "options": [
+            "es",
+            "fuera",
+            "sea"
+          ],
+          "vi": "Tôi thích kết mở.",
+          "en": "I loved the open ending."
+        },
+        {
+          "type": "cloze",
+          "before": "Lo que menos me convenció",
+          "after": "el reparto.",
+          "answer": "fue",
+          "options": [
+            "fue",
+            "fueron",
+            "fuera"
+          ],
+          "vi": "Điều kém thuyết phục nhất là dàn diễn viên.",
+          "en": "What convinced me least was the cast."
+        },
+        {
+          "type": "order",
+          "text": "No me esperaba que me emocionara tanto.",
+          "vi": "Tôi không ngờ mình xúc động thế.",
+          "en": "I didn't expect it to move me so much."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.gerundio-modo",
+      "title": {
+        "vi": "Gerundio: cách thức và đồng thời",
+        "en": "Uses of the gerund"
+      },
+      "pattern": "verbo + gerundio / gerundio + oración",
+      "explain": {
+        "vi": "Gerundio tả cách làm hoặc việc xảy ra cùng lúc; không dùng như tính từ.",
+        "en": "The gerund shows manner or simultaneity, not an adjective."
+      },
+      "examples": [
+        {
+          "text": "Pasó la tarde leyendo.",
+          "vi": "Anh đọc sách suốt chiều.",
+          "en": "He spent the afternoon reading."
+        },
+        {
+          "text": "Salió del cine llorando.",
+          "vi": "Cô ra khỏi rạp vừa đi vừa khóc.",
+          "en": "She came out of the cinema crying."
+        },
+        {
+          "text": "Viendo la película, entendí la novela.",
+          "vi": "Xem phim tôi mới hiểu tiểu thuyết.",
+          "en": "Watching the film, I understood the novel."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Se durmió",
+          "after": "la serie.",
+          "answer": "viendo",
+          "options": [
+            "ver",
+            "viendo",
+            "visto"
+          ],
+          "vi": "Anh ngủ quên khi đang xem.",
+          "en": "He fell asleep watching the series."
+        },
+        {
+          "type": "cloze",
+          "before": "El actor entró",
+          "after": ".",
+          "answer": "cantando",
+          "options": [
+            "cantando",
+            "cantado",
+            "cantar"
+          ],
+          "vi": "Diễn viên vừa hát vừa bước vào.",
+          "en": "The actor came in singing."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "se aprende vocabulario.",
+          "answer": "Leyendo",
+          "options": [
+            "Leyendo",
+            "Leído",
+            "Leer de"
+          ],
+          "vi": "Đọc thì học được từ.",
+          "en": "You learn vocabulary by reading."
+        },
+        {
+          "type": "order",
+          "text": "Escribió la novela trabajando por las noches.",
+          "vi": "Anh viết tiểu thuyết bằng cách làm đêm.",
+          "en": "He wrote the novel by working at night."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.superlativo-subjuntivo",
+      "title": {
+        "vi": "Cấp cao nhất + que",
+        "en": "Superlative + que"
+      },
+      "pattern": "el / la … más … que + indicativo / subjuntivo",
+      "explain": {
+        "vi": "Sau so sánh nhất thường dùng subjuntivo perfecto khi đánh giá theo kinh nghiệm: \"el mejor libro que haya leído\".",
+        "en": "After a superlative, the subjunctive adds an evaluative tone; the indicative is also common."
+      },
+      "examples": [
+        {
+          "text": "Es la película más larga que he visto.",
+          "vi": "Phim dài nhất tôi từng xem.",
+          "en": "It is the longest film I have seen."
+        },
+        {
+          "text": "Es lo más bonito que haya escrito.",
+          "vi": "Là thứ đẹp nhất anh ấy từng viết.",
+          "en": "It is the loveliest thing he has ever written."
+        },
+        {
+          "text": "Fue el peor estreno que recuerdo.",
+          "vi": "Buổi công chiếu tệ nhất tôi nhớ.",
+          "en": "It was the worst premiere I remember."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Es el mejor relato que",
+          "after": ".",
+          "answer": "he leído",
+          "options": [
+            "he leído",
+            "leería",
+            "leer"
+          ],
+          "vi": "Truyện hay nhất tôi từng đọc.",
+          "en": "It is the best story I have read."
+        },
+        {
+          "type": "cloze",
+          "before": "Fue la actuación",
+          "after": "conmovedora del festival.",
+          "answer": "más",
+          "options": [
+            "más",
+            "tan",
+            "muy"
+          ],
+          "vi": "Màn diễn cảm động nhất liên hoan.",
+          "en": "It was the most moving performance of the festival."
+        },
+        {
+          "type": "cloze",
+          "before": "Es",
+          "after": "más raro que he visto.",
+          "answer": "lo",
+          "options": [
+            "el",
+            "lo",
+            "la"
+          ],
+          "vi": "Điều lạ nhất tôi từng thấy.",
+          "en": "It's the strangest thing I've seen."
+        },
+        {
+          "type": "order",
+          "text": "Es la novela más divertida que conozco.",
+          "vi": "Tiểu thuyết vui nhất tôi biết.",
+          "en": "It is the funniest novel I know."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b2.r.club-lectura",
+      "title": {
+        "vi": "Câu lạc bộ đọc sách",
+        "en": "The book club"
+      },
+      "lines": [
+        {
+          "text": "¿Qué os ha parecido la novela?",
+          "vi": "Mọi người thấy truyện thế nào?",
+          "en": "What did you all think of the novel?",
+          "speaker": "Elena"
+        },
+        {
+          "text": "La trama me ha enganchado, pero el desenlace era previsible.",
+          "vi": "Cốt truyện cuốn, nhưng kết dễ đoán.",
+          "en": "The plot hooked me, but the ending was predictable.",
+          "speaker": "Raúl"
+        },
+        {
+          "text": "A mí me sorprendió que el narrador mintiera.",
+          "vi": "Mình lại bất ngờ vì người kể nói dối.",
+          "en": "I was surprised the narrator was lying.",
+          "speaker": "Elena"
+        },
+        {
+          "text": "Dicen que la van a adaptar al cine. Ojalá no la estropeen.",
+          "vi": "Nghe nói sắp chuyển thể phim. Mong đừng phá hỏng.",
+          "en": "They say it's going to be filmed. I hope they don't ruin it.",
+          "speaker": "Raúl"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Raúl chê điểm nào?",
+            "en": "What does Raúl criticise?"
+          },
+          "options": [
+            {
+              "vi": "Đoạn kết dễ đoán",
+              "en": "The predictable ending"
+            },
+            {
+              "vi": "Cốt truyện nhàm",
+              "en": "A dull plot"
+            },
+            {
+              "vi": "Sách quá dài",
+              "en": "The length"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Elena bất ngờ vì gì?",
+            "en": "What surprised Elena?"
+          },
+          "options": [
+            {
+              "vi": "Người kể nói dối",
+              "en": "The narrator was lying"
+            },
+            {
+              "vi": "Truyện được giải",
+              "en": "It won a prize"
+            },
+            {
+              "vi": "Tác giả trẻ",
+              "en": "The author was young"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
