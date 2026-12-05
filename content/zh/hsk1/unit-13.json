@@ -1,0 +1,1109 @@
+{
+  "id": "zh.hsk1.u13",
+  "lang": "zh",
+  "level": 1,
+  "unit": 13,
+  "title": {
+    "vi": "Trường lớp và con người (bổ sung HSK 1)",
+    "en": "School and people (HSK 1 extra)"
+  },
+  "words": [
+    {
+      "id": "zh.hsk1.women",
+      "conceptId": "we",
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "hanViet": "ngã môn",
+      "vi": "chúng tôi, chúng ta",
+      "en": "we",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们是同学。",
+          "pinyin": "Wǒmen shì tóngxué.",
+          "vi": "Chúng tôi là bạn cùng lớp.",
+          "en": "We are classmates."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.nimen",
+      "conceptId": "zh-nimen",
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "hanViet": "nhĩ môn",
+      "vi": "các bạn",
+      "en": "you (plural)",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你们好！",
+          "pinyin": "Nǐmen hǎo!",
+          "vi": "Chào các bạn!",
+          "en": "Hello, everyone!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.tamen",
+      "conceptId": "zh-tamen",
+      "hanzi": "他们",
+      "pinyin": "tāmen",
+      "hanViet": "tha môn",
+      "vi": "họ (nam hoặc chung)",
+      "en": "they",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们是中学生。",
+          "pinyin": "Tāmen shì zhōngxuéshēng.",
+          "vi": "Họ là học sinh trung học.",
+          "en": "They are middle school students."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.tamen-she",
+      "conceptId": "zh-tamen-she",
+      "hanzi": "她们",
+      "pinyin": "tāmen",
+      "hanViet": "tha môn",
+      "vi": "họ (nữ)",
+      "en": "they (female)",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她们都是我的同学。",
+          "pinyin": "Tāmen dōu shì wǒ de tóngxué.",
+          "vi": "Các cô ấy đều là bạn học của tôi.",
+          "en": "They are all my classmates."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.ta-it",
+      "conceptId": "zh-ta-it",
+      "hanzi": "它",
+      "pinyin": "tā",
+      "hanViet": "tha",
+      "vi": "nó (con vật, đồ vật)",
+      "en": "it",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我家有一个猫，它很小。",
+          "pinyin": "Wǒ jiā yǒu yí gè māo, tā hěn xiǎo.",
+          "vi": "Nhà tôi có một con mèo, nó rất nhỏ.",
+          "en": "We have a cat; it is small."
+        }
+      ],
+      "bridge": {
+        "vi": "Ba chữ 他, 她, 它 đều đọc tā; chỉ khác chữ viết.",
+        "en": "他, 她, 它 are all read tā."
+      }
+    },
+    {
+      "id": "zh.hsk1.tamen-it",
+      "conceptId": "zh-tamen-it",
+      "hanzi": "它们",
+      "pinyin": "tāmen",
+      "hanViet": "tha môn",
+      "vi": "chúng nó",
+      "en": "they (things, animals)",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "它们是我的猫。",
+          "pinyin": "Tāmen shì wǒ de māo.",
+          "vi": "Chúng là mèo của tôi.",
+          "en": "They are my cats."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.nin",
+      "conceptId": "zh-nin",
+      "hanzi": "您",
+      "pinyin": "nín",
+      "hanViet": "nâm",
+      "vi": "ngài, ông, bà (lịch sự)",
+      "en": "you (polite)",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "老师，您好！",
+          "pinyin": "Lǎoshī, nín hǎo!",
+          "vi": "Em chào thầy ạ!",
+          "en": "Hello, teacher!"
+        }
+      ],
+      "bridge": {
+        "vi": "Dạng lịch sự của 你, dùng với người lớn tuổi, thầy cô, khách.",
+        "en": "Polite form of 你."
+      }
+    },
+    {
+      "id": "zh.hsk1.dajia",
+      "conceptId": "zh-dajia",
+      "hanzi": "大家",
+      "pinyin": "dàjiā",
+      "hanViet": "đại gia",
+      "vi": "mọi người",
+      "en": "everyone",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "大家好！",
+          "pinyin": "Dàjiā hǎo!",
+          "vi": "Chào mọi người!",
+          "en": "Hello, everyone!"
+        }
+      ],
+      "bridge": {
+        "vi": "Chữ giống \"đại gia\" nhưng nghĩa là mọi người.",
+        "en": "Means everyone."
+      }
+    },
+    {
+      "id": "zh.hsk1.xiansheng",
+      "conceptId": "zh-xiansheng",
+      "hanzi": "先生",
+      "pinyin": "xiānsheng",
+      "hanViet": "tiên sinh",
+      "vi": "ông, anh (cách gọi lịch sự)",
+      "en": "Mr., sir",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "张先生是医生。",
+          "pinyin": "Zhāng xiānsheng shì yīshēng.",
+          "vi": "Ông Trương là bác sĩ.",
+          "en": "Mr Zhang is a doctor."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"tiên sinh\". Đặt sau họ: 张先生 = ông Trương.",
+        "en": "After the surname."
+      }
+    },
+    {
+      "id": "zh.hsk1.nushi",
+      "conceptId": "zh-nushi",
+      "hanzi": "女士",
+      "pinyin": "nǚshì",
+      "hanViet": "nữ sĩ",
+      "vi": "bà, chị (cách gọi lịch sự)",
+      "en": "Ms., madam",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "张女士，请坐。",
+          "pinyin": "Zhāng nǚshì, qǐng zuò.",
+          "vi": "Mời chị Trương ngồi.",
+          "en": "Please sit down, Ms Zhang."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.nan",
+      "conceptId": "zh-nan",
+      "hanzi": "男",
+      "pinyin": "nán",
+      "hanViet": "nam",
+      "vi": "nam, con trai",
+      "en": "male",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们有十个男学生。",
+          "pinyin": "Wǒmen yǒu shí gè nán xuésheng.",
+          "vi": "Lớp tôi có mười học sinh nam.",
+          "en": "Our class has ten male students."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.nu",
+      "conceptId": "zh-nu",
+      "hanzi": "女",
+      "pinyin": "nǚ",
+      "hanViet": "nữ",
+      "vi": "nữ, con gái",
+      "en": "female",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的老师是女的。",
+          "pinyin": "Wǒ de lǎoshī shì nǚ de.",
+          "vi": "Giáo viên của tôi là nữ.",
+          "en": "My teacher is a woman."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.nanpengyou",
+      "conceptId": "zh-nanpengyou",
+      "hanzi": "男朋友",
+      "pinyin": "nánpéngyou",
+      "hanViet": "nam bằng hữu",
+      "vi": "bạn trai",
+      "en": "boyfriend",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她有男朋友吗？",
+          "pinyin": "Tā yǒu nán péngyou ma?",
+          "vi": "Cô ấy có bạn trai chưa?",
+          "en": "Does she have a boyfriend?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.nupengyou",
+      "conceptId": "zh-nupengyou",
+      "hanzi": "女朋友",
+      "pinyin": "nǚpéngyou",
+      "hanViet": "nữ bằng hữu",
+      "vi": "bạn gái",
+      "en": "girlfriend",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我女朋友是越南人。",
+          "pinyin": "Wǒ nǚ péngyou shì Yuènán rén.",
+          "vi": "Bạn gái tôi là người Việt.",
+          "en": "My girlfriend is Vietnamese."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.haizi",
+      "conceptId": "zh-haizi",
+      "hanzi": "孩子",
+      "pinyin": "háizi",
+      "hanViet": "hài tử",
+      "vi": "con, trẻ con",
+      "en": "child",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他有两个孩子。",
+          "pinyin": "Tā yǒu liǎng gè háizi.",
+          "vi": "Anh ấy có hai con.",
+          "en": "He has two children."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.xiaopengyou",
+      "conceptId": "zh-xiaopengyou",
+      "hanzi": "小朋友",
+      "pinyin": "xiǎopéngyou",
+      "hanViet": "tiểu bằng hữu",
+      "vi": "bạn nhỏ, các em",
+      "en": "kid",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "小朋友，你几岁？",
+          "pinyin": "Xiǎopéngyou, nǐ jǐ suì?",
+          "vi": "Bé ơi, con mấy tuổi?",
+          "en": "How old are you, little one?"
+        }
+      ],
+      "bridge": {
+        "vi": "Cách gọi trẻ con thân thiện.",
+        "en": "Friendly way to address children."
+      }
+    },
+    {
+      "id": "zh.hsk1.tongxue",
+      "conceptId": "zh-tongxue",
+      "hanzi": "同学",
+      "pinyin": "tóngxué",
+      "hanViet": "đồng học",
+      "vi": "bạn cùng lớp",
+      "en": "classmate",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他是我的同学。",
+          "pinyin": "Tā shì wǒ de tóngxué.",
+          "vi": "Cậu ấy là bạn cùng lớp tôi.",
+          "en": "He's my classmate."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"đồng học\": cùng học.",
+        "en": "\"Same\" + \"study\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.xue-learn",
+      "conceptId": "zh-xue-learn",
+      "hanzi": "学",
+      "pinyin": "xué",
+      "hanViet": "học",
+      "vi": "học",
+      "en": "to learn",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我学汉语。",
+          "pinyin": "Wǒ xué Hànyǔ.",
+          "vi": "Tôi học tiếng Trung.",
+          "en": "I learn Chinese."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.shangxue",
+      "conceptId": "zh-shangxue",
+      "hanzi": "上学",
+      "pinyin": "shàngxué",
+      "hanViet": "thượng học",
+      "vi": "đi học",
+      "en": "to go to school",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我妹妹七点去上学。",
+          "pinyin": "Wǒ mèimei qī diǎn qù shàngxué.",
+          "vi": "Em gái tôi đi học lúc bảy giờ.",
+          "en": "My sister goes to school at seven."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.ke",
+      "conceptId": "zh-ke",
+      "hanzi": "课",
+      "pinyin": "kè",
+      "hanViet": "khóa",
+      "vi": "bài học, tiết học",
+      "en": "class, lesson",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天我有课。",
+          "pinyin": "Jīntiān wǒ yǒu kè.",
+          "vi": "Hôm nay tôi có giờ học.",
+          "en": "I have class today."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.xiake",
+      "conceptId": "zh-xiake",
+      "hanzi": "下课",
+      "pinyin": "xiàkè",
+      "hanViet": "hạ khóa",
+      "vi": "tan học, hết giờ",
+      "en": "class is over",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们十二点下课。",
+          "pinyin": "Wǒmen shí'èr diǎn xiàkè.",
+          "vi": "Chúng tôi tan học lúc mười hai giờ.",
+          "en": "Class ends at twelve."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.daxue",
+      "conceptId": "university",
+      "hanzi": "大学",
+      "pinyin": "dàxué",
+      "hanViet": "đại học",
+      "vi": "đại học",
+      "en": "university",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我在北京上大学。",
+          "pinyin": "Wǒ zài Běijīng shàng dàxué.",
+          "vi": "Tôi học đại học ở Bắc Kinh.",
+          "en": "I go to university in Beijing."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.daxuesheng",
+      "conceptId": "zh-daxuesheng",
+      "hanzi": "大学生",
+      "pinyin": "dàxuéshēng",
+      "hanViet": "đại học sinh",
+      "vi": "sinh viên",
+      "en": "university student",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我哥哥是大学生。",
+          "pinyin": "Wǒ gēge shì dàxuéshēng.",
+          "vi": "Anh tôi là sinh viên.",
+          "en": "My brother is a university student."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.xiaoxue",
+      "conceptId": "zh-xiaoxue",
+      "hanzi": "小学",
+      "pinyin": "xiǎoxué",
+      "hanViet": "tiểu học",
+      "vi": "trường tiểu học",
+      "en": "primary school",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我弟弟上小学。",
+          "pinyin": "Wǒ dìdi shàng xiǎoxué.",
+          "vi": "Em trai tôi học tiểu học.",
+          "en": "My brother is at primary school."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.xiaoxuesheng",
+      "conceptId": "zh-xiaoxuesheng",
+      "hanzi": "小学生",
+      "pinyin": "xiǎoxuéshēng",
+      "hanViet": "tiểu học sinh",
+      "vi": "học sinh tiểu học",
+      "en": "pupil",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她是小学生。",
+          "pinyin": "Tā shì xiǎoxuéshēng.",
+          "vi": "Em ấy là học sinh tiểu học.",
+          "en": "She's a primary school pupil."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.zhongxue",
+      "conceptId": "zh-zhongxue",
+      "hanzi": "中学",
+      "pinyin": "zhōngxué",
+      "hanViet": "trung học",
+      "vi": "trường trung học",
+      "en": "middle school",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "那个中学很大。",
+          "pinyin": "Nàge zhōngxué hěn dà.",
+          "vi": "Trường trung học kia rất to.",
+          "en": "That middle school is big."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.zhongxuesheng",
+      "conceptId": "zh-zhongxuesheng",
+      "hanzi": "中学生",
+      "pinyin": "zhōngxuéshēng",
+      "hanViet": "trung học sinh",
+      "vi": "học sinh trung học",
+      "en": "middle school student",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我妹妹是中学生。",
+          "pinyin": "Wǒ mèimei shì zhōngxuéshēng.",
+          "vi": "Em gái tôi là học sinh trung học.",
+          "en": "My sister is a middle school student."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.zhongwen",
+      "conceptId": "zh-zhongwen",
+      "hanzi": "中文",
+      "pinyin": "Zhōngwén",
+      "hanViet": "Trung văn",
+      "vi": "tiếng Trung (chữ viết)",
+      "en": "Chinese (language)",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你会说中文吗？",
+          "pinyin": "Nǐ huì shuō Zhōngwén ma?",
+          "vi": "Bạn biết nói tiếng Trung không?",
+          "en": "Can you speak Chinese?"
+        }
+      ],
+      "bridge": {
+        "vi": "中文 và 汉语 đều là tiếng Trung; 中文 hay dùng hơn trong đời sống.",
+        "en": "中文 is more common in daily life."
+      }
+    },
+    {
+      "id": "zh.hsk1.zi",
+      "conceptId": "zh-zi",
+      "hanzi": "字",
+      "pinyin": "zì",
+      "hanViet": "tự",
+      "vi": "chữ",
+      "en": "character, word",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个字怎么读？",
+          "pinyin": "Zhège zì zěnme dú?",
+          "vi": "Chữ này đọc thế nào?",
+          "en": "How do you read this character?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"tự\" như văn tự, chữ Hán tự.",
+        "en": "Like \"văn tự\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.du-read",
+      "conceptId": "zh-du-read",
+      "hanzi": "读",
+      "pinyin": "dú",
+      "hanViet": "độc",
+      "vi": "đọc",
+      "en": "to read (aloud)",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请你读一下。",
+          "pinyin": "Qǐng nǐ dú yíxià.",
+          "vi": "Mời bạn đọc một chút.",
+          "en": "Please read it."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"độc\" như độc giả.",
+        "en": "Like \"độc giả\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.dushu",
+      "conceptId": "zh-dushu",
+      "hanzi": "读书",
+      "pinyin": "dúshū",
+      "hanViet": "độc thư",
+      "vi": "đọc sách; đi học",
+      "en": "to read; to study",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我喜欢读书。",
+          "pinyin": "Wǒ xǐhuan dú shū.",
+          "vi": "Tôi thích đọc sách.",
+          "en": "I like reading."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.zenme",
+      "conceptId": "zh-zenme",
+      "hanzi": "怎么",
+      "pinyin": "zěnme",
+      "hanViet": "chẩm ma",
+      "vi": "thế nào, làm sao",
+      "en": "how",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你怎么去学校？",
+          "pinyin": "Nǐ zěnme qù xuéxiào?",
+          "vi": "Bạn đi đến trường bằng cách nào?",
+          "en": "How do you get to school?"
+        }
+      ],
+      "bridge": {
+        "vi": "怎么 + động từ = làm thế nào. Khác 怎么样 (hỏi ý kiến).",
+        "en": "怎么 + verb = how to."
+      }
+    },
+    {
+      "id": "zh.hsk1.wenti",
+      "conceptId": "zh-wenti",
+      "hanzi": "问题",
+      "pinyin": "wèntí",
+      "hanViet": "vấn đề",
+      "vi": "câu hỏi; vấn đề",
+      "en": "question, problem",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我有一个问题。",
+          "pinyin": "Wǒ yǒu yí gè wèntí.",
+          "vi": "Tôi có một câu hỏi.",
+          "en": "I have a question."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"vấn đề\"; nghĩa là cả câu hỏi lẫn vấn đề.",
+        "en": "Both question and problem."
+      }
+    },
+    {
+      "id": "zh.hsk1.zhidao",
+      "conceptId": "zh-zhidao",
+      "hanzi": "知道",
+      "pinyin": "zhīdào",
+      "hanViet": "tri đạo",
+      "vi": "biết",
+      "en": "to know",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我不知道。",
+          "pinyin": "Wǒ bù zhīdào.",
+          "vi": "Tôi không biết.",
+          "en": "I don't know."
+        }
+      ],
+      "bridge": {
+        "vi": "知道 = biết thông tin; 认识 = quen người; 会 = biết làm (kỹ năng).",
+        "en": "知道 facts, 认识 people, 会 skills."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk1.g.men",
+      "title": {
+        "vi": "Số nhiều của người: 们",
+        "en": "Plural for people: 们"
+      },
+      "pattern": "我 / 你 / 他 / 她 / 它 + 们 · 同学们 · 大家",
+      "explain": {
+        "vi": "Thêm 们 sau đại từ để thành số nhiều: 我们 (chúng tôi), 你们 (các bạn), 他们 (họ). Danh từ chỉ người cũng thêm được khi gọi: 同学们 (các bạn học). Danh từ chỉ đồ vật thì không thêm 们. 大家 = mọi người.",
+        "en": "Add 们 to pronouns and people when addressing groups; never to things."
+      },
+      "examples": [
+        {
+          "text": "你们好！",
+          "pinyin": "Nǐmen hǎo!",
+          "vi": "Chào các bạn!",
+          "en": "Hello, all!"
+        },
+        {
+          "text": "同学们，我们下课了。",
+          "pinyin": "Tóngxuémen, wǒmen xiàkè le.",
+          "vi": "Các em, chúng ta tan học rồi.",
+          "en": "Class, we are done."
+        },
+        {
+          "text": "他们都是大学生。",
+          "pinyin": "Tāmen dōu shì dàxuéshēng.",
+          "vi": "Họ đều là sinh viên.",
+          "en": "They are all university students."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "是学生吗？",
+          "answer": "你们",
+          "options": [
+            "你们",
+            "你",
+            "您们"
+          ],
+          "vi": "Các bạn là học sinh à?",
+          "en": "Are you students?"
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "好！",
+          "answer": "大家",
+          "options": [
+            "大家",
+            "大学",
+            "你们们"
+          ],
+          "vi": "Chào mọi người!",
+          "en": "Hello, everyone!"
+        },
+        {
+          "type": "order",
+          "text": "我们是中学生。",
+          "vi": "Chúng tôi là học sinh trung học.",
+          "en": "We are middle school students."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.zenme",
+      "title": {
+        "vi": "Làm thế nào: 怎么 + động từ",
+        "en": "How: 怎么 + verb"
+      },
+      "pattern": "Chủ ngữ + 怎么 + động từ？ · 这个字怎么读？",
+      "explain": {
+        "vi": "怎么 đứng trước động từ để hỏi cách làm: 怎么去 (đi thế nào), 怎么读 (đọc thế nào). Đừng nhầm với 怎么样 đứng cuối câu để hỏi ý kiến.",
+        "en": "怎么 before a verb asks how; 怎么样 at the end asks for an opinion."
+      },
+      "examples": [
+        {
+          "text": "这个字怎么读？",
+          "pinyin": "Zhège zì zěnme dú?",
+          "vi": "Chữ này đọc thế nào?",
+          "en": "How is this character read?"
+        },
+        {
+          "text": "你怎么去北京？",
+          "pinyin": "Nǐ zěnme qù Běijīng?",
+          "vi": "Bạn đi Bắc Kinh bằng gì?",
+          "en": "How are you getting to Beijing?"
+        },
+        {
+          "text": "我坐飞机去。",
+          "pinyin": "Wǒ zuò fēijī qù.",
+          "vi": "Tôi đi máy bay.",
+          "en": "I'm flying."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "\"中文\"",
+          "after": "写？",
+          "answer": "怎么",
+          "options": [
+            "怎么",
+            "怎么样",
+            "什么"
+          ],
+          "vi": "Chữ 中文 viết thế nào?",
+          "en": "How do you write 中文?"
+        },
+        {
+          "type": "order",
+          "text": "你怎么去学校？",
+          "vi": "Bạn đến trường bằng cách nào?",
+          "en": "How do you get to school?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.zhidao",
+      "title": {
+        "vi": "Biết: 知道, 认识 hay 会?",
+        "en": "Knowing: 知道, 认识 or 会?"
+      },
+      "pattern": "知道 + thông tin · 认识 + người, chữ · 会 + kỹ năng",
+      "explain": {
+        "vi": "Tiếng Việt chỉ có \"biết\", tiếng Trung có ba từ. 知道: biết một thông tin (tôi biết anh ấy ở đâu). 认识: quen người, nhận ra chữ. 会: biết làm, có kỹ năng (biết bơi, biết nói tiếng Trung).",
+        "en": "知道 facts, 认识 people or characters, 会 learned skills."
+      },
+      "examples": [
+        {
+          "text": "我知道他住在哪儿。",
+          "pinyin": "Wǒ zhīdào tā zhù zài nǎr.",
+          "vi": "Tôi biết anh ấy sống ở đâu.",
+          "en": "I know where he lives."
+        },
+        {
+          "text": "我认识这个字。",
+          "pinyin": "Wǒ rènshi zhège zì.",
+          "vi": "Tôi biết chữ này.",
+          "en": "I know this character."
+        },
+        {
+          "text": "我会说中文。",
+          "pinyin": "Wǒ huì shuō Zhōngwén.",
+          "vi": "Tôi biết nói tiếng Trung.",
+          "en": "I can speak Chinese."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我不",
+          "after": "他是谁。",
+          "answer": "知道",
+          "options": [
+            "知道",
+            "会",
+            "认识"
+          ],
+          "vi": "Tôi không biết anh ấy là ai.",
+          "en": "I don't know who he is."
+        },
+        {
+          "type": "cloze",
+          "before": "你",
+          "after": "游泳吗？",
+          "answer": "会",
+          "options": [
+            "会",
+            "知道",
+            "认识"
+          ],
+          "vi": "Bạn biết bơi không?",
+          "en": "Can you swim?"
+        },
+        {
+          "type": "cloze",
+          "before": "你",
+          "after": "张先生吗？",
+          "answer": "认识",
+          "options": [
+            "认识",
+            "知道",
+            "会"
+          ],
+          "vi": "Bạn quen ông Trương không?",
+          "en": "Do you know Mr Zhang?"
+        },
+        {
+          "type": "order",
+          "text": "我认识她的男朋友。",
+          "vi": "Tôi quen bạn trai cô ấy.",
+          "en": "I know her boyfriend."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk1.r.xin-tongxue",
+      "title": {
+        "vi": "Hội thoại: Bạn học mới",
+        "en": "Dialogue: A new classmate"
+      },
+      "lines": [
+        {
+          "text": "同学们好！这是我们的新同学。",
+          "pinyin": "Tóngxuémen hǎo! Zhè shì wǒmen de xīn tóngxué.",
+          "vi": "Chào các em! Đây là bạn học mới của chúng ta.",
+          "en": "Hello, class! This is our new classmate.",
+          "speaker": "老师"
+        },
+        {
+          "text": "大家好！我叫Lan，是越南人。",
+          "pinyin": "Dàjiā hǎo! Wǒ jiào Lan, shì Yuènán rén.",
+          "vi": "Chào mọi người! Mình tên Lan, người Việt Nam.",
+          "en": "Hi everyone! I'm Lan from Vietnam.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "你好！你会说中文吗？",
+          "pinyin": "Nǐ hǎo! Nǐ huì shuō Zhōngwén ma?",
+          "vi": "Chào bạn! Bạn biết nói tiếng Trung không?",
+          "en": "Hi! Can you speak Chinese?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "会，我认识很多汉字。",
+          "pinyin": "Huì, wǒ rènshi hěn duō Hànzì.",
+          "vi": "Biết, mình biết nhiều chữ Hán.",
+          "en": "Yes, I know many characters.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "太好了！你知道我们几点下课吗？",
+          "pinyin": "Tài hǎo le! Nǐ zhīdào wǒmen jǐ diǎn xiàkè ma?",
+          "vi": "Tuyệt! Bạn có biết mấy giờ mình tan học không?",
+          "en": "Great! Do you know when class ends?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "我不知道。我们问老师吧。",
+          "pinyin": "Wǒ bù zhīdào. Wǒmen wèn lǎoshī ba.",
+          "vi": "Mình không biết. Mình hỏi cô đi.",
+          "en": "I don't know. Let's ask the teacher.",
+          "speaker": "Lan"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Lan là người nước nào?",
+            "en": "Where is Lan from?"
+          },
+          "options": [
+            {
+              "vi": "Việt Nam",
+              "en": "Vietnam"
+            },
+            {
+              "vi": "Trung Quốc",
+              "en": "China"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Lan có biết giờ tan học không?",
+            "en": "Does Lan know when class ends?"
+          },
+          "options": [
+            {
+              "vi": "Có",
+              "en": "Yes"
+            },
+            {
+              "vi": "Không",
+              "en": "No"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.r.wo-de-ban",
+      "title": {
+        "vi": "Lớp của tôi",
+        "en": "My class"
+      },
+      "lines": [
+        {
+          "text": "我是大学生，我在北京上大学。",
+          "pinyin": "Wǒ shì dàxuéshēng, wǒ zài Běijīng shàng dàxué.",
+          "vi": "Tôi là sinh viên, tôi học đại học ở Bắc Kinh.",
+          "en": "I'm a university student in Beijing."
+        },
+        {
+          "text": "我们有二十个同学，十个男学生，十个女学生。",
+          "pinyin": "Wǒmen yǒu èrshí gè tóngxué, shí gè nán xuésheng, shí gè nǚ xuésheng.",
+          "vi": "Lớp có hai mươi bạn, mười nam, mười nữ.",
+          "en": "There are twenty of us: ten boys and ten girls."
+        },
+        {
+          "text": "我们的老师是张先生，他非常好。",
+          "pinyin": "Wǒmen de lǎoshī shì Zhāng xiānsheng, tā fēicháng hǎo.",
+          "vi": "Thầy giáo là ông Trương, thầy rất tốt.",
+          "en": "Our teacher is Mr Zhang; he is very nice."
+        },
+        {
+          "text": "我们每天都读书、写字。",
+          "pinyin": "Wǒmen měitiān dōu dú shū, xiě zì.",
+          "vi": "Ngày nào chúng tôi cũng đọc sách, viết chữ.",
+          "en": "Every day we read and write characters."
+        },
+        {
+          "text": "大家有问题，都问他。",
+          "pinyin": "Dàjiā yǒu wèntí, dōu wèn tā.",
+          "vi": "Mọi người có câu hỏi đều hỏi thầy.",
+          "en": "Everyone asks him when they have questions."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Lớp có bao nhiêu bạn?",
+            "en": "How many students?"
+          },
+          "options": [
+            {
+              "vi": "10",
+              "en": "10"
+            },
+            {
+              "vi": "20",
+              "en": "20"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Thầy giáo là ai?",
+            "en": "Who is the teacher?"
+          },
+          "options": [
+            {
+              "vi": "Ông Trương",
+              "en": "Mr Zhang"
+            },
+            {
+              "vi": "Chị Trương",
+              "en": "Ms Zhang"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
