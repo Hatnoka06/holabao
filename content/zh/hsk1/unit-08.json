@@ -1,0 +1,871 @@
+{
+  "id": "zh.hsk1.u08",
+  "lang": "zh",
+  "level": 1,
+  "unit": 8,
+  "title": {
+    "vi": "Mua sắm",
+    "en": "Shopping"
+  },
+  "words": [
+    {
+      "id": "zh.hsk1.mai-buy",
+      "conceptId": "buy",
+      "hanzi": "买",
+      "pinyin": "mǎi",
+      "hanViet": "mãi",
+      "vi": "mua",
+      "en": "to buy",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我想买衣服。",
+          "pinyin": "Wǒ xiǎng mǎi yīfu.",
+          "vi": "Tôi muốn mua quần áo.",
+          "en": "I want to buy clothes."
+        }
+      ],
+      "bridge": {
+        "vi": "买 mǎi (thanh 3) là mua; 卖 mài (thanh 4) là bán. Chữ bán có thêm nét ở trên.",
+        "en": "买 mǎi buy vs 卖 mài sell."
+      }
+    },
+    {
+      "id": "zh.hsk1.mai-sell",
+      "conceptId": "sell",
+      "hanzi": "卖",
+      "pinyin": "mài",
+      "hanViet": "mại",
+      "vi": "bán",
+      "en": "to sell",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个商店卖水果。",
+          "pinyin": "Zhège shāngdiàn mài shuǐguǒ.",
+          "vi": "Cửa hàng này bán hoa quả.",
+          "en": "This shop sells fruit."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.qian",
+      "conceptId": "money",
+      "hanzi": "钱",
+      "pinyin": "qián",
+      "hanViet": "tiền",
+      "vi": "tiền",
+      "en": "money",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "多少钱？",
+          "pinyin": "Duōshao qián?",
+          "vi": "Bao nhiêu tiền?",
+          "en": "How much?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"tiền\", giống hệt tiếng Việt.",
+        "en": "Same as Vietnamese \"tiền\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.kuai",
+      "conceptId": "currency-unit",
+      "hanzi": "块",
+      "pinyin": "kuài",
+      "hanViet": "khối",
+      "vi": "đồng (tệ, nói thân mật)",
+      "en": "yuan (spoken)",
+      "pos": "measure",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个苹果五块。",
+          "pinyin": "Zhège píngguǒ wǔ kuài.",
+          "vi": "Quả táo này năm đồng.",
+          "en": "This apple is five yuan."
+        }
+      ],
+      "bridge": {
+        "vi": "Khi nói giá, người Trung Quốc dùng 块 thay cho 元.",
+        "en": "Spoken word for yuan."
+      }
+    },
+    {
+      "id": "zh.hsk1.duoshao",
+      "conceptId": "how-much",
+      "hanzi": "多少",
+      "pinyin": "duōshao",
+      "hanViet": "đa thiểu",
+      "vi": "bao nhiêu",
+      "en": "how much, how many",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这件衣服多少钱？",
+          "pinyin": "Zhè jiàn yīfu duōshao qián?",
+          "vi": "Bộ quần áo này bao nhiêu tiền?",
+          "en": "How much is this?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hỏi số lớn hoặc giá tiền dùng 多少; số nhỏ dưới 10 dùng 几.",
+        "en": "多少 for bigger numbers; 几 for small."
+      }
+    },
+    {
+      "id": "zh.hsk1.gui",
+      "conceptId": "expensive",
+      "hanzi": "贵",
+      "pinyin": "guì",
+      "hanViet": "quý",
+      "vi": "đắt",
+      "en": "expensive",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "太贵了！",
+          "pinyin": "Tài guì le!",
+          "vi": "Đắt quá!",
+          "en": "Too expensive!"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"quý\" như quý giá.",
+        "en": "Like \"quý giá\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.pianyi",
+      "conceptId": "cheap",
+      "hanzi": "便宜",
+      "pinyin": "piányi",
+      "hanViet": "tiện nghi",
+      "vi": "rẻ",
+      "en": "cheap",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这儿的水果很便宜。",
+          "pinyin": "Zhèr de shuǐguǒ hěn piányi.",
+          "vi": "Hoa quả ở đây rất rẻ.",
+          "en": "Fruit is cheap here."
+        }
+      ],
+      "bridge": {
+        "vi": "Chữ giống \"tiện nghi\" nhưng nghĩa là rẻ. 便 ở đây đọc pián.",
+        "en": "Here 便 is read pián."
+      }
+    },
+    {
+      "id": "zh.hsk1.yifu",
+      "conceptId": "clothes",
+      "hanzi": "衣服",
+      "pinyin": "yīfu",
+      "hanViet": "y phục",
+      "vi": "quần áo",
+      "en": "clothes",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她的衣服很漂亮。",
+          "pinyin": "Tā de yīfu hěn piàoliang.",
+          "vi": "Quần áo của cô ấy rất đẹp.",
+          "en": "Her clothes are beautiful."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"y phục\".",
+        "en": "Sino-Vietnamese \"y phục\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.dongxi",
+      "conceptId": "thing",
+      "hanzi": "东西",
+      "pinyin": "dōngxi",
+      "hanViet": "đông tây",
+      "vi": "đồ, đồ vật",
+      "en": "thing, stuff",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你买什么东西？",
+          "pinyin": "Nǐ mǎi shénme dōngxi?",
+          "vi": "Bạn mua đồ gì?",
+          "en": "What are you buying?"
+        }
+      ],
+      "bridge": {
+        "vi": "Ghép chữ \"đông\" và \"tây\" nhưng nghĩa là đồ vật. Chữ thứ hai thanh nhẹ.",
+        "en": "Literally \"east-west\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.jian",
+      "conceptId": "measure-clothes",
+      "hanzi": "件",
+      "pinyin": "jiàn",
+      "hanViet": "kiện",
+      "vi": "chiếc (áo), việc",
+      "en": "measure word for clothes",
+      "pos": "measure",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我要这件衣服。",
+          "pinyin": "Wǒ yào zhè jiàn yīfu.",
+          "vi": "Tôi lấy chiếc áo này.",
+          "en": "I'll take this one."
+        }
+      ],
+      "bridge": {
+        "vi": "Lượng từ cho áo, quần áo phần trên.",
+        "en": "Measure for tops."
+      }
+    },
+    {
+      "id": "zh.hsk1.yanse",
+      "conceptId": "colour",
+      "hanzi": "颜色",
+      "pinyin": "yánsè",
+      "hanViet": "nhan sắc",
+      "vi": "màu sắc",
+      "en": "colour",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你要什么颜色？",
+          "pinyin": "Nǐ yào shénme yánsè?",
+          "vi": "Bạn lấy màu gì?",
+          "en": "What colour would you like?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"nhan sắc\", nhưng nghĩa là màu sắc.",
+        "en": "Means colour."
+      }
+    },
+    {
+      "id": "zh.hsk1.bai",
+      "conceptId": "white",
+      "hanzi": "白",
+      "pinyin": "bái",
+      "hanViet": "bạch",
+      "vi": "trắng",
+      "en": "white",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我要白的。",
+          "pinyin": "Wǒ yào bái de.",
+          "vi": "Tôi lấy cái màu trắng.",
+          "en": "I'll take the white one."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"bạch\" như bạch tuyết.",
+        "en": "Like \"bạch\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.hong",
+      "conceptId": "red",
+      "hanzi": "红",
+      "pinyin": "hóng",
+      "hanViet": "hồng",
+      "vi": "đỏ",
+      "en": "red",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "那件红的很漂亮。",
+          "pinyin": "Nà jiàn hóng de hěn piàoliang.",
+          "vi": "Chiếc màu đỏ kia rất đẹp.",
+          "en": "That red one is pretty."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"hồng\" nhưng nghĩa là đỏ, như hồng kỳ (cờ đỏ).",
+        "en": "Means red."
+      }
+    },
+    {
+      "id": "zh.hsk1.keyi",
+      "conceptId": "can-may",
+      "hanzi": "可以",
+      "pinyin": "kěyǐ",
+      "hanViet": "khả dĩ",
+      "vi": "có thể, được",
+      "en": "can, may",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我可以试试吗？",
+          "pinyin": "Wǒ kěyǐ shìshi ma?",
+          "vi": "Tôi thử được không?",
+          "en": "Can I try it?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"khả dĩ\". Xin phép: 可以 ... 吗？",
+        "en": "Asking permission."
+      }
+    },
+    {
+      "id": "zh.hsk1.shi-try",
+      "conceptId": "try-on",
+      "hanzi": "试",
+      "pinyin": "shì",
+      "hanViet": "thí",
+      "vi": "thử",
+      "en": "to try",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你试一下。",
+          "pinyin": "Nǐ shì yíxià.",
+          "vi": "Bạn thử xem.",
+          "en": "Try it."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"thí\" như thí nghiệm. 试试 / 试一下 = thử một chút.",
+        "en": "Like \"thí nghiệm\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.yixia",
+      "conceptId": "a-little",
+      "hanzi": "一下",
+      "pinyin": "yíxià",
+      "hanViet": "nhất hạ",
+      "vi": "một chút, thử",
+      "en": "a bit, once",
+      "pos": "adverb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请等一下。",
+          "pinyin": "Qǐng děng yíxià.",
+          "vi": "Xin đợi một chút.",
+          "en": "Please wait a moment."
+        }
+      ],
+      "bridge": {
+        "vi": "Sau động từ làm câu nhẹ nhàng: 看一下 = xem chút.",
+        "en": "Softens the verb."
+      }
+    },
+    {
+      "id": "zh.hsk1.deng",
+      "conceptId": "wait",
+      "hanzi": "等",
+      "pinyin": "děng",
+      "hanViet": "đẳng",
+      "vi": "đợi",
+      "en": "to wait",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我等你。",
+          "pinyin": "Wǒ děng nǐ.",
+          "vi": "Tôi đợi bạn.",
+          "en": "I'll wait for you."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.bai-hundred",
+      "conceptId": "hundred",
+      "hanzi": "百",
+      "pinyin": "bǎi",
+      "hanViet": "bách",
+      "vi": "trăm",
+      "en": "hundred",
+      "pos": "number",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "一百块。",
+          "pinyin": "Yìbǎi kuài.",
+          "vi": "Một trăm đồng.",
+          "en": "A hundred yuan."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"bách\" như bách khoa. 二百 / 两百 = hai trăm.",
+        "en": "Like \"bách\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.yigong",
+      "conceptId": "altogether",
+      "hanzi": "一共",
+      "pinyin": "yígòng",
+      "hanViet": "nhất cộng",
+      "vi": "tổng cộng",
+      "en": "altogether",
+      "pos": "adverb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "一共多少钱？",
+          "pinyin": "Yígòng duōshao qián?",
+          "vi": "Tổng cộng bao nhiêu tiền?",
+          "en": "How much altogether?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"cộng\" như cộng lại.",
+        "en": "Like \"cộng\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.duo",
+      "conceptId": "many",
+      "hanzi": "多",
+      "pinyin": "duō",
+      "hanViet": "đa",
+      "vi": "nhiều",
+      "en": "many, much",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这儿的东西很多。",
+          "pinyin": "Zhèr de dōngxi hěn duō.",
+          "vi": "Ở đây có nhiều đồ.",
+          "en": "There are lots of things here."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"đa\" như đa số.",
+        "en": "Like \"đa số\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.shao",
+      "conceptId": "few",
+      "hanzi": "少",
+      "pinyin": "shǎo",
+      "hanViet": "thiểu",
+      "vi": "ít",
+      "en": "few, little",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的钱很少。",
+          "pinyin": "Wǒ de qián hěn shǎo.",
+          "vi": "Tôi có ít tiền.",
+          "en": "I don't have much money."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"thiểu\" như thiểu số.",
+        "en": "Like \"thiểu số\"."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk1.g.duoshao-qian",
+      "title": {
+        "vi": "Hỏi giá: 多少钱？",
+        "en": "Asking prices: 多少钱？"
+      },
+      "pattern": "A 多少钱？ → A + số + 块 · 一共多少钱？",
+      "explain": {
+        "vi": "Hỏi giá: đồ vật + 多少钱. Trả lời số + 块 (đồng). Hỏi tổng tiền: 一共多少钱. 多少 dùng cho số lớn, còn 几 cho số nhỏ.",
+        "en": "Item + 多少钱; answer number + 块. Total: 一共多少钱."
+      },
+      "examples": [
+        {
+          "text": "这个苹果多少钱？",
+          "pinyin": "Zhège píngguǒ duōshao qián?",
+          "vi": "Quả táo này bao nhiêu tiền?",
+          "en": "How much is this apple?"
+        },
+        {
+          "text": "三块。",
+          "pinyin": "Sān kuài.",
+          "vi": "Ba đồng.",
+          "en": "Three yuan."
+        },
+        {
+          "text": "一共一百二十块。",
+          "pinyin": "Yígòng yìbǎi èrshí kuài.",
+          "vi": "Tổng cộng một trăm hai mươi đồng.",
+          "en": "120 yuan altogether."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "这件衣服",
+          "after": "钱？",
+          "answer": "多少",
+          "options": [
+            "多少",
+            "几",
+            "什么"
+          ],
+          "vi": "Chiếc áo này bao nhiêu tiền?",
+          "en": "How much is this top?"
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "多少钱？",
+          "answer": "一共",
+          "options": [
+            "一共",
+            "一起",
+            "一下"
+          ],
+          "vi": "Tổng cộng bao nhiêu tiền?",
+          "en": "How much altogether?"
+        },
+        {
+          "type": "order",
+          "text": "这个东西太贵了。",
+          "vi": "Món đồ này đắt quá.",
+          "en": "This is too expensive."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.de-noun",
+      "title": {
+        "vi": "Cái màu ...: tính từ + 的",
+        "en": "The ... one: adjective + 的"
+      },
+      "pattern": "tính từ / màu + 的 (thay cho danh từ đã nói) · 这件 / 那件 + 衣服",
+      "explain": {
+        "vi": "Khi đã biết đang nói về cái áo, chỉ cần tính từ + 的: 红的 = cái màu đỏ, 便宜的 = cái rẻ. Giống tiếng Việt \"lấy cái đỏ\".",
+        "en": "Adjective + 的 replaces a known noun: 红的 = the red one."
+      },
+      "examples": [
+        {
+          "text": "我要红的。",
+          "pinyin": "Wǒ yào hóng de.",
+          "vi": "Tôi lấy cái màu đỏ.",
+          "en": "I'll take the red one."
+        },
+        {
+          "text": "有便宜的吗？",
+          "pinyin": "Yǒu piányi de ma?",
+          "vi": "Có cái nào rẻ hơn không?",
+          "en": "Do you have a cheaper one?"
+        },
+        {
+          "text": "那件白的多少钱？",
+          "pinyin": "Nà jiàn bái de duōshao qián?",
+          "vi": "Chiếc màu trắng kia bao nhiêu?",
+          "en": "How much is that white one?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我不要红的，我要白",
+          "after": "。",
+          "answer": "的",
+          "options": [
+            "的",
+            "了",
+            "吗"
+          ],
+          "vi": "Tôi không lấy cái đỏ, tôi lấy cái trắng.",
+          "en": "Not the red one, the white one."
+        },
+        {
+          "type": "order",
+          "text": "有便宜的吗？",
+          "vi": "Có cái nào rẻ không?",
+          "en": "Is there a cheaper one?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.keyi",
+      "title": {
+        "vi": "Xin phép: 可以 ... 吗？ · thử: 试一下",
+        "en": "May I ...? 可以 ... 吗？ · try: 试一下"
+      },
+      "pattern": "我可以 + động từ + 吗？ · động từ + 一下",
+      "explain": {
+        "vi": "可以 (có thể, được) đứng trước động từ để xin phép: 我可以试吗？ Trả lời 可以 (được) hoặc 不可以. Thêm 一下 sau động từ làm câu nhẹ nhàng: 试一下 = thử chút.",
+        "en": "可以 before the verb asks permission. 一下 softens."
+      },
+      "examples": [
+        {
+          "text": "我可以试一下吗？",
+          "pinyin": "Wǒ kěyǐ shì yíxià ma?",
+          "vi": "Tôi thử chút được không?",
+          "en": "May I try it on?"
+        },
+        {
+          "text": "可以，请试一下。",
+          "pinyin": "Kěyǐ, qǐng shì yíxià.",
+          "vi": "Được, mời bạn thử.",
+          "en": "Sure, please try it."
+        },
+        {
+          "text": "请等一下。",
+          "pinyin": "Qǐng děng yíxià.",
+          "vi": "Xin đợi một chút.",
+          "en": "One moment, please."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我",
+          "after": "看一下吗？",
+          "answer": "可以",
+          "options": [
+            "可以",
+            "一共",
+            "多少"
+          ],
+          "vi": "Tôi xem chút được không?",
+          "en": "May I have a look?"
+        },
+        {
+          "type": "cloze",
+          "before": "你试",
+          "after": "。",
+          "answer": "一下",
+          "options": [
+            "一下",
+            "一共",
+            "一起"
+          ],
+          "vi": "Bạn thử chút đi.",
+          "en": "Try it."
+        },
+        {
+          "type": "order",
+          "text": "我可以试试吗？",
+          "vi": "Tôi thử được không?",
+          "en": "Can I try it?"
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk1.r.mai-yifu",
+      "title": {
+        "vi": "Hội thoại: Mua áo",
+        "en": "Dialogue: Buying clothes"
+      },
+      "lines": [
+        {
+          "text": "你好，这件衣服多少钱？",
+          "pinyin": "Nǐ hǎo, zhè jiàn yīfu duōshao qián?",
+          "vi": "Chào chị, chiếc áo này bao nhiêu tiền?",
+          "en": "Hello, how much is this top?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "两百块。",
+          "pinyin": "Liǎng bǎi kuài.",
+          "vi": "Hai trăm đồng.",
+          "en": "Two hundred yuan.",
+          "speaker": "服务员"
+        },
+        {
+          "text": "太贵了！有便宜的吗？",
+          "pinyin": "Tài guì le! Yǒu piányi de ma?",
+          "vi": "Đắt quá! Có cái nào rẻ hơn không?",
+          "en": "Too expensive! Is there a cheaper one?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "有。那件红的一百块。",
+          "pinyin": "Yǒu. Nà jiàn hóng de yìbǎi kuài.",
+          "vi": "Có. Chiếc màu đỏ kia một trăm đồng.",
+          "en": "Yes. That red one is a hundred.",
+          "speaker": "服务员"
+        },
+        {
+          "text": "我可以试一下吗？",
+          "pinyin": "Wǒ kěyǐ shì yíxià ma?",
+          "vi": "Tôi thử chút được không?",
+          "en": "Can I try it on?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "可以。",
+          "pinyin": "Kěyǐ.",
+          "vi": "Được ạ.",
+          "en": "Sure.",
+          "speaker": "服务员"
+        },
+        {
+          "text": "很漂亮，我要这件。",
+          "pinyin": "Hěn piàoliang, wǒ yào zhè jiàn.",
+          "vi": "Đẹp quá, tôi lấy chiếc này.",
+          "en": "It's pretty, I'll take it.",
+          "speaker": "Lan"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Chiếc áo đầu tiên giá bao nhiêu?",
+            "en": "How much is the first top?"
+          },
+          "options": [
+            {
+              "vi": "100 đồng",
+              "en": "100 yuan"
+            },
+            {
+              "vi": "200 đồng",
+              "en": "200 yuan"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Lan mua chiếc áo màu gì?",
+            "en": "What colour does Lan buy?"
+          },
+          "options": [
+            {
+              "vi": "Đỏ",
+              "en": "Red"
+            },
+            {
+              "vi": "Trắng",
+              "en": "White"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.r.shangdian",
+      "title": {
+        "vi": "Cửa hàng gần nhà",
+        "en": "The shop near my home"
+      },
+      "lines": [
+        {
+          "text": "我家旁边有一个商店。",
+          "pinyin": "Wǒ jiā pángbiān yǒu yí gè shāngdiàn.",
+          "vi": "Cạnh nhà tôi có một cửa hàng.",
+          "en": "There's a shop next to my home."
+        },
+        {
+          "text": "那个商店卖水果、牛奶和很多东西。",
+          "pinyin": "Nàge shāngdiàn mài shuǐguǒ, niúnǎi hé hěn duō dōngxi.",
+          "vi": "Cửa hàng đó bán hoa quả, sữa và nhiều thứ khác.",
+          "en": "It sells fruit, milk and lots of things."
+        },
+        {
+          "text": "东西不贵，很便宜。",
+          "pinyin": "Dōngxi bú guì, hěn piányi.",
+          "vi": "Đồ không đắt, rất rẻ.",
+          "en": "Things aren't expensive, they're cheap."
+        },
+        {
+          "text": "我买了五个苹果和两杯咖啡。",
+          "pinyin": "Wǒ mǎi le wǔ gè píngguǒ hé liǎng bēi kāfēi.",
+          "vi": "Tôi mua năm quả táo và hai cốc cà phê.",
+          "en": "I bought five apples and two coffees."
+        },
+        {
+          "text": "一共三十块。",
+          "pinyin": "Yígòng sānshí kuài.",
+          "vi": "Tổng cộng ba mươi đồng.",
+          "en": "Thirty yuan altogether."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Cửa hàng ở đâu?",
+            "en": "Where is the shop?"
+          },
+          "options": [
+            {
+              "vi": "Cạnh nhà",
+              "en": "Next to my home"
+            },
+            {
+              "vi": "Sau trường",
+              "en": "Behind the school"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Tổng cộng hết bao nhiêu?",
+            "en": "How much altogether?"
+          },
+          "options": [
+            {
+              "vi": "13 đồng",
+              "en": "13 yuan"
+            },
+            {
+              "vi": "30 đồng",
+              "en": "30 yuan"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

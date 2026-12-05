@@ -1,0 +1,817 @@
+{
+  "id": "es.a1.u08",
+  "lang": "es",
+  "level": "A1",
+  "unit": 8,
+  "title": {
+    "vi": "Mua sắm",
+    "en": "Shopping"
+  },
+  "words": [
+    {
+      "id": "es.a1.comprar",
+      "conceptId": "buy",
+      "word": "comprar",
+      "vi": "mua",
+      "en": "to buy",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Quiero comprar una camisa.",
+          "vi": "Tôi muốn mua một chiếc áo sơ mi.",
+          "en": "I want to buy a shirt."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "compro",
+          "compras",
+          "compra",
+          "compramos",
+          "compráis",
+          "compran"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.costar",
+      "conceptId": "cost",
+      "word": "costar",
+      "vi": "có giá",
+      "en": "to cost",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿Cuánto cuesta?",
+          "vi": "Cái này bao nhiêu tiền?",
+          "en": "How much is it?"
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "cuesto",
+          "cuestas",
+          "cuesta",
+          "costamos",
+          "costáis",
+          "cuestan"
+        ]
+      },
+      "bridge": {
+        "vi": "Đổi o thành ue như volver. Hay dùng nhất: cuesta (một món), cuestan (nhiều món).",
+        "en": "o → ue; mostly cuesta / cuestan."
+      }
+    },
+    {
+      "id": "es.a1.cuanto",
+      "conceptId": "how-much",
+      "word": "cuánto",
+      "vi": "bao nhiêu",
+      "en": "how much",
+      "pos": "adverb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿Cuánto es?",
+          "vi": "Hết bao nhiêu ạ?",
+          "en": "How much is it?"
+        }
+      ]
+    },
+    {
+      "id": "es.a1.precio",
+      "conceptId": "price",
+      "word": "precio",
+      "vi": "giá",
+      "en": "price",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "El precio es bueno.",
+          "vi": "Giá tốt.",
+          "en": "The price is good."
+        }
+      ],
+      "article": "el"
+    },
+    {
+      "id": "es.a1.dinero",
+      "conceptId": "money",
+      "word": "dinero",
+      "vi": "tiền",
+      "en": "money",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "No tengo mucho dinero.",
+          "vi": "Tôi không có nhiều tiền.",
+          "en": "I don't have much money."
+        }
+      ],
+      "article": "el"
+    },
+    {
+      "id": "es.a1.euro",
+      "conceptId": "currency-unit",
+      "word": "euro",
+      "vi": "đồng euro",
+      "en": "euro",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Cuesta veinte euros.",
+          "vi": "Giá hai mươi euro.",
+          "en": "It costs twenty euros."
+        }
+      ],
+      "article": "el"
+    },
+    {
+      "id": "es.a1.caro",
+      "conceptId": "expensive",
+      "word": "caro",
+      "vi": "đắt",
+      "en": "expensive",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Es muy caro.",
+          "vi": "Đắt quá.",
+          "en": "It's very expensive."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.barato",
+      "conceptId": "cheap",
+      "word": "barato",
+      "vi": "rẻ",
+      "en": "cheap",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Estos zapatos son baratos.",
+          "vi": "Đôi giày này rẻ.",
+          "en": "These shoes are cheap."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.camisa",
+      "conceptId": "shirt",
+      "word": "camisa",
+      "vi": "áo sơ mi",
+      "en": "shirt",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Esta camisa es bonita.",
+          "vi": "Chiếc áo sơ mi này đẹp.",
+          "en": "This shirt is nice."
+        }
+      ],
+      "article": "la",
+      "bridge": {
+        "vi": "Gần với \"áo sơ mi\" gốc Pháp chemise.",
+        "en": "Like French chemise."
+      }
+    },
+    {
+      "id": "es.a1.pantalon",
+      "conceptId": "trousers",
+      "word": "pantalón",
+      "vi": "quần dài",
+      "en": "trousers",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Necesito un pantalón negro.",
+          "vi": "Tôi cần một cái quần đen.",
+          "en": "I need black trousers."
+        }
+      ],
+      "article": "el",
+      "gender": "m",
+      "bridge": {
+        "vi": "Hay dùng số nhiều: los pantalones.",
+        "en": "Often plural."
+      }
+    },
+    {
+      "id": "es.a1.zapato",
+      "conceptId": "shoe",
+      "word": "zapato",
+      "vi": "giày",
+      "en": "shoe",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿Cuánto cuestan los zapatos?",
+          "vi": "Đôi giày bao nhiêu tiền?",
+          "en": "How much are the shoes?"
+        }
+      ],
+      "article": "el"
+    },
+    {
+      "id": "es.a1.ropa",
+      "conceptId": "clothes",
+      "word": "ropa",
+      "vi": "quần áo",
+      "en": "clothes",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Compro ropa en esta tienda.",
+          "vi": "Tôi mua quần áo ở cửa hàng này.",
+          "en": "I buy clothes in this shop."
+        }
+      ],
+      "article": "la",
+      "bridge": {
+        "vi": "ropa là danh từ số ít: la ropa es cara.",
+        "en": "Singular in Spanish."
+      }
+    },
+    {
+      "id": "es.a1.color",
+      "conceptId": "colour",
+      "word": "color",
+      "vi": "màu",
+      "en": "colour",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿De qué color es?",
+          "vi": "Nó màu gì?",
+          "en": "What colour is it?"
+        }
+      ],
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.rojo",
+      "conceptId": "red",
+      "word": "rojo",
+      "vi": "đỏ",
+      "en": "red",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Quiero la camisa roja.",
+          "vi": "Tôi muốn chiếc áo đỏ.",
+          "en": "I want the red shirt."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.blanco",
+      "conceptId": "white",
+      "word": "blanco",
+      "vi": "trắng",
+      "en": "white",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Los zapatos blancos son caros.",
+          "vi": "Đôi giày trắng đắt.",
+          "en": "The white shoes are expensive."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.azul",
+      "conceptId": "blue",
+      "word": "azul",
+      "vi": "xanh dương",
+      "en": "blue",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi color favorito es el azul.",
+          "vi": "Màu tôi thích nhất là xanh dương.",
+          "en": "My favourite colour is blue."
+        }
+      ],
+      "bridge": {
+        "vi": "Tận cùng phụ âm: nam nữ như nhau, số nhiều azules.",
+        "en": "Plural azules."
+      }
+    },
+    {
+      "id": "es.a1.este",
+      "conceptId": "this",
+      "word": "este",
+      "vi": "này",
+      "en": "this",
+      "pos": "pronoun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Este pantalón es barato.",
+          "vi": "Cái quần này rẻ.",
+          "en": "These trousers are cheap."
+        }
+      ],
+      "bridge": {
+        "vi": "este (giống đực), esta (giống cái), estos, estas (số nhiều).",
+        "en": "este / esta / estos / estas."
+      }
+    },
+    {
+      "id": "es.a1.talla",
+      "conceptId": "size",
+      "word": "talla",
+      "vi": "cỡ (quần áo)",
+      "en": "size",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿Qué talla usas?",
+          "vi": "Bạn mặc cỡ nào?",
+          "en": "What size are you?"
+        }
+      ],
+      "article": "la"
+    },
+    {
+      "id": "es.a1.veinte",
+      "conceptId": "twenty",
+      "word": "veinte",
+      "vi": "hai mươi",
+      "en": "twenty",
+      "pos": "number",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Tengo veinte euros.",
+          "vi": "Tôi có hai mươi euro.",
+          "en": "I have twenty euros."
+        }
+      ],
+      "bridge": {
+        "vi": "21–29 viết liền: veintiuno, veintidós...",
+        "en": "21–29 are one word."
+      }
+    },
+    {
+      "id": "es.a1.treinta",
+      "conceptId": "thirty",
+      "word": "treinta",
+      "vi": "ba mươi",
+      "en": "thirty",
+      "pos": "number",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Cuesta treinta y cinco euros.",
+          "vi": "Giá ba mươi lăm euro.",
+          "en": "It costs thirty-five euros."
+        }
+      ],
+      "bridge": {
+        "vi": "Từ 31 nối bằng y: treinta y uno, cuarenta y dos.",
+        "en": "From 31: treinta y uno."
+      }
+    },
+    {
+      "id": "es.a1.cien",
+      "conceptId": "hundred",
+      "word": "cien",
+      "vi": "một trăm",
+      "en": "a hundred",
+      "pos": "number",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Cuesta cien euros.",
+          "vi": "Giá một trăm euro.",
+          "en": "It costs a hundred euros."
+        }
+      ],
+      "bridge": {
+        "vi": "40 cuarenta, 50 cincuenta, 60 sesenta, 70 setenta, 80 ochenta, 90 noventa.",
+        "en": "Tens: cuarenta ... noventa."
+      }
+    },
+    {
+      "id": "es.a1.probarse",
+      "conceptId": "try-on",
+      "word": "probarse",
+      "vi": "mặc thử",
+      "en": "to try on",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿Puedo probarme esta camisa?",
+          "vi": "Tôi mặc thử áo này được không?",
+          "en": "Can I try this shirt on?"
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "me pruebo",
+          "te pruebas",
+          "se prueba",
+          "nos probamos",
+          "os probáis",
+          "se prueban"
+        ]
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.a1.g.cuanto-cuesta",
+      "title": {
+        "vi": "Hỏi giá: ¿Cuánto cuesta?",
+        "en": "Asking prices: ¿Cuánto cuesta?"
+      },
+      "pattern": "¿Cuánto cuesta + một món? · ¿Cuánto cuestan + nhiều món? → Cuesta(n) + số + euros",
+      "explain": {
+        "vi": "Một món dùng cuesta, nhiều món (giày, quần) dùng cuestan. Trả lời cũng vậy. Khi tính tiền cả hóa đơn, hỏi ngắn: ¿Cuánto es?",
+        "en": "cuesta for one item, cuestan for several. ¿Cuánto es? for the total."
+      },
+      "examples": [
+        {
+          "text": "¿Cuánto cuesta esta camisa?",
+          "vi": "Chiếc áo này bao nhiêu tiền?",
+          "en": "How much is this shirt?"
+        },
+        {
+          "text": "Cuesta veinticinco euros.",
+          "vi": "Giá hai mươi lăm euro.",
+          "en": "It's twenty-five euros."
+        },
+        {
+          "text": "¿Cuánto cuestan los zapatos?",
+          "vi": "Đôi giày bao nhiêu tiền?",
+          "en": "How much are the shoes?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "¿Cuánto ",
+          "after": " el pantalón?",
+          "answer": "cuesta",
+          "options": [
+            "cuesta",
+            "cuestan"
+          ],
+          "vi": "Cái quần bao nhiêu tiền?",
+          "en": "How much are the trousers?"
+        },
+        {
+          "type": "cloze",
+          "before": "Los zapatos ",
+          "after": " cien euros.",
+          "answer": "cuestan",
+          "options": [
+            "cuestan",
+            "cuesta"
+          ],
+          "vi": "Đôi giày giá một trăm euro.",
+          "en": "The shoes cost a hundred euros."
+        },
+        {
+          "type": "order",
+          "text": "¿Cuánto cuesta esta camisa?",
+          "vi": "Chiếc áo này bao nhiêu tiền?",
+          "en": "How much is this shirt?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.demostrativos",
+      "title": {
+        "vi": "Này: este, esta, estos, estas",
+        "en": "This: este, esta, estos, estas"
+      },
+      "pattern": "este + giống đực · esta + giống cái · estos / estas + số nhiều",
+      "explain": {
+        "vi": "este, esta (này) đứng trước danh từ và đổi theo giống, số giống tính từ: este pantalón, esta camisa, estos zapatos.",
+        "en": "Demonstratives agree with the noun."
+      },
+      "examples": [
+        {
+          "text": "Esta camisa es muy bonita.",
+          "vi": "Chiếc áo này rất đẹp.",
+          "en": "This shirt is very nice."
+        },
+        {
+          "text": "Este color no me gusta.",
+          "vi": "Tôi không thích màu này.",
+          "en": "I don't like this colour."
+        },
+        {
+          "text": "Estos zapatos son baratos.",
+          "vi": "Đôi giày này rẻ.",
+          "en": "These shoes are cheap."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": " talla es grande.",
+          "answer": "Esta",
+          "options": [
+            "Esta",
+            "Este"
+          ],
+          "vi": "Cỡ này to.",
+          "en": "This size is big."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": " pantalones son caros.",
+          "answer": "Estos",
+          "options": [
+            "Estos",
+            "Este",
+            "Estas"
+          ],
+          "vi": "Mấy cái quần này đắt.",
+          "en": "These trousers are expensive."
+        },
+        {
+          "type": "order",
+          "text": "Quiero comprar este zapato.",
+          "vi": "Tôi muốn mua chiếc giày này.",
+          "en": "I want to buy this shoe."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.colores",
+      "title": {
+        "vi": "Màu sắc và số đến 100",
+        "en": "Colours and numbers to 100"
+      },
+      "pattern": "danh từ + màu (đổi giống, số) · 20 veinte · 30 treinta · 31 treinta y uno · 100 cien",
+      "explain": {
+        "vi": "Màu là tính từ, đứng sau danh từ và đổi theo: camisa roja, zapatos rojos. azul, verde không đổi giống. Số từ 31 trở đi nối hàng chục với hàng đơn vị bằng y.",
+        "en": "Colours follow and agree. From 31, tens + y + units."
+      },
+      "examples": [
+        {
+          "text": "Quiero una camisa blanca.",
+          "vi": "Tôi muốn một chiếc áo trắng.",
+          "en": "I want a white shirt."
+        },
+        {
+          "text": "Los zapatos azules cuestan cuarenta euros.",
+          "vi": "Đôi giày xanh giá bốn mươi euro.",
+          "en": "The blue shoes cost forty euros."
+        },
+        {
+          "text": "Son treinta y dos euros.",
+          "vi": "Hết ba mươi hai euro.",
+          "en": "That's thirty-two euros."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Una camisa ",
+          "after": ", por favor.",
+          "answer": "roja",
+          "options": [
+            "roja",
+            "rojo"
+          ],
+          "vi": "Cho một chiếc áo đỏ.",
+          "en": "A red shirt, please."
+        },
+        {
+          "type": "cloze",
+          "before": "Cuesta treinta ",
+          "after": " cinco euros.",
+          "answer": "y",
+          "options": [
+            "y",
+            "e"
+          ],
+          "vi": "Giá ba mươi lăm euro.",
+          "en": "It costs thirty-five euros."
+        },
+        {
+          "type": "order",
+          "text": "Los pantalones blancos son baratos.",
+          "vi": "Quần trắng thì rẻ.",
+          "en": "The white trousers are cheap."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.a1.r.tienda-ropa",
+      "title": {
+        "vi": "Hội thoại: Ở cửa hàng quần áo",
+        "en": "Dialogue: In a clothes shop"
+      },
+      "lines": [
+        {
+          "text": "Hola, ¿qué necesita?",
+          "vi": "Chào chị, chị cần gì ạ?",
+          "en": "Hello, what do you need?",
+          "speaker": "Dependienta"
+        },
+        {
+          "text": "Quiero comprar una camisa.",
+          "vi": "Tôi muốn mua một chiếc áo sơ mi.",
+          "en": "I want to buy a shirt.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "¿De qué color?",
+          "vi": "Màu gì ạ?",
+          "en": "What colour?",
+          "speaker": "Dependienta"
+        },
+        {
+          "text": "Blanca o azul. ¿Cuánto cuesta esta?",
+          "vi": "Trắng hoặc xanh. Chiếc này bao nhiêu ạ?",
+          "en": "White or blue. How much is this one?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "Cuesta treinta euros.",
+          "vi": "Giá ba mươi euro.",
+          "en": "Thirty euros.",
+          "speaker": "Dependienta"
+        },
+        {
+          "text": "Es un poco cara. ¿Puedo probármela?",
+          "vi": "Hơi đắt. Tôi mặc thử được không?",
+          "en": "It's a bit expensive. Can I try it on?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "Claro. ¿Qué talla usa?",
+          "vi": "Tất nhiên. Chị mặc cỡ nào?",
+          "en": "Of course. What size are you?",
+          "speaker": "Dependienta"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Lan muốn mua gì?",
+            "en": "What does Lan want to buy?"
+          },
+          "options": [
+            {
+              "vi": "Giày",
+              "en": "Shoes"
+            },
+            {
+              "vi": "Áo sơ mi",
+              "en": "A shirt"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Chiếc áo giá bao nhiêu?",
+            "en": "How much is the shirt?"
+          },
+          "options": [
+            {
+              "vi": "20 euro",
+              "en": "20 euros"
+            },
+            {
+              "vi": "30 euro",
+              "en": "30 euros"
+            },
+            {
+              "vi": "13 euro",
+              "en": "13 euros"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.r.rebajas",
+      "title": {
+        "vi": "Mùa giảm giá",
+        "en": "The sales"
+      },
+      "lines": [
+        {
+          "text": "En enero hay rebajas en España.",
+          "vi": "Tháng một ở Tây Ban Nha có đợt giảm giá.",
+          "en": "In January there are sales in Spain."
+        },
+        {
+          "text": "La ropa es más barata y las tiendas están llenas.",
+          "vi": "Quần áo rẻ hơn và cửa hàng đông nghẹt.",
+          "en": "Clothes are cheaper and shops are full."
+        },
+        {
+          "text": "Ana compra unos zapatos rojos por cuarenta euros.",
+          "vi": "Ana mua một đôi giày đỏ giá bốn mươi euro.",
+          "en": "Ana buys red shoes for forty euros."
+        },
+        {
+          "text": "Su hermano compra dos camisas blancas.",
+          "vi": "Anh trai cô mua hai chiếc áo trắng.",
+          "en": "Her brother buys two white shirts."
+        },
+        {
+          "text": "No tienen mucho dinero, pero están contentos.",
+          "vi": "Họ không có nhiều tiền, nhưng rất vui.",
+          "en": "They don't have much money, but they're happy."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Giày của Ana màu gì?",
+            "en": "What colour are Ana's shoes?"
+          },
+          "options": [
+            {
+              "vi": "Đỏ",
+              "en": "Red"
+            },
+            {
+              "vi": "Trắng",
+              "en": "White"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Đợt giảm giá vào tháng mấy?",
+            "en": "When are the sales?"
+          },
+          "options": [
+            {
+              "vi": "Tháng một",
+              "en": "January"
+            },
+            {
+              "vi": "Tháng tám",
+              "en": "August"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
