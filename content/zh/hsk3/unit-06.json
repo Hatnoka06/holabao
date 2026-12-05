@@ -1,0 +1,1133 @@
+{
+  "id": "zh.hsk3.u06",
+  "lang": "zh",
+  "level": 3,
+  "unit": 6,
+  "title": {
+    "vi": "Công việc và liên lạc",
+    "en": "Work and communication"
+  },
+  "words": [
+    {
+      "id": "zh.hsk3.bangongshi",
+      "conceptId": "zh-bangongshi",
+      "hanzi": "办公室",
+      "pinyin": "bàngōngshì",
+      "hanViet": "biện công thất",
+      "vi": "văn phòng",
+      "en": "office",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "经理在办公室里。",
+          "pinyin": "Jīnglǐ zài bàngōngshì lǐ.",
+          "vi": "Giám đốc ở trong văn phòng.",
+          "en": "The manager is in the office."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.jingli",
+      "conceptId": "zh-jingli",
+      "hanzi": "经理",
+      "pinyin": "jīnglǐ",
+      "hanViet": "kinh lý",
+      "vi": "giám đốc, quản lý",
+      "en": "manager",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们经理人很好。",
+          "pinyin": "Wǒmen jīnglǐ rén hěn hǎo.",
+          "vi": "Quản lý của chúng tôi rất tốt.",
+          "en": "Our manager is nice."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.tongshi",
+      "conceptId": "zh-tongshi",
+      "hanzi": "同事",
+      "pinyin": "tóngshì",
+      "hanViet": "đồng sự",
+      "vi": "đồng nghiệp",
+      "en": "colleague",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他是我的同事。",
+          "pinyin": "Tā shì wǒ de tóngshì.",
+          "vi": "Anh ấy là đồng nghiệp của tôi.",
+          "en": "He's my colleague."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"đồng sự\" = đồng nghiệp.",
+        "en": "Colleague."
+      }
+    },
+    {
+      "id": "zh.hsk3.ban-4",
+      "conceptId": "zh-ban-4",
+      "hanzi": "办",
+      "pinyin": "bàn",
+      "hanViet": "biện",
+      "vi": "làm, lo (việc)",
+      "en": "to do, to handle",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这件事我来办。",
+          "pinyin": "Zhè jiàn shì wǒ lái bàn.",
+          "vi": "Việc này để tôi lo.",
+          "en": "I'll handle this."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.banfa",
+      "conceptId": "zh-banfa",
+      "hanzi": "办法",
+      "pinyin": "bànfǎ",
+      "hanViet": "biện pháp",
+      "vi": "cách, biện pháp",
+      "en": "way, method",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你有什么好办法？",
+          "pinyin": "Nǐ yǒu shénme hǎo bànfǎ?",
+          "vi": "Bạn có cách gì hay?",
+          "en": "Do you have a good idea?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"biện pháp\". 没办法 = hết cách.",
+        "en": "没办法 = no way."
+      }
+    },
+    {
+      "id": "zh.hsk3.jiejue",
+      "conceptId": "zh-jiejue",
+      "hanzi": "解决",
+      "pinyin": "jiějué",
+      "hanViet": "giải quyết",
+      "vi": "giải quyết",
+      "en": "to solve",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个问题怎么解决？",
+          "pinyin": "Zhège wèntí zěnme jiějué?",
+          "vi": "Vấn đề này giải quyết thế nào?",
+          "en": "How do we solve this problem?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"giải quyết\".",
+        "en": "Same as \"giải quyết\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.huiyi",
+      "conceptId": "zh-huiyi",
+      "hanzi": "会议",
+      "pinyin": "huìyì",
+      "hanViet": "hội nghị",
+      "vi": "cuộc họp",
+      "en": "meeting",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "会议三点开始。",
+          "pinyin": "Huìyì sān diǎn kāishǐ.",
+          "vi": "Cuộc họp bắt đầu lúc ba giờ.",
+          "en": "The meeting starts at three."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.kaihui",
+      "conceptId": "zh-kaihui",
+      "hanzi": "开会",
+      "pinyin": "kāihuì",
+      "hanViet": "khai hội",
+      "vi": "họp",
+      "en": "to have a meeting",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "经理正在开会。",
+          "pinyin": "Jīnglǐ zhèngzài kāihuì.",
+          "vi": "Giám đốc đang họp.",
+          "en": "The manager is in a meeting."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.xuyao",
+      "conceptId": "zh-xuyao",
+      "hanzi": "需要",
+      "pinyin": "xūyào",
+      "hanViet": "nhu yếu",
+      "vi": "cần",
+      "en": "to need",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你需要帮助吗？",
+          "pinyin": "Nǐ xūyào bāngzhù ma?",
+          "vi": "Bạn có cần giúp không?",
+          "en": "Do you need help?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.yaoqiu",
+      "conceptId": "zh-yaoqiu",
+      "hanzi": "要求",
+      "pinyin": "yāoqiú",
+      "hanViet": "yêu cầu",
+      "vi": "yêu cầu",
+      "en": "to require; requirement",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "老师要求我们每天写作业。",
+          "pinyin": "Lǎoshī yāoqiú wǒmen měi tiān xiě zuòyè.",
+          "vi": "Thầy yêu cầu chúng tôi làm bài tập mỗi ngày.",
+          "en": "The teacher requires homework every day."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"yêu cầu\".",
+        "en": "Same as \"yêu cầu\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.bangzhu",
+      "conceptId": "zh-bangzhu",
+      "hanzi": "帮助",
+      "pinyin": "bāngzhù",
+      "hanViet": "bang trợ",
+      "vi": "giúp đỡ; sự giúp đỡ",
+      "en": "to help; help",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "谢谢你的帮助！",
+          "pinyin": "Xièxie nǐ de bāngzhù!",
+          "vi": "Cảm ơn sự giúp đỡ của bạn!",
+          "en": "Thanks for your help!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.liwu",
+      "conceptId": "zh-liwu",
+      "hanzi": "礼物",
+      "pinyin": "lǐwù",
+      "hanViet": "lễ vật",
+      "vi": "quà",
+      "en": "gift",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是我送给你的礼物。",
+          "pinyin": "Zhè shì wǒ sòng gěi nǐ de lǐwù.",
+          "vi": "Đây là quà tôi tặng bạn.",
+          "en": "This is a present for you."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.fuwu",
+      "conceptId": "zh-fuwu",
+      "hanzi": "服务",
+      "pinyin": "fúwù",
+      "hanViet": "phục vụ",
+      "vi": "phục vụ",
+      "en": "to serve; service",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个饭馆的服务很好。",
+          "pinyin": "Zhège fànguǎn de fúwù hěn hǎo.",
+          "vi": "Phục vụ ở quán này rất tốt.",
+          "en": "The service here is good."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"phục vụ\".",
+        "en": "Same as \"phục vụ\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.yuan-3",
+      "conceptId": "zh-yuan-3",
+      "hanzi": "员",
+      "pinyin": "yuán",
+      "hanViet": "viên",
+      "vi": "nhân viên (hậu tố)",
+      "en": "member, staff",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他是这儿的服务员。",
+          "pinyin": "Tā shì zhèr de fúwùyuán.",
+          "vi": "Anh ấy là phục vụ ở đây.",
+          "en": "He works here as a waiter."
+        }
+      ],
+      "bridge": {
+        "vi": "Hậu tố \"viên\" như nhân viên: 服务员, 运动员.",
+        "en": "Suffix for staff/members."
+      }
+    },
+    {
+      "id": "zh.hsk3.qingjia",
+      "conceptId": "zh-qingjia",
+      "hanzi": "请假",
+      "pinyin": "qǐngjià",
+      "hanViet": "thỉnh giả",
+      "vi": "xin nghỉ",
+      "en": "to ask for leave",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我生病了，要请假。",
+          "pinyin": "Wǒ shēngbìng le, yào qǐngjià.",
+          "vi": "Tôi ốm, phải xin nghỉ.",
+          "en": "I'm ill and need to take leave."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.xiujia",
+      "conceptId": "zh-xiujia",
+      "hanzi": "休假",
+      "pinyin": "xiūjià",
+      "hanViet": "hưu giả",
+      "vi": "nghỉ phép",
+      "en": "to be on holiday",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "经理下周休假。",
+          "pinyin": "Jīnglǐ xià zhōu xiūjià.",
+          "vi": "Tuần sau giám đốc nghỉ phép.",
+          "en": "The manager is on holiday next week."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.jiaqi",
+      "conceptId": "zh-jiaqi",
+      "hanzi": "假期",
+      "pinyin": "jiàqī",
+      "hanViet": "giả kỳ",
+      "vi": "kỳ nghỉ",
+      "en": "holiday period",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "假期你想去哪儿？",
+          "pinyin": "Jiàqī nǐ xiǎng qù nǎr?",
+          "vi": "Kỳ nghỉ bạn muốn đi đâu?",
+          "en": "Where do you want to go for the holidays?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.fangjia",
+      "conceptId": "zh-fangjia",
+      "hanzi": "放假",
+      "pinyin": "fàngjià",
+      "hanViet": "phóng giả",
+      "vi": "được nghỉ (lễ, hè)",
+      "en": "to have a holiday",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学校七月放假。",
+          "pinyin": "Xuéxiào qī yuè fàngjià.",
+          "vi": "Tháng bảy trường được nghỉ.",
+          "en": "School breaks up in July."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.fangxue",
+      "conceptId": "zh-fangxue",
+      "hanzi": "放学",
+      "pinyin": "fàngxué",
+      "hanViet": "phóng học",
+      "vi": "tan học",
+      "en": "school is out",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "孩子四点放学。",
+          "pinyin": "Háizi sì diǎn fàngxué.",
+          "vi": "Con tan học lúc bốn giờ.",
+          "en": "The kids finish school at four."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.mingdan",
+      "conceptId": "zh-mingdan",
+      "hanzi": "名单",
+      "pinyin": "míngdān",
+      "hanViet": "danh đan",
+      "vi": "danh sách",
+      "en": "list of names",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "名单上没有我的名字。",
+          "pinyin": "Míngdān shàng méiyǒu wǒ de míngzi.",
+          "vi": "Trong danh sách không có tên tôi.",
+          "en": "My name isn't on the list."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.haoma",
+      "conceptId": "zh-haoma",
+      "hanzi": "号码",
+      "pinyin": "hàomǎ",
+      "hanViet": "hiệu mã",
+      "vi": "số",
+      "en": "number",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你的手机号码是多少？",
+          "pinyin": "Nǐ de shǒujī hàomǎ shì duōshao?",
+          "vi": "Số điện thoại của bạn là bao nhiêu?",
+          "en": "What's your phone number?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.youjian",
+      "conceptId": "zh-youjian",
+      "hanzi": "邮件",
+      "pinyin": "yóujiàn",
+      "hanViet": "bưu kiện",
+      "vi": "thư (điện tử)",
+      "en": "email; mail",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我给你发了一个邮件。",
+          "pinyin": "Wǒ gěi nǐ fā le yí gè yóujiàn.",
+          "vi": "Tôi đã gửi cho bạn một email.",
+          "en": "I sent you an email."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.youxiang",
+      "conceptId": "zh-youxiang",
+      "hanzi": "邮箱",
+      "pinyin": "yóuxiāng",
+      "hanViet": "bưu tương",
+      "vi": "hộp thư (email)",
+      "en": "mailbox; email address",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请告诉我你的邮箱。",
+          "pinyin": "Qǐng gàosu wǒ nǐ de yóuxiāng.",
+          "vi": "Cho tôi địa chỉ email của bạn.",
+          "en": "Please give me your email address."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.wangzhan",
+      "conceptId": "zh-wangzhan",
+      "hanzi": "网站",
+      "pinyin": "wǎngzhàn",
+      "hanViet": "võng trạm",
+      "vi": "trang web",
+      "en": "website",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个网站很好。",
+          "pinyin": "Zhège wǎngzhàn hěn hǎo.",
+          "vi": "Trang web này rất tốt.",
+          "en": "This website is good."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.xinwen",
+      "conceptId": "zh-xinwen",
+      "hanzi": "新闻",
+      "pinyin": "xīnwén",
+      "hanViet": "tân văn",
+      "vi": "tin tức",
+      "en": "news",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我每天早上看新闻。",
+          "pinyin": "Wǒ měi tiān zǎoshang kàn xīnwén.",
+          "vi": "Sáng nào tôi cũng xem tin tức.",
+          "en": "I read the news every morning."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"tân văn\" = tin mới. Báo chí là 报纸.",
+        "en": "News."
+      }
+    },
+    {
+      "id": "zh.hsk3.baozhi",
+      "conceptId": "zh-baozhi",
+      "hanzi": "报纸",
+      "pinyin": "bàozhǐ",
+      "hanViet": "báo chỉ",
+      "vi": "báo (giấy)",
+      "en": "newspaper",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "爷爷喜欢看报纸。",
+          "pinyin": "Yéye xǐhuan kàn bàozhǐ.",
+          "vi": "Ông thích đọc báo.",
+          "en": "Grandpa likes reading the paper."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.xin-2",
+      "conceptId": "zh-xin-2",
+      "hanzi": "信",
+      "pinyin": "xìn",
+      "hanViet": "tín",
+      "vi": "thư",
+      "en": "letter",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我给朋友写了一封信。",
+          "pinyin": "Wǒ gěi péngyou xiě le yì fēng xìn.",
+          "vi": "Tôi viết cho bạn một lá thư.",
+          "en": "I wrote a letter to a friend."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.feng-2",
+      "conceptId": "zh-feng-2",
+      "hanzi": "封",
+      "pinyin": "fēng",
+      "hanViet": "phong",
+      "vi": "(lượng từ cho thư)",
+      "en": "measure word for letters",
+      "pos": "measure",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你收到那封信了吗？",
+          "pinyin": "Nǐ shōudào nà fēng xìn le ma?",
+          "vi": "Bạn nhận được lá thư đó chưa?",
+          "en": "Did you get that letter?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.shoudao",
+      "conceptId": "zh-shoudao",
+      "hanzi": "收到",
+      "pinyin": "shōudào",
+      "hanViet": "thu đáo",
+      "vi": "nhận được",
+      "en": "to receive",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我收到你的邮件了。",
+          "pinyin": "Wǒ shōudào nǐ de yóujiàn le.",
+          "vi": "Tôi nhận được email của bạn rồi.",
+          "en": "I got your email."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.fa",
+      "conceptId": "zh-fa",
+      "hanzi": "发",
+      "pinyin": "fā",
+      "hanViet": "phát",
+      "vi": "gửi; phát",
+      "en": "to send",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请把照片发给我。",
+          "pinyin": "Qǐng bǎ zhàopiàn fā gěi wǒ.",
+          "vi": "Gửi ảnh cho tôi nhé.",
+          "en": "Please send me the photos."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.kaiji",
+      "conceptId": "zh-kaiji",
+      "hanzi": "开机",
+      "pinyin": "kāijī",
+      "hanViet": "khai cơ",
+      "vi": "bật máy",
+      "en": "to switch on",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我刚开机。",
+          "pinyin": "Wǒ gāng kāijī.",
+          "vi": "Tôi vừa bật máy.",
+          "en": "I've just switched it on."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.guanji",
+      "conceptId": "zh-guanji",
+      "hanzi": "关机",
+      "pinyin": "guānjī",
+      "hanViet": "quan cơ",
+      "vi": "tắt máy",
+      "en": "to switch off",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "开会的时候请关机。",
+          "pinyin": "Kāihuì de shíhou qǐng guānjī.",
+          "vi": "Khi họp xin tắt máy.",
+          "en": "Please switch off phones in meetings."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.erji",
+      "conceptId": "zh-erji",
+      "hanzi": "耳机",
+      "pinyin": "ěrjī",
+      "hanViet": "nhĩ cơ",
+      "vi": "tai nghe",
+      "en": "earphones",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我用耳机听歌。",
+          "pinyin": "Wǒ yòng ěrjī tīng gē.",
+          "vi": "Tôi dùng tai nghe nghe nhạc.",
+          "en": "I listen to songs with earphones."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.xiangji",
+      "conceptId": "zh-xiangji",
+      "hanzi": "相机",
+      "pinyin": "xiàngjī",
+      "hanViet": "tướng cơ",
+      "vi": "máy ảnh",
+      "en": "camera",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个相机很贵。",
+          "pinyin": "Zhège xiàngjī hěn guì.",
+          "vi": "Máy ảnh này rất đắt.",
+          "en": "This camera is expensive."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zhaopian",
+      "conceptId": "zh-zhaopian",
+      "hanzi": "照片",
+      "pinyin": "zhàopiàn",
+      "hanViet": "chiếu phiến",
+      "vi": "bức ảnh",
+      "en": "photo",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个照片很漂亮！",
+          "pinyin": "Zhège zhàopiàn hěn piàoliang!",
+          "vi": "Bức ảnh này đẹp quá!",
+          "en": "What a beautiful photo!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zhaoxiang",
+      "conceptId": "zh-zhaoxiang",
+      "hanzi": "照相",
+      "pinyin": "zhàoxiàng",
+      "hanViet": "chiếu tướng",
+      "vi": "chụp ảnh",
+      "en": "to take photos",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们在这儿照相吧。",
+          "pinyin": "Wǒmen zài zhèr zhàoxiàng ba.",
+          "vi": "Mình chụp ảnh ở đây nhé.",
+          "en": "Let's take a photo here."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.paizhao",
+      "conceptId": "zh-paizhao",
+      "hanzi": "拍照",
+      "pinyin": "pāizhào",
+      "hanViet": "phách chiếu",
+      "vi": "chụp ảnh",
+      "en": "to take a picture",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这儿可以拍照吗？",
+          "pinyin": "Zhèr kěyǐ pāizhào ma?",
+          "vi": "Ở đây có được chụp ảnh không?",
+          "en": "Can I take photos here?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zhao-2",
+      "conceptId": "zh-zhao-2",
+      "hanzi": "照",
+      "pinyin": "zhào",
+      "hanViet": "chiếu",
+      "vi": "chụp; chiếu, soi",
+      "en": "to take (photo); to shine",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你帮我照一张，好吗？",
+          "pinyin": "Nǐ bāng wǒ zhào yì zhāng, hǎo ma?",
+          "vi": "Bạn chụp giúp tôi một tấm nhé?",
+          "en": "Could you take a picture of me?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.ka",
+      "conceptId": "zh-ka",
+      "hanzi": "卡",
+      "pinyin": "kǎ",
+      "hanViet": "ca",
+      "vi": "thẻ",
+      "en": "card",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "可以用卡吗？",
+          "pinyin": "Kěyǐ yòng kǎ ma?",
+          "vi": "Trả bằng thẻ được không?",
+          "en": "Can I pay by card?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.yinhangka",
+      "conceptId": "zh-yinhangka",
+      "hanzi": "银行卡",
+      "pinyin": "yínhángkǎ",
+      "hanViet": "ngân hàng ca",
+      "vi": "thẻ ngân hàng",
+      "en": "bank card",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的银行卡丢了。",
+          "pinyin": "Wǒ de yínhángkǎ diū le.",
+          "vi": "Tôi mất thẻ ngân hàng rồi.",
+          "en": "I've lost my bank card."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.xinyongka",
+      "conceptId": "zh-xinyongka",
+      "hanzi": "信用卡",
+      "pinyin": "xìnyòngkǎ",
+      "hanViet": "tín dụng ca",
+      "vi": "thẻ tín dụng",
+      "en": "credit card",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这儿可以用信用卡吗？",
+          "pinyin": "Zhèr kěyǐ yòng xìnyòngkǎ ma?",
+          "vi": "Ở đây dùng thẻ tín dụng được không?",
+          "en": "Do you take credit cards?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.waimai",
+      "conceptId": "zh-waimai",
+      "hanzi": "外卖",
+      "pinyin": "wàimài",
+      "hanViet": "ngoại mại",
+      "vi": "đồ ăn giao tận nơi",
+      "en": "takeaway, delivery",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天太累了，叫外卖吧。",
+          "pinyin": "Jīntiān tài lèi le, jiào wàimài ba.",
+          "vi": "Hôm nay mệt quá, gọi đồ ăn ngoài đi.",
+          "en": "I'm too tired, let's order delivery."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk3.g.gei",
+      "title": {
+        "vi": "Làm cho ai: 给 + người + động từ / động từ + 给 + người",
+        "en": "For / to someone: 给"
+      },
+      "pattern": "给 + người + động từ (làm cho ai) · 发 / 送 / 寄 + 给 + người (gửi cho ai)",
+      "explain": {
+        "vi": "给 đứng trước động từ: 我给妈妈打电话 (gọi cho mẹ). Với động từ chuyển giao như 发, 送, 交, 给 đứng sau động từ: 发给我, 送给她.",
+        "en": "给 + person + verb; or transfer verb + 给 + person."
+      },
+      "examples": [
+        {
+          "text": "我给经理发了一个邮件。",
+          "pinyin": "Wǒ gěi jīnglǐ fā le yí gè yóujiàn.",
+          "vi": "Tôi gửi email cho giám đốc.",
+          "en": "I emailed the manager."
+        },
+        {
+          "text": "请把照片发给我。",
+          "pinyin": "Qǐng bǎ zhàopiàn fā gěi wǒ.",
+          "vi": "Gửi ảnh cho tôi nhé.",
+          "en": "Send me the photos."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "晚上我",
+          "after": "家人打电话。",
+          "answer": "给",
+          "options": [
+            "给",
+            "跟",
+            "对"
+          ],
+          "vi": "Buổi tối tôi gọi điện cho người nhà.",
+          "en": "I call my family in the evening."
+        },
+        {
+          "type": "order",
+          "text": "这是我送给你的礼物。",
+          "vi": "Đây là quà tôi tặng bạn.",
+          "en": "This is a present for you."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk3.g.v-bu-liao",
+      "title": {
+        "vi": "Khả năng: Động từ + 得 / 不 + kết quả",
+        "en": "Potential complements"
+      },
+      "pattern": "Động từ + 得 + kết quả (làm được) · Động từ + 不 + kết quả (không làm được)",
+      "explain": {
+        "vi": "Chèn 得 hoặc 不 giữa động từ và kết quả để nói có làm nổi không: 听得懂 (nghe hiểu được), 听不懂 (nghe không hiểu), 找不到 (tìm không thấy).",
+        "en": "得/不 between verb and result = can/can't."
+      },
+      "examples": [
+        {
+          "text": "他说得太快，我听不懂。",
+          "pinyin": "Tā shuō de tài kuài, wǒ tīng bu dǒng.",
+          "vi": "Anh ấy nói nhanh quá, tôi nghe không hiểu.",
+          "en": "He speaks too fast; I can't follow."
+        },
+        {
+          "text": "我的银行卡找不到了。",
+          "pinyin": "Wǒ de yínhángkǎ zhǎo bu dào le.",
+          "vi": "Tôi tìm không thấy thẻ ngân hàng.",
+          "en": "I can't find my bank card."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "黑板上的字你看得",
+          "after": "吗？",
+          "answer": "清楚",
+          "options": [
+            "清楚",
+            "认真",
+            "方便"
+          ],
+          "vi": "Bạn nhìn rõ chữ trên bảng không?",
+          "en": "Can you see the board clearly?"
+        },
+        {
+          "type": "order",
+          "text": "这个问题我解决不了。",
+          "vi": "Vấn đề này tôi không giải quyết được.",
+          "en": "I can't solve this problem."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk3.g.de-shihou",
+      "title": {
+        "vi": "Khi …: … 的时候",
+        "en": "When: … 的时候"
+      },
+      "pattern": "sự việc + 的时候, mệnh đề chính",
+      "explain": {
+        "vi": "的时候 đứng SAU sự việc để nói \"khi, lúc\": 开会的时候 = khi họp; 小的时候 = hồi nhỏ.",
+        "en": "…的时候 = when …."
+      },
+      "examples": [
+        {
+          "text": "开会的时候请关机。",
+          "pinyin": "Kāihuì de shíhou qǐng guānjī.",
+          "vi": "Khi họp xin tắt máy.",
+          "en": "Please switch off phones during meetings."
+        },
+        {
+          "text": "放假的时候我回家。",
+          "pinyin": "Fàngjià de shíhou wǒ huí jiā.",
+          "vi": "Lúc được nghỉ tôi về nhà.",
+          "en": "I go home during the holidays."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "吃饭",
+          "after": "别看手机。",
+          "answer": "的时候",
+          "options": [
+            "的时候",
+            "以前",
+            "以外"
+          ],
+          "vi": "Lúc ăn đừng xem điện thoại.",
+          "en": "Don't look at your phone while eating."
+        },
+        {
+          "type": "order",
+          "text": "上班的时候我很忙。",
+          "vi": "Lúc đi làm tôi rất bận.",
+          "en": "I'm busy at work."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk3.r.qingjia",
+      "title": {
+        "vi": "Hội thoại: Xin nghỉ",
+        "en": "Dialogue: Asking for leave"
+      },
+      "lines": [
+        {
+          "text": "经理，您好！我想请假。",
+          "pinyin": "Jīnglǐ, nín hǎo! Wǒ xiǎng qǐngjià.",
+          "vi": "Chào giám đốc! Tôi muốn xin nghỉ.",
+          "en": "Hello! I'd like to take some leave.",
+          "speaker": "Minh"
+        },
+        {
+          "text": "怎么了？",
+          "pinyin": "Zěnme le?",
+          "vi": "Có chuyện gì vậy?",
+          "en": "What's wrong?",
+          "speaker": "经理"
+        },
+        {
+          "text": "我妈妈生病住院了，我需要回家照顾她。",
+          "pinyin": "Wǒ māma shēngbìng zhùyuàn le, wǒ xūyào huí jiā zhàogu tā.",
+          "vi": "Mẹ tôi ốm phải nằm viện, tôi cần về chăm mẹ.",
+          "en": "My mother is in hospital; I need to look after her.",
+          "speaker": "Minh"
+        },
+        {
+          "text": "好，没有问题。明天的会议怎么办？",
+          "pinyin": "Hǎo, méiyǒu wèntí. Míngtiān de huìyì zěnme bàn?",
+          "vi": "Được, không vấn đề gì. Cuộc họp ngày mai thì sao?",
+          "en": "Okay. What about tomorrow's meeting?",
+          "speaker": "经理"
+        },
+        {
+          "text": "我已经把会议的东西发到您的邮箱了。同事小张会帮我。",
+          "pinyin": "Wǒ yǐjīng bǎ huìyì de dōngxi fā dào nín de yóuxiāng le. Tóngshì Xiǎo Zhāng huì bāng wǒ.",
+          "vi": "Tôi đã gửi tài liệu họp vào email của anh rồi. Đồng nghiệp Tiểu Trương sẽ giúp tôi.",
+          "en": "I've emailed you the meeting files. My colleague Xiao Zhang will help.",
+          "speaker": "Minh"
+        },
+        {
+          "text": "好。你放心回去吧。",
+          "pinyin": "Hǎo. Nǐ fàngxīn huíqu ba.",
+          "vi": "Được. Cậu cứ yên tâm về đi.",
+          "en": "Good. Don't worry, go home.",
+          "speaker": "经理"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Minh về nhà làm gì?",
+            "en": "What will Minh do at home?"
+          },
+          "options": [
+            {
+              "vi": "Chăm mẹ",
+              "en": "Look after his mother"
+            },
+            {
+              "vi": "Đi họp",
+              "en": "Attend a meeting"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Vì sao Minh xin nghỉ?",
+            "en": "Why?"
+          },
+          "options": [
+            {
+              "vi": "Mẹ nằm viện",
+              "en": "Mother in hospital"
+            },
+            {
+              "vi": "Đi du lịch",
+              "en": "A trip"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Minh gửi tài liệu họp bằng gì?",
+            "en": "How did Minh send the files?"
+          },
+          "options": [
+            {
+              "vi": "Email",
+              "en": "Email"
+            },
+            {
+              "vi": "Thư tay",
+              "en": "A letter"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
