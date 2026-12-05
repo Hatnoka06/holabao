@@ -60,3 +60,4 @@
 - Tiếng TBN B1 Unit 1–4 (thì quá khứ, pluscuamperfecto, futuro, condicional): 299 từ, needsReview.
 - Tiếng TBN B1 Unit 5–8 (subjuntivo: mong ước, cảm xúc, lời khuyên, ý kiến): needsReview.
 - Tiếng TBN B1 Unit 9–12 (cuando + subjuntivo, điều kiện loại 1, câu gián tiếp, đại từ quan hệ): needsReview.
+- Tiếng TBN B1 Unit 13–16 (bị động, mệnh lệnh phủ định, cụm động từ, lập luận): needsReview.

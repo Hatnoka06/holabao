@@ -1,0 +1,1766 @@
+{
+  "id": "es.b1.u15",
+  "lang": "es",
+  "level": "B1",
+  "unit": 15,
+  "title": {
+    "vi": "Công việc hằng ngày",
+    "en": "Day-to-day at work"
+  },
+  "words": [
+    {
+      "id": "es.b1.oficina-de-empleo",
+      "conceptId": "es-b1-oficina-de-empleo",
+      "word": "oficina de empleo",
+      "vi": "trung tâm việc làm",
+      "en": "job centre",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Fui a la oficina de empleo.",
+          "vi": "Tôi đến trung tâm việc làm.",
+          "en": "I went to the job centre."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.departamento",
+      "conceptId": "es-b1-departamento",
+      "word": "departamento",
+      "vi": "phòng ban; căn hộ (Mỹ Latinh)",
+      "en": "department; flat (Latin America)",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Trabajo en el departamento de ventas.",
+          "vi": "Tôi làm phòng kinh doanh.",
+          "en": "I work in sales."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.ventas",
+      "conceptId": "es-b1-ventas",
+      "word": "ventas",
+      "vi": "doanh số, bán hàng",
+      "en": "sales (department)",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Las ventas siguen subiendo.",
+          "vi": "Doanh số tiếp tục tăng.",
+          "en": "Sales keep rising."
+        }
+      ],
+      "needsReview": true,
+      "article": "las",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.cliente-habitual",
+      "conceptId": "es-b1-cliente-habitual",
+      "word": "cliente habitual",
+      "vi": "khách quen",
+      "en": "regular customer",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es un cliente habitual.",
+          "vi": "Ông ấy là khách quen.",
+          "en": "He is a regular customer."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.proveedor",
+      "conceptId": "es-b1-proveedor",
+      "word": "proveedor",
+      "vi": "nhà cung cấp",
+      "en": "supplier",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El proveedor vuelve a retrasarse.",
+          "vi": "Nhà cung cấp lại trễ.",
+          "en": "The supplier is late again."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.retrasarse",
+      "conceptId": "es-b1-retrasarse",
+      "word": "retrasarse",
+      "vi": "bị trễ",
+      "en": "to be delayed",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El pedido se ha retrasado.",
+          "vi": "Đơn hàng bị trễ.",
+          "en": "The order has been delayed."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me retraso",
+          "te retrasas",
+          "se retrasa",
+          "nos retrasamos",
+          "os retrasáis",
+          "se retrasan"
+        ],
+        "indefinido": [
+          "me retrasé",
+          "te retrasaste",
+          "se retrasó",
+          "nos retrasamos",
+          "os retrasasteis",
+          "se retrasaron"
+        ],
+        "imperfecto": [
+          "me retrasaba",
+          "te retrasabas",
+          "se retrasaba",
+          "nos retrasábamos",
+          "os retrasabais",
+          "se retrasaban"
+        ],
+        "perfecto": [
+          "me he retrasado",
+          "te has retrasado",
+          "se ha retrasado",
+          "nos hemos retrasado",
+          "os habéis retrasado",
+          "se han retrasado"
+        ],
+        "futuro": [
+          "me retrasaré",
+          "te retrasarás",
+          "se retrasará",
+          "nos retrasaremos",
+          "os retrasaréis",
+          "se retrasarán"
+        ],
+        "condicional": [
+          "me retrasaría",
+          "te retrasarías",
+          "se retrasaría",
+          "nos retrasaríamos",
+          "os retrasaríais",
+          "se retrasarían"
+        ],
+        "subjuntivo": [
+          "me retrase",
+          "te retrases",
+          "se retrase",
+          "nos retrasemos",
+          "os retraséis",
+          "se retrasen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.pedido",
+      "conceptId": "es-b1-pedido",
+      "word": "pedido",
+      "vi": "đơn đặt hàng",
+      "en": "order",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Acabo de hacer el pedido.",
+          "vi": "Tôi vừa đặt hàng.",
+          "en": "I have just placed the order."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.almacen",
+      "conceptId": "es-b1-almacen",
+      "word": "almacén",
+      "vi": "kho hàng",
+      "en": "warehouse",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El almacén está lleno.",
+          "vi": "Kho đầy.",
+          "en": "The warehouse is full."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.mercancia",
+      "conceptId": "zh-huo-2",
+      "word": "mercancía",
+      "vi": "hàng hóa",
+      "en": "goods",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La mercancía llegó rota.",
+          "vi": "Hàng đến bị vỡ.",
+          "en": "The goods arrived broken."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.envio",
+      "conceptId": "es-b1-envio",
+      "word": "envío",
+      "vi": "việc gửi hàng, lô hàng",
+      "en": "shipment, delivery",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El envío es gratis.",
+          "vi": "Giao hàng miễn phí.",
+          "en": "Delivery is free."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.presupuestar",
+      "conceptId": "es-b1-presupuestar",
+      "word": "presupuestar",
+      "vi": "lập báo giá",
+      "en": "to quote, to budget",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Vamos a presupuestar la obra.",
+          "vi": "Ta sẽ báo giá công trình.",
+          "en": "We are going to quote for the work."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "presupuesto",
+          "presupuestas",
+          "presupuesta",
+          "presupuestamos",
+          "presupuestáis",
+          "presupuestan"
+        ],
+        "indefinido": [
+          "presupuesté",
+          "presupuestaste",
+          "presupuestó",
+          "presupuestamos",
+          "presupuestasteis",
+          "presupuestaron"
+        ],
+        "imperfecto": [
+          "presupuestaba",
+          "presupuestabas",
+          "presupuestaba",
+          "presupuestábamos",
+          "presupuestabais",
+          "presupuestaban"
+        ],
+        "perfecto": [
+          "he presupuestado",
+          "has presupuestado",
+          "ha presupuestado",
+          "hemos presupuestado",
+          "habéis presupuestado",
+          "han presupuestado"
+        ],
+        "futuro": [
+          "presupuestaré",
+          "presupuestarás",
+          "presupuestará",
+          "presupuestaremos",
+          "presupuestaréis",
+          "presupuestarán"
+        ],
+        "condicional": [
+          "presupuestaría",
+          "presupuestarías",
+          "presupuestaría",
+          "presupuestaríamos",
+          "presupuestaríais",
+          "presupuestarían"
+        ],
+        "subjuntivo": [
+          "presupueste",
+          "presupuestes",
+          "presupueste",
+          "presupuestemos",
+          "presupuestéis",
+          "presupuesten"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.negociar",
+      "conceptId": "es-b1-negociar",
+      "word": "negociar",
+      "vi": "thương lượng",
+      "en": "to negotiate",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Seguimos negociando.",
+          "vi": "Chúng tôi vẫn đang thương lượng.",
+          "en": "We are still negotiating."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "negocio",
+          "negocias",
+          "negocia",
+          "negociamos",
+          "negociáis",
+          "negocian"
+        ],
+        "indefinido": [
+          "negocié",
+          "negociaste",
+          "negoció",
+          "negociamos",
+          "negociasteis",
+          "negociaron"
+        ],
+        "imperfecto": [
+          "negociaba",
+          "negociabas",
+          "negociaba",
+          "negociábamos",
+          "negociabais",
+          "negociaban"
+        ],
+        "perfecto": [
+          "he negociado",
+          "has negociado",
+          "ha negociado",
+          "hemos negociado",
+          "habéis negociado",
+          "han negociado"
+        ],
+        "futuro": [
+          "negociaré",
+          "negociarás",
+          "negociará",
+          "negociaremos",
+          "negociaréis",
+          "negociarán"
+        ],
+        "condicional": [
+          "negociaría",
+          "negociarías",
+          "negociaría",
+          "negociaríamos",
+          "negociaríais",
+          "negociarían"
+        ],
+        "subjuntivo": [
+          "negocie",
+          "negocies",
+          "negocie",
+          "negociemos",
+          "negociéis",
+          "negocien"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.negociacion",
+      "conceptId": "es-b1-negociacion",
+      "word": "negociación",
+      "vi": "cuộc đàm phán",
+      "en": "negotiation",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La negociación fue dura.",
+          "vi": "Đàm phán căng.",
+          "en": "The negotiation was tough."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.firma",
+      "conceptId": "es-b1-firma",
+      "word": "firma",
+      "vi": "chữ ký; công ty",
+      "en": "signature; firm",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Falta tu firma.",
+          "vi": "Thiếu chữ ký của bạn.",
+          "en": "Your signature is missing."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.cargo",
+      "conceptId": "es-b1-cargo",
+      "word": "cargo",
+      "vi": "chức vụ",
+      "en": "post, position",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Ocupa un cargo importante.",
+          "vi": "Ông giữ chức quan trọng.",
+          "en": "He holds an important post."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.director-general",
+      "conceptId": "es-b1-director-general",
+      "word": "director general",
+      "vi": "tổng giám đốc",
+      "en": "managing director",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El director general acaba de llegar.",
+          "vi": "Tổng giám đốc vừa tới.",
+          "en": "The managing director has just arrived."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.secretario",
+      "conceptId": "es-b1-secretario",
+      "word": "secretario",
+      "vi": "thư ký",
+      "en": "secretary",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El secretario toma notas.",
+          "vi": "Thư ký ghi biên bản.",
+          "en": "The secretary takes notes."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.contable",
+      "conceptId": "es-b1-contable",
+      "word": "contable",
+      "vi": "kế toán viên",
+      "en": "accountant",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El contable revisa las cuentas.",
+          "vi": "Kế toán kiểm sổ.",
+          "en": "The accountant checks the books."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.informatico",
+      "conceptId": "es-b1-informatico",
+      "word": "informático",
+      "vi": "chuyên viên máy tính",
+      "en": "IT specialist",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Llama al informático.",
+          "vi": "Gọi anh IT đi.",
+          "en": "Call the IT guy."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.autonomo",
+      "conceptId": "es-b1-autonomo",
+      "word": "autónomo",
+      "vi": "người làm tự do",
+      "en": "self-employed person",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Soy autónomo.",
+          "vi": "Tôi làm tự do.",
+          "en": "I am self-employed."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.funcionario",
+      "conceptId": "es-b1-funcionario",
+      "word": "funcionario",
+      "vi": "công chức",
+      "en": "civil servant",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mi madre es funcionaria.",
+          "vi": "Mẹ tôi là công chức.",
+          "en": "My mother is a civil servant."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.obrero",
+      "conceptId": "es-b1-obrero",
+      "word": "obrero",
+      "vi": "công nhân",
+      "en": "labourer",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Los obreros siguen en huelga.",
+          "vi": "Công nhân vẫn đình công.",
+          "en": "The workers are still on strike."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.sindicato",
+      "conceptId": "es-b1-sindicato",
+      "word": "sindicato",
+      "vi": "công đoàn",
+      "en": "trade union",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El sindicato pide más sueldo.",
+          "vi": "Công đoàn đòi tăng lương.",
+          "en": "The union is asking for higher pay."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.plantilla",
+      "conceptId": "es-b1-plantilla",
+      "word": "plantilla",
+      "vi": "toàn bộ nhân sự; mẫu",
+      "en": "staff; template",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La plantilla ha crecido.",
+          "vi": "Nhân sự đã tăng.",
+          "en": "The staff has grown."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.vacante",
+      "conceptId": "es-b1-vacante",
+      "word": "vacante",
+      "vi": "vị trí đang trống",
+      "en": "vacancy",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Hay una vacante.",
+          "vi": "Có một vị trí trống.",
+          "en": "There is a vacancy."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.candidato",
+      "conceptId": "zh-kaosheng",
+      "word": "candidato",
+      "vi": "ứng viên",
+      "en": "candidate",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Han llegado diez candidatos.",
+          "vi": "Mười ứng viên đã đến.",
+          "en": "Ten candidates have arrived."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.contratar",
+      "conceptId": "es-b1-contratar",
+      "word": "contratar",
+      "vi": "tuyển, thuê",
+      "en": "to hire",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Acaban de contratarme.",
+          "vi": "Họ vừa nhận tôi.",
+          "en": "They have just hired me."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "contrato",
+          "contratas",
+          "contrata",
+          "contratamos",
+          "contratáis",
+          "contratan"
+        ],
+        "indefinido": [
+          "contraté",
+          "contrataste",
+          "contrató",
+          "contratamos",
+          "contratasteis",
+          "contrataron"
+        ],
+        "imperfecto": [
+          "contrataba",
+          "contratabas",
+          "contrataba",
+          "contratábamos",
+          "contratabais",
+          "contrataban"
+        ],
+        "perfecto": [
+          "he contratado",
+          "has contratado",
+          "ha contratado",
+          "hemos contratado",
+          "habéis contratado",
+          "han contratado"
+        ],
+        "futuro": [
+          "contrataré",
+          "contratarás",
+          "contratará",
+          "contrataremos",
+          "contrataréis",
+          "contratarán"
+        ],
+        "condicional": [
+          "contrataría",
+          "contratarías",
+          "contrataría",
+          "contrataríamos",
+          "contrataríais",
+          "contratarían"
+        ],
+        "subjuntivo": [
+          "contrate",
+          "contrates",
+          "contrate",
+          "contratemos",
+          "contratéis",
+          "contraten"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.dimitir",
+      "conceptId": "es-b1-dimitir",
+      "word": "dimitir",
+      "vi": "từ chức",
+      "en": "to resign",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Ha vuelto a dimitir un directivo.",
+          "vi": "Lại có một lãnh đạo từ chức.",
+          "en": "Another executive has resigned."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "dimito",
+          "dimites",
+          "dimite",
+          "dimitimos",
+          "dimitís",
+          "dimiten"
+        ],
+        "indefinido": [
+          "dimití",
+          "dimitiste",
+          "dimitió",
+          "dimitimos",
+          "dimitisteis",
+          "dimitieron"
+        ],
+        "imperfecto": [
+          "dimitía",
+          "dimitías",
+          "dimitía",
+          "dimitíamos",
+          "dimitíais",
+          "dimitían"
+        ],
+        "perfecto": [
+          "he dimitido",
+          "has dimitido",
+          "ha dimitido",
+          "hemos dimitido",
+          "habéis dimitido",
+          "han dimitido"
+        ],
+        "futuro": [
+          "dimitiré",
+          "dimitirás",
+          "dimitirá",
+          "dimitiremos",
+          "dimitiréis",
+          "dimitirán"
+        ],
+        "condicional": [
+          "dimitiría",
+          "dimitirías",
+          "dimitiría",
+          "dimitiríamos",
+          "dimitiríais",
+          "dimitirían"
+        ],
+        "subjuntivo": [
+          "dimita",
+          "dimitas",
+          "dimita",
+          "dimitamos",
+          "dimitáis",
+          "dimitan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.ascenso",
+      "conceptId": "es-b1-ascenso",
+      "word": "ascenso",
+      "vi": "sự thăng chức",
+      "en": "promotion",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Por fin consiguió el ascenso.",
+          "vi": "Cuối cùng anh được thăng chức.",
+          "en": "He finally got the promotion."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.aumento",
+      "conceptId": "es-b1-aumento",
+      "word": "aumento",
+      "vi": "sự tăng thêm",
+      "en": "rise, increase",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "He pedido un aumento.",
+          "vi": "Tôi đã xin tăng lương.",
+          "en": "I have asked for a rise."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.nomina",
+      "conceptId": "es-b1-nomina",
+      "word": "nómina",
+      "vi": "bảng lương",
+      "en": "payslip, payroll",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Revisa tu nómina.",
+          "vi": "Xem lại bảng lương.",
+          "en": "Check your payslip."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.paga-extra",
+      "conceptId": "es-b1-paga-extra",
+      "word": "paga extra",
+      "vi": "lương tháng thưởng",
+      "en": "extra pay packet",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "En diciembre hay paga extra.",
+          "vi": "Tháng Mười Hai có lương thưởng.",
+          "en": "There is extra pay in December."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.jornada",
+      "conceptId": "zh-gongzuori",
+      "word": "jornada",
+      "vi": "ngày làm việc",
+      "en": "working day",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Hago media jornada.",
+          "vi": "Tôi làm nửa ngày.",
+          "en": "I work part-time."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.turno",
+      "conceptId": "es-b1-turno",
+      "word": "turno",
+      "vi": "ca làm; lượt",
+      "en": "shift; turn",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tengo turno de noche.",
+          "vi": "Tôi làm ca đêm.",
+          "en": "I am on the night shift."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.horas-extra",
+      "conceptId": "es-b1-horas-extra",
+      "word": "horas extra",
+      "vi": "giờ làm thêm",
+      "en": "overtime",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Llevo semanas haciendo horas extra.",
+          "vi": "Tôi làm thêm mấy tuần nay.",
+          "en": "I have been doing overtime for weeks."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.permiso-de-trabajo",
+      "conceptId": "es-b1-permiso-de-trabajo",
+      "word": "permiso de trabajo",
+      "vi": "giấy phép lao động",
+      "en": "work permit",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Necesitas permiso de trabajo.",
+          "vi": "Bạn cần giấy phép lao động.",
+          "en": "You need a work permit."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.conciliar",
+      "conceptId": "es-b1-conciliar",
+      "word": "conciliar",
+      "vi": "dung hòa công việc và đời sống",
+      "en": "to balance (work and life)",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es difícil conciliar.",
+          "vi": "Khó cân bằng.",
+          "en": "It is hard to balance."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "concilio",
+          "concilias",
+          "concilia",
+          "conciliamos",
+          "conciliáis",
+          "concilian"
+        ],
+        "indefinido": [
+          "concilié",
+          "conciliaste",
+          "concilió",
+          "conciliamos",
+          "conciliasteis",
+          "conciliaron"
+        ],
+        "imperfecto": [
+          "conciliaba",
+          "conciliabas",
+          "conciliaba",
+          "conciliábamos",
+          "conciliabais",
+          "conciliaban"
+        ],
+        "perfecto": [
+          "he conciliado",
+          "has conciliado",
+          "ha conciliado",
+          "hemos conciliado",
+          "habéis conciliado",
+          "han conciliado"
+        ],
+        "futuro": [
+          "conciliaré",
+          "conciliarás",
+          "conciliará",
+          "conciliaremos",
+          "conciliaréis",
+          "conciliarán"
+        ],
+        "condicional": [
+          "conciliaría",
+          "conciliarías",
+          "conciliaría",
+          "conciliaríamos",
+          "conciliaríais",
+          "conciliarían"
+        ],
+        "subjuntivo": [
+          "concilie",
+          "concilies",
+          "concilie",
+          "conciliemos",
+          "conciliéis",
+          "concilien"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.rendimiento",
+      "conceptId": "es-b1-rendimiento",
+      "word": "rendimiento",
+      "vi": "hiệu suất",
+      "en": "performance",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Baja el rendimiento.",
+          "vi": "Hiệu suất giảm.",
+          "en": "Performance is dropping."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.rendir",
+      "conceptId": "es-b1-rendir",
+      "word": "rendir",
+      "vi": "đạt hiệu suất",
+      "en": "to perform",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Sin dormir no rindo.",
+          "vi": "Không ngủ thì tôi làm kém.",
+          "en": "Without sleep I do not perform."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "rindo",
+          "rindes",
+          "rinde",
+          "rendimos",
+          "rendís",
+          "rinden"
+        ],
+        "indefinido": [
+          "rendí",
+          "rendiste",
+          "rindió",
+          "rendimos",
+          "rendisteis",
+          "rindieron"
+        ],
+        "imperfecto": [
+          "rendía",
+          "rendías",
+          "rendía",
+          "rendíamos",
+          "rendíais",
+          "rendían"
+        ],
+        "perfecto": [
+          "he rendido",
+          "has rendido",
+          "ha rendido",
+          "hemos rendido",
+          "habéis rendido",
+          "han rendido"
+        ],
+        "futuro": [
+          "rendiré",
+          "rendirás",
+          "rendirá",
+          "rendiremos",
+          "rendiréis",
+          "rendirán"
+        ],
+        "condicional": [
+          "rendiría",
+          "rendirías",
+          "rendiría",
+          "rendiríamos",
+          "rendiríais",
+          "rendirían"
+        ],
+        "subjuntivo": [
+          "rinda",
+          "rindas",
+          "rinda",
+          "rindamos",
+          "rindáis",
+          "rindan"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.puntualidad",
+      "conceptId": "es-b1-puntualidad",
+      "word": "puntualidad",
+      "vi": "sự đúng giờ",
+      "en": "punctuality",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La puntualidad es importante.",
+          "vi": "Đúng giờ quan trọng.",
+          "en": "Punctuality matters."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.encargarse-de",
+      "conceptId": "es-b1-encargarse-de",
+      "word": "encargarse de",
+      "vi": "phụ trách",
+      "en": "to be in charge of",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me encargo de los pedidos.",
+          "vi": "Tôi phụ trách đơn hàng.",
+          "en": "I am in charge of orders."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.encargo",
+      "conceptId": "es-b1-encargo",
+      "word": "encargo",
+      "vi": "việc được giao, đơn đặt",
+      "en": "assignment, commission",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tengo un encargo urgente.",
+          "vi": "Tôi có việc gấp.",
+          "en": "I have an urgent job."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.gestionar",
+      "conceptId": "es-b1-gestionar",
+      "word": "gestionar",
+      "vi": "quản lý, xử lý",
+      "en": "to manage, to handle",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Gestiono un equipo pequeño.",
+          "vi": "Tôi quản một nhóm nhỏ.",
+          "en": "I manage a small team."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "gestiono",
+          "gestionas",
+          "gestiona",
+          "gestionamos",
+          "gestionáis",
+          "gestionan"
+        ],
+        "indefinido": [
+          "gestioné",
+          "gestionaste",
+          "gestionó",
+          "gestionamos",
+          "gestionasteis",
+          "gestionaron"
+        ],
+        "imperfecto": [
+          "gestionaba",
+          "gestionabas",
+          "gestionaba",
+          "gestionábamos",
+          "gestionabais",
+          "gestionaban"
+        ],
+        "perfecto": [
+          "he gestionado",
+          "has gestionado",
+          "ha gestionado",
+          "hemos gestionado",
+          "habéis gestionado",
+          "han gestionado"
+        ],
+        "futuro": [
+          "gestionaré",
+          "gestionarás",
+          "gestionará",
+          "gestionaremos",
+          "gestionaréis",
+          "gestionarán"
+        ],
+        "condicional": [
+          "gestionaría",
+          "gestionarías",
+          "gestionaría",
+          "gestionaríamos",
+          "gestionaríais",
+          "gestionarían"
+        ],
+        "subjuntivo": [
+          "gestione",
+          "gestiones",
+          "gestione",
+          "gestionemos",
+          "gestionéis",
+          "gestionen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.gestion",
+      "conceptId": "es-b1-gestion",
+      "word": "gestión",
+      "vi": "công việc quản lý, thủ tục",
+      "en": "management, paperwork",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La gestión es lenta.",
+          "vi": "Xử lý chậm.",
+          "en": "The process is slow."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.supervisar",
+      "conceptId": "es-b1-supervisar",
+      "word": "supervisar",
+      "vi": "giám sát",
+      "en": "to supervise",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Ella supervisa el proyecto.",
+          "vi": "Chị giám sát dự án.",
+          "en": "She supervises the project."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "superviso",
+          "supervisas",
+          "supervisa",
+          "supervisamos",
+          "supervisáis",
+          "supervisan"
+        ],
+        "indefinido": [
+          "supervisé",
+          "supervisaste",
+          "supervisó",
+          "supervisamos",
+          "supervisasteis",
+          "supervisaron"
+        ],
+        "imperfecto": [
+          "supervisaba",
+          "supervisabas",
+          "supervisaba",
+          "supervisábamos",
+          "supervisabais",
+          "supervisaban"
+        ],
+        "perfecto": [
+          "he supervisado",
+          "has supervisado",
+          "ha supervisado",
+          "hemos supervisado",
+          "habéis supervisado",
+          "han supervisado"
+        ],
+        "futuro": [
+          "supervisaré",
+          "supervisarás",
+          "supervisará",
+          "supervisaremos",
+          "supervisaréis",
+          "supervisarán"
+        ],
+        "condicional": [
+          "supervisaría",
+          "supervisarías",
+          "supervisaría",
+          "supervisaríamos",
+          "supervisaríais",
+          "supervisarían"
+        ],
+        "subjuntivo": [
+          "supervise",
+          "supervises",
+          "supervise",
+          "supervisemos",
+          "superviséis",
+          "supervisen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.cumplir-un-plazo",
+      "conceptId": "es-b1-cumplir-un-plazo",
+      "word": "cumplir un plazo",
+      "vi": "kịp hạn",
+      "en": "to meet a deadline",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tenemos que cumplir un plazo.",
+          "vi": "Ta phải kịp hạn.",
+          "en": "We have to meet a deadline."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.retraso-acumulado",
+      "conceptId": "es-b1-retraso-acumulado",
+      "word": "retraso acumulado",
+      "vi": "sự trễ dồn lại",
+      "en": "backlog",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tenemos retraso acumulado.",
+          "vi": "Chúng tôi bị dồn việc.",
+          "en": "We have a backlog."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.descanso",
+      "conceptId": "es-b1-descanso",
+      "word": "descanso",
+      "vi": "giờ nghỉ",
+      "en": "break, rest",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Hacemos un descanso a las once.",
+          "vi": "Mười một giờ nghỉ giải lao.",
+          "en": "We take a break at eleven."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.maquina-de-cafe",
+      "conceptId": "es-b1-maquina-de-cafe",
+      "word": "máquina de café",
+      "vi": "máy pha cà phê",
+      "en": "coffee machine",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Quedamos en la máquina de café.",
+          "vi": "Hẹn ở máy cà phê.",
+          "en": "Let us meet at the coffee machine."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.ambiente",
+      "conceptId": "es-b1-ambiente",
+      "word": "ambiente",
+      "vi": "bầu không khí",
+      "en": "atmosphere",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Hay buen ambiente.",
+          "vi": "Không khí tốt.",
+          "en": "There is a good atmosphere."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.motivado",
+      "conceptId": "es-b1-motivado",
+      "word": "motivado",
+      "vi": "có động lực",
+      "en": "motivated",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Sigo muy motivado.",
+          "vi": "Tôi vẫn rất hăng.",
+          "en": "I am still very motivated."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.motivar",
+      "conceptId": "es-b1-motivar",
+      "word": "motivar",
+      "vi": "tạo động lực",
+      "en": "to motivate",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Mi jefa sabe motivar.",
+          "vi": "Sếp tôi biết khích lệ.",
+          "en": "My boss knows how to motivate."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "motivo",
+          "motivas",
+          "motiva",
+          "motivamos",
+          "motiváis",
+          "motivan"
+        ],
+        "indefinido": [
+          "motivé",
+          "motivaste",
+          "motivó",
+          "motivamos",
+          "motivasteis",
+          "motivaron"
+        ],
+        "imperfecto": [
+          "motivaba",
+          "motivabas",
+          "motivaba",
+          "motivábamos",
+          "motivabais",
+          "motivaban"
+        ],
+        "perfecto": [
+          "he motivado",
+          "has motivado",
+          "ha motivado",
+          "hemos motivado",
+          "habéis motivado",
+          "han motivado"
+        ],
+        "futuro": [
+          "motivaré",
+          "motivarás",
+          "motivará",
+          "motivaremos",
+          "motivaréis",
+          "motivarán"
+        ],
+        "condicional": [
+          "motivaría",
+          "motivarías",
+          "motivaría",
+          "motivaríamos",
+          "motivaríais",
+          "motivarían"
+        ],
+        "subjuntivo": [
+          "motive",
+          "motives",
+          "motive",
+          "motivemos",
+          "motivéis",
+          "motiven"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.eficiente",
+      "conceptId": "es-b1-eficiente",
+      "word": "eficiente",
+      "vi": "hiệu quả (người, cách làm)",
+      "en": "efficient",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es una secretaria eficiente.",
+          "vi": "Đó là thư ký làm việc hiệu quả.",
+          "en": "She is an efficient secretary."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.imparable",
+      "conceptId": "es-b1-imparable",
+      "word": "imparable",
+      "vi": "không ngừng được",
+      "en": "unstoppable",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Desde que llegó, está imparable.",
+          "vi": "Từ khi đến, cô ấy xông xáo không ngừng.",
+          "en": "Since arriving, she has been unstoppable."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b1.g.acabar-volver",
+      "title": {
+        "vi": "Acabar de, volver a, dejar de",
+        "en": "Verb phrases: just, again, stop"
+      },
+      "pattern": "acabar de + inf (vừa) · volver a + inf (lại) · dejar de + inf (thôi, ngừng)",
+      "explain": {
+        "vi": "Những cụm động từ rất hay dùng, chỉ chia động từ đầu.",
+        "en": "Just done, do again, stop doing."
+      },
+      "examples": [
+        {
+          "text": "Acabo de llegar y vuelven a llamarme.",
+          "vi": "Tôi vừa tới thì họ lại gọi.",
+          "en": "I have just arrived and they are calling me again."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Acaban ",
+          "after": " contratarla.",
+          "answer": "de",
+          "options": [
+            "de",
+            "a",
+            "por"
+          ],
+          "vi": "Họ vừa nhận cô ấy.",
+          "en": "They have just hired her."
+        },
+        {
+          "type": "cloze",
+          "before": "He vuelto ",
+          "after": " olvidar la contraseña.",
+          "answer": "a",
+          "options": [
+            "a",
+            "de",
+            "en"
+          ],
+          "vi": "Tôi lại quên mật khẩu.",
+          "en": "I have forgotten the password again."
+        },
+        {
+          "type": "order",
+          "text": "Ha dejado de fumar en la oficina.",
+          "vi": "Anh ấy đã thôi hút thuốc ở văn phòng.",
+          "en": "He has stopped smoking in the office."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.seguir-llevar",
+      "title": {
+        "vi": "Seguir, llevar + gerundio",
+        "en": "Seguir and llevar with the gerund"
+      },
+      "pattern": "seguir + gerundio (vẫn đang) · llevar + thời gian + gerundio (đã được bao lâu) · seguir sin + inf (vẫn chưa)",
+      "explain": {
+        "vi": "\"Sigo sin saberlo\" = tôi vẫn chưa biết.",
+        "en": "Still doing, have been doing."
+      },
+      "examples": [
+        {
+          "text": "Sigo buscando y llevo un mes esperando respuesta.",
+          "vi": "Tôi vẫn đang tìm và đã chờ trả lời một tháng.",
+          "en": "I am still looking and have been waiting a month for a reply."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Mi hermano sigue ",
+          "after": " allí.",
+          "answer": "trabajando",
+          "options": [
+            "trabajando",
+            "trabajar",
+            "trabajado"
+          ],
+          "vi": "Anh tôi vẫn làm ở đó.",
+          "en": "My brother still works there."
+        },
+        {
+          "type": "order",
+          "text": "Seguimos sin recibir el pedido.",
+          "vi": "Chúng tôi vẫn chưa nhận được hàng.",
+          "en": "We still have not received the order."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.empezar-estar",
+      "title": {
+        "vi": "Empezar a, ponerse a, estar a punto de",
+        "en": "Starting and being about to"
+      },
+      "pattern": "empezar/ponerse a + inf · estar a punto de + inf",
+      "explain": {
+        "vi": "\"Ponerse a\" = bắt tay vào làm ngay.",
+        "en": "Start doing, be about to."
+      },
+      "examples": [
+        {
+          "text": "Estaba a punto de salir cuando me puse a revisar el correo.",
+          "vi": "Tôi sắp đi thì lại ngồi xem thư.",
+          "en": "I was about to leave when I started checking email."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "La reunión está a punto ",
+          "after": " empezar.",
+          "answer": "de",
+          "options": [
+            "de",
+            "a",
+            "para de"
+          ],
+          "vi": "Cuộc họp sắp bắt đầu.",
+          "en": "The meeting is about to start."
+        },
+        {
+          "type": "order",
+          "text": "Me puse a estudiar a las ocho.",
+          "vi": "Tám giờ tôi bắt tay vào học.",
+          "en": "I got down to studying at eight."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b1.r.primer-dia",
+      "title": {
+        "vi": "Hội thoại: Tuần đầu đi làm",
+        "en": "Dialogue: First week at work"
+      },
+      "lines": [
+        {
+          "text": "Acabo de terminar mi primera semana.",
+          "vi": "Mình vừa xong tuần đầu.",
+          "en": "I have just finished my first week.",
+          "speaker": "Nhi"
+        },
+        {
+          "text": "¿Y qué tal? ¿Sigues contenta?",
+          "vi": "Sao rồi? Vẫn vui chứ?",
+          "en": "How was it? Are you still happy?",
+          "speaker": "Pedro"
+        },
+        {
+          "text": "Sí. Me encargo de los pedidos y el ambiente es bueno.",
+          "vi": "Ừ. Mình lo đơn hàng, không khí tốt.",
+          "en": "Yes. I handle the orders and the atmosphere is good.",
+          "speaker": "Nhi"
+        },
+        {
+          "text": "¿Haces horas extra?",
+          "vi": "Có làm thêm giờ không?",
+          "en": "Do you do overtime?",
+          "speaker": "Pedro"
+        },
+        {
+          "text": "De momento no. Y he dejado de comer delante del ordenador.",
+          "vi": "Tạm thời không. Mình cũng thôi ăn trước máy tính rồi.",
+          "en": "Not for now. And I have stopped eating at my computer.",
+          "speaker": "Nhi"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Nhi phụ trách việc gì?",
+            "en": "What is Nhi in charge of?"
+          },
+          "options": [
+            {
+              "vi": "Đơn hàng",
+              "en": "Orders"
+            },
+            {
+              "vi": "Kế toán",
+              "en": "Accounts"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Cô có làm thêm giờ không?",
+            "en": "Does she do overtime?"
+          },
+          "options": [
+            {
+              "vi": "Chưa",
+              "en": "Not for now"
+            },
+            {
+              "vi": "Rất nhiều",
+              "en": "A lot"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

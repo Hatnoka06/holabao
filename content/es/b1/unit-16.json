@@ -1,0 +1,1311 @@
+{
+  "id": "es.b1.u16",
+  "lang": "es",
+  "level": "B1",
+  "unit": 16,
+  "title": {
+    "vi": "Mua bán và lập luận",
+    "en": "Consumption and argument"
+  },
+  "words": [
+    {
+      "id": "es.b1.comercio",
+      "conceptId": "es-b1-comercio",
+      "word": "comercio",
+      "vi": "thương mại, cửa hàng",
+      "en": "trade, shop",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El comercio de barrio sobrevive.",
+          "vi": "Tiệm trong khu vẫn trụ được.",
+          "en": "Local shops are surviving."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.comerciante",
+      "conceptId": "es-b1-comerciante",
+      "word": "comerciante",
+      "vi": "tiểu thương",
+      "en": "trader, shopkeeper",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El comerciante nos conoce.",
+          "vi": "Chủ tiệm biết chúng tôi.",
+          "en": "The shopkeeper knows us."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.gran-superficie",
+      "conceptId": "es-b1-gran-superficie",
+      "word": "gran superficie",
+      "vi": "siêu trung tâm mua sắm",
+      "en": "hypermarket",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Por un lado, la gran superficie es barata.",
+          "vi": "Một mặt, đại siêu thị rẻ.",
+          "en": "On the one hand, the hypermarket is cheap."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.mercadillo",
+      "conceptId": "es-b1-mercadillo",
+      "word": "mercadillo",
+      "vi": "chợ trời",
+      "en": "street market",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Compré la camisa en un mercadillo.",
+          "vi": "Tôi mua áo ở chợ trời.",
+          "en": "I bought the shirt at a street market."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.segunda-mano",
+      "conceptId": "es-b1-segunda-mano",
+      "word": "segunda mano",
+      "vi": "đồ cũ",
+      "en": "second-hand",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Compro libros de segunda mano.",
+          "vi": "Tôi mua sách cũ.",
+          "en": "I buy second-hand books."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.ganga",
+      "conceptId": "es-b1-ganga",
+      "word": "ganga",
+      "vi": "món hời",
+      "en": "bargain",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "¡Es una ganga!",
+          "vi": "Rẻ quá hời!",
+          "en": "It is a bargain!"
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.regatear",
+      "conceptId": "es-b1-regatear",
+      "word": "regatear",
+      "vi": "mặc cả",
+      "en": "to haggle",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "En el mercadillo se puede regatear.",
+          "vi": "Chợ trời mặc cả được.",
+          "en": "You can haggle at the market."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "regateo",
+          "regateas",
+          "regatea",
+          "regateamos",
+          "regateáis",
+          "regatean"
+        ],
+        "indefinido": [
+          "regateé",
+          "regateaste",
+          "regateó",
+          "regateamos",
+          "regateasteis",
+          "regatearon"
+        ],
+        "imperfecto": [
+          "regateaba",
+          "regateabas",
+          "regateaba",
+          "regateábamos",
+          "regateabais",
+          "regateaban"
+        ],
+        "perfecto": [
+          "he regateado",
+          "has regateado",
+          "ha regateado",
+          "hemos regateado",
+          "habéis regateado",
+          "han regateado"
+        ],
+        "futuro": [
+          "regatearé",
+          "regatearás",
+          "regateará",
+          "regatearemos",
+          "regatearéis",
+          "regatearán"
+        ],
+        "condicional": [
+          "regatearía",
+          "regatearías",
+          "regatearía",
+          "regatearíamos",
+          "regatearíais",
+          "regatearían"
+        ],
+        "subjuntivo": [
+          "regatee",
+          "regatees",
+          "regatee",
+          "regateemos",
+          "regateéis",
+          "regateen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.rebajar",
+      "conceptId": "es-b1-rebajar",
+      "word": "rebajar",
+      "vi": "giảm giá, hạ",
+      "en": "to reduce (price)",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "¿Me puede rebajar algo?",
+          "vi": "Bớt chút được không?",
+          "en": "Can you knock something off?"
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "rebajo",
+          "rebajas",
+          "rebaja",
+          "rebajamos",
+          "rebajáis",
+          "rebajan"
+        ],
+        "indefinido": [
+          "rebajé",
+          "rebajaste",
+          "rebajó",
+          "rebajamos",
+          "rebajasteis",
+          "rebajaron"
+        ],
+        "imperfecto": [
+          "rebajaba",
+          "rebajabas",
+          "rebajaba",
+          "rebajábamos",
+          "rebajabais",
+          "rebajaban"
+        ],
+        "perfecto": [
+          "he rebajado",
+          "has rebajado",
+          "ha rebajado",
+          "hemos rebajado",
+          "habéis rebajado",
+          "han rebajado"
+        ],
+        "futuro": [
+          "rebajaré",
+          "rebajarás",
+          "rebajará",
+          "rebajaremos",
+          "rebajaréis",
+          "rebajarán"
+        ],
+        "condicional": [
+          "rebajaría",
+          "rebajarías",
+          "rebajaría",
+          "rebajaríamos",
+          "rebajaríais",
+          "rebajarían"
+        ],
+        "subjuntivo": [
+          "rebaje",
+          "rebajes",
+          "rebaje",
+          "rebajemos",
+          "rebajéis",
+          "rebajen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.oferta-y-demanda",
+      "conceptId": "es-b1-oferta-y-demanda",
+      "word": "oferta y demanda",
+      "vi": "cung và cầu",
+      "en": "supply and demand",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es la ley de la oferta y demanda.",
+          "vi": "Đó là quy luật cung cầu.",
+          "en": "It is the law of supply and demand."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.demanda",
+      "conceptId": "es-b1-demanda",
+      "word": "demanda",
+      "vi": "nhu cầu; đơn kiện",
+      "en": "demand; lawsuit",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Hay mucha demanda.",
+          "vi": "Nhu cầu cao.",
+          "en": "There is high demand."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.mercado-laboral",
+      "conceptId": "es-b1-mercado-laboral",
+      "word": "mercado laboral",
+      "vi": "thị trường lao động",
+      "en": "job market",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El mercado laboral es difícil.",
+          "vi": "Thị trường việc làm khó.",
+          "en": "The job market is tough."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.crisis",
+      "conceptId": "es-b1-crisis",
+      "word": "crisis",
+      "vi": "khủng hoảng",
+      "en": "crisis",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La crisis afectó al comercio.",
+          "vi": "Khủng hoảng ảnh hưởng buôn bán.",
+          "en": "The crisis affected trade."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.inflacion",
+      "conceptId": "es-b1-inflacion",
+      "word": "inflación",
+      "vi": "lạm phát",
+      "en": "inflation",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La inflación sube los precios.",
+          "vi": "Lạm phát đẩy giá.",
+          "en": "Inflation pushes up prices."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.salario-minimo",
+      "conceptId": "es-b1-salario-minimo",
+      "word": "salario mínimo",
+      "vi": "lương tối thiểu",
+      "en": "minimum wage",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Subieron el salario mínimo.",
+          "vi": "Họ tăng lương tối thiểu.",
+          "en": "They raised the minimum wage."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.desigualdad",
+      "conceptId": "es-b1-desigualdad",
+      "word": "desigualdad",
+      "vi": "bất bình đẳng",
+      "en": "inequality",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La desigualdad aumenta.",
+          "vi": "Bất bình đẳng tăng.",
+          "en": "Inequality is growing."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.igualdad",
+      "conceptId": "es-b1-igualdad",
+      "word": "igualdad",
+      "vi": "bình đẳng",
+      "en": "equality",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Defienden la igualdad.",
+          "vi": "Họ bảo vệ bình đẳng.",
+          "en": "They defend equality."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.justicia",
+      "conceptId": "es-b1-justicia",
+      "word": "justicia",
+      "vi": "công lý",
+      "en": "justice",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Piden justicia.",
+          "vi": "Họ đòi công lý.",
+          "en": "They are asking for justice."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.justo",
+      "conceptId": "es-b1-justo",
+      "word": "justo",
+      "vi": "công bằng; vừa khít",
+      "en": "fair; just right",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No es justo.",
+          "vi": "Không công bằng.",
+          "en": "It is not fair."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.injusto",
+      "conceptId": "es-b1-injusto",
+      "word": "injusto",
+      "vi": "bất công",
+      "en": "unfair",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es un precio injusto.",
+          "vi": "Giá đó bất công.",
+          "en": "It is an unfair price."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.ventaja",
+      "conceptId": "es-b1-ventaja",
+      "word": "ventaja",
+      "vi": "lợi thế",
+      "en": "advantage",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tiene muchas ventajas.",
+          "vi": "Nó có nhiều ưu điểm.",
+          "en": "It has many advantages."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.desventaja",
+      "conceptId": "es-b1-desventaja",
+      "word": "desventaja",
+      "vi": "bất lợi",
+      "en": "disadvantage",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La única desventaja es el precio.",
+          "vi": "Nhược điểm duy nhất là giá.",
+          "en": "The only drawback is the price."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.inconveniente",
+      "conceptId": "es-b1-inconveniente",
+      "word": "inconveniente",
+      "vi": "điều bất tiện",
+      "en": "drawback",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No veo ningún inconveniente.",
+          "vi": "Tôi không thấy gì bất tiện.",
+          "en": "I see no drawback."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.por-un-lado",
+      "conceptId": "es-b1-por-un-lado",
+      "word": "por un lado",
+      "vi": "một mặt",
+      "en": "on the one hand",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Por un lado me gusta.",
+          "vi": "Một mặt tôi thích.",
+          "en": "On the one hand I like it."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.por-otro-lado",
+      "conceptId": "es-b1-por-otro-lado",
+      "word": "por otro lado",
+      "vi": "mặt khác",
+      "en": "on the other hand",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Por otro lado, es caro.",
+          "vi": "Mặt khác thì đắt.",
+          "en": "On the other hand, it is expensive."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.ademas",
+      "conceptId": "es-b1-ademas",
+      "word": "además",
+      "vi": "hơn nữa",
+      "en": "moreover",
+      "pos": "adverb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Además, está lejos.",
+          "vi": "Hơn nữa lại xa.",
+          "en": "Moreover, it is far."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.incluso",
+      "conceptId": "zh-lian-3",
+      "word": "incluso",
+      "vi": "thậm chí",
+      "en": "even",
+      "pos": "adverb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Incluso los domingos abren.",
+          "vi": "Thậm chí chủ nhật cũng mở.",
+          "en": "They even open on Sundays."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.en-cambio",
+      "conceptId": "es-b1-en-cambio",
+      "word": "en cambio",
+      "vi": "trái lại",
+      "en": "on the other hand, instead",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Yo, en cambio, prefiero el mercado.",
+          "vi": "Tôi thì trái lại thích chợ.",
+          "en": "I, on the other hand, prefer the market."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.no-obstante",
+      "conceptId": "zh-ran-er",
+      "word": "no obstante",
+      "vi": "tuy vậy",
+      "en": "nevertheless",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No obstante, hay dudas.",
+          "vi": "Tuy vậy vẫn còn nghi ngại.",
+          "en": "Nevertheless, there are doubts."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.a-pesar-de",
+      "conceptId": "es-b1-a-pesar-de",
+      "word": "a pesar de",
+      "vi": "bất chấp",
+      "en": "despite",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "A pesar de todo, compré.",
+          "vi": "Dù vậy tôi vẫn mua.",
+          "en": "Despite everything, I bought it."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.debido-a",
+      "conceptId": "es-b1-debido-a",
+      "word": "debido a",
+      "vi": "do, bởi vì",
+      "en": "due to",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Cerraron debido a la crisis.",
+          "vi": "Họ đóng cửa do khủng hoảng.",
+          "en": "They closed due to the crisis."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.gracias-a",
+      "conceptId": "es-b1-gracias-a",
+      "word": "gracias a",
+      "vi": "nhờ có",
+      "en": "thanks to",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Gracias a las rebajas, ahorré.",
+          "vi": "Nhờ giảm giá tôi tiết kiệm được.",
+          "en": "Thanks to the sales, I saved."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.en-resumen",
+      "conceptId": "es-b1-en-resumen",
+      "word": "en resumen",
+      "vi": "tóm lại",
+      "en": "in summary",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "En resumen, conviene comparar.",
+          "vi": "Tóm lại nên so sánh.",
+          "en": "In short, it pays to compare."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.en-conclusion",
+      "conceptId": "es-b1-en-conclusion",
+      "word": "en conclusión",
+      "vi": "kết luận là",
+      "en": "in conclusion",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "En conclusión, estoy a favor.",
+          "vi": "Kết luận là tôi ủng hộ.",
+          "en": "In conclusion, I am in favour."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.en-primer-lugar",
+      "conceptId": "es-b1-en-primer-lugar",
+      "word": "en primer lugar",
+      "vi": "thứ nhất",
+      "en": "firstly",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "En primer lugar, es más barato.",
+          "vi": "Thứ nhất, rẻ hơn.",
+          "en": "Firstly, it is cheaper."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.por-ultimo",
+      "conceptId": "es-b1-por-ultimo",
+      "word": "por último",
+      "vi": "cuối cùng là",
+      "en": "lastly",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Por último, quiero dar las gracias.",
+          "vi": "Cuối cùng tôi xin cảm ơn.",
+          "en": "Lastly, I want to say thank you."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.es-decir",
+      "conceptId": "es-b1-es-decir",
+      "word": "es decir",
+      "vi": "tức là",
+      "en": "that is to say",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es decir, no hay devolución.",
+          "vi": "Tức là không hoàn trả.",
+          "en": "That is, there are no returns."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.o-sea",
+      "conceptId": "es-b1-o-sea",
+      "word": "o sea",
+      "vi": "nghĩa là, tức là (khẩu ngữ)",
+      "en": "I mean",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "O sea, que no vienes.",
+          "vi": "Nghĩa là bạn không đến.",
+          "en": "So you mean you are not coming."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.de-hecho",
+      "conceptId": "zh-shijishang",
+      "word": "de hecho",
+      "vi": "thực ra",
+      "en": "in fact",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "De hecho, ya lo compré.",
+          "vi": "Thực ra tôi mua rồi.",
+          "en": "In fact, I have already bought it."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.sobre-todo",
+      "conceptId": "es-b1-sobre-todo",
+      "word": "sobre todo",
+      "vi": "nhất là",
+      "en": "above all",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me gusta, sobre todo el color.",
+          "vi": "Tôi thích, nhất là màu.",
+          "en": "I like it, especially the colour."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.en-cuanto-a",
+      "conceptId": "es-b1-en-cuanto-a",
+      "word": "en cuanto a",
+      "vi": "còn về",
+      "en": "as for",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "En cuanto al precio, está bien.",
+          "vi": "Còn giá thì ổn.",
+          "en": "As for the price, it is fine."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.respecto-a",
+      "conceptId": "zh-duiyu",
+      "word": "respecto a",
+      "vi": "đối với, về",
+      "en": "regarding",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Respecto a su pregunta, no hay problema.",
+          "vi": "Về câu hỏi của bạn, không sao.",
+          "en": "Regarding your question, there is no problem."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.consumir",
+      "conceptId": "es-b1-consumir",
+      "word": "consumir",
+      "vi": "tiêu thụ",
+      "en": "to consume",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Consumimos demasiado.",
+          "vi": "Ta tiêu thụ quá nhiều.",
+          "en": "We consume too much."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "consumo",
+          "consumes",
+          "consume",
+          "consumimos",
+          "consumís",
+          "consumen"
+        ],
+        "indefinido": [
+          "consumí",
+          "consumiste",
+          "consumió",
+          "consumimos",
+          "consumisteis",
+          "consumieron"
+        ],
+        "imperfecto": [
+          "consumía",
+          "consumías",
+          "consumía",
+          "consumíamos",
+          "consumíais",
+          "consumían"
+        ],
+        "perfecto": [
+          "he consumido",
+          "has consumido",
+          "ha consumido",
+          "hemos consumido",
+          "habéis consumido",
+          "han consumido"
+        ],
+        "futuro": [
+          "consumiré",
+          "consumirás",
+          "consumirá",
+          "consumiremos",
+          "consumiréis",
+          "consumirán"
+        ],
+        "condicional": [
+          "consumiría",
+          "consumirías",
+          "consumiría",
+          "consumiríamos",
+          "consumiríais",
+          "consumirían"
+        ],
+        "subjuntivo": [
+          "consuma",
+          "consumas",
+          "consuma",
+          "consumamos",
+          "consumáis",
+          "consuman"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.consumismo",
+      "conceptId": "es-b1-consumismo",
+      "word": "consumismo",
+      "vi": "chủ nghĩa tiêu dùng",
+      "en": "consumerism",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El consumismo me preocupa.",
+          "vi": "Chủ nghĩa tiêu dùng làm tôi lo.",
+          "en": "Consumerism worries me."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.caprichoso",
+      "conceptId": "es-b1-caprichoso",
+      "word": "caprichoso",
+      "vi": "tùy hứng, hay vòi vĩnh",
+      "en": "capricious",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es un niño caprichoso.",
+          "vi": "Đó là đứa trẻ hay đòi.",
+          "en": "He is a demanding child."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.capricho",
+      "conceptId": "es-b1-capricho",
+      "word": "capricho",
+      "vi": "ý thích bốc đồng",
+      "en": "whim",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Me di un capricho.",
+          "vi": "Tôi tự thưởng một món.",
+          "en": "I treated myself."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.necesidad",
+      "conceptId": "es-b1-necesidad",
+      "word": "necesidad",
+      "vi": "nhu cầu thiết yếu",
+      "en": "need",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No es una necesidad.",
+          "vi": "Đó không phải thứ thiết yếu.",
+          "en": "It is not a necessity."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.lujo",
+      "conceptId": "es-b1-lujo",
+      "word": "lujo",
+      "vi": "sự xa xỉ",
+      "en": "luxury",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El coche es un lujo.",
+          "vi": "Ô tô là xa xỉ.",
+          "en": "A car is a luxury."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.marca-blanca",
+      "conceptId": "es-b1-marca-blanca",
+      "word": "marca blanca",
+      "vi": "hàng nhãn riêng của siêu thị",
+      "en": "own-brand product",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La marca blanca es más barata.",
+          "vi": "Hàng nhãn siêu thị rẻ hơn.",
+          "en": "Own-brand goods are cheaper."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.fidelizar",
+      "conceptId": "es-b1-fidelizar",
+      "word": "fidelizar",
+      "vi": "giữ chân khách",
+      "en": "to build loyalty",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Quieren fidelizar al cliente.",
+          "vi": "Họ muốn giữ chân khách.",
+          "en": "They want to keep customers loyal."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "fidelizo",
+          "fidelizas",
+          "fideliza",
+          "fidelizamos",
+          "fidelizáis",
+          "fidelizan"
+        ],
+        "indefinido": [
+          "fidelicé",
+          "fidelizaste",
+          "fidelizó",
+          "fidelizamos",
+          "fidelizasteis",
+          "fidelizaron"
+        ],
+        "imperfecto": [
+          "fidelizaba",
+          "fidelizabas",
+          "fidelizaba",
+          "fidelizábamos",
+          "fidelizabais",
+          "fidelizaban"
+        ],
+        "perfecto": [
+          "he fidelizado",
+          "has fidelizado",
+          "ha fidelizado",
+          "hemos fidelizado",
+          "habéis fidelizado",
+          "han fidelizado"
+        ],
+        "futuro": [
+          "fidelizaré",
+          "fidelizarás",
+          "fidelizará",
+          "fidelizaremos",
+          "fidelizaréis",
+          "fidelizarán"
+        ],
+        "condicional": [
+          "fidelizaría",
+          "fidelizarías",
+          "fidelizaría",
+          "fidelizaríamos",
+          "fidelizaríais",
+          "fidelizarían"
+        ],
+        "subjuntivo": [
+          "fidelice",
+          "fidelices",
+          "fidelice",
+          "fidelicemos",
+          "fidelicéis",
+          "fidelicen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.reclamar-un-derecho",
+      "conceptId": "es-b1-reclamar-un-derecho",
+      "word": "reclamar un derecho",
+      "vi": "đòi quyền lợi",
+      "en": "to claim a right",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tienes que reclamar un derecho.",
+          "vi": "Bạn phải đòi quyền lợi.",
+          "en": "You have to claim your right."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b1.g.conectores-arg",
+      "title": {
+        "vi": "Từ nối khi lập luận",
+        "en": "Connectors for argument"
+      },
+      "pattern": "en primer lugar · además · en cambio · no obstante · en resumen",
+      "explain": {
+        "vi": "Một bài nêu ý kiến B1: mở ý, thêm ý, phản bác, kết luận.",
+        "en": "Opening, adding, contrasting, concluding."
+      },
+      "examples": [
+        {
+          "text": "En primer lugar, es barato; además, está cerca. No obstante, cierra pronto.",
+          "vi": "Thứ nhất rẻ; thêm nữa gần. Tuy vậy đóng cửa sớm.",
+          "en": "First, it is cheap; also, it is near. However, it closes early."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Es caro. ",
+          "after": ", se vende mucho.",
+          "answer": "Sin embargo",
+          "options": [
+            "Sin embargo",
+            "Además",
+            "Por eso"
+          ],
+          "vi": "Đắt. Tuy nhiên bán chạy.",
+          "en": "It is expensive. However, it sells well."
+        },
+        {
+          "type": "order",
+          "text": "Por un lado ahorro, por otro pierdo tiempo.",
+          "vi": "Một mặt tiết kiệm, mặt khác mất thời gian.",
+          "en": "On one hand I save, on the other I lose time."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.aunque",
+      "title": {
+        "vi": "Aunque + indicativo hay subjuntivo",
+        "en": "Aunque with two moods"
+      },
+      "pattern": "aunque + indicativo (sự thật đã biết) · aunque + subjuntivo (dù có thể, hoặc bất kể)",
+      "explain": {
+        "vi": "\"Aunque llueve, salgo\" (đang mưa thật). \"Aunque llueva, saldré\" (dù có mưa đi nữa).",
+        "en": "Known fact or hypothesis."
+      },
+      "examples": [
+        {
+          "text": "Aunque es caro, lo compro. Aunque sea caro, lo compraré.",
+          "vi": "Tuy đắt tôi vẫn mua. Dù có đắt tôi cũng sẽ mua.",
+          "en": "Although it is expensive, I buy it. Even if it is expensive, I will buy it."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Aunque mañana ",
+          "after": " frío, iremos.",
+          "answer": "haga",
+          "options": [
+            "haga",
+            "hace",
+            "hará de"
+          ],
+          "vi": "Dù mai có lạnh, ta vẫn đi.",
+          "en": "Even if it is cold tomorrow, we will go."
+        },
+        {
+          "type": "order",
+          "text": "Aunque tengo poco dinero, soy feliz.",
+          "vi": "Tuy ít tiền tôi vẫn vui.",
+          "en": "Although I have little money, I am happy."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.causa-concesion",
+      "title": {
+        "vi": "Debido a, gracias a, a pesar de",
+        "en": "Prepositions of cause and concession"
+      },
+      "pattern": "debido a / gracias a / a pesar de + danh từ hoặc infinitivo",
+      "explain": {
+        "vi": "Sau các cụm này là danh từ, không phải mệnh đề chia (trừ khi thêm \"de que\").",
+        "en": "Followed by nouns."
+      },
+      "examples": [
+        {
+          "text": "A pesar de la crisis, la tienda sigue abierta.",
+          "vi": "Bất chấp khủng hoảng, tiệm vẫn mở.",
+          "en": "Despite the crisis, the shop is still open."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Gracias ",
+          "after": " tu consejo, ahorré dinero.",
+          "answer": "a",
+          "options": [
+            "a",
+            "de",
+            "por"
+          ],
+          "vi": "Nhờ lời khuyên của bạn tôi tiết kiệm được.",
+          "en": "Thanks to your advice, I saved money."
+        },
+        {
+          "type": "order",
+          "text": "Cancelaron el vuelo debido a la niebla.",
+          "vi": "Chuyến bay bị hủy do sương mù.",
+          "en": "The flight was cancelled due to fog."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b1.r.opinion",
+      "title": {
+        "vi": "Bài đọc: Chợ khu phố hay đại siêu thị?",
+        "en": "Reading: Local market or hypermarket?"
+      },
+      "lines": [
+        {
+          "text": "En primer lugar, la gran superficie ofrece precios bajos y mucho aparcamiento.",
+          "vi": "Trước hết, đại siêu thị giá thấp, nhiều chỗ đỗ.",
+          "en": "Firstly, the hypermarket offers low prices and plenty of parking."
+        },
+        {
+          "text": "En cambio, el mercado del barrio tiene productos más frescos.",
+          "vi": "Trái lại, chợ khu phố đồ tươi hơn.",
+          "en": "The local market, on the other hand, has fresher produce."
+        },
+        {
+          "text": "Además, los comerciantes conocen a sus clientes.",
+          "vi": "Hơn nữa, tiểu thương biết khách.",
+          "en": "Moreover, the traders know their customers."
+        },
+        {
+          "text": "En resumen, aunque sea un poco más caro, yo prefiero el mercado.",
+          "vi": "Tóm lại, dù đắt hơn chút, tôi vẫn thích chợ.",
+          "en": "In short, even if it is a bit dearer, I prefer the market."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Đại siêu thị có ưu điểm gì?",
+            "en": "What is the hypermarket's advantage?"
+          },
+          "options": [
+            {
+              "vi": "Giá thấp",
+              "en": "Low prices"
+            },
+            {
+              "vi": "Đồ tươi hơn",
+              "en": "Fresher food"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Người viết thích đâu?",
+            "en": "What does the writer prefer?"
+          },
+          "options": [
+            {
+              "vi": "Chợ khu phố",
+              "en": "The local market"
+            },
+            {
+              "vi": "Đại siêu thị",
+              "en": "The hypermarket"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

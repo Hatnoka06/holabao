@@ -1,0 +1,1892 @@
+{
+  "id": "es.b1.u13",
+  "lang": "es",
+  "level": "B1",
+  "unit": 13,
+  "title": {
+    "vi": "Văn hóa và nghệ thuật",
+    "en": "Culture and the arts"
+  },
+  "words": [
+    {
+      "id": "es.b1.cultura",
+      "conceptId": "zh-wenhua",
+      "word": "cultura",
+      "vi": "văn hóa",
+      "en": "culture",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La cultura une a la gente.",
+          "vi": "Văn hóa gắn kết con người.",
+          "en": "Culture brings people together."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.arte",
+      "conceptId": "zh-yishu",
+      "word": "arte",
+      "vi": "nghệ thuật",
+      "en": "art",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El arte moderno me gusta.",
+          "vi": "Tôi thích nghệ thuật hiện đại.",
+          "en": "I like modern art."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.artista",
+      "conceptId": "es-b1-artista",
+      "word": "artista",
+      "vi": "nghệ sĩ",
+      "en": "artist",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es un artista conocido.",
+          "vi": "Ông là nghệ sĩ có tiếng.",
+          "en": "He is a well-known artist."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.obra-de-arte",
+      "conceptId": "es-b1-obra-de-arte",
+      "word": "obra de arte",
+      "vi": "tác phẩm nghệ thuật",
+      "en": "work of art",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La obra de arte fue restaurada.",
+          "vi": "Tác phẩm đã được phục chế.",
+          "en": "The work of art was restored."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.cuadro",
+      "conceptId": "es-b1-cuadro",
+      "word": "cuadro",
+      "vi": "bức tranh",
+      "en": "painting",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El cuadro fue pintado en 1937.",
+          "vi": "Bức tranh vẽ năm 1937.",
+          "en": "The painting was done in 1937."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.pintura",
+      "conceptId": "es-b1-pintura",
+      "word": "pintura",
+      "vi": "hội họa, sơn",
+      "en": "painting, paint",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La pintura española es famosa.",
+          "vi": "Hội họa TBN nổi tiếng.",
+          "en": "Spanish painting is famous."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.pintor",
+      "conceptId": "zh-huajia",
+      "word": "pintor",
+      "vi": "họa sĩ",
+      "en": "painter",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El pintor nació en Málaga.",
+          "vi": "Họa sĩ sinh ở Málaga.",
+          "en": "The painter was born in Málaga."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.escultura",
+      "conceptId": "es-b1-escultura",
+      "word": "escultura",
+      "vi": "điêu khắc",
+      "en": "sculpture",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La escultura es de bronce.",
+          "vi": "Tượng bằng đồng.",
+          "en": "The sculpture is bronze."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.escultor",
+      "conceptId": "es-b1-escultor",
+      "word": "escultor",
+      "vi": "nhà điêu khắc",
+      "en": "sculptor",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El escultor trabaja la piedra.",
+          "vi": "Nhà điêu khắc làm đá.",
+          "en": "The sculptor works in stone."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.arquitectura",
+      "conceptId": "es-b1-arquitectura",
+      "word": "arquitectura",
+      "vi": "kiến trúc",
+      "en": "architecture",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La arquitectura es impresionante.",
+          "vi": "Kiến trúc ấn tượng.",
+          "en": "The architecture is impressive."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.arquitecto",
+      "conceptId": "es-b1-arquitecto",
+      "word": "arquitecto",
+      "vi": "kiến trúc sư",
+      "en": "architect",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El arquitecto fue premiado.",
+          "vi": "Kiến trúc sư được trao giải.",
+          "en": "The architect was given an award."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.fotografia",
+      "conceptId": "es-b1-fotografia",
+      "word": "fotografía",
+      "vi": "nhiếp ảnh, bức ảnh",
+      "en": "photography, photograph",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La fotografía es en blanco y negro.",
+          "vi": "Ảnh đen trắng.",
+          "en": "The photograph is black and white."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.literatura",
+      "conceptId": "es-b1-literatura",
+      "word": "literatura",
+      "vi": "văn học",
+      "en": "literature",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Estudia literatura.",
+          "vi": "Cô học văn.",
+          "en": "She studies literature."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.novela",
+      "conceptId": "zh-xiaoshuo",
+      "word": "novela",
+      "vi": "tiểu thuyết",
+      "en": "novel",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La novela fue traducida a veinte idiomas.",
+          "vi": "Tiểu thuyết được dịch ra hai mươi thứ tiếng.",
+          "en": "The novel was translated into twenty languages."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.poesia",
+      "conceptId": "es-b1-poesia",
+      "word": "poesía",
+      "vi": "thơ ca",
+      "en": "poetry",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Escribe poesía.",
+          "vi": "Anh làm thơ.",
+          "en": "He writes poetry."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.poema",
+      "conceptId": "es-b1-poema",
+      "word": "poema",
+      "vi": "bài thơ",
+      "en": "poem",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Leyó un poema corto.",
+          "vi": "Cô đọc bài thơ ngắn.",
+          "en": "She read a short poem."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.poeta",
+      "conceptId": "es-b1-poeta",
+      "word": "poeta",
+      "vi": "nhà thơ",
+      "en": "poet",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El poeta fue muy querido.",
+          "vi": "Nhà thơ được yêu mến.",
+          "en": "The poet was much loved."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.escritor",
+      "conceptId": "zh-zuojia",
+      "word": "escritor",
+      "vi": "nhà văn",
+      "en": "writer",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El escritor firma libros.",
+          "vi": "Nhà văn ký sách.",
+          "en": "The writer is signing books."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.autor",
+      "conceptId": "zh-zuozhe",
+      "word": "autor",
+      "vi": "tác giả",
+      "en": "author",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "¿Quién es el autor?",
+          "vi": "Tác giả là ai?",
+          "en": "Who is the author?"
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.obra-de-teatro",
+      "conceptId": "es-b1-obra-de-teatro",
+      "word": "obra de teatro",
+      "vi": "vở kịch",
+      "en": "play",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La obra de teatro se estrenó ayer.",
+          "vi": "Vở kịch công diễn hôm qua.",
+          "en": "The play opened yesterday."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.estrenar",
+      "conceptId": "es-b1-estrenar",
+      "word": "estrenar",
+      "vi": "công chiếu, diện lần đầu",
+      "en": "to premiere, to use first",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Estrenaron la película en Hanói.",
+          "vi": "Phim công chiếu ở Hà Nội.",
+          "en": "The film premiered in Hanoi."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "estreno",
+          "estrenas",
+          "estrena",
+          "estrenamos",
+          "estrenáis",
+          "estrenan"
+        ],
+        "indefinido": [
+          "estrené",
+          "estrenaste",
+          "estrenó",
+          "estrenamos",
+          "estrenasteis",
+          "estrenaron"
+        ],
+        "imperfecto": [
+          "estrenaba",
+          "estrenabas",
+          "estrenaba",
+          "estrenábamos",
+          "estrenabais",
+          "estrenaban"
+        ],
+        "perfecto": [
+          "he estrenado",
+          "has estrenado",
+          "ha estrenado",
+          "hemos estrenado",
+          "habéis estrenado",
+          "han estrenado"
+        ],
+        "futuro": [
+          "estrenaré",
+          "estrenarás",
+          "estrenará",
+          "estrenaremos",
+          "estrenaréis",
+          "estrenarán"
+        ],
+        "condicional": [
+          "estrenaría",
+          "estrenarías",
+          "estrenaría",
+          "estrenaríamos",
+          "estrenaríais",
+          "estrenarían"
+        ],
+        "subjuntivo": [
+          "estrene",
+          "estrenes",
+          "estrene",
+          "estrenemos",
+          "estrenéis",
+          "estrenen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.estreno",
+      "conceptId": "es-b1-estreno",
+      "word": "estreno",
+      "vi": "buổi ra mắt",
+      "en": "premiere",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Fuimos al estreno.",
+          "vi": "Chúng tôi đi buổi ra mắt.",
+          "en": "We went to the premiere."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.director",
+      "conceptId": "es-b1-director",
+      "word": "director",
+      "vi": "đạo diễn, giám đốc",
+      "en": "director",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El director ganó el premio.",
+          "vi": "Đạo diễn đoạt giải.",
+          "en": "The director won the prize."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.guion",
+      "conceptId": "es-b1-guion",
+      "word": "guion",
+      "vi": "kịch bản",
+      "en": "script",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El guion es excelente.",
+          "vi": "Kịch bản xuất sắc.",
+          "en": "The script is excellent."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.argumento-de-la-pelicula",
+      "conceptId": "es-b1-argumento-de-la-pelicula",
+      "word": "argumento de la película",
+      "vi": "cốt truyện phim",
+      "en": "plot of the film",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El argumento de la película es sencillo.",
+          "vi": "Cốt phim đơn giản.",
+          "en": "The plot is simple."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.escena",
+      "conceptId": "es-b1-escena",
+      "word": "escena",
+      "vi": "cảnh",
+      "en": "scene",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La última escena me emocionó.",
+          "vi": "Cảnh cuối làm tôi xúc động.",
+          "en": "The last scene moved me."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.escenario",
+      "conceptId": "es-b1-escenario",
+      "word": "escenario",
+      "vi": "sân khấu, bối cảnh",
+      "en": "stage, setting",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El grupo salió al escenario.",
+          "vi": "Nhóm bước ra sân khấu.",
+          "en": "The band came on stage."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.personaje",
+      "conceptId": "es-b1-personaje",
+      "word": "personaje",
+      "vi": "nhân vật",
+      "en": "character (fiction)",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El personaje está bien creado.",
+          "vi": "Nhân vật được xây tốt.",
+          "en": "The character is well drawn."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.papel",
+      "conceptId": "es-b1-papel",
+      "word": "papel",
+      "vi": "vai diễn; giấy",
+      "en": "role; paper",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Le dieron el papel principal.",
+          "vi": "Cô được vai chính.",
+          "en": "She got the lead role."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.actor",
+      "conceptId": "zh-yanyuan",
+      "word": "actor",
+      "vi": "nam diễn viên",
+      "en": "actor",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El actor fue nominado.",
+          "vi": "Nam diễn viên được đề cử.",
+          "en": "The actor was nominated."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.actriz",
+      "conceptId": "es-b1-actriz",
+      "word": "actriz",
+      "vi": "nữ diễn viên",
+      "en": "actress",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La actriz es chilena.",
+          "vi": "Nữ diễn viên người Chile.",
+          "en": "The actress is Chilean."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.reparto",
+      "conceptId": "es-b1-reparto",
+      "word": "reparto",
+      "vi": "dàn diễn viên; sự phân phát",
+      "en": "cast; distribution",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El reparto es muy bueno.",
+          "vi": "Dàn diễn viên rất hay.",
+          "en": "The cast is very good."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.doblaje",
+      "conceptId": "es-b1-doblaje",
+      "word": "doblaje",
+      "vi": "lồng tiếng",
+      "en": "dubbing",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El doblaje es malo.",
+          "vi": "Lồng tiếng tệ.",
+          "en": "The dubbing is bad."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.subtitulos",
+      "conceptId": "es-b1-subtitulos",
+      "word": "subtítulos",
+      "vi": "phụ đề",
+      "en": "subtitles",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La veo con subtítulos.",
+          "vi": "Tôi xem có phụ đề.",
+          "en": "I watch it with subtitles."
+        }
+      ],
+      "needsReview": true,
+      "article": "los",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.taquillero",
+      "conceptId": "es-b1-taquillero",
+      "word": "taquillero",
+      "vi": "ăn khách",
+      "en": "box-office hit",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Fue la película más taquillera.",
+          "vi": "Đó là phim ăn khách nhất.",
+          "en": "It was the biggest box-office hit."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.genero",
+      "conceptId": "es-b1-genero",
+      "word": "género",
+      "vi": "thể loại; giới",
+      "en": "genre; gender",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "¿Qué género prefieres?",
+          "vi": "Bạn thích thể loại nào?",
+          "en": "Which genre do you prefer?"
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.comedia",
+      "conceptId": "es-b1-comedia",
+      "word": "comedia",
+      "vi": "phim hài, hài kịch",
+      "en": "comedy",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Quiero ver una comedia.",
+          "vi": "Tôi muốn xem hài.",
+          "en": "I want to see a comedy."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.drama",
+      "conceptId": "es-b1-drama",
+      "word": "drama",
+      "vi": "chính kịch, bi kịch",
+      "en": "drama",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es un drama familiar.",
+          "vi": "Phim chính kịch gia đình.",
+          "en": "It is a family drama."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.terror",
+      "conceptId": "es-b1-terror",
+      "word": "terror",
+      "vi": "kinh dị",
+      "en": "horror",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No me gusta el terror.",
+          "vi": "Tôi không thích kinh dị.",
+          "en": "I do not like horror."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.ciencia-ficcion",
+      "conceptId": "es-b1-ciencia-ficcion",
+      "word": "ciencia ficción",
+      "vi": "khoa học viễn tưởng",
+      "en": "science fiction",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Leo ciencia ficción.",
+          "vi": "Tôi đọc viễn tưởng.",
+          "en": "I read science fiction."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.documental",
+      "conceptId": "es-b1-documental",
+      "word": "documental",
+      "vi": "phim tài liệu",
+      "en": "documentary",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El documental fue rodado en Perú.",
+          "vi": "Phim tài liệu quay ở Peru.",
+          "en": "The documentary was shot in Peru."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.rodar",
+      "conceptId": "es-b1-rodar",
+      "word": "rodar",
+      "vi": "quay phim; lăn",
+      "en": "to film; to roll",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Rodaron la serie en Sevilla.",
+          "vi": "Họ quay loạt phim ở Sevilla.",
+          "en": "They filmed the series in Seville."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "ruedo",
+          "ruedas",
+          "rueda",
+          "rodamos",
+          "rodáis",
+          "ruedan"
+        ],
+        "indefinido": [
+          "rodé",
+          "rodaste",
+          "rodó",
+          "rodamos",
+          "rodasteis",
+          "rodaron"
+        ],
+        "imperfecto": [
+          "rodaba",
+          "rodabas",
+          "rodaba",
+          "rodábamos",
+          "rodabais",
+          "rodaban"
+        ],
+        "perfecto": [
+          "he rodado",
+          "has rodado",
+          "ha rodado",
+          "hemos rodado",
+          "habéis rodado",
+          "han rodado"
+        ],
+        "futuro": [
+          "rodaré",
+          "rodarás",
+          "rodará",
+          "rodaremos",
+          "rodaréis",
+          "rodarán"
+        ],
+        "condicional": [
+          "rodaría",
+          "rodarías",
+          "rodaría",
+          "rodaríamos",
+          "rodaríais",
+          "rodarían"
+        ],
+        "subjuntivo": [
+          "ruede",
+          "ruedes",
+          "ruede",
+          "rodemos",
+          "rodéis",
+          "rueden"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.serie",
+      "conceptId": "es-b1-serie",
+      "word": "serie",
+      "vi": "loạt phim",
+      "en": "series",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Estoy viendo una serie.",
+          "vi": "Tôi đang xem phim bộ.",
+          "en": "I am watching a series."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.episodio",
+      "conceptId": "es-b1-episodio",
+      "word": "episodio",
+      "vi": "tập phim",
+      "en": "episode",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Falta un episodio.",
+          "vi": "Còn một tập.",
+          "en": "There is one episode left."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.temporada",
+      "conceptId": "es-b1-temporada",
+      "word": "temporada",
+      "vi": "mùa (phim, du lịch)",
+      "en": "season (series, holiday)",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Empieza la segunda temporada.",
+          "vi": "Mùa hai bắt đầu.",
+          "en": "The second season starts."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.orquesta",
+      "conceptId": "es-b1-orquesta",
+      "word": "orquesta",
+      "vi": "dàn nhạc",
+      "en": "orchestra",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La orquesta toca muy bien.",
+          "vi": "Dàn nhạc chơi rất hay.",
+          "en": "The orchestra plays very well."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.grupo-musical",
+      "conceptId": "es-b1-grupo-musical",
+      "word": "grupo musical",
+      "vi": "ban nhạc",
+      "en": "band",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es mi grupo musical favorito.",
+          "vi": "Đó là ban nhạc tôi thích nhất.",
+          "en": "It is my favourite band."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.cantante",
+      "conceptId": "zh-geshou",
+      "word": "cantante",
+      "vi": "ca sĩ",
+      "en": "singer",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La cantante tiene una voz preciosa.",
+          "vi": "Ca sĩ giọng đẹp.",
+          "en": "The singer has a lovely voice."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.musico",
+      "conceptId": "es-b1-musico",
+      "word": "músico",
+      "vi": "nhạc công, nhạc sĩ",
+      "en": "musician",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Los músicos ensayan.",
+          "vi": "Các nhạc công đang tập.",
+          "en": "The musicians are rehearsing."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.ensayar",
+      "conceptId": "es-b1-ensayar",
+      "word": "ensayar",
+      "vi": "tập dượt",
+      "en": "to rehearse",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Ensayamos los jueves.",
+          "vi": "Chúng tôi tập thứ Năm.",
+          "en": "We rehearse on Thursdays."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "ensayo",
+          "ensayas",
+          "ensaya",
+          "ensayamos",
+          "ensayáis",
+          "ensayan"
+        ],
+        "indefinido": [
+          "ensayé",
+          "ensayaste",
+          "ensayó",
+          "ensayamos",
+          "ensayasteis",
+          "ensayaron"
+        ],
+        "imperfecto": [
+          "ensayaba",
+          "ensayabas",
+          "ensayaba",
+          "ensayábamos",
+          "ensayabais",
+          "ensayaban"
+        ],
+        "perfecto": [
+          "he ensayado",
+          "has ensayado",
+          "ha ensayado",
+          "hemos ensayado",
+          "habéis ensayado",
+          "han ensayado"
+        ],
+        "futuro": [
+          "ensayaré",
+          "ensayarás",
+          "ensayará",
+          "ensayaremos",
+          "ensayaréis",
+          "ensayarán"
+        ],
+        "condicional": [
+          "ensayaría",
+          "ensayarías",
+          "ensayaría",
+          "ensayaríamos",
+          "ensayaríais",
+          "ensayarían"
+        ],
+        "subjuntivo": [
+          "ensaye",
+          "ensayes",
+          "ensaye",
+          "ensayemos",
+          "ensayéis",
+          "ensayen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.letra",
+      "conceptId": "es-b1-letra",
+      "word": "letra",
+      "vi": "lời bài hát; chữ cái",
+      "en": "lyrics; letter",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "No entiendo la letra.",
+          "vi": "Tôi không hiểu lời.",
+          "en": "I do not understand the lyrics."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.ritmo",
+      "conceptId": "es-b1-ritmo",
+      "word": "ritmo",
+      "vi": "nhịp điệu",
+      "en": "rhythm",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Tiene mucho ritmo.",
+          "vi": "Bài rất có nhịp.",
+          "en": "It has great rhythm."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.melodia",
+      "conceptId": "es-b1-melodia",
+      "word": "melodía",
+      "vi": "giai điệu",
+      "en": "melody",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La melodía es pegadiza.",
+          "vi": "Giai điệu dễ nhớ.",
+          "en": "The tune is catchy."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.instrumento",
+      "conceptId": "es-b1-instrumento",
+      "word": "instrumento",
+      "vi": "nhạc cụ, dụng cụ",
+      "en": "instrument",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "¿Tocas algún instrumento?",
+          "vi": "Bạn chơi nhạc cụ nào không?",
+          "en": "Do you play an instrument?"
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.guitarra-flamenca",
+      "conceptId": "es-b1-guitarra-flamenca",
+      "word": "guitarra flamenca",
+      "vi": "ghi-ta flamenco",
+      "en": "flamenco guitar",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Suena una guitarra flamenca.",
+          "vi": "Tiếng ghi-ta flamenco vang lên.",
+          "en": "A flamenco guitar is playing."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.flamenco",
+      "conceptId": "es-b1-flamenco",
+      "word": "flamenco",
+      "vi": "flamenco; chim hồng hạc",
+      "en": "flamenco; flamingo",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El flamenco nació en Andalucía.",
+          "vi": "Flamenco ra đời ở Andalusia.",
+          "en": "Flamenco was born in Andalusia."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.folclore",
+      "conceptId": "es-b1-folclore",
+      "word": "folclore",
+      "vi": "văn hóa dân gian",
+      "en": "folklore",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El folclore es muy variado.",
+          "vi": "Văn hóa dân gian phong phú.",
+          "en": "The folklore is very varied."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b1.tradicion",
+      "conceptId": "es-b1-tradicion",
+      "word": "tradición",
+      "vi": "truyền thống",
+      "en": "tradition",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es una tradición antigua.",
+          "vi": "Đó là truyền thống lâu đời.",
+          "en": "It is an old tradition."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.tradicional",
+      "conceptId": "es-b1-tradicional",
+      "word": "tradicional",
+      "vi": "truyền thống",
+      "en": "traditional",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es un baile tradicional.",
+          "vi": "Đó là điệu múa truyền thống.",
+          "en": "It is a traditional dance."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.patrimonio",
+      "conceptId": "es-b1-patrimonio",
+      "word": "patrimonio",
+      "vi": "di sản",
+      "en": "heritage",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La ciudad es Patrimonio de la Humanidad.",
+          "vi": "Thành phố là Di sản Thế giới.",
+          "en": "The city is a World Heritage site."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.declarar-patrimonio",
+      "conceptId": "es-b1-declarar-patrimonio",
+      "word": "declarar patrimonio",
+      "vi": "công nhận là di sản",
+      "en": "to list as heritage",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Quieren declarar patrimonio esta fiesta.",
+          "vi": "Họ muốn công nhận lễ hội là di sản.",
+          "en": "They want to list this festival as heritage."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.galeria",
+      "conceptId": "es-b1-galeria",
+      "word": "galería",
+      "vi": "phòng tranh",
+      "en": "gallery",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La galería abre a las diez.",
+          "vi": "Phòng tranh mở mười giờ.",
+          "en": "The gallery opens at ten."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.coleccion",
+      "conceptId": "es-b1-coleccion",
+      "word": "colección",
+      "vi": "bộ sưu tập",
+      "en": "collection",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La colección fue donada al museo.",
+          "vi": "Bộ sưu tập được tặng bảo tàng.",
+          "en": "The collection was donated to the museum."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.coleccionar",
+      "conceptId": "es-b1-coleccionar",
+      "word": "coleccionar",
+      "vi": "sưu tầm",
+      "en": "to collect",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Colecciono sellos.",
+          "vi": "Tôi sưu tầm tem.",
+          "en": "I collect stamps."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "colecciono",
+          "coleccionas",
+          "colecciona",
+          "coleccionamos",
+          "coleccionáis",
+          "coleccionan"
+        ],
+        "indefinido": [
+          "coleccioné",
+          "coleccionaste",
+          "coleccionó",
+          "coleccionamos",
+          "coleccionasteis",
+          "coleccionaron"
+        ],
+        "imperfecto": [
+          "coleccionaba",
+          "coleccionabas",
+          "coleccionaba",
+          "coleccionábamos",
+          "coleccionabais",
+          "coleccionaban"
+        ],
+        "perfecto": [
+          "he coleccionado",
+          "has coleccionado",
+          "ha coleccionado",
+          "hemos coleccionado",
+          "habéis coleccionado",
+          "han coleccionado"
+        ],
+        "futuro": [
+          "coleccionaré",
+          "coleccionarás",
+          "coleccionará",
+          "coleccionaremos",
+          "coleccionaréis",
+          "coleccionarán"
+        ],
+        "condicional": [
+          "coleccionaría",
+          "coleccionarías",
+          "coleccionaría",
+          "coleccionaríamos",
+          "coleccionaríais",
+          "coleccionarían"
+        ],
+        "subjuntivo": [
+          "coleccione",
+          "colecciones",
+          "coleccione",
+          "coleccionemos",
+          "coleccionéis",
+          "coleccionen"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.visita-guiada",
+      "conceptId": "es-b1-visita-guiada",
+      "word": "visita guiada",
+      "vi": "tham quan có hướng dẫn",
+      "en": "guided tour",
+      "pos": "phrase",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Hicimos una visita guiada.",
+          "vi": "Chúng tôi đi tour có hướng dẫn.",
+          "en": "We took a guided tour."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.inaugurar",
+      "conceptId": "es-b1-inaugurar",
+      "word": "inaugurar",
+      "vi": "khai trương, khai mạc",
+      "en": "to open, to inaugurate",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La exposición será inaugurada mañana.",
+          "vi": "Triển lãm khai mạc ngày mai.",
+          "en": "The exhibition will be opened tomorrow."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "inauguro",
+          "inauguras",
+          "inaugura",
+          "inauguramos",
+          "inauguráis",
+          "inauguran"
+        ],
+        "indefinido": [
+          "inauguré",
+          "inauguraste",
+          "inauguró",
+          "inauguramos",
+          "inaugurasteis",
+          "inauguraron"
+        ],
+        "imperfecto": [
+          "inauguraba",
+          "inaugurabas",
+          "inauguraba",
+          "inaugurábamos",
+          "inaugurabais",
+          "inauguraban"
+        ],
+        "perfecto": [
+          "he inaugurado",
+          "has inaugurado",
+          "ha inaugurado",
+          "hemos inaugurado",
+          "habéis inaugurado",
+          "han inaugurado"
+        ],
+        "futuro": [
+          "inauguraré",
+          "inaugurarás",
+          "inaugurará",
+          "inauguraremos",
+          "inauguraréis",
+          "inaugurarán"
+        ],
+        "condicional": [
+          "inauguraría",
+          "inaugurarías",
+          "inauguraría",
+          "inauguraríamos",
+          "inauguraríais",
+          "inaugurarían"
+        ],
+        "subjuntivo": [
+          "inaugure",
+          "inaugures",
+          "inaugure",
+          "inauguremos",
+          "inauguréis",
+          "inauguren"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.critica",
+      "conceptId": "es-b1-critica",
+      "word": "crítica",
+      "vi": "lời phê bình",
+      "en": "review, criticism",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La crítica fue muy buena.",
+          "vi": "Giới phê bình khen.",
+          "en": "The reviews were very good."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b1.critico",
+      "conceptId": "es-b1-critico",
+      "word": "crítico",
+      "vi": "nhà phê bình",
+      "en": "critic",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El crítico no quedó contento.",
+          "vi": "Nhà phê bình không hài lòng.",
+          "en": "The critic was not pleased."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.genio",
+      "conceptId": "es-b1-genio",
+      "word": "genio",
+      "vi": "thiên tài; tính nóng",
+      "en": "genius; temper",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Fue un genio.",
+          "vi": "Ông là thiên tài.",
+          "en": "He was a genius."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b1.inspiracion",
+      "conceptId": "es-b1-inspiracion",
+      "word": "inspiración",
+      "vi": "cảm hứng",
+      "en": "inspiration",
+      "pos": "noun",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Busco inspiración.",
+          "vi": "Tôi tìm cảm hứng.",
+          "en": "I am looking for inspiration."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b1.inspirar",
+      "conceptId": "es-b1-inspirar",
+      "word": "inspirar",
+      "vi": "truyền cảm hứng",
+      "en": "to inspire",
+      "pos": "verb",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "El mar le inspiró.",
+          "vi": "Biển truyền cảm hứng cho ông.",
+          "en": "The sea inspired him."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "inspiro",
+          "inspiras",
+          "inspira",
+          "inspiramos",
+          "inspiráis",
+          "inspiran"
+        ],
+        "indefinido": [
+          "inspiré",
+          "inspiraste",
+          "inspiró",
+          "inspiramos",
+          "inspirasteis",
+          "inspiraron"
+        ],
+        "imperfecto": [
+          "inspiraba",
+          "inspirabas",
+          "inspiraba",
+          "inspirábamos",
+          "inspirabais",
+          "inspiraban"
+        ],
+        "perfecto": [
+          "he inspirado",
+          "has inspirado",
+          "ha inspirado",
+          "hemos inspirado",
+          "habéis inspirado",
+          "han inspirado"
+        ],
+        "futuro": [
+          "inspiraré",
+          "inspirarás",
+          "inspirará",
+          "inspiraremos",
+          "inspiraréis",
+          "inspirarán"
+        ],
+        "condicional": [
+          "inspiraría",
+          "inspirarías",
+          "inspiraría",
+          "inspiraríamos",
+          "inspiraríais",
+          "inspirarían"
+        ],
+        "subjuntivo": [
+          "inspire",
+          "inspires",
+          "inspire",
+          "inspiremos",
+          "inspiréis",
+          "inspiren"
+        ]
+      }
+    },
+    {
+      "id": "es.b1.creativo",
+      "conceptId": "es-b1-creativo",
+      "word": "creativo",
+      "vi": "sáng tạo",
+      "en": "creative",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "Es muy creativa.",
+          "vi": "Cô rất sáng tạo.",
+          "en": "She is very creative."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.impresionante",
+      "conceptId": "es-b1-impresionante",
+      "word": "impresionante",
+      "vi": "ấn tượng",
+      "en": "impressive",
+      "pos": "adjective",
+      "level": "B1",
+      "examples": [
+        {
+          "text": "La catedral es impresionante.",
+          "vi": "Nhà thờ thật ấn tượng.",
+          "en": "The cathedral is impressive."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b1.g.pasiva",
+      "title": {
+        "vi": "Câu bị động: ser + participio",
+        "en": "The passive with ser"
+      },
+      "pattern": "ser + participio (hợp giống số) + (por + tác nhân)",
+      "explain": {
+        "vi": "Hay gặp trong báo chí, lịch sử. Phân từ đổi theo chủ ngữ: la novela fue escrita.",
+        "en": "The participle agrees with the subject."
+      },
+      "examples": [
+        {
+          "text": "El cuadro fue pintado por Picasso.",
+          "vi": "Bức tranh do Picasso vẽ.",
+          "en": "The painting was done by Picasso."
+        },
+        {
+          "text": "Las obras fueron restauradas.",
+          "vi": "Các tác phẩm đã được phục chế.",
+          "en": "The works were restored."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "La novela fue ",
+          "after": " en 1605.",
+          "answer": "escrita",
+          "options": [
+            "escrita",
+            "escrito",
+            "escribida"
+          ],
+          "vi": "Tiểu thuyết được viết năm 1605.",
+          "en": "The novel was written in 1605."
+        },
+        {
+          "type": "cloze",
+          "before": "Los premios fueron ",
+          "after": " ayer.",
+          "answer": "entregados",
+          "options": [
+            "entregados",
+            "entregado",
+            "entregadas"
+          ],
+          "vi": "Giải đã được trao hôm qua.",
+          "en": "The prizes were handed out yesterday."
+        },
+        {
+          "type": "order",
+          "text": "La catedral fue construida en el siglo XIII.",
+          "vi": "Nhà thờ được xây ở thế kỷ mười ba.",
+          "en": "The cathedral was built in the thirteenth century."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.pasiva-refleja",
+      "title": {
+        "vi": "Bị động với \"se\"",
+        "en": "The se passive"
+      },
+      "pattern": "se + động từ ngôi ba, hợp với danh từ",
+      "explain": {
+        "vi": "Trong lời nói, \"se\" tự nhiên hơn \"ser + participio\": Se inauguró la exposición.",
+        "en": "More natural in speech."
+      },
+      "examples": [
+        {
+          "text": "Se venden entradas en la taquilla.",
+          "vi": "Vé bán ở quầy.",
+          "en": "Tickets are sold at the box office."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Se ",
+          "after": " dos películas.",
+          "answer": "estrenaron",
+          "options": [
+            "estrenaron",
+            "estrenó",
+            "estrenar"
+          ],
+          "vi": "Hai phim đã công chiếu.",
+          "en": "Two films premiered."
+        },
+        {
+          "type": "order",
+          "text": "En esta sala se exponen fotografías.",
+          "vi": "Phòng này trưng bày ảnh.",
+          "en": "Photographs are shown in this room."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b1.g.valorar",
+      "title": {
+        "vi": "Nhận xét về tác phẩm",
+        "en": "Judging a work"
+      },
+      "pattern": "me ha parecido + tính từ · lo que más me ha gustado · vale la pena",
+      "explain": {
+        "vi": "\"Me ha parecido aburrida\" = tôi thấy nó chán.",
+        "en": "Phrases for reviews."
+      },
+      "examples": [
+        {
+          "text": "La película me ha parecido demasiado larga, pero vale la pena.",
+          "vi": "Tôi thấy phim quá dài nhưng đáng xem.",
+          "en": "I found the film too long, but it is worth it."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "La obra me ha ",
+          "after": " genial.",
+          "answer": "parecido",
+          "options": [
+            "parecido",
+            "parecida",
+            "parecer"
+          ],
+          "vi": "Tôi thấy vở kịch tuyệt vời.",
+          "en": "I thought the play was great."
+        },
+        {
+          "type": "order",
+          "text": "Lo que más me ha gustado es la música.",
+          "vi": "Tôi thích nhất phần nhạc.",
+          "en": "What I liked most is the music."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b1.r.guernica",
+      "title": {
+        "vi": "Bài đọc: Một bức tranh nổi tiếng",
+        "en": "Reading: A famous painting"
+      },
+      "lines": [
+        {
+          "text": "El Guernica fue pintado por Pablo Picasso en 1937.",
+          "vi": "Bức Guernica do Picasso vẽ năm 1937.",
+          "en": "Guernica was painted by Pablo Picasso in 1937."
+        },
+        {
+          "text": "En él se representa el sufrimiento causado por un bombardeo.",
+          "vi": "Tranh thể hiện nỗi đau do một trận ném bom.",
+          "en": "It shows the suffering caused by a bombing."
+        },
+        {
+          "text": "Durante años la obra se conservó fuera de España.",
+          "vi": "Nhiều năm tác phẩm được giữ ngoài TBN.",
+          "en": "For years the work was kept outside Spain."
+        },
+        {
+          "text": "Hoy puede verse en el Museo Reina Sofía de Madrid.",
+          "vi": "Ngày nay có thể xem ở bảo tàng Reina Sofía, Madrid.",
+          "en": "Today it can be seen at the Reina Sofía Museum in Madrid."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Ai vẽ?",
+            "en": "Who painted it?"
+          },
+          "options": [
+            {
+              "vi": "Picasso",
+              "en": "Picasso"
+            },
+            {
+              "vi": "Goya",
+              "en": "Goya"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Hiện xem ở đâu?",
+            "en": "Where is it now?"
+          },
+          "options": [
+            {
+              "vi": "Madrid",
+              "en": "Madrid"
+            },
+            {
+              "vi": "Barcelona",
+              "en": "Barcelona"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
