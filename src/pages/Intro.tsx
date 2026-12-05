@@ -159,12 +159,12 @@ function PinyinIntro({ id, done }: { id: string; done: boolean }) {
 /** 8 câu nghe thanh + 6 câu nghe phụ âm dễ nhầm */
 function PinyinCheck({ id }: { id: string }) {
   const { t } = useSettings()
-  const [items] = useState(() => [
+  const make = () => [
     ...shuffle(TONE_SETS.flatMap((set) => set.map((target) => ({ target, options: set.map((o) => o.pinyin), kind: 'tone' as const })))).slice(0, 8),
     ...shuffle(INITIAL_PAIRS.flatMap((pair) => pair.map((target) => ({ target, options: pair.map((o) => o.pinyin), kind: 'sound' as const })))).slice(0, 6),
-  ])
+  ]
   return (
-    <Series unitId={id} lang="zh" skill="intro" items={items} pass={0.8} exit="/intro/pinyin">
+    <Series unitId={id} lang="zh" skill="intro" make={make} pass={0.8} exit="/intro/pinyin">
       {(item, answer, next) => (
         <ChoiceQuestion lang="zh" options={item.options} correct={item.target.pinyin} answer={answer} next={next}
           prompt={<><h2 className="text-lg font-bold">{t(item.kind === 'tone' ? 'whichTone' : 'whichSound')}</h2><Speak text={item.target.hanzi} lang="zh" big /></>}>
@@ -247,12 +247,12 @@ function HanziIntro({ id, done }: { id: string; done: boolean }) {
 /** Nhìn bộ thủ và chữ ví dụ, chọn nghĩa */
 function RadicalCheck({ id }: { id: string }) {
   const { t, lang } = useSettings()
-  const [items] = useState(() => shuffle(RADICALS).slice(0, 8).map((r) => ({
+  const make = () => shuffle(RADICALS).slice(0, 8).map((r) => ({
     r,
     options: [r, ...shuffle(RADICALS.filter((o) => o !== r)).slice(0, 3)].map((o) => o.meaning[lang]),
-  })))
+  }))
   return (
-    <Series unitId={id} lang="zh" skill="intro" items={items} pass={0.8} exit="/intro/hanzi">
+    <Series unitId={id} lang="zh" skill="intro" make={make} pass={0.8} exit="/intro/hanzi">
       {({ r, options }, answer, next) => (
         <ChoiceQuestion lang="zh" options={options} correct={r.meaning[lang]} answer={answer} next={next}
           prompt={
@@ -320,9 +320,9 @@ function SoundsIntro({ id, done }: { id: string; done: boolean }) {
 /** Nghe một từ trong cặp dễ nhầm, chọn đúng cách viết */
 function SoundsCheck({ id }: { id: string }) {
   const { t } = useSettings()
-  const [items] = useState(() => shuffle(ES_PAIRS).map((pair) => ({ pair, target: pair[Math.floor(Math.random() * 2)] })))
+  const make = () => shuffle(ES_PAIRS).map((pair) => ({ pair, target: pair[Math.floor(Math.random() * 2)] }))
   return (
-    <Series unitId={id} lang="es" skill="intro" items={items} pass={0.8} exit="/intro/sounds">
+    <Series unitId={id} lang="es" skill="intro" make={make} pass={0.8} exit="/intro/sounds">
       {({ pair, target }, answer, next) => (
         <ChoiceQuestion lang="es" options={[...pair]} correct={target} optionLang="es" answer={answer} next={next}
           prompt={<><h2 className="text-lg font-bold">{t('whichWordHeard')}</h2><Speak text={target} lang="es" big /></>}>

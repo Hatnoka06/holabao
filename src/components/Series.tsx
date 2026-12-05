@@ -11,7 +11,8 @@ type Props<T> = {
   unitId: string
   lang: 'es' | 'zh'
   skill: string
-  items: T[]
+  /** Tạo bộ câu; `previous` là lượt trước để ra câu khác */
+  make: (previous?: T[]) => T[]
   /** Khóa ghi nhớ chỗ đang làm; mặc định theo Unit và kỹ năng */
   save?: string
   /** Nút Đóng về đâu */
@@ -25,7 +26,7 @@ type Props<T> = {
 }
 
 /** Chuỗi câu luyện: thanh tiến độ, tính giờ học, màn kết quả */
-type Run<T> = { items: T[]; index: number; right: number; total: number }
+type Run<T> = { items: T[]; index: number; right: number; total: number; round?: number }
 
 export const seriesKey = (unitId: string, skill: string) => `series.${unitId}.${skill}`
 
@@ -35,18 +36,23 @@ export function seriesPlace(key: string) {
   return run ? `${run.index + 1}/${run.items.length}` : undefined
 }
 
-export default function Series<T>({ unitId, lang, skill, items: fresh, save, exit = '/path', onClose, pass, children }: Props<T>) {
+export default function Series<T>({ unitId, lang, skill, make, save, exit = '/path', onClose, pass, children }: Props<T>) {
   const { t, goal } = useSettings()
   // Chỉ nhớ khi đã làm ít nhất một câu và chưa xong
   const [run, setRun] = useResumable<Run<T>>(
     save ?? seriesKey(unitId, skill),
-    () => ({ items: fresh, index: 0, right: 0, total: 0 }),
+    () => ({ items: make(), index: 0, right: 0, total: 0 }),
     (r) => r.index > 0 && r.index < r.items.length,
   )
   const { items, index } = run
   const score = { right: run.right, total: run.total }
   const since = useRef(Date.now())
   const finished = index >= items.length
+  // Làm lại từ đầu: bộ câu mới, đáp án trộn lại
+  const restart = () => {
+    since.current = Date.now()
+    setRun((r) => ({ items: make(r.items), index: 0, right: 0, total: 0, round: (r.round ?? 0) + 1 }))
+  }
 
   const passed = pass === undefined || (score.total > 0 && score.right / score.total >= pass)
   useEffect(() => {
@@ -67,7 +73,7 @@ export default function Series<T>({ unitId, lang, skill, items: fresh, save, exi
           {!passed ? <Scene name="comfort" size={240} /> : score.total === 0 || score.right / score.total >= 0.9 ? <Scene name="celebrate-together" size={240} /> : <Mascot lang={lang} mood="celebrate" size={128} />}
           <p className="text-xl font-extrabold">{t(pass === undefined ? 'lessonDone' : passed ? 'testPassed' : 'testFailed')}</p>
           {score.total > 0 && <p className="num text-2xl font-bold">{score.right}/{score.total}</p>}
-          <button type="button" className={outline} onClick={() => setRun((r) => ({ ...r, index: 0, right: 0, total: 0 }))}>{t('redo')}</button>
+          <button type="button" className={outline} onClick={restart}>{t('redo')}</button>
           <Link to="/" className={primary}>{t('backHome')}</Link>
         </div>
       </Card>
@@ -79,13 +85,14 @@ export default function Series<T>({ unitId, lang, skill, items: fresh, save, exi
         <div role="progressbar" aria-valuenow={index} aria-valuemin={0} aria-valuemax={items.length} className="h-3 flex-1 overflow-hidden rounded-full bg-line">
           <div className="h-full bg-accent transition-[width] duration-300" style={{ width: `${(100 * index) / items.length}%` }} />
         </div>
+        <button type="button" className={outline} onClick={restart}>{t('reset')}</button>
         {onClose ? (
           <button type="button" className={outline} onClick={onClose}>{t('close')}</button>
         ) : (
           <Link to={exit} className={outline}>{t('close')}</Link>
         )}
       </div>
-      <Card key={`${index}-${items.length}`}>{children(items[index], answer, next)}</Card>
+      <Card key={`${run.round ?? 0}-${index}`}>{children(items[index], answer, next)}</Card>
     </>
   )
 }

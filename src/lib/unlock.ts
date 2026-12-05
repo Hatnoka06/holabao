@@ -1,6 +1,6 @@
 import type { Entry } from '../content'
 import type { Exercise, Unit } from '../content/schema'
-import { quizItems, shuffle, type QuizItem } from './exercises'
+import { fresh, quizItems, shuffle, type QuizItem } from './exercises'
 import { tokens } from './sentences'
 
 /** Đạt từ 80% mới mở Unit sau (SPEC 10.8) */
@@ -31,16 +31,19 @@ export function currentUnit(units: Unit[], lang: 'es' | 'zh', passed: Set<string
 export type TestItem = { kind: 'word'; item: QuizItem } | { kind: 'cloze'; exercise: Extract<Exercise, { type: 'cloze' }> } | { kind: 'order'; text: string; vi: string; en: string }
 
 /** 12 câu: tối đa 3 câu điền, 3 câu xếp câu, còn lại là từ vựng (nhìn, nhớ, nghe) */
-export function testItems(unit: Unit, words: Entry[], pool: Entry[], zhWords: Set<string>): TestItem[] {
+export function testItems(unit: Unit, words: Entry[], pool: Entry[], zhWords: Set<string>, previous: TestItem[] = []): TestItem[] {
+  // Làm lại: ưu tiên câu và từ chưa gặp ở lượt trước
+  const usedCloze = previous.flatMap((p) => (p.kind === 'cloze' ? [p.exercise.before + p.exercise.after] : []))
+  const usedOrder = previous.flatMap((p) => (p.kind === 'order' ? [p.text] : []))
   const exercises = unit.grammar.flatMap((g) => g.exercises)
-  const cloze = shuffle(exercises.filter((e) => e.type === 'cloze')).slice(0, 3).map((exercise) => ({ kind: 'cloze' as const, exercise }))
+  const cloze = fresh(exercises.filter((e) => e.type === 'cloze'), usedCloze, (e) => e.before + e.after).slice(0, 3).map((exercise) => ({ kind: 'cloze' as const, exercise }))
   const sentences = [
     ...exercises.filter((e) => e.type === 'order'),
     ...unit.readings.flatMap((r) => r.lines).filter((l) => tokens(unit.lang, l.text, zhWords).length > 2),
   ]
-  const order = shuffle([...new Map(sentences.map((s) => [s.text, s])).values()]).slice(0, 3)
+  const order = fresh([...new Map(sentences.map((s) => [s.text, s])).values()], usedOrder, (s) => s.text).slice(0, 3)
     .map((s) => ({ kind: 'order' as const, text: s.text, vi: s.vi, en: s.en }))
-  const vocab = quizItems(words, pool, TEST_SIZE - cloze.length - order.length).map((item) => ({ kind: 'word' as const, item }))
+  const vocab = quizItems(words, pool, TEST_SIZE - cloze.length - order.length, previous.flatMap((p) => (p.kind === 'word' ? [p.item] : []))).map((item) => ({ kind: 'word' as const, item }))
   // Từ vựng trước cho quen tay, rồi trộn phần còn lại
   return [...vocab.slice(0, 4), ...shuffle([...vocab.slice(4), ...cloze, ...order])]
 }

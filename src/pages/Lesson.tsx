@@ -13,7 +13,7 @@ import UnitNav from '../components/UnitNav'
 import WordCard, { htmlLang, Term, useMeaning } from '../components/WordCard'
 import { entries, units, type Entry } from '../content'
 import { addStudyTime, db, learnWord, recordAttempt } from '../lib/db'
-import { buildSteps, shuffle, type Step } from '../lib/exercises'
+import { buildSteps, reask, shuffle, type Step } from '../lib/exercises'
 import { dayKey, newWordLimits } from '../lib/progress'
 import { loadResume, useResumable } from '../lib/resume'
 import { checkTyped, numberedToMarks } from '../lib/text'
@@ -22,7 +22,7 @@ import { useSettings } from '../settings'
 
 const BATCH = 5
 
-type Saved = { words: Entry[]; practice: boolean; steps: Step[]; index: number; missed: string[] }
+type Saved = { words: Entry[]; practice: boolean; steps: Step[]; index: number; missed: string[]; round?: number }
 const lessonKey = (unitId: string) => `lesson.${unitId}`
 
 export default function Lesson() {
@@ -86,6 +86,15 @@ function Session({ unitId, words, practice }: { unitId: string; words: Entry[]; 
 
   const step = steps[index]
 
+  // Học lại từ đầu: cùng nhóm từ, thứ tự câu và đáp án mới
+  const restart = () => {
+    wrongOnce.current.clear()
+    wrongRow.current = 0
+    since.current = Date.now()
+    setReaction({ shy: false, comfort: false })
+    setSaved((s) => ({ words, practice, steps: buildSteps(words, entries), index: 0, missed: [], round: (s.round ?? 0) + 1 }))
+  }
+
   const advance = () => {
     // Chỉ tính tối đa 60 giây mỗi bước, để bỏ máy đó không được tính là học
     void addStudyTime(Math.min((Date.now() - since.current) / 1000, 60), goal)
@@ -103,7 +112,7 @@ function Session({ unitId, words, practice }: { unitId: string; words: Entry[]; 
     if (correct) return
     setSaved((s) => ({ ...s, missed: [...new Set([...s.missed, entry.id])] }))
     // Hỏi lại câu sai ở cuối bài (một lần cho mỗi từ và dạng)
-    if (steps.filter((s) => s.kind === step.kind && 'entry' in s && s.entry.id === entry.id).length < 2) setSaved((s) => ({ ...s, steps: [...s.steps, step] }))
+    if (steps.filter((s) => s.kind === step.kind && 'entry' in s && s.entry.id === entry.id).length < 2) setSaved((s) => ({ ...s, steps: [...s.steps, reask(step, entries)] }))
   }
 
   if (!step)
@@ -117,6 +126,7 @@ function Session({ unitId, words, practice }: { unitId: string; words: Entry[]; 
           )}
           <p className="text-xl font-extrabold">{t('lessonDone')}</p>
           <p>{t('score')}: {words.length - missed.size}/{words.length}</p>
+          <button type="button" className={outline} onClick={restart}>{t('redo')}</button>
           <Link to="/" className={primary}>{t('backHome')}</Link>
         </div>
       </Card>
@@ -128,9 +138,10 @@ function Session({ unitId, words, practice }: { unitId: string; words: Entry[]; 
         <div role="progressbar" aria-valuenow={index} aria-valuemin={0} aria-valuemax={steps.length} className="h-3 flex-1 overflow-hidden rounded-full bg-line">
           <div className="h-full bg-accent transition-[width]" style={{ width: `${(100 * index) / steps.length}%` }} />
         </div>
+        <button type="button" className={outline} onClick={restart}>{t('reset')}</button>
         <Link to="/path" className={outline}>{t('close')}</Link>
       </div>
-      <Card key={index}>
+      <Card key={`${saved.round ?? 0}-${index}`}>
         {step.kind === 'intro' && (
           <div className="flex flex-col gap-4">
             <WordCard entry={step.entry} />

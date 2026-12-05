@@ -40,8 +40,30 @@ test('ngữ pháp: xem bài giảng rồi trả lời câu điền chỗ trống
   await open('/unit/zh.hsk1.u01/grammar')
   expect(screen.getByText('Chủ ngữ + 是 + Danh từ')).toBeTruthy()
   fireEvent.click(screen.getAllByRole('button', { name: 'Luyện tập' })[0])
-  fireEvent.click(screen.getByRole('button', { name: '是' }))
-  expect(screen.getByText('Đúng rồi!')).toBeTruthy()
+  // Thứ tự câu ngẫu nhiên: trả lời đúng câu đang hiện
+  const items = units.find((u) => u.id === 'zh.hsk1.u01')!.grammar.flatMap((g) => g.exercises)
+  for (let i = 0; i < items.length; i++) {
+    const sentence = document.querySelector('p.text-2xl')?.textContent?.replace(/\u00a0/g, '')
+    const found = items.find((e) => e.type === 'cloze' && e.before + e.after === sentence)
+    if (found?.type === 'cloze') {
+      fireEvent.click(screen.getByRole('button', { name: found.answer }))
+      expect(screen.getByText('Đúng rồi!')).toBeTruthy()
+      return
+    }
+    fireEvent.click(screen.getByRole('button', { name: 'Làm mới' }))
+    i = Math.min(i, items.length - 2)
+  }
+})
+
+test('nút Làm mới đưa bài luyện về câu đầu', async () => {
+  await open('/unit/zh.hsk1.u01/listening')
+  const bar = () => screen.getByRole('progressbar').getAttribute('aria-valuenow')
+  fireEvent.click(document.querySelector<HTMLButtonElement>('[data-key="1"]')!)
+  fireEvent.click(document.querySelector<HTMLButtonElement>('[data-enter]')!)
+  expect(bar()).toBe('1')
+  fireEvent.click(screen.getByRole('button', { name: 'Làm mới' }))
+  expect(bar()).toBe('0')
+  expect(document.querySelector<HTMLButtonElement>('[data-key="1"]')!.disabled).toBe(false)
 })
 
 test('đọc: chạm từ thì hiện nghĩa, bản dịch mặc định ẩn', async () => {

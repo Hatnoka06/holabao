@@ -12,7 +12,7 @@ import Verdict from '../../components/Verdict'
 import { entries } from '../../content'
 import type { Unit } from '../../content/schema'
 import { addStudyTime, db, finishSkill, recordPractice } from '../../lib/db'
-import { shuffle } from '../../lib/exercises'
+import { fresh, shuffle } from '../../lib/exercises'
 import { dayKey } from '../../lib/progress'
 import { useResumable } from '../../lib/resume'
 import { checkTyped } from '../../lib/text'
@@ -109,9 +109,12 @@ function Hanzi({ unit }: { unit: Unit & { lang: 'zh' } }) {
 }
 
 function Dictation({ unit }: { unit: Unit & { lang: 'es' } }) {
-  const [items] = useState(() => shuffle(entries.filter((e) => e.unitId === unit.id)).slice(0, 6).map((e) => ({ id: e.id, ...e.word.examples[0] })))
+  const make = (previous: { id: string }[] = []) =>
+    fresh(entries.filter((e) => e.unitId === unit.id), previous.map((p) => p.id), (e) => e.id)
+      .slice(0, 6)
+      .map((e) => ({ id: e.id, ...shuffle(e.word.examples)[0] }))
   return (
-    <Series unitId={unit.id} lang="es" skill="writing" items={items}>
+    <Series unitId={unit.id} lang="es" skill="writing" make={make}>
       {(item, answer, next) => <Dictate item={item} answer={answer} next={next} />}
     </Series>
   )

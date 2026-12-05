@@ -139,3 +139,4 @@
 - [ ] Luyện nói nhại theo (làm trước khi sang cấp 2)
 
 - [x] iPad: sửa nút "Luyện tập" đè nội dung, thanh bên cụt; nhớ chỗ đang học; sai thì hiện đáp án; thu gọn Unit; thanh chuyển mục trong bài; Từ điển xem thêm (06/12/2026). Lỗi thanh bên chưa kiểm lại trên iPad thật.
+- [x] Làm lại thì ra câu hỏi và đáp án mới; nút "Làm mới" ở mọi bài luyện và bài học từ (06/12/2026)

@@ -1,5 +1,4 @@
 import { useLiveQuery } from 'dexie-react-hooks'
-import { useState } from 'react'
 import { useSearchParams } from 'react-router'
 import { Mascot } from '../components/Art'
 import Loading from '../components/Loading'
@@ -41,9 +40,9 @@ export default function Quiz() {
 
 function Run({ words, unitId, mode }: { words: Entry[]; unitId: string; mode: 'all' | 'mistakes' }) {
   const { goal, study } = useSettings()
-  const [items] = useState(() => quizItems(words, entries))
+  const make = (previous?: QuizItem[]) => quizItems(words, entries, 10, previous)
   return (
-    <Series unitId={unitId} lang={study} skill="quiz" items={items} save={`series.quiz.${study}.${mode}`} exit="/practice">
+    <Series unitId={unitId} lang={study} skill="quiz" make={make} save={`series.quiz.${study}.${mode}`} exit="/practice">
       {(item: QuizItem, answer, next) => (
         <WordQuestion key={item.entry.id} item={item} next={next} answer={(ok) => {
           answer(ok)

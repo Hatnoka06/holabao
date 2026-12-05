@@ -10,7 +10,7 @@ import WordQuestion from '../../components/WordQuestion'
 import { entries, zhWords } from '../../content'
 import type { Unit } from '../../content/schema'
 import { recordAttempt, recordPractice } from '../../lib/db'
-import { PASS, testItems } from '../../lib/unlock'
+import { PASS, testItems, type TestItem } from '../../lib/unlock'
 import { usePassed } from '../../lib/useCurrentUnit'
 import { useSettings } from '../../settings'
 
@@ -20,7 +20,7 @@ export default function Test({ unit }: { unit: Unit }) {
   const pick = usePick()
   const passed = usePassed()
   const [started, setStarted] = useState(false)
-  const [items] = useState(() => testItems(unit, entries.filter((e) => e.unitId === unit.id), entries, zhWords))
+  const make = (previous?: TestItem[]) => testItems(unit, entries.filter((e) => e.unitId === unit.id), entries, zhWords, previous)
 
   const place = seriesPlace(seriesKey(unit.id, 'test'))
   if (!started)
@@ -34,7 +34,7 @@ export default function Test({ unit }: { unit: Unit }) {
     )
 
   return (
-    <Series unitId={unit.id} lang={unit.lang} skill="test" items={items} pass={PASS} onClose={() => setStarted(false)}>
+    <Series unitId={unit.id} lang={unit.lang} skill="test" make={make} pass={PASS} onClose={() => setStarted(false)}>
       {(item, answer, next) => {
         const practice = (ok: boolean) => {
           answer(ok)

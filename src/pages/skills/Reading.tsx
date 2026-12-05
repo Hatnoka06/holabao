@@ -10,6 +10,7 @@ import { htmlLang, useMeaning } from '../../components/WordCard'
 import { entries, zhWords, type Entry } from '../../content'
 import type { Unit } from '../../content/schema'
 import { recordPractice } from '../../lib/db'
+import { shuffle } from '../../lib/exercises'
 import { speak } from '../../lib/tts'
 import { tokens } from '../../lib/sentences'
 import { fold } from '../../lib/text'
@@ -39,12 +40,12 @@ export default function Reading({ unit }: { unit: Unit }) {
 
   if (practising) {
     // Đọc hiểu trước, rồi dịch Việt → ngôn ngữ đang học
-    const items = [
-      ...reading.questions.map((question) => ({ kind: 'question' as const, question })),
-      ...reading.lines.filter((l) => tokens(unit.lang, l.text, zhWords).length > 2).slice(0, 4).map((line) => ({ kind: 'translate' as const, line })),
+    const make = () => [
+      ...shuffle(reading.questions).map((question) => ({ kind: 'question' as const, question })),
+      ...shuffle(reading.lines.filter((l) => tokens(unit.lang, l.text, zhWords).length > 2)).slice(0, 4).map((line) => ({ kind: 'translate' as const, line })),
     ]
     return (
-      <Series unitId={unit.id} lang={unit.lang} skill="reading" items={items} onClose={() => setPractising(false)}>
+      <Series unitId={unit.id} lang={unit.lang} skill="reading" make={make} onClose={() => setPractising(false)}>
         {(item, answer, next) => {
           const record = (ok: boolean) => {
             answer(ok)

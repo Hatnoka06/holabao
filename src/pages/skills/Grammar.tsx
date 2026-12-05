@@ -8,6 +8,7 @@ import { htmlLang } from '../../components/WordCard'
 import { zhWords } from '../../content'
 import type { Unit } from '../../content/schema'
 import { recordPractice } from '../../lib/db'
+import { grammarItems, type GrammarItem } from '../../lib/exercises'
 import { useSettings } from '../../settings'
 
 export default function Grammar({ unit }: { unit: Unit }) {
@@ -19,11 +20,9 @@ export default function Grammar({ unit }: { unit: Unit }) {
     setPractising(true)
     window.scrollTo?.(0, 0)
   }
-  const items = unit.grammar.flatMap((point) => point.exercises.map((exercise) => ({ point, exercise })))
-
   if (practising)
     return (
-      <Series unitId={unit.id} lang={unit.lang} skill="grammar" items={items} onClose={() => setPractising(false)}>
+      <Series unitId={unit.id} lang={unit.lang} skill="grammar" make={(previous?: GrammarItem[]) => grammarItems(unit, zhWords, previous)} onClose={() => setPractising(false)}>
         {({ point, exercise }, answer, next) => {
           const record = (ok: boolean) => {
             answer(ok)
