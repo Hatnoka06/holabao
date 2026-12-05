@@ -46,5 +46,16 @@ export default defineConfig({
       },
     }),
   ],
+  build: {
+    rollupOptions: {
+      output: {
+        // Mỗi cấp một gói riêng: giáo trình lớn dần, gói quá 2 MB sẽ không được lưu để học ngoại tuyến
+        manualChunks: (id: string) => {
+          const m = id.match(/\/content\/(es|zh)\/([^/]+)\//)
+          return m ? `content-${m[1]}-${m[2]}` : undefined
+        },
+      },
+    },
+  },
   test: { environment: 'jsdom', include: ['src/**/*.test.{ts,tsx}', 'scripts/**/*.test.ts'] },
 })

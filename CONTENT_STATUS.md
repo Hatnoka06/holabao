@@ -52,3 +52,4 @@
 - HSK 4 Unit 18 (con người, quê hương, lễ tết): 51 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
 - HSK 4 Unit 19 (từ thường dùng 1): 49 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
 - HSK 4 Unit 20 (từ thường dùng 2): 49 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
+- Tiếng TBN A1 Unit 1–6: bổ sung khoảng 160 từ (danh sách tự chọn theo chủ đề, chưa phải danh sách chính thức PCIC); needsReview.
