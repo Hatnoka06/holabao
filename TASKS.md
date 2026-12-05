@@ -135,5 +135,5 @@
 
 - [x] Tối ưu iPad: dưới 1024px dùng thanh dưới đáy, khung viết vừa màn hình khi xoay (05/12/2026)
 - [x] Lộ trình tăng tốc tối đa (SPEC 10.10); mục tiêu 120 và 180 phút
-- [ ] Giáo trình đủ HSK 1–6 chuẩn mới và A1–C2 (SPEC 10.11): HSK 1 đủ 294/294 từ chuẩn 2026 (Unit 1–15); phiên âm đọc TBN xong; HSK 2 đủ 197/197 (4 Unit); HSK 3 đủ 487/487 (12 Unit); đồng bộ Supabase chạy; tiếp: HSK 4 (972 từ), rồi HSK 5–6; tiếng TBN A1 lên 600 rồi A2–C2
+- [ ] Giáo trình đủ HSK 1–6 chuẩn mới và A1–C2 (SPEC 10.11): HSK 1 đủ 294/294 từ chuẩn 2026 (Unit 1–15); phiên âm đọc TBN xong; HSK 2 đủ 197/197 (4 Unit); HSK 3 đủ 487/487 (12 Unit); đồng bộ Supabase chạy; HSK 4 đang làm: 420/972 từ (Unit 1–9); rồi HSK 5–6; tiếng TBN A1 lên 600 rồi A2–C2
 - [ ] Luyện nói nhại theo (làm trước khi sang cấp 2)
