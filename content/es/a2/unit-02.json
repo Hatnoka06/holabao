@@ -1,0 +1,1707 @@
+{
+  "id": "es.a2.u02",
+  "lang": "es",
+  "level": "A2",
+  "unit": 2,
+  "title": {
+    "vi": "Cuối tuần vừa qua",
+    "en": "Last weekend"
+  },
+  "words": [
+    {
+      "id": "es.a2.anoche",
+      "conceptId": "es-a2-anoche",
+      "word": "anoche",
+      "vi": "tối qua",
+      "en": "last night",
+      "pos": "adverb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Anoche vi una película.",
+          "vi": "Tối qua tôi xem phim.",
+          "en": "I watched a film last night."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.anteayer",
+      "conceptId": "zh-qiantian",
+      "word": "anteayer",
+      "vi": "hôm kia",
+      "en": "the day before yesterday",
+      "pos": "adverb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Anteayer llovió.",
+          "vi": "Hôm kia trời mưa.",
+          "en": "It rained the day before yesterday."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.la-semana-pasada",
+      "conceptId": "es-a2-la-semana-pasada",
+      "word": "la semana pasada",
+      "vi": "tuần trước",
+      "en": "last week",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La semana pasada viajé a Hue.",
+          "vi": "Tuần trước tôi đi Huế.",
+          "en": "Last week I travelled to Hue."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.el-anyo-pasado",
+      "conceptId": "zh-qunian",
+      "word": "el año pasado",
+      "vi": "năm ngoái",
+      "en": "last year",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El año pasado empecé a estudiar.",
+          "vi": "Năm ngoái tôi bắt đầu học.",
+          "en": "I started studying last year."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.hace",
+      "conceptId": "es-a2-hace",
+      "word": "hace",
+      "vi": "cách đây",
+      "en": "ago",
+      "pos": "other",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Llegué hace dos horas.",
+          "vi": "Tôi đến cách đây hai tiếng.",
+          "en": "I arrived two hours ago."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.exposicion",
+      "conceptId": "es-a2-exposicion",
+      "word": "exposición",
+      "vi": "triển lãm",
+      "en": "exhibition",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Visitamos una exposición.",
+          "vi": "Chúng tôi xem triển lãm.",
+          "en": "We visited an exhibition."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.entrada",
+      "conceptId": "es-a2-entrada",
+      "word": "entrada",
+      "vi": "vé vào cửa; lối vào",
+      "en": "ticket; entrance",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Compré dos entradas.",
+          "vi": "Tôi mua hai vé.",
+          "en": "I bought two tickets."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.funcion",
+      "conceptId": "zh-yanchu",
+      "word": "función",
+      "vi": "buổi diễn",
+      "en": "performance",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La función empezó tarde.",
+          "vi": "Buổi diễn bắt đầu muộn.",
+          "en": "The show started late."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.discoteca",
+      "conceptId": "es-a2-discoteca",
+      "word": "discoteca",
+      "vi": "sàn nhảy",
+      "en": "nightclub",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Bailamos en la discoteca.",
+          "vi": "Chúng tôi nhảy ở sàn.",
+          "en": "We danced at the club."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.bar",
+      "conceptId": "es-a2-bar",
+      "word": "bar",
+      "vi": "quán bar, quán nhỏ",
+      "en": "bar",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tomamos algo en un bar.",
+          "vi": "Chúng tôi uống chút ở quán.",
+          "en": "We had a drink in a bar."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.tomar-algo",
+      "conceptId": "es-a2-tomar-algo",
+      "word": "tomar algo",
+      "vi": "đi uống gì đó",
+      "en": "to have a drink",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¿Quedamos para tomar algo?",
+          "vi": "Hẹn đi uống gì nhé?",
+          "en": "Shall we meet for a drink?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.cenar-fuera",
+      "conceptId": "es-a2-cenar-fuera",
+      "word": "cenar fuera",
+      "vi": "ăn tối ngoài",
+      "en": "to eat out",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Ayer cenamos fuera.",
+          "vi": "Hôm qua chúng tôi ăn ngoài.",
+          "en": "We ate out yesterday."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.pasarlo-bien",
+      "conceptId": "es-a2-pasarlo-bien",
+      "word": "pasarlo bien",
+      "vi": "vui vẻ",
+      "en": "to have a good time",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Lo pasamos muy bien.",
+          "vi": "Chúng tôi rất vui.",
+          "en": "We had a great time."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.invitar",
+      "conceptId": "zh-yaoqing",
+      "word": "invitar",
+      "vi": "mời",
+      "en": "to invite",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me invitaron a una boda.",
+          "vi": "Họ mời tôi dự cưới.",
+          "en": "They invited me to a wedding."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "invito",
+          "invitas",
+          "invita",
+          "invitamos",
+          "invitáis",
+          "invitan"
+        ],
+        "indefinido": [
+          "invité",
+          "invitaste",
+          "invitó",
+          "invitamos",
+          "invitasteis",
+          "invitaron"
+        ],
+        "imperfecto": [
+          "invitaba",
+          "invitabas",
+          "invitaba",
+          "invitábamos",
+          "invitabais",
+          "invitaban"
+        ],
+        "perfecto": [
+          "he invitado",
+          "has invitado",
+          "ha invitado",
+          "hemos invitado",
+          "habéis invitado",
+          "han invitado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.boda",
+      "conceptId": "es-a2-boda",
+      "word": "boda",
+      "vi": "đám cưới",
+      "en": "wedding",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La boda fue preciosa.",
+          "vi": "Đám cưới rất đẹp.",
+          "en": "The wedding was lovely."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.celebrar",
+      "conceptId": "zh-qingzhu",
+      "word": "celebrar",
+      "vi": "ăn mừng",
+      "en": "to celebrate",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Celebramos su cumpleaños.",
+          "vi": "Chúng tôi mừng sinh nhật.",
+          "en": "We celebrated their birthday."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "celebro",
+          "celebras",
+          "celebra",
+          "celebramos",
+          "celebráis",
+          "celebran"
+        ],
+        "indefinido": [
+          "celebré",
+          "celebraste",
+          "celebró",
+          "celebramos",
+          "celebrasteis",
+          "celebraron"
+        ],
+        "imperfecto": [
+          "celebraba",
+          "celebrabas",
+          "celebraba",
+          "celebrábamos",
+          "celebrabais",
+          "celebraban"
+        ],
+        "perfecto": [
+          "he celebrado",
+          "has celebrado",
+          "ha celebrado",
+          "hemos celebrado",
+          "habéis celebrado",
+          "han celebrado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.tarta",
+      "conceptId": "zh-dangao",
+      "word": "tarta",
+      "vi": "bánh kem",
+      "en": "cake",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi tía preparó una tarta.",
+          "vi": "Dì làm bánh kem.",
+          "en": "My aunt made a cake."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.regalar",
+      "conceptId": "es-a2-regalar",
+      "word": "regalar",
+      "vi": "tặng",
+      "en": "to give (as a present)",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Le regalé un libro.",
+          "vi": "Tôi tặng sách.",
+          "en": "I gave them a book."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "regalo",
+          "regalas",
+          "regala",
+          "regalamos",
+          "regaláis",
+          "regalan"
+        ],
+        "indefinido": [
+          "regalé",
+          "regalaste",
+          "regaló",
+          "regalamos",
+          "regalasteis",
+          "regalaron"
+        ],
+        "imperfecto": [
+          "regalaba",
+          "regalabas",
+          "regalaba",
+          "regalábamos",
+          "regalabais",
+          "regalaban"
+        ],
+        "perfecto": [
+          "he regalado",
+          "has regalado",
+          "ha regalado",
+          "hemos regalado",
+          "habéis regalado",
+          "han regalado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.reirse",
+      "conceptId": "es-a2-reirse",
+      "word": "reírse",
+      "vi": "cười",
+      "en": "to laugh",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Nos reímos mucho.",
+          "vi": "Chúng tôi cười nhiều.",
+          "en": "We laughed a lot."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me río",
+          "te ríes",
+          "se ríe",
+          "nos reímos",
+          "os reís",
+          "se ríen"
+        ],
+        "indefinido": [
+          "me reí",
+          "te reíste",
+          "se rio",
+          "nos reímos",
+          "os reísteis",
+          "se rieron"
+        ],
+        "imperfecto": [
+          "me reía",
+          "te reías",
+          "se reía",
+          "nos reíamos",
+          "os reíais",
+          "se reían"
+        ],
+        "perfecto": [
+          "me he reído",
+          "te has reído",
+          "se ha reído",
+          "nos hemos reído",
+          "os habéis reído",
+          "se han reído"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.charlar",
+      "conceptId": "zh-liaotianr",
+      "word": "charlar",
+      "vi": "tán gẫu",
+      "en": "to chat",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Charlamos hasta tarde.",
+          "vi": "Chúng tôi tán gẫu đến khuya.",
+          "en": "We chatted until late."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "charlo",
+          "charlas",
+          "charla",
+          "charlamos",
+          "charláis",
+          "charlan"
+        ],
+        "indefinido": [
+          "charlé",
+          "charlaste",
+          "charló",
+          "charlamos",
+          "charlasteis",
+          "charlaron"
+        ],
+        "imperfecto": [
+          "charlaba",
+          "charlabas",
+          "charlaba",
+          "charlábamos",
+          "charlabais",
+          "charlaban"
+        ],
+        "perfecto": [
+          "he charlado",
+          "has charlado",
+          "ha charlado",
+          "hemos charlado",
+          "habéis charlado",
+          "han charlado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.quedarse-en-casa",
+      "conceptId": "es-a2-quedarse-en-casa",
+      "word": "quedarse en casa",
+      "vi": "ở nhà",
+      "en": "to stay at home",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El domingo me quedé en casa.",
+          "vi": "Chủ nhật tôi ở nhà.",
+          "en": "I stayed in on Sunday."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.excursion",
+      "conceptId": "es-a2-excursion",
+      "word": "excursión",
+      "vi": "chuyến dã ngoại",
+      "en": "day trip",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Hicimos una excursión.",
+          "vi": "Chúng tôi đi dã ngoại.",
+          "en": "We went on a day trip."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.bosque",
+      "conceptId": "zh-senlin",
+      "word": "bosque",
+      "vi": "khu rừng",
+      "en": "forest",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Paseamos por el bosque.",
+          "vi": "Chúng tôi đi trong rừng.",
+          "en": "We walked through the forest."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.sendero",
+      "conceptId": "es-a2-sendero",
+      "word": "sendero",
+      "vi": "đường mòn",
+      "en": "path, trail",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Seguimos el sendero.",
+          "vi": "Chúng tôi theo đường mòn.",
+          "en": "We followed the trail."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.picnic",
+      "conceptId": "es-a2-picnic",
+      "word": "picnic",
+      "vi": "bữa dã ngoại",
+      "en": "picnic",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Hicimos un picnic junto al río.",
+          "vi": "Chúng tôi ăn dã ngoại bên sông.",
+          "en": "We had a picnic by the river."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.junto-a",
+      "conceptId": "es-a2-junto-a",
+      "word": "junto a",
+      "vi": "bên cạnh, cạnh",
+      "en": "next to, beside",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Dormí junto a la ventana.",
+          "vi": "Tôi ngủ cạnh cửa sổ.",
+          "en": "I slept by the window."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.disfrutar",
+      "conceptId": "es-a2-disfrutar",
+      "word": "disfrutar",
+      "vi": "tận hưởng",
+      "en": "to enjoy",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Disfrutamos del paisaje.",
+          "vi": "Chúng tôi tận hưởng phong cảnh.",
+          "en": "We enjoyed the scenery."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "disfruto",
+          "disfrutas",
+          "disfruta",
+          "disfrutamos",
+          "disfrutáis",
+          "disfrutan"
+        ],
+        "indefinido": [
+          "disfruté",
+          "disfrutaste",
+          "disfrutó",
+          "disfrutamos",
+          "disfrutasteis",
+          "disfrutaron"
+        ],
+        "imperfecto": [
+          "disfrutaba",
+          "disfrutabas",
+          "disfrutaba",
+          "disfrutábamos",
+          "disfrutabais",
+          "disfrutaban"
+        ],
+        "perfecto": [
+          "he disfrutado",
+          "has disfrutado",
+          "ha disfrutado",
+          "hemos disfrutado",
+          "habéis disfrutado",
+          "han disfrutado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.paisaje",
+      "conceptId": "zh-fengjing",
+      "word": "paisaje",
+      "vi": "phong cảnh",
+      "en": "landscape",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El paisaje es increíble.",
+          "vi": "Phong cảnh tuyệt vời.",
+          "en": "The scenery is amazing."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.increible",
+      "conceptId": "es-a2-increible",
+      "word": "increíble",
+      "vi": "khó tin, tuyệt vời",
+      "en": "incredible",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Fue un día increíble.",
+          "vi": "Đó là một ngày tuyệt vời.",
+          "en": "It was an amazing day."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.genial",
+      "conceptId": "zh-bang-2",
+      "word": "genial",
+      "vi": "tuyệt",
+      "en": "great",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La fiesta fue genial.",
+          "vi": "Bữa tiệc tuyệt.",
+          "en": "The party was great."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.horrible",
+      "conceptId": "es-a2-horrible",
+      "word": "horrible",
+      "vi": "kinh khủng",
+      "en": "horrible",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El tráfico fue horrible.",
+          "vi": "Giao thông kinh khủng.",
+          "en": "The traffic was awful."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.trafico",
+      "conceptId": "es-a2-trafico",
+      "word": "tráfico",
+      "vi": "giao thông, xe cộ",
+      "en": "traffic",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Hay mucho tráfico.",
+          "vi": "Xe cộ đông.",
+          "en": "There is a lot of traffic."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.atasco",
+      "conceptId": "zh-duche",
+      "word": "atasco",
+      "vi": "tắc đường",
+      "en": "traffic jam",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Salimos tarde por el atasco.",
+          "vi": "Chúng tôi muộn vì tắc đường.",
+          "en": "We were late because of the jam."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.volver-a-casa",
+      "conceptId": "es-a2-volver-a-casa",
+      "word": "volver a casa",
+      "vi": "về nhà",
+      "en": "to go home",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Volvimos a casa a las doce.",
+          "vi": "Chúng tôi về lúc mười hai giờ.",
+          "en": "We got home at twelve."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.quedarse-dormido",
+      "conceptId": "es-a2-quedarse-dormido",
+      "word": "quedarse dormido",
+      "vi": "ngủ quên",
+      "en": "to fall asleep",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me quedé dormido en el sofá.",
+          "vi": "Tôi ngủ quên trên sofa.",
+          "en": "I fell asleep on the sofa."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.tarde-libre",
+      "conceptId": "es-a2-tarde-libre",
+      "word": "tarde libre",
+      "vi": "buổi chiều rảnh",
+      "en": "free afternoon",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tuve una tarde libre.",
+          "vi": "Tôi rảnh một buổi chiều.",
+          "en": "I had a free afternoon."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.libre",
+      "conceptId": "es-a2-libre",
+      "word": "libre",
+      "vi": "rảnh, tự do",
+      "en": "free",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¿Estás libre el sábado?",
+          "vi": "Thứ Bảy bạn rảnh không?",
+          "en": "Are you free on Saturday?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.ocupar",
+      "conceptId": "es-a2-ocupar",
+      "word": "ocupar",
+      "vi": "chiếm",
+      "en": "to occupy, to take up",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El trabajo ocupa mi tiempo.",
+          "vi": "Công việc chiếm thời gian.",
+          "en": "Work takes up my time."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "ocupo",
+          "ocupas",
+          "ocupa",
+          "ocupamos",
+          "ocupáis",
+          "ocupan"
+        ],
+        "indefinido": [
+          "ocupé",
+          "ocupaste",
+          "ocupó",
+          "ocupamos",
+          "ocupasteis",
+          "ocuparon"
+        ],
+        "imperfecto": [
+          "ocupaba",
+          "ocupabas",
+          "ocupaba",
+          "ocupábamos",
+          "ocupabais",
+          "ocupaban"
+        ],
+        "perfecto": [
+          "he ocupado",
+          "has ocupado",
+          "ha ocupado",
+          "hemos ocupado",
+          "habéis ocupado",
+          "han ocupado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.planear",
+      "conceptId": "es-a2-planear",
+      "word": "planear",
+      "vi": "lên kế hoạch",
+      "en": "to plan",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Planeamos el viaje juntos.",
+          "vi": "Chúng tôi cùng lên kế hoạch.",
+          "en": "We planned the trip together."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "planeo",
+          "planeas",
+          "planea",
+          "planeamos",
+          "planeáis",
+          "planean"
+        ],
+        "indefinido": [
+          "planeé",
+          "planeaste",
+          "planeó",
+          "planeamos",
+          "planeasteis",
+          "planearon"
+        ],
+        "imperfecto": [
+          "planeaba",
+          "planeabas",
+          "planeaba",
+          "planeábamos",
+          "planeabais",
+          "planeaban"
+        ],
+        "perfecto": [
+          "he planeado",
+          "has planeado",
+          "ha planeado",
+          "hemos planeado",
+          "habéis planeado",
+          "han planeado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.decidir",
+      "conceptId": "zh-jueding",
+      "word": "decidir",
+      "vi": "quyết định",
+      "en": "to decide",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Decidimos ir al cine.",
+          "vi": "Chúng tôi quyết định đi xem phim.",
+          "en": "We decided to go to the cinema."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "decido",
+          "decides",
+          "decide",
+          "decidimos",
+          "decidís",
+          "deciden"
+        ],
+        "indefinido": [
+          "decidí",
+          "decidiste",
+          "decidió",
+          "decidimos",
+          "decidisteis",
+          "decidieron"
+        ],
+        "imperfecto": [
+          "decidía",
+          "decidías",
+          "decidía",
+          "decidíamos",
+          "decidíais",
+          "decidían"
+        ],
+        "perfecto": [
+          "he decidido",
+          "has decidido",
+          "ha decidido",
+          "hemos decidido",
+          "habéis decidido",
+          "han decidido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.acabar",
+      "conceptId": "zh-wan-3",
+      "word": "acabar",
+      "vi": "kết thúc",
+      "en": "to finish",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La película acabó tarde.",
+          "vi": "Phim hết muộn.",
+          "en": "The film finished late."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "acabo",
+          "acabas",
+          "acaba",
+          "acabamos",
+          "acabáis",
+          "acaban"
+        ],
+        "indefinido": [
+          "acabé",
+          "acabaste",
+          "acabó",
+          "acabamos",
+          "acabasteis",
+          "acabaron"
+        ],
+        "imperfecto": [
+          "acababa",
+          "acababas",
+          "acababa",
+          "acabábamos",
+          "acababais",
+          "acababan"
+        ],
+        "perfecto": [
+          "he acabado",
+          "has acabado",
+          "ha acabado",
+          "hemos acabado",
+          "habéis acabado",
+          "han acabado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.aburrirse",
+      "conceptId": "es-a2-aburrirse",
+      "word": "aburrirse",
+      "vi": "thấy chán",
+      "en": "to get bored",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me aburrí en la reunión.",
+          "vi": "Tôi chán trong cuộc họp.",
+          "en": "I got bored in the meeting."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me aburro",
+          "te aburres",
+          "se aburre",
+          "nos aburrimos",
+          "os aburrís",
+          "se aburren"
+        ],
+        "indefinido": [
+          "me aburrí",
+          "te aburriste",
+          "se aburrió",
+          "nos aburrimos",
+          "os aburristeis",
+          "se aburrieron"
+        ],
+        "imperfecto": [
+          "me aburría",
+          "te aburrías",
+          "se aburría",
+          "nos aburríamos",
+          "os aburríais",
+          "se aburrían"
+        ],
+        "perfecto": [
+          "me he aburrido",
+          "te has aburrido",
+          "se ha aburrido",
+          "nos hemos aburrido",
+          "os habéis aburrido",
+          "se han aburrido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.divertirse",
+      "conceptId": "have-fun",
+      "word": "divertirse",
+      "vi": "vui chơi",
+      "en": "to have fun",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Nos divertimos mucho.",
+          "vi": "Chúng tôi chơi rất vui.",
+          "en": "We had a lot of fun."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me divierto",
+          "te diviertes",
+          "se divierte",
+          "nos divertimos",
+          "os divertís",
+          "se divierten"
+        ],
+        "indefinido": [
+          "me divertí",
+          "te divertiste",
+          "se divirtió",
+          "nos divertimos",
+          "os divertisteis",
+          "se divirtieron"
+        ],
+        "imperfecto": [
+          "me divertía",
+          "te divertías",
+          "se divertía",
+          "nos divertíamos",
+          "os divertíais",
+          "se divertían"
+        ],
+        "perfecto": [
+          "me he divertido",
+          "te has divertido",
+          "se ha divertido",
+          "nos hemos divertido",
+          "os habéis divertido",
+          "se han divertido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.enfermarse",
+      "conceptId": "es-a2-enfermarse",
+      "word": "enfermarse",
+      "vi": "bị ốm",
+      "en": "to get ill",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi hijo se enfermó el sábado.",
+          "vi": "Con tôi ốm hôm thứ Bảy.",
+          "en": "My son got ill on Saturday."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me enfermo",
+          "te enfermas",
+          "se enferma",
+          "nos enfermamos",
+          "os enfermáis",
+          "se enferman"
+        ],
+        "indefinido": [
+          "me enfermé",
+          "te enfermaste",
+          "se enfermó",
+          "nos enfermamos",
+          "os enfermasteis",
+          "se enfermaron"
+        ],
+        "imperfecto": [
+          "me enfermaba",
+          "te enfermabas",
+          "se enfermaba",
+          "nos enfermábamos",
+          "os enfermabais",
+          "se enfermaban"
+        ],
+        "perfecto": [
+          "me he enfermado",
+          "te has enfermado",
+          "se ha enfermado",
+          "nos hemos enfermado",
+          "os habéis enfermado",
+          "se han enfermado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.cansarse",
+      "conceptId": "es-a2-cansarse",
+      "word": "cansarse",
+      "vi": "bị mệt",
+      "en": "to get tired",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Me cansé de caminar.",
+          "vi": "Tôi mỏi vì đi bộ.",
+          "en": "I got tired of walking."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me canso",
+          "te cansas",
+          "se cansa",
+          "nos cansamos",
+          "os cansáis",
+          "se cansan"
+        ],
+        "indefinido": [
+          "me cansé",
+          "te cansaste",
+          "se cansó",
+          "nos cansamos",
+          "os cansasteis",
+          "se cansaron"
+        ],
+        "imperfecto": [
+          "me cansaba",
+          "te cansabas",
+          "se cansaba",
+          "nos cansábamos",
+          "os cansabais",
+          "se cansaban"
+        ],
+        "perfecto": [
+          "me he cansado",
+          "te has cansado",
+          "se ha cansado",
+          "nos hemos cansado",
+          "os habéis cansado",
+          "se han cansado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.gastar",
+      "conceptId": "es-a2-gastar",
+      "word": "gastar",
+      "vi": "tiêu (tiền)",
+      "en": "to spend (money)",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Gasté mucho dinero.",
+          "vi": "Tôi tiêu nhiều tiền.",
+          "en": "I spent a lot of money."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "gasto",
+          "gastas",
+          "gasta",
+          "gastamos",
+          "gastáis",
+          "gastan"
+        ],
+        "indefinido": [
+          "gasté",
+          "gastaste",
+          "gastó",
+          "gastamos",
+          "gastasteis",
+          "gastaron"
+        ],
+        "imperfecto": [
+          "gastaba",
+          "gastabas",
+          "gastaba",
+          "gastábamos",
+          "gastabais",
+          "gastaban"
+        ],
+        "perfecto": [
+          "he gastado",
+          "has gastado",
+          "ha gastado",
+          "hemos gastado",
+          "habéis gastado",
+          "han gastado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.ahorrar",
+      "conceptId": "es-a2-ahorrar",
+      "word": "ahorrar",
+      "vi": "tiết kiệm",
+      "en": "to save",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Ahorré para el viaje.",
+          "vi": "Tôi để dành cho chuyến đi.",
+          "en": "I saved for the trip."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "ahorro",
+          "ahorras",
+          "ahorra",
+          "ahorramos",
+          "ahorráis",
+          "ahorran"
+        ],
+        "indefinido": [
+          "ahorré",
+          "ahorraste",
+          "ahorró",
+          "ahorramos",
+          "ahorrasteis",
+          "ahorraron"
+        ],
+        "imperfecto": [
+          "ahorraba",
+          "ahorrabas",
+          "ahorraba",
+          "ahorrábamos",
+          "ahorrabais",
+          "ahorraban"
+        ],
+        "perfecto": [
+          "he ahorrado",
+          "has ahorrado",
+          "ha ahorrado",
+          "hemos ahorrado",
+          "habéis ahorrado",
+          "han ahorrado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.ganar",
+      "conceptId": "es-a2-ganar",
+      "word": "ganar",
+      "vi": "thắng; kiếm",
+      "en": "to win; to earn",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Nuestro equipo ganó.",
+          "vi": "Đội ta thắng.",
+          "en": "Our team won."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "gano",
+          "ganas",
+          "gana",
+          "ganamos",
+          "ganáis",
+          "ganan"
+        ],
+        "indefinido": [
+          "gané",
+          "ganaste",
+          "ganó",
+          "ganamos",
+          "ganasteis",
+          "ganaron"
+        ],
+        "imperfecto": [
+          "ganaba",
+          "ganabas",
+          "ganaba",
+          "ganábamos",
+          "ganabais",
+          "ganaban"
+        ],
+        "perfecto": [
+          "he ganado",
+          "has ganado",
+          "ha ganado",
+          "hemos ganado",
+          "habéis ganado",
+          "han ganado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.empatar",
+      "conceptId": "es-a2-empatar",
+      "word": "empatar",
+      "vi": "hòa (trận)",
+      "en": "to draw",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Los dos equipos empataron.",
+          "vi": "Hai đội hòa.",
+          "en": "The two teams drew."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "empato",
+          "empatas",
+          "empata",
+          "empatamos",
+          "empatáis",
+          "empatan"
+        ],
+        "indefinido": [
+          "empaté",
+          "empataste",
+          "empató",
+          "empatamos",
+          "empatasteis",
+          "empataron"
+        ],
+        "imperfecto": [
+          "empataba",
+          "empatabas",
+          "empataba",
+          "empatábamos",
+          "empatabais",
+          "empataban"
+        ],
+        "perfecto": [
+          "he empatado",
+          "has empatado",
+          "ha empatado",
+          "hemos empatado",
+          "habéis empatado",
+          "han empatado"
+        ]
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.a2.g.indefinido-ar",
+      "title": {
+        "vi": "Pretérito indefinido: động từ -ar",
+        "en": "The preterite: -ar verbs"
+      },
+      "pattern": "-é · -aste · -ó · -amos · -asteis · -aron",
+      "explain": {
+        "vi": "Việc đã xong ở một thời điểm trong quá khứ (ayer, anoche, la semana pasada). Chú ý dấu: hablé, habló. Dạng nosotros giống hiện tại.",
+        "en": "Finished past actions. Mind the accents."
+      },
+      "examples": [
+        {
+          "text": "Ayer cené fuera.",
+          "vi": "Hôm qua tôi ăn ngoài.",
+          "en": "I ate out yesterday."
+        },
+        {
+          "text": "Anoche bailamos mucho.",
+          "vi": "Tối qua chúng tôi nhảy nhiều.",
+          "en": "We danced a lot last night."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "El sábado Ana ",
+          "after": " a sus abuelos.",
+          "answer": "visitó",
+          "options": [
+            "visitó",
+            "visita",
+            "visité"
+          ],
+          "vi": "Thứ Bảy Ana thăm ông bà.",
+          "en": "Ana visited her grandparents."
+        },
+        {
+          "type": "cloze",
+          "before": "Yo ",
+          "after": " dos entradas.",
+          "answer": "compré",
+          "options": [
+            "compré",
+            "compró",
+            "compro"
+          ],
+          "vi": "Tôi mua hai vé.",
+          "en": "I bought two tickets."
+        },
+        {
+          "type": "order",
+          "text": "La semana pasada trabajamos mucho.",
+          "vi": "Tuần trước chúng tôi làm nhiều.",
+          "en": "We worked a lot last week."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.g.indefinido-er-ir",
+      "title": {
+        "vi": "Pretérito indefinido: động từ -er và -ir",
+        "en": "The preterite: -er and -ir verbs"
+      },
+      "pattern": "-í · -iste · -ió · -imos · -isteis · -ieron",
+      "explain": {
+        "vi": "-er và -ir dùng chung một bộ đuôi: comí, comiste, comió; salí, saliste, salió.",
+        "en": "Both groups share the same endings."
+      },
+      "examples": [
+        {
+          "text": "Comimos paella y bebimos zumo.",
+          "vi": "Chúng tôi ăn paella, uống nước ép.",
+          "en": "We ate paella and drank juice."
+        },
+        {
+          "text": "Salí de casa a las nueve.",
+          "vi": "Tôi rời nhà lúc chín giờ.",
+          "en": "I left home at nine."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "¿Qué ",
+          "after": " ayer?",
+          "answer": "comiste",
+          "options": [
+            "comiste",
+            "comes",
+            "comí"
+          ],
+          "vi": "Hôm qua bạn ăn gì?",
+          "en": "What did you eat yesterday?"
+        },
+        {
+          "type": "cloze",
+          "before": "Mis amigos ",
+          "after": " tarde.",
+          "answer": "volvieron",
+          "options": [
+            "volvieron",
+            "volvimos",
+            "volvió"
+          ],
+          "vi": "Bạn tôi về muộn.",
+          "en": "My friends got back late."
+        },
+        {
+          "type": "order",
+          "text": "El domingo vimos una exposición.",
+          "vi": "Chủ nhật chúng tôi xem triển lãm.",
+          "en": "On Sunday we saw an exhibition."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.g.hace",
+      "title": {
+        "vi": "Nói \"cách đây\": hace + thời gian",
+        "en": "Saying \"ago\" with hace"
+      },
+      "pattern": "indefinido + hace + khoảng thời gian · Hace + thời gian + que + indefinido",
+      "explain": {
+        "vi": "Llegué hace una hora = tôi đến cách đây một tiếng. Chú ý \"hace\" ở đây không phải \"làm\".",
+        "en": "hace + time = ago."
+      },
+      "examples": [
+        {
+          "text": "Empecé a estudiar español hace un año.",
+          "vi": "Tôi bắt đầu học tiếng TBN cách đây một năm.",
+          "en": "I started Spanish a year ago."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Llamé a mi madre ",
+          "after": " dos días.",
+          "answer": "hace",
+          "options": [
+            "hace",
+            "desde",
+            "en"
+          ],
+          "vi": "Tôi gọi mẹ cách đây hai ngày.",
+          "en": "I called my mum two days ago."
+        },
+        {
+          "type": "order",
+          "text": "Se casaron hace tres años.",
+          "vi": "Họ cưới cách đây ba năm.",
+          "en": "They got married three years ago."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.a2.r.finde",
+      "title": {
+        "vi": "Bài đọc: Cuối tuần của Linh",
+        "en": "Reading: Linh's weekend"
+      },
+      "lines": [
+        {
+          "text": "El sábado Linh visitó una exposición de arte.",
+          "vi": "Thứ Bảy Linh xem triển lãm nghệ thuật.",
+          "en": "On Saturday Linh visited an art exhibition."
+        },
+        {
+          "text": "Después quedó con unos amigos y cenaron fuera.",
+          "vi": "Sau đó cô gặp bạn và đi ăn ngoài.",
+          "en": "Then she met friends and ate out."
+        },
+        {
+          "text": "Charlaron hasta tarde y se rieron mucho.",
+          "vi": "Họ nói chuyện đến khuya và cười nhiều.",
+          "en": "They chatted late and laughed a lot."
+        },
+        {
+          "text": "El domingo se quedó en casa porque se cansó.",
+          "vi": "Chủ nhật cô ở nhà vì mệt.",
+          "en": "On Sunday she stayed in because she got tired."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Thứ Bảy Linh xem gì?",
+            "en": "What did Linh see on Saturday?"
+          },
+          "options": [
+            {
+              "vi": "Triển lãm",
+              "en": "An exhibition"
+            },
+            {
+              "vi": "Trận bóng",
+              "en": "A match"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Chủ nhật cô làm gì?",
+            "en": "What did she do on Sunday?"
+          },
+          "options": [
+            {
+              "vi": "Ở nhà",
+              "en": "Stayed in"
+            },
+            {
+              "vi": "Đi dã ngoại",
+              "en": "Went hiking"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

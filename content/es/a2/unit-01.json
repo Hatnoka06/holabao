@@ -1,0 +1,1886 @@
+{
+  "id": "es.a2.u01",
+  "lang": "es",
+  "level": "A2",
+  "unit": 1,
+  "title": {
+    "vi": "Hôm nay bạn đã làm gì?",
+    "en": "What have you done today?"
+  },
+  "words": [
+    {
+      "id": "es.a2.hacer-la-cama",
+      "conceptId": "es-a2-hacer-la-cama",
+      "word": "hacer la cama",
+      "vi": "dọn giường",
+      "en": "to make the bed",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "He hecho la cama.",
+          "vi": "Tôi đã dọn giường.",
+          "en": "I've made the bed."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.poner-la-mesa",
+      "conceptId": "es-a2-poner-la-mesa",
+      "word": "poner la mesa",
+      "vi": "dọn bàn ăn",
+      "en": "to set the table",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Hoy he puesto la mesa.",
+          "vi": "Hôm nay tôi đã bày bàn.",
+          "en": "I've set the table today."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.fregar-los-platos",
+      "conceptId": "es-a2-fregar-los-platos",
+      "word": "fregar los platos",
+      "vi": "rửa bát",
+      "en": "to wash the dishes",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¿Has fregado los platos?",
+          "vi": "Bạn rửa bát chưa?",
+          "en": "Have you washed the dishes?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.barrer",
+      "conceptId": "zh-sao",
+      "word": "barrer",
+      "vi": "quét nhà",
+      "en": "to sweep",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Hemos barrido el salón.",
+          "vi": "Chúng tôi đã quét phòng khách.",
+          "en": "We've swept the living room."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "barro",
+          "barres",
+          "barre",
+          "barremos",
+          "barréis",
+          "barren"
+        ],
+        "indefinido": [
+          "barrí",
+          "barriste",
+          "barrió",
+          "barrimos",
+          "barristeis",
+          "barrieron"
+        ],
+        "imperfecto": [
+          "barría",
+          "barrías",
+          "barría",
+          "barríamos",
+          "barríais",
+          "barrían"
+        ],
+        "perfecto": [
+          "he barrido",
+          "has barrido",
+          "ha barrido",
+          "hemos barrido",
+          "habéis barrido",
+          "han barrido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.planchar",
+      "conceptId": "es-a2-planchar",
+      "word": "planchar",
+      "vi": "ủi, là quần áo",
+      "en": "to iron",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "He planchado la camisa.",
+          "vi": "Tôi đã là áo sơ mi.",
+          "en": "I've ironed the shirt."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "plancho",
+          "planchas",
+          "plancha",
+          "planchamos",
+          "plancháis",
+          "planchan"
+        ],
+        "indefinido": [
+          "planché",
+          "planchaste",
+          "planchó",
+          "planchamos",
+          "planchasteis",
+          "plancharon"
+        ],
+        "imperfecto": [
+          "planchaba",
+          "planchabas",
+          "planchaba",
+          "planchábamos",
+          "planchabais",
+          "planchaban"
+        ],
+        "perfecto": [
+          "he planchado",
+          "has planchado",
+          "ha planchado",
+          "hemos planchado",
+          "habéis planchado",
+          "han planchado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.tender",
+      "conceptId": "es-a2-tender",
+      "word": "tender",
+      "vi": "phơi (quần áo)",
+      "en": "to hang out",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "He tendido la ropa.",
+          "vi": "Tôi đã phơi quần áo.",
+          "en": "I've hung out the washing."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "tiendo",
+          "tiendes",
+          "tiende",
+          "tendemos",
+          "tendéis",
+          "tienden"
+        ],
+        "indefinido": [
+          "tendí",
+          "tendiste",
+          "tendió",
+          "tendimos",
+          "tendisteis",
+          "tendieron"
+        ],
+        "imperfecto": [
+          "tendía",
+          "tendías",
+          "tendía",
+          "tendíamos",
+          "tendíais",
+          "tendían"
+        ],
+        "perfecto": [
+          "he tendido",
+          "has tendido",
+          "ha tendido",
+          "hemos tendido",
+          "habéis tendido",
+          "han tendido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.recoger",
+      "conceptId": "es-a2-recoger",
+      "word": "recoger",
+      "vi": "dọn, nhặt, đón",
+      "en": "to tidy up, to pick up",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "He recogido la habitación.",
+          "vi": "Tôi đã dọn phòng.",
+          "en": "I've tidied the room."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "recojo",
+          "recoges",
+          "recoge",
+          "recogemos",
+          "recogéis",
+          "recogen"
+        ],
+        "indefinido": [
+          "recogí",
+          "recogiste",
+          "recogió",
+          "recogimos",
+          "recogisteis",
+          "recogieron"
+        ],
+        "imperfecto": [
+          "recogía",
+          "recogías",
+          "recogía",
+          "recogíamos",
+          "recogíais",
+          "recogían"
+        ],
+        "perfecto": [
+          "he recogido",
+          "has recogido",
+          "ha recogido",
+          "hemos recogido",
+          "habéis recogido",
+          "han recogido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.regar",
+      "conceptId": "es-a2-regar",
+      "word": "regar",
+      "vi": "tưới cây",
+      "en": "to water",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi abuela ha regado las plantas.",
+          "vi": "Bà tôi đã tưới cây.",
+          "en": "My gran has watered the plants."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "riego",
+          "riegas",
+          "riega",
+          "regamos",
+          "regáis",
+          "riegan"
+        ],
+        "indefinido": [
+          "regué",
+          "regaste",
+          "regó",
+          "regamos",
+          "regasteis",
+          "regaron"
+        ],
+        "imperfecto": [
+          "regaba",
+          "regabas",
+          "regaba",
+          "regábamos",
+          "regabais",
+          "regaban"
+        ],
+        "perfecto": [
+          "he regado",
+          "has regado",
+          "ha regado",
+          "hemos regado",
+          "habéis regado",
+          "han regado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.planta",
+      "conceptId": "es-a2-planta",
+      "word": "planta",
+      "vi": "cây cảnh; tầng",
+      "en": "plant; floor",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La planta necesita agua.",
+          "vi": "Cây cần nước.",
+          "en": "The plant needs water."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.basura",
+      "conceptId": "zh-laji",
+      "word": "basura",
+      "vi": "rác",
+      "en": "rubbish",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Ya he sacado la basura.",
+          "vi": "Tôi đổ rác rồi.",
+          "en": "I've already taken the rubbish out."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.sacar",
+      "conceptId": "es-a2-sacar",
+      "word": "sacar",
+      "vi": "lấy ra, mang ra",
+      "en": "to take out",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¿Quién ha sacado al perro?",
+          "vi": "Ai đã dắt chó ra?",
+          "en": "Who has taken the dog out?"
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "saco",
+          "sacas",
+          "saca",
+          "sacamos",
+          "sacáis",
+          "sacan"
+        ],
+        "indefinido": [
+          "saqué",
+          "sacaste",
+          "sacó",
+          "sacamos",
+          "sacasteis",
+          "sacaron"
+        ],
+        "imperfecto": [
+          "sacaba",
+          "sacabas",
+          "sacaba",
+          "sacábamos",
+          "sacabais",
+          "sacaban"
+        ],
+        "perfecto": [
+          "he sacado",
+          "has sacado",
+          "ha sacado",
+          "hemos sacado",
+          "habéis sacado",
+          "han sacado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.compra",
+      "conceptId": "zh-gouwu",
+      "word": "compra",
+      "vi": "đồ đi chợ, việc mua sắm",
+      "en": "shopping",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "He guardado la compra.",
+          "vi": "Tôi đã cất đồ đi chợ.",
+          "en": "I've put the shopping away."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.guardar",
+      "conceptId": "es-a2-guardar",
+      "word": "guardar",
+      "vi": "cất giữ",
+      "en": "to put away",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "He guardado los libros.",
+          "vi": "Tôi đã cất sách.",
+          "en": "I've put the books away."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "guardo",
+          "guardas",
+          "guarda",
+          "guardamos",
+          "guardáis",
+          "guardan"
+        ],
+        "indefinido": [
+          "guardé",
+          "guardaste",
+          "guardó",
+          "guardamos",
+          "guardasteis",
+          "guardaron"
+        ],
+        "imperfecto": [
+          "guardaba",
+          "guardabas",
+          "guardaba",
+          "guardábamos",
+          "guardabais",
+          "guardaban"
+        ],
+        "perfecto": [
+          "he guardado",
+          "has guardado",
+          "ha guardado",
+          "hemos guardado",
+          "habéis guardado",
+          "han guardado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.desordenado",
+      "conceptId": "zh-luan",
+      "word": "desordenado",
+      "vi": "bừa bộn",
+      "en": "messy",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi habitación está desordenada.",
+          "vi": "Phòng tôi bừa bộn.",
+          "en": "My room is messy."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.ordenado",
+      "conceptId": "es-a2-ordenado",
+      "word": "ordenado",
+      "vi": "ngăn nắp",
+      "en": "tidy",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Es un chico muy ordenado.",
+          "vi": "Cậu ấy rất ngăn nắp.",
+          "en": "He is a very tidy boy."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.sucio",
+      "conceptId": "zh-zang-2",
+      "word": "sucio",
+      "vi": "bẩn",
+      "en": "dirty",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Los zapatos están sucios.",
+          "vi": "Giày bẩn.",
+          "en": "The shoes are dirty."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.limpio",
+      "conceptId": "zh-ganjing",
+      "word": "limpio",
+      "vi": "sạch",
+      "en": "clean",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La cocina está limpia.",
+          "vi": "Bếp sạch.",
+          "en": "The kitchen is clean."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.lavadora",
+      "conceptId": "zh-xiyiji",
+      "word": "lavadora",
+      "vi": "máy giặt",
+      "en": "washing machine",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "He puesto la lavadora.",
+          "vi": "Tôi đã bật máy giặt.",
+          "en": "I've put the washing on."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.lavavajillas",
+      "conceptId": "es-a2-lavavajillas",
+      "word": "lavavajillas",
+      "vi": "máy rửa bát",
+      "en": "dishwasher",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El lavavajillas no funciona.",
+          "vi": "Máy rửa bát hỏng.",
+          "en": "The dishwasher doesn't work."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.funcionar",
+      "conceptId": "es-a2-funcionar",
+      "word": "funcionar",
+      "vi": "hoạt động",
+      "en": "to work (function)",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El ascensor no funciona.",
+          "vi": "Thang máy không chạy.",
+          "en": "The lift isn't working."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "funciono",
+          "funcionas",
+          "funciona",
+          "funcionamos",
+          "funcionáis",
+          "funcionan"
+        ],
+        "indefinido": [
+          "funcioné",
+          "funcionaste",
+          "funcionó",
+          "funcionamos",
+          "funcionasteis",
+          "funcionaron"
+        ],
+        "imperfecto": [
+          "funcionaba",
+          "funcionabas",
+          "funcionaba",
+          "funcionábamos",
+          "funcionabais",
+          "funcionaban"
+        ],
+        "perfecto": [
+          "he funcionado",
+          "has funcionado",
+          "ha funcionado",
+          "hemos funcionado",
+          "habéis funcionado",
+          "han funcionado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.ascensor",
+      "conceptId": "es-a2-ascensor",
+      "word": "ascensor",
+      "vi": "thang máy",
+      "en": "lift",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Hemos subido en ascensor.",
+          "vi": "Chúng tôi đi thang máy lên.",
+          "en": "We've gone up in the lift."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.subir",
+      "conceptId": "zh-shangqu",
+      "word": "subir",
+      "vi": "đi lên",
+      "en": "to go up",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "He subido a pie.",
+          "vi": "Tôi đã đi bộ lên.",
+          "en": "I've walked up."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "subo",
+          "subes",
+          "sube",
+          "subimos",
+          "subís",
+          "suben"
+        ],
+        "indefinido": [
+          "subí",
+          "subiste",
+          "subió",
+          "subimos",
+          "subisteis",
+          "subieron"
+        ],
+        "imperfecto": [
+          "subía",
+          "subías",
+          "subía",
+          "subíamos",
+          "subíais",
+          "subían"
+        ],
+        "perfecto": [
+          "he subido",
+          "has subido",
+          "ha subido",
+          "hemos subido",
+          "habéis subido",
+          "han subido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.bajar",
+      "conceptId": "zh-xiaqu",
+      "word": "bajar",
+      "vi": "đi xuống",
+      "en": "to go down",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El niño ha bajado la escalera.",
+          "vi": "Bé đã xuống cầu thang.",
+          "en": "The child has gone down the stairs."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "bajo",
+          "bajas",
+          "baja",
+          "bajamos",
+          "bajáis",
+          "bajan"
+        ],
+        "indefinido": [
+          "bajé",
+          "bajaste",
+          "bajó",
+          "bajamos",
+          "bajasteis",
+          "bajaron"
+        ],
+        "imperfecto": [
+          "bajaba",
+          "bajabas",
+          "bajaba",
+          "bajábamos",
+          "bajabais",
+          "bajaban"
+        ],
+        "perfecto": [
+          "he bajado",
+          "has bajado",
+          "ha bajado",
+          "hemos bajado",
+          "habéis bajado",
+          "han bajado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.escalera",
+      "conceptId": "zh-louti",
+      "word": "escalera",
+      "vi": "cầu thang",
+      "en": "stairs",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La escalera es estrecha.",
+          "vi": "Cầu thang hẹp.",
+          "en": "The stairs are narrow."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.recado",
+      "conceptId": "es-a2-recado",
+      "word": "recado",
+      "vi": "việc vặt",
+      "en": "errand",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "He hecho varios recados.",
+          "vi": "Tôi đã làm vài việc vặt.",
+          "en": "I've run a few errands."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.cita",
+      "conceptId": "es-a2-cita",
+      "word": "cita",
+      "vi": "cuộc hẹn",
+      "en": "appointment, date",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "He tenido una cita con el médico.",
+          "vi": "Tôi có hẹn bác sĩ.",
+          "en": "I've had a doctor's appointment."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.reunion",
+      "conceptId": "zh-huiyi",
+      "word": "reunión",
+      "vi": "cuộc họp",
+      "en": "meeting",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La reunión ha sido larga.",
+          "vi": "Cuộc họp dài.",
+          "en": "The meeting has been long."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.mensaje",
+      "conceptId": "es-a2-mensaje",
+      "word": "mensaje",
+      "vi": "tin nhắn",
+      "en": "message",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "He recibido tu mensaje.",
+          "vi": "Tôi đã nhận tin của bạn.",
+          "en": "I've received your message."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.recibir",
+      "conceptId": "zh-shoudao-2",
+      "word": "recibir",
+      "vi": "nhận",
+      "en": "to receive",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Hoy he recibido un paquete.",
+          "vi": "Hôm nay tôi nhận bưu kiện.",
+          "en": "I've received a parcel today."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "recibo",
+          "recibes",
+          "recibe",
+          "recibimos",
+          "recibís",
+          "reciben"
+        ],
+        "indefinido": [
+          "recibí",
+          "recibiste",
+          "recibió",
+          "recibimos",
+          "recibisteis",
+          "recibieron"
+        ],
+        "imperfecto": [
+          "recibía",
+          "recibías",
+          "recibía",
+          "recibíamos",
+          "recibíais",
+          "recibían"
+        ],
+        "perfecto": [
+          "he recibido",
+          "has recibido",
+          "ha recibido",
+          "hemos recibido",
+          "habéis recibido",
+          "han recibido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.paquete",
+      "conceptId": "es-a2-paquete",
+      "word": "paquete",
+      "vi": "bưu kiện, gói",
+      "en": "parcel, packet",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El paquete ha llegado.",
+          "vi": "Bưu kiện đã đến.",
+          "en": "The parcel has arrived."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.enviar",
+      "conceptId": "zh-fasong",
+      "word": "enviar",
+      "vi": "gửi",
+      "en": "to send",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "He enviado el correo.",
+          "vi": "Tôi đã gửi thư.",
+          "en": "I've sent the email."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "envío",
+          "envías",
+          "envía",
+          "enviamos",
+          "enviáis",
+          "envían"
+        ],
+        "indefinido": [
+          "envié",
+          "enviaste",
+          "envió",
+          "enviamos",
+          "enviasteis",
+          "enviaron"
+        ],
+        "imperfecto": [
+          "enviaba",
+          "enviabas",
+          "enviaba",
+          "enviábamos",
+          "enviabais",
+          "enviaban"
+        ],
+        "perfecto": [
+          "he enviado",
+          "has enviado",
+          "ha enviado",
+          "hemos enviado",
+          "habéis enviado",
+          "han enviado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.contestar",
+      "conceptId": "es-a2-contestar",
+      "word": "contestar",
+      "vi": "trả lời",
+      "en": "to answer, to reply",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Todavía no he contestado.",
+          "vi": "Tôi chưa trả lời.",
+          "en": "I haven't replied yet."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "contesto",
+          "contestas",
+          "contesta",
+          "contestamos",
+          "contestáis",
+          "contestan"
+        ],
+        "indefinido": [
+          "contesté",
+          "contestaste",
+          "contestó",
+          "contestamos",
+          "contestasteis",
+          "contestaron"
+        ],
+        "imperfecto": [
+          "contestaba",
+          "contestabas",
+          "contestaba",
+          "contestábamos",
+          "contestabais",
+          "contestaban"
+        ],
+        "perfecto": [
+          "he contestado",
+          "has contestado",
+          "ha contestado",
+          "hemos contestado",
+          "habéis contestado",
+          "han contestado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.olvidar",
+      "conceptId": "zh-wangji",
+      "word": "olvidar",
+      "vi": "quên",
+      "en": "to forget",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "He olvidado las llaves.",
+          "vi": "Tôi quên chìa khóa.",
+          "en": "I've forgotten my keys."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "olvido",
+          "olvidas",
+          "olvida",
+          "olvidamos",
+          "olvidáis",
+          "olvidan"
+        ],
+        "indefinido": [
+          "olvidé",
+          "olvidaste",
+          "olvidó",
+          "olvidamos",
+          "olvidasteis",
+          "olvidaron"
+        ],
+        "imperfecto": [
+          "olvidaba",
+          "olvidabas",
+          "olvidaba",
+          "olvidábamos",
+          "olvidabais",
+          "olvidaban"
+        ],
+        "perfecto": [
+          "he olvidado",
+          "has olvidado",
+          "ha olvidado",
+          "hemos olvidado",
+          "habéis olvidado",
+          "han olvidado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.perder",
+      "conceptId": "es-a2-perder",
+      "word": "perder",
+      "vi": "mất, lỡ",
+      "en": "to lose, to miss",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "He perdido el autobús.",
+          "vi": "Tôi lỡ xe buýt.",
+          "en": "I've missed the bus."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "pierdo",
+          "pierdes",
+          "pierde",
+          "perdemos",
+          "perdéis",
+          "pierden"
+        ],
+        "indefinido": [
+          "perdí",
+          "perdiste",
+          "perdió",
+          "perdimos",
+          "perdisteis",
+          "perdieron"
+        ],
+        "imperfecto": [
+          "perdía",
+          "perdías",
+          "perdía",
+          "perdíamos",
+          "perdíais",
+          "perdían"
+        ],
+        "perfecto": [
+          "he perdido",
+          "has perdido",
+          "ha perdido",
+          "hemos perdido",
+          "habéis perdido",
+          "han perdido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.encontrar",
+      "conceptId": "es-a2-encontrar",
+      "word": "encontrar",
+      "vi": "tìm thấy",
+      "en": "to find",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¿Has encontrado las gafas?",
+          "vi": "Bạn tìm thấy kính chưa?",
+          "en": "Have you found the glasses?"
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "encuentro",
+          "encuentras",
+          "encuentra",
+          "encontramos",
+          "encontráis",
+          "encuentran"
+        ],
+        "indefinido": [
+          "encontré",
+          "encontraste",
+          "encontró",
+          "encontramos",
+          "encontrasteis",
+          "encontraron"
+        ],
+        "imperfecto": [
+          "encontraba",
+          "encontrabas",
+          "encontraba",
+          "encontrábamos",
+          "encontrabais",
+          "encontraban"
+        ],
+        "perfecto": [
+          "he encontrado",
+          "has encontrado",
+          "ha encontrado",
+          "hemos encontrado",
+          "habéis encontrado",
+          "han encontrado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.romper",
+      "conceptId": "es-a2-romper",
+      "word": "romper",
+      "vi": "làm vỡ",
+      "en": "to break",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El gato ha roto un vaso.",
+          "vi": "Mèo làm vỡ cốc.",
+          "en": "The cat has broken a glass."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "rompo",
+          "rompes",
+          "rompe",
+          "rompemos",
+          "rompéis",
+          "rompen"
+        ],
+        "indefinido": [
+          "rompí",
+          "rompiste",
+          "rompió",
+          "rompimos",
+          "rompisteis",
+          "rompieron"
+        ],
+        "imperfecto": [
+          "rompía",
+          "rompías",
+          "rompía",
+          "rompíamos",
+          "rompíais",
+          "rompían"
+        ],
+        "perfecto": [
+          "he roto",
+          "has roto",
+          "ha roto",
+          "hemos roto",
+          "habéis roto",
+          "han roto"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.arreglar",
+      "conceptId": "es-a2-arreglar",
+      "word": "arreglar",
+      "vi": "sửa",
+      "en": "to fix",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi padre ha arreglado la ducha.",
+          "vi": "Bố đã sửa vòi tắm.",
+          "en": "My dad has fixed the shower."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "arreglo",
+          "arreglas",
+          "arregla",
+          "arreglamos",
+          "arregláis",
+          "arreglan"
+        ],
+        "indefinido": [
+          "arreglé",
+          "arreglaste",
+          "arregló",
+          "arreglamos",
+          "arreglasteis",
+          "arreglaron"
+        ],
+        "imperfecto": [
+          "arreglaba",
+          "arreglabas",
+          "arreglaba",
+          "arreglábamos",
+          "arreglabais",
+          "arreglaban"
+        ],
+        "perfecto": [
+          "he arreglado",
+          "has arreglado",
+          "ha arreglado",
+          "hemos arreglado",
+          "habéis arreglado",
+          "han arreglado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.apagar",
+      "conceptId": "zh-guanji",
+      "word": "apagar",
+      "vi": "tắt",
+      "en": "to switch off",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¿Has apagado la luz?",
+          "vi": "Bạn tắt đèn chưa?",
+          "en": "Have you switched off the light?"
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "apago",
+          "apagas",
+          "apaga",
+          "apagamos",
+          "apagáis",
+          "apagan"
+        ],
+        "indefinido": [
+          "apagué",
+          "apagaste",
+          "apagó",
+          "apagamos",
+          "apagasteis",
+          "apagaron"
+        ],
+        "imperfecto": [
+          "apagaba",
+          "apagabas",
+          "apagaba",
+          "apagábamos",
+          "apagabais",
+          "apagaban"
+        ],
+        "perfecto": [
+          "he apagado",
+          "has apagado",
+          "ha apagado",
+          "hemos apagado",
+          "habéis apagado",
+          "han apagado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.encender",
+      "conceptId": "zh-kaiji",
+      "word": "encender",
+      "vi": "bật",
+      "en": "to switch on",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "He encendido el ordenador.",
+          "vi": "Tôi đã bật máy tính.",
+          "en": "I've turned the computer on."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "enciendo",
+          "enciendes",
+          "enciende",
+          "encendemos",
+          "encendéis",
+          "encienden"
+        ],
+        "indefinido": [
+          "encendí",
+          "encendiste",
+          "encendió",
+          "encendimos",
+          "encendisteis",
+          "encendieron"
+        ],
+        "imperfecto": [
+          "encendía",
+          "encendías",
+          "encendía",
+          "encendíamos",
+          "encendíais",
+          "encendían"
+        ],
+        "perfecto": [
+          "he encendido",
+          "has encendido",
+          "ha encendido",
+          "hemos encendido",
+          "habéis encendido",
+          "han encendido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.luz",
+      "conceptId": "zh-qing-2",
+      "word": "luz",
+      "vi": "đèn, ánh sáng",
+      "en": "light",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La luz está encendida.",
+          "vi": "Đèn đang bật.",
+          "en": "The light is on."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.alguna-vez",
+      "conceptId": "es-a2-alguna-vez",
+      "word": "alguna vez",
+      "vi": "đã bao giờ",
+      "en": "ever",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¿Has estado alguna vez en Perú?",
+          "vi": "Bạn đã bao giờ đến Peru chưa?",
+          "en": "Have you ever been to Peru?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.todavia-no",
+      "conceptId": "es-a2-todavia-no",
+      "word": "todavía no",
+      "vi": "vẫn chưa",
+      "en": "not yet",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Todavía no he comido.",
+          "vi": "Tôi vẫn chưa ăn.",
+          "en": "I haven't eaten yet."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.esta-manyana",
+      "conceptId": "es-a2-esta-manyana",
+      "word": "esta mañana",
+      "vi": "sáng nay",
+      "en": "this morning",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Esta mañana he corrido.",
+          "vi": "Sáng nay tôi đã chạy.",
+          "en": "I went running this morning."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.esta-semana",
+      "conceptId": "es-a2-esta-semana",
+      "word": "esta semana",
+      "vi": "tuần này",
+      "en": "this week",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Esta semana he trabajado mucho.",
+          "vi": "Tuần này tôi làm nhiều.",
+          "en": "I've worked a lot this week."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.ultimamente",
+      "conceptId": "es-a2-ultimamente",
+      "word": "últimamente",
+      "vi": "dạo gần đây",
+      "en": "lately",
+      "pos": "adverb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Últimamente duermo poco.",
+          "vi": "Dạo này tôi ngủ ít.",
+          "en": "I've been sleeping little lately."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.por-fin",
+      "conceptId": "zh-zhongyu",
+      "word": "por fin",
+      "vi": "cuối cùng cũng",
+      "en": "at last",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¡Por fin he terminado!",
+          "vi": "Cuối cùng cũng xong!",
+          "en": "I've finished at last!"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.casi",
+      "conceptId": "zh-jihu",
+      "word": "casi",
+      "vi": "gần như",
+      "en": "almost",
+      "pos": "adverb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Casi he terminado.",
+          "vi": "Tôi gần xong rồi.",
+          "en": "I've almost finished."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.varios",
+      "conceptId": "es-a2-varios",
+      "word": "varios",
+      "vi": "vài, mấy",
+      "en": "several",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "He llamado varias veces.",
+          "vi": "Tôi đã gọi mấy lần.",
+          "en": "I've called several times."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.tarea",
+      "conceptId": "es-a2-tarea",
+      "word": "tarea",
+      "vi": "công việc, bài tập",
+      "en": "task, chore",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Las tareas de casa son aburridas.",
+          "vi": "Việc nhà chán.",
+          "en": "Housework is boring."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.compartir",
+      "conceptId": "es-a2-compartir",
+      "word": "compartir",
+      "vi": "chia sẻ",
+      "en": "to share",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Compartimos las tareas.",
+          "vi": "Chúng tôi chia nhau việc nhà.",
+          "en": "We share the chores."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "comparto",
+          "compartes",
+          "comparte",
+          "compartimos",
+          "compartís",
+          "comparten"
+        ],
+        "indefinido": [
+          "compartí",
+          "compartiste",
+          "compartió",
+          "compartimos",
+          "compartisteis",
+          "compartieron"
+        ],
+        "imperfecto": [
+          "compartía",
+          "compartías",
+          "compartía",
+          "compartíamos",
+          "compartíais",
+          "compartían"
+        ],
+        "perfecto": [
+          "he compartido",
+          "has compartido",
+          "ha compartido",
+          "hemos compartido",
+          "habéis compartido",
+          "han compartido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.ayudar",
+      "conceptId": "zh-bang",
+      "word": "ayudar",
+      "vi": "giúp",
+      "en": "to help",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi hermano me ha ayudado.",
+          "vi": "Anh tôi đã giúp.",
+          "en": "My brother has helped me."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "ayudo",
+          "ayudas",
+          "ayuda",
+          "ayudamos",
+          "ayudáis",
+          "ayudan"
+        ],
+        "indefinido": [
+          "ayudé",
+          "ayudaste",
+          "ayudó",
+          "ayudamos",
+          "ayudasteis",
+          "ayudaron"
+        ],
+        "imperfecto": [
+          "ayudaba",
+          "ayudabas",
+          "ayudaba",
+          "ayudábamos",
+          "ayudabais",
+          "ayudaban"
+        ],
+        "perfecto": [
+          "he ayudado",
+          "has ayudado",
+          "ha ayudado",
+          "hemos ayudado",
+          "habéis ayudado",
+          "han ayudado"
+        ]
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.a2.g.perfecto",
+      "title": {
+        "vi": "Pretérito perfecto: đã làm (còn liên quan hiện tại)",
+        "en": "The present perfect"
+      },
+      "pattern": "he, has, ha, hemos, habéis, han + participio (-ado / -ido)",
+      "explain": {
+        "vi": "Dùng cho việc đã làm trong khoảng thời gian chưa kết thúc (hoy, esta semana, alguna vez). Phân từ: -ar → -ado, -er/-ir → -ido. Không chen từ nào giữa haber và phân từ.",
+        "en": "For past actions linked to now. Never split haber and the participle."
+      },
+      "examples": [
+        {
+          "text": "Hoy he estudiado mucho.",
+          "vi": "Hôm nay tôi học nhiều.",
+          "en": "I have studied a lot today."
+        },
+        {
+          "text": "¿Has comido ya?",
+          "vi": "Bạn ăn chưa?",
+          "en": "Have you eaten yet?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Esta mañana ",
+          "after": " limpiado la cocina.",
+          "answer": "he",
+          "options": [
+            "he",
+            "ha",
+            "has"
+          ],
+          "vi": "Sáng nay tôi đã dọn bếp.",
+          "en": "I cleaned the kitchen this morning."
+        },
+        {
+          "type": "cloze",
+          "before": "Ellos ",
+          "after": " salido ya.",
+          "answer": "han",
+          "options": [
+            "han",
+            "hemos",
+            "has"
+          ],
+          "vi": "Họ đi rồi.",
+          "en": "They have already left."
+        },
+        {
+          "type": "order",
+          "text": "Nunca he estado en España.",
+          "vi": "Tôi chưa từng đến Tây Ban Nha.",
+          "en": "I have never been to Spain."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.g.participios",
+      "title": {
+        "vi": "Phân từ bất quy tắc",
+        "en": "Irregular participles"
+      },
+      "pattern": "hacer → hecho · ver → visto · poner → puesto · decir → dicho · escribir → escrito · abrir → abierto · volver → vuelto · romper → roto",
+      "explain": {
+        "vi": "Vài động từ hay dùng có phân từ riêng, phải học thuộc. Còn lại theo quy tắc -ado/-ido.",
+        "en": "Common irregular past participles."
+      },
+      "examples": [
+        {
+          "text": "¿Qué has hecho hoy?",
+          "vi": "Hôm nay bạn đã làm gì?",
+          "en": "What have you done today?"
+        },
+        {
+          "text": "He visto esa película.",
+          "vi": "Tôi đã xem phim đó.",
+          "en": "I have seen that film."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "He ",
+          "after": " la mesa.",
+          "answer": "puesto",
+          "options": [
+            "puesto",
+            "ponido",
+            "puso"
+          ],
+          "vi": "Tôi đã bày bàn.",
+          "en": "I have set the table."
+        },
+        {
+          "type": "cloze",
+          "before": "¿Quién ha ",
+          "after": " la ventana?",
+          "answer": "abierto",
+          "options": [
+            "abierto",
+            "abrido",
+            "abre"
+          ],
+          "vi": "Ai đã mở cửa sổ?",
+          "en": "Who has opened the window?"
+        },
+        {
+          "type": "order",
+          "text": "Mi madre ha escrito un mensaje.",
+          "vi": "Mẹ tôi đã viết tin nhắn.",
+          "en": "My mum has written a message."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.g.ya-todavia",
+      "title": {
+        "vi": "Ya, todavía no, alguna vez, nunca",
+        "en": "Already, not yet, ever, never"
+      },
+      "pattern": "ya + perfecto · todavía no + perfecto · ¿Alguna vez + perfecto? · nunca + perfecto",
+      "explain": {
+        "vi": "\"ya\" = đã … rồi; \"todavía no\" = vẫn chưa; \"alguna vez\" hỏi kinh nghiệm; \"nunca\" = chưa từng.",
+        "en": "Time adverbs that go with the perfect."
+      },
+      "examples": [
+        {
+          "text": "Ya he terminado, pero Ana todavía no ha llegado.",
+          "vi": "Tôi xong rồi, nhưng Ana vẫn chưa đến.",
+          "en": "I have finished, but Ana has not arrived yet."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "No, ",
+          "after": " no he desayunado.",
+          "answer": "todavía",
+          "options": [
+            "todavía",
+            "ya",
+            "nunca"
+          ],
+          "vi": "Chưa, tôi chưa ăn sáng.",
+          "en": "No, I haven't had breakfast yet."
+        },
+        {
+          "type": "order",
+          "text": "¿Has comido paella alguna vez?",
+          "vi": "Bạn đã bao giờ ăn paella chưa?",
+          "en": "Have you ever eaten paella?"
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.a2.r.sabado",
+      "title": {
+        "vi": "Hội thoại: Một sáng bận rộn",
+        "en": "Dialogue: A busy morning"
+      },
+      "lines": [
+        {
+          "text": "¿Qué has hecho esta mañana?",
+          "vi": "Sáng nay bạn đã làm gì?",
+          "en": "What have you done this morning?",
+          "speaker": "Mai"
+        },
+        {
+          "text": "He limpiado la cocina y he puesto la lavadora.",
+          "vi": "Tôi đã dọn bếp và bật máy giặt.",
+          "en": "I have cleaned the kitchen and put the washing on.",
+          "speaker": "Carlos"
+        },
+        {
+          "text": "¿Y has sacado la basura?",
+          "vi": "Thế đã đổ rác chưa?",
+          "en": "And have you taken the rubbish out?",
+          "speaker": "Mai"
+        },
+        {
+          "text": "Todavía no. ¿Puedes ayudarme?",
+          "vi": "Chưa. Bạn giúp tôi được không?",
+          "en": "Not yet. Can you help me?",
+          "speaker": "Carlos"
+        },
+        {
+          "text": "Claro. Compartimos las tareas.",
+          "vi": "Được. Mình chia nhau.",
+          "en": "Sure. Let us share the chores.",
+          "speaker": "Mai"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Carlos đã làm gì?",
+            "en": "What has Carlos done?"
+          },
+          "options": [
+            {
+              "vi": "Dọn bếp và giặt đồ",
+              "en": "Cleaned and did laundry"
+            },
+            {
+              "vi": "Đi chợ",
+              "en": "Went shopping"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Việc nào chưa làm?",
+            "en": "What is not done yet?"
+          },
+          "options": [
+            {
+              "vi": "Đổ rác",
+              "en": "The rubbish"
+            },
+            {
+              "vi": "Giặt đồ",
+              "en": "The washing"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

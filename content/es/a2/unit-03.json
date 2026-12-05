@@ -1,0 +1,1529 @@
+{
+  "id": "es.a2.u03",
+  "lang": "es",
+  "level": "A2",
+  "unit": 3,
+  "title": {
+    "vi": "Kỷ niệm du lịch",
+    "en": "Travel memories"
+  },
+  "words": [
+    {
+      "id": "es.a2.turista",
+      "conceptId": "zh-youke",
+      "word": "turista",
+      "vi": "khách du lịch",
+      "en": "tourist",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Hay muchos turistas.",
+          "vi": "Có nhiều khách du lịch.",
+          "en": "There are many tourists."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.guia-turistico",
+      "conceptId": "zh-daoyou",
+      "word": "guía turístico",
+      "vi": "hướng dẫn viên du lịch",
+      "en": "tour guide",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El guía turístico habla inglés.",
+          "vi": "Hướng dẫn viên nói tiếng Anh.",
+          "en": "The tour guide speaks English."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.agencia-de-viajes",
+      "conceptId": "es-a2-agencia-de-viajes",
+      "word": "agencia de viajes",
+      "vi": "công ty du lịch",
+      "en": "travel agency",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Fuimos a una agencia de viajes.",
+          "vi": "Chúng tôi đến công ty du lịch.",
+          "en": "We went to a travel agency."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.oferta",
+      "conceptId": "es-a2-oferta",
+      "word": "oferta",
+      "vi": "ưu đãi",
+      "en": "offer, deal",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Encontramos una buena oferta.",
+          "vi": "Chúng tôi tìm được ưu đãi tốt.",
+          "en": "We found a good deal."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.destino",
+      "conceptId": "zh-mudidi",
+      "word": "destino",
+      "vi": "điểm đến",
+      "en": "destination",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Cusco es un destino famoso.",
+          "vi": "Cusco là điểm đến nổi tiếng.",
+          "en": "Cusco is a famous destination."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.famoso",
+      "conceptId": "zh-zhuming",
+      "word": "famoso",
+      "vi": "nổi tiếng",
+      "en": "famous",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Es un museo muy famoso.",
+          "vi": "Đó là bảo tàng nổi tiếng.",
+          "en": "It is a very famous museum."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.antiguo",
+      "conceptId": "es-a2-antiguo",
+      "word": "antiguo",
+      "vi": "cổ",
+      "en": "old, ancient",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Vimos una ciudad antigua.",
+          "vi": "Chúng tôi thấy thành phố cổ.",
+          "en": "We saw an ancient city."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.castillo",
+      "conceptId": "es-a2-castillo",
+      "word": "castillo",
+      "vi": "lâu đài",
+      "en": "castle",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Subimos al castillo.",
+          "vi": "Chúng tôi leo lên lâu đài.",
+          "en": "We went up to the castle."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.catedral",
+      "conceptId": "es-a2-catedral",
+      "word": "catedral",
+      "vi": "nhà thờ lớn",
+      "en": "cathedral",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La catedral es enorme.",
+          "vi": "Nhà thờ rất lớn.",
+          "en": "The cathedral is huge."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.enorme",
+      "conceptId": "es-a2-enorme",
+      "word": "enorme",
+      "vi": "khổng lồ",
+      "en": "huge",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El aeropuerto es enorme.",
+          "vi": "Sân bay khổng lồ.",
+          "en": "The airport is huge."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.monumento",
+      "conceptId": "es-a2-monumento",
+      "word": "monumento",
+      "vi": "công trình, đài kỷ niệm",
+      "en": "monument",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Visitamos varios monumentos.",
+          "vi": "Chúng tôi thăm vài công trình.",
+          "en": "We visited several monuments."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.puente",
+      "conceptId": "zh-qiao",
+      "word": "puente",
+      "vi": "cây cầu",
+      "en": "bridge",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Cruzamos un puente muy antiguo.",
+          "vi": "Chúng tôi qua cây cầu cổ.",
+          "en": "We crossed a very old bridge."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.cruzar",
+      "conceptId": "es-a2-cruzar",
+      "word": "cruzar",
+      "vi": "băng qua",
+      "en": "to cross",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Cruzamos la plaza.",
+          "vi": "Chúng tôi băng qua quảng trường.",
+          "en": "We crossed the square."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "cruzo",
+          "cruzas",
+          "cruza",
+          "cruzamos",
+          "cruzáis",
+          "cruzan"
+        ],
+        "indefinido": [
+          "crucé",
+          "cruzaste",
+          "cruzó",
+          "cruzamos",
+          "cruzasteis",
+          "cruzaron"
+        ],
+        "imperfecto": [
+          "cruzaba",
+          "cruzabas",
+          "cruzaba",
+          "cruzábamos",
+          "cruzabais",
+          "cruzaban"
+        ],
+        "perfecto": [
+          "he cruzado",
+          "has cruzado",
+          "ha cruzado",
+          "hemos cruzado",
+          "habéis cruzado",
+          "han cruzado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.frontera",
+      "conceptId": "es-a2-frontera",
+      "word": "frontera",
+      "vi": "biên giới",
+      "en": "border",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Cruzaron la frontera en tren.",
+          "vi": "Họ qua biên giới bằng tàu.",
+          "en": "They crossed the border by train."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.costa",
+      "conceptId": "es-a2-costa",
+      "word": "costa",
+      "vi": "bờ biển",
+      "en": "coast",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La costa es preciosa.",
+          "vi": "Bờ biển tuyệt đẹp.",
+          "en": "The coast is gorgeous."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.arena",
+      "conceptId": "es-a2-arena",
+      "word": "arena",
+      "vi": "cát",
+      "en": "sand",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La arena es blanca.",
+          "vi": "Cát trắng.",
+          "en": "The sand is white."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.ola",
+      "conceptId": "es-a2-ola",
+      "word": "ola",
+      "vi": "con sóng",
+      "en": "wave",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Había olas grandes.",
+          "vi": "Có sóng lớn.",
+          "en": "There were big waves."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.precioso",
+      "conceptId": "es-a2-precioso",
+      "word": "precioso",
+      "vi": "tuyệt đẹp",
+      "en": "gorgeous",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "¡Qué vista tan preciosa!",
+          "vi": "Cảnh đẹp quá!",
+          "en": "What a gorgeous view!"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.vista",
+      "conceptId": "es-a2-vista",
+      "word": "vista",
+      "vi": "tầm nhìn, cảnh nhìn",
+      "en": "view",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La habitación tiene vistas al mar.",
+          "vi": "Phòng nhìn ra biển.",
+          "en": "The room has a sea view."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.habitacion-doble",
+      "conceptId": "es-a2-habitacion-doble",
+      "word": "habitación doble",
+      "vi": "phòng đôi",
+      "en": "double room",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Reservamos una habitación doble.",
+          "vi": "Chúng tôi đặt phòng đôi.",
+          "en": "We booked a double room."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.individual",
+      "conceptId": "es-a2-individual",
+      "word": "individual",
+      "vi": "một người, đơn",
+      "en": "single (for one)",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Quiero una habitación individual.",
+          "vi": "Tôi muốn phòng đơn.",
+          "en": "I'd like a single room."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.pension",
+      "conceptId": "es-a2-pension",
+      "word": "pensión",
+      "vi": "nhà nghỉ bình dân",
+      "en": "guesthouse",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Dormimos en una pensión.",
+          "vi": "Chúng tôi ngủ ở nhà nghỉ.",
+          "en": "We slept in a guesthouse."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.reserva",
+      "conceptId": "es-a2-reserva",
+      "word": "reserva",
+      "vi": "sự đặt chỗ",
+      "en": "booking",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Tengo una reserva a mi nombre.",
+          "vi": "Tôi có đặt chỗ theo tên.",
+          "en": "I have a booking in my name."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.cancelar",
+      "conceptId": "zh-quxiao",
+      "word": "cancelar",
+      "vi": "hủy",
+      "en": "to cancel",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Cancelaron el vuelo.",
+          "vi": "Họ hủy chuyến bay.",
+          "en": "They cancelled the flight."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "cancelo",
+          "cancelas",
+          "cancela",
+          "cancelamos",
+          "canceláis",
+          "cancelan"
+        ],
+        "indefinido": [
+          "cancelé",
+          "cancelaste",
+          "canceló",
+          "cancelamos",
+          "cancelasteis",
+          "cancelaron"
+        ],
+        "imperfecto": [
+          "cancelaba",
+          "cancelabas",
+          "cancelaba",
+          "cancelábamos",
+          "cancelabais",
+          "cancelaban"
+        ],
+        "perfecto": [
+          "he cancelado",
+          "has cancelado",
+          "ha cancelado",
+          "hemos cancelado",
+          "habéis cancelado",
+          "han cancelado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.retraso",
+      "conceptId": "es-a2-retraso",
+      "word": "retraso",
+      "vi": "sự trễ",
+      "en": "delay",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Hubo un retraso de dos horas.",
+          "vi": "Trễ hai tiếng.",
+          "en": "There was a two-hour delay."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.anden",
+      "conceptId": "es-a2-anden",
+      "word": "andén",
+      "vi": "sân ga",
+      "en": "platform",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El tren sale del andén tres.",
+          "vi": "Tàu chạy từ sân ga ba.",
+          "en": "The train leaves from platform three."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a2.taquilla",
+      "conceptId": "es-a2-taquilla",
+      "word": "taquilla",
+      "vi": "quầy vé",
+      "en": "ticket office",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Compré el billete en la taquilla.",
+          "vi": "Tôi mua vé ở quầy.",
+          "en": "I bought the ticket at the office."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.ida-y-vuelta",
+      "conceptId": "es-a2-ida-y-vuelta",
+      "word": "ida y vuelta",
+      "vi": "khứ hồi",
+      "en": "return (ticket)",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Un billete de ida y vuelta, por favor.",
+          "vi": "Cho vé khứ hồi.",
+          "en": "A return ticket, please."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.asiento",
+      "conceptId": "zh-zuowei-2",
+      "word": "asiento",
+      "vi": "chỗ ngồi",
+      "en": "seat",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Mi asiento está junto a la ventana.",
+          "vi": "Chỗ tôi cạnh cửa sổ.",
+          "en": "My seat is by the window."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.facturar",
+      "conceptId": "es-a2-facturar",
+      "word": "facturar",
+      "vi": "làm thủ tục gửi hành lý",
+      "en": "to check in (luggage)",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Facturamos las maletas.",
+          "vi": "Chúng tôi gửi hành lý.",
+          "en": "We checked in our bags."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "facturo",
+          "facturas",
+          "factura",
+          "facturamos",
+          "facturáis",
+          "facturan"
+        ],
+        "indefinido": [
+          "facturé",
+          "facturaste",
+          "facturó",
+          "facturamos",
+          "facturasteis",
+          "facturaron"
+        ],
+        "imperfecto": [
+          "facturaba",
+          "facturabas",
+          "facturaba",
+          "facturábamos",
+          "facturabais",
+          "facturaban"
+        ],
+        "perfecto": [
+          "he facturado",
+          "has facturado",
+          "ha facturado",
+          "hemos facturado",
+          "habéis facturado",
+          "han facturado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.embarcar",
+      "conceptId": "es-a2-embarcar",
+      "word": "embarcar",
+      "vi": "lên máy bay/tàu",
+      "en": "to board",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Embarcamos a las seis.",
+          "vi": "Chúng tôi lên máy bay lúc sáu giờ.",
+          "en": "We boarded at six."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "embarco",
+          "embarcas",
+          "embarca",
+          "embarcamos",
+          "embarcáis",
+          "embarcan"
+        ],
+        "indefinido": [
+          "embarqué",
+          "embarcaste",
+          "embarcó",
+          "embarcamos",
+          "embarcasteis",
+          "embarcaron"
+        ],
+        "imperfecto": [
+          "embarcaba",
+          "embarcabas",
+          "embarcaba",
+          "embarcábamos",
+          "embarcabais",
+          "embarcaban"
+        ],
+        "perfecto": [
+          "he embarcado",
+          "has embarcado",
+          "ha embarcado",
+          "hemos embarcado",
+          "habéis embarcado",
+          "han embarcado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.aterrizar",
+      "conceptId": "zh-jiangluo",
+      "word": "aterrizar",
+      "vi": "hạ cánh",
+      "en": "to land",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El avión aterrizó tarde.",
+          "vi": "Máy bay hạ cánh muộn.",
+          "en": "The plane landed late."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "aterrizo",
+          "aterrizas",
+          "aterriza",
+          "aterrizamos",
+          "aterrizáis",
+          "aterrizan"
+        ],
+        "indefinido": [
+          "aterricé",
+          "aterrizaste",
+          "aterrizó",
+          "aterrizamos",
+          "aterrizasteis",
+          "aterrizaron"
+        ],
+        "imperfecto": [
+          "aterrizaba",
+          "aterrizabas",
+          "aterrizaba",
+          "aterrizábamos",
+          "aterrizabais",
+          "aterrizaban"
+        ],
+        "perfecto": [
+          "he aterrizado",
+          "has aterrizado",
+          "ha aterrizado",
+          "hemos aterrizado",
+          "habéis aterrizado",
+          "han aterrizado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.despegar",
+      "conceptId": "zh-tuo",
+      "word": "despegar",
+      "vi": "cất cánh",
+      "en": "to take off",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El avión despegó puntual.",
+          "vi": "Máy bay cất cánh đúng giờ.",
+          "en": "The plane took off on time."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "despego",
+          "despegas",
+          "despega",
+          "despegamos",
+          "despegáis",
+          "despegan"
+        ],
+        "indefinido": [
+          "despegué",
+          "despegaste",
+          "despegó",
+          "despegamos",
+          "despegasteis",
+          "despegaron"
+        ],
+        "imperfecto": [
+          "despegaba",
+          "despegabas",
+          "despegaba",
+          "despegábamos",
+          "despegabais",
+          "despegaban"
+        ],
+        "perfecto": [
+          "he despegado",
+          "has despegado",
+          "ha despegado",
+          "hemos despegado",
+          "habéis despegado",
+          "han despegado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.recorrer",
+      "conceptId": "es-a2-recorrer",
+      "word": "recorrer",
+      "vi": "đi khắp",
+      "en": "to travel around",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Recorrimos todo el país.",
+          "vi": "Chúng tôi đi khắp nước.",
+          "en": "We travelled all over the country."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "recorro",
+          "recorres",
+          "recorre",
+          "recorremos",
+          "recorréis",
+          "recorren"
+        ],
+        "indefinido": [
+          "recorrí",
+          "recorriste",
+          "recorrió",
+          "recorrimos",
+          "recorristeis",
+          "recorrieron"
+        ],
+        "imperfecto": [
+          "recorría",
+          "recorrías",
+          "recorría",
+          "recorríamos",
+          "recorríais",
+          "recorrían"
+        ],
+        "perfecto": [
+          "he recorrido",
+          "has recorrido",
+          "ha recorrido",
+          "hemos recorrido",
+          "habéis recorrido",
+          "han recorrido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.probar",
+      "conceptId": "es-a2-probar",
+      "word": "probar",
+      "vi": "nếm thử",
+      "en": "to try (food)",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Probamos la comida local.",
+          "vi": "Chúng tôi nếm món địa phương.",
+          "en": "We tried the local food."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "pruebo",
+          "pruebas",
+          "prueba",
+          "probamos",
+          "probáis",
+          "prueban"
+        ],
+        "indefinido": [
+          "probé",
+          "probaste",
+          "probó",
+          "probamos",
+          "probasteis",
+          "probaron"
+        ],
+        "imperfecto": [
+          "probaba",
+          "probabas",
+          "probaba",
+          "probábamos",
+          "probabais",
+          "probaban"
+        ],
+        "perfecto": [
+          "he probado",
+          "has probado",
+          "ha probado",
+          "hemos probado",
+          "habéis probado",
+          "han probado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.local",
+      "conceptId": "es-a2-local",
+      "word": "local",
+      "vi": "địa phương",
+      "en": "local",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El mercado local es barato.",
+          "vi": "Chợ địa phương rẻ.",
+          "en": "The local market is cheap."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.tipico",
+      "conceptId": "es-a2-tipico",
+      "word": "típico",
+      "vi": "đặc trưng",
+      "en": "typical",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Es un plato típico de aquí.",
+          "vi": "Đó là món đặc trưng ở đây.",
+          "en": "It is a typical local dish."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.recuerdo",
+      "conceptId": "es-a2-recuerdo",
+      "word": "recuerdo",
+      "vi": "kỷ niệm; quà lưu niệm",
+      "en": "memory; souvenir",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Compré un recuerdo para mi madre.",
+          "vi": "Tôi mua quà lưu niệm cho mẹ.",
+          "en": "I bought a souvenir for my mum."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.postal",
+      "conceptId": "es-a2-postal",
+      "word": "postal",
+      "vi": "bưu thiếp",
+      "en": "postcard",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Le envié una postal.",
+          "vi": "Tôi gửi một bưu thiếp.",
+          "en": "I sent a postcard."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a2.perderse",
+      "conceptId": "es-a2-perderse",
+      "word": "perderse",
+      "vi": "bị lạc",
+      "en": "to get lost",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Nos perdimos en el centro.",
+          "vi": "Chúng tôi lạc ở trung tâm.",
+          "en": "We got lost in the centre."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me pierdo",
+          "te pierdes",
+          "se pierde",
+          "nos perdemos",
+          "os perdéis",
+          "se pierden"
+        ],
+        "indefinido": [
+          "me perdí",
+          "te perdiste",
+          "se perdió",
+          "nos perdimos",
+          "os perdisteis",
+          "se perdieron"
+        ],
+        "imperfecto": [
+          "me perdía",
+          "te perdías",
+          "se perdía",
+          "nos perdíamos",
+          "os perdíais",
+          "se perdían"
+        ],
+        "perfecto": [
+          "me he perdido",
+          "te has perdido",
+          "se ha perdido",
+          "nos hemos perdido",
+          "os habéis perdido",
+          "se han perdido"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.centro",
+      "conceptId": "es-a2-centro",
+      "word": "centro",
+      "vi": "trung tâm",
+      "en": "centre",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El hotel está en el centro.",
+          "vi": "Khách sạn ở trung tâm.",
+          "en": "The hotel is in the centre."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.preguntar",
+      "conceptId": "ask",
+      "word": "preguntar",
+      "vi": "hỏi",
+      "en": "to ask",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Preguntamos el camino a un señor.",
+          "vi": "Chúng tôi hỏi đường một người.",
+          "en": "We asked a man the way."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "pregunto",
+          "preguntas",
+          "pregunta",
+          "preguntamos",
+          "preguntáis",
+          "preguntan"
+        ],
+        "indefinido": [
+          "pregunté",
+          "preguntaste",
+          "preguntó",
+          "preguntamos",
+          "preguntasteis",
+          "preguntaron"
+        ],
+        "imperfecto": [
+          "preguntaba",
+          "preguntabas",
+          "preguntaba",
+          "preguntábamos",
+          "preguntabais",
+          "preguntaban"
+        ],
+        "perfecto": [
+          "he preguntado",
+          "has preguntado",
+          "ha preguntado",
+          "hemos preguntado",
+          "habéis preguntado",
+          "han preguntado"
+        ]
+      }
+    },
+    {
+      "id": "es.a2.camino",
+      "conceptId": "es-a2-camino",
+      "word": "camino",
+      "vi": "con đường, lối đi",
+      "en": "way, path",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El camino era largo.",
+          "vi": "Đường dài.",
+          "en": "The way was long."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a2.aventura",
+      "conceptId": "es-a2-aventura",
+      "word": "aventura",
+      "vi": "cuộc phiêu lưu",
+      "en": "adventure",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Fue una gran aventura.",
+          "vi": "Đó là chuyến phiêu lưu lớn.",
+          "en": "It was a great adventure."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.experiencia",
+      "conceptId": "zh-jingyan",
+      "word": "experiencia",
+      "vi": "trải nghiệm",
+      "en": "experience",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Una experiencia inolvidable.",
+          "vi": "Một trải nghiệm khó quên.",
+          "en": "An unforgettable experience."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.inolvidable",
+      "conceptId": "zh-nanwang",
+      "word": "inolvidable",
+      "vi": "khó quên",
+      "en": "unforgettable",
+      "pos": "adjective",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Fue un viaje inolvidable.",
+          "vi": "Chuyến đi khó quên.",
+          "en": "It was an unforgettable trip."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.durar-mucho",
+      "conceptId": "es-a2-durar-mucho",
+      "word": "durar mucho",
+      "vi": "kéo dài lâu",
+      "en": "to last a long time",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "El viaje duró mucho.",
+          "vi": "Chuyến đi kéo dài lâu.",
+          "en": "The journey took a long time."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.estancia",
+      "conceptId": "es-a2-estancia",
+      "word": "estancia",
+      "vi": "kỳ lưu trú",
+      "en": "stay",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La estancia fue corta.",
+          "vi": "Thời gian ở lại ngắn.",
+          "en": "The stay was short."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.equipaje-de-mano",
+      "conceptId": "es-a2-equipaje-de-mano",
+      "word": "equipaje de mano",
+      "vi": "hành lý xách tay",
+      "en": "hand luggage",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Solo llevo equipaje de mano.",
+          "vi": "Tôi chỉ có hành lý xách tay.",
+          "en": "I only have hand luggage."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.seguro-de-viaje",
+      "conceptId": "es-a2-seguro-de-viaje",
+      "word": "seguro de viaje",
+      "vi": "bảo hiểm du lịch",
+      "en": "travel insurance",
+      "pos": "phrase",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Compré un seguro de viaje.",
+          "vi": "Tôi mua bảo hiểm du lịch.",
+          "en": "I bought travel insurance."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.moneda",
+      "conceptId": "es-a2-moneda",
+      "word": "moneda",
+      "vi": "tiền tệ, đồng xu",
+      "en": "currency, coin",
+      "pos": "noun",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "La moneda de España es el euro.",
+          "vi": "Tiền TBN là euro.",
+          "en": "Spain's currency is the euro."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a2.cambiar",
+      "conceptId": "es-a2-cambiar",
+      "word": "cambiar",
+      "vi": "đổi",
+      "en": "to change, to exchange",
+      "pos": "verb",
+      "level": "A2",
+      "examples": [
+        {
+          "text": "Cambié dinero en el aeropuerto.",
+          "vi": "Tôi đổi tiền ở sân bay.",
+          "en": "I changed money at the airport."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "cambio",
+          "cambias",
+          "cambia",
+          "cambiamos",
+          "cambiáis",
+          "cambian"
+        ],
+        "indefinido": [
+          "cambié",
+          "cambiaste",
+          "cambió",
+          "cambiamos",
+          "cambiasteis",
+          "cambiaron"
+        ],
+        "imperfecto": [
+          "cambiaba",
+          "cambiabas",
+          "cambiaba",
+          "cambiábamos",
+          "cambiabais",
+          "cambiaban"
+        ],
+        "perfecto": [
+          "he cambiado",
+          "has cambiado",
+          "ha cambiado",
+          "hemos cambiado",
+          "habéis cambiado",
+          "han cambiado"
+        ]
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.a2.g.irregulares-fuerte",
+      "title": {
+        "vi": "Indefinido bất quy tắc: gốc mạnh",
+        "en": "Irregular preterite stems"
+      },
+      "pattern": "estar → estuve · tener → tuve · hacer → hice · poder → pude · venir → vine · querer → quise + -e, -iste, -o, -imos, -isteis, -ieron",
+      "explain": {
+        "vi": "Nhóm này đổi gốc và dùng đuôi riêng KHÔNG dấu: tuve, tuvo, hicieron. hacer ngôi él viết \"hizo\".",
+        "en": "New stem plus unaccented endings."
+      },
+      "examples": [
+        {
+          "text": "Estuvimos en Perú una semana.",
+          "vi": "Chúng tôi ở Peru một tuần.",
+          "en": "We were in Peru for a week."
+        },
+        {
+          "text": "Hice muchas fotos.",
+          "vi": "Tôi chụp nhiều ảnh.",
+          "en": "I took lots of photos."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Ayer no ",
+          "after": " dormir.",
+          "answer": "pude",
+          "options": [
+            "pude",
+            "podí",
+            "puedo"
+          ],
+          "vi": "Hôm qua tôi không ngủ được.",
+          "en": "I could not sleep."
+        },
+        {
+          "type": "cloze",
+          "before": "Ellos ",
+          "after": " un problema.",
+          "answer": "tuvieron",
+          "options": [
+            "tuvieron",
+            "teneron",
+            "tienen"
+          ],
+          "vi": "Họ gặp vấn đề.",
+          "en": "They had a problem."
+        },
+        {
+          "type": "order",
+          "text": "Mi hermano vino conmigo.",
+          "vi": "Anh tôi đi cùng.",
+          "en": "My brother came with me."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.g.ser-ir",
+      "title": {
+        "vi": "Ser và ir ở quá khứ giống nhau",
+        "en": "Ser and ir share the preterite"
+      },
+      "pattern": "fui · fuiste · fue · fuimos · fuisteis · fueron",
+      "explain": {
+        "vi": "Cùng một bộ cho \"là/được\" và \"đi\". Hiểu nhờ ngữ cảnh: Fui a Cusco (tôi đi Cusco) / El viaje fue genial (chuyến đi tuyệt).",
+        "en": "Context tells them apart."
+      },
+      "examples": [
+        {
+          "text": "Fuimos a la costa. El viaje fue genial.",
+          "vi": "Chúng tôi đi biển. Chuyến đi tuyệt.",
+          "en": "We went to the coast. The trip was great."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "La excursión ",
+          "after": " muy divertida.",
+          "answer": "fue",
+          "options": [
+            "fue",
+            "fui",
+            "iba"
+          ],
+          "vi": "Chuyến dã ngoại rất vui.",
+          "en": "The trip was great fun."
+        },
+        {
+          "type": "order",
+          "text": "Nosotros fuimos en tren.",
+          "vi": "Chúng tôi đi tàu.",
+          "en": "We went by train."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a2.g.cambio-vocal",
+      "title": {
+        "vi": "Đổi nguyên âm ở ngôi thứ ba (-ir)",
+        "en": "Third-person vowel changes"
+      },
+      "pattern": "pedir → pidió, pidieron · dormir → durmió, durmieron · divertirse → se divirtió",
+      "explain": {
+        "vi": "Động từ -ir đổi gốc ở hiện tại thì ở indefinido chỉ đổi ở él và ellos: e→i, o→u. -ar và -er không đổi.",
+        "en": "Only él and ellos change."
+      },
+      "examples": [
+        {
+          "text": "Mi hijo durmió todo el viaje.",
+          "vi": "Con tôi ngủ suốt chuyến đi.",
+          "en": "My son slept the whole way."
+        },
+        {
+          "text": "Pidieron la cuenta.",
+          "vi": "Họ gọi tính tiền.",
+          "en": "They asked for the bill."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Ana ",
+          "after": " un café.",
+          "answer": "pidió",
+          "options": [
+            "pidió",
+            "pedió",
+            "pedí"
+          ],
+          "vi": "Ana gọi cà phê.",
+          "en": "Ana ordered a coffee."
+        },
+        {
+          "type": "order",
+          "text": "Los niños se divirtieron mucho.",
+          "vi": "Bọn trẻ chơi rất vui.",
+          "en": "The children had great fun."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.a2.r.cusco",
+      "title": {
+        "vi": "Hội thoại: Chuyến đi Peru",
+        "en": "Dialogue: A trip to Peru"
+      },
+      "lines": [
+        {
+          "text": "¿Adónde fuiste de vacaciones?",
+          "vi": "Bạn đi nghỉ ở đâu?",
+          "en": "Where did you go on holiday?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "Fui a Perú con mi familia.",
+          "vi": "Tôi đi Peru với gia đình.",
+          "en": "I went to Peru with my family.",
+          "speaker": "Pablo"
+        },
+        {
+          "text": "¿Qué hicisteis allí?",
+          "vi": "Ở đó mọi người làm gì?",
+          "en": "What did you do there?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "Visitamos Cusco y probamos la comida local. Un día nos perdimos.",
+          "vi": "Chúng tôi thăm Cusco, ăn món địa phương. Có hôm bị lạc.",
+          "en": "We visited Cusco and tried the food. One day we got lost.",
+          "speaker": "Pablo"
+        },
+        {
+          "text": "¡Qué aventura!",
+          "vi": "Phiêu lưu thật!",
+          "en": "What an adventure!",
+          "speaker": "Lan"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Pablo đi đâu?",
+            "en": "Where did Pablo go?"
+          },
+          "options": [
+            {
+              "vi": "Peru",
+              "en": "Peru"
+            },
+            {
+              "vi": "Tây Ban Nha",
+              "en": "Spain"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Chuyện gì xảy ra một hôm?",
+            "en": "What happened one day?"
+          },
+          "options": [
+            {
+              "vi": "Bị lạc",
+              "en": "They got lost"
+            },
+            {
+              "vi": "Mất hành lý",
+              "en": "Lost luggage"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

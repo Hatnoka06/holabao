@@ -54,3 +54,4 @@
 - HSK 4 Unit 20 (từ thường dùng 2): 49 từ, 3 ngữ pháp, 1 bài đọc; needsReview.
 - Tiếng TBN A1 Unit 1–6: bổ sung khoảng 160 từ (danh sách tự chọn theo chủ đề, chưa phải danh sách chính thức PCIC); needsReview.
 - Tiếng TBN A1 Unit 7–12: bổ sung từ, tổng A1 = 603 từ. Danh sách tự chọn theo chủ đề và tần suất thông dụng, chưa đối chiếu danh sách chính thức PCIC; needsReview.
+- Tiếng TBN A2 Unit 1–3 (hiện tại hoàn thành, quá khứ đơn, du lịch): 152 từ, needsReview.

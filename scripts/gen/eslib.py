@@ -72,3 +72,52 @@ def add(unit_no, data):
     with open(path, 'w') as f:
         json.dump(unit, f, ensure_ascii=False, indent=2); f.write('\n')
     print(f'unit {unit_no}: +{added} = {len(unit["words"])}')
+
+
+def write_unit(level, n, tvi, ten, data, grammar, readings):
+    """Ghi một Unit mới (A2 trở lên); động từ được chia đủ 4 thì."""
+    from esconj import conjugate as tenses
+    low = level.lower()
+    path = os.path.join(ROOT, f'content/es/{low}/unit-{n:02d}.json')
+    others = [w for f in glob.glob(os.path.join(ROOT, 'content/es/*/*.json')) if f != path for w in json.load(open(f))['words']]
+    taken = {w['word'].lower() for w in others}
+    ids = {w['id'] for w in others}
+    by_en = {c['en'].lower(): c for c in json.load(open(CONCEPTS))}
+    used = {w['conceptId'] for w in others}
+    words, skipped = [], []
+    for line in data.strip().split('\n'):
+        word, art, vi, en, pos, ex, exvi, exen = [x.strip() for x in line.split('|')]
+        if word.lower() in taken:
+            skipped.append(word)
+            continue
+        taken.add(word.lower())
+        pos, _, change = pos.partition(':')
+        base = f'es.{low}.' + slugify(word.replace('ñ', 'ny'))
+        wid, k = base, 2
+        while wid in ids:
+            wid, k = f'{base}-{k}', k + 1
+        ids.add(wid)
+        hit = by_en.get(en.lower())
+        if hit and hit['id'] not in used:
+            cid = hit['id']
+        else:
+            cid = f'es-{low}-' + wid.split('.')[-1]
+            concepts([(cid, vi, en)])
+        used.add(cid)
+        w = {'id': wid, 'conceptId': cid, 'word': word, 'vi': vi, 'en': en, 'pos': POS[pos], 'level': level,
+             'examples': [{'text': ex, 'vi': exvi, 'en': exen}], 'needsReview': True}
+        if art:
+            w['article'] = art
+            gender = 'm' if art in ('el', 'los') else 'f'
+            guess = 'm' if word.endswith('o') else 'f' if word.endswith('a') else None
+            if guess != gender:
+                w['gender'] = gender
+        if pos == 'v':
+            w['conjugation'] = tenses(word, change or None)
+        words.append(w)
+    unit = {'id': f'es.{low}.u{n:02d}', 'lang': 'es', 'level': level, 'unit': n, 'title': {'vi': tvi, 'en': ten},
+            'words': words, 'grammar': grammar, 'readings': readings}
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, 'w') as f:
+        json.dump(unit, f, ensure_ascii=False, indent=2); f.write('\n')
+    print(f'{level} unit {n}: {len(words)} từ' + (f' (bỏ trùng: {", ".join(skipped)})' if skipped else ''))

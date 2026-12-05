@@ -11,4 +11,4 @@ npm run build 2>&1 | grep -E "error|built in"
 printf -- "- %s\n" "$3" >> CONTENT_STATUS.md
 git add content CONTENT_STATUS.md scripts/gen && git commit -qm "$2
 
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" && git push -q origin main && git log --oneline -1
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>" && git push -q origin main && git log --oneline -1
