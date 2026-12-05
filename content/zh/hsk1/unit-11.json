@@ -1,0 +1,799 @@
+{
+  "id": "zh.hsk1.u11",
+  "lang": "zh",
+  "level": 1,
+  "unit": 11,
+  "title": {
+    "vi": "Thời tiết",
+    "en": "Weather"
+  },
+  "words": [
+    {
+      "id": "zh.hsk1.tianqi",
+      "conceptId": "weather",
+      "hanzi": "天气",
+      "pinyin": "tiānqì",
+      "hanViet": "thiên khí",
+      "vi": "thời tiết",
+      "en": "weather",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天天气怎么样？",
+          "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+          "vi": "Hôm nay thời tiết thế nào?",
+          "en": "What's the weather like today?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"thiên khí\" (khí trời).",
+        "en": "\"Sky air\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.re",
+      "conceptId": "hot",
+      "hanzi": "热",
+      "pinyin": "rè",
+      "hanViet": "nhiệt",
+      "vi": "nóng",
+      "en": "hot",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "越南的夏天很热。",
+          "pinyin": "Yuènán de xiàtiān hěn rè.",
+          "vi": "Mùa hè Việt Nam rất nóng.",
+          "en": "Vietnamese summers are hot."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"nhiệt\" như nhiệt độ.",
+        "en": "Like \"nhiệt độ\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.leng",
+      "conceptId": "cold",
+      "hanzi": "冷",
+      "pinyin": "lěng",
+      "hanViet": "lãnh",
+      "vi": "lạnh",
+      "en": "cold",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "北京的冬天非常冷。",
+          "pinyin": "Běijīng de dōngtiān fēicháng lěng.",
+          "vi": "Mùa đông Bắc Kinh rất lạnh.",
+          "en": "Beijing winters are very cold."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"lãnh\" như lãnh đạm.",
+        "en": "Like \"lãnh\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.xiayu",
+      "conceptId": "rain",
+      "hanzi": "下雨",
+      "pinyin": "xiàyǔ",
+      "hanViet": "hạ vũ",
+      "vi": "trời mưa",
+      "en": "to rain",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "明天可能下雨。",
+          "pinyin": "Míngtiān kěnéng xiàyǔ.",
+          "vi": "Mai có thể mưa.",
+          "en": "It may rain tomorrow."
+        }
+      ],
+      "bridge": {
+        "vi": "Nghĩa đen \"mưa rơi xuống\".",
+        "en": "Literally \"rain falls\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.xiaxue",
+      "conceptId": "snow",
+      "hanzi": "下雪",
+      "pinyin": "xiàxuě",
+      "hanViet": "hạ tuyết",
+      "vi": "có tuyết rơi",
+      "en": "to snow",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "北京冬天下雪。",
+          "pinyin": "Běijīng dōngtiān xiàxuě.",
+          "vi": "Mùa đông Bắc Kinh có tuyết.",
+          "en": "It snows in Beijing in winter."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.feng",
+      "conceptId": "wind",
+      "hanzi": "风",
+      "pinyin": "fēng",
+      "hanViet": "phong",
+      "vi": "gió",
+      "en": "wind",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天风很大。",
+          "pinyin": "Jīntiān fēng hěn dà.",
+          "vi": "Hôm nay gió to.",
+          "en": "It's very windy today."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"phong\" như phong cảnh. Gió to: 风很大.",
+        "en": "Strong wind: 风很大."
+      }
+    },
+    {
+      "id": "zh.hsk1.qing-sunny",
+      "conceptId": "sunny",
+      "hanzi": "晴",
+      "pinyin": "qíng",
+      "hanViet": "tình",
+      "vi": "nắng, quang đãng",
+      "en": "sunny, clear",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "明天是晴天。",
+          "pinyin": "Míngtiān shì qíngtiān.",
+          "vi": "Ngày mai trời nắng.",
+          "en": "Tomorrow will be sunny."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.yin",
+      "conceptId": "cloudy",
+      "hanzi": "阴",
+      "pinyin": "yīn",
+      "hanViet": "âm",
+      "vi": "âm u, nhiều mây",
+      "en": "overcast",
+      "pos": "adjective",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天是阴天。",
+          "pinyin": "Jīntiān shì yīntiān.",
+          "vi": "Hôm nay trời âm u.",
+          "en": "It's overcast today."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"âm\" như âm u.",
+        "en": "Like \"âm u\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.du",
+      "conceptId": "degree",
+      "hanzi": "度",
+      "pinyin": "dù",
+      "hanViet": "độ",
+      "vi": "độ",
+      "en": "degree",
+      "pos": "measure",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天三十五度。",
+          "pinyin": "Jīntiān sānshíwǔ dù.",
+          "vi": "Hôm nay ba mươi lăm độ.",
+          "en": "It's 35 degrees today."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"độ\", giống hệt.",
+        "en": "Same as \"độ\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.chuntian",
+      "conceptId": "spring",
+      "hanzi": "春天",
+      "pinyin": "chūntiān",
+      "hanViet": "xuân thiên",
+      "vi": "mùa xuân",
+      "en": "spring",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "春天很漂亮。",
+          "pinyin": "Chūntiān hěn piàoliang.",
+          "vi": "Mùa xuân rất đẹp.",
+          "en": "Spring is beautiful."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"xuân\". Bốn mùa đều là chữ mùa + 天.",
+        "en": "Season + 天."
+      }
+    },
+    {
+      "id": "zh.hsk1.xiatian",
+      "conceptId": "summer",
+      "hanzi": "夏天",
+      "pinyin": "xiàtiān",
+      "hanViet": "hạ thiên",
+      "vi": "mùa hè",
+      "en": "summer",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "夏天我常常去游泳。",
+          "pinyin": "Xiàtiān wǒ chángcháng qù yóuyǒng.",
+          "vi": "Mùa hè tôi thường đi bơi.",
+          "en": "I often swim in summer."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.qiutian",
+      "conceptId": "autumn",
+      "hanzi": "秋天",
+      "pinyin": "qiūtiān",
+      "hanViet": "thu thiên",
+      "vi": "mùa thu",
+      "en": "autumn",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我最喜欢秋天。",
+          "pinyin": "Wǒ zuì xǐhuan qiūtiān.",
+          "vi": "Tôi thích mùa thu nhất.",
+          "en": "I like autumn most."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.dongtian",
+      "conceptId": "winter",
+      "hanzi": "冬天",
+      "pinyin": "dōngtiān",
+      "hanViet": "đông thiên",
+      "vi": "mùa đông",
+      "en": "winter",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "冬天你穿什么？",
+          "pinyin": "Dōngtiān nǐ chuān shénme?",
+          "vi": "Mùa đông bạn mặc gì?",
+          "en": "What do you wear in winter?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.chuan",
+      "conceptId": "wear",
+      "hanzi": "穿",
+      "pinyin": "chuān",
+      "hanViet": "xuyên",
+      "vi": "mặc",
+      "en": "to wear",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天很冷，多穿衣服。",
+          "pinyin": "Jīntiān hěn lěng, duō chuān yīfu.",
+          "vi": "Hôm nay lạnh, mặc nhiều áo vào.",
+          "en": "It's cold, wear more clothes."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.youdianr",
+      "conceptId": "a-bit",
+      "hanzi": "有点儿",
+      "pinyin": "yǒudiǎnr",
+      "hanViet": "hữu điểm nhi",
+      "vi": "hơi",
+      "en": "a bit",
+      "pos": "adverb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天有点儿冷。",
+          "pinyin": "Jīntiān yǒudiǎnr lěng.",
+          "vi": "Hôm nay hơi lạnh.",
+          "en": "It's a bit cold today."
+        }
+      ],
+      "bridge": {
+        "vi": "Đứng trước tính từ, thường cho điều không hay lắm: 有点儿贵 = hơi đắt.",
+        "en": "Before adjectives, often negative."
+      }
+    },
+    {
+      "id": "zh.hsk1.juede",
+      "conceptId": "think-opinion",
+      "hanzi": "觉得",
+      "pinyin": "juéde",
+      "hanViet": "giác đắc",
+      "vi": "thấy, cảm thấy",
+      "en": "to feel, think",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我觉得今天不冷。",
+          "pinyin": "Wǒ juéde jīntiān bù lěng.",
+          "vi": "Tôi thấy hôm nay không lạnh.",
+          "en": "I don't think it's cold today."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"giác\" như cảm giác. Nêu ý kiến: 我觉得 ...",
+        "en": "For opinions."
+      }
+    },
+    {
+      "id": "zh.hsk1.keneng",
+      "conceptId": "maybe",
+      "hanzi": "可能",
+      "pinyin": "kěnéng",
+      "hanViet": "khả năng",
+      "vi": "có thể, có lẽ",
+      "en": "maybe",
+      "pos": "adverb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他可能不来。",
+          "pinyin": "Tā kěnéng bù lái.",
+          "vi": "Có lẽ anh ấy không đến.",
+          "en": "He probably isn't coming."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"khả năng\". Đứng trước động từ.",
+        "en": "Before the verb."
+      }
+    },
+    {
+      "id": "zh.hsk1.lai",
+      "conceptId": "come",
+      "hanzi": "来",
+      "pinyin": "lái",
+      "hanViet": "lai",
+      "vi": "đến",
+      "en": "to come",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你什么时候来北京？",
+          "pinyin": "Nǐ shénme shíhou lái Běijīng?",
+          "vi": "Khi nào bạn đến Bắc Kinh?",
+          "en": "When are you coming to Beijing?"
+        }
+      ],
+      "bridge": {
+        "vi": "来 là đến (phía người nói), 去 là đi (xa người nói).",
+        "en": "来 come vs 去 go."
+      }
+    },
+    {
+      "id": "zh.hsk1.waimian",
+      "conceptId": "outside",
+      "hanzi": "外面",
+      "pinyin": "wàimiàn",
+      "hanViet": "ngoại diện",
+      "vi": "bên ngoài",
+      "en": "outside",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "外面下雨了。",
+          "pinyin": "Wàimiàn xiàyǔ le.",
+          "vi": "Bên ngoài mưa rồi.",
+          "en": "It's raining outside."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"ngoại\" như ngoại quốc.",
+        "en": "Like \"ngoại\"."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk1.g.tianqi",
+      "title": {
+        "vi": "Thời tiết thế nào: 天气怎么样？",
+        "en": "What's the weather like?"
+      },
+      "pattern": "天气怎么样？ · 很 / 有点儿 / 太 ... 了 + 热 / 冷 · 风很大 · 三十度",
+      "explain": {
+        "vi": "Hỏi thời tiết: (nơi chốn / thời gian) + 天气怎么样？ Trả lời bằng tính từ như mọi câu tính từ: 很热, 有点儿冷. 有点儿 (hơi) thường dùng cho điều không vừa ý.",
+        "en": "Answer with adjectives. 有点儿 = a bit (often negative)."
+      },
+      "examples": [
+        {
+          "text": "北京今天天气怎么样？",
+          "pinyin": "Běijīng jīntiān tiānqì zěnmeyàng?",
+          "vi": "Hôm nay Bắc Kinh thời tiết thế nào?",
+          "en": "What's the weather in Beijing today?"
+        },
+        {
+          "text": "有点儿冷，五度。",
+          "pinyin": "Yǒudiǎnr lěng, wǔ dù.",
+          "vi": "Hơi lạnh, năm độ.",
+          "en": "A bit cold, five degrees."
+        },
+        {
+          "text": "越南夏天太热了！",
+          "pinyin": "Yuènán xiàtiān tài rè le!",
+          "vi": "Mùa hè Việt Nam nóng quá!",
+          "en": "Vietnamese summers are so hot!"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "今天天气",
+          "after": "？",
+          "answer": "怎么样",
+          "options": [
+            "怎么样",
+            "什么",
+            "多少"
+          ],
+          "vi": "Hôm nay thời tiết thế nào?",
+          "en": "What's the weather like?"
+        },
+        {
+          "type": "cloze",
+          "before": "今天",
+          "after": "冷。",
+          "answer": "有点儿",
+          "options": [
+            "有点儿",
+            "一下",
+            "一共"
+          ],
+          "vi": "Hôm nay hơi lạnh.",
+          "en": "It's a bit cold."
+        },
+        {
+          "type": "order",
+          "text": "今天风很大。",
+          "vi": "Hôm nay gió to.",
+          "en": "It's very windy today."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.le-change",
+      "title": {
+        "vi": "Trời đổi rồi: 了 cuối câu",
+        "en": "Change of state: sentence-final 了"
+      },
+      "pattern": "下雨了 · 冷了 · 天气热了",
+      "explain": {
+        "vi": "了 ở cuối câu báo một thay đổi mới xảy ra: 下雨了 = trời mưa rồi (trước đó chưa mưa), 天气冷了 = trời lạnh rồi. Giống chữ \"rồi\" trong tiếng Việt.",
+        "en": "Final 了 marks a new situation, like Vietnamese \"rồi\"."
+      },
+      "examples": [
+        {
+          "text": "外面下雨了。",
+          "pinyin": "Wàimiàn xiàyǔ le.",
+          "vi": "Bên ngoài mưa rồi.",
+          "en": "It's started raining outside."
+        },
+        {
+          "text": "秋天了，天气冷了。",
+          "pinyin": "Qiūtiān le, tiānqì lěng le.",
+          "vi": "Sang thu rồi, trời lạnh rồi.",
+          "en": "It's autumn now; it's getting cold."
+        },
+        {
+          "text": "我饿了。",
+          "pinyin": "Wǒ è le.",
+          "vi": "Tôi đói rồi.",
+          "en": "I'm hungry now."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "下雪",
+          "after": "！",
+          "answer": "了",
+          "options": [
+            "了",
+            "吗",
+            "的"
+          ],
+          "vi": "Tuyết rơi rồi!",
+          "en": "It's snowing!"
+        },
+        {
+          "type": "order",
+          "text": "天气热了。",
+          "vi": "Trời nóng lên rồi.",
+          "en": "It's getting hot."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.juede-keneng",
+      "title": {
+        "vi": "Ý kiến và dự đoán: 觉得, 可能",
+        "en": "Opinions and guesses: 觉得, 可能"
+      },
+      "pattern": "我觉得 + câu · 可能 + động từ / tính từ",
+      "explain": {
+        "vi": "我觉得 ... = tôi thấy rằng ..., dùng để nêu ý kiến. 可能 (có thể, có lẽ) đứng trước động từ để đoán: 明天可能下雨.",
+        "en": "我觉得 for opinions; 可能 before the verb for guesses."
+      },
+      "examples": [
+        {
+          "text": "我觉得北京的秋天最漂亮。",
+          "pinyin": "Wǒ juéde Běijīng de qiūtiān zuì piàoliang.",
+          "vi": "Tôi thấy mùa thu Bắc Kinh đẹp nhất.",
+          "en": "I think autumn in Beijing is the most beautiful."
+        },
+        {
+          "text": "明天可能下雨。",
+          "pinyin": "Míngtiān kěnéng xiàyǔ.",
+          "vi": "Mai có thể mưa.",
+          "en": "It might rain tomorrow."
+        },
+        {
+          "text": "你觉得冷吗？",
+          "pinyin": "Nǐ juéde lěng ma?",
+          "vi": "Bạn có thấy lạnh không?",
+          "en": "Do you feel cold?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我",
+          "after": "这个电影很好。",
+          "answer": "觉得",
+          "options": [
+            "觉得",
+            "可能",
+            "喜欢了"
+          ],
+          "vi": "Tôi thấy phim này hay.",
+          "en": "I think this film is good."
+        },
+        {
+          "type": "cloze",
+          "before": "他",
+          "after": "不来。",
+          "answer": "可能",
+          "options": [
+            "可能",
+            "觉得"
+          ],
+          "vi": "Có lẽ anh ấy không đến.",
+          "en": "He probably won't come."
+        },
+        {
+          "type": "order",
+          "text": "明天可能下雪。",
+          "vi": "Mai có thể có tuyết.",
+          "en": "It may snow tomorrow."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk1.r.tianqi",
+      "title": {
+        "vi": "Hội thoại: Thời tiết hôm nay",
+        "en": "Dialogue: Today's weather"
+      },
+      "lines": [
+        {
+          "text": "今天天气怎么样？",
+          "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+          "vi": "Hôm nay thời tiết thế nào?",
+          "en": "What's the weather like today?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "有点儿冷，风很大。",
+          "pinyin": "Yǒudiǎnr lěng, fēng hěn dà.",
+          "vi": "Hơi lạnh, gió to.",
+          "en": "A bit cold and very windy.",
+          "speaker": "Minh"
+        },
+        {
+          "text": "多少度？",
+          "pinyin": "Duōshao dù?",
+          "vi": "Bao nhiêu độ?",
+          "en": "How many degrees?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "八度。明天可能下雪。",
+          "pinyin": "Bā dù. Míngtiān kěnéng xiàxuě.",
+          "vi": "Tám độ. Mai có thể có tuyết.",
+          "en": "Eight. It may snow tomorrow.",
+          "speaker": "Minh"
+        },
+        {
+          "text": "太好了！我很喜欢下雪。",
+          "pinyin": "Tài hǎo le! Wǒ hěn xǐhuan xiàxuě.",
+          "vi": "Tuyệt quá! Mình rất thích tuyết.",
+          "en": "Great! I love snow.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "你多穿衣服吧。",
+          "pinyin": "Nǐ duō chuān yīfu ba.",
+          "vi": "Bạn mặc ấm vào nhé.",
+          "en": "Wear warm clothes.",
+          "speaker": "Minh"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Hôm nay bao nhiêu độ?",
+            "en": "How cold is it today?"
+          },
+          "options": [
+            {
+              "vi": "8 độ",
+              "en": "8°"
+            },
+            {
+              "vi": "18 độ",
+              "en": "18°"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Ngày mai có thể thế nào?",
+            "en": "What may happen tomorrow?"
+          },
+          "options": [
+            {
+              "vi": "Mưa",
+              "en": "Rain"
+            },
+            {
+              "vi": "Tuyết",
+              "en": "Snow"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.r.si-ji",
+      "title": {
+        "vi": "Bốn mùa ở Bắc Kinh",
+        "en": "Four seasons in Beijing"
+      },
+      "lines": [
+        {
+          "text": "北京有春天、夏天、秋天和冬天。",
+          "pinyin": "Běijīng yǒu chūntiān, xiàtiān, qiūtiān hé dōngtiān.",
+          "vi": "Bắc Kinh có xuân, hạ, thu, đông.",
+          "en": "Beijing has spring, summer, autumn and winter."
+        },
+        {
+          "text": "春天风很大。",
+          "pinyin": "Chūntiān fēng hěn dà.",
+          "vi": "Mùa xuân gió to.",
+          "en": "Spring is windy."
+        },
+        {
+          "text": "夏天很热，常常下雨。",
+          "pinyin": "Xiàtiān hěn rè, chángcháng xiàyǔ.",
+          "vi": "Mùa hè nóng, hay mưa.",
+          "en": "Summer is hot and often rainy."
+        },
+        {
+          "text": "冬天非常冷，有时候下雪。",
+          "pinyin": "Dōngtiān fēicháng lěng, yǒu shíhou xiàxuě.",
+          "vi": "Mùa đông rất lạnh, có lúc có tuyết.",
+          "en": "Winter is very cold and sometimes snowy."
+        },
+        {
+          "text": "我觉得秋天最好，不冷也不热。",
+          "pinyin": "Wǒ juéde qiūtiān zuì hǎo, bù lěng yě bú rè.",
+          "vi": "Tôi thấy mùa thu là đẹp nhất, không lạnh cũng không nóng.",
+          "en": "I think autumn is best: neither cold nor hot."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Mùa nào ở Bắc Kinh hay mưa?",
+            "en": "Which season is rainy?"
+          },
+          "options": [
+            {
+              "vi": "Mùa hè",
+              "en": "Summer"
+            },
+            {
+              "vi": "Mùa thu",
+              "en": "Autumn"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Người viết thích mùa nào nhất?",
+            "en": "Which season does the writer like best?"
+          },
+          "options": [
+            {
+              "vi": "Mùa xuân",
+              "en": "Spring"
+            },
+            {
+              "vi": "Mùa thu",
+              "en": "Autumn"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

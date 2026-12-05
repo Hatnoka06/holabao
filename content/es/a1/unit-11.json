@@ -1,0 +1,801 @@
+{
+  "id": "es.a1.u11",
+  "lang": "es",
+  "level": "A1",
+  "unit": 11,
+  "title": {
+    "vi": "Thời tiết",
+    "en": "Weather"
+  },
+  "words": [
+    {
+      "id": "es.a1.tiempo",
+      "conceptId": "weather",
+      "word": "tiempo",
+      "vi": "thời tiết; thời gian",
+      "en": "weather; time",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿Qué tiempo hace hoy?",
+          "vi": "Hôm nay thời tiết thế nào?",
+          "en": "What's the weather like today?"
+        }
+      ],
+      "article": "el",
+      "bridge": {
+        "vi": "Cùng một từ cho \"thời tiết\" và \"thời gian\": tiempo libre = thời gian rảnh.",
+        "en": "Weather and time."
+      }
+    },
+    {
+      "id": "es.a1.calor",
+      "conceptId": "hot",
+      "word": "calor",
+      "vi": "nóng (cái nóng)",
+      "en": "heat",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "En verano hace mucho calor.",
+          "vi": "Mùa hè trời rất nóng.",
+          "en": "It's very hot in summer."
+        }
+      ],
+      "article": "el",
+      "gender": "m",
+      "bridge": {
+        "vi": "calor là danh từ nên dùng mucho, không dùng muy: hace mucho calor.",
+        "en": "Noun: mucho calor."
+      }
+    },
+    {
+      "id": "es.a1.frio",
+      "conceptId": "cold",
+      "word": "frío",
+      "vi": "lạnh (cái lạnh)",
+      "en": "cold",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Hoy hace frío.",
+          "vi": "Hôm nay trời lạnh.",
+          "en": "It's cold today."
+        }
+      ],
+      "article": "el"
+    },
+    {
+      "id": "es.a1.sol",
+      "conceptId": "sun",
+      "word": "sol",
+      "vi": "mặt trời, nắng",
+      "en": "sun",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Hace sol.",
+          "vi": "Trời nắng.",
+          "en": "It's sunny."
+        }
+      ],
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.viento",
+      "conceptId": "wind",
+      "word": "viento",
+      "vi": "gió",
+      "en": "wind",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Hace mucho viento.",
+          "vi": "Trời gió to.",
+          "en": "It's very windy."
+        }
+      ],
+      "article": "el"
+    },
+    {
+      "id": "es.a1.llover",
+      "conceptId": "rain",
+      "word": "llover",
+      "vi": "mưa",
+      "en": "to rain",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "En Hanói llueve mucho en verano.",
+          "vi": "Ở Hà Nội mùa hè mưa nhiều.",
+          "en": "It rains a lot in Hanoi in summer."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "lluevo",
+          "llueves",
+          "llueve",
+          "llovemos",
+          "llovéis",
+          "llueven"
+        ]
+      },
+      "bridge": {
+        "vi": "Gần như chỉ dùng dạng llueve (trời mưa). Đang mưa: está lloviendo.",
+        "en": "Mostly llueve."
+      }
+    },
+    {
+      "id": "es.a1.nevar",
+      "conceptId": "snow",
+      "word": "nevar",
+      "vi": "có tuyết rơi",
+      "en": "to snow",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "En Madrid a veces nieva.",
+          "vi": "Ở Madrid thỉnh thoảng có tuyết.",
+          "en": "It sometimes snows in Madrid."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "nievo",
+          "nievas",
+          "nieva",
+          "nevamos",
+          "neváis",
+          "nievan"
+        ]
+      },
+      "bridge": {
+        "vi": "Gần như chỉ dùng dạng nieva.",
+        "en": "Mostly nieva."
+      }
+    },
+    {
+      "id": "es.a1.lluvia",
+      "conceptId": "rain",
+      "word": "lluvia",
+      "vi": "mưa (cơn mưa)",
+      "en": "rain",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Me gusta la lluvia.",
+          "vi": "Tôi thích mưa.",
+          "en": "I like the rain."
+        }
+      ],
+      "article": "la"
+    },
+    {
+      "id": "es.a1.primavera",
+      "conceptId": "spring",
+      "word": "primavera",
+      "vi": "mùa xuân",
+      "en": "spring",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "En primavera hace buen tiempo.",
+          "vi": "Mùa xuân thời tiết đẹp.",
+          "en": "The weather is nice in spring."
+        }
+      ],
+      "article": "la"
+    },
+    {
+      "id": "es.a1.verano",
+      "conceptId": "summer",
+      "word": "verano",
+      "vi": "mùa hè",
+      "en": "summer",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "En verano voy a la playa.",
+          "vi": "Mùa hè tôi đi biển.",
+          "en": "In summer I go to the beach."
+        }
+      ],
+      "article": "el"
+    },
+    {
+      "id": "es.a1.otono",
+      "conceptId": "autumn",
+      "word": "otoño",
+      "vi": "mùa thu",
+      "en": "autumn",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi estación favorita es el otoño.",
+          "vi": "Mùa tôi thích nhất là mùa thu.",
+          "en": "My favourite season is autumn."
+        }
+      ],
+      "article": "el"
+    },
+    {
+      "id": "es.a1.invierno",
+      "conceptId": "winter",
+      "word": "invierno",
+      "vi": "mùa đông",
+      "en": "winter",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "En invierno hace frío.",
+          "vi": "Mùa đông trời lạnh.",
+          "en": "It's cold in winter."
+        }
+      ],
+      "article": "el"
+    },
+    {
+      "id": "es.a1.estacion",
+      "conceptId": "season",
+      "word": "estación",
+      "vi": "mùa; nhà ga",
+      "en": "season; station",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Hay cuatro estaciones.",
+          "vi": "Có bốn mùa.",
+          "en": "There are four seasons."
+        }
+      ],
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a1.grado",
+      "conceptId": "degree",
+      "word": "grado",
+      "vi": "độ",
+      "en": "degree",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Hoy estamos a treinta grados.",
+          "vi": "Hôm nay ba mươi độ.",
+          "en": "It's thirty degrees today."
+        }
+      ],
+      "article": "el"
+    },
+    {
+      "id": "es.a1.nublado",
+      "conceptId": "cloudy",
+      "word": "nublado",
+      "vi": "nhiều mây",
+      "en": "cloudy",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Hoy está nublado.",
+          "vi": "Hôm nay trời nhiều mây.",
+          "en": "It's cloudy today."
+        }
+      ],
+      "bridge": {
+        "vi": "Dùng với estar: está nublado.",
+        "en": "With estar."
+      }
+    },
+    {
+      "id": "es.a1.llevar",
+      "conceptId": "wear",
+      "word": "llevar",
+      "vi": "mặc; mang theo",
+      "en": "to wear; to carry",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Llevo un abrigo porque hace frío.",
+          "vi": "Tôi mặc áo khoác vì trời lạnh.",
+          "en": "I'm wearing a coat because it's cold."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "llevo",
+          "llevas",
+          "lleva",
+          "llevamos",
+          "lleváis",
+          "llevan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.un-poco",
+      "conceptId": "a-bit",
+      "word": "un poco",
+      "vi": "hơi, một chút",
+      "en": "a bit",
+      "pos": "phrase",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Hace un poco de frío.",
+          "vi": "Trời hơi lạnh.",
+          "en": "It's a bit cold."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.creer",
+      "conceptId": "think-opinion",
+      "word": "creer",
+      "vi": "nghĩ, tin",
+      "en": "to think, believe",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Creo que mañana llueve.",
+          "vi": "Tôi nghĩ mai trời mưa.",
+          "en": "I think it will rain tomorrow."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "creo",
+          "crees",
+          "cree",
+          "creemos",
+          "creéis",
+          "creen"
+        ]
+      },
+      "bridge": {
+        "vi": "creo que + câu = tôi nghĩ rằng ...",
+        "en": "creo que + clause."
+      }
+    },
+    {
+      "id": "es.a1.buen-tiempo",
+      "conceptId": "sunny",
+      "word": "buen tiempo",
+      "vi": "thời tiết đẹp",
+      "en": "nice weather",
+      "pos": "phrase",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Hoy hace buen tiempo.",
+          "vi": "Hôm nay trời đẹp.",
+          "en": "The weather is nice today."
+        }
+      ],
+      "bridge": {
+        "vi": "bueno, malo bỏ -o trước danh từ giống đực: buen tiempo, mal tiempo.",
+        "en": "bueno → buen before a masculine noun."
+      }
+    },
+    {
+      "id": "es.a1.fuera",
+      "conceptId": "outside",
+      "word": "fuera",
+      "vi": "bên ngoài",
+      "en": "outside",
+      "pos": "adverb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Hace frío fuera.",
+          "vi": "Bên ngoài trời lạnh.",
+          "en": "It's cold outside."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.porque",
+      "conceptId": "because",
+      "word": "porque",
+      "vi": "vì",
+      "en": "because",
+      "pos": "other",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "No salgo porque llueve.",
+          "vi": "Tôi không ra ngoài vì trời mưa.",
+          "en": "I'm not going out because it's raining."
+        }
+      ],
+      "bridge": {
+        "vi": "porque (vì) viết liền; ¿por qué? (tại sao) viết rời, có dấu.",
+        "en": "porque vs ¿por qué?"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.a1.g.hace",
+      "title": {
+        "vi": "Thời tiết với hace",
+        "en": "Weather with hace"
+      },
+      "pattern": "Hace + calor / frío / sol / viento / buen tiempo / mal tiempo · ¿Qué tiempo hace?",
+      "explain": {
+        "vi": "Nói thời tiết, tiếng Tây Ban Nha dùng hace (nghĩa đen là \"làm\") + danh từ: hace calor = trời nóng. Vì calor, frío là danh từ nên nói mucho calor, không nói muy calor.",
+        "en": "hace + noun for weather; mucho, not muy."
+      },
+      "examples": [
+        {
+          "text": "¿Qué tiempo hace en Hanói?",
+          "vi": "Hà Nội thời tiết thế nào?",
+          "en": "What's the weather like in Hanoi?"
+        },
+        {
+          "text": "Hace mucho calor.",
+          "vi": "Trời rất nóng.",
+          "en": "It's very hot."
+        },
+        {
+          "text": "Hoy hace buen tiempo.",
+          "vi": "Hôm nay trời đẹp.",
+          "en": "The weather is nice today."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Hoy ",
+          "after": " frío.",
+          "answer": "hace",
+          "options": [
+            "hace",
+            "es",
+            "está"
+          ],
+          "vi": "Hôm nay trời lạnh.",
+          "en": "It's cold today."
+        },
+        {
+          "type": "cloze",
+          "before": "Hace ",
+          "after": " calor.",
+          "answer": "mucho",
+          "options": [
+            "mucho",
+            "muy"
+          ],
+          "vi": "Trời rất nóng.",
+          "en": "It's very hot."
+        },
+        {
+          "type": "order",
+          "text": "En verano hace mucho sol.",
+          "vi": "Mùa hè trời nắng nhiều.",
+          "en": "It's very sunny in summer."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.llueve-esta",
+      "title": {
+        "vi": "llueve, nieva, está nublado",
+        "en": "llueve, nieva, está nublado"
+      },
+      "pattern": "llueve / nieva (thời tiết là động từ) · está + nublado · estamos a + số + grados",
+      "explain": {
+        "vi": "Mưa và tuyết là động từ riêng: llueve (trời mưa), nieva (có tuyết), không dùng hace. Trời nhiều mây dùng estar: está nublado. Nhiệt độ: estamos a 30 grados.",
+        "en": "llueve / nieva are verbs; está nublado; estamos a ... grados."
+      },
+      "examples": [
+        {
+          "text": "En otoño llueve mucho.",
+          "vi": "Mùa thu mưa nhiều.",
+          "en": "It rains a lot in autumn."
+        },
+        {
+          "text": "Hoy está nublado.",
+          "vi": "Hôm nay trời nhiều mây.",
+          "en": "It's cloudy today."
+        },
+        {
+          "text": "Estamos a cinco grados.",
+          "vi": "Trời năm độ.",
+          "en": "It's five degrees."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "En Vietnam ",
+          "after": " mucho.",
+          "answer": "llueve",
+          "options": [
+            "llueve",
+            "hace lluvia"
+          ],
+          "vi": "Ở Việt Nam mưa nhiều.",
+          "en": "It rains a lot in Vietnam."
+        },
+        {
+          "type": "cloze",
+          "before": "Hoy ",
+          "after": " nublado.",
+          "answer": "está",
+          "options": [
+            "está",
+            "hace",
+            "es"
+          ],
+          "vi": "Hôm nay trời nhiều mây.",
+          "en": "It's cloudy today."
+        },
+        {
+          "type": "order",
+          "text": "En invierno nieva en Madrid.",
+          "vi": "Mùa đông Madrid có tuyết.",
+          "en": "It snows in Madrid in winter."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.estaciones",
+      "title": {
+        "vi": "Mùa và lý do: en verano, porque",
+        "en": "Seasons and reasons: en verano, porque"
+      },
+      "pattern": "en + mùa (không mạo từ) · ... porque ... · Creo que ...",
+      "explain": {
+        "vi": "Nói \"vào mùa ...\" dùng en + mùa: en verano. Giải thích lý do bằng porque (vì). Nêu ý kiến bằng creo que (tôi nghĩ rằng).",
+        "en": "en + season; porque for reasons; creo que for opinions."
+      },
+      "examples": [
+        {
+          "text": "En invierno llevo abrigo.",
+          "vi": "Mùa đông tôi mặc áo khoác.",
+          "en": "In winter I wear a coat."
+        },
+        {
+          "text": "Me gusta la primavera porque hace buen tiempo.",
+          "vi": "Tôi thích mùa xuân vì trời đẹp.",
+          "en": "I like spring because the weather is nice."
+        },
+        {
+          "text": "Creo que mañana hace sol.",
+          "vi": "Tôi nghĩ mai trời nắng.",
+          "en": "I think it will be sunny tomorrow."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": " verano hace calor.",
+          "answer": "En",
+          "options": [
+            "En",
+            "El"
+          ],
+          "vi": "Mùa hè trời nóng.",
+          "en": "It's hot in summer."
+        },
+        {
+          "type": "cloze",
+          "before": "No voy al parque ",
+          "after": " llueve.",
+          "answer": "porque",
+          "options": [
+            "porque",
+            "por qué"
+          ],
+          "vi": "Tôi không đi công viên vì trời mưa.",
+          "en": "I'm not going to the park because it's raining."
+        },
+        {
+          "type": "order",
+          "text": "Mi estación favorita es el otoño.",
+          "vi": "Mùa tôi thích nhất là mùa thu.",
+          "en": "My favourite season is autumn."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.a1.r.tiempo-dialogo",
+      "title": {
+        "vi": "Hội thoại: Gọi điện hỏi thời tiết",
+        "en": "Dialogue: A phone call about the weather"
+      },
+      "lines": [
+        {
+          "text": "Hola, Lan. ¿Qué tiempo hace en Hanói?",
+          "vi": "Chào Lan. Hà Nội thời tiết thế nào?",
+          "en": "Hi Lan. What's the weather like in Hanoi?",
+          "speaker": "Ana"
+        },
+        {
+          "text": "Hace mucho calor. Estamos a treinta y cinco grados.",
+          "vi": "Nóng lắm. Ba mươi lăm độ.",
+          "en": "It's very hot. Thirty-five degrees.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "¡Qué calor! Aquí en Madrid hace frío.",
+          "vi": "Nóng thế! Ở Madrid trời lạnh.",
+          "en": "So hot! Here in Madrid it's cold.",
+          "speaker": "Ana"
+        },
+        {
+          "text": "¿Llueve?",
+          "vi": "Có mưa không?",
+          "en": "Is it raining?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "No, pero está nublado. Llevo abrigo.",
+          "vi": "Không, nhưng trời nhiều mây. Mình mặc áo khoác.",
+          "en": "No, but it's cloudy. I'm wearing a coat.",
+          "speaker": "Ana"
+        },
+        {
+          "text": "Yo prefiero el invierno. No me gusta el calor.",
+          "vi": "Mình thích mùa đông hơn. Mình không thích nóng.",
+          "en": "I prefer winter. I don't like the heat.",
+          "speaker": "Lan"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Hà Nội bao nhiêu độ?",
+            "en": "How hot is Hanoi?"
+          },
+          "options": [
+            {
+              "vi": "25 độ",
+              "en": "25°"
+            },
+            {
+              "vi": "35 độ",
+              "en": "35°"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Madrid thời tiết thế nào?",
+            "en": "What is the weather in Madrid?"
+          },
+          "options": [
+            {
+              "vi": "Lạnh, nhiều mây",
+              "en": "Cold and cloudy"
+            },
+            {
+              "vi": "Nóng, nắng",
+              "en": "Hot and sunny"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.r.estaciones",
+      "title": {
+        "vi": "Bốn mùa ở Tây Ban Nha",
+        "en": "Seasons in Spain"
+      },
+      "lines": [
+        {
+          "text": "En España hay cuatro estaciones.",
+          "vi": "Ở Tây Ban Nha có bốn mùa.",
+          "en": "Spain has four seasons."
+        },
+        {
+          "text": "En verano hace mucho calor y mucho sol.",
+          "vi": "Mùa hè rất nóng và nắng nhiều.",
+          "en": "Summer is very hot and sunny."
+        },
+        {
+          "text": "En otoño llueve y hace viento.",
+          "vi": "Mùa thu có mưa và gió.",
+          "en": "In autumn it rains and is windy."
+        },
+        {
+          "text": "En invierno hace frío y en las montañas nieva.",
+          "vi": "Mùa đông lạnh, trên núi có tuyết.",
+          "en": "Winter is cold and it snows in the mountains."
+        },
+        {
+          "text": "Mi estación favorita es la primavera porque hace buen tiempo.",
+          "vi": "Mùa tôi thích nhất là mùa xuân vì thời tiết đẹp.",
+          "en": "My favourite season is spring because the weather is nice."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Mùa thu ở Tây Ban Nha thế nào?",
+            "en": "What is autumn like?"
+          },
+          "options": [
+            {
+              "vi": "Mưa và gió",
+              "en": "Rainy and windy"
+            },
+            {
+              "vi": "Rất nóng",
+              "en": "Very hot"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Người viết thích mùa nào nhất?",
+            "en": "Which season does the writer like most?"
+          },
+          "options": [
+            {
+              "vi": "Mùa hè",
+              "en": "Summer"
+            },
+            {
+              "vi": "Mùa xuân",
+              "en": "Spring"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
