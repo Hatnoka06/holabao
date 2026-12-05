@@ -68,3 +68,4 @@
 - Tiếng TBN B2 Unit 13–16 (di cư, xã hội, công nghệ, giao thông): needsReview.
 - Tiếng TBN B2 Unit 17–20 (nhà ở, thời trang, thể thao, nông thôn): needsReview.
 - Tiếng TBN B2 Unit 21–23 (lịch sử, địa lý, cảm xúc): needsReview.
+- Tiếng TBN B2 Unit 24–26 (tranh luận/bài luận, thành ngữ, thay đổi): needsReview.

@@ -1,0 +1,2824 @@
+{
+  "id": "es.b2.u24",
+  "lang": "es",
+  "level": "B2",
+  "unit": 24,
+  "title": {
+    "vi": "Tranh luận và bài luận",
+    "en": "Debate and essay writing"
+  },
+  "words": [
+    {
+      "id": "es.b2.contraargumento",
+      "conceptId": "es-b2-contraargumento",
+      "word": "contraargumento",
+      "vi": "phản luận",
+      "en": "counter-argument",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Prepara un contraargumento.",
+          "vi": "Chuẩn bị phản luận.",
+          "en": "Prepare a counter-argument."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.premisa",
+      "conceptId": "es-b2-premisa",
+      "word": "premisa",
+      "vi": "tiền đề",
+      "en": "premise",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La premisa es falsa.",
+          "vi": "Tiền đề sai.",
+          "en": "The premise is false."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.conclusion",
+      "conceptId": "es-b2-conclusion",
+      "word": "conclusión",
+      "vi": "kết luận",
+      "en": "conclusion",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Llegamos a una conclusión.",
+          "vi": "Chúng ta đi đến kết luận.",
+          "en": "We reached a conclusion."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.planteamiento",
+      "conceptId": "es-b2-planteamiento",
+      "word": "planteamiento",
+      "vi": "cách đặt vấn đề",
+      "en": "approach, framing",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tu planteamiento es original.",
+          "vi": "Cách đặt vấn đề của bạn mới.",
+          "en": "Your approach is original."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.enfoque",
+      "conceptId": "es-b2-enfoque",
+      "word": "enfoque",
+      "vi": "hướng tiếp cận",
+      "en": "focus, angle",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Cambió el enfoque.",
+          "vi": "Anh đổi hướng tiếp cận.",
+          "en": "He changed the angle."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.matiz",
+      "conceptId": "es-b2-matiz",
+      "word": "matiz",
+      "vi": "sắc thái",
+      "en": "nuance",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay un matiz importante.",
+          "vi": "Có một sắc thái quan trọng.",
+          "en": "There is an important nuance."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.objecion",
+      "conceptId": "es-b2-objecion",
+      "word": "objeción",
+      "vi": "sự phản đối",
+      "en": "objection",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "¿Alguna objeción?",
+          "vi": "Ai phản đối không?",
+          "en": "Any objections?"
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.replica",
+      "conceptId": "es-b2-replica",
+      "word": "réplica",
+      "vi": "lời đáp lại; bản sao",
+      "en": "rebuttal; replica",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tiene derecho a réplica.",
+          "vi": "Ông có quyền đáp lại.",
+          "en": "He has the right to reply."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.controversia",
+      "conceptId": "es-b2-controversia",
+      "word": "controversia",
+      "vi": "sự tranh cãi",
+      "en": "controversy",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La ley generó controversia.",
+          "vi": "Luật gây tranh cãi.",
+          "en": "The law caused controversy."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.dilema",
+      "conceptId": "es-b2-dilema",
+      "word": "dilema",
+      "vi": "thế tiến thoái lưỡng nan",
+      "en": "dilemma",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Estoy ante un dilema.",
+          "vi": "Tôi đang khó xử.",
+          "en": "I'm facing a dilemma."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.repercusion",
+      "conceptId": "es-b2-repercusion",
+      "word": "repercusión",
+      "vi": "hệ quả, tiếng vang",
+      "en": "repercussion",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tuvo gran repercusión.",
+          "vi": "Gây tiếng vang lớn.",
+          "en": "It had a big impact."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.factor",
+      "conceptId": "es-b2-factor",
+      "word": "factor",
+      "vi": "yếu tố",
+      "en": "factor",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El precio es un factor clave.",
+          "vi": "Giá là yếu tố then chốt.",
+          "en": "Price is a key factor."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.incidencia",
+      "conceptId": "es-b2-incidencia",
+      "word": "incidencia",
+      "vi": "tác động; tỷ lệ mắc",
+      "en": "incidence, effect",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tiene poca incidencia.",
+          "vi": "Ít tác động.",
+          "en": "It has little effect."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.indole",
+      "conceptId": "es-b2-indole",
+      "word": "índole",
+      "vi": "loại, bản chất",
+      "en": "nature, kind",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Son problemas de otra índole.",
+          "vi": "Vấn đề thuộc loại khác.",
+          "en": "They are problems of a different nature."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.ambito",
+      "conceptId": "es-b2-ambito",
+      "word": "ámbito",
+      "vi": "lĩnh vực, phạm vi",
+      "en": "field, sphere",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "En el ámbito laboral.",
+          "vi": "Trong lĩnh vực lao động.",
+          "en": "In the workplace sphere."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.aspecto",
+      "conceptId": "es-b2-aspecto",
+      "word": "aspecto",
+      "vi": "khía cạnh; dáng vẻ",
+      "en": "aspect; appearance",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Analizamos cada aspecto.",
+          "vi": "Ta phân tích từng khía cạnh.",
+          "en": "We analyse every aspect."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.cuestion",
+      "conceptId": "es-b2-cuestion",
+      "word": "cuestión",
+      "vi": "vấn đề",
+      "en": "issue, question",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es cuestión de tiempo.",
+          "vi": "Chỉ là vấn đề thời gian.",
+          "en": "It's a matter of time."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.criterio",
+      "conceptId": "es-b2-criterio",
+      "word": "criterio",
+      "vi": "tiêu chí; óc xét đoán",
+      "en": "criterion; judgement",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "¿Qué criterio usan?",
+          "vi": "Họ dùng tiêu chí gì?",
+          "en": "What criterion do they use?"
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.trasfondo",
+      "conceptId": "es-b2-trasfondo",
+      "word": "trasfondo",
+      "vi": "bối cảnh ngầm",
+      "en": "background, undercurrent",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El debate tiene un trasfondo político.",
+          "vi": "Cuộc tranh luận có yếu tố chính trị ngầm.",
+          "en": "The debate has a political undercurrent."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.contexto",
+      "conceptId": "es-b2-contexto",
+      "word": "contexto",
+      "vi": "bối cảnh",
+      "en": "context",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay que ver el contexto.",
+          "vi": "Phải xét bối cảnh.",
+          "en": "You have to look at the context."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.evidencia",
+      "conceptId": "es-b2-evidencia",
+      "word": "evidencia",
+      "vi": "bằng chứng rõ ràng",
+      "en": "evidence",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No hay evidencia científica.",
+          "vi": "Không có bằng chứng khoa học.",
+          "en": "There's no scientific evidence."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.sostener",
+      "conceptId": "es-b2-sostener",
+      "word": "sostener",
+      "vi": "chủ trương; đỡ",
+      "en": "to maintain; to hold",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Sostiene que es inútil.",
+          "vi": "Ông cho rằng vô ích.",
+          "en": "He maintains that it is useless."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "sostengo",
+          "sostienes",
+          "sostiene",
+          "sostenemos",
+          "sostenéis",
+          "sostienen"
+        ],
+        "indefinido": [
+          "sostuve",
+          "sostuviste",
+          "sostuvo",
+          "sostuvimos",
+          "sostuvisteis",
+          "sostuvieron"
+        ],
+        "imperfecto": [
+          "sostenía",
+          "sostenías",
+          "sostenía",
+          "sosteníamos",
+          "sosteníais",
+          "sostenían"
+        ],
+        "perfecto": [
+          "he sostenido",
+          "has sostenido",
+          "ha sostenido",
+          "hemos sostenido",
+          "habéis sostenido",
+          "han sostenido"
+        ],
+        "futuro": [
+          "sostendré",
+          "sostendrás",
+          "sostendrá",
+          "sostendremos",
+          "sostendréis",
+          "sostendrán"
+        ],
+        "condicional": [
+          "sostendría",
+          "sostendrías",
+          "sostendría",
+          "sostendríamos",
+          "sostendríais",
+          "sostendrían"
+        ],
+        "subjuntivo": [
+          "sostenga",
+          "sostengas",
+          "sostenga",
+          "sostengamos",
+          "sostengáis",
+          "sostengan"
+        ],
+        "imperfecto de subjuntivo": [
+          "sostuviera",
+          "sostuvieras",
+          "sostuviera",
+          "sostuviéramos",
+          "sostuvierais",
+          "sostuvieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera sostenido",
+          "hubieras sostenido",
+          "hubiera sostenido",
+          "hubiéramos sostenido",
+          "hubierais sostenido",
+          "hubieran sostenido"
+        ],
+        "condicional compuesto": [
+          "habría sostenido",
+          "habrías sostenido",
+          "habría sostenido",
+          "habríamos sostenido",
+          "habríais sostenido",
+          "habrían sostenido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.rebatir",
+      "conceptId": "es-b2-rebatir",
+      "word": "rebatir",
+      "vi": "bẻ lại",
+      "en": "to rebut",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Rebatió cada argumento.",
+          "vi": "Cô bẻ từng lý lẽ.",
+          "en": "She rebutted every argument."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "rebato",
+          "rebates",
+          "rebate",
+          "rebatimos",
+          "rebatís",
+          "rebaten"
+        ],
+        "indefinido": [
+          "rebatí",
+          "rebatiste",
+          "rebatió",
+          "rebatimos",
+          "rebatisteis",
+          "rebatieron"
+        ],
+        "imperfecto": [
+          "rebatía",
+          "rebatías",
+          "rebatía",
+          "rebatíamos",
+          "rebatíais",
+          "rebatían"
+        ],
+        "perfecto": [
+          "he rebatido",
+          "has rebatido",
+          "ha rebatido",
+          "hemos rebatido",
+          "habéis rebatido",
+          "han rebatido"
+        ],
+        "futuro": [
+          "rebatiré",
+          "rebatirás",
+          "rebatirá",
+          "rebatiremos",
+          "rebatiréis",
+          "rebatirán"
+        ],
+        "condicional": [
+          "rebatiría",
+          "rebatirías",
+          "rebatiría",
+          "rebatiríamos",
+          "rebatiríais",
+          "rebatirían"
+        ],
+        "subjuntivo": [
+          "rebata",
+          "rebatas",
+          "rebata",
+          "rebatamos",
+          "rebatáis",
+          "rebatan"
+        ],
+        "imperfecto de subjuntivo": [
+          "rebatiera",
+          "rebatieras",
+          "rebatiera",
+          "rebatiéramos",
+          "rebatierais",
+          "rebatieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera rebatido",
+          "hubieras rebatido",
+          "hubiera rebatido",
+          "hubiéramos rebatido",
+          "hubierais rebatido",
+          "hubieran rebatido"
+        ],
+        "condicional compuesto": [
+          "habría rebatido",
+          "habrías rebatido",
+          "habría rebatido",
+          "habríamos rebatido",
+          "habríais rebatido",
+          "habrían rebatido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.cuestionar",
+      "conceptId": "es-b2-cuestionar",
+      "word": "cuestionar",
+      "vi": "đặt nghi vấn",
+      "en": "to question",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Cuestionan los datos.",
+          "vi": "Họ nghi ngờ số liệu.",
+          "en": "They question the figures."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "cuestiono",
+          "cuestionas",
+          "cuestiona",
+          "cuestionamos",
+          "cuestionáis",
+          "cuestionan"
+        ],
+        "indefinido": [
+          "cuestioné",
+          "cuestionaste",
+          "cuestionó",
+          "cuestionamos",
+          "cuestionasteis",
+          "cuestionaron"
+        ],
+        "imperfecto": [
+          "cuestionaba",
+          "cuestionabas",
+          "cuestionaba",
+          "cuestionábamos",
+          "cuestionabais",
+          "cuestionaban"
+        ],
+        "perfecto": [
+          "he cuestionado",
+          "has cuestionado",
+          "ha cuestionado",
+          "hemos cuestionado",
+          "habéis cuestionado",
+          "han cuestionado"
+        ],
+        "futuro": [
+          "cuestionaré",
+          "cuestionarás",
+          "cuestionará",
+          "cuestionaremos",
+          "cuestionaréis",
+          "cuestionarán"
+        ],
+        "condicional": [
+          "cuestionaría",
+          "cuestionarías",
+          "cuestionaría",
+          "cuestionaríamos",
+          "cuestionaríais",
+          "cuestionarían"
+        ],
+        "subjuntivo": [
+          "cuestione",
+          "cuestiones",
+          "cuestione",
+          "cuestionemos",
+          "cuestionéis",
+          "cuestionen"
+        ],
+        "imperfecto de subjuntivo": [
+          "cuestionara",
+          "cuestionaras",
+          "cuestionara",
+          "cuestionáramos",
+          "cuestionarais",
+          "cuestionaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera cuestionado",
+          "hubieras cuestionado",
+          "hubiera cuestionado",
+          "hubiéramos cuestionado",
+          "hubierais cuestionado",
+          "hubieran cuestionado"
+        ],
+        "condicional compuesto": [
+          "habría cuestionado",
+          "habrías cuestionado",
+          "habría cuestionado",
+          "habríamos cuestionado",
+          "habríais cuestionado",
+          "habrían cuestionado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.replicar",
+      "conceptId": "es-b2-replicar",
+      "word": "replicar",
+      "vi": "đáp trả",
+      "en": "to reply, retort",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Replicó con calma.",
+          "vi": "Anh đáp điềm tĩnh.",
+          "en": "He replied calmly."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "replico",
+          "replicas",
+          "replica",
+          "replicamos",
+          "replicáis",
+          "replican"
+        ],
+        "indefinido": [
+          "repliqué",
+          "replicaste",
+          "replicó",
+          "replicamos",
+          "replicasteis",
+          "replicaron"
+        ],
+        "imperfecto": [
+          "replicaba",
+          "replicabas",
+          "replicaba",
+          "replicábamos",
+          "replicabais",
+          "replicaban"
+        ],
+        "perfecto": [
+          "he replicado",
+          "has replicado",
+          "ha replicado",
+          "hemos replicado",
+          "habéis replicado",
+          "han replicado"
+        ],
+        "futuro": [
+          "replicaré",
+          "replicarás",
+          "replicará",
+          "replicaremos",
+          "replicaréis",
+          "replicarán"
+        ],
+        "condicional": [
+          "replicaría",
+          "replicarías",
+          "replicaría",
+          "replicaríamos",
+          "replicaríais",
+          "replicarían"
+        ],
+        "subjuntivo": [
+          "replique",
+          "repliques",
+          "replique",
+          "repliquemos",
+          "repliquéis",
+          "repliquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "replicara",
+          "replicaras",
+          "replicara",
+          "replicáramos",
+          "replicarais",
+          "replicaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera replicado",
+          "hubieras replicado",
+          "hubiera replicado",
+          "hubiéramos replicado",
+          "hubierais replicado",
+          "hubieran replicado"
+        ],
+        "condicional compuesto": [
+          "habría replicado",
+          "habrías replicado",
+          "habría replicado",
+          "habríamos replicado",
+          "habríais replicado",
+          "habrían replicado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.objetar",
+      "conceptId": "es-b2-objetar",
+      "word": "objetar",
+      "vi": "phản bác",
+      "en": "to object",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No tengo nada que objetar.",
+          "vi": "Tôi không có gì phản đối.",
+          "en": "I have no objection."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "objeto",
+          "objetas",
+          "objeta",
+          "objetamos",
+          "objetáis",
+          "objetan"
+        ],
+        "indefinido": [
+          "objeté",
+          "objetaste",
+          "objetó",
+          "objetamos",
+          "objetasteis",
+          "objetaron"
+        ],
+        "imperfecto": [
+          "objetaba",
+          "objetabas",
+          "objetaba",
+          "objetábamos",
+          "objetabais",
+          "objetaban"
+        ],
+        "perfecto": [
+          "he objetado",
+          "has objetado",
+          "ha objetado",
+          "hemos objetado",
+          "habéis objetado",
+          "han objetado"
+        ],
+        "futuro": [
+          "objetaré",
+          "objetarás",
+          "objetará",
+          "objetaremos",
+          "objetaréis",
+          "objetarán"
+        ],
+        "condicional": [
+          "objetaría",
+          "objetarías",
+          "objetaría",
+          "objetaríamos",
+          "objetaríais",
+          "objetarían"
+        ],
+        "subjuntivo": [
+          "objete",
+          "objetes",
+          "objete",
+          "objetemos",
+          "objetéis",
+          "objeten"
+        ],
+        "imperfecto de subjuntivo": [
+          "objetara",
+          "objetaras",
+          "objetara",
+          "objetáramos",
+          "objetarais",
+          "objetaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera objetado",
+          "hubieras objetado",
+          "hubiera objetado",
+          "hubiéramos objetado",
+          "hubierais objetado",
+          "hubieran objetado"
+        ],
+        "condicional compuesto": [
+          "habría objetado",
+          "habrías objetado",
+          "habría objetado",
+          "habríamos objetado",
+          "habríais objetado",
+          "habrían objetado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.matizar",
+      "conceptId": "es-b2-matizar",
+      "word": "matizar",
+      "vi": "nói rõ thêm sắc thái",
+      "en": "to qualify, nuance",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Quisiera matizar una idea.",
+          "vi": "Tôi muốn nói rõ một ý.",
+          "en": "I'd like to qualify one point."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "matizo",
+          "matizas",
+          "matiza",
+          "matizamos",
+          "matizáis",
+          "matizan"
+        ],
+        "indefinido": [
+          "maticé",
+          "matizaste",
+          "matizó",
+          "matizamos",
+          "matizasteis",
+          "matizaron"
+        ],
+        "imperfecto": [
+          "matizaba",
+          "matizabas",
+          "matizaba",
+          "matizábamos",
+          "matizabais",
+          "matizaban"
+        ],
+        "perfecto": [
+          "he matizado",
+          "has matizado",
+          "ha matizado",
+          "hemos matizado",
+          "habéis matizado",
+          "han matizado"
+        ],
+        "futuro": [
+          "matizaré",
+          "matizarás",
+          "matizará",
+          "matizaremos",
+          "matizaréis",
+          "matizarán"
+        ],
+        "condicional": [
+          "matizaría",
+          "matizarías",
+          "matizaría",
+          "matizaríamos",
+          "matizaríais",
+          "matizarían"
+        ],
+        "subjuntivo": [
+          "matice",
+          "matices",
+          "matice",
+          "maticemos",
+          "maticéis",
+          "maticen"
+        ],
+        "imperfecto de subjuntivo": [
+          "matizara",
+          "matizaras",
+          "matizara",
+          "matizáramos",
+          "matizarais",
+          "matizaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera matizado",
+          "hubieras matizado",
+          "hubiera matizado",
+          "hubiéramos matizado",
+          "hubierais matizado",
+          "hubieran matizado"
+        ],
+        "condicional compuesto": [
+          "habría matizado",
+          "habrías matizado",
+          "habría matizado",
+          "habríamos matizado",
+          "habríais matizado",
+          "habrían matizado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.puntualizar",
+      "conceptId": "es-b2-puntualizar",
+      "word": "puntualizar",
+      "vi": "nêu cụ thể, đính chính",
+      "en": "to clarify a point",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Déjame puntualizar algo.",
+          "vi": "Để tôi nói rõ một điều.",
+          "en": "Let me clarify something."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "puntualizo",
+          "puntualizas",
+          "puntualiza",
+          "puntualizamos",
+          "puntualizáis",
+          "puntualizan"
+        ],
+        "indefinido": [
+          "puntualicé",
+          "puntualizaste",
+          "puntualizó",
+          "puntualizamos",
+          "puntualizasteis",
+          "puntualizaron"
+        ],
+        "imperfecto": [
+          "puntualizaba",
+          "puntualizabas",
+          "puntualizaba",
+          "puntualizábamos",
+          "puntualizabais",
+          "puntualizaban"
+        ],
+        "perfecto": [
+          "he puntualizado",
+          "has puntualizado",
+          "ha puntualizado",
+          "hemos puntualizado",
+          "habéis puntualizado",
+          "han puntualizado"
+        ],
+        "futuro": [
+          "puntualizaré",
+          "puntualizarás",
+          "puntualizará",
+          "puntualizaremos",
+          "puntualizaréis",
+          "puntualizarán"
+        ],
+        "condicional": [
+          "puntualizaría",
+          "puntualizarías",
+          "puntualizaría",
+          "puntualizaríamos",
+          "puntualizaríais",
+          "puntualizarían"
+        ],
+        "subjuntivo": [
+          "puntualice",
+          "puntualices",
+          "puntualice",
+          "puntualicemos",
+          "puntualicéis",
+          "puntualicen"
+        ],
+        "imperfecto de subjuntivo": [
+          "puntualizara",
+          "puntualizaras",
+          "puntualizara",
+          "puntualizáramos",
+          "puntualizarais",
+          "puntualizaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera puntualizado",
+          "hubieras puntualizado",
+          "hubiera puntualizado",
+          "hubiéramos puntualizado",
+          "hubierais puntualizado",
+          "hubieran puntualizado"
+        ],
+        "condicional compuesto": [
+          "habría puntualizado",
+          "habrías puntualizado",
+          "habría puntualizado",
+          "habríamos puntualizado",
+          "habríais puntualizado",
+          "habrían puntualizado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.recalcar",
+      "conceptId": "es-b2-recalcar",
+      "word": "recalcar",
+      "vi": "nhấn mạnh",
+      "en": "to stress",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Recalcó que es urgente.",
+          "vi": "Bà nhấn mạnh là gấp.",
+          "en": "She stressed it was urgent."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "recalco",
+          "recalcas",
+          "recalca",
+          "recalcamos",
+          "recalcáis",
+          "recalcan"
+        ],
+        "indefinido": [
+          "recalqué",
+          "recalcaste",
+          "recalcó",
+          "recalcamos",
+          "recalcasteis",
+          "recalcaron"
+        ],
+        "imperfecto": [
+          "recalcaba",
+          "recalcabas",
+          "recalcaba",
+          "recalcábamos",
+          "recalcabais",
+          "recalcaban"
+        ],
+        "perfecto": [
+          "he recalcado",
+          "has recalcado",
+          "ha recalcado",
+          "hemos recalcado",
+          "habéis recalcado",
+          "han recalcado"
+        ],
+        "futuro": [
+          "recalcaré",
+          "recalcarás",
+          "recalcará",
+          "recalcaremos",
+          "recalcaréis",
+          "recalcarán"
+        ],
+        "condicional": [
+          "recalcaría",
+          "recalcarías",
+          "recalcaría",
+          "recalcaríamos",
+          "recalcaríais",
+          "recalcarían"
+        ],
+        "subjuntivo": [
+          "recalque",
+          "recalques",
+          "recalque",
+          "recalquemos",
+          "recalquéis",
+          "recalquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "recalcara",
+          "recalcaras",
+          "recalcara",
+          "recalcáramos",
+          "recalcarais",
+          "recalcaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera recalcado",
+          "hubieras recalcado",
+          "hubiera recalcado",
+          "hubiéramos recalcado",
+          "hubierais recalcado",
+          "hubieran recalcado"
+        ],
+        "condicional compuesto": [
+          "habría recalcado",
+          "habrías recalcado",
+          "habría recalcado",
+          "habríamos recalcado",
+          "habríais recalcado",
+          "habrían recalcado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.insinuar",
+      "conceptId": "es-b2-insinuar",
+      "word": "insinuar",
+      "vi": "ám chỉ",
+      "en": "to hint, insinuate",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "¿Qué insinúas?",
+          "vi": "Bạn ám chỉ gì?",
+          "en": "What are you hinting at?"
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "insinuo",
+          "insinuas",
+          "insinua",
+          "insinuamos",
+          "insinuáis",
+          "insinuan"
+        ],
+        "indefinido": [
+          "insinué",
+          "insinuaste",
+          "insinuó",
+          "insinuamos",
+          "insinuasteis",
+          "insinuaron"
+        ],
+        "imperfecto": [
+          "insinuaba",
+          "insinuabas",
+          "insinuaba",
+          "insinuábamos",
+          "insinuabais",
+          "insinuaban"
+        ],
+        "perfecto": [
+          "he insinuado",
+          "has insinuado",
+          "ha insinuado",
+          "hemos insinuado",
+          "habéis insinuado",
+          "han insinuado"
+        ],
+        "futuro": [
+          "insinuaré",
+          "insinuarás",
+          "insinuará",
+          "insinuaremos",
+          "insinuaréis",
+          "insinuarán"
+        ],
+        "condicional": [
+          "insinuaría",
+          "insinuarías",
+          "insinuaría",
+          "insinuaríamos",
+          "insinuaríais",
+          "insinuarían"
+        ],
+        "subjuntivo": [
+          "insinue",
+          "insinues",
+          "insinue",
+          "insinuemos",
+          "insinuéis",
+          "insinuen"
+        ],
+        "imperfecto de subjuntivo": [
+          "insinuara",
+          "insinuaras",
+          "insinuara",
+          "insinuáramos",
+          "insinuarais",
+          "insinuaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera insinuado",
+          "hubieras insinuado",
+          "hubiera insinuado",
+          "hubiéramos insinuado",
+          "hubierais insinuado",
+          "hubieran insinuado"
+        ],
+        "condicional compuesto": [
+          "habría insinuado",
+          "habrías insinuado",
+          "habría insinuado",
+          "habríamos insinuado",
+          "habríais insinuado",
+          "habrían insinuado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.alegar",
+      "conceptId": "es-b2-alegar",
+      "word": "alegar",
+      "vi": "viện lý",
+      "en": "to claim, allege",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Alegó falta de tiempo.",
+          "vi": "Anh viện cớ thiếu thời gian.",
+          "en": "He pleaded lack of time."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "alego",
+          "alegas",
+          "alega",
+          "alegamos",
+          "alegáis",
+          "alegan"
+        ],
+        "indefinido": [
+          "alegué",
+          "alegaste",
+          "alegó",
+          "alegamos",
+          "alegasteis",
+          "alegaron"
+        ],
+        "imperfecto": [
+          "alegaba",
+          "alegabas",
+          "alegaba",
+          "alegábamos",
+          "alegabais",
+          "alegaban"
+        ],
+        "perfecto": [
+          "he alegado",
+          "has alegado",
+          "ha alegado",
+          "hemos alegado",
+          "habéis alegado",
+          "han alegado"
+        ],
+        "futuro": [
+          "alegaré",
+          "alegarás",
+          "alegará",
+          "alegaremos",
+          "alegaréis",
+          "alegarán"
+        ],
+        "condicional": [
+          "alegaría",
+          "alegarías",
+          "alegaría",
+          "alegaríamos",
+          "alegaríais",
+          "alegarían"
+        ],
+        "subjuntivo": [
+          "alegue",
+          "alegues",
+          "alegue",
+          "aleguemos",
+          "aleguéis",
+          "aleguen"
+        ],
+        "imperfecto de subjuntivo": [
+          "alegara",
+          "alegaras",
+          "alegara",
+          "alegáramos",
+          "alegarais",
+          "alegaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera alegado",
+          "hubieras alegado",
+          "hubiera alegado",
+          "hubiéramos alegado",
+          "hubierais alegado",
+          "hubieran alegado"
+        ],
+        "condicional compuesto": [
+          "habría alegado",
+          "habrías alegado",
+          "habría alegado",
+          "habríamos alegado",
+          "habríais alegado",
+          "habrían alegado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.aducir",
+      "conceptId": "es-b2-aducir",
+      "word": "aducir",
+      "vi": "đưa ra làm lý lẽ",
+      "en": "to adduce",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Adujo razones personales.",
+          "vi": "Cô nêu lý do cá nhân.",
+          "en": "She cited personal reasons."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "aduzco",
+          "aduces",
+          "aduce",
+          "aducimos",
+          "aducís",
+          "aducen"
+        ],
+        "indefinido": [
+          "aducí",
+          "aduciste",
+          "adució",
+          "aducimos",
+          "aducisteis",
+          "aducieron"
+        ],
+        "imperfecto": [
+          "aducía",
+          "aducías",
+          "aducía",
+          "aducíamos",
+          "aducíais",
+          "aducían"
+        ],
+        "perfecto": [
+          "he aducido",
+          "has aducido",
+          "ha aducido",
+          "hemos aducido",
+          "habéis aducido",
+          "han aducido"
+        ],
+        "futuro": [
+          "aduciré",
+          "aducirás",
+          "aducirá",
+          "aduciremos",
+          "aduciréis",
+          "aducirán"
+        ],
+        "condicional": [
+          "aduciría",
+          "aducirías",
+          "aduciría",
+          "aduciríamos",
+          "aduciríais",
+          "aducirían"
+        ],
+        "subjuntivo": [
+          "aduzca",
+          "aduzcas",
+          "aduzca",
+          "aduzcamos",
+          "aduzcáis",
+          "aduzcan"
+        ],
+        "imperfecto de subjuntivo": [
+          "aduciera",
+          "aducieras",
+          "aduciera",
+          "aduciéramos",
+          "aducierais",
+          "aducieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera aducido",
+          "hubieras aducido",
+          "hubiera aducido",
+          "hubiéramos aducido",
+          "hubierais aducido",
+          "hubieran aducido"
+        ],
+        "condicional compuesto": [
+          "habría aducido",
+          "habrías aducido",
+          "habría aducido",
+          "habríamos aducido",
+          "habríais aducido",
+          "habrían aducido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.discrepar",
+      "conceptId": "es-b2-discrepar",
+      "word": "discrepar",
+      "vi": "bất đồng",
+      "en": "to disagree",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Discrepo de esa opinión.",
+          "vi": "Tôi không đồng tình ý đó.",
+          "en": "I disagree with that view."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "discrepo",
+          "discrepas",
+          "discrepa",
+          "discrepamos",
+          "discrepáis",
+          "discrepan"
+        ],
+        "indefinido": [
+          "discrepé",
+          "discrepaste",
+          "discrepó",
+          "discrepamos",
+          "discrepasteis",
+          "discreparon"
+        ],
+        "imperfecto": [
+          "discrepaba",
+          "discrepabas",
+          "discrepaba",
+          "discrepábamos",
+          "discrepabais",
+          "discrepaban"
+        ],
+        "perfecto": [
+          "he discrepado",
+          "has discrepado",
+          "ha discrepado",
+          "hemos discrepado",
+          "habéis discrepado",
+          "han discrepado"
+        ],
+        "futuro": [
+          "discreparé",
+          "discreparás",
+          "discrepará",
+          "discreparemos",
+          "discreparéis",
+          "discreparán"
+        ],
+        "condicional": [
+          "discreparía",
+          "discreparías",
+          "discreparía",
+          "discreparíamos",
+          "discreparíais",
+          "discreparían"
+        ],
+        "subjuntivo": [
+          "discrepe",
+          "discrepes",
+          "discrepe",
+          "discrepemos",
+          "discrepéis",
+          "discrepen"
+        ],
+        "imperfecto de subjuntivo": [
+          "discrepara",
+          "discreparas",
+          "discrepara",
+          "discrepáramos",
+          "discreparais",
+          "discreparan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera discrepado",
+          "hubieras discrepado",
+          "hubiera discrepado",
+          "hubiéramos discrepado",
+          "hubierais discrepado",
+          "hubieran discrepado"
+        ],
+        "condicional compuesto": [
+          "habría discrepado",
+          "habrías discrepado",
+          "habría discrepado",
+          "habríamos discrepado",
+          "habríais discrepado",
+          "habrían discrepado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.coincidir",
+      "conceptId": "es-b2-coincidir",
+      "word": "coincidir",
+      "vi": "đồng ý; trùng",
+      "en": "to agree; to coincide",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Coincido contigo.",
+          "vi": "Tôi cùng ý bạn.",
+          "en": "I agree with you."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "coincido",
+          "coincides",
+          "coincide",
+          "coincidimos",
+          "coincidís",
+          "coinciden"
+        ],
+        "indefinido": [
+          "coincidí",
+          "coincidiste",
+          "coincidió",
+          "coincidimos",
+          "coincidisteis",
+          "coincidieron"
+        ],
+        "imperfecto": [
+          "coincidía",
+          "coincidías",
+          "coincidía",
+          "coincidíamos",
+          "coincidíais",
+          "coincidían"
+        ],
+        "perfecto": [
+          "he coincidido",
+          "has coincidido",
+          "ha coincidido",
+          "hemos coincidido",
+          "habéis coincidido",
+          "han coincidido"
+        ],
+        "futuro": [
+          "coincidiré",
+          "coincidirás",
+          "coincidirá",
+          "coincidiremos",
+          "coincidiréis",
+          "coincidirán"
+        ],
+        "condicional": [
+          "coincidiría",
+          "coincidirías",
+          "coincidiría",
+          "coincidiríamos",
+          "coincidiríais",
+          "coincidirían"
+        ],
+        "subjuntivo": [
+          "coincida",
+          "coincidas",
+          "coincida",
+          "coincidamos",
+          "coincidáis",
+          "coincidan"
+        ],
+        "imperfecto de subjuntivo": [
+          "coincidiera",
+          "coincidieras",
+          "coincidiera",
+          "coincidiéramos",
+          "coincidierais",
+          "coincidieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera coincidido",
+          "hubieras coincidido",
+          "hubiera coincidido",
+          "hubiéramos coincidido",
+          "hubierais coincidido",
+          "hubieran coincidido"
+        ],
+        "condicional compuesto": [
+          "habría coincidido",
+          "habrías coincidido",
+          "habría coincidido",
+          "habríamos coincidido",
+          "habríais coincidido",
+          "habrían coincidido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.persuadir",
+      "conceptId": "es-b2-persuadir",
+      "word": "persuadir",
+      "vi": "thuyết phục",
+      "en": "to persuade",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Quiere persuadir al lector.",
+          "vi": "Muốn thuyết phục người đọc.",
+          "en": "It aims to persuade the reader."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "persuado",
+          "persuades",
+          "persuade",
+          "persuadimos",
+          "persuadís",
+          "persuaden"
+        ],
+        "indefinido": [
+          "persuadí",
+          "persuadiste",
+          "persuadió",
+          "persuadimos",
+          "persuadisteis",
+          "persuadieron"
+        ],
+        "imperfecto": [
+          "persuadía",
+          "persuadías",
+          "persuadía",
+          "persuadíamos",
+          "persuadíais",
+          "persuadían"
+        ],
+        "perfecto": [
+          "he persuadido",
+          "has persuadido",
+          "ha persuadido",
+          "hemos persuadido",
+          "habéis persuadido",
+          "han persuadido"
+        ],
+        "futuro": [
+          "persuadiré",
+          "persuadirás",
+          "persuadirá",
+          "persuadiremos",
+          "persuadiréis",
+          "persuadirán"
+        ],
+        "condicional": [
+          "persuadiría",
+          "persuadirías",
+          "persuadiría",
+          "persuadiríamos",
+          "persuadiríais",
+          "persuadirían"
+        ],
+        "subjuntivo": [
+          "persuada",
+          "persuadas",
+          "persuada",
+          "persuadamos",
+          "persuadáis",
+          "persuadan"
+        ],
+        "imperfecto de subjuntivo": [
+          "persuadiera",
+          "persuadieras",
+          "persuadiera",
+          "persuadiéramos",
+          "persuadierais",
+          "persuadieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera persuadido",
+          "hubieras persuadido",
+          "hubiera persuadido",
+          "hubiéramos persuadido",
+          "hubierais persuadido",
+          "hubieran persuadido"
+        ],
+        "condicional compuesto": [
+          "habría persuadido",
+          "habrías persuadido",
+          "habría persuadido",
+          "habríamos persuadido",
+          "habríais persuadido",
+          "habrían persuadido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.sopesar",
+      "conceptId": "es-b2-sopesar",
+      "word": "sopesar",
+      "vi": "cân nhắc",
+      "en": "to weigh up",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay que sopesar las opciones.",
+          "vi": "Phải cân nhắc phương án.",
+          "en": "We have to weigh up the options."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "sopeso",
+          "sopesas",
+          "sopesa",
+          "sopesamos",
+          "sopesáis",
+          "sopesan"
+        ],
+        "indefinido": [
+          "sopesé",
+          "sopesaste",
+          "sopesó",
+          "sopesamos",
+          "sopesasteis",
+          "sopesaron"
+        ],
+        "imperfecto": [
+          "sopesaba",
+          "sopesabas",
+          "sopesaba",
+          "sopesábamos",
+          "sopesabais",
+          "sopesaban"
+        ],
+        "perfecto": [
+          "he sopesado",
+          "has sopesado",
+          "ha sopesado",
+          "hemos sopesado",
+          "habéis sopesado",
+          "han sopesado"
+        ],
+        "futuro": [
+          "sopesaré",
+          "sopesarás",
+          "sopesará",
+          "sopesaremos",
+          "sopesaréis",
+          "sopesarán"
+        ],
+        "condicional": [
+          "sopesaría",
+          "sopesarías",
+          "sopesaría",
+          "sopesaríamos",
+          "sopesaríais",
+          "sopesarían"
+        ],
+        "subjuntivo": [
+          "sopese",
+          "sopeses",
+          "sopese",
+          "sopesemos",
+          "sopeséis",
+          "sopesen"
+        ],
+        "imperfecto de subjuntivo": [
+          "sopesara",
+          "sopesaras",
+          "sopesara",
+          "sopesáramos",
+          "sopesarais",
+          "sopesaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera sopesado",
+          "hubieras sopesado",
+          "hubiera sopesado",
+          "hubiéramos sopesado",
+          "hubierais sopesado",
+          "hubieran sopesado"
+        ],
+        "condicional compuesto": [
+          "habría sopesado",
+          "habrías sopesado",
+          "habría sopesado",
+          "habríamos sopesado",
+          "habríais sopesado",
+          "habrían sopesado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.valorar",
+      "conceptId": "es-b2-valorar",
+      "word": "valorar",
+      "vi": "đánh giá, trân trọng",
+      "en": "to assess, value",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Valoran la experiencia.",
+          "vi": "Họ coi trọng kinh nghiệm.",
+          "en": "They value experience."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "valoro",
+          "valoras",
+          "valora",
+          "valoramos",
+          "valoráis",
+          "valoran"
+        ],
+        "indefinido": [
+          "valoré",
+          "valoraste",
+          "valoró",
+          "valoramos",
+          "valorasteis",
+          "valoraron"
+        ],
+        "imperfecto": [
+          "valoraba",
+          "valorabas",
+          "valoraba",
+          "valorábamos",
+          "valorabais",
+          "valoraban"
+        ],
+        "perfecto": [
+          "he valorado",
+          "has valorado",
+          "ha valorado",
+          "hemos valorado",
+          "habéis valorado",
+          "han valorado"
+        ],
+        "futuro": [
+          "valoraré",
+          "valorarás",
+          "valorará",
+          "valoraremos",
+          "valoraréis",
+          "valorarán"
+        ],
+        "condicional": [
+          "valoraría",
+          "valorarías",
+          "valoraría",
+          "valoraríamos",
+          "valoraríais",
+          "valorarían"
+        ],
+        "subjuntivo": [
+          "valore",
+          "valores",
+          "valore",
+          "valoremos",
+          "valoréis",
+          "valoren"
+        ],
+        "imperfecto de subjuntivo": [
+          "valorara",
+          "valoraras",
+          "valorara",
+          "valoráramos",
+          "valorarais",
+          "valoraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera valorado",
+          "hubieras valorado",
+          "hubiera valorado",
+          "hubiéramos valorado",
+          "hubierais valorado",
+          "hubieran valorado"
+        ],
+        "condicional compuesto": [
+          "habría valorado",
+          "habrías valorado",
+          "habría valorado",
+          "habríamos valorado",
+          "habríais valorado",
+          "habrían valorado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.concluir",
+      "conceptId": "es-b2-concluir",
+      "word": "concluir",
+      "vi": "kết luận; kết thúc",
+      "en": "to conclude",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Concluyo que es viable.",
+          "vi": "Tôi kết luận là khả thi.",
+          "en": "I conclude it is feasible."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "concluyo",
+          "concluyes",
+          "concluye",
+          "concluimos",
+          "concluís",
+          "concluyen"
+        ],
+        "indefinido": [
+          "concluí",
+          "concluiste",
+          "concluyó",
+          "concluimos",
+          "concluisteis",
+          "concluyeron"
+        ],
+        "imperfecto": [
+          "concluía",
+          "concluías",
+          "concluía",
+          "concluíamos",
+          "concluíais",
+          "concluían"
+        ],
+        "perfecto": [
+          "he concluido",
+          "has concluido",
+          "ha concluido",
+          "hemos concluido",
+          "habéis concluido",
+          "han concluido"
+        ],
+        "futuro": [
+          "concluiré",
+          "concluirás",
+          "concluirá",
+          "concluiremos",
+          "concluiréis",
+          "concluirán"
+        ],
+        "condicional": [
+          "concluiría",
+          "concluirías",
+          "concluiría",
+          "concluiríamos",
+          "concluiríais",
+          "concluirían"
+        ],
+        "subjuntivo": [
+          "concluya",
+          "concluyas",
+          "concluya",
+          "concluyamos",
+          "concluyáis",
+          "concluyan"
+        ],
+        "imperfecto de subjuntivo": [
+          "concluyera",
+          "concluyeras",
+          "concluyera",
+          "concluyéramos",
+          "concluyerais",
+          "concluyeran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera concluido",
+          "hubieras concluido",
+          "hubiera concluido",
+          "hubiéramos concluido",
+          "hubierais concluido",
+          "hubieran concluido"
+        ],
+        "condicional compuesto": [
+          "habría concluido",
+          "habrías concluido",
+          "habría concluido",
+          "habríamos concluido",
+          "habríais concluido",
+          "habrían concluido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.ejemplificar",
+      "conceptId": "es-b2-ejemplificar",
+      "word": "ejemplificar",
+      "vi": "nêu ví dụ minh họa",
+      "en": "to exemplify",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Este caso ejemplifica el problema.",
+          "vi": "Trường hợp này minh họa vấn đề.",
+          "en": "This case exemplifies the problem."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "ejemplifico",
+          "ejemplificas",
+          "ejemplifica",
+          "ejemplificamos",
+          "ejemplificáis",
+          "ejemplifican"
+        ],
+        "indefinido": [
+          "ejemplifiqué",
+          "ejemplificaste",
+          "ejemplificó",
+          "ejemplificamos",
+          "ejemplificasteis",
+          "ejemplificaron"
+        ],
+        "imperfecto": [
+          "ejemplificaba",
+          "ejemplificabas",
+          "ejemplificaba",
+          "ejemplificábamos",
+          "ejemplificabais",
+          "ejemplificaban"
+        ],
+        "perfecto": [
+          "he ejemplificado",
+          "has ejemplificado",
+          "ha ejemplificado",
+          "hemos ejemplificado",
+          "habéis ejemplificado",
+          "han ejemplificado"
+        ],
+        "futuro": [
+          "ejemplificaré",
+          "ejemplificarás",
+          "ejemplificará",
+          "ejemplificaremos",
+          "ejemplificaréis",
+          "ejemplificarán"
+        ],
+        "condicional": [
+          "ejemplificaría",
+          "ejemplificarías",
+          "ejemplificaría",
+          "ejemplificaríamos",
+          "ejemplificaríais",
+          "ejemplificarían"
+        ],
+        "subjuntivo": [
+          "ejemplifique",
+          "ejemplifiques",
+          "ejemplifique",
+          "ejemplifiquemos",
+          "ejemplifiquéis",
+          "ejemplifiquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "ejemplificara",
+          "ejemplificaras",
+          "ejemplificara",
+          "ejemplificáramos",
+          "ejemplificarais",
+          "ejemplificaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera ejemplificado",
+          "hubieras ejemplificado",
+          "hubiera ejemplificado",
+          "hubiéramos ejemplificado",
+          "hubierais ejemplificado",
+          "hubieran ejemplificado"
+        ],
+        "condicional compuesto": [
+          "habría ejemplificado",
+          "habrías ejemplificado",
+          "habría ejemplificado",
+          "habríamos ejemplificado",
+          "habríais ejemplificado",
+          "habrían ejemplificado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.abordar",
+      "conceptId": "es-b2-abordar",
+      "word": "abordar",
+      "vi": "đề cập, xử lý",
+      "en": "to tackle, address",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El ensayo aborda la vivienda.",
+          "vi": "Bài luận bàn về nhà ở.",
+          "en": "The essay deals with housing."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "abordo",
+          "abordas",
+          "aborda",
+          "abordamos",
+          "abordáis",
+          "abordan"
+        ],
+        "indefinido": [
+          "abordé",
+          "abordaste",
+          "abordó",
+          "abordamos",
+          "abordasteis",
+          "abordaron"
+        ],
+        "imperfecto": [
+          "abordaba",
+          "abordabas",
+          "abordaba",
+          "abordábamos",
+          "abordabais",
+          "abordaban"
+        ],
+        "perfecto": [
+          "he abordado",
+          "has abordado",
+          "ha abordado",
+          "hemos abordado",
+          "habéis abordado",
+          "han abordado"
+        ],
+        "futuro": [
+          "abordaré",
+          "abordarás",
+          "abordará",
+          "abordaremos",
+          "abordaréis",
+          "abordarán"
+        ],
+        "condicional": [
+          "abordaría",
+          "abordarías",
+          "abordaría",
+          "abordaríamos",
+          "abordaríais",
+          "abordarían"
+        ],
+        "subjuntivo": [
+          "aborde",
+          "abordes",
+          "aborde",
+          "abordemos",
+          "abordéis",
+          "aborden"
+        ],
+        "imperfecto de subjuntivo": [
+          "abordara",
+          "abordaras",
+          "abordara",
+          "abordáramos",
+          "abordarais",
+          "abordaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera abordado",
+          "hubieras abordado",
+          "hubiera abordado",
+          "hubiéramos abordado",
+          "hubierais abordado",
+          "hubieran abordado"
+        ],
+        "condicional compuesto": [
+          "habría abordado",
+          "habrías abordado",
+          "habría abordado",
+          "habríamos abordado",
+          "habríais abordado",
+          "habrían abordado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.aludir",
+      "conceptId": "es-b2-aludir",
+      "word": "aludir",
+      "vi": "nói đến, ám chỉ",
+      "en": "to allude",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Aludió a la crisis.",
+          "vi": "Ông nhắc đến khủng hoảng.",
+          "en": "He alluded to the crisis."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "aludo",
+          "aludes",
+          "alude",
+          "aludimos",
+          "aludís",
+          "aluden"
+        ],
+        "indefinido": [
+          "aludí",
+          "aludiste",
+          "aludió",
+          "aludimos",
+          "aludisteis",
+          "aludieron"
+        ],
+        "imperfecto": [
+          "aludía",
+          "aludías",
+          "aludía",
+          "aludíamos",
+          "aludíais",
+          "aludían"
+        ],
+        "perfecto": [
+          "he aludido",
+          "has aludido",
+          "ha aludido",
+          "hemos aludido",
+          "habéis aludido",
+          "han aludido"
+        ],
+        "futuro": [
+          "aludiré",
+          "aludirás",
+          "aludirá",
+          "aludiremos",
+          "aludiréis",
+          "aludirán"
+        ],
+        "condicional": [
+          "aludiría",
+          "aludirías",
+          "aludiría",
+          "aludiríamos",
+          "aludiríais",
+          "aludirían"
+        ],
+        "subjuntivo": [
+          "aluda",
+          "aludas",
+          "aluda",
+          "aludamos",
+          "aludáis",
+          "aludan"
+        ],
+        "imperfecto de subjuntivo": [
+          "aludiera",
+          "aludieras",
+          "aludiera",
+          "aludiéramos",
+          "aludierais",
+          "aludieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera aludido",
+          "hubieras aludido",
+          "hubiera aludido",
+          "hubiéramos aludido",
+          "hubierais aludido",
+          "hubieran aludido"
+        ],
+        "condicional compuesto": [
+          "habría aludido",
+          "habrías aludido",
+          "habría aludido",
+          "habríamos aludido",
+          "habríais aludido",
+          "habrían aludido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.indudable",
+      "conceptId": "es-b2-indudable",
+      "word": "indudable",
+      "vi": "không thể chối cãi",
+      "en": "undeniable",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Su talento es indudable.",
+          "vi": "Tài năng không bàn cãi.",
+          "en": "Her talent is beyond doubt."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.discutible",
+      "conceptId": "es-b2-discutible",
+      "word": "discutible",
+      "vi": "còn tranh cãi",
+      "en": "debatable",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La decisión es discutible.",
+          "vi": "Quyết định còn bàn được.",
+          "en": "The decision is debatable."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.relevante",
+      "conceptId": "es-b2-relevante",
+      "word": "relevante",
+      "vi": "quan yếu",
+      "en": "relevant",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un dato relevante.",
+          "vi": "Dữ liệu quan trọng.",
+          "en": "It's a relevant fact."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.contundente",
+      "conceptId": "es-b2-contundente",
+      "word": "contundente",
+      "vi": "đanh thép",
+      "en": "forceful, conclusive",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La respuesta fue contundente.",
+          "vi": "Câu trả lời đanh thép.",
+          "en": "The answer was emphatic."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.coherente",
+      "conceptId": "es-b2-coherente",
+      "word": "coherente",
+      "vi": "mạch lạc",
+      "en": "coherent",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El texto es coherente.",
+          "vi": "Bài mạch lạc.",
+          "en": "The text is coherent."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.sesgado",
+      "conceptId": "es-b2-sesgado",
+      "word": "sesgado",
+      "vi": "phiến diện",
+      "en": "slanted, biased",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El análisis está sesgado.",
+          "vi": "Phân tích phiến diện.",
+          "en": "The analysis is biased."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.primordial",
+      "conceptId": "es-b2-primordial",
+      "word": "primordial",
+      "vi": "tối quan trọng",
+      "en": "essential",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La educación es primordial.",
+          "vi": "Giáo dục là cốt yếu.",
+          "en": "Education is paramount."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.notorio",
+      "conceptId": "es-b2-notorio",
+      "word": "notorio",
+      "vi": "rõ rệt",
+      "en": "noticeable, well-known",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hubo un cambio notorio.",
+          "vi": "Có thay đổi rõ.",
+          "en": "There was a noticeable change."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b2.g.estructurar",
+      "title": {
+        "vi": "Từ nối tổ chức bài luận",
+        "en": "Structuring an essay"
+      },
+      "pattern": "en primer lugar, por un lado / por otro, además, en definitiva",
+      "explain": {
+        "vi": "Mở bài, triển khai, kết luận bằng từ nối rõ ràng.",
+        "en": "Signposting words for introduction, development and conclusion."
+      },
+      "examples": [
+        {
+          "text": "En primer lugar, conviene definir el problema.",
+          "vi": "Trước hết nên xác định vấn đề.",
+          "en": "First of all, it is worth defining the problem."
+        },
+        {
+          "text": "Por un lado es barato; por otro, contamina.",
+          "vi": "Một mặt rẻ; mặt khác gây ô nhiễm.",
+          "en": "On the one hand it is cheap; on the other, it pollutes."
+        },
+        {
+          "text": "En definitiva, hacen falta cambios.",
+          "vi": "Tóm lại cần thay đổi.",
+          "en": "In short, changes are needed."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "En primer",
+          "after": ", veamos los datos.",
+          "answer": "lugar",
+          "options": [
+            "lugar",
+            "sitio",
+            "puesto"
+          ],
+          "vi": "Trước hết, hãy xem số liệu.",
+          "en": "First, let's look at the figures."
+        },
+        {
+          "type": "cloze",
+          "before": "Por un lado ahorra tiempo; por",
+          "after": ", aísla.",
+          "answer": "otro",
+          "options": [
+            "otro",
+            "el otro uno",
+            "demás"
+          ],
+          "vi": "Một mặt tiết kiệm giờ; mặt khác gây cô lập.",
+          "en": "On one hand it saves time; on the other it isolates."
+        },
+        {
+          "type": "cloze",
+          "before": "En",
+          "after": ", la medida es útil.",
+          "answer": "definitiva",
+          "options": [
+            "definitiva",
+            "definido",
+            "definición"
+          ],
+          "vi": "Tóm lại, biện pháp hữu ích.",
+          "en": "All in all, the measure is useful."
+        },
+        {
+          "type": "order",
+          "text": "Además, hay que tener en cuenta el coste.",
+          "vi": "Ngoài ra phải tính chi phí.",
+          "en": "In addition, the cost must be considered."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.concesivos",
+      "title": {
+        "vi": "Nhượng bộ: a pesar de que, si bien, no obstante",
+        "en": "Concession"
+      },
+      "pattern": "a pesar de (que), si bien, no obstante, aun así",
+      "explain": {
+        "vi": "si bien + indicativo, trang trọng; no obstante = tuy nhiên.",
+        "en": "Formal ways to concede a point."
+      },
+      "examples": [
+        {
+          "text": "Si bien es caro, merece la pena.",
+          "vi": "Tuy đắt nhưng đáng.",
+          "en": "While it is expensive, it's worth it."
+        },
+        {
+          "text": "A pesar de las críticas, siguió adelante.",
+          "vi": "Bất chấp chỉ trích, họ vẫn làm.",
+          "en": "Despite the criticism, they went ahead."
+        },
+        {
+          "text": "No obstante, quedan dudas.",
+          "vi": "Tuy nhiên còn nghi vấn.",
+          "en": "Nevertheless, doubts remain."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "A",
+          "after": "de la lluvia, hubo debate.",
+          "answer": "pesar",
+          "options": [
+            "pesar",
+            "penas",
+            "peso"
+          ],
+          "vi": "Dù mưa vẫn tranh luận.",
+          "en": "Despite the rain, there was a debate."
+        },
+        {
+          "type": "cloze",
+          "before": "Si",
+          "after": "la idea es buena, es difícil de aplicar.",
+          "answer": "bien",
+          "options": [
+            "bien",
+            "no",
+            "acaso"
+          ],
+          "vi": "Tuy ý hay nhưng khó áp dụng.",
+          "en": "Although the idea is good, it is hard to apply."
+        },
+        {
+          "type": "cloze",
+          "before": "Hay riesgos; no",
+          "after": ", seguiremos.",
+          "answer": "obstante",
+          "options": [
+            "obstante",
+            "embargo de",
+            "importa que"
+          ],
+          "vi": "Có rủi ro; tuy vậy ta tiếp tục.",
+          "en": "There are risks; nevertheless we'll carry on."
+        },
+        {
+          "type": "order",
+          "text": "Aun así, creo que merece la pena intentarlo.",
+          "vi": "Dù vậy tôi nghĩ đáng thử.",
+          "en": "Even so, I think it is worth trying."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.negacion-opinion",
+      "title": {
+        "vi": "Ý kiến phủ định + subjuntivo",
+        "en": "Negated opinions"
+      },
+      "pattern": "no creo / no pienso / no es que + subjuntivo",
+      "explain": {
+        "vi": "Khẳng định ý kiến dùng indicativo; phủ định hoặc nghi ngờ dùng subjuntivo.",
+        "en": "Affirmed opinions take the indicative; negated ones the subjunctive."
+      },
+      "examples": [
+        {
+          "text": "Creo que es viable.",
+          "vi": "Tôi nghĩ khả thi.",
+          "en": "I think it is feasible."
+        },
+        {
+          "text": "No creo que sea viable.",
+          "vi": "Tôi không nghĩ khả thi.",
+          "en": "I don't think it is feasible."
+        },
+        {
+          "text": "No es cierto que todos coincidan.",
+          "vi": "Không đúng là ai cũng đồng ý.",
+          "en": "It isn't true that everyone agrees."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "No considero que",
+          "after": "razón.",
+          "answer": "tenga",
+          "options": [
+            "tiene",
+            "tenga",
+            "tendrá"
+          ],
+          "vi": "Tôi không cho là anh ấy đúng.",
+          "en": "I don't consider that he is right."
+        },
+        {
+          "type": "cloze",
+          "before": "Está claro que la medida",
+          "after": ".",
+          "answer": "funciona",
+          "options": [
+            "funciona",
+            "funcione",
+            "funcionara"
+          ],
+          "vi": "Rõ là biện pháp hiệu quả.",
+          "en": "It is clear the measure works."
+        },
+        {
+          "type": "cloze",
+          "before": "No parece que",
+          "after": "consenso.",
+          "answer": "haya",
+          "options": [
+            "hay",
+            "haya",
+            "habrá"
+          ],
+          "vi": "Có vẻ không có đồng thuận.",
+          "en": "There doesn't seem to be a consensus."
+        },
+        {
+          "type": "order",
+          "text": "No pienso que sea la mejor solución.",
+          "vi": "Tôi không nghĩ là giải pháp tốt nhất.",
+          "en": "I don't think it is the best solution."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b2.r.ensayo-teletrabajo",
+      "title": {
+        "vi": "Bài luận ngắn về làm việc từ xa",
+        "en": "A short essay on remote work"
+      },
+      "lines": [
+        {
+          "text": "En los últimos años el teletrabajo ha pasado de ser una excepción a formar parte de la vida de millones de personas.",
+          "vi": "Những năm gần đây, làm việc từ xa đã từ ngoại lệ thành một phần đời sống của hàng triệu người.",
+          "en": "In recent years remote work has gone from exception to part of life for millions."
+        },
+        {
+          "text": "Por un lado, evita desplazamientos y permite conciliar mejor.",
+          "vi": "Một mặt, nó bỏ được việc đi lại và giúp cân bằng cuộc sống.",
+          "en": "On the one hand, it removes commuting and helps work-life balance."
+        },
+        {
+          "text": "Por otro, puede aislar al trabajador y borrar los límites del horario.",
+          "vi": "Mặt khác, nó có thể làm người lao động cô lập và xóa ranh giới giờ giấc.",
+          "en": "On the other, it can isolate workers and blur the limits of the working day."
+        },
+        {
+          "text": "En definitiva, no creo que la solución sea elegir un extremo, sino combinar ambos modelos.",
+          "vi": "Tóm lại, tôi không nghĩ giải pháp là chọn một cực, mà là kết hợp cả hai.",
+          "en": "In short, I don't think the answer is to choose an extreme but to combine both models."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Nhược điểm nào được nêu?",
+            "en": "Which drawback is mentioned?"
+          },
+          "options": [
+            {
+              "vi": "Cô lập người lao động",
+              "en": "Isolating workers"
+            },
+            {
+              "vi": "Lương thấp",
+              "en": "Low pay"
+            },
+            {
+              "vi": "Tốn xăng",
+              "en": "Fuel costs"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Người viết đề xuất gì?",
+            "en": "What does the writer propose?"
+          },
+          "options": [
+            {
+              "vi": "Kết hợp hai mô hình",
+              "en": "Combining both models"
+            },
+            {
+              "vi": "Bỏ làm từ xa",
+              "en": "Ending remote work"
+            },
+            {
+              "vi": "Làm từ xa hoàn toàn",
+              "en": "Fully remote work"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
