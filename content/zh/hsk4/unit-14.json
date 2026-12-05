@@ -1,0 +1,1292 @@
+{
+  "id": "zh.hsk4.u14",
+  "lang": "zh",
+  "level": 4,
+  "unit": 14,
+  "title": {
+    "vi": "Số lượng, thời gian, phương vị",
+    "en": "Quantity, time and place"
+  },
+  "words": [
+    {
+      "id": "zh.hsk4.shu-4",
+      "conceptId": "zh-shu-4",
+      "hanzi": "数",
+      "pinyin": "shǔ",
+      "hanViet": "số (đếm)",
+      "vi": "đếm",
+      "en": "to count",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请数一数有几个人。",
+          "pinyin": "Qǐng shǔ yi shǔ yǒu jǐ gè rén.",
+          "vi": "Đếm xem có mấy người.",
+          "en": "Count how many people there are."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shuzi",
+      "conceptId": "zh-shuzi",
+      "hanzi": "数字",
+      "pinyin": "shùzì",
+      "hanViet": "số tự",
+      "vi": "con số",
+      "en": "number; figure",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你喜欢哪个数字？",
+          "pinyin": "Nǐ xǐhuan nǎge shùzì?",
+          "vi": "Bạn thích số nào?",
+          "en": "Which number do you like?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shuliang",
+      "conceptId": "zh-shuliang",
+      "hanzi": "数量",
+      "pinyin": "shùliàng",
+      "hanViet": "số lượng",
+      "vi": "số lượng",
+      "en": "quantity",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "汽车的数量增加了。",
+          "pinyin": "Qìchē de shùliàng zēngjiā le.",
+          "vi": "Số lượng ô tô tăng.",
+          "en": "The number of cars has risen."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.daliang",
+      "conceptId": "zh-daliang",
+      "hanzi": "大量",
+      "pinyin": "dàliàng",
+      "hanViet": "đại lượng",
+      "vi": "số lượng lớn",
+      "en": "large amount",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他看了大量的书。",
+          "pinyin": "Tā kàn le dàliàng de shū.",
+          "vi": "Anh ấy đọc rất nhiều sách.",
+          "en": "He has read a great many books."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shaoliang",
+      "conceptId": "zh-shaoliang",
+      "hanzi": "少量",
+      "pinyin": "shǎoliàng",
+      "hanViet": "thiểu lượng",
+      "vi": "một ít",
+      "en": "small amount",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "菜里放少量的盐就可以了。",
+          "pinyin": "Cài lǐ fàng shǎoliàng de yán jiù kěyǐ le.",
+          "vi": "Cho chút muối là được.",
+          "en": "A little salt is enough."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.duoshu",
+      "conceptId": "zh-duoshu",
+      "hanzi": "多数",
+      "pinyin": "duōshù",
+      "hanViet": "đa số",
+      "vi": "đa số",
+      "en": "majority",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "多数同学都同意。",
+          "pinyin": "Duōshù tóngxué dōu tóngyì.",
+          "vi": "Đa số bạn học đồng ý.",
+          "en": "Most classmates agree."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shaoshu",
+      "conceptId": "zh-shaoshu",
+      "hanzi": "少数",
+      "pinyin": "shǎoshù",
+      "hanViet": "thiểu số",
+      "vi": "thiểu số",
+      "en": "minority",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "只有少数人不喜欢。",
+          "pinyin": "Zhǐyǒu shǎoshù rén bù xǐhuan.",
+          "vi": "Chỉ một số ít không thích.",
+          "en": "Only a few dislike it."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.duoyang",
+      "conceptId": "zh-duoyang",
+      "hanzi": "多样",
+      "pinyin": "duōyàng",
+      "hanViet": "đa dạng",
+      "vi": "đa dạng",
+      "en": "varied",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这里的美食很多样。",
+          "pinyin": "Zhèlǐ de měishí hěn duōyàng.",
+          "vi": "Món ăn ở đây rất đa dạng.",
+          "en": "The food here is varied."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.ge-3",
+      "conceptId": "zh-ge-3",
+      "hanzi": "各",
+      "pinyin": "gè",
+      "hanViet": "các",
+      "vi": "mỗi, các",
+      "en": "each; every",
+      "pos": "other",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "各人有各人的想法。",
+          "pinyin": "Gè rén yǒu gè rén de xiǎngfǎ.",
+          "vi": "Mỗi người một ý.",
+          "en": "Everyone has their own ideas."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.gege-2",
+      "conceptId": "zh-gege-2",
+      "hanzi": "各个",
+      "pinyin": "gègè",
+      "hanViet": "các cá",
+      "vi": "từng",
+      "en": "each one",
+      "pos": "other",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "各个部门都很忙。",
+          "pinyin": "Gègè bùmén dōu hěn máng.",
+          "vi": "Phòng ban nào cũng bận.",
+          "en": "Every department is busy."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.gezhong",
+      "conceptId": "zh-gezhong",
+      "hanzi": "各种",
+      "pinyin": "gèzhǒng",
+      "hanViet": "các chủng",
+      "vi": "các loại",
+      "en": "all kinds of",
+      "pos": "other",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "超市里有各种水果。",
+          "pinyin": "Chāoshì lǐ yǒu gè zhǒng shuǐguǒ.",
+          "vi": "Siêu thị có đủ loại hoa quả.",
+          "en": "The supermarket has all kinds of fruit."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.gedi",
+      "conceptId": "zh-gedi",
+      "hanzi": "各地",
+      "pinyin": "gèdì",
+      "hanViet": "các địa",
+      "vi": "khắp nơi",
+      "en": "various places",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "全国各地的人都来了。",
+          "pinyin": "Quánguó gè dì de rén dōu lái le.",
+          "vi": "Người khắp cả nước đều đến.",
+          "en": "People came from all over the country."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.quan",
+      "conceptId": "zh-quan",
+      "hanzi": "全",
+      "pinyin": "quán",
+      "hanViet": "toàn",
+      "vi": "cả, toàn",
+      "en": "whole",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们全家都喜欢旅游。",
+          "pinyin": "Tāmen quán jiā dōu xǐhuan lǚyóu.",
+          "vi": "Cả nhà họ thích du lịch.",
+          "en": "The whole family loves travel."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.quanbu",
+      "conceptId": "zh-quanbu",
+      "hanzi": "全部",
+      "pinyin": "quánbù",
+      "hanViet": "toàn bộ",
+      "vi": "toàn bộ",
+      "en": "all",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "作业我全部做完了。",
+          "pinyin": "Zuòyè wǒ quánbù zuò wán le.",
+          "vi": "Bài tập tôi làm xong hết.",
+          "en": "I've done all the homework."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.quandou",
+      "conceptId": "zh-quandou",
+      "hanzi": "全都",
+      "pinyin": "quándōu",
+      "hanViet": "toàn đô",
+      "vi": "tất cả đều",
+      "en": "all (without exception)",
+      "pos": "adverb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "客人全都走了。",
+          "pinyin": "Kèrén quándōu zǒu le.",
+          "vi": "Khách về hết rồi.",
+          "en": "The guests have all gone."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.quanshen",
+      "conceptId": "zh-quanshen",
+      "hanzi": "全身",
+      "pinyin": "quánshēn",
+      "hanViet": "toàn thân",
+      "vi": "cả người",
+      "en": "whole body",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我全身都很痛。",
+          "pinyin": "Wǒ quánshēn dōu hěn tòng.",
+          "vi": "Tôi đau khắp người.",
+          "en": "I ache all over."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.xuduo",
+      "conceptId": "zh-xuduo",
+      "hanzi": "许多",
+      "pinyin": "xǔduō",
+      "hanViet": "hứa đa",
+      "vi": "rất nhiều",
+      "en": "many",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公园里有许多人。",
+          "pinyin": "Gōngyuán lǐ yǒu xǔduō rén.",
+          "vi": "Công viên có rất nhiều người.",
+          "en": "There are many people in the park."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.suoyou",
+      "conceptId": "zh-suoyou",
+      "hanzi": "所有",
+      "pinyin": "suǒyǒu",
+      "hanViet": "sở hữu",
+      "vi": "mọi, tất cả",
+      "en": "all",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "所有的问题都解决了。",
+          "pinyin": "Suǒyǒu de wèntí dōu jiějué le.",
+          "vi": "Mọi vấn đề đã giải quyết.",
+          "en": "Every problem has been solved."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.renhe",
+      "conceptId": "zh-renhe",
+      "hanzi": "任何",
+      "pinyin": "rènhé",
+      "hanViet": "nhiệm hà",
+      "vi": "bất kỳ",
+      "en": "any",
+      "pos": "other",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "任何人都可以参加。",
+          "pinyin": "Rènhé rén dōu kěyǐ cānjiā.",
+          "vi": "Ai cũng được tham gia.",
+          "en": "Anyone may join."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zheng-3",
+      "conceptId": "zh-zheng-3",
+      "hanzi": "整",
+      "pinyin": "zhěng",
+      "hanViet": "chỉnh",
+      "vi": "cả, tròn",
+      "en": "whole; exactly",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "现在八点整。",
+          "pinyin": "Xiànzài bā diǎn zhěng.",
+          "vi": "Bây giờ đúng tám giờ.",
+          "en": "It's eight o'clock sharp."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zhengge",
+      "conceptId": "zh-zhengge",
+      "hanzi": "整个",
+      "pinyin": "zhěnggè",
+      "hanViet": "chỉnh cá",
+      "vi": "toàn bộ, cả",
+      "en": "entire",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "整个上午我都在开会。",
+          "pinyin": "Zhěnggè shàngwǔ wǒ dōu zài kāihuì.",
+          "vi": "Cả buổi sáng tôi họp.",
+          "en": "I was in meetings all morning."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.bufen",
+      "conceptId": "zh-bufen",
+      "hanzi": "部分",
+      "pinyin": "bùfen",
+      "hanViet": "bộ phận",
+      "vi": "phần, bộ phận",
+      "en": "part",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "大部分学生住在学校。",
+          "pinyin": "Dà bùfen xuésheng zhù zài xuéxiào.",
+          "vi": "Phần lớn học sinh ở trường.",
+          "en": "Most students live at school."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.fenwei",
+      "conceptId": "zh-fenwei",
+      "hanzi": "分为",
+      "pinyin": "fēnwéi",
+      "hanViet": "phân vi",
+      "vi": "chia thành",
+      "en": "to divide into",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这本书分为三个部分。",
+          "pinyin": "Zhè běn shū fēnwéi sān gè bùfen.",
+          "vi": "Sách chia làm ba phần.",
+          "en": "The book is divided into three parts."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.qianke",
+      "conceptId": "zh-qianke",
+      "hanzi": "千克",
+      "pinyin": "qiānkè",
+      "hanViet": "thiên khắc",
+      "vi": "ki-lô-gam",
+      "en": "kilogram",
+      "pos": "measure",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个西瓜有五千克。",
+          "pinyin": "Zhège xīguā yǒu wǔ qiānkè.",
+          "vi": "Quả dưa này năm cân.",
+          "en": "This melon weighs five kilos."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.dayue",
+      "conceptId": "zh-dayue",
+      "hanzi": "大约",
+      "pinyin": "dàyuē",
+      "hanViet": "đại ước",
+      "vi": "khoảng",
+      "en": "approximately",
+      "pos": "adverb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "从这儿到学校大约十分钟。",
+          "pinyin": "Cóng zhèr dào xuéxiào dàyuē shí fēnzhōng.",
+          "vi": "Từ đây đến trường khoảng mười phút.",
+          "en": "It's about ten minutes to school."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.yue-3",
+      "conceptId": "zh-yue-3",
+      "hanzi": "约",
+      "pinyin": "yuē",
+      "hanViet": "ước",
+      "vi": "khoảng; hẹn",
+      "en": "about; to arrange to meet",
+      "pos": "adverb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们约好星期天见。",
+          "pinyin": "Wǒmen yuē hǎo xīngqītiān jiàn.",
+          "vi": "Chúng tôi hẹn Chủ nhật gặp.",
+          "en": "We've arranged to meet on Sunday."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.miao",
+      "conceptId": "zh-miao",
+      "hanzi": "秒",
+      "pinyin": "miǎo",
+      "hanViet": "miểu",
+      "vi": "giây",
+      "en": "second",
+      "pos": "measure",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请等十秒。",
+          "pinyin": "Qǐng děng shí miǎo.",
+          "vi": "Đợi mười giây.",
+          "en": "Wait ten seconds."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.riqi",
+      "conceptId": "zh-riqi",
+      "hanzi": "日期",
+      "pinyin": "rìqī",
+      "hanViet": "nhật kỳ",
+      "vi": "ngày tháng",
+      "en": "date",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "考试的日期改了。",
+          "pinyin": "Kǎoshì de rìqī gǎi le.",
+          "vi": "Ngày thi đổi rồi.",
+          "en": "The exam date has changed."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.gai-2",
+      "conceptId": "zh-gai-2",
+      "hanzi": "改",
+      "pinyin": "gǎi",
+      "hanViet": "cải",
+      "vi": "sửa, đổi",
+      "en": "to change; correct",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请把这个字改过来。",
+          "pinyin": "Qǐng bǎ zhège zì gǎi guòlai.",
+          "vi": "Sửa chữ này lại.",
+          "en": "Please correct this character."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.rizi",
+      "conceptId": "zh-rizi",
+      "hanzi": "日子",
+      "pinyin": "rìzi",
+      "hanViet": "nhật tử",
+      "vi": "ngày tháng, cuộc sống",
+      "en": "day; life",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天是个好日子。",
+          "pinyin": "Jīntiān shì gè hǎo rìzi.",
+          "vi": "Hôm nay ngày đẹp.",
+          "en": "Today's a lucky day."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.richang",
+      "conceptId": "zh-richang",
+      "hanzi": "日常",
+      "pinyin": "rìcháng",
+      "hanViet": "nhật thường",
+      "vi": "hằng ngày",
+      "en": "everyday",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "散步是我的日常习惯。",
+          "pinyin": "Sànbù shì wǒ de rìcháng xíguàn.",
+          "vi": "Đi dạo là thói quen hằng ngày của tôi.",
+          "en": "Walking is part of my daily routine."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.riji",
+      "conceptId": "zh-riji",
+      "hanzi": "日记",
+      "pinyin": "rìjì",
+      "hanViet": "nhật ký",
+      "vi": "nhật ký",
+      "en": "diary",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她每天写日记。",
+          "pinyin": "Tā měi tiān xiě rìjì.",
+          "vi": "Ngày nào cô ấy cũng viết nhật ký.",
+          "en": "She writes a diary daily."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.yuefen",
+      "conceptId": "zh-yuefen",
+      "hanzi": "月份",
+      "pinyin": "yuèfèn",
+      "hanViet": "nguyệt phần",
+      "vi": "tháng",
+      "en": "month",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你是几月份出生的？",
+          "pinyin": "Nǐ shì jǐ yuèfèn chūshēng de?",
+          "vi": "Bạn sinh tháng mấy?",
+          "en": "Which month were you born in?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shiji-2",
+      "conceptId": "zh-shiji-2",
+      "hanzi": "世纪",
+      "pinyin": "shìjì",
+      "hanViet": "thế kỷ",
+      "vi": "thế kỷ",
+      "en": "century",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "现在是二十一世纪。",
+          "pinyin": "Xiànzài shì èrshíyī shìjì.",
+          "vi": "Bây giờ là thế kỷ 21.",
+          "en": "It's the 21st century."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.ye-3",
+      "conceptId": "zh-ye-3",
+      "hanzi": "夜",
+      "pinyin": "yè",
+      "hanViet": "dạ",
+      "vi": "đêm",
+      "en": "night",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "昨天夜里下雨了。",
+          "pinyin": "Zuótiān yèlǐ xià yǔ le.",
+          "vi": "Đêm qua mưa.",
+          "en": "It rained in the night."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.yewan",
+      "conceptId": "zh-yewan",
+      "hanzi": "夜晚",
+      "pinyin": "yèwǎn",
+      "hanViet": "dạ vãn",
+      "vi": "ban đêm",
+      "en": "night-time",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这里的夜晚很安静。",
+          "pinyin": "Zhèlǐ de yèwǎn hěn ānjìng.",
+          "vi": "Đêm ở đây yên tĩnh.",
+          "en": "Nights here are quiet."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zaochen",
+      "conceptId": "zh-zaochen",
+      "hanzi": "早晨",
+      "pinyin": "zǎochén",
+      "hanViet": "tảo thần",
+      "vi": "sáng sớm",
+      "en": "early morning",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "早晨的空气很好。",
+          "pinyin": "Zǎochén de kōngqì hěn hǎo.",
+          "vi": "Không khí sáng sớm trong lành.",
+          "en": "The early-morning air is fresh."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.wan-an",
+      "conceptId": "zh-wan-an",
+      "hanzi": "晚安",
+      "pinyin": "wǎn'ān",
+      "hanViet": "vãn an",
+      "vi": "chúc ngủ ngon",
+      "en": "good night",
+      "pos": "phrase",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "晚安，明天见。",
+          "pinyin": "Wǎn’ān, míngtiān jiàn.",
+          "vi": "Chúc ngủ ngon, mai gặp.",
+          "en": "Good night, see you tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zanshi",
+      "conceptId": "zh-zanshi",
+      "hanzi": "暂时",
+      "pinyin": "zànshí",
+      "hanViet": "tạm thời",
+      "vi": "tạm thời",
+      "en": "temporarily",
+      "pos": "adverb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我暂时住在朋友家。",
+          "pinyin": "Wǒ zànshí zhù zài péngyou jiā.",
+          "vi": "Tôi tạm ở nhà bạn.",
+          "en": "I'm staying with a friend for now."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.muqian",
+      "conceptId": "zh-muqian",
+      "hanzi": "目前",
+      "pinyin": "mùqián",
+      "hanViet": "mục tiền",
+      "vi": "hiện nay",
+      "en": "at present",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "目前还没有消息。",
+          "pinyin": "Mùqián hái méiyǒu xiāoxi.",
+          "vi": "Hiện chưa có tin.",
+          "en": "There is no news yet."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.yanqian",
+      "conceptId": "zh-yanqian",
+      "hanzi": "眼前",
+      "pinyin": "yǎnqián",
+      "hanViet": "nhãn tiền",
+      "vi": "trước mắt",
+      "en": "before your eyes",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "眼前的问题最重要。",
+          "pinyin": "Yǎnqián de wèntí zuì zhòngyào.",
+          "vi": "Vấn đề trước mắt quan trọng nhất.",
+          "en": "The immediate problem matters most."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.qianhou",
+      "conceptId": "zh-qianhou",
+      "hanzi": "前后",
+      "pinyin": "qiánhòu",
+      "hanViet": "tiền hậu",
+      "vi": "trước sau; khoảng",
+      "en": "around (time)",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "过年前后车票很难买。",
+          "pinyin": "Guònián qiánhòu chēpiào hěn nán mǎi.",
+          "vi": "Quanh dịp năm mới vé xe khó mua.",
+          "en": "Tickets are hard to get around New Year."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zhiqian",
+      "conceptId": "zh-zhiqian",
+      "hanzi": "之前",
+      "pinyin": "zhīqián",
+      "hanViet": "chi tiền",
+      "vi": "trước khi",
+      "en": "before",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "睡觉之前别看手机。",
+          "pinyin": "Shuìjiào zhīqián bié kàn shǒujī.",
+          "vi": "Trước khi ngủ đừng xem điện thoại.",
+          "en": "No phone before bed."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zhihou",
+      "conceptId": "zh-zhihou",
+      "hanzi": "之后",
+      "pinyin": "zhīhòu",
+      "hanViet": "chi hậu",
+      "vi": "sau khi",
+      "en": "after",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "毕业之后你去哪儿？",
+          "pinyin": "Bìyè zhīhòu nǐ qù nǎr?",
+          "vi": "Tốt nghiệp xong bạn đi đâu?",
+          "en": "Where will you go after graduating?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zhijian",
+      "conceptId": "zh-zhijian",
+      "hanzi": "之间",
+      "pinyin": "zhījiān",
+      "hanViet": "chi gian",
+      "vi": "giữa",
+      "en": "between",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "朋友之间要互相理解。",
+          "pinyin": "Péngyou zhījiān yào hùxiāng lǐjiě.",
+          "vi": "Bạn bè với nhau cần hiểu nhau.",
+          "en": "Friends need to understand each other."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zhizhong",
+      "conceptId": "zh-zhizhong",
+      "hanzi": "之中",
+      "pinyin": "zhīzhōng",
+      "hanViet": "chi trung",
+      "vi": "trong số",
+      "en": "among",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他是同学之中最高的。",
+          "pinyin": "Tā shì tóngxué zhīzhōng zuì gāo de.",
+          "vi": "Trong lớp cậu ấy cao nhất.",
+          "en": "He is the tallest of the class."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zhi-3",
+      "conceptId": "zh-zhi-3",
+      "hanzi": "之",
+      "pinyin": "zhī",
+      "hanViet": "chi",
+      "vi": "của (văn viết)",
+      "en": "of (literary)",
+      "pos": "other",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "三分之一的人没有来。",
+          "pinyin": "Sān fēn zhī yī de rén méiyǒu lái.",
+          "vi": "Một phần ba số người không đến.",
+          "en": "A third of the people did not come."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.yinei",
+      "conceptId": "zh-yinei",
+      "hanzi": "以内",
+      "pinyin": "yǐnèi",
+      "hanViet": "dĩ nội",
+      "vi": "trong vòng",
+      "en": "within",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请在三天以内回复。",
+          "pinyin": "Qǐng zài sān tiān yǐnèi huífù.",
+          "vi": "Xin trả lời trong ba ngày.",
+          "en": "Please reply within three days."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.nei",
+      "conceptId": "zh-nei",
+      "hanzi": "内",
+      "pinyin": "nèi",
+      "hanViet": "nội",
+      "vi": "trong",
+      "en": "inside",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学校内不能开车。",
+          "pinyin": "Xuéxiào nèi bù néng kāichē.",
+          "vi": "Trong trường cấm lái xe.",
+          "en": "No driving on campus."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.dongbu",
+      "conceptId": "zh-dongbu",
+      "hanzi": "东部",
+      "pinyin": "dōngbù",
+      "hanViet": "đông bộ",
+      "vi": "miền đông",
+      "en": "eastern part",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "上海在中国东部。",
+          "pinyin": "Shànghǎi zài Zhōngguó dōngbù.",
+          "vi": "Thượng Hải ở miền đông Trung Quốc.",
+          "en": "Shanghai is in eastern China."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.xibu",
+      "conceptId": "zh-xibu",
+      "hanzi": "西部",
+      "pinyin": "xībù",
+      "hanViet": "tây bộ",
+      "vi": "miền tây",
+      "en": "western part",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "西部的风景很美。",
+          "pinyin": "Xībù de fēngjǐng hěn měi.",
+          "vi": "Phong cảnh miền tây đẹp.",
+          "en": "The west has lovely scenery."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.nanbu",
+      "conceptId": "zh-nanbu",
+      "hanzi": "南部",
+      "pinyin": "nánbù",
+      "hanViet": "nam bộ",
+      "vi": "miền nam",
+      "en": "southern part",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我住在城市南部。",
+          "pinyin": "Wǒ zhù zài chéngshì nánbù.",
+          "vi": "Tôi ở phía nam thành phố.",
+          "en": "I live in the south of the city."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.beibu",
+      "conceptId": "zh-beibu",
+      "hanzi": "北部",
+      "pinyin": "běibù",
+      "hanViet": "bắc bộ",
+      "vi": "miền bắc",
+      "en": "northern part",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "河内在越南北部。",
+          "pinyin": "Hénèi zài Yuènán běibù.",
+          "vi": "Hà Nội ở miền bắc Việt Nam.",
+          "en": "Hanoi is in northern Vietnam."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.duimian",
+      "conceptId": "zh-duimian",
+      "hanzi": "对面",
+      "pinyin": "duìmiàn",
+      "hanViet": "đối diện",
+      "vi": "đối diện",
+      "en": "opposite",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "银行在超市对面。",
+          "pinyin": "Yínháng zài chāoshì duìmiàn.",
+          "vi": "Ngân hàng đối diện siêu thị.",
+          "en": "The bank is opposite the supermarket."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk4.g.fenshu",
+      "title": {
+        "vi": "Phân số và phần trăm: … 分之 …",
+        "en": "Fractions: 分之"
+      },
+      "pattern": "mẫu số + 分之 + tử số · 百分之 + số",
+      "explain": {
+        "vi": "Đọc mẫu số trước: 三分之二 là hai phần ba; 百分之八十 là tám mươi phần trăm. Ngược thứ tự tiếng Việt.",
+        "en": "Denominator first."
+      },
+      "examples": [
+        {
+          "text": "百分之八十的学生通过了考试。",
+          "pinyin": "Bǎi fēn zhī bāshí de xuésheng tōngguò le kǎoshì.",
+          "vi": "80% học sinh thi đỗ.",
+          "en": "Eighty per cent of students passed."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "三分",
+          "after": "一的人喜欢茶。",
+          "answer": "之",
+          "options": [
+            "之",
+            "的",
+            "是"
+          ],
+          "vi": "Một phần ba thích trà.",
+          "en": "A third like tea."
+        },
+        {
+          "type": "order",
+          "text": "百分之五十的人同意。",
+          "vi": "50% đồng ý.",
+          "en": "Fifty per cent agree."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk4.g.renhe",
+      "title": {
+        "vi": "Bất kỳ: 任何 … 都",
+        "en": "Any: 任何 … 都"
+      },
+      "pattern": "任何 + danh từ + 都 + (不) + động từ",
+      "explain": {
+        "vi": "任何 đứng trước danh từ, vế sau có 都. Không thêm 的 sau 任何.",
+        "en": "Any … at all."
+      },
+      "examples": [
+        {
+          "text": "我没有任何问题。",
+          "pinyin": "Wǒ méiyǒu rènhé wèntí.",
+          "vi": "Tôi không có câu hỏi nào.",
+          "en": "I have no questions at all."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "时候都可以给我打电话。",
+          "answer": "任何",
+          "options": [
+            "任何",
+            "所以",
+            "各种"
+          ],
+          "vi": "Lúc nào cũng gọi cho mình được.",
+          "en": "Ring me any time."
+        },
+        {
+          "type": "order",
+          "text": "任何人都可能做错。",
+          "vi": "Ai cũng có thể làm sai.",
+          "en": "Anyone can get it wrong."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk4.g.zhijian",
+      "title": {
+        "vi": "Văn viết: 之前, 之后, 之间, 之中",
+        "en": "之 phrases"
+      },
+      "pattern": "sự việc + 之前/之后 · A 和 B 之间 · … 之中",
+      "explain": {
+        "vi": "Dạng trang trọng của 以前, 以后, giữa, trong. 之间 cần hai bên hoặc một nhóm.",
+        "en": "Formal position and time words."
+      },
+      "examples": [
+        {
+          "text": "吃饭之前要洗手。",
+          "pinyin": "Chī fàn zhīqián yào xǐ shǒu.",
+          "vi": "Trước khi ăn phải rửa tay.",
+          "en": "Wash your hands before eating."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "两个城市",
+          "after": "的距离不远。",
+          "answer": "之间",
+          "options": [
+            "之间",
+            "之后",
+            "之前"
+          ],
+          "vi": "Khoảng cách giữa hai thành phố không xa.",
+          "en": "The two cities aren't far apart."
+        },
+        {
+          "type": "order",
+          "text": "下课之后我们去打球。",
+          "vi": "Tan học mình đi chơi bóng.",
+          "en": "Let's play ball after class."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk4.r.xuexiao-shuzi",
+      "title": {
+        "vi": "Bài đọc: Trường tôi qua con số",
+        "en": "Reading: My school in numbers"
+      },
+      "lines": [
+        {
+          "text": "我们学校有大约三千个学生。",
+          "pinyin": "Wǒmen xuéxiào yǒu dàyuē sānqiān gè xuésheng.",
+          "vi": "Trường tôi có khoảng ba nghìn học sinh.",
+          "en": "Our school has about three thousand students."
+        },
+        {
+          "text": "其中百分之二十是留学生，他们来自世界各地。",
+          "pinyin": "Qízhōng bǎi fēn zhī èrshí shì liúxuéshēng, tāmen láizì shìjiè gè dì.",
+          "vi": "Trong đó 20% là du học sinh đến từ khắp thế giới.",
+          "en": "Twenty per cent are from abroad, from all over the world."
+        },
+        {
+          "text": "多数学生住在学校里，少数住在学校外面。",
+          "pinyin": "Duōshù xuésheng zhù zài xuéxiào lǐ, shǎoshù zhù zài xuéxiào wàimiàn.",
+          "vi": "Đa số ở trong trường, số ít ở ngoài.",
+          "en": "Most live on campus, a few outside."
+        },
+        {
+          "text": "学校的活动很多样，任何人都可以参加。",
+          "pinyin": "Xuéxiào de huódòng hěn duōyàng, rènhé rén dōu kěyǐ cānjiā.",
+          "vi": "Hoạt động rất đa dạng, ai cũng tham gia được.",
+          "en": "There are all sorts of activities, open to anyone."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Trường có khoảng bao nhiêu học sinh?",
+            "en": "About how many students?"
+          },
+          "options": [
+            {
+              "vi": "Ba nghìn",
+              "en": "Three thousand"
+            },
+            {
+              "vi": "Ba trăm",
+              "en": "Three hundred"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Bao nhiêu phần trăm là du học sinh?",
+            "en": "What share are international?"
+          },
+          "options": [
+            {
+              "vi": "20%",
+              "en": "20%"
+            },
+            {
+              "vi": "80%",
+              "en": "80%"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
