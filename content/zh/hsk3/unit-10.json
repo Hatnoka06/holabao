@@ -1,0 +1,1090 @@
+{
+  "id": "zh.hsk3.u10",
+  "lang": "zh",
+  "level": 3,
+  "unit": 10,
+  "title": {
+    "vi": "Gia đình và quan hệ",
+    "en": "Family and relationships"
+  },
+  "words": [
+    {
+      "id": "zh.hsk3.ayi",
+      "conceptId": "zh-ayi",
+      "hanzi": "阿姨",
+      "pinyin": "āyí",
+      "hanViet": "a di",
+      "vi": "cô, dì (gọi phụ nữ lớn tuổi)",
+      "en": "auntie",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "阿姨，您好！",
+          "pinyin": "Āyí, nín hǎo!",
+          "vi": "Cháu chào cô ạ!",
+          "en": "Hello, auntie!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.shushu",
+      "conceptId": "zh-shushu",
+      "hanzi": "叔叔",
+      "pinyin": "shūshu",
+      "hanViet": "thúc thúc",
+      "vi": "chú",
+      "en": "uncle",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "叔叔在银行工作。",
+          "pinyin": "Shūshu zài yínháng gōngzuò.",
+          "vi": "Chú tôi làm ở ngân hàng.",
+          "en": "My uncle works at a bank."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.airen",
+      "conceptId": "zh-airen",
+      "hanzi": "爱人",
+      "pinyin": "àiren",
+      "hanViet": "ái nhân",
+      "vi": "vợ / chồng",
+      "en": "spouse",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是我爱人。",
+          "pinyin": "Zhè shì wǒ àiren.",
+          "vi": "Đây là vợ (chồng) tôi.",
+          "en": "This is my spouse."
+        }
+      ],
+      "bridge": {
+        "vi": "Ở Trung Quốc đại lục, 爱人 = vợ hoặc chồng, không phải \"người yêu\".",
+        "en": "Means spouse in mainland China."
+      }
+    },
+    {
+      "id": "zh.hsk3.fuqi",
+      "conceptId": "zh-fuqi",
+      "hanzi": "夫妻",
+      "pinyin": "fūqī",
+      "hanViet": "phu thê",
+      "vi": "vợ chồng",
+      "en": "husband and wife",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们是一对夫妻。",
+          "pinyin": "Tāmen shì yí duì fūqī.",
+          "vi": "Họ là một cặp vợ chồng.",
+          "en": "They are a married couple."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.jiemei",
+      "conceptId": "zh-jiemei",
+      "hanzi": "姐妹",
+      "pinyin": "jiěmèi",
+      "hanViet": "tỷ muội",
+      "vi": "chị em gái",
+      "en": "sisters",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你有姐妹吗？",
+          "pinyin": "Nǐ yǒu jiěmèi ma?",
+          "vi": "Bạn có chị em gái không?",
+          "en": "Do you have sisters?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.jiehun",
+      "conceptId": "zh-jiehun",
+      "hanzi": "结婚",
+      "pinyin": "jiéhūn",
+      "hanViet": "kết hôn",
+      "vi": "kết hôn",
+      "en": "to marry",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们去年结婚了。",
+          "pinyin": "Tāmen qùnián jiéhūn le.",
+          "vi": "Họ kết hôn năm ngoái.",
+          "en": "They married last year."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"kết hôn\". Lấy ai: 跟 + người + 结婚.",
+        "en": "跟 X 结婚."
+      }
+    },
+    {
+      "id": "zh.hsk3.lao",
+      "conceptId": "zh-lao",
+      "hanzi": "老",
+      "pinyin": "lǎo",
+      "hanViet": "lão",
+      "vi": "già; cũ, lâu năm",
+      "en": "old",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我爷爷老了。",
+          "pinyin": "Wǒ yéye lǎo le.",
+          "vi": "Ông tôi già rồi.",
+          "en": "My grandfather has grown old."
+        }
+      ],
+      "bridge": {
+        "vi": "老 cho người (già) và quan hệ lâu năm (老同学, 老朋友); đồ vật cũ dùng 旧.",
+        "en": "老 for people/long-standing; 旧 for things."
+      }
+    },
+    {
+      "id": "zh.hsk3.laoren",
+      "conceptId": "zh-laoren",
+      "hanzi": "老人",
+      "pinyin": "lǎorén",
+      "hanViet": "lão nhân",
+      "vi": "người già",
+      "en": "the elderly",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们要关心老人。",
+          "pinyin": "Wǒmen yào guānxīn lǎorén.",
+          "vi": "Chúng ta phải quan tâm người già.",
+          "en": "We should care for the elderly."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.daren",
+      "conceptId": "zh-daren",
+      "hanzi": "大人",
+      "pinyin": "dàren",
+      "hanViet": "đại nhân",
+      "vi": "người lớn",
+      "en": "adult",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "大人和孩子都喜欢大熊猫。",
+          "pinyin": "Dàren hé háizi dōu xǐhuan dàxióngmāo.",
+          "vi": "Người lớn và trẻ con đều thích gấu trúc.",
+          "en": "Adults and kids alike love pandas."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.nanren",
+      "conceptId": "zh-nanren",
+      "hanzi": "男人",
+      "pinyin": "nánrén",
+      "hanViet": "nam nhân",
+      "vi": "đàn ông",
+      "en": "man",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "那个男人是谁？",
+          "pinyin": "Nàge nánrén shì shéi?",
+          "vi": "Người đàn ông kia là ai?",
+          "en": "Who is that man?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.nuren",
+      "conceptId": "zh-nuren",
+      "hanzi": "女人",
+      "pinyin": "nǚrén",
+      "hanViet": "nữ nhân",
+      "vi": "phụ nữ",
+      "en": "woman",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "那个女人是我们的老师。",
+          "pinyin": "Nàge nǚrén shì wǒmen de lǎoshī.",
+          "vi": "Người phụ nữ kia là cô giáo chúng tôi.",
+          "en": "That woman is our teacher."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.nansheng",
+      "conceptId": "zh-nansheng",
+      "hanzi": "男生",
+      "pinyin": "nánshēng",
+      "hanViet": "nam sinh",
+      "vi": "nam sinh, bạn nam",
+      "en": "male student",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们班男生多，女生少。",
+          "pinyin": "Wǒmen bān nánshēng duō, nǚshēng shǎo.",
+          "vi": "Lớp tôi nhiều nam, ít nữ.",
+          "en": "Our class has more boys than girls."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.nusheng",
+      "conceptId": "zh-nusheng",
+      "hanzi": "女生",
+      "pinyin": "nǚshēng",
+      "hanViet": "nữ sinh",
+      "vi": "nữ sinh, bạn nữ",
+      "en": "female student",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "那个女生唱歌很好听。",
+          "pinyin": "Nàge nǚshēng chàng gē hěn hǎotīng.",
+          "vi": "Bạn nữ kia hát rất hay.",
+          "en": "That girl sings beautifully."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zanmen",
+      "conceptId": "zh-zanmen",
+      "hanzi": "咱们",
+      "pinyin": "zánmen",
+      "hanViet": "tá môn",
+      "vi": "chúng ta (gồm cả người nghe)",
+      "en": "we (inclusive)",
+      "pos": "other",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "咱们一起去吧！",
+          "pinyin": "Zánmen yìqǐ qù ba!",
+          "vi": "Chúng mình cùng đi nhé!",
+          "en": "Let's go together!"
+        }
+      ],
+      "bridge": {
+        "vi": "咱们 luôn gồm người nghe; 我们 có thể không gồm.",
+        "en": "咱们 always includes the listener."
+      }
+    },
+    {
+      "id": "zh.hsk3.bieren",
+      "conceptId": "zh-bieren",
+      "hanzi": "别人",
+      "pinyin": "biérén",
+      "hanViet": "biệt nhân",
+      "vi": "người khác",
+      "en": "other people",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "别人说什么，你别太关心。",
+          "pinyin": "Biérén shuō shénme, nǐ bié tài guānxīn.",
+          "vi": "Người khác nói gì, bạn đừng bận tâm quá.",
+          "en": "Don't worry too much about what others say."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.biede",
+      "conceptId": "zh-biede",
+      "hanzi": "别的",
+      "pinyin": "biéde",
+      "hanViet": "biệt đích",
+      "vi": "cái khác",
+      "en": "other",
+      "pos": "other",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你还要别的吗？",
+          "pinyin": "Nǐ hái yào bié de ma?",
+          "vi": "Bạn còn cần gì khác không?",
+          "en": "Anything else?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.jianmian",
+      "conceptId": "zh-jianmian",
+      "hanzi": "见面",
+      "pinyin": "jiànmiàn",
+      "hanViet": "kiến diện",
+      "vi": "gặp mặt",
+      "en": "to meet",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们明天在学校门口见面。",
+          "pinyin": "Wǒmen míngtiān zài xuéxiào ménkǒu jiànmiàn.",
+          "vi": "Mai chúng ta gặp ở cổng trường.",
+          "en": "Let's meet at the school gate tomorrow."
+        }
+      ],
+      "bridge": {
+        "vi": "见面 không mang tân ngữ: 跟他见面, không nói 见面他.",
+        "en": "跟 X 见面, never 见面 X."
+      }
+    },
+    {
+      "id": "zh.hsk3.bujian",
+      "conceptId": "zh-bujian",
+      "hanzi": "不见",
+      "pinyin": "bújiàn",
+      "hanViet": "bất kiến",
+      "vi": "không gặp; mất",
+      "en": "not see; missing",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的笔不见了。",
+          "pinyin": "Wǒ de bǐ bú jiàn le.",
+          "vi": "Bút của tôi biến đâu mất rồi.",
+          "en": "My pen has gone missing."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.yudao",
+      "conceptId": "zh-yudao",
+      "hanzi": "遇到",
+      "pinyin": "yùdào",
+      "hanViet": "ngộ đáo",
+      "vi": "gặp phải",
+      "en": "to run into",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我在路上遇到了老同学。",
+          "pinyin": "Wǒ zài lùshang yùdào le lǎo tóngxué.",
+          "vi": "Tôi gặp bạn học cũ trên đường.",
+          "en": "I ran into an old classmate on the way."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.yujian",
+      "conceptId": "zh-yujian",
+      "hanzi": "遇见",
+      "pinyin": "yùjiàn",
+      "hanViet": "ngộ kiến",
+      "vi": "tình cờ gặp",
+      "en": "to meet by chance",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "昨天我在商场遇见了张老师。",
+          "pinyin": "Zuótiān wǒ zài shāngchǎng yùjiàn le Zhāng lǎoshī.",
+          "vi": "Hôm qua tôi tình cờ gặp thầy Trương ở trung tâm thương mại.",
+          "en": "I bumped into Mr Zhang at the mall yesterday."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.liao",
+      "conceptId": "zh-liao",
+      "hanzi": "聊",
+      "pinyin": "liáo",
+      "hanViet": "liêu",
+      "vi": "tán gẫu",
+      "en": "to chat",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们聊一会儿吧。",
+          "pinyin": "Wǒmen liáo yíhuìr ba.",
+          "vi": "Mình nói chuyện một lát nhé.",
+          "en": "Let's chat for a bit."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.liaotianr",
+      "conceptId": "zh-liaotianr",
+      "hanzi": "聊天儿",
+      "pinyin": "liáotiānr",
+      "hanViet": "liêu thiên nhi",
+      "vi": "tán gẫu, nói chuyện phiếm",
+      "en": "to chat",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她喜欢跟朋友聊天儿。",
+          "pinyin": "Tā xǐhuan gēn péngyou liáotiānr.",
+          "vi": "Cô ấy thích tán gẫu với bạn bè.",
+          "en": "She likes chatting with friends."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.duihua",
+      "conceptId": "zh-duihua",
+      "hanzi": "对话",
+      "pinyin": "duìhuà",
+      "hanViet": "đối thoại",
+      "vi": "đối thoại, hội thoại",
+      "en": "dialogue",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请读一下这个对话。",
+          "pinyin": "Qǐng dú yíxià zhège duìhuà.",
+          "vi": "Hãy đọc đoạn hội thoại này.",
+          "en": "Please read this dialogue."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"đối thoại\".",
+        "en": "Same as \"đối thoại\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.guanxi",
+      "conceptId": "zh-guanxi",
+      "hanzi": "关系",
+      "pinyin": "guānxi",
+      "hanViet": "quan hệ",
+      "vi": "quan hệ",
+      "en": "relationship",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们的关系很好。",
+          "pinyin": "Wǒmen de guānxi hěn hǎo.",
+          "vi": "Quan hệ của chúng tôi rất tốt.",
+          "en": "We get on very well."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"quan hệ\". 没关系 = không sao.",
+        "en": "没关系 = no problem."
+      }
+    },
+    {
+      "id": "zh.hsk3.guanxin",
+      "conceptId": "zh-guanxin",
+      "hanzi": "关心",
+      "pinyin": "guānxīn",
+      "hanViet": "quan tâm",
+      "vi": "quan tâm",
+      "en": "to care about",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "妈妈很关心我的身体。",
+          "pinyin": "Māma hěn guānxīn wǒ de shēntǐ.",
+          "vi": "Mẹ rất quan tâm sức khỏe của tôi.",
+          "en": "Mum cares about my health."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"quan tâm\".",
+        "en": "Same as \"quan tâm\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.guanzhu",
+      "conceptId": "zh-guanzhu",
+      "hanzi": "关注",
+      "pinyin": "guānzhù",
+      "hanViet": "quan chú",
+      "vi": "theo dõi, chú ý",
+      "en": "to follow, to pay attention to",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我在网上关注了这个画家。",
+          "pinyin": "Wǒ zài wǎngshàng guānzhù le zhège huàjiā.",
+          "vi": "Tôi theo dõi họa sĩ này trên mạng.",
+          "en": "I follow this painter online."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.reqing",
+      "conceptId": "zh-reqing",
+      "hanzi": "热情",
+      "pinyin": "rèqíng",
+      "hanViet": "nhiệt tình",
+      "vi": "nhiệt tình",
+      "en": "warm, enthusiastic",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "中国朋友对我很热情。",
+          "pinyin": "Zhōngguó péngyou duì wǒ hěn rèqíng.",
+          "vi": "Bạn Trung Quốc rất nhiệt tình với tôi.",
+          "en": "My Chinese friends are very warm to me."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"nhiệt tình\".",
+        "en": "Same as \"nhiệt tình\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.rende",
+      "conceptId": "zh-rende",
+      "hanzi": "认得",
+      "pinyin": "rènde",
+      "hanViet": "nhận đắc",
+      "vi": "nhận ra, biết mặt",
+      "en": "to recognise",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你还认得我吗？",
+          "pinyin": "Nǐ hái rènde wǒ ma?",
+          "vi": "Bạn còn nhận ra tôi không?",
+          "en": "Do you still recognise me?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.chusheng",
+      "conceptId": "zh-chusheng",
+      "hanzi": "出生",
+      "pinyin": "chūshēng",
+      "hanViet": "xuất sinh",
+      "vi": "sinh ra",
+      "en": "to be born",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我是在越南出生的。",
+          "pinyin": "Wǒ shì zài Yuènán chūshēng de.",
+          "vi": "Tôi sinh ra ở Việt Nam.",
+          "en": "I was born in Vietnam."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.shenghuo",
+      "conceptId": "zh-shenghuo",
+      "hanzi": "生活",
+      "pinyin": "shēnghuó",
+      "hanViet": "sinh hoạt",
+      "vi": "cuộc sống; sống",
+      "en": "life; to live",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我很喜欢在北京的生活。",
+          "pinyin": "Wǒ hěn xǐhuan zài Běijīng de shēnghuó.",
+          "vi": "Tôi rất thích cuộc sống ở Bắc Kinh.",
+          "en": "I love life in Beijing."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"sinh hoạt\" nhưng nghĩa là CUỘC SỐNG.",
+        "en": "Means life."
+      }
+    },
+    {
+      "id": "zh.hsk3.xiguan",
+      "conceptId": "zh-xiguan",
+      "hanzi": "习惯",
+      "pinyin": "xíguàn",
+      "hanViet": "tập quán",
+      "vi": "thói quen; quen với",
+      "en": "habit; to be used to",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我还不习惯这儿的天气。",
+          "pinyin": "Wǒ hái bù xíguàn zhèr de tiānqì.",
+          "vi": "Tôi vẫn chưa quen thời tiết ở đây.",
+          "en": "I'm not used to the weather here yet."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.xinli",
+      "conceptId": "zh-xinli",
+      "hanzi": "心里",
+      "pinyin": "xīnli",
+      "hanViet": "tâm lý",
+      "vi": "trong lòng",
+      "en": "in one's heart",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他心里很高兴。",
+          "pinyin": "Tā xīnli hěn gāoxìng.",
+          "vi": "Trong lòng anh ấy rất vui.",
+          "en": "He's happy inside."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.gandao",
+      "conceptId": "zh-gandao",
+      "hanzi": "感到",
+      "pinyin": "gǎndào",
+      "hanViet": "cảm đáo",
+      "vi": "cảm thấy",
+      "en": "to feel",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我感到很累。",
+          "pinyin": "Wǒ gǎndào hěn lèi.",
+          "vi": "Tôi cảm thấy rất mệt.",
+          "en": "I feel very tired."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.yuanyi",
+      "conceptId": "zh-yuanyi",
+      "hanzi": "愿意",
+      "pinyin": "yuànyì",
+      "hanViet": "nguyện ý",
+      "vi": "bằng lòng, muốn",
+      "en": "to be willing",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你愿意跟我一起去吗？",
+          "pinyin": "Nǐ yuànyì gēn wǒ yìqǐ qù ma?",
+          "vi": "Bạn có muốn đi cùng tôi không?",
+          "en": "Would you like to come with me?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.jie-2",
+      "conceptId": "zh-jie-2",
+      "hanzi": "借",
+      "pinyin": "jiè",
+      "hanViet": "tá",
+      "vi": "mượn; cho mượn",
+      "en": "to borrow; to lend",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我可以借你的笔吗？",
+          "pinyin": "Wǒ kěyǐ jiè nǐ de bǐ ma?",
+          "vi": "Tôi mượn bút bạn được không?",
+          "en": "May I borrow your pen?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.jie-3",
+      "conceptId": "zh-jie-3",
+      "hanzi": "接",
+      "pinyin": "jiē",
+      "hanViet": "tiếp",
+      "vi": "đón; nghe (điện thoại)",
+      "en": "to pick up; to answer",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我去机场接朋友。",
+          "pinyin": "Wǒ qù jīchǎng jiē péngyou.",
+          "vi": "Tôi ra sân bay đón bạn.",
+          "en": "I'm picking up a friend at the airport."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.yang-2",
+      "conceptId": "zh-yang-2",
+      "hanzi": "养",
+      "pinyin": "yǎng",
+      "hanViet": "dưỡng",
+      "vi": "nuôi",
+      "en": "to raise (animals, kids)",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "奶奶养了很多鸡。",
+          "pinyin": "Nǎinai yǎng le hěn duō jī.",
+          "vi": "Bà nuôi rất nhiều gà.",
+          "en": "Grandma keeps lots of chickens."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.jieri",
+      "conceptId": "zh-jieri",
+      "hanzi": "节日",
+      "pinyin": "jiérì",
+      "hanViet": "tiết nhật",
+      "vi": "ngày lễ",
+      "en": "festival",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "新年是中国很重要的节日。",
+          "pinyin": "Xīnnián shì Zhōngguó hěn zhòngyào de jiérì.",
+          "vi": "Năm mới là ngày lễ rất quan trọng ở Trung Quốc.",
+          "en": "New Year is a very important holiday in China."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.jie-4",
+      "conceptId": "zh-jie-4",
+      "hanzi": "节",
+      "pinyin": "jié",
+      "hanViet": "tiết",
+      "vi": "ngày lễ; tiết học",
+      "en": "festival; period",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天下午有两节课。",
+          "pinyin": "Jīntiān xiàwǔ yǒu liǎng jié kè.",
+          "vi": "Chiều nay có hai tiết học.",
+          "en": "There are two classes this afternoon."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.guojie",
+      "conceptId": "zh-guojie",
+      "hanzi": "过节",
+      "pinyin": "guòjié",
+      "hanViet": "quá tiết",
+      "vi": "đón lễ",
+      "en": "to celebrate a festival",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "过节的时候我们一家人吃饭。",
+          "pinyin": "Guòjié de shíhou wǒmen yì jiā rén chī fàn.",
+          "vi": "Ngày lễ cả nhà chúng tôi cùng ăn cơm.",
+          "en": "On holidays the whole family eats together."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.xinnian",
+      "conceptId": "zh-xinnian",
+      "hanzi": "新年",
+      "pinyin": "xīnnián",
+      "hanViet": "tân niên",
+      "vi": "năm mới",
+      "en": "New Year",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "新年快乐！",
+          "pinyin": "Xīnnián kuàilè!",
+          "vi": "Chúc mừng năm mới!",
+          "en": "Happy New Year!"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk3.g.shi-de",
+      "title": {
+        "vi": "Nhấn mạnh khi nào, ở đâu, thế nào: 是 … 的",
+        "en": "Emphasis: 是 … 的"
+      },
+      "pattern": "Chủ ngữ + 是 + thời gian / nơi / cách thức / người + động từ + 的",
+      "explain": {
+        "vi": "Dùng cho việc ĐÃ xảy ra, khi muốn nhấn mạnh chi tiết: 我是去年来的 (tôi đến vào NĂM NGOÁI), 他是坐飞机来的 (anh ấy đến BẰNG MÁY BAY). Phủ định: 不是 … 的.",
+        "en": "是…的 highlights when/where/how a past event happened."
+      },
+      "examples": [
+        {
+          "text": "你是什么时候出生的？",
+          "pinyin": "Nǐ shì shénme shíhou chūshēng de?",
+          "vi": "Bạn sinh năm nào?",
+          "en": "When were you born?"
+        },
+        {
+          "text": "我们是在图书馆认识的。",
+          "pinyin": "Wǒmen shì zài túshūguǎn rènshi de.",
+          "vi": "Chúng tôi quen nhau ở thư viện.",
+          "en": "We met at the library."
+        },
+        {
+          "text": "我不是一个人来的。",
+          "pinyin": "Wǒ bú shì yí gè rén lái de.",
+          "vi": "Tôi không đến một mình.",
+          "en": "I didn't come alone."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "他",
+          "after": "坐高铁来的。",
+          "answer": "是",
+          "options": [
+            "是",
+            "在",
+            "把"
+          ],
+          "vi": "Anh ấy đến bằng tàu cao tốc.",
+          "en": "He came by high-speed train."
+        },
+        {
+          "type": "order",
+          "text": "这个蛋糕是妈妈做的。",
+          "vi": "Cái bánh này do mẹ làm.",
+          "en": "Mum made this cake."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk3.g.gen-jianmian",
+      "title": {
+        "vi": "Làm gì cùng ai: 跟 + người + 见面 / 结婚 / 聊天儿",
+        "en": "With someone: 跟 + person + verb"
+      },
+      "pattern": "跟 + người + 见面 / 结婚 / 聊天儿 / 一起 + động từ",
+      "explain": {
+        "vi": "Một số động từ không mang tân ngữ chỉ người, phải dùng 跟 đứng trước: 跟她结婚 (không nói 结婚她), 跟朋友见面, 跟妈妈聊天儿.",
+        "en": "These verbs take the person via 跟."
+      },
+      "examples": [
+        {
+          "text": "我明天跟老同学见面。",
+          "pinyin": "Wǒ míngtiān gēn lǎo tóngxué jiànmiàn.",
+          "vi": "Mai tôi gặp bạn học cũ.",
+          "en": "I'm meeting an old classmate tomorrow."
+        },
+        {
+          "text": "他跟一个中国女孩儿结婚了。",
+          "pinyin": "Tā gēn yí gè Zhōngguó nǚháir jiéhūn le.",
+          "vi": "Anh ấy cưới một cô gái Trung Quốc.",
+          "en": "He married a Chinese girl."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我想",
+          "after": "你聊天儿。",
+          "answer": "跟",
+          "options": [
+            "跟",
+            "给",
+            "对"
+          ],
+          "vi": "Tôi muốn nói chuyện với bạn.",
+          "en": "I want to chat with you."
+        },
+        {
+          "type": "order",
+          "text": "我们在门口见面吧。",
+          "vi": "Mình gặp nhau ở cửa nhé.",
+          "en": "Let's meet at the door."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk3.g.dui",
+      "title": {
+        "vi": "Đối với ai: 对 + người + tính từ",
+        "en": "Towards someone: 对 + person"
+      },
+      "pattern": "对 + người / việc + 很 + 热情 / 好 / 关心 …",
+      "explain": {
+        "vi": "对 chỉ thái độ hướng về ai: 他对我很好 (anh ấy tốt với tôi), 老师对学生很热情. Cũng dùng với 感兴趣 đã học.",
+        "en": "对 marks who an attitude is directed at."
+      },
+      "examples": [
+        {
+          "text": "邻居对我们很热情。",
+          "pinyin": "Línjū duì wǒmen hěn rèqíng.",
+          "vi": "Hàng xóm rất nhiệt tình với chúng tôi.",
+          "en": "Our neighbours are very welcoming."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "奶奶",
+          "after": "我特别好。",
+          "answer": "对",
+          "options": [
+            "对",
+            "跟",
+            "离"
+          ],
+          "vi": "Bà đặc biệt tốt với tôi.",
+          "en": "Grandma is especially kind to me."
+        },
+        {
+          "type": "order",
+          "text": "老师对我们很关心。",
+          "vi": "Thầy rất quan tâm chúng tôi.",
+          "en": "The teacher really cares about us."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk3.r.laotongxue",
+      "title": {
+        "vi": "Gặp lại bạn cũ",
+        "en": "Meeting an old friend"
+      },
+      "lines": [
+        {
+          "text": "上个星期我在商场遇见了一个女生，我觉得我认得她。",
+          "pinyin": "Shàng gè xīngqī wǒ zài shāngchǎng yùjiàn le yí gè nǚshēng, wǒ juéde wǒ rènde tā.",
+          "vi": "Tuần trước tôi gặp một bạn nữ ở trung tâm thương mại, thấy như quen.",
+          "en": "Last week I saw a girl at the mall I thought I knew."
+        },
+        {
+          "text": "她是我的初中同学，我们是在越南认识的。",
+          "pinyin": "Tā shì wǒ de chūzhōng tóngxué, wǒmen shì zài Yuènán rènshi de.",
+          "vi": "Cô ấy là bạn cấp hai của tôi, chúng tôi quen nhau ở Việt Nam.",
+          "en": "She was my junior-high classmate; we met in Vietnam."
+        },
+        {
+          "text": "她现在跟一个中国人结婚了，在北京生活。",
+          "pinyin": "Tā xiànzài gēn yí gè Zhōngguó rén jiéhūn le, zài Běijīng shēnghuó.",
+          "vi": "Giờ cô ấy đã cưới một người Trung Quốc và sống ở Bắc Kinh.",
+          "en": "She's now married to a Chinese man and lives in Beijing."
+        },
+        {
+          "text": "我们聊天儿聊了两个小时，心里特别高兴。",
+          "pinyin": "Wǒmen liáotiānr liáo le liǎng gè xiǎoshí, xīnli tèbié gāoxìng.",
+          "vi": "Chúng tôi trò chuyện hai tiếng, trong lòng vui lắm.",
+          "en": "We chatted for two hours and I was thrilled."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Hai người quen nhau ở đâu?",
+            "en": "Where did they first meet?"
+          },
+          "options": [
+            {
+              "vi": "Việt Nam",
+              "en": "Vietnam"
+            },
+            {
+              "vi": "Bắc Kinh",
+              "en": "Beijing"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Họ nói chuyện bao lâu?",
+            "en": "How long did they chat?"
+          },
+          "options": [
+            {
+              "vi": "Hai tiếng",
+              "en": "Two hours"
+            },
+            {
+              "vi": "Mười phút",
+              "en": "Ten minutes"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
