@@ -1,0 +1,102 @@
+import lib
+lib.LEVEL = 4
+lib.EXCLUDE = 'hsk4/unit-12.json'
+from lib import *
+
+def w(hz, hv, vi, en, pos, t, p, v, e, **kw):
+    return W(hz, hv, vi, en, pos, S(t, p, v, e), **kw)
+
+zh_words = [
+    w('队', 'đội', 'đội', 'team', 'noun', '我们队赢了。', 'Wǒmen duì yíng le.', 'Đội mình thắng rồi.', 'Our team won.', py='duì'),
+    w('队员', 'đội viên', 'thành viên đội', 'team member', 'noun', '我们队有十一个队员。', 'Wǒmen duì yǒu shíyī gè duìyuán.', 'Đội có mười một người.', 'There are eleven players in our team.'),
+    w('队长', 'đội trưởng', 'đội trưởng', 'captain', 'noun', '他是我们的队长。', 'Tā shì wǒmen de duìzhǎng.', 'Anh ấy là đội trưởng.', 'He is our captain.'),
+    w('球队', 'cầu đội', 'đội bóng', 'ball team', 'noun', '你喜欢哪个球队？', 'Nǐ xǐhuan nǎge qiúduì?', 'Bạn thích đội bóng nào?', 'Which team do you support?'),
+    w('球迷', 'cầu mê', 'người hâm mộ bóng', 'fan', 'noun', '他是一个足球球迷。', 'Tā shì yí gè zúqiú qiúmí.', 'Anh ấy mê bóng đá.', 'He is a football fan.'),
+    w('排球', 'bài cầu', 'bóng chuyền', 'volleyball', 'noun', '她会打排球。', 'Tā huì dǎ páiqiú.', 'Cô ấy biết chơi bóng chuyền.', 'She plays volleyball.'),
+    w('乒乓球', 'binh bàng cầu', 'bóng bàn', 'table tennis', 'noun', '很多中国人喜欢打乒乓球。', 'Hěn duō Zhōngguórén xǐhuan dǎ pīngpāngqiú.', 'Nhiều người Trung Quốc thích bóng bàn.', 'Many Chinese enjoy table tennis.'),
+    w('操场', 'thao trường', 'sân vận động (trường)', 'sports ground', 'noun', '学生们在操场上跑步。', 'Xuéshengmen zài cāochǎng shàng pǎobù.', 'Học sinh chạy trên sân.', 'The students are running on the field.'),
+    w('教练', 'giáo luyện', 'huấn luyện viên', 'coach', 'noun', '教练让我们多练习。', 'Jiàoliàn ràng wǒmen duō liànxí.', 'Huấn luyện viên bảo tập nhiều.', 'The coach told us to practise more.'),
+    w('参赛', 'tham tái', 'dự thi, thi đấu', 'to compete', 'verb', '今年有二十个队参赛。', 'Jīnnián yǒu èrshí gè duì cānsài.', 'Năm nay có hai mươi đội dự thi.', 'Twenty teams are competing this year.'),
+    w('大赛', 'đại tái', 'giải đấu lớn', 'major competition', 'noun', '她参加了唱歌大赛。', 'Tā cānjiā le chànggē dàsài.', 'Cô ấy dự cuộc thi hát lớn.', 'She entered a big singing contest.'),
+    w('竞争', 'cạnh tranh', 'cạnh tranh', 'to compete; competition', 'noun', '这次比赛的竞争很大。', 'Zhè cì bǐsài de jìngzhēng hěn dà.', 'Lần này cạnh tranh gay gắt.', 'Competition is fierce this time.'),
+    w('赢', 'doanh', 'thắng', 'to win', 'verb', '昨天的比赛我们赢了。', 'Zuótiān de bǐsài wǒmen yíng le.', 'Trận hôm qua ta thắng.', 'We won yesterday.', py='yíng'),
+    w('输', 'thâu', 'thua', 'to lose', 'verb', '输了也没关系。', 'Shū le yě méi guānxi.', 'Thua cũng không sao.', "It doesn't matter if we lose.", py='shū'),
+    w('打败', 'đả bại', 'đánh bại', 'to defeat', 'verb', '他们打败了很强的对手。', 'Tāmen dǎbài le hěn qiáng de duìshǒu.', 'Họ đánh bại đối thủ mạnh.', 'They beat a strong opponent.'),
+    w('对手', 'đối thủ', 'đối thủ', 'opponent', 'noun', '他是我最大的对手。', 'Tā shì wǒ zuì dà de duìshǒu.', 'Anh ấy là đối thủ lớn nhất của tôi.', 'He is my biggest rival.'),
+    w('对方', 'đối phương', 'bên kia', 'the other side', 'noun', '我们要尊重对方。', 'Wǒmen yào zūnzhòng duìfāng.', 'Cần tôn trọng đối phương.', 'We must respect the other side.'),
+    w('失败', 'thất bại', 'thất bại', 'to fail', 'verb', '失败了可以再来。', 'Shībài le kěyǐ zài lái.', 'Thất bại thì làm lại.', 'If you fail, try again.'),
+    w('成功', 'thành công', 'thành công', 'to succeed', 'verb', '祝你成功！', 'Zhù nǐ chénggōng!', 'Chúc bạn thành công!', 'I wish you success!', py='chénggōng'),
+    w('取得', 'thủ đắc', 'đạt được', 'to obtain', 'verb', '他取得了很好的成绩。', 'Tā qǔdé le hěn hǎo de chéngjì.', 'Anh ấy đạt thành tích tốt.', 'He achieved excellent results.'),
+    w('获得', 'hoạch đắc', 'giành được', 'to gain', 'verb', '她获得了第一名。', 'Tā huòdé le dì yī míng.', 'Cô ấy giành giải nhất.', 'She took first place.'),
+    w('获奖', 'hoạch tưởng', 'đoạt giải', 'to win a prize', 'verb', '听说你获奖了！', 'Tīngshuō nǐ huòjiǎng le!', 'Nghe nói bạn đoạt giải!', 'I hear you won a prize!'),
+    w('奖', 'tưởng', 'giải thưởng', 'prize', 'noun', '他得了一个大奖。', 'Tā dé le yí gè dà jiǎng.', 'Anh ấy được giải lớn.', 'He won a big prize.', py='jiǎng'),
+    w('奖金', 'tưởng kim', 'tiền thưởng', 'prize money; bonus', 'noun', '年底公司会发奖金。', 'Niándǐ gōngsī huì fā jiǎngjīn.', 'Cuối năm công ty phát thưởng.', 'The company pays bonuses at year end.'),
+    w('年底', 'niên để', 'cuối năm', 'end of the year', 'noun', '年底我们很忙。', 'Niándǐ wǒmen hěn máng.', 'Cuối năm chúng tôi bận.', 'We are busy at year end.'),
+    w('超过', 'siêu quá', 'vượt quá', 'to exceed', 'verb', '参加的人超过了一百个。', 'Cānjiā de rén chāoguò le yìbǎi gè.', 'Người tham gia hơn một trăm.', 'More than a hundred took part.'),
+    w('赶上', 'cản thượng', 'đuổi kịp', 'to catch up', 'verb', '快跑，赶上他们！', 'Kuài pǎo, gǎnshang tāmen!', 'Chạy mau, đuổi kịp họ!', 'Run and catch them up!'),
+    w('加油', 'gia du', 'cố lên', 'come on!', 'verb', '加油！还有一百米！', 'Jiāyóu! Hái yǒu yìbǎi mǐ!', 'Cố lên! Còn một trăm mét!', 'Come on! A hundred metres to go!'),
+    w('积极', 'tích cực', 'tích cực', 'active; positive', 'adjective', '他很积极地参加活动。', 'Tā hěn jījí de cānjiā huódòng.', 'Anh ấy tích cực tham gia hoạt động.', 'He takes an active part.'),
+    w('京剧', 'kinh kịch', 'Kinh kịch', 'Beijing opera', 'noun', '我爷爷喜欢听京剧。', 'Wǒ yéye xǐhuan tīng Jīngjù.', 'Ông tôi thích nghe Kinh kịch.', 'My grandpa loves Beijing opera.'),
+    w('话剧', 'thoại kịch', 'kịch nói', 'stage play', 'noun', '我们去看话剧吧。', 'Wǒmen qù kàn huàjù ba.', 'Đi xem kịch nói nhé.', "Let's go to a play."),
+    w('剧院', 'kịch viện', 'nhà hát', 'theatre', 'noun', '剧院就在前面。', 'Jùyuàn jiù zài qiánmiàn.', 'Nhà hát ngay phía trước.', 'The theatre is just ahead.'),
+    w('电视剧', 'điện thị kịch', 'phim truyền hình', 'TV drama', 'noun', '这部电视剧很好看。', 'Zhè bù diànshìjù hěn hǎokàn.', 'Phim bộ này hay lắm.', 'This series is great.'),
+    w('部', 'bộ', 'bộ (phim, sách)', 'measure for films; section', 'measure', '这是一部很好的电影。', 'Zhè shì yí bù hěn hǎo de diànyǐng.', 'Đây là bộ phim hay.', 'This is a fine film.', py='bù', slug='bu-measure'),
+    w('演', 'diễn', 'diễn', 'to act; perform', 'verb', '他在电影里演一位老师。', 'Tā zài diànyǐng lǐ yǎn yí wèi lǎoshī.', 'Anh ấy đóng vai thầy giáo trong phim.', 'He plays a teacher in the film.', py='yǎn'),
+    w('演员', 'diễn viên', 'diễn viên', 'actor', 'noun', '她是一位有名的演员。', 'Tā shì yí wèi yǒumíng de yǎnyuán.', 'Cô ấy là diễn viên nổi tiếng.', 'She is a famous actor.'),
+    w('演出', 'diễn xuất', 'buổi biểu diễn', 'performance', 'noun', '演出七点开始。', 'Yǎnchū qī diǎn kāishǐ.', 'Biểu diễn bắt đầu lúc bảy giờ.', 'The show starts at seven.'),
+    w('演唱', 'diễn xướng', 'biểu diễn hát', 'to sing (on stage)', 'verb', '他演唱了三首歌。', 'Tā yǎnchàng le sān shǒu gē.', 'Anh ấy hát ba bài.', 'He sang three songs.'),
+    w('首', 'thủ', 'bài (lượng từ cho bài hát, thơ)', 'measure for songs', 'measure', '这首歌很好听。', 'Zhè shǒu gē hěn hǎotīng.', 'Bài hát này hay.', 'This song is lovely.', py='shǒu'),
+    w('歌手', 'ca thủ', 'ca sĩ', 'singer', 'noun', '你最喜欢哪个歌手？', 'Nǐ zuì xǐhuan nǎge gēshǒu?', 'Bạn thích ca sĩ nào nhất?', 'Who is your favourite singer?'),
+    w('歌声', 'ca thanh', 'tiếng hát', 'singing', 'noun', '她的歌声很美。', 'Tā de gēshēng hěn měi.', 'Giọng hát cô ấy rất hay.', 'Her singing is beautiful.'),
+    w('钢琴', 'cương cầm', 'đàn piano', 'piano', 'noun', '他会弹钢琴。', 'Tā huì tán gāngqín.', 'Anh ấy biết chơi piano.', 'He can play the piano.'),
+    w('弹', 'đàn', 'đàn, gảy', 'to play (strings, keys)', 'verb', '请弹一首歌。', 'Qǐng tán yì shǒu gē.', 'Đàn một bài đi.', 'Play us a song.', py='tán'),
+    w('琴', 'cầm', 'đàn', 'stringed or keyboard instrument', 'noun', '你每天练琴吗？', 'Nǐ měi tiān liàn qín ma?', 'Ngày nào bạn cũng tập đàn à?', 'Do you practise every day?', py='qín'),
+    w('艺术', 'nghệ thuật', 'nghệ thuật', 'art', 'noun', '她对艺术很感兴趣。', 'Tā duì yìshù hěn gǎn xìngqù.', 'Cô ấy thích nghệ thuật.', 'She is keen on art.'),
+    w('精彩', 'tinh thái', 'đặc sắc', 'wonderful', 'adjective', '昨天的演出很精彩。', 'Zuótiān de yǎnchū hěn jīngcǎi.', 'Buổi diễn hôm qua đặc sắc.', "Yesterday's show was superb."),
+    w('吸引', 'hấp dẫn', 'thu hút', 'to attract', 'verb', '这个节目吸引了很多观众。', 'Zhège jiémù xīyǐn le hěn duō guānzhòng.', 'Tiết mục này thu hút nhiều khán giả.', 'The show drew a big audience.'),
+    w('有趣', 'hữu thú', 'thú vị', 'interesting', 'adjective', '这个故事很有趣。', 'Zhège gùshi hěn yǒuqù.', 'Chuyện này thú vị.', 'This story is amusing.'),
+    w('流行', 'lưu hành', 'thịnh hành', 'popular', 'adjective', '这首歌现在很流行。', 'Zhè shǒu gē xiànzài hěn liúxíng.', 'Bài này đang thịnh.', 'This song is big at the moment.'),
+    w('小说', 'tiểu thuyết', 'tiểu thuyết', 'novel', 'noun', '我喜欢看小说。', 'Wǒ xǐhuan kàn xiǎoshuō.', 'Tôi thích đọc tiểu thuyết.', 'I like reading novels.'),
+    w('作家', 'tác gia', 'nhà văn', 'writer', 'noun', '他是一位很有名的作家。', 'Tā shì yí wèi hěn yǒumíng de zuòjiā.', 'Ông ấy là nhà văn nổi tiếng.', 'He is a well-known writer.'),
+    w('作者', 'tác giả', 'tác giả', 'author', 'noun', '这本书的作者是谁？', 'Zhè běn shū de zuòzhě shì shéi?', 'Tác giả cuốn này là ai?', 'Who is the author?'),
+    w('作品', 'tác phẩm', 'tác phẩm', 'work (of art)', 'noun', '这是他最好的作品。', 'Zhè shì tā zuì hǎo de zuòpǐn.', 'Đây là tác phẩm hay nhất của ông.', 'This is his finest work.'),
+    w('文章', 'văn chương', 'bài viết', 'article', 'noun', '这篇文章很有意思。', 'Zhè piān wénzhāng hěn yǒu yìsi.', 'Bài này rất hay.', 'This article is interesting.'),
+]
+
+zh_grammar = [
+    G('zh.hsk4.g.ying-le', 'Thắng, thua và đối thủ', 'Winning and losing',
+      'A + 赢了/打败了 + B · A 输给了 B',
+      '赢 đứng một mình hoặc kèm trận đấu (赢了比赛); muốn nói đánh bại người nào dùng 打败 hoặc 赢了. 输给 + người thắng.',
+      '打败 takes the loser; 输给 takes the winner.',
+      [S('我们队输给了他们。', 'Wǒmen duì shū gěi le tāmen.', 'Đội mình thua họ.', 'Our team lost to them.'),
+       S('我们打败了对手。', 'Wǒmen dǎbài le duìshǒu.', 'Chúng tôi đánh bại đối thủ.', 'We beat the opposition.')],
+      [('c', '这次比赛我们输', '给', '了北京队。', ['给', '在', '到'], 'Trận này ta thua đội Bắc Kinh.', 'We lost to the Beijing team.'),
+       ('o', '他们队赢了两场比赛。', 'Đội họ thắng hai trận.', 'Their team won two matches.')]),
+    G('zh.hsk4.g.liangci-yishu', 'Lượng từ nghệ thuật: 首, 场, 部, 篇', 'Measure words for the arts',
+      '首 (歌) · 场 (演出/比赛) · 部 (电影) · 篇 (文章)',
+      'Mỗi loại tác phẩm đi với lượng từ riêng: 一首歌, 一场比赛, 一部电影, 一篇文章.',
+      'Each kind of work has its own measure word.',
+      [S('我们看了一场很精彩的演出。', 'Wǒmen kàn le yì chǎng hěn jīngcǎi de yǎnchū.', 'Chúng tôi xem một buổi diễn đặc sắc.', 'We saw a wonderful performance.')],
+      [('c', '请给大家唱一', '首', '歌。', ['首', '场', '篇'], 'Hát cho mọi người một bài.', 'Sing us a song.'),
+       ('o', '她写了一篇很好的文章。', 'Cô ấy viết một bài hay.', 'She wrote a fine article.')]),
+    G('zh.hsk4.g.shu-ye', 'Dù … cũng không sao: … 也没关系', 'Never mind if …',
+      '(即使) + việc xấu + 也没关系 / 也没什么',
+      'Câu an ủi thường dùng: 输了也没关系 (thua cũng không sao).',
+      'A way to reassure.',
+      [S('考得不好也没关系，下次努力。', 'Kǎo de bù hǎo yě méi guānxi, xià cì nǔlì.', 'Thi không tốt cũng không sao, lần sau cố.', "A poor mark doesn't matter; try harder next time.")],
+      [('c', '输了比赛', '也', '没关系。', ['也', '就', '才'], 'Thua trận cũng không sao.', "Losing the match doesn't matter."),
+       ('o', '你不想去也没关系。', 'Bạn không muốn đi cũng không sao.', "It's fine if you don't want to go.")]),
+]
+
+zh_readings = [
+    R('zh.hsk4.r.bisai', 'Hội thoại: Sau trận đấu', 'Dialogue: After the match', [
+        ('Lan', '昨天的比赛怎么样？你们赢了吗？', 'Zuótiān de bǐsài zěnmeyàng? Nǐmen yíng le ma?', 'Trận hôm qua sao rồi? Thắng không?', 'How did the match go? Did you win?'),
+        ('Minh', '输了，对手很强。', 'Shū le, duìshǒu hěn qiáng.', 'Thua, đối thủ mạnh quá.', 'We lost. They were strong.'),
+        ('Lan', '别难过，输了也没关系。', 'Bié nánguò, shū le yě méi guānxi.', 'Đừng buồn, thua cũng không sao.', "Don't be upset; it doesn't matter."),
+        ('Minh', '教练也这么说。他让我们积极练习，下次一定赢。', 'Jiàoliàn yě zhème shuō. Tā ràng wǒmen jījí liànxí, xià cì yídìng yíng.', 'Huấn luyện viên cũng nói vậy, bảo tích cực tập, lần sau chắc thắng.', 'The coach said the same: practise hard and win next time.'),
+        ('Lan', '好，下次我去给你们加油！', 'Hǎo, xià cì wǒ qù gěi nǐmen jiāyóu!', 'Được, lần sau mình đến cổ vũ!', "Right, next time I'll come and cheer you on!"),
+    ], [('Đội Minh thế nào?', "How did Minh's team do?", [('Thua', 'Lost'), ('Thắng', 'Won')], 0),
+        ('Lần sau Lan làm gì?', 'What will Lan do next time?', [('Đến cổ vũ', 'Come to cheer'), ('Làm huấn luyện viên', 'Coach')], 0)]),
+]
+
+write(12, 'Thể thao và giải trí', 'Sport and entertainment', zh_words, zh_grammar, zh_readings)
