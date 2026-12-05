@@ -1,0 +1,1171 @@
+{
+  "id": "zh.hsk4.u07",
+  "lang": "zh",
+  "level": 4,
+  "unit": 7,
+  "title": {
+    "vi": "Ăn uống và tụ họp",
+    "en": "Food and get-togethers"
+  },
+  "words": [
+    {
+      "id": "zh.hsk4.canting",
+      "conceptId": "zh-canting",
+      "hanzi": "餐厅",
+      "pinyin": "cāntīng",
+      "hanViet": "xan sảnh",
+      "vi": "nhà hàng, phòng ăn",
+      "en": "restaurant; dining room",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个餐厅的菜很好吃。",
+          "pinyin": "Zhège cāntīng de cài hěn hǎochī.",
+          "vi": "Món ở nhà hàng này rất ngon.",
+          "en": "The food at this restaurant is good."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shitang",
+      "conceptId": "zh-shitang",
+      "hanzi": "食堂",
+      "pinyin": "shítáng",
+      "hanViet": "thực đường",
+      "vi": "nhà ăn (trường, cơ quan)",
+      "en": "canteen",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "中午我在食堂吃饭。",
+          "pinyin": "Zhōngwǔ wǒ zài shítáng chī fàn.",
+          "vi": "Trưa tôi ăn ở nhà ăn.",
+          "en": "I have lunch in the canteen."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.kuaican",
+      "conceptId": "zh-kuaican",
+      "hanzi": "快餐",
+      "pinyin": "kuàicān",
+      "hanViet": "khoái xan",
+      "vi": "đồ ăn nhanh",
+      "en": "fast food",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "快餐对身体不太好。",
+          "pinyin": "Kuàicān duì shēntǐ bú tài hǎo.",
+          "vi": "Đồ ăn nhanh không tốt lắm.",
+          "en": "Fast food isn't very good for you."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zhongcan",
+      "conceptId": "zh-zhongcan",
+      "hanzi": "中餐",
+      "pinyin": "zhōngcān",
+      "hanViet": "trung xan",
+      "vi": "món ăn Trung Quốc",
+      "en": "Chinese food",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的外国朋友很喜欢中餐。",
+          "pinyin": "Wǒ de wàiguó péngyou hěn xǐhuan zhōngcān.",
+          "vi": "Bạn nước ngoài của tôi rất thích món Trung.",
+          "en": "My foreign friend loves Chinese food."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zaocan",
+      "conceptId": "zh-zaocan",
+      "hanzi": "早餐",
+      "pinyin": "zǎocān",
+      "hanViet": "tảo xan",
+      "vi": "bữa sáng",
+      "en": "breakfast",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "早餐一定要吃。",
+          "pinyin": "Zǎocān yídìng yào chī.",
+          "vi": "Nhất định phải ăn sáng.",
+          "en": "You must eat breakfast."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.wucan",
+      "conceptId": "zh-wucan",
+      "hanzi": "午餐",
+      "pinyin": "wǔcān",
+      "hanViet": "ngọ xan",
+      "vi": "bữa trưa",
+      "en": "lunch",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公司提供免费午餐。",
+          "pinyin": "Gōngsī tígōng miǎnfèi wǔcān.",
+          "vi": "Công ty cấp bữa trưa miễn phí.",
+          "en": "The company provides free lunch."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.wancan",
+      "conceptId": "zh-wancan",
+      "hanzi": "晚餐",
+      "pinyin": "wǎncān",
+      "hanViet": "vãn xan",
+      "vi": "bữa tối",
+      "en": "dinner",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天的晚餐很丰富。",
+          "pinyin": "Jīntiān de wǎncān hěn fēngfù.",
+          "vi": "Bữa tối nay thịnh soạn.",
+          "en": "Tonight's dinner is generous."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.dun",
+      "conceptId": "zh-dun",
+      "hanzi": "顿",
+      "pinyin": "dùn",
+      "hanViet": "đốn",
+      "vi": "bữa (lượng từ)",
+      "en": "measure for meals",
+      "pos": "measure",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我每天吃三顿饭。",
+          "pinyin": "Wǒ měi tiān chī sān dùn fàn.",
+          "vi": "Mỗi ngày tôi ăn ba bữa.",
+          "en": "I eat three meals a day."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.fen-2",
+      "conceptId": "zh-fen-2",
+      "hanzi": "份",
+      "pinyin": "fèn",
+      "hanViet": "phần",
+      "vi": "phần, suất",
+      "en": "portion; copy",
+      "pos": "measure",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请给我两份饺子。",
+          "pinyin": "Qǐng gěi wǒ liǎng fèn jiǎozi.",
+          "vi": "Cho tôi hai suất sủi cảo.",
+          "en": "Two portions of dumplings, please."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shipin",
+      "conceptId": "zh-shipin",
+      "hanzi": "食品",
+      "pinyin": "shípǐn",
+      "hanViet": "thực phẩm",
+      "vi": "thực phẩm",
+      "en": "food products",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "超市里有很多食品。",
+          "pinyin": "Chāoshì lǐ yǒu hěn duō shípǐn.",
+          "vi": "Siêu thị có nhiều thực phẩm.",
+          "en": "The supermarket stocks lots of food."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shiwu",
+      "conceptId": "zh-shiwu",
+      "hanzi": "食物",
+      "pinyin": "shíwù",
+      "hanViet": "thực vật (thức ăn)",
+      "vi": "thức ăn",
+      "en": "food",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "冰箱里没有食物了。",
+          "pinyin": "Bīngxiāng lǐ méiyǒu shíwù le.",
+          "vi": "Tủ lạnh hết đồ ăn rồi.",
+          "en": "There's no food left in the fridge."
+        }
+      ],
+      "bridge": {
+        "vi": "食物 là thức ăn; \"thực vật\" (cây cỏ) là 植物.",
+        "en": "Food; plants are 植物."
+      }
+    },
+    {
+      "id": "zh.hsk4.meishi",
+      "conceptId": "zh-meishi",
+      "hanzi": "美食",
+      "pinyin": "měishí",
+      "hanViet": "mỹ thực",
+      "vi": "món ngon",
+      "en": "fine food",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个城市有很多美食。",
+          "pinyin": "Zhège chéngshì yǒu hěn duō měishí.",
+          "vi": "Thành phố này nhiều món ngon.",
+          "en": "The city is full of good food."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.xiaochi",
+      "conceptId": "zh-xiaochi",
+      "hanzi": "小吃",
+      "pinyin": "xiǎochī",
+      "hanViet": "tiểu ngật",
+      "vi": "món ăn vặt",
+      "en": "snack; street food",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这条街上的小吃很有名。",
+          "pinyin": "Zhè tiáo jiē shàng de xiǎochī hěn yǒumíng.",
+          "vi": "Đồ ăn vặt phố này rất nổi tiếng.",
+          "en": "This street's snacks are famous."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.lingshi",
+      "conceptId": "zh-lingshi",
+      "hanzi": "零食",
+      "pinyin": "língshí",
+      "hanViet": "linh thực",
+      "vi": "đồ ăn vặt (đóng gói)",
+      "en": "snacks",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "别吃太多零食。",
+          "pinyin": "Bié chī tài duō língshí.",
+          "vi": "Đừng ăn vặt nhiều quá.",
+          "en": "Don't eat too many snacks."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.binggan",
+      "conceptId": "zh-binggan",
+      "hanzi": "饼干",
+      "pinyin": "bǐnggān",
+      "hanViet": "bính can",
+      "vi": "bánh quy",
+      "en": "biscuit",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "桌子上有一些饼干。",
+          "pinyin": "Zhuōzi shàng yǒu yìxiē bǐnggān.",
+          "vi": "Trên bàn có ít bánh quy.",
+          "en": "There are some biscuits on the table."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.hezi",
+      "conceptId": "zh-hezi",
+      "hanzi": "盒子",
+      "pinyin": "hézi",
+      "hanViet": "hạp tử",
+      "vi": "cái hộp",
+      "en": "box",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个盒子里是什么？",
+          "pinyin": "Zhège hézi lǐ shì shénme?",
+          "vi": "Trong hộp này là gì?",
+          "en": "What is in this box?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.mantou",
+      "conceptId": "zh-mantou",
+      "hanzi": "馒头",
+      "pinyin": "mántou",
+      "hanViet": "man đầu",
+      "vi": "bánh bao chay (màn thầu)",
+      "en": "steamed bun",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "北方人喜欢吃馒头。",
+          "pinyin": "Běifāngrén xǐhuan chī mántou.",
+          "vi": "Người miền Bắc thích ăn màn thầu.",
+          "en": "Northerners like steamed buns."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.tang-3",
+      "conceptId": "zh-tang-3",
+      "hanzi": "汤",
+      "pinyin": "tāng",
+      "hanViet": "thang",
+      "vi": "canh",
+      "en": "soup",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个汤很好喝。",
+          "pinyin": "Zhège tāng hěn hǎohē.",
+          "vi": "Canh này rất ngon.",
+          "en": "This soup is delicious."
+        }
+      ],
+      "bridge": {
+        "vi": "汤 là canh; \"đường\" (ngọt) là 糖, cùng đọc táng.",
+        "en": "Soup; 糖 táng is sugar."
+      }
+    },
+    {
+      "id": "zh.hsk4.yan-2",
+      "conceptId": "zh-yan-2",
+      "hanzi": "盐",
+      "pinyin": "yán",
+      "hanViet": "diêm",
+      "vi": "muối",
+      "en": "salt",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "汤里的盐太多了。",
+          "pinyin": "Tāng lǐ de yán tài duō le.",
+          "vi": "Canh nhiều muối quá.",
+          "en": "There's too much salt in the soup."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.you-6",
+      "conceptId": "zh-you-6",
+      "hanzi": "油",
+      "pinyin": "yóu",
+      "hanViet": "du",
+      "vi": "dầu",
+      "en": "oil",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "做菜别放太多油。",
+          "pinyin": "Zuò cài bié fàng tài duō yóu.",
+          "vi": "Nấu ăn đừng cho nhiều dầu.",
+          "en": "Don't cook with too much oil."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.xihongshi",
+      "conceptId": "zh-xihongshi",
+      "hanzi": "西红柿",
+      "pinyin": "xīhóngshì",
+      "hanViet": "tây hồng thị",
+      "vi": "cà chua",
+      "en": "tomato",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我会做西红柿鸡蛋汤。",
+          "pinyin": "Wǒ huì zuò xīhóngshì jīdàn tāng.",
+          "vi": "Tôi biết nấu canh cà chua trứng.",
+          "en": "I can make tomato and egg soup."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.putao",
+      "conceptId": "zh-putao",
+      "hanzi": "葡萄",
+      "pinyin": "pútao",
+      "hanViet": "bồ đào",
+      "vi": "nho",
+      "en": "grape",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这些葡萄很甜。",
+          "pinyin": "Zhèxiē pútao hěn tián.",
+          "vi": "Nho này ngọt lắm.",
+          "en": "These grapes are sweet."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.putaojiu",
+      "conceptId": "zh-putaojiu",
+      "hanzi": "葡萄酒",
+      "pinyin": "pútaojiǔ",
+      "hanViet": "bồ đào tửu",
+      "vi": "rượu vang",
+      "en": "wine",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他喜欢喝葡萄酒。",
+          "pinyin": "Tā xǐhuan hē pútaojiǔ.",
+          "vi": "Anh ấy thích uống vang.",
+          "en": "He likes wine."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.baijiu",
+      "conceptId": "zh-baijiu",
+      "hanzi": "白酒",
+      "pinyin": "báijiǔ",
+      "hanViet": "bạch tửu",
+      "vi": "rượu trắng",
+      "en": "Chinese liquor",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "白酒我喝不了。",
+          "pinyin": "Báijiǔ wǒ hē bù liǎo.",
+          "vi": "Rượu trắng tôi không uống nổi.",
+          "en": "I can't drink baijiu."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.guozhi",
+      "conceptId": "zh-guozhi",
+      "hanzi": "果汁",
+      "pinyin": "guǒzhī",
+      "hanViet": "quả trấp",
+      "vi": "nước ép",
+      "en": "juice",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我要一杯果汁。",
+          "pinyin": "Wǒ yào yì bēi guǒzhī.",
+          "vi": "Tôi muốn một cốc nước ép.",
+          "en": "A glass of juice, please."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.qishui",
+      "conceptId": "zh-qishui",
+      "hanzi": "汽水",
+      "pinyin": "qìshuǐ",
+      "hanViet": "khí thủy",
+      "vi": "nước ngọt có ga",
+      "en": "fizzy drink",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "汽水不要多喝。",
+          "pinyin": "Qìshuǐ bú yào duō hē.",
+          "vi": "Đừng uống nhiều nước ngọt.",
+          "en": "Don't drink too much pop."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.suannai",
+      "conceptId": "zh-suannai",
+      "hanzi": "酸奶",
+      "pinyin": "suānnǎi",
+      "hanViet": "toan nãi",
+      "vi": "sữa chua",
+      "en": "yoghurt",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我每天早上喝酸奶。",
+          "pinyin": "Wǒ měi tiān zǎoshang hē suānnǎi.",
+          "vi": "Sáng nào tôi cũng ăn sữa chua.",
+          "en": "I have yoghurt every morning."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.suan",
+      "conceptId": "zh-suan",
+      "hanzi": "酸",
+      "pinyin": "suān",
+      "hanViet": "toan",
+      "vi": "chua",
+      "en": "sour",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个苹果有点儿酸。",
+          "pinyin": "Zhège píngguǒ yǒudiǎnr suān.",
+          "vi": "Táo này hơi chua.",
+          "en": "This apple is a bit sour."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.la",
+      "conceptId": "zh-la",
+      "hanzi": "辣",
+      "pinyin": "là",
+      "hanViet": "lạt",
+      "vi": "cay",
+      "en": "spicy",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你能吃辣的吗？",
+          "pinyin": "Nǐ néng chī là de ma?",
+          "vi": "Bạn ăn cay được không?",
+          "en": "Can you eat spicy food?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.xian-2",
+      "conceptId": "zh-xian-2",
+      "hanzi": "咸",
+      "pinyin": "xián",
+      "hanViet": "hàm",
+      "vi": "mặn",
+      "en": "salty",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个菜太咸了。",
+          "pinyin": "Zhège cài tài xián le.",
+          "vi": "Món này mặn quá.",
+          "en": "This dish is too salty."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.ku-2",
+      "conceptId": "zh-ku-2",
+      "hanzi": "苦",
+      "pinyin": "kǔ",
+      "hanViet": "khổ",
+      "vi": "đắng; khổ",
+      "en": "bitter",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这种药很苦。",
+          "pinyin": "Zhè zhǒng yào hěn kǔ.",
+          "vi": "Thuốc này đắng lắm.",
+          "en": "This medicine is very bitter."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.xiang-4",
+      "conceptId": "zh-xiang-4",
+      "hanzi": "香",
+      "pinyin": "xiāng",
+      "hanViet": "hương",
+      "vi": "thơm",
+      "en": "fragrant",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "厨房里的菜真香！",
+          "pinyin": "Chúfáng lǐ de cài zhēn xiāng!",
+          "vi": "Món trong bếp thơm quá!",
+          "en": "Something smells wonderful in the kitchen!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.weidao",
+      "conceptId": "zh-weidao",
+      "hanzi": "味道",
+      "pinyin": "wèidao",
+      "hanViet": "vị đạo",
+      "vi": "mùi vị",
+      "en": "taste",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个汤的味道怎么样？",
+          "pinyin": "Zhège tāng de wèidao zěnmeyàng?",
+          "vi": "Vị canh này thế nào?",
+          "en": "How does the soup taste?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.chufang",
+      "conceptId": "zh-chufang",
+      "hanzi": "厨房",
+      "pinyin": "chúfáng",
+      "hanViet": "trù phòng",
+      "vi": "nhà bếp",
+      "en": "kitchen",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "妈妈在厨房做饭。",
+          "pinyin": "Māma zài chúfáng zuò fàn.",
+          "vi": "Mẹ nấu cơm trong bếp.",
+          "en": "Mum is cooking in the kitchen."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.chushi",
+      "conceptId": "zh-chushi",
+      "hanzi": "厨师",
+      "pinyin": "chúshī",
+      "hanViet": "trù sư",
+      "vi": "đầu bếp",
+      "en": "cook; chef",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我叔叔是一位厨师。",
+          "pinyin": "Wǒ shūshu shì yí wèi chúshī.",
+          "vi": "Chú tôi là đầu bếp.",
+          "en": "My uncle is a chef."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.kao-2",
+      "conceptId": "zh-kao-2",
+      "hanzi": "烤",
+      "pinyin": "kǎo",
+      "hanViet": "khảo",
+      "vi": "nướng, quay",
+      "en": "to roast",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这儿的烤鱼很有名。",
+          "pinyin": "Zhèr de kǎoyú hěn yǒumíng.",
+          "vi": "Cá nướng ở đây rất nổi tiếng.",
+          "en": "The grilled fish here is famous."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.yuebing",
+      "conceptId": "zh-yuebing",
+      "hanzi": "月饼",
+      "pinyin": "yuèbing",
+      "hanViet": "nguyệt bính",
+      "vi": "bánh trung thu",
+      "en": "mooncake",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "过节的时候，很多中国人吃月饼。",
+          "pinyin": "Guòjié de shíhou, hěn duō Zhōngguórén chī yuèbing.",
+          "vi": "Ngày lễ, nhiều người Trung Quốc ăn bánh trung thu.",
+          "en": "Many Chinese eat mooncakes at festival time."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.qiaokeli",
+      "conceptId": "zh-qiaokeli",
+      "hanzi": "巧克力",
+      "pinyin": "qiǎokèlì",
+      "hanViet": "xảo khắc lực",
+      "vi": "sô-cô-la",
+      "en": "chocolate",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她送我一些巧克力。",
+          "pinyin": "Tā sòng wǒ yìxiē qiǎokèlì.",
+          "vi": "Cô ấy tặng tôi ít sô-cô-la.",
+          "en": "She gave me some chocolates."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.chaye",
+      "conceptId": "zh-chaye",
+      "hanzi": "茶叶",
+      "pinyin": "cháyè",
+      "hanViet": "trà diệp",
+      "vi": "lá trà, chè khô",
+      "en": "tea leaves",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是很好的茶叶。",
+          "pinyin": "Zhè shì hěn hǎo de cháyè.",
+          "vi": "Đây là trà ngon.",
+          "en": "This is very good tea."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.ganbei",
+      "conceptId": "zh-ganbei",
+      "hanzi": "干杯",
+      "pinyin": "gānbēi",
+      "hanViet": "can bôi",
+      "vi": "cạn ly",
+      "en": "cheers",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "为我们的友谊干杯！",
+          "pinyin": "Wèi wǒmen de yǒuyì gānbēi!",
+          "vi": "Cạn ly vì tình bạn!",
+          "en": "Here's to our friendship!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.tong-2",
+      "conceptId": "zh-tong-2",
+      "hanzi": "桶",
+      "pinyin": "tǒng",
+      "hanViet": "dũng",
+      "vi": "thùng",
+      "en": "bucket; barrel",
+      "pos": "measure",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他买了一桶油。",
+          "pinyin": "Tā mǎi le yì tǒng yóu.",
+          "vi": "Anh ấy mua một thùng dầu.",
+          "en": "He bought a drum of oil."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.yaoqing",
+      "conceptId": "zh-yaoqing",
+      "hanzi": "邀请",
+      "pinyin": "yāoqǐng",
+      "hanViet": "yêu thỉnh",
+      "vi": "mời",
+      "en": "to invite",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他邀请我去家里吃饭。",
+          "pinyin": "Tā yāoqǐng wǒ qù jiālǐ chī fàn.",
+          "vi": "Anh ấy mời tôi đến nhà ăn cơm.",
+          "en": "He invited me over for a meal."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.juhui",
+      "conceptId": "zh-juhui",
+      "hanzi": "聚会",
+      "pinyin": "jùhuì",
+      "hanViet": "tụ hội",
+      "vi": "buổi tụ họp",
+      "en": "get-together",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "周末我们有一个聚会。",
+          "pinyin": "Zhōumò wǒmen yǒu yí gè jùhuì.",
+          "vi": "Cuối tuần chúng tôi có buổi tụ họp.",
+          "en": "We're having a get-together at the weekend."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.ju-2",
+      "conceptId": "zh-ju-2",
+      "hanzi": "聚",
+      "pinyin": "jù",
+      "hanViet": "tụ",
+      "vi": "tụ họp",
+      "en": "to gather",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "很久没有聚了。",
+          "pinyin": "Hěn jiǔ méiyǒu jù le.",
+          "vi": "Lâu rồi không tụ tập.",
+          "en": "We haven't met up in ages."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.renao",
+      "conceptId": "zh-renao",
+      "hanzi": "热闹",
+      "pinyin": "rènao",
+      "hanViet": "nhiệt náo",
+      "vi": "náo nhiệt, đông vui",
+      "en": "lively",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "过年的时候街上很热闹。",
+          "pinyin": "Guònián de shíhou jiē shàng hěn rènao.",
+          "vi": "Tết đường phố rất đông vui.",
+          "en": "The streets are lively at New Year."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shoubuliao",
+      "conceptId": "zh-shoubuliao",
+      "hanzi": "受不了",
+      "pinyin": "shòubùliǎo",
+      "hanViet": "thụ bất liễu",
+      "vi": "chịu không nổi",
+      "en": "can't stand",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个菜太辣了，我受不了。",
+          "pinyin": "Zhège cài tài là le, wǒ shòubùliǎo.",
+          "vi": "Món này cay quá, tôi chịu không nổi.",
+          "en": "This is too spicy, I can't take it."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.yaoshi",
+      "conceptId": "zh-yaoshi",
+      "hanzi": "要是",
+      "pinyin": "yàoshi",
+      "hanViet": "yếu thị",
+      "vi": "nếu như",
+      "en": "if",
+      "pos": "other",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "要是你有时间，就来我家吧。",
+          "pinyin": "Yàoshi nǐ yǒu shíjiān, jiù lái wǒ jiā ba.",
+          "vi": "Nếu rảnh thì đến nhà mình nhé.",
+          "en": "If you have time, come round."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk4.g.yaoshi",
+      "title": {
+        "vi": "Nếu … thì …: 要是 … 就",
+        "en": "If … then: 要是 … 就"
+      },
+      "pattern": "要是 + giả thiết，(chủ ngữ) + 就 + kết quả",
+      "explain": {
+        "vi": "要是 giống 如果 nhưng khẩu ngữ hơn. 就 đứng sau chủ ngữ của vế sau.",
+        "en": "Spoken equivalent of 如果."
+      },
+      "examples": [
+        {
+          "text": "要是不喜欢辣的，我们就换一个菜。",
+          "pinyin": "Yàoshi bù xǐhuan là de, wǒmen jiù huàn yí gè cài.",
+          "vi": "Nếu không thích cay thì đổi món khác.",
+          "en": "If you don't like spicy food, we'll change the dish."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "明天下雨，我们就在家聚会。",
+          "answer": "要是",
+          "options": [
+            "要是",
+            "虽然",
+            "无论"
+          ],
+          "vi": "Nếu mai mưa thì tụ họp ở nhà.",
+          "en": "If it rains tomorrow we'll meet at home."
+        },
+        {
+          "type": "order",
+          "text": "要是你饿了，就吃一些饼干。",
+          "vi": "Nếu đói thì ăn ít bánh quy.",
+          "en": "If you are hungry, have some biscuits."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk4.g.shoubuliao",
+      "title": {
+        "vi": "Chịu không nổi: 受不了",
+        "en": "Can't stand: 受不了"
+      },
+      "pattern": "受不了 + sự vật · tính từ + 得 + 让人受不了",
+      "explain": {
+        "vi": "Nói không chịu đựng được. Có thể đứng một mình hoặc kèm tân ngữ: 受不了这个天气.",
+        "en": "Unbearable."
+      },
+      "examples": [
+        {
+          "text": "我受不了这么热的天气。",
+          "pinyin": "Wǒ shòubùliǎo zhème rè de tiānqì.",
+          "vi": "Tôi không chịu nổi trời nóng thế này.",
+          "en": "I can't bear heat like this."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "这个房间太热了，我",
+          "after": "了。",
+          "answer": "受不了",
+          "options": [
+            "受不了",
+            "看不到",
+            "来不及"
+          ],
+          "vi": "Phòng nóng quá, tôi chịu hết nổi.",
+          "en": "The room is so hot I can't stand it."
+        },
+        {
+          "type": "order",
+          "text": "这么苦的药我受不了。",
+          "vi": "Thuốc đắng thế tôi chịu không nổi.",
+          "en": "I can't take medicine this bitter."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk4.g.dun",
+      "title": {
+        "vi": "Lượng từ bữa và suất: 顿, 份",
+        "en": "Measure words 顿 and 份"
+      },
+      "pattern": "số + 顿 + 饭 · số + 份 + món/suất",
+      "explain": {
+        "vi": "顿 đếm bữa ăn (三顿饭); 份 đếm suất, phần (一份饺子). 顿 còn đếm lần mắng: 说了他一顿.",
+        "en": "顿 counts meals; 份 counts portions."
+      },
+      "examples": [
+        {
+          "text": "今天我请你吃一顿中餐。",
+          "pinyin": "Jīntiān wǒ qǐng nǐ chī yí dùn zhōngcān.",
+          "vi": "Hôm nay mình mời bạn một bữa món Trung.",
+          "en": "I'll treat you to a Chinese meal today."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "服务员，再来一",
+          "after": "米饭。",
+          "answer": "份",
+          "options": [
+            "份",
+            "顿",
+            "遍"
+          ],
+          "vi": "Cho thêm một suất cơm.",
+          "en": "Another portion of rice, please."
+        },
+        {
+          "type": "order",
+          "text": "他一天只吃两顿饭。",
+          "vi": "Một ngày anh ấy chỉ ăn hai bữa.",
+          "en": "He only eats two meals a day."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk4.r.juhui",
+      "title": {
+        "vi": "Hội thoại: Mời đến nhà",
+        "en": "Dialogue: An invitation"
+      },
+      "lines": [
+        {
+          "text": "周末我家有一个聚会，我想邀请你。",
+          "pinyin": "Zhōumò wǒ jiā yǒu yí gè jùhuì, wǒ xiǎng yāoqǐng nǐ.",
+          "vi": "Cuối tuần nhà mình có buổi tụ họp, mời bạn.",
+          "en": "We're having people over at the weekend. Will you come?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "太好了！你们吃什么？",
+          "pinyin": "Tài hǎo le! Nǐmen chī shénme?",
+          "vi": "Tuyệt quá! Ăn gì thế?",
+          "en": "Lovely! What are you eating?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "我父亲是厨师，他要做烤鱼和西红柿鸡蛋汤。",
+          "pinyin": "Wǒ fùqīn shì chúshī, tā yào zuò kǎoyú hé xīhóngshì jīdàn tāng.",
+          "vi": "Bố mình là đầu bếp, sẽ làm cá nướng và canh cà chua trứng.",
+          "en": "My father is a chef; he is doing grilled fish and tomato egg soup.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "听起来真香！有没有很辣的菜？我受不了辣的。",
+          "pinyin": "Tīng qǐlai zhēn xiāng! Yǒu méiyǒu hěn là de cài? Wǒ shòubùliǎo là de.",
+          "vi": "Nghe thơm quá! Có món cay không? Mình không ăn nổi cay.",
+          "en": "Sounds great! Anything very spicy? I can't handle it.",
+          "speaker": "Minh"
+        },
+        {
+          "text": "放心，没有。要是你有时间，就早一点儿来。",
+          "pinyin": "Fàngxīn, méiyǒu. Yàoshi nǐ yǒu shíjiān, jiù zǎo yìdiǎnr lái.",
+          "vi": "Yên tâm, không có. Rảnh thì đến sớm nhé.",
+          "en": "Don't worry, none. Come early if you can.",
+          "speaker": "Lan"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Bố Lan làm nghề gì?",
+            "en": "What is Lan's father's job?"
+          },
+          "options": [
+            {
+              "vi": "Đầu bếp",
+              "en": "Chef"
+            },
+            {
+              "vi": "Giáo viên",
+              "en": "Teacher"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Minh không chịu được gì?",
+            "en": "What can't Minh handle?"
+          },
+          "options": [
+            {
+              "vi": "Đồ cay",
+              "en": "Spicy food"
+            },
+            {
+              "vi": "Đồ ngọt",
+              "en": "Sweet food"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
