@@ -1,0 +1,1701 @@
+{
+  "id": "es.c1.u16",
+  "lang": "es",
+  "level": "C1",
+  "unit": 16,
+  "title": {
+    "vi": "Văn bản học thuật",
+    "en": "Academic writing"
+  },
+  "words": [
+    {
+      "id": "es.c1.corpus",
+      "conceptId": "es-c1-corpus",
+      "word": "corpus",
+      "vi": "ngữ liệu",
+      "en": "corpus",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Analizamos un corpus de cien textos.",
+          "vi": "Phân tích ngữ liệu trăm văn bản.",
+          "en": "We analysed a corpus of a hundred texts."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.marco-teorico",
+      "conceptId": "es-c1-marco-teorico",
+      "word": "marco teórico",
+      "vi": "khung lý thuyết",
+      "en": "theoretical framework",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Define el marco teórico.",
+          "vi": "Xác định khung lý thuyết.",
+          "en": "Define the theoretical framework."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.metodologia",
+      "conceptId": "es-c1-metodologia",
+      "word": "metodología",
+      "vi": "phương pháp luận",
+      "en": "methodology",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La metodología es sólida.",
+          "vi": "Phương pháp vững.",
+          "en": "The methodology is sound."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.muestreo",
+      "conceptId": "es-c1-muestreo",
+      "word": "muestreo",
+      "vi": "lấy mẫu",
+      "en": "sampling",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El muestreo fue aleatorio.",
+          "vi": "Lấy mẫu ngẫu nhiên.",
+          "en": "Sampling was random."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.variable",
+      "conceptId": "es-c1-variable",
+      "word": "variable",
+      "vi": "biến số",
+      "en": "variable",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Controlamos cada variable.",
+          "vi": "Kiểm soát từng biến.",
+          "en": "We controlled each variable."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.correlacion",
+      "conceptId": "es-c1-correlacion",
+      "word": "correlación",
+      "vi": "tương quan",
+      "en": "correlation",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Hay una correlación débil.",
+          "vi": "Tương quan yếu.",
+          "en": "There is a weak correlation."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.causalidad",
+      "conceptId": "es-c1-causalidad",
+      "word": "causalidad",
+      "vi": "quan hệ nhân quả",
+      "en": "causality",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Correlación no implica causalidad.",
+          "vi": "Tương quan không phải nhân quả.",
+          "en": "Correlation does not imply causation."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.margen-de-error",
+      "conceptId": "es-c1-margen-de-error",
+      "word": "margen de error",
+      "vi": "biên sai số",
+      "en": "margin of error",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El margen de error es del 3 %.",
+          "vi": "Sai số 3%.",
+          "en": "The margin of error is 3%."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.bibliografia",
+      "conceptId": "es-c1-bibliografia",
+      "word": "bibliografía",
+      "vi": "tài liệu tham khảo",
+      "en": "bibliography",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Cita la bibliografía.",
+          "vi": "Trích tài liệu tham khảo.",
+          "en": "Cite your sources."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.nota-al-pie",
+      "conceptId": "es-c1-nota-al-pie",
+      "word": "nota al pie",
+      "vi": "cước chú",
+      "en": "footnote",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Aclara en una nota al pie.",
+          "vi": "Giải thích ở cước chú.",
+          "en": "Clarify it in a footnote."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.apartado",
+      "conceptId": "es-c1-apartado",
+      "word": "apartado",
+      "vi": "mục, tiểu mục",
+      "en": "section",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Véase el apartado tres.",
+          "vi": "Xem mục ba.",
+          "en": "See section three."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.anexo",
+      "conceptId": "es-c1-anexo",
+      "word": "anexo",
+      "vi": "phụ lục",
+      "en": "appendix",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Los datos están en el anexo.",
+          "vi": "Số liệu ở phụ lục.",
+          "en": "The data are in the appendix."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.epigrafe",
+      "conceptId": "es-c1-epigrafe",
+      "word": "epígrafe",
+      "vi": "đề mục; lời đề từ",
+      "en": "heading; epigraph",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Bajo este epígrafe.",
+          "vi": "Dưới đề mục này.",
+          "en": "Under this heading."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.resumen-ejecutivo",
+      "conceptId": "es-c1-resumen-ejecutivo",
+      "word": "resumen ejecutivo",
+      "vi": "tóm tắt điều hành",
+      "en": "executive summary",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Lee el resumen ejecutivo.",
+          "vi": "Đọc phần tóm tắt.",
+          "en": "Read the executive summary."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.revision-por-pares",
+      "conceptId": "es-c1-revision-por-pares",
+      "word": "revisión por pares",
+      "vi": "bình duyệt",
+      "en": "peer review",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Pasó la revisión por pares.",
+          "vi": "Qua bình duyệt.",
+          "en": "It passed peer review."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.sesgo-de-seleccion",
+      "conceptId": "es-c1-sesgo-de-seleccion",
+      "word": "sesgo de selección",
+      "vi": "thiên lệch chọn mẫu",
+      "en": "selection bias",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Hay sesgo de selección.",
+          "vi": "Có thiên lệch chọn mẫu.",
+          "en": "There is selection bias."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.hallazgo-preliminar",
+      "conceptId": "es-c1-hallazgo-preliminar",
+      "word": "hallazgo preliminar",
+      "vi": "kết quả sơ bộ",
+      "en": "preliminary finding",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Son hallazgos preliminares.",
+          "vi": "Mới là kết quả sơ bộ.",
+          "en": "These are preliminary findings."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.objeto-de-estudio",
+      "conceptId": "es-c1-objeto-de-estudio",
+      "word": "objeto de estudio",
+      "vi": "đối tượng nghiên cứu",
+      "en": "object of study",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Delimita el objeto de estudio.",
+          "vi": "Khoanh đối tượng.",
+          "en": "Delimit the object of study."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.estado-de-la-cuestion",
+      "conceptId": "es-c1-estado-de-la-cuestion",
+      "word": "estado de la cuestión",
+      "vi": "tổng quan nghiên cứu",
+      "en": "state of the art",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Revisa el estado de la cuestión.",
+          "vi": "Rà tổng quan.",
+          "en": "Review the literature."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.constatar",
+      "conceptId": "es-c1-constatar",
+      "word": "constatar",
+      "vi": "xác nhận qua thực tế",
+      "en": "to establish, note",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Constatamos un aumento.",
+          "vi": "Chúng tôi ghi nhận mức tăng.",
+          "en": "We observed an increase."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "constato",
+          "constatas",
+          "constata",
+          "constatamos",
+          "constatáis",
+          "constatan"
+        ],
+        "indefinido": [
+          "constaté",
+          "constataste",
+          "constató",
+          "constatamos",
+          "constatasteis",
+          "constataron"
+        ],
+        "imperfecto": [
+          "constataba",
+          "constatabas",
+          "constataba",
+          "constatábamos",
+          "constatabais",
+          "constataban"
+        ],
+        "perfecto": [
+          "he constatado",
+          "has constatado",
+          "ha constatado",
+          "hemos constatado",
+          "habéis constatado",
+          "han constatado"
+        ],
+        "futuro": [
+          "constataré",
+          "constatarás",
+          "constatará",
+          "constataremos",
+          "constataréis",
+          "constatarán"
+        ],
+        "condicional": [
+          "constataría",
+          "constatarías",
+          "constataría",
+          "constataríamos",
+          "constataríais",
+          "constatarían"
+        ],
+        "subjuntivo": [
+          "constate",
+          "constates",
+          "constate",
+          "constatemos",
+          "constatéis",
+          "constaten"
+        ],
+        "imperfecto de subjuntivo": [
+          "constatara",
+          "constataras",
+          "constatara",
+          "constatáramos",
+          "constatarais",
+          "constataran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera constatado",
+          "hubieras constatado",
+          "hubiera constatado",
+          "hubiéramos constatado",
+          "hubierais constatado",
+          "hubieran constatado"
+        ],
+        "condicional compuesto": [
+          "habría constatado",
+          "habrías constatado",
+          "habría constatado",
+          "habríamos constatado",
+          "habríais constatado",
+          "habrían constatado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.corroborar",
+      "conceptId": "es-c1-corroborar",
+      "word": "corroborar",
+      "vi": "chứng thực",
+      "en": "to corroborate",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Los datos lo corroboran.",
+          "vi": "Số liệu chứng thực.",
+          "en": "The data bear it out."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "corroboro",
+          "corroboras",
+          "corrobora",
+          "corroboramos",
+          "corroboráis",
+          "corroboran"
+        ],
+        "indefinido": [
+          "corroboré",
+          "corroboraste",
+          "corroboró",
+          "corroboramos",
+          "corroborasteis",
+          "corroboraron"
+        ],
+        "imperfecto": [
+          "corroboraba",
+          "corroborabas",
+          "corroboraba",
+          "corroborábamos",
+          "corroborabais",
+          "corroboraban"
+        ],
+        "perfecto": [
+          "he corroborado",
+          "has corroborado",
+          "ha corroborado",
+          "hemos corroborado",
+          "habéis corroborado",
+          "han corroborado"
+        ],
+        "futuro": [
+          "corroboraré",
+          "corroborarás",
+          "corroborará",
+          "corroboraremos",
+          "corroboraréis",
+          "corroborarán"
+        ],
+        "condicional": [
+          "corroboraría",
+          "corroborarías",
+          "corroboraría",
+          "corroboraríamos",
+          "corroboraríais",
+          "corroborarían"
+        ],
+        "subjuntivo": [
+          "corrobore",
+          "corrobores",
+          "corrobore",
+          "corroboremos",
+          "corroboréis",
+          "corroboren"
+        ],
+        "imperfecto de subjuntivo": [
+          "corroborara",
+          "corroboraras",
+          "corroborara",
+          "corroboráramos",
+          "corroborarais",
+          "corroboraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera corroborado",
+          "hubieras corroborado",
+          "hubiera corroborado",
+          "hubiéramos corroborado",
+          "hubierais corroborado",
+          "hubieran corroborado"
+        ],
+        "condicional compuesto": [
+          "habría corroborado",
+          "habrías corroborado",
+          "habría corroborado",
+          "habríamos corroborado",
+          "habríais corroborado",
+          "habrían corroborado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.desmontar-un-mito",
+      "conceptId": "es-c1-desmontar-un-mito",
+      "word": "desmontar un mito",
+      "vi": "bóc trần huyền thoại",
+      "en": "to debunk a myth",
+      "pos": "phrase",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El estudio desmonta un mito.",
+          "vi": "Nghiên cứu bóc trần chuyện đồn.",
+          "en": "The study debunks a myth."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.inferir",
+      "conceptId": "es-c1-inferir",
+      "word": "inferir",
+      "vi": "suy luận",
+      "en": "to infer",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Se infiere de los datos.",
+          "vi": "Suy ra từ số liệu.",
+          "en": "It can be inferred from the data."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "infiero",
+          "infieres",
+          "infiere",
+          "inferimos",
+          "inferís",
+          "infieren"
+        ],
+        "indefinido": [
+          "inferí",
+          "inferiste",
+          "infirió",
+          "inferimos",
+          "inferisteis",
+          "infirieron"
+        ],
+        "imperfecto": [
+          "infería",
+          "inferías",
+          "infería",
+          "inferíamos",
+          "inferíais",
+          "inferían"
+        ],
+        "perfecto": [
+          "he inferido",
+          "has inferido",
+          "ha inferido",
+          "hemos inferido",
+          "habéis inferido",
+          "han inferido"
+        ],
+        "futuro": [
+          "inferiré",
+          "inferirás",
+          "inferirá",
+          "inferiremos",
+          "inferiréis",
+          "inferirán"
+        ],
+        "condicional": [
+          "inferiría",
+          "inferirías",
+          "inferiría",
+          "inferiríamos",
+          "inferiríais",
+          "inferirían"
+        ],
+        "subjuntivo": [
+          "infiera",
+          "infieras",
+          "infiera",
+          "infiramos",
+          "infiráis",
+          "infieran"
+        ],
+        "imperfecto de subjuntivo": [
+          "infiriera",
+          "infirieras",
+          "infiriera",
+          "infiriéramos",
+          "infirierais",
+          "infirieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera inferido",
+          "hubieras inferido",
+          "hubiera inferido",
+          "hubiéramos inferido",
+          "hubierais inferido",
+          "hubieran inferido"
+        ],
+        "condicional compuesto": [
+          "habría inferido",
+          "habrías inferido",
+          "habría inferido",
+          "habríamos inferido",
+          "habríais inferido",
+          "habrían inferido"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.extrapolar",
+      "conceptId": "es-c1-extrapolar",
+      "word": "extrapolar",
+      "vi": "ngoại suy",
+      "en": "to extrapolate",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "No se puede extrapolar.",
+          "vi": "Không thể ngoại suy.",
+          "en": "One cannot extrapolate."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "extrapolo",
+          "extrapolas",
+          "extrapola",
+          "extrapolamos",
+          "extrapoláis",
+          "extrapolan"
+        ],
+        "indefinido": [
+          "extrapolé",
+          "extrapolaste",
+          "extrapoló",
+          "extrapolamos",
+          "extrapolasteis",
+          "extrapolaron"
+        ],
+        "imperfecto": [
+          "extrapolaba",
+          "extrapolabas",
+          "extrapolaba",
+          "extrapolábamos",
+          "extrapolabais",
+          "extrapolaban"
+        ],
+        "perfecto": [
+          "he extrapolado",
+          "has extrapolado",
+          "ha extrapolado",
+          "hemos extrapolado",
+          "habéis extrapolado",
+          "han extrapolado"
+        ],
+        "futuro": [
+          "extrapolaré",
+          "extrapolarás",
+          "extrapolará",
+          "extrapolaremos",
+          "extrapolaréis",
+          "extrapolarán"
+        ],
+        "condicional": [
+          "extrapolaría",
+          "extrapolarías",
+          "extrapolaría",
+          "extrapolaríamos",
+          "extrapolaríais",
+          "extrapolarían"
+        ],
+        "subjuntivo": [
+          "extrapole",
+          "extrapoles",
+          "extrapole",
+          "extrapolemos",
+          "extrapoléis",
+          "extrapolen"
+        ],
+        "imperfecto de subjuntivo": [
+          "extrapolara",
+          "extrapolaras",
+          "extrapolara",
+          "extrapoláramos",
+          "extrapolarais",
+          "extrapolaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera extrapolado",
+          "hubieras extrapolado",
+          "hubiera extrapolado",
+          "hubiéramos extrapolado",
+          "hubierais extrapolado",
+          "hubieran extrapolado"
+        ],
+        "condicional compuesto": [
+          "habría extrapolado",
+          "habrías extrapolado",
+          "habría extrapolado",
+          "habríamos extrapolado",
+          "habríais extrapolado",
+          "habrían extrapolado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.acotar",
+      "conceptId": "es-c1-acotar",
+      "word": "acotar",
+      "vi": "giới hạn phạm vi",
+      "en": "to delimit",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Acotamos el periodo.",
+          "vi": "Chúng tôi giới hạn giai đoạn.",
+          "en": "We narrowed the period."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "acoto",
+          "acotas",
+          "acota",
+          "acotamos",
+          "acotáis",
+          "acotan"
+        ],
+        "indefinido": [
+          "acoté",
+          "acotaste",
+          "acotó",
+          "acotamos",
+          "acotasteis",
+          "acotaron"
+        ],
+        "imperfecto": [
+          "acotaba",
+          "acotabas",
+          "acotaba",
+          "acotábamos",
+          "acotabais",
+          "acotaban"
+        ],
+        "perfecto": [
+          "he acotado",
+          "has acotado",
+          "ha acotado",
+          "hemos acotado",
+          "habéis acotado",
+          "han acotado"
+        ],
+        "futuro": [
+          "acotaré",
+          "acotarás",
+          "acotará",
+          "acotaremos",
+          "acotaréis",
+          "acotarán"
+        ],
+        "condicional": [
+          "acotaría",
+          "acotarías",
+          "acotaría",
+          "acotaríamos",
+          "acotaríais",
+          "acotarían"
+        ],
+        "subjuntivo": [
+          "acote",
+          "acotes",
+          "acote",
+          "acotemos",
+          "acotéis",
+          "acoten"
+        ],
+        "imperfecto de subjuntivo": [
+          "acotara",
+          "acotaras",
+          "acotara",
+          "acotáramos",
+          "acotarais",
+          "acotaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera acotado",
+          "hubieras acotado",
+          "hubiera acotado",
+          "hubiéramos acotado",
+          "hubierais acotado",
+          "hubieran acotado"
+        ],
+        "condicional compuesto": [
+          "habría acotado",
+          "habrías acotado",
+          "habría acotado",
+          "habríamos acotado",
+          "habríais acotado",
+          "habrían acotado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.desglosar",
+      "conceptId": "es-c1-desglosar",
+      "word": "desglosar",
+      "vi": "phân tách chi tiết",
+      "en": "to break down",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Desglosa los gastos.",
+          "vi": "Bóc tách chi phí.",
+          "en": "Break down the costs."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "desgloso",
+          "desglosas",
+          "desglosa",
+          "desglosamos",
+          "desglosáis",
+          "desglosan"
+        ],
+        "indefinido": [
+          "desglosé",
+          "desglosaste",
+          "desglosó",
+          "desglosamos",
+          "desglosasteis",
+          "desglosaron"
+        ],
+        "imperfecto": [
+          "desglosaba",
+          "desglosabas",
+          "desglosaba",
+          "desglosábamos",
+          "desglosabais",
+          "desglosaban"
+        ],
+        "perfecto": [
+          "he desglosado",
+          "has desglosado",
+          "ha desglosado",
+          "hemos desglosado",
+          "habéis desglosado",
+          "han desglosado"
+        ],
+        "futuro": [
+          "desglosaré",
+          "desglosarás",
+          "desglosará",
+          "desglosaremos",
+          "desglosaréis",
+          "desglosarán"
+        ],
+        "condicional": [
+          "desglosaría",
+          "desglosarías",
+          "desglosaría",
+          "desglosaríamos",
+          "desglosaríais",
+          "desglosarían"
+        ],
+        "subjuntivo": [
+          "desglose",
+          "desgloses",
+          "desglose",
+          "desglosemos",
+          "desgloséis",
+          "desglosen"
+        ],
+        "imperfecto de subjuntivo": [
+          "desglosara",
+          "desglosaras",
+          "desglosara",
+          "desglosáramos",
+          "desglosarais",
+          "desglosaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera desglosado",
+          "hubieras desglosado",
+          "hubiera desglosado",
+          "hubiéramos desglosado",
+          "hubierais desglosado",
+          "hubieran desglosado"
+        ],
+        "condicional compuesto": [
+          "habría desglosado",
+          "habrías desglosado",
+          "habría desglosado",
+          "habríamos desglosado",
+          "habríais desglosado",
+          "habrían desglosado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.recopilar",
+      "conceptId": "es-c1-recopilar",
+      "word": "recopilar",
+      "vi": "thu thập",
+      "en": "to compile",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Recopilaron testimonios.",
+          "vi": "Họ thu thập lời kể.",
+          "en": "They compiled testimonies."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "recopilo",
+          "recopilas",
+          "recopila",
+          "recopilamos",
+          "recopiláis",
+          "recopilan"
+        ],
+        "indefinido": [
+          "recopilé",
+          "recopilaste",
+          "recopiló",
+          "recopilamos",
+          "recopilasteis",
+          "recopilaron"
+        ],
+        "imperfecto": [
+          "recopilaba",
+          "recopilabas",
+          "recopilaba",
+          "recopilábamos",
+          "recopilabais",
+          "recopilaban"
+        ],
+        "perfecto": [
+          "he recopilado",
+          "has recopilado",
+          "ha recopilado",
+          "hemos recopilado",
+          "habéis recopilado",
+          "han recopilado"
+        ],
+        "futuro": [
+          "recopilaré",
+          "recopilarás",
+          "recopilará",
+          "recopilaremos",
+          "recopilaréis",
+          "recopilarán"
+        ],
+        "condicional": [
+          "recopilaría",
+          "recopilarías",
+          "recopilaría",
+          "recopilaríamos",
+          "recopilaríais",
+          "recopilarían"
+        ],
+        "subjuntivo": [
+          "recopile",
+          "recopiles",
+          "recopile",
+          "recopilemos",
+          "recopiléis",
+          "recopilen"
+        ],
+        "imperfecto de subjuntivo": [
+          "recopilara",
+          "recopilaras",
+          "recopilara",
+          "recopiláramos",
+          "recopilarais",
+          "recopilaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera recopilado",
+          "hubieras recopilado",
+          "hubiera recopilado",
+          "hubiéramos recopilado",
+          "hubierais recopilado",
+          "hubieran recopilado"
+        ],
+        "condicional compuesto": [
+          "habría recopilado",
+          "habrías recopilado",
+          "habría recopilado",
+          "habríamos recopilado",
+          "habríais recopilado",
+          "habrían recopilado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.cotejar",
+      "conceptId": "es-c1-cotejar",
+      "word": "cotejar",
+      "vi": "đối chiếu",
+      "en": "to compare, collate",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Coteja las fuentes.",
+          "vi": "Đối chiếu nguồn.",
+          "en": "Check the sources against each other."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "cotejo",
+          "cotejas",
+          "coteja",
+          "cotejamos",
+          "cotejáis",
+          "cotejan"
+        ],
+        "indefinido": [
+          "cotejé",
+          "cotejaste",
+          "cotejó",
+          "cotejamos",
+          "cotejasteis",
+          "cotejaron"
+        ],
+        "imperfecto": [
+          "cotejaba",
+          "cotejabas",
+          "cotejaba",
+          "cotejábamos",
+          "cotejabais",
+          "cotejaban"
+        ],
+        "perfecto": [
+          "he cotejado",
+          "has cotejado",
+          "ha cotejado",
+          "hemos cotejado",
+          "habéis cotejado",
+          "han cotejado"
+        ],
+        "futuro": [
+          "cotejaré",
+          "cotejarás",
+          "cotejará",
+          "cotejaremos",
+          "cotejaréis",
+          "cotejarán"
+        ],
+        "condicional": [
+          "cotejaría",
+          "cotejarías",
+          "cotejaría",
+          "cotejaríamos",
+          "cotejaríais",
+          "cotejarían"
+        ],
+        "subjuntivo": [
+          "coteje",
+          "cotejes",
+          "coteje",
+          "cotejemos",
+          "cotejéis",
+          "cotejen"
+        ],
+        "imperfecto de subjuntivo": [
+          "cotejara",
+          "cotejaras",
+          "cotejara",
+          "cotejáramos",
+          "cotejarais",
+          "cotejaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera cotejado",
+          "hubieras cotejado",
+          "hubiera cotejado",
+          "hubiéramos cotejado",
+          "hubierais cotejado",
+          "hubieran cotejado"
+        ],
+        "condicional compuesto": [
+          "habría cotejado",
+          "habrías cotejado",
+          "habría cotejado",
+          "habríamos cotejado",
+          "habríais cotejado",
+          "habrían cotejado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.sintetizar",
+      "conceptId": "es-c1-sintetizar",
+      "word": "sintetizar",
+      "vi": "tổng hợp",
+      "en": "to synthesise",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Sintetiza las ideas.",
+          "vi": "Tổng hợp ý.",
+          "en": "Synthesise the ideas."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "sintetizo",
+          "sintetizas",
+          "sintetiza",
+          "sintetizamos",
+          "sintetizáis",
+          "sintetizan"
+        ],
+        "indefinido": [
+          "sinteticé",
+          "sintetizaste",
+          "sintetizó",
+          "sintetizamos",
+          "sintetizasteis",
+          "sintetizaron"
+        ],
+        "imperfecto": [
+          "sintetizaba",
+          "sintetizabas",
+          "sintetizaba",
+          "sintetizábamos",
+          "sintetizabais",
+          "sintetizaban"
+        ],
+        "perfecto": [
+          "he sintetizado",
+          "has sintetizado",
+          "ha sintetizado",
+          "hemos sintetizado",
+          "habéis sintetizado",
+          "han sintetizado"
+        ],
+        "futuro": [
+          "sintetizaré",
+          "sintetizarás",
+          "sintetizará",
+          "sintetizaremos",
+          "sintetizaréis",
+          "sintetizarán"
+        ],
+        "condicional": [
+          "sintetizaría",
+          "sintetizarías",
+          "sintetizaría",
+          "sintetizaríamos",
+          "sintetizaríais",
+          "sintetizarían"
+        ],
+        "subjuntivo": [
+          "sintetice",
+          "sintetices",
+          "sintetice",
+          "sinteticemos",
+          "sinteticéis",
+          "sinteticen"
+        ],
+        "imperfecto de subjuntivo": [
+          "sintetizara",
+          "sintetizaras",
+          "sintetizara",
+          "sintetizáramos",
+          "sintetizarais",
+          "sintetizaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera sintetizado",
+          "hubieras sintetizado",
+          "hubiera sintetizado",
+          "hubiéramos sintetizado",
+          "hubierais sintetizado",
+          "hubieran sintetizado"
+        ],
+        "condicional compuesto": [
+          "habría sintetizado",
+          "habrías sintetizado",
+          "habría sintetizado",
+          "habríamos sintetizado",
+          "habríais sintetizado",
+          "habrían sintetizado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.exponer-una-tesis",
+      "conceptId": "es-c1-exponer-una-tesis",
+      "word": "exponer una tesis",
+      "vi": "trình bày luận điểm",
+      "en": "to set out a thesis",
+      "pos": "phrase",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Expone una tesis clara.",
+          "vi": "Nêu luận điểm rõ.",
+          "en": "He sets out a clear thesis."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.susodicho",
+      "conceptId": "es-c1-susodicho",
+      "word": "susodicho",
+      "vi": "nêu trên",
+      "en": "aforementioned",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El susodicho informe.",
+          "vi": "Báo cáo nói trên.",
+          "en": "The aforesaid report."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.exhaustivo",
+      "conceptId": "es-c1-exhaustivo",
+      "word": "exhaustivo",
+      "vi": "toàn diện, triệt để",
+      "en": "exhaustive",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un análisis exhaustivo.",
+          "vi": "Phân tích toàn diện.",
+          "en": "An exhaustive analysis."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.somero",
+      "conceptId": "es-c1-somero",
+      "word": "somero",
+      "vi": "sơ lược",
+      "en": "superficial, brief",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Una revisión somera.",
+          "vi": "Rà soát sơ qua.",
+          "en": "A cursory review."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.fehacientemente",
+      "conceptId": "es-c1-fehacientemente",
+      "word": "fehacientemente",
+      "vi": "một cách xác thực",
+      "en": "conclusively",
+      "pos": "adverb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Se ha demostrado fehacientemente.",
+          "vi": "Đã chứng minh xác thực.",
+          "en": "It has been conclusively shown."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.asimismo",
+      "conceptId": "es-c1-asimismo",
+      "word": "asimismo",
+      "vi": "ngoài ra, cũng vậy",
+      "en": "likewise",
+      "pos": "adverb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Asimismo, se observa un cambio.",
+          "vi": "Ngoài ra còn thấy thay đổi.",
+          "en": "Likewise, a change is observed."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.grosso-modo",
+      "conceptId": "es-c1-grosso-modo",
+      "word": "grosso modo",
+      "vi": "đại khái",
+      "en": "roughly",
+      "pos": "adverb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Grosso modo, son iguales.",
+          "vi": "Đại thể giống nhau.",
+          "en": "Roughly, they are the same."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c1.g.impersonalidad-academica",
+      "title": {
+        "vi": "Phong cách phi cá nhân",
+        "en": "Academic impersonality"
+      },
+      "pattern": "se observa; nosotros de modestia; cabe + inf",
+      "explain": {
+        "vi": "Bài học thuật tránh \"yo\": dùng se hoặc nosotros khiêm tốn.",
+        "en": "Academic prose avoids \"I\"."
+      },
+      "examples": [
+        {
+          "text": "En este trabajo analizamos el fenómeno.",
+          "vi": "Bài này phân tích hiện tượng.",
+          "en": "In this paper we analyse the phenomenon."
+        },
+        {
+          "text": "Se observa una correlación.",
+          "vi": "Quan sát thấy tương quan.",
+          "en": "A correlation is observed."
+        },
+        {
+          "text": "Cabe señalar algunas limitaciones.",
+          "vi": "Cần nêu vài hạn chế.",
+          "en": "Some limitations should be noted."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Se",
+          "after": "diferencias notables.",
+          "answer": "constatan",
+          "options": [
+            "constata",
+            "constatan",
+            "constatamos"
+          ],
+          "vi": "Thấy rõ khác biệt đáng kể.",
+          "en": "Notable differences are found."
+        },
+        {
+          "type": "cloze",
+          "before": "Cabe",
+          "after": "tres hallazgos.",
+          "answer": "destacar",
+          "options": [
+            "destacar",
+            "destacando",
+            "destaque"
+          ],
+          "vi": "Đáng chú ý ba kết quả.",
+          "en": "Three findings stand out."
+        },
+        {
+          "type": "cloze",
+          "before": "Como se ha",
+          "after": "anteriormente.",
+          "answer": "señalado",
+          "options": [
+            "señalado",
+            "señalar",
+            "señalando"
+          ],
+          "vi": "Như đã nêu trên.",
+          "en": "As noted above."
+        },
+        {
+          "type": "order",
+          "text": "De los datos no se puede inferir causalidad.",
+          "vi": "Từ số liệu không suy ra nhân quả được.",
+          "en": "Causality cannot be inferred from the data."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.cautela",
+      "title": {
+        "vi": "Nói thận trọng trong khoa học",
+        "en": "Hedging"
+      },
+      "pattern": "parecería que, podría deberse a, no necesariamente",
+      "explain": {
+        "vi": "Tránh khẳng định tuyệt đối.",
+        "en": "Academic hedging."
+      },
+      "examples": [
+        {
+          "text": "Parecería que influye la edad.",
+          "vi": "Dường như tuổi có ảnh hưởng.",
+          "en": "Age would appear to play a part."
+        },
+        {
+          "text": "Podría deberse al muestreo.",
+          "vi": "Có thể do cách lấy mẫu.",
+          "en": "It could be due to sampling."
+        },
+        {
+          "text": "Esto no implica necesariamente causalidad.",
+          "vi": "Điều này chưa hẳn là nhân quả.",
+          "en": "This does not necessarily imply causation."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "El efecto podría",
+          "after": "al azar.",
+          "answer": "deberse",
+          "options": [
+            "deberse",
+            "debido",
+            "debiendo"
+          ],
+          "vi": "Hiệu ứng có thể do ngẫu nhiên.",
+          "en": "The effect could be due to chance."
+        },
+        {
+          "type": "cloze",
+          "before": "No",
+          "after": "significa que sea cierto.",
+          "answer": "necesariamente",
+          "options": [
+            "necesariamente",
+            "necesario",
+            "necesidad"
+          ],
+          "vi": "Chưa hẳn nghĩa là đúng.",
+          "en": "It doesn't necessarily mean it's true."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "que los resultados coinciden.",
+          "answer": "Parecería",
+          "options": [
+            "Parecería",
+            "Parezca",
+            "Pareciera de"
+          ],
+          "vi": "Dường như kết quả trùng khớp.",
+          "en": "The results would appear to agree."
+        },
+        {
+          "type": "order",
+          "text": "Los hallazgos deben tomarse con cautela.",
+          "vi": "Kết quả cần xem dè dặt.",
+          "en": "The findings should be treated with caution."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.referencias-textuales",
+      "title": {
+        "vi": "Chỉ dẫn trong văn bản",
+        "en": "Textual reference"
+      },
+      "pattern": "este / dicho / tal / véase / supra",
+      "explain": {
+        "vi": "dicho + danh từ = \"… nói trên\".",
+        "en": "dicho and tal point back."
+      },
+      "examples": [
+        {
+          "text": "Dicho fenómeno no es nuevo.",
+          "vi": "Hiện tượng nói trên không mới.",
+          "en": "Said phenomenon is not new."
+        },
+        {
+          "text": "Ante tal situación, conviene ampliar la muestra.",
+          "vi": "Trước tình hình ấy, nên mở rộng mẫu.",
+          "en": "In such a situation, the sample should be enlarged."
+        },
+        {
+          "text": "Véase la tabla siguiente.",
+          "vi": "Xem bảng sau.",
+          "en": "See the following table."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "hipótesis se descarta.",
+          "answer": "Dicha",
+          "options": [
+            "Dicho",
+            "Dicha",
+            "Decir"
+          ],
+          "vi": "Giả thuyết trên bị loại.",
+          "en": "Said hypothesis is rejected."
+        },
+        {
+          "type": "cloze",
+          "before": "Ante",
+          "after": "panorama, urge investigar.",
+          "answer": "tal",
+          "options": [
+            "tal",
+            "tan",
+            "tanto"
+          ],
+          "vi": "Trước bức tranh ấy, cần nghiên cứu gấp.",
+          "en": "Faced with such a picture, research is urgent."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "el anexo II.",
+          "answer": "Véase",
+          "options": [
+            "Véase",
+            "Veas",
+            "Viéndose"
+          ],
+          "vi": "Xem phụ lục II.",
+          "en": "See appendix II."
+        },
+        {
+          "type": "order",
+          "text": "Los datos susodichos figuran en el apartado anterior.",
+          "vi": "Số liệu nói trên ở mục trước.",
+          "en": "The aforementioned data appear in the previous section."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c1.r.estudio",
+      "title": {
+        "vi": "Đọc một nghiên cứu cho tỉnh táo",
+        "en": "Reading a study critically"
+      },
+      "lines": [
+        {
+          "text": "Un titular asegura que quienes toman café viven más.",
+          "vi": "Một tít báo quả quyết người uống cà phê sống lâu hơn.",
+          "en": "A headline claims coffee drinkers live longer."
+        },
+        {
+          "text": "El estudio original, sin embargo, solo constata una correlación en una muestra concreta.",
+          "vi": "Nhưng nghiên cứu gốc chỉ ghi nhận tương quan trên một mẫu cụ thể.",
+          "en": "The original study, however, only reports a correlation in a particular sample."
+        },
+        {
+          "text": "Podría deberse a otras variables: tal vez quienes toman café tengan, además, mejores ingresos.",
+          "vi": "Có thể do biến khác: biết đâu người uống cà phê còn có thu nhập khá hơn.",
+          "en": "Other variables could be at work: perhaps coffee drinkers also earn more."
+        },
+        {
+          "text": "Antes de extrapolar, conviene leer el apartado de limitaciones.",
+          "vi": "Trước khi suy rộng, nên đọc mục hạn chế.",
+          "en": "Before extrapolating, read the limitations section."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Nghiên cứu gốc cho thấy gì?",
+            "en": "What does the study actually show?"
+          },
+          "options": [
+            {
+              "vi": "Chỉ có tương quan",
+              "en": "Only a correlation"
+            },
+            {
+              "vi": "Cà phê làm sống lâu",
+              "en": "Coffee extends life"
+            },
+            {
+              "vi": "Không có gì",
+              "en": "Nothing"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Bài khuyên đọc phần nào?",
+            "en": "Which section should you read?"
+          },
+          "options": [
+            {
+              "vi": "Hạn chế",
+              "en": "Limitations"
+            },
+            {
+              "vi": "Tiêu đề",
+              "en": "The title"
+            },
+            {
+              "vi": "Lời cảm ơn",
+              "en": "Acknowledgements"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

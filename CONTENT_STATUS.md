@@ -73,3 +73,4 @@
 - Tiếng TBN C1 Unit 1–4 (hùng biện, lãnh đạo, triết học, khoa học đời sống): needsReview. SPEC không ghi số từ mục tiêu cho C1.
 - Tiếng TBN C1 Unit 5–8 (kinh tế, tư pháp, tâm lý, đô thị): needsReview.
 - Tiếng TBN C1 Unit 9–12 (sinh thái, phê bình văn học, xã hội số, quan hệ quốc tế): needsReview.
+- Tiếng TBN C1 Unit 13–16 (tả người, động từ chính xác, thành ngữ–tục ngữ, văn bản học thuật): needsReview.

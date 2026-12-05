@@ -1,0 +1,935 @@
+{
+  "id": "es.c1.u13",
+  "lang": "es",
+  "level": "C1",
+  "unit": 13,
+  "title": {
+    "vi": "Từ ngữ tả người tinh tế",
+    "en": "Describing people with precision"
+  },
+  "words": [
+    {
+      "id": "es.c1.talante",
+      "conceptId": "es-c1-talante",
+      "word": "talante",
+      "vi": "tính khí, thái độ",
+      "en": "disposition",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es de talante conciliador.",
+          "vi": "Tính hay hòa giải.",
+          "en": "He is conciliatory by nature."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.idiosincrasia",
+      "conceptId": "es-c1-idiosincrasia",
+      "word": "idiosincrasia",
+      "vi": "bản sắc riêng",
+      "en": "idiosyncrasy",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La idiosincrasia del pueblo.",
+          "vi": "Nét riêng của dân tộc.",
+          "en": "The character of the people."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.donaire",
+      "conceptId": "es-c1-donaire",
+      "word": "donaire",
+      "vi": "nét duyên dáng, hóm",
+      "en": "grace, wit",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Contesta con donaire.",
+          "vi": "Đáp duyên dáng.",
+          "en": "She answers with wit."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.desparpajo",
+      "conceptId": "es-c1-desparpajo",
+      "word": "desparpajo",
+      "vi": "sự dạn dĩ, tự nhiên",
+      "en": "self-assurance, cheek",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El niño habla con desparpajo.",
+          "vi": "Cậu bé ăn nói dạn dĩ.",
+          "en": "The boy talks with great ease."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.gallardia",
+      "conceptId": "es-c1-gallardia",
+      "word": "gallardía",
+      "vi": "khí phách",
+      "en": "gallantry",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Perdió con gallardía.",
+          "vi": "Thua mà vẫn đàng hoàng.",
+          "en": "He lost gallantly."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.cordura",
+      "conceptId": "es-c1-cordura",
+      "word": "cordura",
+      "vi": "sự tỉnh táo, biết điều",
+      "en": "sanity, good sense",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Impuso la cordura.",
+          "vi": "Lý trí đã thắng.",
+          "en": "Good sense prevailed."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.insensatez",
+      "conceptId": "es-c1-insensatez",
+      "word": "insensatez",
+      "vi": "sự dại dột",
+      "en": "folly",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Fue una insensatez.",
+          "vi": "Đúng là dại.",
+          "en": "It was sheer folly."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.mezquindad",
+      "conceptId": "es-c1-mezquindad",
+      "word": "mezquindad",
+      "vi": "sự nhỏ nhen",
+      "en": "meanness",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Actuó con mezquindad.",
+          "vi": "Cư xử nhỏ nhen.",
+          "en": "He behaved meanly."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.magnanimidad",
+      "conceptId": "es-c1-magnanimidad",
+      "word": "magnanimidad",
+      "vi": "sự cao thượng",
+      "en": "magnanimity",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Perdonó con magnanimidad.",
+          "vi": "Tha thứ cao thượng.",
+          "en": "He forgave magnanimously."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.pedanteria",
+      "conceptId": "es-c1-pedanteria",
+      "word": "pedantería",
+      "vi": "sự khoe chữ",
+      "en": "pedantry",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Su pedantería aburre.",
+          "vi": "Khoe chữ phát chán.",
+          "en": "His pedantry is tiresome."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.adulador",
+      "conceptId": "es-c1-adulador",
+      "word": "adulador",
+      "vi": "kẻ nịnh",
+      "en": "flatterer",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Se rodea de aduladores.",
+          "vi": "Quanh mình toàn kẻ nịnh.",
+          "en": "He surrounds himself with flatterers."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.embaucador",
+      "conceptId": "es-c1-embaucador",
+      "word": "embaucador",
+      "vi": "kẻ lừa phỉnh",
+      "en": "swindler, con artist",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Era un embaucador.",
+          "vi": "Hắn là tay lừa.",
+          "en": "He was a con man."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.holgazan",
+      "conceptId": "es-c1-holgazan",
+      "word": "holgazán",
+      "vi": "lười biếng",
+      "en": "idle",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "No seas holgazán.",
+          "vi": "Đừng lười.",
+          "en": "Don't be idle."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.dicharachero",
+      "conceptId": "es-c1-dicharachero",
+      "word": "dicharachero",
+      "vi": "hoạt ngôn vui tính",
+      "en": "chatty, witty",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un taxista dicharachero.",
+          "vi": "Bác tài vui chuyện.",
+          "en": "A chatty taxi driver."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.campechano",
+      "conceptId": "es-c1-campechano",
+      "word": "campechano",
+      "vi": "xuề xòa, dễ gần",
+      "en": "down-to-earth",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El alcalde es campechano.",
+          "vi": "Thị trưởng xuề xòa.",
+          "en": "The mayor is down-to-earth."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.engreido",
+      "conceptId": "es-c1-engreido",
+      "word": "engreído",
+      "vi": "tự phụ",
+      "en": "conceited",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Se ha vuelto engreído.",
+          "vi": "Đâm ra tự phụ.",
+          "en": "He has become conceited."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.altanero",
+      "conceptId": "es-c1-altanero",
+      "word": "altanero",
+      "vi": "ngạo mạn",
+      "en": "haughty",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Mirada altanera.",
+          "vi": "Ánh mắt ngạo.",
+          "en": "A haughty look."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.servicial",
+      "conceptId": "es-c1-servicial",
+      "word": "servicial",
+      "vi": "nhiệt tình giúp",
+      "en": "obliging",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El portero es muy servicial.",
+          "vi": "Bác gác rất nhiệt tình.",
+          "en": "The porter is very obliging."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.zalamero",
+      "conceptId": "es-c1-zalamero",
+      "word": "zalamero",
+      "vi": "ngọt nhạt",
+      "en": "ingratiating",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Se pone zalamero.",
+          "vi": "Giở giọng ngọt.",
+          "en": "He turns on the charm."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.huidizo",
+      "conceptId": "es-c1-huidizo",
+      "word": "huidizo",
+      "vi": "lảng tránh",
+      "en": "evasive, elusive",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Tiene una mirada huidiza.",
+          "vi": "Ánh mắt lấm lét.",
+          "en": "He has a shifty look."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.quisquilloso",
+      "conceptId": "es-c1-quisquilloso",
+      "word": "quisquilloso",
+      "vi": "khó tính, hay bắt bẻ",
+      "en": "fussy, touchy",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es quisquilloso con la comida.",
+          "vi": "Kén ăn.",
+          "en": "He is fussy about food."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.meticuloso",
+      "conceptId": "es-c1-meticuloso",
+      "word": "meticuloso",
+      "vi": "tỉ mỉ",
+      "en": "meticulous",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un trabajo meticuloso.",
+          "vi": "Công việc tỉ mỉ.",
+          "en": "Meticulous work."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.avispado",
+      "conceptId": "es-c1-avispado",
+      "word": "avispado",
+      "vi": "lanh lợi",
+      "en": "sharp, bright",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un chaval avispado.",
+          "vi": "Cậu nhóc lanh.",
+          "en": "A sharp lad."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.lenguaraz",
+      "conceptId": "es-c1-lenguaraz",
+      "word": "lenguaraz",
+      "vi": "lắm mồm, hỗn",
+      "en": "loose-tongued",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un tertuliano lenguaraz.",
+          "vi": "Bình luận viên mồm mép.",
+          "en": "A loose-tongued pundit."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.apocado",
+      "conceptId": "es-c1-apocado",
+      "word": "apocado",
+      "vi": "rụt rè",
+      "en": "timid, diffident",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "De niño era apocado.",
+          "vi": "Hồi nhỏ nhút nhát.",
+          "en": "He was timid as a child."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.vehemente",
+      "conceptId": "es-c1-vehemente",
+      "word": "vehemente",
+      "vi": "sôi nổi, mãnh liệt",
+      "en": "vehement",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Una defensa vehemente.",
+          "vi": "Bênh vực nhiệt thành.",
+          "en": "A vehement defence."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.flematico",
+      "conceptId": "es-c1-flematico",
+      "word": "flemático",
+      "vi": "điềm nhiên",
+      "en": "phlegmatic",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Respondió flemático.",
+          "vi": "Đáp tỉnh bơ.",
+          "en": "He replied coolly."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.iracundo",
+      "conceptId": "es-c1-iracundo",
+      "word": "iracundo",
+      "vi": "nóng nảy",
+      "en": "irascible",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un jefe iracundo.",
+          "vi": "Sếp nóng tính.",
+          "en": "An irascible boss."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.dadivoso",
+      "conceptId": "es-c1-dadivoso",
+      "word": "dadivoso",
+      "vi": "hào phóng",
+      "en": "open-handed",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es dadivoso con todos.",
+          "vi": "Rộng rãi với mọi người.",
+          "en": "He is generous to all."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.cicatero",
+      "conceptId": "es-c1-cicatero",
+      "word": "cicatero",
+      "vi": "bủn xỉn",
+      "en": "stingy",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "No seas cicatero.",
+          "vi": "Đừng bủn xỉn.",
+          "en": "Don't be so stingy."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.suspicaz",
+      "conceptId": "es-c1-suspicaz",
+      "word": "suspicaz",
+      "vi": "đa nghi",
+      "en": "suspicious",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Me miró suspicaz.",
+          "vi": "Nhìn tôi ngờ vực.",
+          "en": "She eyed me suspiciously."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.candido",
+      "conceptId": "es-c1-candido",
+      "word": "cándido",
+      "vi": "ngây thơ trong sáng",
+      "en": "naive",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Una sonrisa cándida.",
+          "vi": "Nụ cười hồn nhiên.",
+          "en": "A guileless smile."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.taimado",
+      "conceptId": "es-c1-taimado",
+      "word": "taimado",
+      "vi": "xảo quyệt",
+      "en": "sly, crafty",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un zorro taimado.",
+          "vi": "Con cáo ranh.",
+          "en": "A crafty fox."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.sosegado",
+      "conceptId": "es-c1-sosegado",
+      "word": "sosegado",
+      "vi": "thư thái",
+      "en": "calm, serene",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Habla con voz sosegada.",
+          "vi": "Giọng nói thư thái.",
+          "en": "He speaks in a calm voice."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.retraido",
+      "conceptId": "es-c1-retraido",
+      "word": "retraído",
+      "vi": "thu mình",
+      "en": "withdrawn",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Está muy retraído.",
+          "vi": "Dạo này thu mình.",
+          "en": "He is very withdrawn."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c1.g.sufijos-valorativos",
+      "title": {
+        "vi": "Hậu tố tạo từ đánh giá",
+        "en": "Evaluative word formation"
+      },
+      "pattern": "-ería, -ez, -ura, -oso, -ón, -ín",
+      "explain": {
+        "vi": "Từ danh từ, tính từ tạo từ mới mang sắc thái: tonto → tontería; sensato → sensatez.",
+        "en": "Suffixes build abstract nouns and evaluative adjectives."
+      },
+      "examples": [
+        {
+          "text": "Decir eso fue una tontería.",
+          "vi": "Nói vậy thật ngớ ngẩn.",
+          "en": "Saying that was silly."
+        },
+        {
+          "text": "Su terquedad es legendaria.",
+          "vi": "Tính bướng nổi tiếng.",
+          "en": "His stubbornness is legendary."
+        },
+        {
+          "text": "Es un mandón.",
+          "vi": "Nó hay sai khiến.",
+          "en": "He's a bossy one."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Respondió con una gran",
+          "after": ".",
+          "answer": "sensatez",
+          "options": [
+            "sensatez",
+            "sensatería",
+            "sensatura"
+          ],
+          "vi": "Trả lời rất chín chắn.",
+          "en": "He replied with great good sense."
+        },
+        {
+          "type": "cloze",
+          "before": "No soporto su",
+          "after": ".",
+          "answer": "pedantería",
+          "options": [
+            "pedantería",
+            "pedantez de",
+            "pedantura"
+          ],
+          "vi": "Tôi không chịu được thói khoe chữ.",
+          "en": "I can't stand his pedantry."
+        },
+        {
+          "type": "cloze",
+          "before": "La",
+          "after": "de su voz calmaba.",
+          "answer": "dulzura",
+          "options": [
+            "dulzura",
+            "dulcería",
+            "dulcez"
+          ],
+          "vi": "Giọng ngọt ngào làm dịu.",
+          "en": "The sweetness of her voice was soothing."
+        },
+        {
+          "type": "order",
+          "text": "Tanta amabilidad me pareció sospechosa.",
+          "vi": "Tử tế quá tôi thấy đáng ngờ.",
+          "en": "So much kindness struck me as suspicious."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.tener-de",
+      "title": {
+        "vi": "tener de + adj, lo que tiene de",
+        "en": "Degree of a quality"
+      },
+      "pattern": "lo que tiene de X lo tiene de Y; tiene poco de",
+      "explain": {
+        "vi": "So sánh hai tính cách trong một người.",
+        "en": "Contrasting qualities in one person."
+      },
+      "examples": [
+        {
+          "text": "Lo que tiene de listo lo tiene de vago.",
+          "vi": "Thông minh bao nhiêu thì lười bấy nhiêu.",
+          "en": "He is as lazy as he is clever."
+        },
+        {
+          "text": "Tiene poco de humilde.",
+          "vi": "Chẳng khiêm tốn mấy.",
+          "en": "There is little humble about him."
+        },
+        {
+          "text": "¿Qué tiene de malo?",
+          "vi": "Có gì không ổn?",
+          "en": "What's wrong with it?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Lo que tiene de guapo lo tiene",
+          "after": "engreído.",
+          "answer": "de",
+          "options": [
+            "de",
+            "a",
+            "en"
+          ],
+          "vi": "Đẹp bao nhiêu thì tự phụ bấy nhiêu.",
+          "en": "He's as conceited as he is handsome."
+        },
+        {
+          "type": "cloze",
+          "before": "No tiene nada",
+          "after": "tonta.",
+          "answer": "de",
+          "options": [
+            "de",
+            "a",
+            "como"
+          ],
+          "vi": "Cô ấy chẳng ngốc chút nào.",
+          "en": "There's nothing stupid about her."
+        },
+        {
+          "type": "cloze",
+          "before": "Tiene mucho",
+          "after": "su padre.",
+          "answer": "de",
+          "options": [
+            "de",
+            "a",
+            "con"
+          ],
+          "vi": "Giống bố nhiều.",
+          "en": "He has a lot of his father in him."
+        },
+        {
+          "type": "order",
+          "text": "¿Qué tiene de raro que quiera estar solo?",
+          "vi": "Muốn ở một mình thì có gì lạ?",
+          "en": "What's so strange about wanting to be alone?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.ir-de",
+      "title": {
+        "vi": "ir de, dárselas de, pasar por",
+        "en": "Posing as"
+      },
+      "pattern": "ir de / dárselas de + adj, sustantivo",
+      "explain": {
+        "vi": "\"Làm ra vẻ\".",
+        "en": "To act or pose as."
+      },
+      "examples": [
+        {
+          "text": "Va de experto.",
+          "vi": "Làm ra vẻ chuyên gia.",
+          "en": "He acts the expert."
+        },
+        {
+          "text": "Se las da de valiente.",
+          "vi": "Ra vẻ can đảm.",
+          "en": "He likes to think he is brave."
+        },
+        {
+          "text": "Pasa por tímido.",
+          "vi": "Người ta tưởng anh nhút nhát.",
+          "en": "He passes for shy."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Se las",
+          "after": "de entendido en vinos.",
+          "answer": "da",
+          "options": [
+            "da",
+            "hace de",
+            "va"
+          ],
+          "vi": "Ra vẻ sành vang.",
+          "en": "He fancies himself a wine expert."
+        },
+        {
+          "type": "cloze",
+          "before": "No vayas",
+          "after": "víctima.",
+          "answer": "de",
+          "options": [
+            "de",
+            "a",
+            "como a"
+          ],
+          "vi": "Đừng làm ra vẻ nạn nhân.",
+          "en": "Don't play the victim."
+        },
+        {
+          "type": "cloze",
+          "before": "Pasa",
+          "after": "ingenuo, pero es astuto.",
+          "answer": "por",
+          "options": [
+            "por",
+            "de",
+            "a"
+          ],
+          "vi": "Tưởng ngây thơ nhưng khôn.",
+          "en": "He passes for naive, but he is shrewd."
+        },
+        {
+          "type": "order",
+          "text": "Iba de simpático y resultó un embaucador.",
+          "vi": "Ra vẻ dễ mến mà hóa ra kẻ lừa.",
+          "en": "He came across as nice and turned out a con man."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c1.r.retrato",
+      "title": {
+        "vi": "Chân dung một người thầy",
+        "en": "Portrait of a teacher"
+      },
+      "lines": [
+        {
+          "text": "Don Anselmo no tenía nada de carismático: hablaba bajo y era algo retraído.",
+          "vi": "Thầy Anselmo chẳng có vẻ gì lôi cuốn: nói nhỏ và hơi thu mình.",
+          "en": "There was nothing charismatic about Don Anselmo: he spoke softly and was rather withdrawn."
+        },
+        {
+          "text": "Sin embargo, lo que tenía de tímido lo tenía de meticuloso.",
+          "vi": "Nhưng nhút nhát bao nhiêu thì tỉ mỉ bấy nhiêu.",
+          "en": "Yet he was as meticulous as he was shy."
+        },
+        {
+          "text": "Devolvía cada redacción llena de notas en tinta verde, nunca hirientes.",
+          "vi": "Bài nào thầy trả cũng kín ghi chú mực xanh, chẳng câu nào làm tổn thương.",
+          "en": "Every essay came back covered in green-ink notes, never wounding ones."
+        },
+        {
+          "text": "Tardé años en entender cuánta generosidad había en aquellos márgenes.",
+          "vi": "Nhiều năm sau tôi mới hiểu bên lề giấy ấy chứa bao rộng lượng.",
+          "en": "It took me years to understand how much generosity those margins held."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Thầy là người thế nào?",
+            "en": "What was the teacher like?"
+          },
+          "options": [
+            {
+              "vi": "Rụt rè nhưng tỉ mỉ",
+              "en": "Shy but meticulous"
+            },
+            {
+              "vi": "Hoạt ngôn",
+              "en": "Chatty"
+            },
+            {
+              "vi": "Nóng nảy",
+              "en": "Irascible"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Ghi chú của thầy ra sao?",
+            "en": "What were his notes like?"
+          },
+          "options": [
+            {
+              "vi": "Không làm tổn thương",
+              "en": "Never wounding"
+            },
+            {
+              "vi": "Gay gắt",
+              "en": "Harsh"
+            },
+            {
+              "vi": "Rất ít",
+              "en": "Very few"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
