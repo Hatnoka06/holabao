@@ -1,0 +1,1208 @@
+{
+  "id": "zh.hsk2.u04",
+  "lang": "zh",
+  "level": 2,
+  "unit": 4,
+  "title": {
+    "vi": "So sánh, ăn ngoài, ngày Tết",
+    "en": "Comparing, eating out, New Year"
+  },
+  "words": [
+    {
+      "id": "zh.hsk2.bi-2",
+      "conceptId": "zh-bi-2",
+      "hanzi": "比",
+      "pinyin": "bǐ",
+      "hanViet": "tỉ",
+      "vi": "so với, hơn",
+      "en": "than; compared with",
+      "pos": "other",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我比我弟弟高。",
+          "pinyin": "Wǒ bǐ wǒ dìdi gāo.",
+          "vi": "Tôi cao hơn em trai.",
+          "en": "I'm taller than my brother."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.name",
+      "conceptId": "zh-name",
+      "hanzi": "那么",
+      "pinyin": "nàme",
+      "hanViet": "na ma",
+      "vi": "như thế, thế thì",
+      "en": "so; then",
+      "pos": "other",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "那么，我们明天见吧。",
+          "pinyin": "Nàme, wǒmen míngtiān jiàn ba.",
+          "vi": "Thế thì mai gặp nhé.",
+          "en": "Well then, see you tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.zheme",
+      "conceptId": "zh-zheme",
+      "hanzi": "这么",
+      "pinyin": "zhème",
+      "hanViet": "giá ma",
+      "vi": "như thế này, thế này",
+      "en": "so (this)",
+      "pos": "other",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天怎么这么冷？",
+          "pinyin": "Jīntiān zěnme zhème lěng?",
+          "vi": "Sao hôm nay lạnh thế này?",
+          "en": "Why is it so cold today?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.zheyang",
+      "conceptId": "zh-zheyang",
+      "hanzi": "这样",
+      "pinyin": "zhèyàng",
+      "hanViet": "giá dạng",
+      "vi": "như thế này",
+      "en": "like this",
+      "pos": "other",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个字要这样写。",
+          "pinyin": "Zhège zì yào zhèyàng xiě.",
+          "vi": "Chữ này phải viết thế này.",
+          "en": "This character is written like this."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.nayang",
+      "conceptId": "zh-nayang",
+      "hanzi": "那样",
+      "pinyin": "nàyàng",
+      "hanViet": "na dạng",
+      "vi": "như thế kia",
+      "en": "like that",
+      "pos": "other",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我也想那样说中文。",
+          "pinyin": "Wǒ yě xiǎng nàyàng shuō Zhōngwén.",
+          "vi": "Tôi cũng muốn nói tiếng Trung như thế.",
+          "en": "I want to speak Chinese like that too."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.haishi",
+      "conceptId": "zh-haishi",
+      "hanzi": "还是",
+      "pinyin": "háishi",
+      "hanViet": "hoàn thị",
+      "vi": "hay là (câu hỏi lựa chọn); vẫn",
+      "en": "or (in questions); still",
+      "pos": "other",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你喝茶还是喝咖啡？",
+          "pinyin": "Nǐ hē chá háishi hē kāfēi?",
+          "vi": "Bạn uống trà hay cà phê?",
+          "en": "Tea or coffee?"
+        }
+      ],
+      "bridge": {
+        "vi": "还是 dùng trong câu HỎI lựa chọn; câu kể dùng 或者 (HSK 3).",
+        "en": "还是 = \"or\" in questions."
+      }
+    },
+    {
+      "id": "zh.hsk2.suiran",
+      "conceptId": "zh-suiran",
+      "hanzi": "虽然",
+      "pinyin": "suīrán",
+      "hanViet": "tuy nhiên",
+      "vi": "tuy, mặc dù",
+      "en": "although",
+      "pos": "other",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "虽然很累，但是我很快乐。",
+          "pinyin": "Suīrán hěn lèi, dànshì wǒ hěn kuàilè.",
+          "vi": "Tuy mệt nhưng tôi rất vui.",
+          "en": "Although tired, I'm happy."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"tuy nhiên\" nhưng nghĩa là \"tuy\"; luôn đi với 但是 / 可是.",
+        "en": "Paired with 但是."
+      }
+    },
+    {
+      "id": "zh.hsk2.danshi",
+      "conceptId": "zh-danshi",
+      "hanzi": "但是",
+      "pinyin": "dànshì",
+      "hanViet": "đãn thị",
+      "vi": "nhưng",
+      "en": "but",
+      "pos": "other",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他很高，但是不会打篮球。",
+          "pinyin": "Tā hěn gāo, dànshì bú huì dǎ lánqiú.",
+          "vi": "Anh ấy cao nhưng không biết chơi bóng rổ.",
+          "en": "He's tall but can't play basketball."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.dan",
+      "conceptId": "zh-dan",
+      "hanzi": "但",
+      "pinyin": "dàn",
+      "hanViet": "đãn",
+      "vi": "nhưng",
+      "en": "but",
+      "pos": "other",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我想去，但没有时间。",
+          "pinyin": "Wǒ xiǎng qù, dàn méiyǒu shíjiān.",
+          "vi": "Tôi muốn đi nhưng không có thời gian.",
+          "en": "I want to go but have no time."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.jiu-2",
+      "conceptId": "zh-jiu-2",
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "hanViet": "tựu",
+      "vi": "thì, liền, ngay",
+      "en": "then; just; right away",
+      "pos": "adverb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我吃完饭就去。",
+          "pinyin": "Wǒ chī wán fàn jiù qù.",
+          "vi": "Ăn xong cơm là tôi đi ngay.",
+          "en": "I'll go right after eating."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.bie",
+      "conceptId": "zh-bie",
+      "hanzi": "别",
+      "pinyin": "bié",
+      "hanViet": "biệt",
+      "vi": "đừng",
+      "en": "don't",
+      "pos": "adverb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "别说话！",
+          "pinyin": "Bié shuōhuà!",
+          "vi": "Đừng nói chuyện!",
+          "en": "Don't talk!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.rang",
+      "conceptId": "zh-rang",
+      "hanzi": "让",
+      "pinyin": "ràng",
+      "hanViet": "nhượng",
+      "vi": "để, bảo, cho phép",
+      "en": "to let; to make",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "妈妈让我早一点儿睡觉。",
+          "pinyin": "Māma ràng wǒ zǎo yìdiǎnr shuìjiào.",
+          "vi": "Mẹ bảo tôi ngủ sớm một chút.",
+          "en": "Mum tells me to sleep early."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.gen",
+      "conceptId": "zh-gen",
+      "hanzi": "跟",
+      "pinyin": "gēn",
+      "hanViet": "cân",
+      "vi": "cùng, với",
+      "en": "with",
+      "pos": "other",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我跟朋友一起去。",
+          "pinyin": "Wǒ gēn péngyou yìqǐ qù.",
+          "vi": "Tôi đi cùng bạn.",
+          "en": "I'm going with a friend."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.man",
+      "conceptId": "zh-man",
+      "hanzi": "慢",
+      "pinyin": "màn",
+      "hanViet": "mạn",
+      "vi": "chậm",
+      "en": "slow",
+      "pos": "adjective",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请说慢一点儿。",
+          "pinyin": "Qǐng shuō màn yìdiǎnr.",
+          "vi": "Xin nói chậm một chút.",
+          "en": "Please speak a bit slower."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.kuaiyao",
+      "conceptId": "zh-kuaiyao",
+      "hanzi": "快要",
+      "pinyin": "kuàiyào",
+      "hanViet": "khoái yếu",
+      "vi": "sắp",
+      "en": "about to",
+      "pos": "adverb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "快要下雨了。",
+          "pinyin": "Kuài yào xià yǔ le.",
+          "vi": "Sắp mưa rồi.",
+          "en": "It's about to rain."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.zheng",
+      "conceptId": "zh-zheng",
+      "hanzi": "正",
+      "pinyin": "zhèng",
+      "hanViet": "chính",
+      "vi": "đang; đúng",
+      "en": "just (in progress)",
+      "pos": "adverb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我正吃饭呢。",
+          "pinyin": "Wǒ zhèng chī fàn ne.",
+          "vi": "Tôi đang ăn cơm.",
+          "en": "I'm eating right now."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.zhe-2",
+      "conceptId": "zh-zhe-2",
+      "hanzi": "着",
+      "pinyin": "zhe",
+      "hanViet": "trước",
+      "vi": "(trợ từ: đang, trong trạng thái)",
+      "en": "aspect particle (ongoing state)",
+      "pos": "other",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "门开着。",
+          "pinyin": "Mén kāi zhe.",
+          "vi": "Cửa đang mở.",
+          "en": "The door is open."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.guo-2",
+      "conceptId": "zh-guo-2",
+      "hanzi": "过",
+      "pinyin": "guò",
+      "hanViet": "quá",
+      "vi": "đã từng (trợ từ); qua, trải qua",
+      "en": "experiential particle; to pass",
+      "pos": "other",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你去过中国吗？",
+          "pinyin": "Nǐ qù guo Zhōngguó ma?",
+          "vi": "Bạn đã từng đến Trung Quốc chưa?",
+          "en": "Have you ever been to China?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.guonian",
+      "conceptId": "zh-guonian",
+      "hanzi": "过年",
+      "pinyin": "guònián",
+      "hanViet": "quá niên",
+      "vi": "ăn Tết",
+      "en": "to celebrate New Year",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "过年的时候我回家。",
+          "pinyin": "Guònián de shíhou wǒ huí jiā.",
+          "vi": "Tết tôi về nhà.",
+          "en": "I go home for New Year."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.bucuo",
+      "conceptId": "zh-bucuo",
+      "hanzi": "不错",
+      "pinyin": "búcuò",
+      "hanViet": "bất thác",
+      "vi": "khá tốt, không tệ",
+      "en": "not bad",
+      "pos": "adjective",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个饭馆不错。",
+          "pinyin": "Zhège fànguǎn búcuò.",
+          "vi": "Quán ăn này khá ngon.",
+          "en": "This restaurant is pretty good."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.buhaoyisi",
+      "conceptId": "zh-buhaoyisi",
+      "hanzi": "不好意思",
+      "pinyin": "bùhǎoyìsi",
+      "hanViet": "bất hảo ý tứ",
+      "vi": "ngại quá, xin lỗi",
+      "en": "sorry; excuse me",
+      "pos": "phrase",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "不好意思，我来晚了。",
+          "pinyin": "Bù hǎoyìsi, wǒ lái wǎn le.",
+          "vi": "Ngại quá, tôi đến muộn.",
+          "en": "Sorry I'm late."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.fanguan",
+      "conceptId": "zh-fanguan",
+      "hanzi": "饭馆",
+      "pinyin": "fànguǎn",
+      "hanViet": "phạn quán",
+      "vi": "quán ăn, nhà hàng",
+      "en": "restaurant",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们去饭馆吃饭吧。",
+          "pinyin": "Wǒmen qù fànguǎn chī fàn ba.",
+          "vi": "Mình đi quán ăn nhé.",
+          "en": "Let's eat at a restaurant."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.rou",
+      "conceptId": "zh-rou",
+      "hanzi": "肉",
+      "pinyin": "ròu",
+      "hanViet": "nhục",
+      "vi": "thịt",
+      "en": "meat",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我不吃肉。",
+          "pinyin": "Wǒ bù chī ròu.",
+          "vi": "Tôi không ăn thịt.",
+          "en": "I don't eat meat."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.yu-2",
+      "conceptId": "zh-yu-2",
+      "hanzi": "鱼",
+      "pinyin": "yú",
+      "hanViet": "ngư",
+      "vi": "cá",
+      "en": "fish",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这儿的鱼很好吃。",
+          "pinyin": "Zhèr de yú hěn hǎochī.",
+          "vi": "Cá ở đây rất ngon.",
+          "en": "The fish here is delicious."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.hongcha",
+      "conceptId": "zh-hongcha",
+      "hanzi": "红茶",
+      "pinyin": "hóngchá",
+      "hanViet": "hồng trà",
+      "vi": "trà đen",
+      "en": "black tea",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我想喝一杯红茶。",
+          "pinyin": "Wǒ xiǎng hē yì bēi hóngchá.",
+          "vi": "Tôi muốn uống một cốc trà đen.",
+          "en": "I'd like a cup of black tea."
+        }
+      ],
+      "bridge": {
+        "vi": "Người Trung gọi trà đen là \"trà đỏ\" 红茶.",
+        "en": "Black tea = \"red tea\"."
+      }
+    },
+    {
+      "id": "zh.hsk2.lucha",
+      "conceptId": "zh-lucha",
+      "hanzi": "绿茶",
+      "pinyin": "lǜchá",
+      "hanViet": "lục trà",
+      "vi": "trà xanh",
+      "en": "green tea",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "中国人经常喝绿茶。",
+          "pinyin": "Zhōngguó rén jīngcháng hē lǜchá.",
+          "vi": "Người Trung Quốc hay uống trà xanh.",
+          "en": "Chinese people often drink green tea."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.naicha",
+      "conceptId": "zh-naicha",
+      "hanzi": "奶茶",
+      "pinyin": "nǎichá",
+      "hanViet": "nãi trà",
+      "vi": "trà sữa",
+      "en": "milk tea",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们去喝奶茶吧！",
+          "pinyin": "Wǒmen qù hē nǎichá ba!",
+          "vi": "Đi uống trà sữa đi!",
+          "en": "Let's get milk tea!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.mian-2",
+      "conceptId": "zh-mian-2",
+      "hanzi": "面",
+      "pinyin": "miàn",
+      "hanViet": "diện",
+      "vi": "mì; mặt",
+      "en": "noodles; side",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我早上吃了一碗面。",
+          "pinyin": "Wǒ zǎoshang chī le yì wǎn miàn.",
+          "vi": "Sáng nay tôi ăn một bát mì.",
+          "en": "I had a bowl of noodles this morning."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.na-2",
+      "conceptId": "zh-na-2",
+      "hanzi": "拿",
+      "pinyin": "ná",
+      "hanViet": "nã",
+      "vi": "cầm, lấy",
+      "en": "to take, to hold",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你拿着什么？",
+          "pinyin": "Nǐ ná zhe shénme?",
+          "vi": "Bạn đang cầm gì đấy?",
+          "en": "What are you holding?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.huai",
+      "conceptId": "zh-huai",
+      "hanzi": "坏",
+      "pinyin": "huài",
+      "hanViet": "hoại",
+      "vi": "hỏng; xấu",
+      "en": "broken; bad",
+      "pos": "adjective",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的手机坏了。",
+          "pinyin": "Wǒ de shǒujī huài le.",
+          "vi": "Điện thoại tôi hỏng rồi.",
+          "en": "My phone is broken."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.shiqing",
+      "conceptId": "zh-shiqing",
+      "hanzi": "事情",
+      "pinyin": "shìqing",
+      "hanViet": "sự tình",
+      "vi": "sự việc, chuyện",
+      "en": "matter, affair",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我有一件事情想问你。",
+          "pinyin": "Wǒ yǒu yí jiàn shìqing xiǎng wèn nǐ.",
+          "vi": "Tôi có việc muốn hỏi bạn.",
+          "en": "There's something I want to ask you."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.shi-3",
+      "conceptId": "zh-shi-3",
+      "hanzi": "时",
+      "pinyin": "shí",
+      "hanViet": "thời",
+      "vi": "lúc, khi",
+      "en": "when; time",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "上课时别说话。",
+          "pinyin": "Shàngkè shí bié shuōhuà.",
+          "vi": "Lúc học đừng nói chuyện.",
+          "en": "Don't talk in class."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.jian-2",
+      "conceptId": "zh-jian-2",
+      "hanzi": "间",
+      "pinyin": "jiān",
+      "hanViet": "gian",
+      "vi": "(lượng từ cho phòng)",
+      "en": "measure word for rooms",
+      "pos": "measure",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我家有三间房间。",
+          "pinyin": "Wǒ jiā yǒu sān jiān fángjiān.",
+          "vi": "Nhà tôi có ba phòng.",
+          "en": "Our home has three rooms."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.qilai",
+      "conceptId": "zh-qilai",
+      "hanzi": "起来",
+      "pinyin": "qǐlai",
+      "hanViet": "khởi lai",
+      "vi": "đứng dậy, dậy",
+      "en": "to get up",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "快起来，八点了！",
+          "pinyin": "Kuài qǐlai, bā diǎn le!",
+          "vi": "Dậy nhanh, tám giờ rồi!",
+          "en": "Get up, it's eight!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.zhou",
+      "conceptId": "zh-zhou",
+      "hanzi": "周",
+      "pinyin": "zhōu",
+      "hanViet": "chu",
+      "vi": "tuần",
+      "en": "week",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我下周去北京。",
+          "pinyin": "Wǒ xià zhōu qù Běijīng.",
+          "vi": "Tuần sau tôi đi Bắc Kinh.",
+          "en": "I'm going to Beijing next week."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.menpiao",
+      "conceptId": "zh-menpiao",
+      "hanzi": "门票",
+      "pinyin": "ménpiào",
+      "hanViet": "môn phiếu",
+      "vi": "vé vào cửa",
+      "en": "admission ticket",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公园的门票多少钱？",
+          "pinyin": "Gōngyuán de ménpiào duōshao qián?",
+          "vi": "Vé vào công viên bao nhiêu tiền?",
+          "en": "How much is park admission?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.you-3",
+      "conceptId": "zh-you-3",
+      "hanzi": "游",
+      "pinyin": "yóu",
+      "hanViet": "du",
+      "vi": "bơi; đi chơi",
+      "en": "to swim; to tour",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他游得很快。",
+          "pinyin": "Tā yóu de hěn kuài.",
+          "vi": "Anh ấy bơi rất nhanh.",
+          "en": "He swims fast."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.hua",
+      "conceptId": "zh-hua",
+      "hanzi": "花",
+      "pinyin": "huā",
+      "hanViet": "hoa",
+      "vi": "hoa; tiêu (tiền, thời gian)",
+      "en": "flower; to spend",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公园里的花很漂亮。",
+          "pinyin": "Gōngyuán lǐ de huā hěn piàoliang.",
+          "vi": "Hoa trong công viên rất đẹp.",
+          "en": "The flowers in the park are beautiful."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.niao",
+      "conceptId": "zh-niao",
+      "hanzi": "鸟",
+      "pinyin": "niǎo",
+      "hanViet": "điểu",
+      "vi": "chim",
+      "en": "bird",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "外面有一只鸟。",
+          "pinyin": "Wàimiàn yǒu yì zhī niǎo.",
+          "vi": "Bên ngoài có một con chim.",
+          "en": "There's a bird outside."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.hua-2",
+      "conceptId": "zh-hua-2",
+      "hanzi": "画",
+      "pinyin": "huà",
+      "hanViet": "họa",
+      "vi": "vẽ; bức tranh",
+      "en": "to draw; painting",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她画得很好。",
+          "pinyin": "Tā huà de hěn hǎo.",
+          "vi": "Cô ấy vẽ rất đẹp.",
+          "en": "She draws well."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.de-2",
+      "conceptId": "zh-de-2",
+      "hanzi": "地",
+      "pinyin": "de",
+      "hanViet": "địa",
+      "vi": "(trợ từ trạng ngữ: một cách…)",
+      "en": "adverbial particle",
+      "pos": "other",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他高兴地笑了。",
+          "pinyin": "Tā gāoxìng de xiào le.",
+          "vi": "Anh ấy cười vui vẻ.",
+          "en": "He laughed happily."
+        }
+      ],
+      "bridge": {
+        "vi": "Ba chữ de: 的 (của), 得 (sau động từ), 地 (trước động từ, như \"một cách\").",
+        "en": "的 / 得 / 地."
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk2.g.bi",
+      "title": {
+        "vi": "So sánh: A 比 B + tính từ",
+        "en": "Comparison: A 比 B + adj"
+      },
+      "pattern": "A + 比 + B + tính từ (+ 一点儿 / 多了) · phủ định: A + 没有 + B + tính từ",
+      "explain": {
+        "vi": "A 比 B 高 = A cao hơn B. KHÔNG thêm 很 trước tính từ. Muốn nói hơn một chút: 高一点儿; hơn nhiều: 高多了. Phủ định: 我没有他高 = tôi không cao bằng anh ấy.",
+        "en": "A 比 B + adj; never 很 before the adjective."
+      },
+      "examples": [
+        {
+          "text": "今天比昨天冷。",
+          "pinyin": "Jīntiān bǐ zuótiān lěng.",
+          "vi": "Hôm nay lạnh hơn hôm qua.",
+          "en": "Today is colder than yesterday."
+        },
+        {
+          "text": "坐地铁比坐公交车快多了。",
+          "pinyin": "Zuò dìtiě bǐ zuò gōngjiāochē kuài duō le.",
+          "vi": "Đi tàu điện ngầm nhanh hơn xe buýt nhiều.",
+          "en": "The subway is much faster than the bus."
+        },
+        {
+          "text": "我没有哥哥高。",
+          "pinyin": "Wǒ méiyǒu gēge gāo.",
+          "vi": "Tôi không cao bằng anh trai.",
+          "en": "I'm not as tall as my brother."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我",
+          "after": "我妹妹大三岁。",
+          "answer": "比",
+          "options": [
+            "比",
+            "跟",
+            "从"
+          ],
+          "vi": "Tôi hơn em gái ba tuổi.",
+          "en": "I'm three years older than my sister."
+        },
+        {
+          "type": "order",
+          "text": "这个饭馆比那个好。",
+          "vi": "Quán này ngon hơn quán kia.",
+          "en": "This restaurant is better than that one."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk2.g.guo",
+      "title": {
+        "vi": "Đã từng: Động từ + 过",
+        "en": "Experience: verb + 过"
+      },
+      "pattern": "Chủ ngữ + động từ + 过 + tân ngữ · phủ định: 没 (有) + động từ + 过",
+      "explain": {
+        "vi": "过 sau động từ nói về trải nghiệm: 我去过北京 = tôi từng đến Bắc Kinh. Hỏi: 你吃过…吗？ Phủ định: 我没吃过.",
+        "en": "过 marks past experience."
+      },
+      "examples": [
+        {
+          "text": "我看过这个电影。",
+          "pinyin": "Wǒ kàn guo zhège diànyǐng.",
+          "vi": "Tôi đã từng xem phim này.",
+          "en": "I've seen this film."
+        },
+        {
+          "text": "你喝过奶茶吗？",
+          "pinyin": "Nǐ hē guo nǎichá ma?",
+          "vi": "Bạn từng uống trà sữa chưa?",
+          "en": "Have you ever had milk tea?"
+        },
+        {
+          "text": "我没有去过外国。",
+          "pinyin": "Wǒ méiyǒu qù guo wàiguó.",
+          "vi": "Tôi chưa từng ra nước ngoài.",
+          "en": "I've never been abroad."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "你学",
+          "after": "中文吗？",
+          "answer": "过",
+          "options": [
+            "过",
+            "着",
+            "了"
+          ],
+          "vi": "Bạn từng học tiếng Trung chưa?",
+          "en": "Have you studied Chinese before?"
+        },
+        {
+          "type": "order",
+          "text": "我没有吃过中国的面。",
+          "vi": "Tôi chưa từng ăn mì Trung Quốc.",
+          "en": "I've never had Chinese noodles."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk2.g.suiran",
+      "title": {
+        "vi": "Tuy… nhưng: 虽然…但是 · sắp: 快要…了 · đừng: 别",
+        "en": "Although…but; about to; don't"
+      },
+      "pattern": "虽然 A，但是 B · 快要 + động từ + 了 · 别 + động từ",
+      "explain": {
+        "vi": "虽然…但是 nối hai ý trái nhau (tiếng Trung giữ cả hai từ). 快要…了 = sắp…: 快要下雨了. 别 = đừng: 别走!",
+        "en": "虽然…但是 keeps both words; 快要…了 about to; 别 don't."
+      },
+      "examples": [
+        {
+          "text": "虽然他个子不高，但是篮球打得很好。",
+          "pinyin": "Suīrán tā gèzi bù gāo, dànshì lánqiú dǎ de hěn hǎo.",
+          "vi": "Tuy không cao nhưng anh ấy chơi bóng rổ giỏi.",
+          "en": "Though short, he plays basketball well."
+        },
+        {
+          "text": "快要过年了。",
+          "pinyin": "Kuài yào guònián le.",
+          "vi": "Sắp Tết rồi.",
+          "en": "New Year is coming."
+        },
+        {
+          "text": "别忘了我的生日。",
+          "pinyin": "Bié wàng le wǒ de shēngrì.",
+          "vi": "Đừng quên sinh nhật tôi.",
+          "en": "Don't forget my birthday."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "虽然很贵，",
+          "after": "很好吃。",
+          "answer": "但是",
+          "options": [
+            "但是",
+            "所以",
+            "因为"
+          ],
+          "vi": "Tuy đắt nhưng rất ngon.",
+          "en": "Expensive but delicious."
+        },
+        {
+          "type": "cloze",
+          "before": "电影",
+          "after": "开始了。",
+          "answer": "快要",
+          "options": [
+            "快要",
+            "已经",
+            "经常"
+          ],
+          "vi": "Phim sắp bắt đầu rồi.",
+          "en": "The film is about to start."
+        },
+        {
+          "type": "order",
+          "text": "别在床上看书。",
+          "vi": "Đừng đọc sách trên giường.",
+          "en": "Don't read in bed."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk2.r.fanguan",
+      "title": {
+        "vi": "Hội thoại: Ở quán ăn",
+        "en": "Dialogue: At a restaurant"
+      },
+      "lines": [
+        {
+          "text": "你们好！几位？",
+          "pinyin": "Nǐmen hǎo! Jǐ wèi?",
+          "vi": "Chào anh chị! Mấy người ạ?",
+          "en": "Hello! How many?",
+          "speaker": "服务员"
+        },
+        {
+          "text": "两位。我们想吃鱼，你们这儿的鱼怎么样？",
+          "pinyin": "Liǎng wèi. Wǒmen xiǎng chī yú, nǐmen zhèr de yú zěnmeyàng?",
+          "vi": "Hai người. Chúng tôi muốn ăn cá, cá ở đây thế nào?",
+          "en": "Two. We want fish. How is the fish here?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "很不错，比肉好吃。",
+          "pinyin": "Hěn búcuò, bǐ ròu hǎochī.",
+          "vi": "Ngon lắm, ngon hơn thịt.",
+          "en": "Very good, better than the meat.",
+          "speaker": "服务员"
+        },
+        {
+          "text": "那么，要一条鱼和两碗面。",
+          "pinyin": "Nàme, yào yì tiáo yú hé liǎng wǎn miàn.",
+          "vi": "Vậy cho một con cá và hai bát mì.",
+          "en": "Then one fish and two bowls of noodles.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "喝红茶还是绿茶？",
+          "pinyin": "Hē hóngchá háishi lǜchá?",
+          "vi": "Uống trà đen hay trà xanh ạ?",
+          "en": "Black tea or green tea?",
+          "speaker": "服务员"
+        },
+        {
+          "text": "我们都喝绿茶。不好意思，请快一点儿，我们一会儿还要去看电影。",
+          "pinyin": "Wǒmen dōu hē lǜchá. Bù hǎoyìsi, qǐng kuài yìdiǎnr, wǒmen yíhuìr hái yào qù kàn diànyǐng.",
+          "vi": "Đều trà xanh. Ngại quá, nhanh giúp chút nhé, lát nữa chúng tôi còn đi xem phim.",
+          "en": "Green tea for both. Sorry, could you be quick? We have a film to catch.",
+          "speaker": "Lan"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Họ gọi món gì?",
+            "en": "What did they order?"
+          },
+          "options": [
+            {
+              "vi": "Cá và mì",
+              "en": "Fish and noodles"
+            },
+            {
+              "vi": "Thịt và cơm",
+              "en": "Meat and rice"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Họ uống gì?",
+            "en": "What do they drink?"
+          },
+          "options": [
+            {
+              "vi": "Trà xanh",
+              "en": "Green tea"
+            },
+            {
+              "vi": "Trà sữa",
+              "en": "Milk tea"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Vì sao họ vội?",
+            "en": "Why are they in a hurry?"
+          },
+          "options": [
+            {
+              "vi": "Đi xem phim",
+              "en": "A film"
+            },
+            {
+              "vi": "Đi làm",
+              "en": "Work"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk2.r.guonian",
+      "title": {
+        "vi": "Tết ở nhà ông bà",
+        "en": "New Year at my grandparents'"
+      },
+      "lines": [
+        {
+          "text": "快要过年了，我跟爸爸妈妈回爷爷奶奶家。",
+          "pinyin": "Kuài yào guònián le, wǒ gēn bàba māma huí yéye nǎinai jiā.",
+          "vi": "Sắp Tết, tôi cùng bố mẹ về nhà ông bà.",
+          "en": "New Year is coming; I'm going to my grandparents' with my parents."
+        },
+        {
+          "text": "爷爷家比我家远多了，坐飞机要三个小时。",
+          "pinyin": "Yéye jiā bǐ wǒ jiā yuǎn duō le, zuò fēijī yào sān gè xiǎoshí.",
+          "vi": "Nhà ông xa hơn nhà tôi nhiều, đi máy bay mất ba tiếng.",
+          "en": "It's much farther, three hours by plane."
+        },
+        {
+          "text": "虽然路上很累，但是我很快乐。",
+          "pinyin": "Suīrán lùshang hěn lèi, dànshì wǒ hěn kuàilè.",
+          "vi": "Tuy đường đi mệt nhưng tôi rất vui.",
+          "en": "The trip is tiring, but I am happy."
+        },
+        {
+          "text": "奶奶做了很多好吃的，有鱼，也有肉。",
+          "pinyin": "Nǎinai zuò le hěn duō hǎochī de, yǒu yú, yě yǒu ròu.",
+          "vi": "Bà nấu nhiều món ngon, có cá, có thịt.",
+          "en": "Grandma cooks lots of food, fish and meat."
+        },
+        {
+          "text": "我没有在爷爷家过过年，这是第一次。",
+          "pinyin": "Wǒ méiyǒu zài yéye jiā guò guo nián, zhè shì dì yī cì.",
+          "vi": "Tôi chưa từng ăn Tết ở nhà ông, đây là lần đầu.",
+          "en": "I've never spent New Year there before; this is the first time."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Đi đến nhà ông bà mất bao lâu?",
+            "en": "How long is the trip?"
+          },
+          "options": [
+            {
+              "vi": "Ba tiếng máy bay",
+              "en": "Three hours by plane"
+            },
+            {
+              "vi": "Ba ngày",
+              "en": "Three days"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Đây là lần thứ mấy người viết ăn Tết ở nhà ông?",
+            "en": "How many times has the writer spent New Year there?"
+          },
+          "options": [
+            {
+              "vi": "Lần đầu",
+              "en": "The first"
+            },
+            {
+              "vi": "Lần thứ ba",
+              "en": "The third"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

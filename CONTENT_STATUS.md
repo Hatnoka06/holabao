@@ -19,3 +19,4 @@
 - Phiên âm cách đọc tiếng TBN sinh tự động bằng luật (src/lib/esPron.ts), không lưu trong JSON.
 - HSK 2 Unit 2 (con người, sức khỏe, sở thích) soạn 05/12/2026: 41 từ, 3 điểm ngữ pháp (V得 + tính từ, 从, giới thiệu tên), 1 hội thoại + 1 bài đọc. Còn 81 từ HSK 2 cho Unit 3–4.
 - HSK 2 Unit 3 (trường lớp, màu sắc, mua đồ) soạn 05/12/2026: 40 từ, 3 điểm ngữ pháp (bổ ngữ kết quả 完/懂/错, 次, 已经…了), 1 hội thoại + 1 bài đọc. Còn 41 từ HSK 2 cho Unit 4.
+- HSK 2 Unit 4 (so sánh, ăn ngoài, ngày Tết) soạn 05/12/2026: 41 từ, 3 điểm ngữ pháp (比, 过, 虽然…但是 / 快要…了 / 别), 1 hội thoại + 1 bài đọc. HSK 2 đủ 197/197 từ chuẩn 2026 (gồm 35 từ đã dạy sớm trong HSK 1).
