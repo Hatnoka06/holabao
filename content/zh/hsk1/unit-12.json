@@ -1,0 +1,820 @@
+{
+  "id": "zh.hsk1.u12",
+  "lang": "zh",
+  "level": 1,
+  "unit": 12,
+  "title": {
+    "vi": "Kế hoạch",
+    "en": "Plans"
+  },
+  "words": [
+    {
+      "id": "zh.hsk1.dasuan",
+      "conceptId": "plan-to",
+      "hanzi": "打算",
+      "pinyin": "dǎsuan",
+      "hanViet": "đả toán",
+      "vi": "định, dự định",
+      "en": "to plan",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你打算做什么？",
+          "pinyin": "Nǐ dǎsuan zuò shénme?",
+          "vi": "Bạn định làm gì?",
+          "en": "What are you planning to do?"
+        }
+      ],
+      "bridge": {
+        "vi": "打算 + động từ = định làm gì. Chữ thứ hai thanh nhẹ.",
+        "en": "打算 + verb."
+      }
+    },
+    {
+      "id": "zh.hsk1.feiji",
+      "conceptId": "plane",
+      "hanzi": "飞机",
+      "pinyin": "fēijī",
+      "hanViet": "phi cơ",
+      "vi": "máy bay",
+      "en": "plane",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我坐飞机去北京。",
+          "pinyin": "Wǒ zuò fēijī qù Běijīng.",
+          "vi": "Tôi đi máy bay đến Bắc Kinh.",
+          "en": "I'm flying to Beijing."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt: \"phi cơ\".",
+        "en": "Identical to \"phi cơ\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.huoche",
+      "conceptId": "train",
+      "hanzi": "火车",
+      "pinyin": "huǒchē",
+      "hanViet": "hỏa xa",
+      "vi": "tàu hỏa",
+      "en": "train",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "坐火车很便宜。",
+          "pinyin": "Zuò huǒchē hěn piányi.",
+          "vi": "Đi tàu hỏa rất rẻ.",
+          "en": "Taking the train is cheap."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"hỏa xa\": xe lửa.",
+        "en": "Like \"xe lửa\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.chuzuche",
+      "conceptId": "taxi",
+      "hanzi": "出租车",
+      "pinyin": "chūzūchē",
+      "hanViet": "xuất tô xa",
+      "vi": "taxi",
+      "en": "taxi",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们坐出租车吧。",
+          "pinyin": "Wǒmen zuò chūzūchē ba.",
+          "vi": "Mình đi taxi đi.",
+          "en": "Let's take a taxi."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.zuo-sit",
+      "conceptId": "sit-ride",
+      "hanzi": "坐",
+      "pinyin": "zuò",
+      "hanViet": "tọa",
+      "vi": "ngồi; đi (xe, máy bay)",
+      "en": "to sit; to take (transport)",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请坐！",
+          "pinyin": "Qǐng zuò!",
+          "vi": "Mời ngồi!",
+          "en": "Please sit down!"
+        }
+      ],
+      "bridge": {
+        "vi": "Đi bằng phương tiện: 坐 + xe + 去 + nơi. 坐 (zuò thanh 4) khác 做 (zuò, làm).",
+        "en": "坐 + vehicle + 去 + place."
+      }
+    },
+    {
+      "id": "zh.hsk1.piao",
+      "conceptId": "ticket",
+      "hanzi": "票",
+      "pinyin": "piào",
+      "hanViet": "phiếu",
+      "vi": "vé",
+      "en": "ticket",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我买了两张票。",
+          "pinyin": "Wǒ mǎi le liǎng zhāng piào.",
+          "vi": "Tôi đã mua hai vé.",
+          "en": "I bought two tickets."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"phiếu\". Lượng từ cho vé là 张 (zhāng).",
+        "en": "Measure word 张."
+      }
+    },
+    {
+      "id": "zh.hsk1.zhang",
+      "conceptId": "ticket",
+      "hanzi": "张",
+      "pinyin": "zhāng",
+      "hanViet": "trương",
+      "vi": "(lượng từ: tờ, tấm)",
+      "en": "measure word for flat things",
+      "pos": "measure",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "一张火车票。",
+          "pinyin": "Yì zhāng huǒchē piào.",
+          "vi": "Một tấm vé tàu.",
+          "en": "A train ticket."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.jiudian",
+      "conceptId": "hotel",
+      "hanzi": "酒店",
+      "pinyin": "jiǔdiàn",
+      "hanViet": "tửu điếm",
+      "vi": "khách sạn",
+      "en": "hotel",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "酒店离海很近。",
+          "pinyin": "Jiǔdiàn lí hǎi hěn jìn.",
+          "vi": "Khách sạn gần biển.",
+          "en": "The hotel is near the sea."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.hai-sea",
+      "conceptId": "sea",
+      "hanzi": "海",
+      "pinyin": "hǎi",
+      "hanViet": "hải",
+      "vi": "biển",
+      "en": "sea",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "夏天我们去海边。",
+          "pinyin": "Xiàtiān wǒmen qù hǎibiān.",
+          "vi": "Mùa hè chúng tôi đi biển.",
+          "en": "In summer we go to the seaside."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"hải\" như hải sản. 海边 = bờ biển.",
+        "en": "Like \"hải sản\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.bian",
+      "conceptId": "next-to",
+      "hanzi": "边",
+      "pinyin": "biān",
+      "hanViet": "biên",
+      "vi": "bên, bờ",
+      "en": "side, edge",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "海边很漂亮。",
+          "pinyin": "Hǎibiān hěn piàoliang.",
+          "vi": "Bờ biển rất đẹp.",
+          "en": "The seaside is beautiful."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.shan",
+      "conceptId": "mountain",
+      "hanzi": "山",
+      "pinyin": "shān",
+      "hanViet": "sơn",
+      "vi": "núi",
+      "en": "mountain",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我想去山上看看。",
+          "pinyin": "Wǒ xiǎng qù shān shang kànkan.",
+          "vi": "Tôi muốn lên núi xem.",
+          "en": "I'd like to go up the mountain."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"sơn\" như giang sơn.",
+        "en": "Like \"giang sơn\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.xia",
+      "conceptId": "next",
+      "hanzi": "下",
+      "pinyin": "xià",
+      "hanViet": "hạ",
+      "vi": "dưới; tới, sau",
+      "en": "below; next",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "下个月我去中国。",
+          "pinyin": "Xià gè yuè wǒ qù Zhōngguó.",
+          "vi": "Tháng sau tôi đi Trung Quốc.",
+          "en": "Next month I'm going to China."
+        }
+      ],
+      "bridge": {
+        "vi": "下个月 = tháng sau, 下星期 = tuần sau. Ngược lại 上个月 = tháng trước.",
+        "en": "下 = next, 上 = last."
+      }
+    },
+    {
+      "id": "zh.hsk1.weishenme",
+      "conceptId": "why",
+      "hanzi": "为什么",
+      "pinyin": "wèishénme",
+      "hanViet": "vị thập ma",
+      "vi": "tại sao",
+      "en": "why",
+      "pos": "pronoun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你为什么学习汉语？",
+          "pinyin": "Nǐ wèishénme xuéxí Hànyǔ?",
+          "vi": "Tại sao bạn học tiếng Trung?",
+          "en": "Why do you study Chinese?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.yinwei",
+      "conceptId": "because",
+      "hanzi": "因为",
+      "pinyin": "yīnwèi",
+      "hanViet": "nhân vị",
+      "vi": "vì, bởi vì",
+      "en": "because",
+      "pos": "particle",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "因为我喜欢中国。",
+          "pinyin": "Yīnwèi wǒ xǐhuan Zhōngguó.",
+          "vi": "Vì tôi thích Trung Quốc.",
+          "en": "Because I like China."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"nhân\" như nguyên nhân.",
+        "en": "Like \"nguyên nhân\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.suoyi",
+      "conceptId": "so-therefore",
+      "hanzi": "所以",
+      "pinyin": "suǒyǐ",
+      "hanViet": "sở dĩ",
+      "vi": "cho nên",
+      "en": "so, therefore",
+      "pos": "particle",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "下雨了，所以我不去。",
+          "pinyin": "Xiàyǔ le, suǒyǐ wǒ bú qù.",
+          "vi": "Trời mưa rồi nên tôi không đi.",
+          "en": "It's raining, so I'm not going."
+        }
+      ],
+      "bridge": {
+        "vi": "Hay đi đôi: 因为 ... 所以 ... = vì ... nên ...",
+        "en": "因为 ... 所以 ..."
+      }
+    },
+    {
+      "id": "zh.hsk1.wanr",
+      "conceptId": "have-fun",
+      "hanzi": "玩儿",
+      "pinyin": "wánr",
+      "hanViet": "ngoạn nhi",
+      "vi": "chơi",
+      "en": "to have fun",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "周末我们去海边玩儿吧。",
+          "pinyin": "Zhōumò wǒmen qù hǎibiān wánr ba.",
+          "vi": "Cuối tuần mình ra biển chơi đi.",
+          "en": "Let's have fun at the seaside this weekend."
+        }
+      ],
+      "bridge": {
+        "vi": "去 + nơi + 玩儿 = đi đâu chơi.",
+        "en": "去 + place + 玩儿."
+      }
+    },
+    {
+      "id": "zh.hsk1.zhunbei",
+      "conceptId": "prepare",
+      "hanzi": "准备",
+      "pinyin": "zhǔnbèi",
+      "hanViet": "chuẩn bị",
+      "vi": "chuẩn bị",
+      "en": "to prepare",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我在准备去北京的东西。",
+          "pinyin": "Wǒ zài zhǔnbèi qù Běijīng de dōngxi.",
+          "vi": "Tôi đang chuẩn bị đồ đi Bắc Kinh.",
+          "en": "I'm getting ready for Beijing."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt: \"chuẩn bị\".",
+        "en": "Identical to \"chuẩn bị\"."
+      }
+    },
+    {
+      "id": "zh.hsk1.lvxing",
+      "conceptId": "travel",
+      "hanzi": "旅行",
+      "pinyin": "lǚxíng",
+      "hanViet": "lữ hành",
+      "vi": "đi du lịch, chuyến đi",
+      "en": "to travel; trip",
+      "pos": "verb",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "明年我打算去中国旅行。",
+          "pinyin": "Míngnián wǒ dǎsuan qù Zhōngguó lǚxíng.",
+          "vi": "Năm sau tôi định đi du lịch Trung Quốc.",
+          "en": "Next year I'm planning a trip to China."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk1.mingnian",
+      "conceptId": "next-year",
+      "hanzi": "明年",
+      "pinyin": "míngnián",
+      "hanViet": "minh niên",
+      "vi": "năm sau",
+      "en": "next year",
+      "pos": "noun",
+      "level": 1,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "明年我去北京学习。",
+          "pinyin": "Míngnián wǒ qù Běijīng xuéxí.",
+          "vi": "Năm sau tôi đi Bắc Kinh học.",
+          "en": "Next year I'm going to study in Beijing."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk1.g.dasuan",
+      "title": {
+        "vi": "Kế hoạch: 打算 / 想 / 要 + động từ",
+        "en": "Plans: 打算 / 想 / 要 + verb"
+      },
+      "pattern": "Chủ ngữ + thời gian + 打算 / 要 + động từ · 下个月 / 明年 / 周末",
+      "explain": {
+        "vi": "打算 = định làm gì, 想 = muốn làm gì, 要 = sẽ, sắp (chắc chắn hơn). Đặt thời gian tương lai trước động từ: 下个月我要去北京. Tiếng Trung không chia thì tương lai, chỉ cần từ chỉ thời gian.",
+        "en": "No future tense: use time words plus 打算 / 想 / 要."
+      },
+      "examples": [
+        {
+          "text": "周末你打算做什么？",
+          "pinyin": "Zhōumò nǐ dǎsuan zuò shénme?",
+          "vi": "Cuối tuần bạn định làm gì?",
+          "en": "What are you planning for the weekend?"
+        },
+        {
+          "text": "我打算去海边玩儿。",
+          "pinyin": "Wǒ dǎsuan qù hǎibiān wánr.",
+          "vi": "Tôi định ra biển chơi.",
+          "en": "I'm planning to go to the seaside."
+        },
+        {
+          "text": "明年我要去中国学习汉语。",
+          "pinyin": "Míngnián wǒ yào qù Zhōngguó xuéxí Hànyǔ.",
+          "vi": "Năm sau tôi sẽ sang Trung Quốc học tiếng Trung.",
+          "en": "Next year I'm going to China to study Chinese."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "你",
+          "after": "什么时候去？",
+          "answer": "打算",
+          "options": [
+            "打算",
+            "觉得",
+            "为什么"
+          ],
+          "vi": "Bạn định khi nào đi?",
+          "en": "When are you planning to go?"
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "个月我去北京。",
+          "answer": "下",
+          "options": [
+            "下",
+            "上",
+            "明"
+          ],
+          "vi": "Tháng sau tôi đi Bắc Kinh.",
+          "en": "I'm going to Beijing next month."
+        },
+        {
+          "type": "order",
+          "text": "我打算明年去旅行。",
+          "vi": "Tôi định năm sau đi du lịch.",
+          "en": "I'm planning to travel next year."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.zuo-qu",
+      "title": {
+        "vi": "Đi bằng gì: 坐 + xe + 去 + nơi",
+        "en": "Transport: 坐 + vehicle + 去 + place"
+      },
+      "pattern": "Chủ ngữ + 坐 + phương tiện + 去 + nơi chốn",
+      "explain": {
+        "vi": "Tiếng Trung nói theo thứ tự việc xảy ra: lên phương tiện trước rồi mới đi: 我坐飞机去北京 = tôi đi máy bay đến Bắc Kinh. Tiếng Việt cũng nói \"đi máy bay đến\".",
+        "en": "Order follows events: board the vehicle, then go."
+      },
+      "examples": [
+        {
+          "text": "我坐火车去北京。",
+          "pinyin": "Wǒ zuò huǒchē qù Běijīng.",
+          "vi": "Tôi đi tàu hỏa đến Bắc Kinh.",
+          "en": "I'm taking the train to Beijing."
+        },
+        {
+          "text": "我们坐出租车去酒店吧。",
+          "pinyin": "Wǒmen zuò chūzūchē qù jiǔdiàn ba.",
+          "vi": "Mình đi taxi về khách sạn đi.",
+          "en": "Let's take a taxi to the hotel."
+        },
+        {
+          "text": "你坐什么去学校？",
+          "pinyin": "Nǐ zuò shénme qù xuéxiào?",
+          "vi": "Bạn đi gì đến trường?",
+          "en": "How do you get to school?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我",
+          "after": "飞机去中国。",
+          "answer": "坐",
+          "options": [
+            "坐",
+            "做",
+            "在"
+          ],
+          "vi": "Tôi đi máy bay sang Trung Quốc.",
+          "en": "I'm flying to China."
+        },
+        {
+          "type": "order",
+          "text": "他坐火车去海边。",
+          "vi": "Anh ấy đi tàu ra biển.",
+          "en": "He's taking the train to the seaside."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.g.yinwei",
+      "title": {
+        "vi": "Vì ... nên ...: 为什么 / 因为 ... 所以 ...",
+        "en": "Why / because ... so ..."
+      },
+      "pattern": "为什么 + động từ？ · 因为 + lý do，所以 + kết quả",
+      "explain": {
+        "vi": "为什么 (tại sao) đứng trước động từ. Trả lời bằng 因为 (vì). Nối lý do và kết quả bằng 因为 ... 所以 ..., đúng như \"vì ... nên ...\" tiếng Việt. Có thể bỏ một trong hai chữ.",
+        "en": "因为 ... 所以 ... = because ... so ..."
+      },
+      "examples": [
+        {
+          "text": "你为什么不去？",
+          "pinyin": "Nǐ wèishénme bú qù?",
+          "vi": "Sao bạn không đi?",
+          "en": "Why aren't you going?"
+        },
+        {
+          "text": "因为下雨了，所以我不去。",
+          "pinyin": "Yīnwèi xiàyǔ le, suǒyǐ wǒ bú qù.",
+          "vi": "Vì trời mưa nên tôi không đi.",
+          "en": "It's raining, so I'm not going."
+        },
+        {
+          "text": "因为火车很便宜，所以我坐火车。",
+          "pinyin": "Yīnwèi huǒchē hěn piányi, suǒyǐ wǒ zuò huǒchē.",
+          "vi": "Vì tàu hỏa rẻ nên tôi đi tàu.",
+          "en": "The train is cheap, so I take it."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "你",
+          "after": "学习汉语？",
+          "answer": "为什么",
+          "options": [
+            "为什么",
+            "什么时候",
+            "怎么样"
+          ],
+          "vi": "Tại sao bạn học tiếng Trung?",
+          "en": "Why do you study Chinese?"
+        },
+        {
+          "type": "cloze",
+          "before": "因为我很累，",
+          "after": "不去了。",
+          "answer": "所以",
+          "options": [
+            "所以",
+            "因为",
+            "可是"
+          ],
+          "vi": "Vì tôi mệt nên không đi nữa.",
+          "en": "I'm tired, so I won't go."
+        },
+        {
+          "type": "order",
+          "text": "因为我喜欢中国菜。",
+          "vi": "Vì tôi thích món Trung Quốc.",
+          "en": "Because I like Chinese food."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk1.r.dasuan",
+      "title": {
+        "vi": "Hội thoại: Bạn định đi đâu?",
+        "en": "Dialogue: Where are you going?"
+      },
+      "lines": [
+        {
+          "text": "下个星期你打算做什么？",
+          "pinyin": "Xià gè xīngqī nǐ dǎsuan zuò shénme?",
+          "vi": "Tuần sau bạn định làm gì?",
+          "en": "What are you planning next week?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "我打算去北京旅行。",
+          "pinyin": "Wǒ dǎsuan qù Běijīng lǚxíng.",
+          "vi": "Mình định đi du lịch Bắc Kinh.",
+          "en": "I'm planning a trip to Beijing.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "你坐飞机去吗？",
+          "pinyin": "Nǐ zuò fēijī qù ma?",
+          "vi": "Bạn đi máy bay à?",
+          "en": "Are you flying?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "不，我坐火车去。",
+          "pinyin": "Bù, wǒ zuò huǒchē qù.",
+          "vi": "Không, mình đi tàu.",
+          "en": "No, I'm taking the train.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "为什么？",
+          "pinyin": "Wèishénme?",
+          "vi": "Sao vậy?",
+          "en": "Why?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "因为火车票很便宜，也可以看看外面。",
+          "pinyin": "Yīnwèi huǒchē piào hěn piányi, yě kěyǐ kànkan wàimiàn.",
+          "vi": "Vì vé tàu rẻ, lại ngắm được cảnh bên ngoài.",
+          "en": "Because train tickets are cheap and I can look outside.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "太好了！我也想去。",
+          "pinyin": "Tài hǎo le! Wǒ yě xiǎng qù.",
+          "vi": "Hay quá! Mình cũng muốn đi.",
+          "en": "Great! I want to go too.",
+          "speaker": "Minh"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Lan định đi đâu?",
+            "en": "Where is Lan going?"
+          },
+          "options": [
+            {
+              "vi": "Bắc Kinh",
+              "en": "Beijing"
+            },
+            {
+              "vi": "Biển",
+              "en": "The seaside"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Lan đi bằng gì?",
+            "en": "How is Lan travelling?"
+          },
+          "options": [
+            {
+              "vi": "Máy bay",
+              "en": "Plane"
+            },
+            {
+              "vi": "Tàu hỏa",
+              "en": "Train"
+            }
+          ],
+          "answer": 1
+        },
+        {
+          "q": {
+            "vi": "Vì sao Lan chọn cách đó?",
+            "en": "Why?"
+          },
+          "options": [
+            {
+              "vi": "Vé rẻ",
+              "en": "Cheap tickets"
+            },
+            {
+              "vi": "Nhanh",
+              "en": "It's fast"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk1.r.mingnian",
+      "title": {
+        "vi": "Kế hoạch năm sau",
+        "en": "Plans for next year"
+      },
+      "lines": [
+        {
+          "text": "明年我打算去中国学习汉语。",
+          "pinyin": "Míngnián wǒ dǎsuan qù Zhōngguó xuéxí Hànyǔ.",
+          "vi": "Năm sau tôi định sang Trung Quốc học tiếng Trung.",
+          "en": "Next year I'm planning to study Chinese in China."
+        },
+        {
+          "text": "我要在北京住一年。",
+          "pinyin": "Wǒ yào zài Běijīng zhù yì nián.",
+          "vi": "Tôi sẽ sống ở Bắc Kinh một năm.",
+          "en": "I'm going to live in Beijing for a year."
+        },
+        {
+          "text": "因为北京的冬天很冷，所以我要买很多衣服。",
+          "pinyin": "Yīnwèi Běijīng de dōngtiān hěn lěng, suǒyǐ wǒ yào mǎi hěn duō yīfu.",
+          "vi": "Vì mùa đông Bắc Kinh rất lạnh nên tôi phải mua nhiều quần áo.",
+          "en": "Beijing winters are cold, so I'll buy lots of clothes."
+        },
+        {
+          "text": "周末我想和中国朋友一起去山上玩儿。",
+          "pinyin": "Zhōumò wǒ xiǎng hé Zhōngguó péngyou yìqǐ qù shān shang wánr.",
+          "vi": "Cuối tuần tôi muốn cùng bạn Trung Quốc lên núi chơi.",
+          "en": "At weekends I want to go to the mountains with Chinese friends."
+        },
+        {
+          "text": "现在我每天都在准备。",
+          "pinyin": "Xiànzài wǒ měitiān dōu zài zhǔnbèi.",
+          "vi": "Bây giờ ngày nào tôi cũng đang chuẩn bị.",
+          "en": "Now I'm preparing every day."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Người viết sẽ ở Bắc Kinh bao lâu?",
+            "en": "How long will the writer stay?"
+          },
+          "options": [
+            {
+              "vi": "Một năm",
+              "en": "One year"
+            },
+            {
+              "vi": "Một tháng",
+              "en": "One month"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Vì sao phải mua nhiều quần áo?",
+            "en": "Why buy lots of clothes?"
+          },
+          "options": [
+            {
+              "vi": "Mùa đông lạnh",
+              "en": "Cold winters"
+            },
+            {
+              "vi": "Quần áo rẻ",
+              "en": "Cheap clothes"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

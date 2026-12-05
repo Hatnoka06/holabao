@@ -1,0 +1,808 @@
+{
+  "id": "es.a1.u12",
+  "lang": "es",
+  "level": "A1",
+  "unit": 12,
+  "title": {
+    "vi": "Kế hoạch",
+    "en": "Plans"
+  },
+  "words": [
+    {
+      "id": "es.a1.visitar",
+      "conceptId": "visit",
+      "word": "visitar",
+      "vi": "thăm",
+      "en": "to visit",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Voy a visitar a mis abuelos.",
+          "vi": "Tôi sẽ đi thăm ông bà.",
+          "en": "I'm going to visit my grandparents."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "visito",
+          "visitas",
+          "visita",
+          "visitamos",
+          "visitáis",
+          "visitan"
+        ]
+      },
+      "bridge": {
+        "vi": "Thăm NGƯỜI thì thêm a: visitar a mi madre.",
+        "en": "Personal a before people."
+      }
+    },
+    {
+      "id": "es.a1.playa",
+      "conceptId": "beach",
+      "word": "playa",
+      "vi": "bãi biển",
+      "en": "beach",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "En agosto vamos a la playa.",
+          "vi": "Tháng tám chúng tôi đi biển.",
+          "en": "In August we go to the beach."
+        }
+      ],
+      "article": "la"
+    },
+    {
+      "id": "es.a1.montana",
+      "conceptId": "mountain",
+      "word": "montaña",
+      "vi": "núi",
+      "en": "mountain",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Me gusta caminar por la montaña.",
+          "vi": "Tôi thích đi bộ trên núi.",
+          "en": "I like walking in the mountains."
+        }
+      ],
+      "article": "la"
+    },
+    {
+      "id": "es.a1.vacaciones",
+      "conceptId": "holiday",
+      "word": "vacaciones",
+      "vi": "kỳ nghỉ",
+      "en": "holidays",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿Qué vas a hacer en vacaciones?",
+          "vi": "Kỳ nghỉ bạn định làm gì?",
+          "en": "What are you going to do on holiday?"
+        }
+      ],
+      "article": "las",
+      "gender": "f",
+      "bridge": {
+        "vi": "Luôn dùng số nhiều: las vacaciones. Đi nghỉ: ir de vacaciones.",
+        "en": "Always plural."
+      }
+    },
+    {
+      "id": "es.a1.proximo",
+      "conceptId": "next",
+      "word": "próximo",
+      "vi": "tới, sắp tới",
+      "en": "next",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "El próximo mes voy a China.",
+          "vi": "Tháng tới tôi đi Trung Quốc.",
+          "en": "Next month I'm going to China."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.avion",
+      "conceptId": "plane",
+      "word": "avión",
+      "vi": "máy bay",
+      "en": "plane",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Vamos en avión.",
+          "vi": "Chúng tôi đi bằng máy bay.",
+          "en": "We're going by plane."
+        }
+      ],
+      "article": "el",
+      "gender": "m",
+      "bridge": {
+        "vi": "Đi bằng phương tiện gì dùng en: en avión, en tren, en coche. Đi bộ: a pie.",
+        "en": "en + transport."
+      }
+    },
+    {
+      "id": "es.a1.tren",
+      "conceptId": "train",
+      "word": "tren",
+      "vi": "tàu hỏa",
+      "en": "train",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "El tren sale a las ocho.",
+          "vi": "Tàu chạy lúc tám giờ.",
+          "en": "The train leaves at eight."
+        }
+      ],
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.coche",
+      "conceptId": "car",
+      "word": "coche",
+      "vi": "xe hơi",
+      "en": "car",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi padre va a trabajar en coche.",
+          "vi": "Bố tôi đi làm bằng ô tô.",
+          "en": "My father drives to work."
+        }
+      ],
+      "article": "el",
+      "gender": "m",
+      "bridge": {
+        "vi": "Ở Mỹ Latinh hay nói el carro hoặc el auto.",
+        "en": "Latin America: carro, auto."
+      }
+    },
+    {
+      "id": "es.a1.billete",
+      "conceptId": "ticket",
+      "word": "billete",
+      "vi": "vé",
+      "en": "ticket",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Necesito un billete de tren.",
+          "vi": "Tôi cần một vé tàu.",
+          "en": "I need a train ticket."
+        }
+      ],
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.hotel",
+      "conceptId": "hotel",
+      "word": "hotel",
+      "vi": "khách sạn",
+      "en": "hotel",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "El hotel está cerca de la playa.",
+          "vi": "Khách sạn ở gần biển.",
+          "en": "The hotel is near the beach."
+        }
+      ],
+      "article": "el",
+      "gender": "m",
+      "bridge": {
+        "vi": "h không đọc: \"ô-ten\", giống tiếng Việt.",
+        "en": "Silent h."
+      }
+    },
+    {
+      "id": "es.a1.maleta",
+      "conceptId": "suitcase",
+      "word": "maleta",
+      "vi": "va li",
+      "en": "suitcase",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Mi maleta es muy grande.",
+          "vi": "Va li của tôi rất to.",
+          "en": "My suitcase is very big."
+        }
+      ],
+      "article": "la"
+    },
+    {
+      "id": "es.a1.reservar",
+      "conceptId": "book-reserve",
+      "word": "reservar",
+      "vi": "đặt trước",
+      "en": "to book",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Voy a reservar una habitación.",
+          "vi": "Tôi sẽ đặt một phòng.",
+          "en": "I'm going to book a room."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "reservo",
+          "reservas",
+          "reserva",
+          "reservamos",
+          "reserváis",
+          "reservan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.pensar",
+      "conceptId": "plan-to",
+      "word": "pensar",
+      "vi": "nghĩ; định",
+      "en": "to think; to plan",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Pienso viajar en verano.",
+          "vi": "Tôi định đi du lịch vào mùa hè.",
+          "en": "I'm planning to travel in summer."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "pienso",
+          "piensas",
+          "piensa",
+          "pensamos",
+          "pensáis",
+          "piensan"
+        ]
+      },
+      "bridge": {
+        "vi": "e đổi thành ie. pensar + động từ nguyên mẫu = định làm gì.",
+        "en": "e → ie; + infinitive = plan to."
+      }
+    },
+    {
+      "id": "es.a1.esta-noche",
+      "conceptId": "tonight",
+      "word": "esta noche",
+      "vi": "tối nay",
+      "en": "tonight",
+      "pos": "phrase",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Esta noche voy a cenar con Ana.",
+          "vi": "Tối nay tôi sẽ ăn tối với Ana.",
+          "en": "Tonight I'm having dinner with Ana."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.ano-que-viene",
+      "conceptId": "next-year",
+      "word": "el año que viene",
+      "vi": "năm sau",
+      "en": "next year",
+      "pos": "phrase",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "El año que viene voy a estudiar en España.",
+          "vi": "Năm sau tôi sẽ học ở Tây Ban Nha.",
+          "en": "Next year I'm going to study in Spain."
+        }
+      ]
+    },
+    {
+      "id": "es.a1.por-que",
+      "conceptId": "why",
+      "word": "¿por qué?",
+      "vi": "tại sao",
+      "en": "why",
+      "pos": "phrase",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "¿Por qué estudias chino?",
+          "vi": "Tại sao bạn học tiếng Trung?",
+          "en": "Why are you learning Chinese?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hỏi: ¿por qué? (hai chữ, có dấu). Trả lời: porque (một chữ, không dấu).",
+        "en": "¿por qué? vs porque."
+      }
+    },
+    {
+      "id": "es.a1.juntos",
+      "conceptId": "together-adj",
+      "word": "juntos",
+      "vi": "cùng nhau",
+      "en": "together",
+      "pos": "adjective",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Vamos a viajar juntos.",
+          "vi": "Chúng ta sẽ đi du lịch cùng nhau.",
+          "en": "We're going to travel together."
+        }
+      ],
+      "bridge": {
+        "vi": "Nhóm toàn nữ: juntas.",
+        "en": "Feminine: juntas."
+      }
+    },
+    {
+      "id": "es.a1.mar",
+      "conceptId": "sea",
+      "word": "mar",
+      "vi": "biển",
+      "en": "sea",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Me encanta nadar en el mar.",
+          "vi": "Tôi mê bơi ở biển.",
+          "en": "I love swimming in the sea."
+        }
+      ],
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.taxi",
+      "conceptId": "taxi",
+      "word": "taxi",
+      "vi": "taxi",
+      "en": "taxi",
+      "pos": "noun",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Vamos al aeropuerto en taxi.",
+          "vi": "Chúng ta đi sân bay bằng taxi.",
+          "en": "Let's take a taxi to the airport."
+        }
+      ],
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.preparar",
+      "conceptId": "prepare",
+      "word": "preparar",
+      "vi": "chuẩn bị",
+      "en": "to prepare",
+      "pos": "verb",
+      "level": "A1",
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "Estoy preparando la maleta.",
+          "vi": "Tôi đang chuẩn bị va li.",
+          "en": "I'm packing my suitcase."
+        }
+      ],
+      "conjugation": {
+        "presente": [
+          "preparo",
+          "preparas",
+          "prepara",
+          "preparamos",
+          "preparáis",
+          "preparan"
+        ]
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.a1.g.ir-a-inf",
+      "title": {
+        "vi": "Sẽ làm gì: ir a + động từ nguyên mẫu",
+        "en": "Future plans: ir a + infinitive"
+      },
+      "pattern": "voy / vas / va / vamos / vais / van + a + động từ nguyên mẫu",
+      "explain": {
+        "vi": "Cách dễ nhất để nói về kế hoạch: chia ir rồi thêm a và động từ giữ nguyên: voy a viajar = tôi sẽ đi du lịch. Giống tiếng Việt \"định, sắp\".",
+        "en": "ir + a + infinitive for plans."
+      },
+      "examples": [
+        {
+          "text": "Voy a visitar a mi familia.",
+          "vi": "Tôi sẽ về thăm gia đình.",
+          "en": "I'm going to visit my family."
+        },
+        {
+          "text": "¿Qué vas a hacer mañana?",
+          "vi": "Mai bạn định làm gì?",
+          "en": "What are you going to do tomorrow?"
+        },
+        {
+          "text": "Vamos a ir a la playa en agosto.",
+          "vi": "Tháng tám chúng tôi sẽ đi biển.",
+          "en": "We're going to the beach in August."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Mañana ",
+          "after": " a estudiar.",
+          "answer": "voy",
+          "options": [
+            "voy",
+            "va",
+            "vamos"
+          ],
+          "vi": "Mai tôi sẽ học bài.",
+          "en": "Tomorrow I'm going to study."
+        },
+        {
+          "type": "cloze",
+          "before": "Ellos van ",
+          "after": " viajar en tren.",
+          "answer": "a",
+          "options": [
+            "a",
+            "de",
+            "en"
+          ],
+          "vi": "Họ sẽ đi tàu hỏa.",
+          "en": "They're going to travel by train."
+        },
+        {
+          "type": "cloze",
+          "before": "¿Qué ",
+          "after": " a hacer esta noche?",
+          "answer": "vas",
+          "options": [
+            "vas",
+            "voy",
+            "va"
+          ],
+          "vi": "Tối nay bạn định làm gì?",
+          "en": "What are you doing tonight?"
+        },
+        {
+          "type": "order",
+          "text": "Voy a reservar un hotel.",
+          "vi": "Tôi sẽ đặt khách sạn.",
+          "en": "I'm going to book a hotel."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.planes",
+      "title": {
+        "vi": "Dự định: pensar, querer + động từ",
+        "en": "Intentions: pensar, querer + infinitive"
+      },
+      "pattern": "pienso / quiero + động từ nguyên mẫu · el próximo + tháng / año · el año que viene",
+      "explain": {
+        "vi": "pensar + động từ = định làm gì; querer + động từ = muốn làm gì. Cả hai đổi e thành ie. Mốc thời gian tương lai: mañana, esta noche, el próximo mes, el año que viene.",
+        "en": "pensar / querer + infinitive; future time expressions."
+      },
+      "examples": [
+        {
+          "text": "Pienso estudiar en España.",
+          "vi": "Tôi định đi học ở Tây Ban Nha.",
+          "en": "I'm planning to study in Spain."
+        },
+        {
+          "text": "Queremos viajar juntos.",
+          "vi": "Chúng tôi muốn đi du lịch cùng nhau.",
+          "en": "We want to travel together."
+        },
+        {
+          "text": "El próximo año voy a China.",
+          "vi": "Năm tới tôi đi Trung Quốc.",
+          "en": "Next year I'm going to China."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Yo ",
+          "after": " visitar Madrid.",
+          "answer": "pienso",
+          "options": [
+            "pienso",
+            "penso"
+          ],
+          "vi": "Tôi định thăm Madrid.",
+          "en": "I'm planning to visit Madrid."
+        },
+        {
+          "type": "cloze",
+          "before": "El ",
+          "after": " mes voy a la playa.",
+          "answer": "próximo",
+          "options": [
+            "próximo",
+            "próxima"
+          ],
+          "vi": "Tháng tới tôi đi biển.",
+          "en": "Next month I'm going to the beach."
+        },
+        {
+          "type": "order",
+          "text": "Quiero viajar en avión.",
+          "vi": "Tôi muốn đi máy bay.",
+          "en": "I want to travel by plane."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.g.por-que",
+      "title": {
+        "vi": "Hỏi và trả lời lý do: ¿por qué? / porque",
+        "en": "Why and because: ¿por qué? / porque"
+      },
+      "pattern": "¿Por qué + câu? → Porque + câu. · en + phương tiện",
+      "explain": {
+        "vi": "Hỏi tại sao: ¿por qué? (hai chữ, có dấu). Trả lời: porque (một chữ). Đi bằng gì: en avión, en tren, en coche, en taxi.",
+        "en": "¿Por qué? to ask, porque to answer. en + transport."
+      },
+      "examples": [
+        {
+          "text": "¿Por qué vas a China?",
+          "vi": "Tại sao bạn đi Trung Quốc?",
+          "en": "Why are you going to China?"
+        },
+        {
+          "text": "Porque quiero estudiar chino.",
+          "vi": "Vì tôi muốn học tiếng Trung.",
+          "en": "Because I want to study Chinese."
+        },
+        {
+          "text": "Voy en tren porque es barato.",
+          "vi": "Tôi đi tàu vì rẻ.",
+          "en": "I'm going by train because it's cheap."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "¿",
+          "after": " estudias español?",
+          "answer": "Por qué",
+          "options": [
+            "Por qué",
+            "Porque"
+          ],
+          "vi": "Tại sao bạn học tiếng Tây Ban Nha?",
+          "en": "Why do you study Spanish?"
+        },
+        {
+          "type": "cloze",
+          "before": "Vamos ",
+          "after": " avión.",
+          "answer": "en",
+          "options": [
+            "en",
+            "a",
+            "de"
+          ],
+          "vi": "Chúng tôi đi máy bay.",
+          "en": "We're going by plane."
+        },
+        {
+          "type": "order",
+          "text": "Voy en tren porque es barato.",
+          "vi": "Tôi đi tàu vì rẻ.",
+          "en": "I'm going by train because it's cheap."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.a1.r.vacaciones",
+      "title": {
+        "vi": "Hội thoại: Kế hoạch kỳ nghỉ",
+        "en": "Dialogue: Holiday plans"
+      },
+      "lines": [
+        {
+          "text": "Lan, ¿qué vas a hacer en vacaciones?",
+          "vi": "Lan, kỳ nghỉ bạn định làm gì?",
+          "en": "Lan, what are you doing for the holidays?",
+          "speaker": "Ana"
+        },
+        {
+          "text": "Voy a visitar a mi familia en Vietnam.",
+          "vi": "Mình sẽ về thăm gia đình ở Việt Nam.",
+          "en": "I'm going to visit my family in Vietnam.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "¡Qué bien! ¿Vas en avión?",
+          "vi": "Hay quá! Bạn đi máy bay à?",
+          "en": "Great! Are you flying?",
+          "speaker": "Ana"
+        },
+        {
+          "text": "Sí, el billete ya está reservado. ¿Y tú?",
+          "vi": "Ừ, mình đặt vé rồi. Còn bạn?",
+          "en": "Yes, the ticket is booked. And you?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "Pienso ir a la playa con Pablo.",
+          "vi": "Mình định đi biển với Pablo.",
+          "en": "I'm planning to go to the beach with Pablo.",
+          "speaker": "Ana"
+        },
+        {
+          "text": "¿Por qué no vais a la montaña?",
+          "vi": "Sao các bạn không lên núi?",
+          "en": "Why don't you go to the mountains?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "Porque nos encanta el mar.",
+          "vi": "Vì bọn mình mê biển.",
+          "en": "Because we love the sea.",
+          "speaker": "Ana"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Lan sẽ đi đâu?",
+            "en": "Where is Lan going?"
+          },
+          "options": [
+            {
+              "vi": "Việt Nam",
+              "en": "Vietnam"
+            },
+            {
+              "vi": "Lên núi",
+              "en": "The mountains"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Vì sao Ana đi biển?",
+            "en": "Why is Ana going to the beach?"
+          },
+          "options": [
+            {
+              "vi": "Vì rẻ",
+              "en": "It's cheap"
+            },
+            {
+              "vi": "Vì mê biển",
+              "en": "They love the sea"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.r.ano-que-viene",
+      "title": {
+        "vi": "Kế hoạch năm sau",
+        "en": "Plans for next year"
+      },
+      "lines": [
+        {
+          "text": "El año que viene voy a estudiar en Madrid.",
+          "vi": "Năm sau tôi sẽ đi học ở Madrid.",
+          "en": "Next year I'm going to study in Madrid."
+        },
+        {
+          "text": "Voy a vivir con una familia española.",
+          "vi": "Tôi sẽ sống với một gia đình người Tây Ban Nha.",
+          "en": "I'm going to live with a Spanish family."
+        },
+        {
+          "text": "Pienso hablar español todos los días.",
+          "vi": "Tôi định ngày nào cũng nói tiếng Tây Ban Nha.",
+          "en": "I'm planning to speak Spanish every day."
+        },
+        {
+          "text": "En verano mi hermana va a visitarme.",
+          "vi": "Mùa hè chị tôi sẽ sang thăm tôi.",
+          "en": "In summer my sister is going to visit me."
+        },
+        {
+          "text": "Vamos a viajar juntas en tren por España.",
+          "vi": "Chúng tôi sẽ cùng đi tàu khắp Tây Ban Nha.",
+          "en": "We're going to travel around Spain together by train."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Năm sau người viết sẽ học ở đâu?",
+            "en": "Where will the writer study?"
+          },
+          "options": [
+            {
+              "vi": "Madrid",
+              "en": "Madrid"
+            },
+            {
+              "vi": "Hà Nội",
+              "en": "Hanoi"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Hai chị em sẽ đi bằng gì?",
+            "en": "How will the sisters travel?"
+          },
+          "options": [
+            {
+              "vi": "Máy bay",
+              "en": "Plane"
+            },
+            {
+              "vi": "Tàu hỏa",
+              "en": "Train"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
