@@ -1,0 +1,862 @@
+{
+  "id": "zh.hsk3.u11",
+  "lang": "zh",
+  "level": 3,
+  "unit": 11,
+  "title": {
+    "vi": "Thay đổi và sự việc",
+    "en": "Changes and events"
+  },
+  "words": [
+    {
+      "id": "zh.hsk3.bian-3",
+      "conceptId": "zh-bian-3",
+      "hanzi": "变",
+      "pinyin": "biàn",
+      "hanViet": "biến",
+      "vi": "thay đổi, trở nên",
+      "en": "to change",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "天气变冷了。",
+          "pinyin": "Tiānqì biàn lěng le.",
+          "vi": "Trời trở lạnh rồi.",
+          "en": "It's turned cold."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.biancheng",
+      "conceptId": "zh-biancheng",
+      "hanzi": "变成",
+      "pinyin": "biànchéng",
+      "hanViet": "biến thành",
+      "vi": "biến thành",
+      "en": "to turn into",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "小孩儿变成了大人。",
+          "pinyin": "Xiǎoháir biànchéng le dàren.",
+          "vi": "Đứa trẻ đã thành người lớn.",
+          "en": "The child has become an adult."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.bianhua",
+      "conceptId": "zh-bianhua",
+      "hanzi": "变化",
+      "pinyin": "biànhuà",
+      "hanViet": "biến hóa",
+      "vi": "sự thay đổi; thay đổi",
+      "en": "change",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这几年北京的变化很大。",
+          "pinyin": "Zhè jǐ nián Běijīng de biànhuà hěn dà.",
+          "vi": "Mấy năm nay Bắc Kinh thay đổi rất nhiều.",
+          "en": "Beijing has changed a lot in recent years."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.fasheng",
+      "conceptId": "zh-fasheng",
+      "hanzi": "发生",
+      "pinyin": "fāshēng",
+      "hanViet": "phát sinh",
+      "vi": "xảy ra",
+      "en": "to happen",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "发生什么事了？",
+          "pinyin": "Fāshēng shénme shì le?",
+          "vi": "Có chuyện gì xảy ra vậy?",
+          "en": "What happened?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.faxian",
+      "conceptId": "zh-faxian",
+      "hanzi": "发现",
+      "pinyin": "fāxiàn",
+      "hanViet": "phát hiện",
+      "vi": "phát hiện, nhận ra",
+      "en": "to discover, to notice",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我发现手机不见了。",
+          "pinyin": "Wǒ fāxiàn shǒujī bú jiàn le.",
+          "vi": "Tôi phát hiện điện thoại biến mất.",
+          "en": "I noticed my phone was gone."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"phát hiện\".",
+        "en": "Same as \"phát hiện\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.fazhan",
+      "conceptId": "zh-fazhan",
+      "hanzi": "发展",
+      "pinyin": "fāzhǎn",
+      "hanViet": "phát triển",
+      "vi": "phát triển",
+      "en": "to develop",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个城市发展得很快。",
+          "pinyin": "Zhège chéngshì fāzhǎn de hěn kuài.",
+          "vi": "Thành phố này phát triển rất nhanh.",
+          "en": "This city is developing fast."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"phát triển\".",
+        "en": "Same as \"phát triển\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.yingxiang",
+      "conceptId": "zh-yingxiang",
+      "hanzi": "影响",
+      "pinyin": "yǐngxiǎng",
+      "hanViet": "ảnh hưởng",
+      "vi": "ảnh hưởng",
+      "en": "to affect; influence",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "别影响别人休息。",
+          "pinyin": "Bié yǐngxiǎng biérén xiūxi.",
+          "vi": "Đừng làm ảnh hưởng người khác nghỉ ngơi.",
+          "en": "Don't disturb others' rest."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"ảnh hưởng\".",
+        "en": "Same as \"ảnh hưởng\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.bei-3",
+      "conceptId": "zh-bei-3",
+      "hanzi": "被",
+      "pinyin": "bèi",
+      "hanViet": "bị",
+      "vi": "bị (câu bị động)",
+      "en": "passive marker",
+      "pos": "other",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的自行车被人骑走了。",
+          "pinyin": "Wǒ de zìxíngchē bèi rén qí zǒu le.",
+          "vi": "Xe đạp của tôi bị người ta đạp đi mất.",
+          "en": "Someone rode off with my bike."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"bị\". Thường cho việc không mong muốn.",
+        "en": "Usually for unwelcome events."
+      }
+    },
+    {
+      "id": "zh.hsk3.shou-4",
+      "conceptId": "zh-shou-4",
+      "hanzi": "受",
+      "pinyin": "shòu",
+      "hanViet": "thụ",
+      "vi": "chịu, nhận",
+      "en": "to receive; to suffer",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他受老师喜爱。",
+          "pinyin": "Tā shòu lǎoshī xǐ'ài.",
+          "vi": "Anh ấy được thầy quý.",
+          "en": "He is liked by his teachers."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.shoudao-2",
+      "conceptId": "zh-shoudao-2",
+      "hanzi": "受到",
+      "pinyin": "shòudào",
+      "hanViet": "thụ đáo",
+      "vi": "nhận được, bị",
+      "en": "to receive",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的画受到了大家的喜爱。",
+          "pinyin": "Tā de huà shòudào le dàjiā de xǐ'ài.",
+          "vi": "Tranh của anh ấy được mọi người yêu thích.",
+          "en": "His paintings are loved by everyone."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.dedao",
+      "conceptId": "zh-dedao",
+      "hanzi": "得到",
+      "pinyin": "dédào",
+      "hanViet": "đắc đáo",
+      "vi": "được, nhận được",
+      "en": "to get, to obtain",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他得到了一个好机会。",
+          "pinyin": "Tā dédào le yí gè hǎo jīhuì.",
+          "vi": "Anh ấy có được một cơ hội tốt.",
+          "en": "He got a good opportunity."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.jihui",
+      "conceptId": "zh-jihui",
+      "hanzi": "机会",
+      "pinyin": "jīhuì",
+      "hanViet": "cơ hội",
+      "vi": "cơ hội",
+      "en": "opportunity",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我希望有机会去中国。",
+          "pinyin": "Wǒ xīwàng yǒu jīhuì qù Zhōngguó.",
+          "vi": "Tôi mong có cơ hội đi Trung Quốc.",
+          "en": "I hope to get a chance to go to China."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"cơ hội\".",
+        "en": "Same as \"cơ hội\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.jianchi",
+      "conceptId": "zh-jianchi",
+      "hanzi": "坚持",
+      "pinyin": "jiānchí",
+      "hanViet": "kiên trì",
+      "vi": "kiên trì",
+      "en": "to persist",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学外语要坚持每天练习。",
+          "pinyin": "Xué wàiyǔ yào jiānchí měi tiān liànxí.",
+          "vi": "Học ngoại ngữ phải kiên trì luyện mỗi ngày.",
+          "en": "Learning a language means practising every day."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"kiên trì\".",
+        "en": "Same as \"kiên trì\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.fangfa",
+      "conceptId": "zh-fangfa",
+      "hanzi": "方法",
+      "pinyin": "fāngfǎ",
+      "hanViet": "phương pháp",
+      "vi": "phương pháp, cách",
+      "en": "method",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你学汉字的方法很好。",
+          "pinyin": "Nǐ xué Hànzì de fāngfǎ hěn hǎo.",
+          "vi": "Cách học chữ Hán của bạn rất hay.",
+          "en": "Your method for learning characters is good."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"phương pháp\".",
+        "en": "Same as \"phương pháp\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.anquan",
+      "conceptId": "zh-anquan",
+      "hanzi": "安全",
+      "pinyin": "ānquán",
+      "hanViet": "an toàn",
+      "vi": "an toàn",
+      "en": "safe; safety",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "晚上一个人出门不太安全。",
+          "pinyin": "Wǎnshang yí gè rén chūmén bú tài ānquán.",
+          "vi": "Buổi tối ra ngoài một mình không an toàn lắm.",
+          "en": "Going out alone at night isn't very safe."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"an toàn\".",
+        "en": "Same as \"an toàn\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.ji-5",
+      "conceptId": "zh-ji-5",
+      "hanzi": "急",
+      "pinyin": "jí",
+      "hanViet": "cấp",
+      "vi": "gấp, vội",
+      "en": "urgent",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你别急，慢慢来。",
+          "pinyin": "Nǐ bié jí, mànmàn lái.",
+          "vi": "Bạn đừng vội, từ từ thôi.",
+          "en": "Take your time."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.jihu",
+      "conceptId": "zh-jihu",
+      "hanzi": "几乎",
+      "pinyin": "jīhū",
+      "hanViet": "kỷ hồ",
+      "vi": "hầu như, gần như",
+      "en": "almost",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我几乎每天都跑步。",
+          "pinyin": "Wǒ jīhū měi tiān dōu pǎobù.",
+          "vi": "Gần như ngày nào tôi cũng chạy bộ.",
+          "en": "I run almost every day."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.chabuduo",
+      "conceptId": "zh-chabuduo",
+      "hanzi": "差不多",
+      "pinyin": "chàbuduō",
+      "hanViet": "sai bất đa",
+      "vi": "gần như, xấp xỉ",
+      "en": "about the same; almost",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们的个子差不多。",
+          "pinyin": "Wǒmen de gèzi chàbuduō.",
+          "vi": "Chúng tôi cao xấp xỉ nhau.",
+          "en": "We're about the same height."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.qiguai",
+      "conceptId": "zh-qiguai",
+      "hanzi": "奇怪",
+      "pinyin": "qíguài",
+      "hanViet": "kỳ quái",
+      "vi": "lạ, kỳ lạ",
+      "en": "strange",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "真奇怪，他怎么还没有来？",
+          "pinyin": "Zhēn qíguài, tā zěnme hái méiyǒu lái?",
+          "vi": "Lạ thật, sao anh ấy chưa đến?",
+          "en": "Strange, why isn't he here yet?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.nankan",
+      "conceptId": "zh-nankan",
+      "hanzi": "难看",
+      "pinyin": "nánkàn",
+      "hanViet": "nan khán",
+      "vi": "xấu",
+      "en": "ugly",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这件衣服有点儿难看。",
+          "pinyin": "Zhè jiàn yīfu yǒudiǎnr nánkàn.",
+          "vi": "Bộ quần áo này hơi xấu.",
+          "en": "This outfit is a bit ugly."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.nanting",
+      "conceptId": "zh-nanting",
+      "hanzi": "难听",
+      "pinyin": "nántīng",
+      "hanViet": "nan thính",
+      "vi": "khó nghe",
+      "en": "unpleasant to hear",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个歌太难听了。",
+          "pinyin": "Zhège gē tài nántīng le.",
+          "vi": "Bài hát này khó nghe quá.",
+          "en": "This song sounds awful."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.nanti",
+      "conceptId": "zh-nanti",
+      "hanzi": "难题",
+      "pinyin": "nántí",
+      "hanViet": "nan đề",
+      "vi": "bài toán khó, vấn đề khó",
+      "en": "difficult problem",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是一个难题。",
+          "pinyin": "Zhè shì yí gè nántí.",
+          "vi": "Đây là một vấn đề khó.",
+          "en": "This is a tough problem."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.youyong-2",
+      "conceptId": "zh-youyong-2",
+      "hanzi": "有用",
+      "pinyin": "yǒuyòng",
+      "hanViet": "hữu dụng",
+      "vi": "có ích",
+      "en": "useful",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这本词典很有用。",
+          "pinyin": "Zhè běn cídiǎn hěn yǒuyòng.",
+          "vi": "Quyển từ điển này rất có ích.",
+          "en": "This dictionary is very useful."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.youguan",
+      "conceptId": "zh-youguan",
+      "hanzi": "有关",
+      "pinyin": "yǒuguān",
+      "hanViet": "hữu quan",
+      "vi": "có liên quan",
+      "en": "to be related to",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这件事跟他有关。",
+          "pinyin": "Zhè jiàn shì gēn tā yǒuguān.",
+          "vi": "Việc này có liên quan đến anh ấy.",
+          "en": "This has to do with him."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.tingshuo",
+      "conceptId": "zh-tingshuo",
+      "hanzi": "听说",
+      "pinyin": "tīngshuō",
+      "hanViet": "thính thuyết",
+      "vi": "nghe nói",
+      "en": "to hear (that)",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "听说你要搬家了？",
+          "pinyin": "Tīngshuō nǐ yào bānjiā le?",
+          "vi": "Nghe nói bạn sắp chuyển nhà à?",
+          "en": "I hear you are moving?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.wangji",
+      "conceptId": "zh-wangji",
+      "hanzi": "忘记",
+      "pinyin": "wàngjì",
+      "hanViet": "vong ký",
+      "vi": "quên",
+      "en": "to forget",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我忘记带钱了。",
+          "pinyin": "Wǒ wàngjì dài qián le.",
+          "vi": "Tôi quên mang tiền rồi.",
+          "en": "I forgot to bring money."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.changjian",
+      "conceptId": "zh-changjian",
+      "hanzi": "常见",
+      "pinyin": "chángjiàn",
+      "hanViet": "thường kiến",
+      "vi": "thường gặp",
+      "en": "common",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是一个很常见的问题。",
+          "pinyin": "Zhè shì yí gè hěn chángjiàn de wèntí.",
+          "vi": "Đây là một vấn đề rất thường gặp.",
+          "en": "This is a very common problem."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.changyong",
+      "conceptId": "zh-changyong",
+      "hanzi": "常用",
+      "pinyin": "chángyòng",
+      "hanViet": "thường dụng",
+      "vi": "thường dùng",
+      "en": "commonly used",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这些都是常用的汉字。",
+          "pinyin": "Zhèxiē dōu shì chángyòng de Hànzì.",
+          "vi": "Đây đều là chữ Hán thường dùng.",
+          "en": "These are all common characters."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.qita",
+      "conceptId": "zh-qita",
+      "hanzi": "其他",
+      "pinyin": "qítā",
+      "hanViet": "kỳ tha",
+      "vi": "khác, còn lại",
+      "en": "other",
+      "pos": "other",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "其他人都走了。",
+          "pinyin": "Qítā rén dōu zǒu le.",
+          "vi": "Những người khác đều đi rồi.",
+          "en": "Everyone else has left."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.dai",
+      "conceptId": "zh-dai",
+      "hanzi": "带",
+      "pinyin": "dài",
+      "hanViet": "đới",
+      "vi": "mang, đem theo",
+      "en": "to bring, to take",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "出门别忘了带伞。",
+          "pinyin": "Chūmén bié wàng le dài sǎn.",
+          "vi": "Ra ngoài đừng quên mang ô.",
+          "en": "Don't forget your umbrella."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk3.g.bei",
+      "title": {
+        "vi": "Câu bị động: 被",
+        "en": "The passive with 被"
+      },
+      "pattern": "Vật / người chịu tác động + 被 + (người làm) + động từ + kết quả (了 / 走 / 坏 …)",
+      "explain": {
+        "vi": "Câu 被 đưa thứ BỊ tác động lên đầu: 我的手机被弟弟弄坏了. Thường dùng cho chuyện không mong muốn. Động từ phải có phần kết quả phía sau, không đứng trơ. Phủ định: 没 (有) + 被.",
+        "en": "被 puts the affected thing first; the verb needs a result."
+      },
+      "examples": [
+        {
+          "text": "我的自行车被人骑走了。",
+          "pinyin": "Wǒ de zìxíngchē bèi rén qí zǒu le.",
+          "vi": "Xe đạp của tôi bị người ta lấy đi.",
+          "en": "My bike was ridden off."
+        },
+        {
+          "text": "蛋糕被孩子们吃完了。",
+          "pinyin": "Dàngāo bèi háizimen chī wán le.",
+          "vi": "Bánh bị bọn trẻ ăn hết rồi.",
+          "en": "The cake was eaten up by the kids."
+        },
+        {
+          "text": "我的书没有被借走。",
+          "pinyin": "Wǒ de shū méiyǒu bèi jiè zǒu.",
+          "vi": "Sách của tôi không bị mượn đi.",
+          "en": "My book wasn't borrowed."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我的手机",
+          "after": "妹妹拿走了。",
+          "answer": "被",
+          "options": [
+            "被",
+            "把",
+            "给"
+          ],
+          "vi": "Điện thoại của tôi bị em gái cầm đi.",
+          "en": "My sister took my phone."
+        },
+        {
+          "type": "order",
+          "text": "那个蛋糕被我吃完了。",
+          "vi": "Cái bánh đó bị tôi ăn hết rồi.",
+          "en": "I ate that whole cake."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk3.g.biancheng",
+      "title": {
+        "vi": "Trở nên: 变 + tính từ / 变成 + danh từ",
+        "en": "Change: 变 / 变成"
+      },
+      "pattern": "变 + tính từ + 了 · 变成 + danh từ · …的变化很大",
+      "explain": {
+        "vi": "变 + tính từ nói trạng thái đổi: 天气变冷了. 变成 + danh từ nói biến thành cái gì: 冰变成了水. Danh từ 变化 dùng để nói mức thay đổi.",
+        "en": "Describing change."
+      },
+      "examples": [
+        {
+          "text": "他变瘦了。",
+          "pinyin": "Tā biàn shòu le.",
+          "vi": "Anh ấy gầy đi.",
+          "en": "He has got thinner."
+        },
+        {
+          "text": "冰变成了水。",
+          "pinyin": "Bīng biànchéng le shuǐ.",
+          "vi": "Đá biến thành nước.",
+          "en": "The ice turned into water."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "天气",
+          "after": "热了。",
+          "answer": "变",
+          "options": [
+            "变",
+            "变成",
+            "变化"
+          ],
+          "vi": "Trời trở nóng rồi.",
+          "en": "It's got hot."
+        },
+        {
+          "type": "order",
+          "text": "这个城市的变化很大。",
+          "vi": "Thành phố này thay đổi rất nhiều.",
+          "en": "This city has changed a lot."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk3.g.tingshuo",
+      "title": {
+        "vi": "Nghe nói / phát hiện: 听说, 发现 + cả câu",
+        "en": "Reporting: 听说 / 发现 + clause"
+      },
+      "pattern": "听说 + câu · Chủ ngữ + 发现 + câu",
+      "explain": {
+        "vi": "听说 đứng đầu câu, nghĩa \"nghe nói\": 听说他结婚了. 发现 theo sau là cả một câu: 我发现他不在家.",
+        "en": "Both introduce a full clause."
+      },
+      "examples": [
+        {
+          "text": "听说明天要下雪。",
+          "pinyin": "Tīngshuō míngtiān yào xià xuě.",
+          "vi": "Nghe nói mai có tuyết.",
+          "en": "I hear it will snow tomorrow."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "你考得很好！",
+          "answer": "听说",
+          "options": [
+            "听说",
+            "说话",
+            "听见"
+          ],
+          "vi": "Nghe nói bạn thi tốt lắm!",
+          "en": "I hear you did great!"
+        },
+        {
+          "type": "order",
+          "text": "我发现他很聪明。",
+          "vi": "Tôi nhận ra anh ấy rất thông minh.",
+          "en": "I realised he is very smart."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk3.r.bianhua",
+      "title": {
+        "vi": "Thay đổi của tôi",
+        "en": "How I have changed"
+      },
+      "lines": [
+        {
+          "text": "来中国一年了，我发现自己的变化很大。",
+          "pinyin": "Lái Zhōngguó yì nián le, wǒ fāxiàn zìjǐ de biànhuà hěn dà.",
+          "vi": "Đến Trung Quốc được một năm, tôi nhận ra mình thay đổi rất nhiều.",
+          "en": "After a year in China, I've noticed I've changed a lot."
+        },
+        {
+          "text": "以前我几乎不会说中文，现在能跟别人聊天儿了。",
+          "pinyin": "Yǐqián wǒ jīhū bú huì shuō Zhōngwén, xiànzài néng gēn biérén liáotiānr le.",
+          "vi": "Trước đây tôi gần như không nói được tiếng Trung, giờ đã trò chuyện được với người khác.",
+          "en": "I barely spoke Chinese before; now I can chat with people."
+        },
+        {
+          "text": "我的方法很简单，坚持每天听、每天说。",
+          "pinyin": "Wǒ de fāngfǎ hěn jiǎndān, jiānchí měi tiān tīng, měi tiān shuō.",
+          "vi": "Cách của tôi rất đơn giản: kiên trì nghe và nói mỗi ngày.",
+          "en": "My method is simple: listen and speak every single day."
+        },
+        {
+          "text": "有一次我的手机被人拿走了，我很着急，可是邻居帮了我。",
+          "pinyin": "Yǒu yí cì wǒ de shǒujī bèi rén ná zǒu le, wǒ hěn zháojí, kěshì línjū bāng le wǒ.",
+          "vi": "Có lần điện thoại tôi bị người ta lấy mất, tôi rất cuống, nhưng hàng xóm đã giúp tôi.",
+          "en": "Once my phone was taken and I panicked, but my neighbour helped me."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Phương pháp của người viết là gì?",
+            "en": "What is the writer's method?"
+          },
+          "options": [
+            {
+              "vi": "Nghe và nói mỗi ngày",
+              "en": "Listen and speak daily"
+            },
+            {
+              "vi": "Chỉ đọc sách",
+              "en": "Only reading"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Điều gì đã xảy ra với điện thoại?",
+            "en": "What happened to the phone?"
+          },
+          "options": [
+            {
+              "vi": "Bị lấy mất",
+              "en": "It was taken"
+            },
+            {
+              "vi": "Bị hỏng",
+              "en": "It broke"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

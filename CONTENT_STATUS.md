@@ -30,3 +30,4 @@
 - HSK 3 Unit 8 (thể thao, giải trí, thiên nhiên) soạn 05/12/2026: 40 từ, 3 điểm ngữ pháp (越来越, 极了/更, 打/踢), 1 bài đọc.
 - HSK 3 Unit 9 (ý kiến, lựa chọn, điều kiện) soạn 05/12/2026: 42 từ, 3 điểm ngữ pháp (如果…就, 只要…就/只有…才, 不但…而且/除了), 1 hội thoại.
 - HSK 3 Unit 10 (gia đình, quan hệ) soạn 05/12/2026: 41 từ, 3 điểm ngữ pháp (是…的, 跟 + người + 见面/结婚, 对 + người), 1 bài đọc.
+- HSK 3 Unit 11 (thay đổi, sự việc) soạn 05/12/2026: 30 từ, 3 điểm ngữ pháp (câu 被, 变/变成, 听说/发现), 1 bài đọc.
