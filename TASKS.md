@@ -95,7 +95,7 @@
 - [ ] Playwright: luồng làm bài
 
 ## Giai đoạn 4: nội dung đầu tiên (chốt số Unit trước khi làm)
-- [ ] Kiểm tra nguồn HSK bản mới nhất, ghi SOURCES.md
+- [x] Kiểm tra nguồn HSK bản mới nhất (HSK 3.0, bản 2026)
 - [ ] Script trích xuất PDF sang reference/extracted/
 - [ ] Cách học (ES + ZH)
 - [ ] Pinyin nhập môn + bài kiểm tra (đạt 80%)
@@ -131,5 +131,5 @@
 
 - [x] Tối ưu iPad: dưới 1024px dùng thanh dưới đáy, khung viết vừa màn hình khi xoay (05/12/2026)
 - [x] Lộ trình tăng tốc tối đa (SPEC 10.10); mục tiêu 120 và 180 phút
-- [ ] Giáo trình đủ HSK 1–6 chuẩn mới và A1–C2 (SPEC 10.11): bổ sung HSK 1 lên 300 từ và A1 lên 600 trước, rồi từng cấp
+- [ ] Giáo trình đủ HSK 1–6 chuẩn mới và A1–C2 (SPEC 10.11): HSK 1 đã đủ 294/294 từ chuẩn 2026 (Unit 1–15); tiếp: phiên âm đọc tiếng TBN, A1 lên 600, rồi từng cấp
 - [ ] Luyện nói nhại theo (làm trước khi sang cấp 2)
