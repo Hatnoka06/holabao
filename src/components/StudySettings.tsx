@@ -7,8 +7,8 @@ import { outline } from './button'
 import Choice from './Choice'
 import { Card } from './Page'
 
-const SHOW: [keyof Show, 'vietnamese' | 'english' | 'showPinyin' | 'hanViet' | 'twin' | 'bridge'][] = [
-  ['vi', 'vietnamese'], ['en', 'english'], ['pinyin', 'showPinyin'], ['hanViet', 'hanViet'], ['twin', 'twin'], ['bridge', 'bridge'],
+const SHOW: [keyof Show, 'vietnamese' | 'english' | 'showPinyin' | 'hanViet' | 'twin' | 'bridge' | 'esPron'][] = [
+  ['vi', 'vietnamese'], ['en', 'english'], ['pinyin', 'showPinyin'], ['hanViet', 'hanViet'], ['twin', 'twin'], ['bridge', 'bridge'], ['esPron', 'esPron'],
 ]
 
 function useVoices() {

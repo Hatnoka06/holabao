@@ -1,6 +1,7 @@
 import { twin, type Entry } from '../content'
 import { useSettings } from '../settings'
 import { Mascot } from './Art'
+import { esReading } from '../lib/esPron'
 import Pinyin from './Pinyin'
 import Speak from './Speak'
 
@@ -20,6 +21,17 @@ export function Term({ entry, small }: { entry: Entry; small?: boolean }) {
   )
 }
 
+/** Phiên âm cách đọc tiếng TBN, âm tiết nhấn viết hoa */
+export function EsPron({ text, small }: { text: string; small?: boolean }) {
+  const { t } = useSettings()
+  return (
+    <span className={small ? 'text-sm text-text-muted' : 'text-lg text-text-muted'}>
+      {!small && <>{t('esPronLabel')}: </>}
+      <span className="font-bold tracking-wide">[{esReading(text)}]</span>
+    </span>
+  )
+}
+
 export default function WordCard({ entry }: { entry: Entry }) {
   const { show, t, lang } = useSettings()
   const meaning = useMeaning()
@@ -32,6 +44,7 @@ export default function WordCard({ entry }: { entry: Entry }) {
       </span>
       <Term entry={entry} />
       {'pinyin' in word && show.pinyin && <p className="text-xl"><Pinyin text={word.pinyin} /></p>}
+      {entry.lang === 'es' && show.esPron && <EsPron text={entry.display} />}
       <Speak text={entry.display} lang={entry.lang} />
       <p className="text-xl font-bold">{meaning(entry)}</p>
       {'hanViet' in word && show.hanViet && <p>Hán Việt: {word.hanViet}</p>}

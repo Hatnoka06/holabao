@@ -4,7 +4,7 @@ import { Mascot, Scene } from '../components/Art'
 import { outline } from '../components/button'
 import { Empty, Page } from '../components/Page'
 import Pinyin from '../components/Pinyin'
-import WordCard, { htmlLang, useMeaning } from '../components/WordCard'
+import WordCard, { EsPron, htmlLang, useMeaning } from '../components/WordCard'
 import { entries, type Entry } from '../content'
 import { db, toggleFavorite } from '../lib/db'
 import { fold } from '../lib/text'
@@ -19,7 +19,7 @@ const POS = [...new Set(entries.map((e) => e.word.pos))]
 const select = 'min-h-12 w-full min-w-0 rounded-2xl border-2 border-line bg-card px-3 font-bold'
 
 export default function Dictionary() {
-  const { t } = useSettings()
+  const { t, show } = useSettings()
   const meaning = useMeaning()
   const [query, setQuery] = useState('')
   const [lang, setLang] = useState('')
@@ -70,6 +70,7 @@ export default function Dictionary() {
                   <span className="flex min-w-0 flex-1 flex-wrap items-baseline gap-x-2">
                     <b className="text-lg" lang={htmlLang(entry.lang)}>{entry.display}</b>
                     {'pinyin' in entry.word && <Pinyin text={entry.word.pinyin} />}
+                    {entry.lang === 'es' && show.esPron && <EsPron text={entry.display} small />}
                     <span className="text-text-muted">{meaning(entry)}</span>
                   </span>
                   {favorites?.has(entry.id) && <svg viewBox="0 0 24 24" className="size-5 shrink-0 text-accent" fill="currentColor" role="img" aria-label={t('filterFavorite')}><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z" /></svg>}

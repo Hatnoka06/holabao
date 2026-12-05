@@ -24,8 +24,8 @@ type Settings = {
 export type Study = 'es' | 'zh'
 
 /** "Ngôn ngữ hiển thị" (SPEC 4.4) */
-export type Show = { vi: boolean; en: boolean; pinyin: boolean; hanViet: boolean; twin: boolean; bridge: boolean }
-const DEFAULT_SHOW: Show = { vi: true, en: false, pinyin: true, hanViet: true, twin: false, bridge: true }
+export type Show = { vi: boolean; en: boolean; pinyin: boolean; hanViet: boolean; twin: boolean; bridge: boolean; esPron: boolean }
+const DEFAULT_SHOW: Show = { vi: true, en: false, pinyin: true, hanViet: true, twin: false, bridge: true, esPron: true }
 
 function readShow(): Show {
   try {
