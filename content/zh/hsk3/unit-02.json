@@ -1,0 +1,1098 @@
+{
+  "id": "zh.hsk3.u02",
+  "lang": "zh",
+  "level": 3,
+  "unit": 2,
+  "title": {
+    "vi": "Sức khỏe, cơ thể, cảm xúc",
+    "en": "Health, body and feelings"
+  },
+  "words": [
+    {
+      "id": "zh.hsk3.jiankang",
+      "conceptId": "zh-jiankang",
+      "hanzi": "健康",
+      "pinyin": "jiànkāng",
+      "hanViet": "kiện khang",
+      "vi": "khỏe mạnh; sức khỏe",
+      "en": "healthy; health",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "爷爷的身体很健康。",
+          "pinyin": "Yéye de shēntǐ hěn jiànkāng.",
+          "vi": "Ông nội rất khỏe mạnh.",
+          "en": "Grandpa is very healthy."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"kiện khang\" = khỏe mạnh.",
+        "en": "Healthy."
+      }
+    },
+    {
+      "id": "zh.hsk3.duanlian",
+      "conceptId": "zh-duanlian",
+      "hanzi": "锻炼",
+      "pinyin": "duànliàn",
+      "hanViet": "đoán luyện",
+      "vi": "rèn luyện (thân thể)",
+      "en": "to exercise",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我每天早上锻炼身体。",
+          "pinyin": "Wǒ měi tiān zǎoshang duànliàn shēntǐ.",
+          "vi": "Sáng nào tôi cũng tập thể dục.",
+          "en": "I exercise every morning."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.ganmao",
+      "conceptId": "zh-ganmao",
+      "hanzi": "感冒",
+      "pinyin": "gǎnmào",
+      "hanViet": "cảm mạo",
+      "vi": "cảm cúm",
+      "en": "cold (illness)",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我感冒了，头很疼。",
+          "pinyin": "Wǒ gǎnmào le, tóu hěn téng.",
+          "vi": "Tôi bị cảm, đầu đau lắm.",
+          "en": "I've caught a cold; my head hurts."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"cảm mạo\" = bị cảm.",
+        "en": "To catch a cold."
+      }
+    },
+    {
+      "id": "zh.hsk3.fashao",
+      "conceptId": "zh-fashao",
+      "hanzi": "发烧",
+      "pinyin": "fāshāo",
+      "hanViet": "phát thiêu",
+      "vi": "sốt",
+      "en": "to have a fever",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "孩子发烧了，要去医院。",
+          "pinyin": "Háizi fāshāo le, yào qù yīyuàn.",
+          "vi": "Con bị sốt, phải đi viện.",
+          "en": "The child has a fever and needs a doctor."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.bingren",
+      "conceptId": "zh-bingren",
+      "hanzi": "病人",
+      "pinyin": "bìngrén",
+      "hanViet": "bệnh nhân",
+      "vi": "bệnh nhân",
+      "en": "patient",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "医生正在看病人。",
+          "pinyin": "Yīshēng zhèngzài kàn bìngrén.",
+          "vi": "Bác sĩ đang khám bệnh nhân.",
+          "en": "The doctor is seeing a patient."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zhuyuan",
+      "conceptId": "zh-zhuyuan",
+      "hanzi": "住院",
+      "pinyin": "zhùyuàn",
+      "hanViet": "trú viện",
+      "vi": "nằm viện",
+      "en": "to be in hospital",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "爷爷住院了。",
+          "pinyin": "Yéye zhùyuàn le.",
+          "vi": "Ông nội phải nằm viện.",
+          "en": "Grandpa is in hospital."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.chuyuan",
+      "conceptId": "zh-chuyuan",
+      "hanzi": "出院",
+      "pinyin": "chūyuàn",
+      "hanViet": "xuất viện",
+      "vi": "ra viện",
+      "en": "to leave hospital",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他明天可以出院了。",
+          "pinyin": "Tā míngtiān kěyǐ chūyuàn le.",
+          "vi": "Mai anh ấy được ra viện.",
+          "en": "He can leave hospital tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.jiancha",
+      "conceptId": "zh-jiancha",
+      "hanzi": "检查",
+      "pinyin": "jiǎnchá",
+      "hanViet": "kiểm tra",
+      "vi": "kiểm tra, khám",
+      "en": "to check, to examine",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "医生给我检查了身体。",
+          "pinyin": "Yīshēng gěi wǒ jiǎnchá le shēntǐ.",
+          "vi": "Bác sĩ khám sức khỏe cho tôi.",
+          "en": "The doctor gave me a check-up."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"kiểm tra\".",
+        "en": "Same as \"kiểm tra\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.zhaogu",
+      "conceptId": "zh-zhaogu",
+      "hanzi": "照顾",
+      "pinyin": "zhàogu",
+      "hanViet": "chiếu cố",
+      "vi": "chăm sóc",
+      "en": "to take care of",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我在家照顾妈妈。",
+          "pinyin": "Wǒ zài jiā zhàogu māma.",
+          "vi": "Tôi ở nhà chăm sóc mẹ.",
+          "en": "I'm at home looking after Mum."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.lian-2",
+      "conceptId": "zh-lian-2",
+      "hanzi": "脸",
+      "pinyin": "liǎn",
+      "hanViet": "kiểm",
+      "vi": "mặt",
+      "en": "face",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你的脸怎么红了？",
+          "pinyin": "Nǐ de liǎn zěnme hóng le?",
+          "vi": "Sao mặt bạn đỏ thế?",
+          "en": "Why is your face red?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.erduo",
+      "conceptId": "zh-erduo",
+      "hanzi": "耳朵",
+      "pinyin": "ěrduo",
+      "hanViet": "nhĩ đóa",
+      "vi": "tai",
+      "en": "ear",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的耳朵有点儿疼。",
+          "pinyin": "Wǒ de ěrduo yǒudiǎnr téng.",
+          "vi": "Tai tôi hơi đau.",
+          "en": "My ear hurts a bit."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zui-2",
+      "conceptId": "zh-zui-2",
+      "hanzi": "嘴",
+      "pinyin": "zuǐ",
+      "hanViet": "chủy",
+      "vi": "miệng",
+      "en": "mouth",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他嘴里有什么？",
+          "pinyin": "Tā zuǐ lǐ yǒu shénme?",
+          "vi": "Trong miệng nó có gì thế?",
+          "en": "What's in his mouth?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.ya",
+      "conceptId": "zh-ya",
+      "hanzi": "牙",
+      "pinyin": "yá",
+      "hanViet": "nha",
+      "vi": "răng",
+      "en": "tooth",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我牙疼。",
+          "pinyin": "Wǒ yá téng.",
+          "vi": "Tôi đau răng.",
+          "en": "I have toothache."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.shua",
+      "conceptId": "zh-shua",
+      "hanzi": "刷",
+      "pinyin": "shuā",
+      "hanViet": "xoát",
+      "vi": "chải, đánh",
+      "en": "to brush",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "吃完饭要刷牙。",
+          "pinyin": "Chī wán fàn yào shuā yá.",
+          "vi": "Ăn xong phải đánh răng.",
+          "en": "Brush your teeth after eating."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.yashua",
+      "conceptId": "zh-yashua",
+      "hanzi": "牙刷",
+      "pinyin": "yáshuā",
+      "hanViet": "nha xoát",
+      "vi": "bàn chải đánh răng",
+      "en": "toothbrush",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我买了一个新牙刷。",
+          "pinyin": "Wǒ mǎi le yí gè xīn yáshuā.",
+          "vi": "Tôi mua bàn chải mới.",
+          "en": "I bought a new toothbrush."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.jiao-3",
+      "conceptId": "zh-jiao-3",
+      "hanzi": "脚",
+      "pinyin": "jiǎo",
+      "hanViet": "cước",
+      "vi": "bàn chân",
+      "en": "foot",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "走了一天，脚很疼。",
+          "pinyin": "Zǒu le yì tiān, jiǎo hěn téng.",
+          "vi": "Đi cả ngày, chân đau quá.",
+          "en": "My feet hurt after walking all day."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.tui",
+      "conceptId": "zh-tui",
+      "hanzi": "腿",
+      "pinyin": "tuǐ",
+      "hanViet": "thối",
+      "vi": "chân (cẳng)",
+      "en": "leg",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的腿很长。",
+          "pinyin": "Tā de tuǐ hěn cháng.",
+          "vi": "Chân anh ấy rất dài.",
+          "en": "He has long legs."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.shengao",
+      "conceptId": "zh-shengao",
+      "hanzi": "身高",
+      "pinyin": "shēngāo",
+      "hanViet": "thân cao",
+      "vi": "chiều cao",
+      "en": "height",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你的身高是多少？",
+          "pinyin": "Nǐ de shēngāo shì duōshao?",
+          "vi": "Bạn cao bao nhiêu?",
+          "en": "How tall are you?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.pang",
+      "conceptId": "zh-pang",
+      "hanzi": "胖",
+      "pinyin": "pàng",
+      "hanViet": "bàn",
+      "vi": "béo",
+      "en": "fat",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我最近胖了。",
+          "pinyin": "Wǒ zuìjìn pàng le.",
+          "vi": "Gần đây tôi béo lên.",
+          "en": "I've put on weight lately."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.shou-2",
+      "conceptId": "zh-shou-2",
+      "hanzi": "瘦",
+      "pinyin": "shòu",
+      "hanViet": "sấu",
+      "vi": "gầy",
+      "en": "thin",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她很瘦。",
+          "pinyin": "Tā hěn shòu.",
+          "vi": "Cô ấy rất gầy.",
+          "en": "She is very thin."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.bao-2",
+      "conceptId": "zh-bao-2",
+      "hanzi": "饱",
+      "pinyin": "bǎo",
+      "hanViet": "bão",
+      "vi": "no",
+      "en": "full (after eating)",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我吃饱了，谢谢！",
+          "pinyin": "Wǒ chī bǎo le, xièxie!",
+          "vi": "Tôi no rồi, cảm ơn!",
+          "en": "I'm full, thanks!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.ke-2",
+      "conceptId": "zh-ke-2",
+      "hanzi": "渴",
+      "pinyin": "kě",
+      "hanViet": "khát",
+      "vi": "khát",
+      "en": "thirsty",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我很渴，想喝水。",
+          "pinyin": "Wǒ hěn kě, xiǎng hē shuǐ.",
+          "vi": "Tôi khát lắm, muốn uống nước.",
+          "en": "I'm thirsty and want some water."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"khát\".",
+        "en": "Same as \"khát\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.tian-2",
+      "conceptId": "zh-tian-2",
+      "hanzi": "甜",
+      "pinyin": "tián",
+      "hanViet": "điềm",
+      "vi": "ngọt",
+      "en": "sweet",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个奶茶太甜了。",
+          "pinyin": "Zhège nǎichá tài tián le.",
+          "vi": "Trà sữa này ngọt quá.",
+          "en": "This milk tea is too sweet."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.tang",
+      "conceptId": "zh-tang",
+      "hanzi": "糖",
+      "pinyin": "táng",
+      "hanViet": "đường",
+      "vi": "đường; kẹo",
+      "en": "sugar; sweets",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我喝咖啡不要糖。",
+          "pinyin": "Wǒ hē kāfēi bú yào táng.",
+          "vi": "Tôi uống cà phê không đường.",
+          "en": "No sugar in my coffee."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.xizao",
+      "conceptId": "zh-xizao",
+      "hanzi": "洗澡",
+      "pinyin": "xǐzǎo",
+      "hanViet": "tẩy táo",
+      "vi": "tắm",
+      "en": "to take a bath",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我每天晚上洗澡。",
+          "pinyin": "Wǒ měi tiān wǎnshang xǐzǎo.",
+          "vi": "Tối nào tôi cũng tắm.",
+          "en": "I shower every evening."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.weishengjian",
+      "conceptId": "zh-weishengjian",
+      "hanzi": "卫生间",
+      "pinyin": "wèishēngjiān",
+      "hanViet": "vệ sinh gian",
+      "vi": "nhà vệ sinh",
+      "en": "bathroom",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "卫生间在哪儿？",
+          "pinyin": "Wèishēngjiān zài nǎr?",
+          "vi": "Nhà vệ sinh ở đâu?",
+          "en": "Where's the bathroom?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.kaixin",
+      "conceptId": "zh-kaixin",
+      "hanzi": "开心",
+      "pinyin": "kāixīn",
+      "hanViet": "khai tâm",
+      "vi": "vui",
+      "en": "happy",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天我很开心。",
+          "pinyin": "Jīntiān wǒ hěn kāixīn.",
+          "vi": "Hôm nay tôi rất vui.",
+          "en": "I'm happy today."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.nanguo",
+      "conceptId": "zh-nanguo",
+      "hanzi": "难过",
+      "pinyin": "nánguò",
+      "hanViet": "nan quá",
+      "vi": "buồn",
+      "en": "sad",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他考得不好，很难过。",
+          "pinyin": "Tā kǎo de bù hǎo, hěn nánguò.",
+          "vi": "Thi không tốt, anh ấy rất buồn.",
+          "en": "He did badly and feels sad."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.ku",
+      "conceptId": "zh-ku",
+      "hanzi": "哭",
+      "pinyin": "kū",
+      "hanViet": "khốc",
+      "vi": "khóc",
+      "en": "to cry",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "孩子为什么哭？",
+          "pinyin": "Háizi wèi shénme kū?",
+          "vi": "Sao đứa bé khóc?",
+          "en": "Why is the child crying?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.shengqi",
+      "conceptId": "zh-shengqi",
+      "hanzi": "生气",
+      "pinyin": "shēngqì",
+      "hanViet": "sinh khí",
+      "vi": "tức giận",
+      "en": "to get angry",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "别生气了！",
+          "pinyin": "Bié shēngqì le!",
+          "vi": "Đừng giận nữa!",
+          "en": "Don't be angry!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.pa",
+      "conceptId": "zh-pa",
+      "hanzi": "怕",
+      "pinyin": "pà",
+      "hanViet": "phạ",
+      "vi": "sợ",
+      "en": "to be afraid",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我怕冷。",
+          "pinyin": "Wǒ pà lěng.",
+          "vi": "Tôi sợ lạnh.",
+          "en": "I can't stand the cold."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.haipa",
+      "conceptId": "zh-haipa",
+      "hanzi": "害怕",
+      "pinyin": "hàipà",
+      "hanViet": "hại phạ",
+      "vi": "sợ hãi",
+      "en": "to be scared",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "别害怕，我在这儿。",
+          "pinyin": "Bié hàipà, wǒ zài zhèr.",
+          "vi": "Đừng sợ, có tôi ở đây.",
+          "en": "Don't be scared, I'm here."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.danxin",
+      "conceptId": "zh-danxin",
+      "hanzi": "担心",
+      "pinyin": "dānxīn",
+      "hanViet": "đảm tâm",
+      "vi": "lo lắng",
+      "en": "to worry",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "别担心，我很好。",
+          "pinyin": "Bié dānxīn, wǒ hěn hǎo.",
+          "vi": "Đừng lo, tôi ổn.",
+          "en": "Don't worry, I'm fine."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zhaoji",
+      "conceptId": "zh-zhaoji",
+      "hanzi": "着急",
+      "pinyin": "zháojí",
+      "hanViet": "trước cấp",
+      "vi": "sốt ruột, vội",
+      "en": "anxious; in a hurry",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你别着急，慢一点儿说。",
+          "pinyin": "Nǐ bié zháojí, màn yìdiǎnr shuō.",
+          "vi": "Bạn đừng vội, nói chậm thôi.",
+          "en": "Take your time, speak slowly."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.fangxin",
+      "conceptId": "zh-fangxin",
+      "hanzi": "放心",
+      "pinyin": "fàngxīn",
+      "hanViet": "phóng tâm",
+      "vi": "yên tâm",
+      "en": "to be at ease",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你放心吧，我会照顾自己。",
+          "pinyin": "Nǐ fàngxīn ba, wǒ huì zhàogu zìjǐ.",
+          "vi": "Bạn yên tâm, tôi sẽ tự lo cho mình.",
+          "en": "Don't worry, I'll look after myself."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.manyi",
+      "conceptId": "zh-manyi",
+      "hanzi": "满意",
+      "pinyin": "mǎnyì",
+      "hanViet": "mãn ý",
+      "vi": "hài lòng",
+      "en": "satisfied",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你对这个成绩满意吗？",
+          "pinyin": "Nǐ duì zhège chéngjì mǎnyì ma?",
+          "vi": "Bạn có hài lòng với điểm này không?",
+          "en": "Are you happy with this result?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"mãn ý\" = vừa ý.",
+        "en": "Satisfied."
+      }
+    },
+    {
+      "id": "zh.hsk3.xiaoxin",
+      "conceptId": "zh-xiaoxin",
+      "hanzi": "小心",
+      "pinyin": "xiǎoxīn",
+      "hanViet": "tiểu tâm",
+      "vi": "cẩn thận",
+      "en": "be careful",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "路上小心！",
+          "pinyin": "Lùshang xiǎoxīn!",
+          "vi": "Đi đường cẩn thận!",
+          "en": "Take care on the way!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zhuyi",
+      "conceptId": "zh-zhuyi",
+      "hanzi": "注意",
+      "pinyin": "zhùyì",
+      "hanViet": "chú ý",
+      "vi": "chú ý",
+      "en": "to pay attention",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "注意身体！",
+          "pinyin": "Zhùyì shēntǐ!",
+          "vi": "Giữ gìn sức khỏe nhé!",
+          "en": "Take care of yourself!"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"chú ý\".",
+        "en": "Same as \"chú ý\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.shenbian",
+      "conceptId": "zh-shenbian",
+      "hanzi": "身边",
+      "pinyin": "shēnbiān",
+      "hanViet": "thân biên",
+      "vi": "bên cạnh mình",
+      "en": "by one's side",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "妈妈不在我身边。",
+          "pinyin": "Māma bú zài wǒ shēnbiān.",
+          "vi": "Mẹ không ở bên tôi.",
+          "en": "Mum isn't with me."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.shengyin",
+      "conceptId": "zh-shengyin",
+      "hanzi": "声音",
+      "pinyin": "shēngyīn",
+      "hanViet": "thanh âm",
+      "vi": "âm thanh, giọng",
+      "en": "sound, voice",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她的声音很好听。",
+          "pinyin": "Tā de shēngyīn hěn hǎotīng.",
+          "vi": "Giọng cô ấy rất hay.",
+          "en": "She has a lovely voice."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.sheng",
+      "conceptId": "zh-sheng",
+      "hanzi": "声",
+      "pinyin": "shēng",
+      "hanViet": "thanh",
+      "vi": "tiếng; (lượng từ cho tiếng)",
+      "en": "sound",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请大声一点儿说。",
+          "pinyin": "Qǐng dà shēng yìdiǎnr shuō.",
+          "vi": "Xin nói to hơn một chút.",
+          "en": "Please speak a bit louder."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk3.g.youdianr",
+      "title": {
+        "vi": "Hơi…: 有点儿 + tính từ (ý không vui) và tính từ + 一点儿 (so sánh)",
+        "en": "有点儿 + adj vs adj + 一点儿"
+      },
+      "pattern": "有点儿 + tính từ (than phiền) · tính từ + 一点儿 (hơn một chút, đề nghị)",
+      "explain": {
+        "vi": "有点儿 đứng TRƯỚC tính từ, thường cho điều không mong muốn: 我有点儿累. 一点儿 đứng SAU tính từ để so sánh hoặc đề nghị: 请大声一点儿 / 今天好一点儿了.",
+        "en": "有点儿 before (complaint); 一点儿 after (comparison/request)."
+      },
+      "examples": [
+        {
+          "text": "我今天有点儿不舒服。",
+          "pinyin": "Wǒ jīntiān yǒudiǎnr bù shūfu.",
+          "vi": "Hôm nay tôi hơi khó chịu.",
+          "en": "I'm a bit unwell today."
+        },
+        {
+          "text": "吃了药，好一点儿了。",
+          "pinyin": "Chī le yào, hǎo yìdiǎnr le.",
+          "vi": "Uống thuốc rồi, đỡ hơn chút.",
+          "en": "I took medicine and feel a bit better."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "这个菜",
+          "after": "甜。",
+          "answer": "有点儿",
+          "options": [
+            "有点儿",
+            "一点儿",
+            "一下"
+          ],
+          "vi": "Món này hơi ngọt.",
+          "en": "This dish is a bit sweet."
+        },
+        {
+          "type": "cloze",
+          "before": "请说慢",
+          "after": "。",
+          "answer": "一点儿",
+          "options": [
+            "一点儿",
+            "有点儿",
+            "一会儿"
+          ],
+          "vi": "Xin nói chậm một chút.",
+          "en": "Please speak a bit slower."
+        },
+        {
+          "type": "order",
+          "text": "我有点儿害怕。",
+          "vi": "Tôi hơi sợ.",
+          "en": "I'm a bit scared."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk3.g.bie-le",
+      "title": {
+        "vi": "Khuyên ngăn: 别 … 了 · 别担心, 别着急",
+        "en": "Don't: 别 … (了)"
+      },
+      "pattern": "别 + động từ / tính từ (+ 了)",
+      "explain": {
+        "vi": "别 = đừng. Thêm 了 ở cuối khi muốn người kia DỪNG việc đang làm: 别哭了 (nín đi). Không có 了 là dặn trước: 别忘了.",
+        "en": "别…了 = stop doing; 别… = don't (in advance)."
+      },
+      "examples": [
+        {
+          "text": "别哭了，没关系。",
+          "pinyin": "Bié kū le, méi guānxi.",
+          "vi": "Nín đi, không sao đâu.",
+          "en": "Stop crying, it's okay."
+        },
+        {
+          "text": "别担心，我们都在你身边。",
+          "pinyin": "Bié dānxīn, wǒmen dōu zài nǐ shēnbiān.",
+          "vi": "Đừng lo, chúng tôi đều ở bên bạn.",
+          "en": "Don't worry, we're all with you."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "生气了！",
+          "answer": "别",
+          "options": [
+            "别",
+            "不",
+            "没"
+          ],
+          "vi": "Đừng giận nữa!",
+          "en": "Don't be angry!"
+        },
+        {
+          "type": "order",
+          "text": "你别着急。",
+          "vi": "Bạn đừng vội.",
+          "en": "Don't rush."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk3.g.v-bao",
+      "title": {
+        "vi": "Kết quả: 吃饱, 睡好, 洗干净",
+        "en": "Results: 吃饱, 睡好"
+      },
+      "pattern": "Động từ + tính từ (kết quả) + 了",
+      "explain": {
+        "vi": "Ghép tính từ sau động từ để nói kết quả: 吃饱了 (ăn no rồi), 睡好了 (ngủ ngon). Phủ định: 没吃饱.",
+        "en": "Adjective after the verb shows the result."
+      },
+      "examples": [
+        {
+          "text": "我吃饱了。",
+          "pinyin": "Wǒ chī bǎo le.",
+          "vi": "Tôi ăn no rồi.",
+          "en": "I'm full."
+        },
+        {
+          "text": "昨天我没有睡好。",
+          "pinyin": "Zuótiān wǒ méiyǒu shuì hǎo.",
+          "vi": "Hôm qua tôi ngủ không ngon.",
+          "en": "I didn't sleep well last night."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "你吃",
+          "after": "了吗？",
+          "answer": "饱",
+          "options": [
+            "饱",
+            "渴",
+            "甜"
+          ],
+          "vi": "Bạn ăn no chưa?",
+          "en": "Are you full?"
+        },
+        {
+          "type": "order",
+          "text": "我没有睡好，有点儿累。",
+          "vi": "Tôi ngủ không ngon, hơi mệt.",
+          "en": "I didn't sleep well and I'm tired."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk3.r.ganmao",
+      "title": {
+        "vi": "Hội thoại: Bị cảm",
+        "en": "Dialogue: A cold"
+      },
+      "lines": [
+        {
+          "text": "你的脸怎么这么红？是不是发烧了？",
+          "pinyin": "Nǐ de liǎn zěnme zhème hóng? Shì bu shì fāshāo le?",
+          "vi": "Sao mặt con đỏ thế? Có phải sốt rồi không?",
+          "en": "Why is your face so red? Do you have a fever?",
+          "speaker": "妈妈"
+        },
+        {
+          "text": "我有点儿不舒服，头疼，可能感冒了。",
+          "pinyin": "Wǒ yǒudiǎnr bù shūfu, tóu téng, kěnéng gǎnmào le.",
+          "vi": "Con hơi mệt, đau đầu, chắc bị cảm rồi.",
+          "en": "I'm a bit unwell with a headache. Maybe a cold.",
+          "speaker": "Minh"
+        },
+        {
+          "text": "别着急，我们去医院检查一下。",
+          "pinyin": "Bié zháojí, wǒmen qù yīyuàn jiǎnchá yíxià.",
+          "vi": "Đừng lo, mình đi bệnh viện khám thử.",
+          "en": "Don't worry, let's get you checked.",
+          "speaker": "妈妈"
+        },
+        {
+          "text": "没关系，是感冒。吃一点儿药，多喝水，好好休息。",
+          "pinyin": "Méi guānxi, shì gǎnmào. Chī yìdiǎnr yào, duō hē shuǐ, hǎohǎo xiūxi.",
+          "vi": "Không sao, chỉ là cảm. Uống thuốc, uống nhiều nước, nghỉ ngơi cho tốt.",
+          "en": "It's just a cold. Take some medicine, drink water and rest.",
+          "speaker": "医生"
+        },
+        {
+          "text": "谢谢医生！这下我放心了。",
+          "pinyin": "Xièxie yīshēng! Zhè xià wǒ fàngxīn le.",
+          "vi": "Cảm ơn bác sĩ! Giờ tôi yên tâm rồi.",
+          "en": "Thank you, doctor! Now I can relax.",
+          "speaker": "妈妈"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Minh bị gì?",
+            "en": "What's wrong with Minh?"
+          },
+          "options": [
+            {
+              "vi": "Cảm",
+              "en": "A cold"
+            },
+            {
+              "vi": "Đau chân",
+              "en": "Sore leg"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Bác sĩ dặn gì?",
+            "en": "What does the doctor advise?"
+          },
+          "options": [
+            {
+              "vi": "Uống nước, nghỉ ngơi",
+              "en": "Water and rest"
+            },
+            {
+              "vi": "Nằm viện",
+              "en": "Stay in hospital"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
