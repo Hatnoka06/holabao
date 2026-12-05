@@ -508,6 +508,601 @@
         "vi": "Chỉ ngôi yo bất quy tắc: hago.",
         "en": "Irregular yo: hago."
       }
+    },
+    {
+      "id": "es.a1.aficion",
+      "conceptId": "zh-aihao",
+      "word": "afición",
+      "vi": "sở thích",
+      "en": "hobby",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi afición es leer.",
+          "vi": "Sở thích của tôi là đọc.",
+          "en": "My hobby is reading."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a1.baloncesto",
+      "conceptId": "zh-lanqiu",
+      "word": "baloncesto",
+      "vi": "bóng rổ",
+      "en": "basketball",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Juego al baloncesto.",
+          "vi": "Tôi chơi bóng rổ.",
+          "en": "I play basketball."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.tenis",
+      "conceptId": "zh-wangqiu",
+      "word": "tenis",
+      "vi": "quần vợt",
+      "en": "tennis",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El tenis me gusta mucho.",
+          "vi": "Tôi rất thích quần vợt.",
+          "en": "I really like tennis."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.natacion",
+      "conceptId": "es-natacion",
+      "word": "natación",
+      "vi": "môn bơi",
+      "en": "swimming",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La natación es buena para la salud.",
+          "vi": "Bơi tốt cho sức khỏe.",
+          "en": "Swimming is good for your health."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a1.partido",
+      "conceptId": "es-partido",
+      "word": "partido",
+      "vi": "trận đấu",
+      "en": "match",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Hoy hay un partido de fútbol.",
+          "vi": "Hôm nay có trận bóng.",
+          "en": "There's a football match today."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.equipo",
+      "conceptId": "zh-dui-2",
+      "word": "equipo",
+      "vi": "đội",
+      "en": "team",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi equipo juega el sábado.",
+          "vi": "Đội tôi đá thứ Bảy.",
+          "en": "My team plays on Saturday."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.guitarra",
+      "conceptId": "es-guitarra",
+      "word": "guitarra",
+      "vi": "đàn ghi-ta",
+      "en": "guitar",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Toco la guitarra.",
+          "vi": "Tôi chơi ghi-ta.",
+          "en": "I play the guitar."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.piano",
+      "conceptId": "zh-gangqin",
+      "word": "piano",
+      "vi": "đàn piano",
+      "en": "piano",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi prima toca el piano.",
+          "vi": "Chị họ tôi chơi piano.",
+          "en": "My cousin plays the piano."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.tocar",
+      "conceptId": "es-tocar",
+      "word": "tocar",
+      "vi": "chơi (nhạc cụ); chạm",
+      "en": "to play (an instrument)",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "¿Sabes tocar la guitarra?",
+          "vi": "Bạn biết chơi ghi-ta không?",
+          "en": "Can you play the guitar?"
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "toco",
+          "tocas",
+          "toca",
+          "tocamos",
+          "tocáis",
+          "tocan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.cancion",
+      "conceptId": "zh-ge-2",
+      "word": "canción",
+      "vi": "bài hát",
+      "en": "song",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Esta canción es muy bonita.",
+          "vi": "Bài này rất hay.",
+          "en": "This song is lovely."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a1.concierto",
+      "conceptId": "es-concierto",
+      "word": "concierto",
+      "vi": "buổi hòa nhạc",
+      "en": "concert",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Vamos a un concierto.",
+          "vi": "Chúng tôi đi hòa nhạc.",
+          "en": "We're going to a concert."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.teatro",
+      "conceptId": "zh-juyuan",
+      "word": "teatro",
+      "vi": "nhà hát, kịch",
+      "en": "theatre",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Me gusta ir al teatro.",
+          "vi": "Tôi thích đi xem kịch.",
+          "en": "I like going to the theatre."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.fiesta",
+      "conceptId": "es-fiesta",
+      "word": "fiesta",
+      "vi": "bữa tiệc",
+      "en": "party",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Hay una fiesta el viernes.",
+          "vi": "Thứ Sáu có tiệc.",
+          "en": "There's a party on Friday."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.foto",
+      "conceptId": "zh-zhaopian",
+      "word": "foto",
+      "vi": "bức ảnh",
+      "en": "photo",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Hago muchas fotos.",
+          "vi": "Tôi chụp nhiều ảnh.",
+          "en": "I take lots of photos."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a1.camara",
+      "conceptId": "zh-xiangji",
+      "word": "cámara",
+      "vi": "máy ảnh",
+      "en": "camera",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Tengo una cámara nueva.",
+          "vi": "Tôi có máy ảnh mới.",
+          "en": "I have a new camera."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.pintar",
+      "conceptId": "es-pintar",
+      "word": "pintar",
+      "vi": "vẽ, tô màu",
+      "en": "to paint",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Los niños pintan en casa.",
+          "vi": "Bọn trẻ vẽ ở nhà.",
+          "en": "The children paint at home."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "pinto",
+          "pintas",
+          "pinta",
+          "pintamos",
+          "pintáis",
+          "pintan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.dibujar",
+      "conceptId": "es-dibujar",
+      "word": "dibujar",
+      "vi": "vẽ (nét)",
+      "en": "to draw",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Me encanta dibujar animales.",
+          "vi": "Tôi mê vẽ con vật.",
+          "en": "I love drawing animals."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "dibujo",
+          "dibujas",
+          "dibuja",
+          "dibujamos",
+          "dibujáis",
+          "dibujan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.correr",
+      "conceptId": "zh-pao",
+      "word": "correr",
+      "vi": "chạy",
+      "en": "to run",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Corro en el parque.",
+          "vi": "Tôi chạy trong công viên.",
+          "en": "I run in the park."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "corro",
+          "corres",
+          "corre",
+          "corremos",
+          "corréis",
+          "corren"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.caminar",
+      "conceptId": "zh-zoulu",
+      "word": "caminar",
+      "vi": "đi bộ",
+      "en": "to walk",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Caminamos por la ciudad.",
+          "vi": "Chúng tôi đi bộ trong phố.",
+          "en": "We walk around the city."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "camino",
+          "caminas",
+          "camina",
+          "caminamos",
+          "camináis",
+          "caminan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.montar-en-bici",
+      "conceptId": "es-montar-en-bici",
+      "word": "montar en bici",
+      "vi": "đi xe đạp",
+      "en": "to ride a bike",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Los domingos monto en bici.",
+          "vi": "Chủ nhật tôi đạp xe.",
+          "en": "On Sundays I ride my bike."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.videojuego",
+      "conceptId": "es-videojuego",
+      "word": "videojuego",
+      "vi": "trò chơi điện tử",
+      "en": "video game",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi hermano juega a videojuegos.",
+          "vi": "Em tôi chơi điện tử.",
+          "en": "My brother plays video games."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.internet",
+      "conceptId": "es-internet",
+      "word": "internet",
+      "vi": "mạng internet",
+      "en": "internet",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Busco recetas en internet.",
+          "vi": "Tôi tìm công thức nấu trên mạng.",
+          "en": "I look for recipes on the internet."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.salir-con-amigos",
+      "conceptId": "es-salir-con-amigos",
+      "word": "salir con amigos",
+      "vi": "đi chơi với bạn",
+      "en": "to go out with friends",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Los sábados salgo con amigos.",
+          "vi": "Thứ Bảy tôi đi chơi với bạn.",
+          "en": "On Saturdays I go out with friends."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.aburrido",
+      "conceptId": "es-aburrido",
+      "word": "aburrido",
+      "vi": "chán",
+      "en": "boring, bored",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La película es aburrida.",
+          "vi": "Phim chán.",
+          "en": "The film is boring."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.interesante",
+      "conceptId": "zh-youqu",
+      "word": "interesante",
+      "vi": "thú vị",
+      "en": "interesting",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El libro es muy interesante.",
+          "vi": "Sách rất thú vị.",
+          "en": "The book is very interesting."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.preferir",
+      "conceptId": "es-preferir",
+      "word": "preferir",
+      "vi": "thích hơn",
+      "en": "to prefer",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Prefiero el cine.",
+          "vi": "Tôi thích đi xem phim hơn.",
+          "en": "I prefer the cinema."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "prefiero",
+          "prefieres",
+          "prefiere",
+          "preferimos",
+          "preferís",
+          "prefieren"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.poder",
+      "conceptId": "es-poder",
+      "word": "poder",
+      "vi": "có thể",
+      "en": "can, to be able to",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "¿Puedes venir hoy?",
+          "vi": "Hôm nay bạn đến được không?",
+          "en": "Can you come today?"
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "puedo",
+          "puedes",
+          "puede",
+          "podemos",
+          "podéis",
+          "pueden"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.saber",
+      "conceptId": "es-saber",
+      "word": "saber",
+      "vi": "biết (làm)",
+      "en": "to know (how to)",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Sé nadar.",
+          "vi": "Tôi biết bơi.",
+          "en": "I know how to swim."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "sé",
+          "sabes",
+          "sabe",
+          "sabemos",
+          "sabéis",
+          "saben"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.mucho",
+      "conceptId": "es-mucho",
+      "word": "mucho",
+      "vi": "nhiều",
+      "en": "a lot",
+      "pos": "adverb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Leo mucho.",
+          "vi": "Tôi đọc nhiều.",
+          "en": "I read a lot."
+        }
+      ],
+      "needsReview": true
     }
   ],
   "grammar": [

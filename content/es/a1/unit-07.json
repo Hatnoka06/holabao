@@ -474,6 +474,552 @@
         "vi": "Lịch sự hơn quiero, dùng khi gọi món hoặc nhờ việc.",
         "en": "Politer than quiero."
       }
+    },
+    {
+      "id": "es.a1.agua",
+      "conceptId": "water",
+      "word": "agua",
+      "vi": "nước (uống)",
+      "en": "water",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Quiero agua, por favor.",
+          "vi": "Cho tôi nước.",
+          "en": "I'd like some water, please."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.cerveza",
+      "conceptId": "zh-pijiu",
+      "word": "cerveza",
+      "vi": "bia",
+      "en": "beer",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Una cerveza, por favor.",
+          "vi": "Cho một bia.",
+          "en": "A beer, please."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.vino",
+      "conceptId": "zh-putaojiu",
+      "word": "vino",
+      "vi": "rượu vang",
+      "en": "wine",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El vino es de España.",
+          "vi": "Rượu vang của TBN.",
+          "en": "The wine is from Spain."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.huevo",
+      "conceptId": "zh-jidan",
+      "word": "huevo",
+      "vi": "quả trứng",
+      "en": "egg",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Como un huevo para desayunar.",
+          "vi": "Tôi ăn một quả trứng bữa sáng.",
+          "en": "I have an egg for breakfast."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.queso",
+      "conceptId": "es-queso",
+      "word": "queso",
+      "vi": "phô mai",
+      "en": "cheese",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El bocadillo lleva queso.",
+          "vi": "Bánh mì kẹp có phô mai.",
+          "en": "The sandwich has cheese in it."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.jamon",
+      "conceptId": "es-jamon",
+      "word": "jamón",
+      "vi": "giăm bông",
+      "en": "ham",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El jamón es muy típico.",
+          "vi": "Giăm bông rất đặc trưng.",
+          "en": "Ham is very typical."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.bocadillo",
+      "conceptId": "es-bocadillo",
+      "word": "bocadillo",
+      "vi": "bánh mì kẹp",
+      "en": "sandwich (baguette)",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Quiero un bocadillo de jamón.",
+          "vi": "Cho tôi một bánh mì kẹp giăm bông.",
+          "en": "I'd like a ham roll."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.ensalada",
+      "conceptId": "es-ensalada",
+      "word": "ensalada",
+      "vi": "sa-lát",
+      "en": "salad",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La ensalada está fresca.",
+          "vi": "Sa-lát tươi.",
+          "en": "The salad is fresh."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.verdura",
+      "conceptId": "es-verdura",
+      "word": "verdura",
+      "vi": "rau",
+      "en": "vegetables",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Como mucha verdura.",
+          "vi": "Tôi ăn nhiều rau.",
+          "en": "I eat lots of vegetables."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.tomate",
+      "conceptId": "zh-xihongshi",
+      "word": "tomate",
+      "vi": "cà chua",
+      "en": "tomato",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La sopa de tomate está rica.",
+          "vi": "Súp cà chua ngon.",
+          "en": "The tomato soup is tasty."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.patata",
+      "conceptId": "es-patata",
+      "word": "patata",
+      "vi": "khoai tây",
+      "en": "potato",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Las patatas fritas son para el niño.",
+          "vi": "Khoai chiên cho bé.",
+          "en": "The chips are for the child."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.naranja",
+      "conceptId": "es-naranja",
+      "word": "naranja",
+      "vi": "quả cam",
+      "en": "orange",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El zumo de naranja está frío.",
+          "vi": "Nước cam lạnh.",
+          "en": "The orange juice is cold."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.platano",
+      "conceptId": "zh-xiangjiao",
+      "word": "plátano",
+      "vi": "quả chuối",
+      "en": "banana",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Me como un plátano.",
+          "vi": "Tôi ăn một quả chuối.",
+          "en": "I'm eating a banana."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.azucar",
+      "conceptId": "es-azucar",
+      "word": "azúcar",
+      "vi": "đường",
+      "en": "sugar",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El café sin azúcar, por favor.",
+          "vi": "Cà phê không đường nhé.",
+          "en": "Coffee without sugar, please."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.sal",
+      "conceptId": "zh-yan-2",
+      "word": "sal",
+      "vi": "muối",
+      "en": "salt",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La sopa necesita sal.",
+          "vi": "Súp cần thêm muối.",
+          "en": "The soup needs salt."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a1.helado",
+      "conceptId": "es-helado",
+      "word": "helado",
+      "vi": "kem",
+      "en": "ice cream",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "De postre quiero helado.",
+          "vi": "Tráng miệng tôi muốn kem.",
+          "en": "I want ice cream for dessert."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.postre",
+      "conceptId": "es-postre",
+      "word": "postre",
+      "vi": "món tráng miệng",
+      "en": "dessert",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "¿Qué hay de postre?",
+          "vi": "Tráng miệng có gì?",
+          "en": "What's for dessert?"
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.plato",
+      "conceptId": "es-plato",
+      "word": "plato",
+      "vi": "cái đĩa; món ăn",
+      "en": "plate; dish",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El plato del día es pollo.",
+          "vi": "Món trong ngày là gà.",
+          "en": "The dish of the day is chicken."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.vaso",
+      "conceptId": "es-vaso",
+      "word": "vaso",
+      "vi": "cái cốc",
+      "en": "glass",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Un vaso de leche.",
+          "vi": "Một cốc sữa.",
+          "en": "A glass of milk."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.taza",
+      "conceptId": "es-taza",
+      "word": "taza",
+      "vi": "cái tách",
+      "en": "cup",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Una taza de té.",
+          "vi": "Một tách trà.",
+          "en": "A cup of tea."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.desayuno",
+      "conceptId": "zh-zaocan",
+      "word": "desayuno",
+      "vi": "bữa sáng",
+      "en": "breakfast",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El desayuno es a las ocho.",
+          "vi": "Bữa sáng lúc tám giờ.",
+          "en": "Breakfast is at eight."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.almuerzo",
+      "conceptId": "zh-wucan",
+      "word": "almuerzo",
+      "vi": "bữa trưa",
+      "en": "lunch",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El almuerzo está incluido.",
+          "vi": "Có kèm bữa trưa.",
+          "en": "Lunch is included."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.cena",
+      "conceptId": "zh-wancan",
+      "word": "cena",
+      "vi": "bữa tối",
+      "en": "dinner",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La cena está lista.",
+          "vi": "Bữa tối sẵn rồi.",
+          "en": "Dinner is ready."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.hambre",
+      "conceptId": "es-hambre",
+      "word": "hambre",
+      "vi": "sự đói",
+      "en": "hunger",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Tengo mucha hambre.",
+          "vi": "Tôi đói lắm.",
+          "en": "I'm very hungry."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.sed",
+      "conceptId": "es-sed",
+      "word": "sed",
+      "vi": "sự khát",
+      "en": "thirst",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Tengo sed.",
+          "vi": "Tôi khát.",
+          "en": "I'm thirsty."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a1.pedir",
+      "conceptId": "es-pedir",
+      "word": "pedir",
+      "vi": "gọi (món), xin",
+      "en": "to order, to ask for",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Voy a pedir la cuenta.",
+          "vi": "Tôi sẽ xin tính tiền.",
+          "en": "I'm going to ask for the bill."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "pido",
+          "pides",
+          "pide",
+          "pedimos",
+          "pedís",
+          "piden"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.pagar",
+      "conceptId": "zh-fu",
+      "word": "pagar",
+      "vi": "trả tiền",
+      "en": "to pay",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Pago con tarjeta.",
+          "vi": "Tôi trả bằng thẻ.",
+          "en": "I'm paying by card."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "pago",
+          "pagas",
+          "paga",
+          "pagamos",
+          "pagáis",
+          "pagan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.dulce",
+      "conceptId": "zh-tian-2",
+      "word": "dulce",
+      "vi": "ngọt",
+      "en": "sweet",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El postre es muy dulce.",
+          "vi": "Món tráng miệng rất ngọt.",
+          "en": "The dessert is very sweet."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.picante",
+      "conceptId": "zh-la",
+      "word": "picante",
+      "vi": "cay",
+      "en": "spicy",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "¿La salsa es picante?",
+          "vi": "Nước sốt có cay không?",
+          "en": "Is the sauce spicy?"
+        }
+      ],
+      "needsReview": true
     }
   ],
   "grammar": [

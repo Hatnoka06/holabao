@@ -438,6 +438,598 @@
           "preparan"
         ]
       }
+    },
+    {
+      "id": "es.a1.viaje",
+      "conceptId": "es-viaje",
+      "word": "viaje",
+      "vi": "chuyến đi",
+      "en": "trip",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "¡Buen viaje!",
+          "vi": "Chúc đi vui vẻ!",
+          "en": "Have a good trip!"
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.pasaporte",
+      "conceptId": "zh-huzhao",
+      "word": "pasaporte",
+      "vi": "hộ chiếu",
+      "en": "passport",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "No olvides el pasaporte.",
+          "vi": "Đừng quên hộ chiếu.",
+          "en": "Don't forget your passport."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.equipaje",
+      "conceptId": "zh-xingli",
+      "word": "equipaje",
+      "vi": "hành lý",
+      "en": "luggage",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Tengo poco equipaje.",
+          "vi": "Tôi ít hành lý.",
+          "en": "I haven't got much luggage."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.mochila",
+      "conceptId": "zh-beibao",
+      "word": "mochila",
+      "vi": "ba lô",
+      "en": "backpack",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Viajo con una mochila.",
+          "vi": "Tôi đi du lịch bằng ba lô.",
+          "en": "I travel with a backpack."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.vuelo",
+      "conceptId": "zh-hangban",
+      "word": "vuelo",
+      "vi": "chuyến bay",
+      "en": "flight",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El vuelo sale a las diez.",
+          "vi": "Chuyến bay khởi hành lúc mười giờ.",
+          "en": "The flight leaves at ten."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.autobus",
+      "conceptId": "zh-gongjiaoche",
+      "word": "autobús",
+      "vi": "xe buýt",
+      "en": "bus",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Voy en autobús.",
+          "vi": "Tôi đi xe buýt.",
+          "en": "I go by bus."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.metro",
+      "conceptId": "es-metro",
+      "word": "metro",
+      "vi": "tàu điện ngầm",
+      "en": "underground",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El metro es rápido.",
+          "vi": "Tàu điện ngầm nhanh.",
+          "en": "The underground is fast."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.bicicleta",
+      "conceptId": "zh-zixingche",
+      "word": "bicicleta",
+      "vi": "xe đạp",
+      "en": "bicycle",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Alquilamos una bicicleta.",
+          "vi": "Chúng tôi thuê xe đạp.",
+          "en": "We're hiring a bicycle."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.barco",
+      "conceptId": "zh-chuan-2",
+      "word": "barco",
+      "vi": "thuyền, tàu thủy",
+      "en": "boat",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Vamos a la isla en barco.",
+          "vi": "Chúng tôi đi thuyền ra đảo.",
+          "en": "We go to the island by boat."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.isla",
+      "conceptId": "es-isla",
+      "word": "isla",
+      "vi": "hòn đảo",
+      "en": "island",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La isla es preciosa.",
+          "vi": "Hòn đảo tuyệt đẹp.",
+          "en": "The island is gorgeous."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.campo",
+      "conceptId": "zh-nongcun",
+      "word": "campo",
+      "vi": "nông thôn, cánh đồng",
+      "en": "countryside",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Pasamos el día en el campo.",
+          "vi": "Chúng tôi ở quê cả ngày.",
+          "en": "We're spending the day in the country."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.rio",
+      "conceptId": "zh-he-2",
+      "word": "río",
+      "vi": "dòng sông",
+      "en": "river",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Hay un río cerca del pueblo.",
+          "vi": "Gần làng có sông.",
+          "en": "There's a river near the village."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.lago",
+      "conceptId": "es-lago",
+      "word": "lago",
+      "vi": "hồ",
+      "en": "lake",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El lago está tranquilo.",
+          "vi": "Mặt hồ yên ả.",
+          "en": "The lake is calm."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.pueblo",
+      "conceptId": "es-pueblo",
+      "word": "pueblo",
+      "vi": "làng, thị trấn",
+      "en": "village, town",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mis abuelos viven en un pueblo.",
+          "vi": "Ông bà tôi sống ở làng.",
+          "en": "My grandparents live in a village."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.mapa",
+      "conceptId": "zh-ditu",
+      "word": "mapa",
+      "vi": "bản đồ",
+      "en": "map",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Miramos el mapa.",
+          "vi": "Chúng tôi xem bản đồ.",
+          "en": "We're looking at the map."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.guia",
+      "conceptId": "es-guia",
+      "word": "guía",
+      "vi": "sách hướng dẫn",
+      "en": "guidebook",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La guía recomienda este museo.",
+          "vi": "Sách gợi ý bảo tàng này.",
+          "en": "The guidebook recommends this museum."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.alojamiento",
+      "conceptId": "es-alojamiento",
+      "word": "alojamiento",
+      "vi": "chỗ ở",
+      "en": "accommodation",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El alojamiento es barato.",
+          "vi": "Chỗ ở rẻ.",
+          "en": "The accommodation is cheap."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.recepcion",
+      "conceptId": "es-recepcion",
+      "word": "recepción",
+      "vi": "quầy lễ tân",
+      "en": "reception",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La llave está en recepción.",
+          "vi": "Chìa khóa ở lễ tân.",
+          "en": "The key is at reception."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a1.llave",
+      "conceptId": "zh-guanjian",
+      "word": "llave",
+      "vi": "chìa khóa",
+      "en": "key",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Aquí tiene su llave.",
+          "vi": "Chìa khóa của ông đây.",
+          "en": "Here is your key."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a1.volar",
+      "conceptId": "zh-fei",
+      "word": "volar",
+      "vi": "bay",
+      "en": "to fly",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Volamos a Madrid.",
+          "vi": "Chúng tôi bay đến Madrid.",
+          "en": "We fly to Madrid."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "vuelo",
+          "vuelas",
+          "vuela",
+          "volamos",
+          "voláis",
+          "vuelan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.conducir",
+      "conceptId": "zh-kaiche",
+      "word": "conducir",
+      "vi": "lái xe",
+      "en": "to drive",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi padre conduce bien.",
+          "vi": "Bố tôi lái giỏi.",
+          "en": "My dad drives well."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "conduzco",
+          "conduces",
+          "conduce",
+          "conducimos",
+          "conducís",
+          "conducen"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.alquilar",
+      "conceptId": "es-alquilar",
+      "word": "alquilar",
+      "vi": "thuê",
+      "en": "to rent, to hire",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Queremos alquilar un coche.",
+          "vi": "Chúng tôi muốn thuê ô tô.",
+          "en": "We want to hire a car."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "alquilo",
+          "alquilas",
+          "alquila",
+          "alquilamos",
+          "alquiláis",
+          "alquilan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.conocer",
+      "conceptId": "es-conocer",
+      "word": "conocer",
+      "vi": "biết, làm quen",
+      "en": "to know, to get to know",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Quiero conocer España.",
+          "vi": "Tôi muốn biết TBN.",
+          "en": "I want to get to know Spain."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "conozco",
+          "conoces",
+          "conoce",
+          "conocemos",
+          "conocéis",
+          "conocen"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.venir",
+      "conceptId": "come",
+      "word": "venir",
+      "vi": "đến",
+      "en": "to come",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "¿Vienes con nosotros?",
+          "vi": "Bạn đi cùng chúng tôi không?",
+          "en": "Are you coming with us?"
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "vengo",
+          "vienes",
+          "viene",
+          "venimos",
+          "venís",
+          "vienen"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.llamar",
+      "conceptId": "es-llamar",
+      "word": "llamar",
+      "vi": "gọi",
+      "en": "to call",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Te llamo mañana.",
+          "vi": "Mai tôi gọi bạn.",
+          "en": "I'll call you tomorrow."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "llamo",
+          "llamas",
+          "llama",
+          "llamamos",
+          "llamáis",
+          "llaman"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.descubrir",
+      "conceptId": "es-descubrir",
+      "word": "descubrir",
+      "vi": "khám phá",
+      "en": "to discover",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Quiero descubrir lugares nuevos.",
+          "vi": "Tôi muốn khám phá nơi mới.",
+          "en": "I want to discover new places."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "descubro",
+          "descubres",
+          "descubre",
+          "descubrimos",
+          "descubrís",
+          "descubren"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.lugar",
+      "conceptId": "zh-difang",
+      "word": "lugar",
+      "vi": "nơi chốn",
+      "en": "place",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Es un lugar muy bonito.",
+          "vi": "Đó là nơi rất đẹp.",
+          "en": "It's a very pretty place."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.extranjero",
+      "conceptId": "es-extranjero",
+      "word": "extranjero",
+      "vi": "nước ngoài; người nước ngoài",
+      "en": "abroad; foreigner",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Quiero estudiar en el extranjero.",
+          "vi": "Tôi muốn du học.",
+          "en": "I want to study abroad."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.quizas",
+      "conceptId": "zh-yexu",
+      "word": "quizás",
+      "vi": "có lẽ",
+      "en": "perhaps",
+      "pos": "adverb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Quizás vamos a Perú.",
+          "vi": "Có lẽ chúng tôi đi Peru.",
+          "en": "Perhaps we'll go to Peru."
+        }
+      ],
+      "needsReview": true
     }
   ],
   "grammar": [

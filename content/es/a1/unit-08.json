@@ -458,6 +458,565 @@
           "se prueban"
         ]
       }
+    },
+    {
+      "id": "es.a1.tienda-de-ropa",
+      "conceptId": "es-tienda-de-ropa",
+      "word": "tienda de ropa",
+      "vi": "cửa hàng quần áo",
+      "en": "clothes shop",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Hay una tienda de ropa en la plaza.",
+          "vi": "Có tiệm quần áo ở quảng trường.",
+          "en": "There's a clothes shop in the square."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.mercado",
+      "conceptId": "zh-shichang",
+      "word": "mercado",
+      "vi": "chợ",
+      "en": "market",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Compro fruta en el mercado.",
+          "vi": "Tôi mua hoa quả ở chợ.",
+          "en": "I buy fruit at the market."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.camiseta",
+      "conceptId": "es-camiseta",
+      "word": "camiseta",
+      "vi": "áo phông",
+      "en": "T-shirt",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La camiseta es azul.",
+          "vi": "Áo phông màu xanh.",
+          "en": "The T-shirt is blue."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.falda",
+      "conceptId": "zh-qunzi",
+      "word": "falda",
+      "vi": "váy (chân váy)",
+      "en": "skirt",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Llevo una falda negra.",
+          "vi": "Tôi mặc váy đen.",
+          "en": "I'm wearing a black skirt."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.vestido",
+      "conceptId": "es-vestido",
+      "word": "vestido",
+      "vi": "váy liền",
+      "en": "dress",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El vestido es muy bonito.",
+          "vi": "Chiếc váy rất đẹp.",
+          "en": "The dress is very pretty."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.abrigo",
+      "conceptId": "es-abrigo",
+      "word": "abrigo",
+      "vi": "áo choàng ấm",
+      "en": "coat",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Necesito un abrigo.",
+          "vi": "Tôi cần áo khoác ấm.",
+          "en": "I need a coat."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.jersey",
+      "conceptId": "zh-maoyi",
+      "word": "jersey",
+      "vi": "áo len",
+      "en": "sweater",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Este jersey es caro.",
+          "vi": "Áo len này đắt.",
+          "en": "This sweater is expensive."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.chaqueta",
+      "conceptId": "es-chaqueta",
+      "word": "chaqueta",
+      "vi": "áo khoác",
+      "en": "jacket",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La chaqueta es de mi padre.",
+          "vi": "Áo khoác của bố tôi.",
+          "en": "The jacket is my dad's."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.calcetin",
+      "conceptId": "es-calcetin",
+      "word": "calcetín",
+      "vi": "chiếc tất",
+      "en": "sock",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Busco un calcetín rojo.",
+          "vi": "Tôi tìm chiếc tất đỏ.",
+          "en": "I'm looking for a red sock."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.bolso",
+      "conceptId": "es-bolso",
+      "word": "bolso",
+      "vi": "túi xách",
+      "en": "handbag",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi bolso es marrón.",
+          "vi": "Túi tôi màu nâu.",
+          "en": "My bag is brown."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.gorra",
+      "conceptId": "es-gorra",
+      "word": "gorra",
+      "vi": "mũ lưỡi trai",
+      "en": "cap",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El chico lleva una gorra.",
+          "vi": "Cậu bé đội mũ lưỡi trai.",
+          "en": "The boy is wearing a cap."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.reloj",
+      "conceptId": "es-reloj",
+      "word": "reloj",
+      "vi": "đồng hồ",
+      "en": "watch, clock",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Quiero comprar un reloj.",
+          "vi": "Tôi muốn mua đồng hồ.",
+          "en": "I want to buy a watch."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.regalo",
+      "conceptId": "es-regalo",
+      "word": "regalo",
+      "vi": "món quà",
+      "en": "present",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Es un regalo para mi madre.",
+          "vi": "Quà cho mẹ tôi.",
+          "en": "It's a present for my mum."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.tarjeta",
+      "conceptId": "zh-ka",
+      "word": "tarjeta",
+      "vi": "thẻ",
+      "en": "card",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "¿Puedo pagar con tarjeta?",
+          "vi": "Tôi trả bằng thẻ được không?",
+          "en": "Can I pay by card?"
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.efectivo",
+      "conceptId": "zh-xianjin",
+      "word": "efectivo",
+      "vi": "tiền mặt",
+      "en": "cash",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Solo tengo efectivo.",
+          "vi": "Tôi chỉ có tiền mặt.",
+          "en": "I only have cash."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.rebajas",
+      "conceptId": "es-rebajas",
+      "word": "rebajas",
+      "vi": "đợt giảm giá",
+      "en": "sales",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Hay rebajas en enero.",
+          "vi": "Tháng Một có giảm giá.",
+          "en": "There are sales in January."
+        }
+      ],
+      "needsReview": true,
+      "article": "las",
+      "gender": "f"
+    },
+    {
+      "id": "es.a1.vender",
+      "conceptId": "sell",
+      "word": "vender",
+      "vi": "bán",
+      "en": "to sell",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Aquí venden zapatos.",
+          "vi": "Ở đây bán giày.",
+          "en": "They sell shoes here."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "vendo",
+          "vendes",
+          "vende",
+          "vendemos",
+          "vendéis",
+          "venden"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.buscar",
+      "conceptId": "zh-zhao",
+      "word": "buscar",
+      "vi": "tìm",
+      "en": "to look for",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Busco una camisa blanca.",
+          "vi": "Tôi tìm áo sơ mi trắng.",
+          "en": "I'm looking for a white shirt."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "busco",
+          "buscas",
+          "busca",
+          "buscamos",
+          "buscáis",
+          "buscan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.necesitar",
+      "conceptId": "zh-xuyao",
+      "word": "necesitar",
+      "vi": "cần",
+      "en": "to need",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Necesito pantalones nuevos.",
+          "vi": "Tôi cần quần mới.",
+          "en": "I need new trousers."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "necesito",
+          "necesitas",
+          "necesita",
+          "necesitamos",
+          "necesitáis",
+          "necesitan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.quedar-bien",
+      "conceptId": "es-quedar-bien",
+      "word": "quedar bien",
+      "vi": "vừa, hợp",
+      "en": "to suit, to fit",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Te queda muy bien.",
+          "vi": "Bạn mặc hợp lắm.",
+          "en": "It really suits you."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.amarillo",
+      "conceptId": "zh-huangse",
+      "word": "amarillo",
+      "vi": "vàng",
+      "en": "yellow",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El taxi es amarillo.",
+          "vi": "Taxi màu vàng.",
+          "en": "The taxi is yellow."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.verde",
+      "conceptId": "zh-luse",
+      "word": "verde",
+      "vi": "xanh lá",
+      "en": "green",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Me llevo la camisa verde.",
+          "vi": "Tôi lấy áo xanh lá.",
+          "en": "I'll take the green shirt."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.gris",
+      "conceptId": "es-gris",
+      "word": "gris",
+      "vi": "xám",
+      "en": "grey",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El cielo está gris.",
+          "vi": "Trời xám xịt.",
+          "en": "The sky is grey."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.marron",
+      "conceptId": "es-marron",
+      "word": "marrón",
+      "vi": "nâu",
+      "en": "brown",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Tengo zapatos marrones.",
+          "vi": "Tôi có giày nâu.",
+          "en": "I have brown shoes."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.rosa",
+      "conceptId": "es-rosa",
+      "word": "rosa",
+      "vi": "hồng",
+      "en": "pink",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La niña quiere la falda rosa.",
+          "vi": "Bé muốn váy hồng.",
+          "en": "The girl wants the pink skirt."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.ese",
+      "conceptId": "es-ese",
+      "word": "ese",
+      "vi": "cái đó",
+      "en": "that (near you)",
+      "pos": "pronoun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Quiero ese bolso.",
+          "vi": "Tôi muốn cái túi đó.",
+          "en": "I want that bag."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.aquel",
+      "conceptId": "es-aquel",
+      "word": "aquel",
+      "vi": "cái kia (xa)",
+      "en": "that (over there)",
+      "pos": "pronoun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Aquel abrigo es bonito.",
+          "vi": "Cái áo khoác đằng kia đẹp.",
+          "en": "That coat over there is nice."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.cuarenta",
+      "conceptId": "es-cuarenta",
+      "word": "cuarenta",
+      "vi": "bốn mươi",
+      "en": "forty",
+      "pos": "number",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Son cuarenta euros.",
+          "vi": "Bốn mươi euro.",
+          "en": "That's forty euros."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.cincuenta",
+      "conceptId": "es-cincuenta",
+      "word": "cincuenta",
+      "vi": "năm mươi",
+      "en": "fifty",
+      "pos": "number",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Cuesta cincuenta euros.",
+          "vi": "Giá năm mươi euro.",
+          "en": "It costs fifty euros."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.mil",
+      "conceptId": "es-mil",
+      "word": "mil",
+      "vi": "một nghìn",
+      "en": "a thousand",
+      "pos": "number",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El reloj cuesta mil euros.",
+          "vi": "Đồng hồ giá một nghìn euro.",
+          "en": "The watch costs a thousand euros."
+        }
+      ],
+      "needsReview": true
     }
   ],
   "grammar": [

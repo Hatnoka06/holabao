@@ -424,6 +424,573 @@
         }
       ],
       "article": "el"
+    },
+    {
+      "id": "es.a1.reloj-despertador",
+      "conceptId": "es-reloj-despertador",
+      "word": "reloj despertador",
+      "vi": "đồng hồ báo thức",
+      "en": "alarm clock",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El reloj despertador suena a las seis.",
+          "vi": "Đồng hồ báo thức kêu lúc sáu giờ.",
+          "en": "The alarm clock goes off at six."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.segundo",
+      "conceptId": "zh-miao",
+      "word": "segundo",
+      "vi": "giây",
+      "en": "second",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Espera un segundo.",
+          "vi": "Đợi một giây.",
+          "en": "Wait a second."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.mediodia",
+      "conceptId": "es-mediodia",
+      "word": "mediodía",
+      "vi": "buổi trưa, giữa trưa",
+      "en": "midday",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Comemos a mediodía.",
+          "vi": "Chúng tôi ăn giữa trưa.",
+          "en": "We eat at midday."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.medianoche",
+      "conceptId": "es-medianoche",
+      "word": "medianoche",
+      "vi": "nửa đêm",
+      "en": "midnight",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El tren llega a medianoche.",
+          "vi": "Tàu đến lúc nửa đêm.",
+          "en": "The train arrives at midnight."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a1.madrugada",
+      "conceptId": "es-madrugada",
+      "word": "madrugada",
+      "vi": "rạng sáng",
+      "en": "early hours",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Son las dos de la madrugada.",
+          "vi": "Hai giờ sáng.",
+          "en": "It's two in the morning."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.fecha",
+      "conceptId": "zh-riqi",
+      "word": "fecha",
+      "vi": "ngày tháng",
+      "en": "date",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "¿Qué fecha es hoy?",
+          "vi": "Hôm nay ngày bao nhiêu?",
+          "en": "What's the date today?"
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.enero",
+      "conceptId": "es-enero",
+      "word": "enero",
+      "vi": "tháng Một",
+      "en": "January",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "En enero hace frío.",
+          "vi": "Tháng Một trời lạnh.",
+          "en": "It's cold in January."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.febrero",
+      "conceptId": "es-febrero",
+      "word": "febrero",
+      "vi": "tháng Hai",
+      "en": "February",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Febrero es un mes corto.",
+          "vi": "Tháng Hai là tháng ngắn.",
+          "en": "February is a short month."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.marzo",
+      "conceptId": "es-marzo",
+      "word": "marzo",
+      "vi": "tháng Ba",
+      "en": "March",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi cumpleaños es en marzo.",
+          "vi": "Sinh nhật tôi tháng Ba.",
+          "en": "My birthday is in March."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.abril",
+      "conceptId": "es-abril",
+      "word": "abril",
+      "vi": "tháng Tư",
+      "en": "April",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "En abril llueve mucho.",
+          "vi": "Tháng Tư mưa nhiều.",
+          "en": "It rains a lot in April."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.mayo",
+      "conceptId": "es-mayo",
+      "word": "mayo",
+      "vi": "tháng Năm",
+      "en": "May",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El uno de mayo no trabajo.",
+          "vi": "Ngày 1 tháng Năm tôi nghỉ.",
+          "en": "I don't work on the first of May."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.junio",
+      "conceptId": "es-junio",
+      "word": "junio",
+      "vi": "tháng Sáu",
+      "en": "June",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Las clases terminan en junio.",
+          "vi": "Lớp kết thúc tháng Sáu.",
+          "en": "Classes end in June."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.julio",
+      "conceptId": "es-julio",
+      "word": "julio",
+      "vi": "tháng Bảy",
+      "en": "July",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "En julio voy a la playa.",
+          "vi": "Tháng Bảy tôi đi biển.",
+          "en": "I go to the beach in July."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.agosto",
+      "conceptId": "es-agosto",
+      "word": "agosto",
+      "vi": "tháng Tám",
+      "en": "August",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Agosto es muy caluroso.",
+          "vi": "Tháng Tám rất nóng.",
+          "en": "August is very hot."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.septiembre",
+      "conceptId": "es-septiembre",
+      "word": "septiembre",
+      "vi": "tháng Chín",
+      "en": "September",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El curso empieza en septiembre.",
+          "vi": "Năm học bắt đầu tháng Chín.",
+          "en": "The course starts in September."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.octubre",
+      "conceptId": "es-octubre",
+      "word": "octubre",
+      "vi": "tháng Mười",
+      "en": "October",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "En octubre vuelvo a Hanói.",
+          "vi": "Tháng Mười tôi về Hà Nội.",
+          "en": "I'm going back to Hanoi in October."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.noviembre",
+      "conceptId": "es-noviembre",
+      "word": "noviembre",
+      "vi": "tháng Mười Một",
+      "en": "November",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Noviembre es tranquilo.",
+          "vi": "Tháng Mười Một yên ả.",
+          "en": "November is quiet."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.diciembre",
+      "conceptId": "es-diciembre",
+      "word": "diciembre",
+      "vi": "tháng Mười Hai",
+      "en": "December",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "En diciembre es Navidad.",
+          "vi": "Tháng Mười Hai có Giáng sinh.",
+          "en": "Christmas is in December."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.puntual",
+      "conceptId": "es-puntual",
+      "word": "puntual",
+      "vi": "đúng giờ",
+      "en": "punctual",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Mi profesora es muy puntual.",
+          "vi": "Cô giáo tôi rất đúng giờ.",
+          "en": "My teacher is very punctual."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.abrir",
+      "conceptId": "zh-dakai",
+      "word": "abrir",
+      "vi": "mở cửa",
+      "en": "to open",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La tienda abre a las nueve.",
+          "vi": "Cửa hàng mở lúc chín giờ.",
+          "en": "The shop opens at nine."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "abro",
+          "abres",
+          "abre",
+          "abrimos",
+          "abrís",
+          "abren"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.cerrar",
+      "conceptId": "es-cerrar",
+      "word": "cerrar",
+      "vi": "đóng cửa",
+      "en": "to close",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El banco cierra a las dos.",
+          "vi": "Ngân hàng đóng lúc hai giờ.",
+          "en": "The bank closes at two."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "cierro",
+          "cierras",
+          "cierra",
+          "cerramos",
+          "cerráis",
+          "cierran"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.durar",
+      "conceptId": "es-durar",
+      "word": "durar",
+      "vi": "kéo dài",
+      "en": "to last",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La clase dura una hora.",
+          "vi": "Giờ học kéo dài một tiếng.",
+          "en": "The class lasts an hour."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "duro",
+          "duras",
+          "dura",
+          "duramos",
+          "duráis",
+          "duran"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.esperar",
+      "conceptId": "wait",
+      "word": "esperar",
+      "vi": "đợi",
+      "en": "to wait",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Te espero en la puerta.",
+          "vi": "Tôi đợi bạn ở cửa.",
+          "en": "I'll wait for you at the door."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "espero",
+          "esperas",
+          "espera",
+          "esperamos",
+          "esperáis",
+          "esperan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.quedar",
+      "conceptId": "es-quedar",
+      "word": "quedar",
+      "vi": "hẹn gặp",
+      "en": "to arrange to meet",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Quedamos a las siete.",
+          "vi": "Hẹn lúc bảy giờ.",
+          "en": "Let's meet at seven."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "quedo",
+          "quedas",
+          "queda",
+          "quedamos",
+          "quedáis",
+          "quedan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.pronto",
+      "conceptId": "es-pronto",
+      "word": "pronto",
+      "vi": "sớm, chẳng mấy chốc",
+      "en": "soon",
+      "pos": "adverb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Hasta pronto.",
+          "vi": "Hẹn sớm gặp lại.",
+          "en": "See you soon."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.ahora",
+      "conceptId": "now",
+      "word": "ahora",
+      "vi": "bây giờ",
+      "en": "now",
+      "pos": "adverb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Ahora no puedo.",
+          "vi": "Bây giờ tôi không được.",
+          "en": "I can't right now."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.entonces",
+      "conceptId": "es-entonces",
+      "word": "entonces",
+      "vi": "vậy thì, lúc đó",
+      "en": "then, so",
+      "pos": "adverb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Entonces, nos vemos el lunes.",
+          "vi": "Vậy hẹn thứ Hai.",
+          "en": "So, see you on Monday."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.desde",
+      "conceptId": "es-desde",
+      "word": "desde",
+      "vi": "từ (lúc)",
+      "en": "from, since",
+      "pos": "other",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Trabajo desde las ocho.",
+          "vi": "Tôi làm từ tám giờ.",
+          "en": "I work from eight."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.hasta",
+      "conceptId": "zh-zhidao-2",
+      "word": "hasta",
+      "vi": "đến, cho tới",
+      "en": "until",
+      "pos": "other",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La tienda abre hasta las diez.",
+          "vi": "Cửa hàng mở tới mười giờ.",
+          "en": "The shop is open until ten."
+        }
+      ],
+      "needsReview": true
     }
   ],
   "grammar": [

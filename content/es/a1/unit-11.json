@@ -451,6 +451,557 @@
         "vi": "porque (vì) viết liền; ¿por qué? (tại sao) viết rời, có dấu.",
         "en": "porque vs ¿por qué?"
       }
+    },
+    {
+      "id": "es.a1.clima",
+      "conceptId": "zh-qihou",
+      "word": "clima",
+      "vi": "khí hậu",
+      "en": "climate",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El clima de Vietnam es cálido.",
+          "vi": "Khí hậu Việt Nam ấm.",
+          "en": "Vietnam's climate is warm."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.cielo",
+      "conceptId": "es-cielo",
+      "word": "cielo",
+      "vi": "bầu trời",
+      "en": "sky",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El cielo está azul.",
+          "vi": "Trời xanh.",
+          "en": "The sky is blue."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.a1.nube",
+      "conceptId": "zh-yun",
+      "word": "nube",
+      "vi": "đám mây",
+      "en": "cloud",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Hay muchas nubes.",
+          "vi": "Có nhiều mây.",
+          "en": "There are lots of clouds."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a1.nieve",
+      "conceptId": "es-nieve",
+      "word": "nieve",
+      "vi": "tuyết",
+      "en": "snow",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "En la montaña hay nieve.",
+          "vi": "Trên núi có tuyết.",
+          "en": "There's snow on the mountain."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a1.tormenta",
+      "conceptId": "es-tormenta",
+      "word": "tormenta",
+      "vi": "cơn bão, giông",
+      "en": "storm",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Esta noche hay tormenta.",
+          "vi": "Tối nay có giông.",
+          "en": "There's a storm tonight."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.niebla",
+      "conceptId": "es-niebla",
+      "word": "niebla",
+      "vi": "sương mù",
+      "en": "fog",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Por la mañana hay niebla.",
+          "vi": "Buổi sáng có sương mù.",
+          "en": "It's foggy in the morning."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.humedad",
+      "conceptId": "es-humedad",
+      "word": "humedad",
+      "vi": "độ ẩm",
+      "en": "humidity",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "En Hanói hay mucha humedad.",
+          "vi": "Hà Nội rất ẩm.",
+          "en": "It's very humid in Hanoi."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.a1.temperatura",
+      "conceptId": "zh-wendu",
+      "word": "temperatura",
+      "vi": "nhiệt độ",
+      "en": "temperature",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "La temperatura es de veinte grados.",
+          "vi": "Nhiệt độ hai mươi độ.",
+          "en": "The temperature is twenty degrees."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.paraguas",
+      "conceptId": "zh-san-2",
+      "word": "paraguas",
+      "vi": "cái ô",
+      "en": "umbrella",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Lleva el paraguas.",
+          "vi": "Mang ô theo.",
+          "en": "Take your umbrella."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.bufanda",
+      "conceptId": "es-bufanda",
+      "word": "bufanda",
+      "vi": "khăn quàng",
+      "en": "scarf",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Hace frío, ponte la bufanda.",
+          "vi": "Lạnh đấy, quàng khăn vào.",
+          "en": "It's cold, put your scarf on."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.guante",
+      "conceptId": "es-guante",
+      "word": "guante",
+      "vi": "chiếc găng tay",
+      "en": "glove",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Busco mi otro guante.",
+          "vi": "Tôi tìm chiếc găng còn lại.",
+          "en": "I'm looking for my other glove."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.sandalia",
+      "conceptId": "es-sandalia",
+      "word": "sandalia",
+      "vi": "dép xăng-đan",
+      "en": "sandal",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "En verano llevo sandalias.",
+          "vi": "Mùa hè tôi đi xăng-đan.",
+          "en": "In summer I wear sandals."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.a1.banyador",
+      "conceptId": "es-banyador",
+      "word": "bañador",
+      "vi": "đồ bơi",
+      "en": "swimsuit",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "No tengo bañador.",
+          "vi": "Tôi không có đồ bơi.",
+          "en": "I haven't got a swimsuit."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.humedo",
+      "conceptId": "es-humedo",
+      "word": "húmedo",
+      "vi": "ẩm",
+      "en": "humid, damp",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El verano aquí es húmedo.",
+          "vi": "Mùa hè ở đây ẩm.",
+          "en": "Summers here are humid."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.seco",
+      "conceptId": "es-seco",
+      "word": "seco",
+      "vi": "khô",
+      "en": "dry",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El invierno es seco.",
+          "vi": "Mùa đông hanh khô.",
+          "en": "Winter is dry."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.soleado",
+      "conceptId": "es-soleado",
+      "word": "soleado",
+      "vi": "có nắng",
+      "en": "sunny",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Hoy es un día soleado.",
+          "vi": "Hôm nay trời nắng.",
+          "en": "It's a sunny day today."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.despejado",
+      "conceptId": "es-despejado",
+      "word": "despejado",
+      "vi": "quang mây",
+      "en": "clear (sky)",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El cielo está despejado.",
+          "vi": "Trời quang.",
+          "en": "The sky is clear."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.lluvioso",
+      "conceptId": "es-lluvioso",
+      "word": "lluvioso",
+      "vi": "có mưa",
+      "en": "rainy",
+      "pos": "adjective",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Abril es un mes lluvioso.",
+          "vi": "Tháng Tư là tháng mưa.",
+          "en": "April is a rainy month."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.mal-tiempo",
+      "conceptId": "es-mal-tiempo",
+      "word": "mal tiempo",
+      "vi": "thời tiết xấu",
+      "en": "bad weather",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Con mal tiempo me quedo en casa.",
+          "vi": "Trời xấu tôi ở nhà.",
+          "en": "In bad weather I stay in."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.hacer-sol",
+      "conceptId": "es-hacer-sol",
+      "word": "hacer sol",
+      "vi": "có nắng",
+      "en": "to be sunny",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Hoy hace sol.",
+          "vi": "Hôm nay có nắng.",
+          "en": "It's sunny today."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.hacer-viento",
+      "conceptId": "es-hacer-viento",
+      "word": "hacer viento",
+      "vi": "có gió",
+      "en": "to be windy",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "En la playa hace viento.",
+          "vi": "Ở biển có gió.",
+          "en": "It's windy on the beach."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.quedarse",
+      "conceptId": "zh-dai-2",
+      "word": "quedarse",
+      "vi": "ở lại",
+      "en": "to stay",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Me quedo en casa.",
+          "vi": "Tôi ở nhà.",
+          "en": "I'm staying at home."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me quedo",
+          "te quedas",
+          "se queda",
+          "nos quedamos",
+          "os quedáis",
+          "se quedan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.mojarse",
+      "conceptId": "es-mojarse",
+      "word": "mojarse",
+      "vi": "bị ướt",
+      "en": "to get wet",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Sin paraguas te mojas.",
+          "vi": "Không ô là bạn ướt.",
+          "en": "Without an umbrella you'll get wet."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me mojo",
+          "te mojas",
+          "se moja",
+          "nos mojamos",
+          "os mojáis",
+          "se mojan"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.esquiar",
+      "conceptId": "es-esquiar",
+      "word": "esquiar",
+      "vi": "trượt tuyết",
+      "en": "to ski",
+      "pos": "verb",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "En invierno esquiamos.",
+          "vi": "Mùa đông chúng tôi trượt tuyết.",
+          "en": "We ski in winter."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "esquio",
+          "esquias",
+          "esquia",
+          "esquiamos",
+          "esquiáis",
+          "esquian"
+        ]
+      }
+    },
+    {
+      "id": "es.a1.tomar-el-sol",
+      "conceptId": "es-tomar-el-sol",
+      "word": "tomar el sol",
+      "vi": "tắm nắng",
+      "en": "to sunbathe",
+      "pos": "phrase",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Me gusta tomar el sol.",
+          "vi": "Tôi thích tắm nắng.",
+          "en": "I like sunbathing."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.a1.norte",
+      "conceptId": "zh-bei-2",
+      "word": "norte",
+      "vi": "phía bắc",
+      "en": "north",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Hanói está en el norte.",
+          "vi": "Hà Nội ở miền bắc.",
+          "en": "Hanoi is in the north."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.sur",
+      "conceptId": "zh-nan-2",
+      "word": "sur",
+      "vi": "phía nam",
+      "en": "south",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "En el sur hace más calor.",
+          "vi": "Miền nam nóng hơn.",
+          "en": "It's hotter in the south."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.oriente",
+      "conceptId": "zh-dong-3",
+      "word": "oriente",
+      "vi": "phía đông",
+      "en": "east",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "El sol sale por oriente.",
+          "vi": "Mặt trời mọc ở hướng đông.",
+          "en": "The sun rises in the east."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.a1.oeste",
+      "conceptId": "zh-xi-2",
+      "word": "oeste",
+      "vi": "phía tây",
+      "en": "west",
+      "pos": "noun",
+      "level": "A1",
+      "examples": [
+        {
+          "text": "Portugal está al oeste de España.",
+          "vi": "Bồ Đào Nha ở phía tây TBN.",
+          "en": "Portugal is west of Spain."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
     }
   ],
   "grammar": [
