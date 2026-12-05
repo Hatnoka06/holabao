@@ -1,0 +1,1179 @@
+{
+  "id": "zh.hsk4.u02",
+  "lang": "zh",
+  "level": 4,
+  "unit": 2,
+  "title": {
+    "vi": "Học tập và thi cử",
+    "en": "Study and exams"
+  },
+  "words": [
+    {
+      "id": "zh.hsk4.benke",
+      "conceptId": "zh-benke",
+      "hanzi": "本科",
+      "pinyin": "běnkē",
+      "hanViet": "bản khoa",
+      "vi": "hệ đại học (cử nhân)",
+      "en": "undergraduate course",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他本科学的是中文。",
+          "pinyin": "Tā běnkē xué de shì Zhōngwén.",
+          "vi": "Đại học anh ấy học tiếng Trung.",
+          "en": "He studied Chinese as an undergraduate."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shuoshi",
+      "conceptId": "zh-shuoshi",
+      "hanzi": "硕士",
+      "pinyin": "shuòshì",
+      "hanViet": "thạc sĩ",
+      "vi": "thạc sĩ",
+      "en": "master's degree",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "姐姐正在读硕士。",
+          "pinyin": "Jiějie zhèngzài dú shuòshì.",
+          "vi": "Chị đang học thạc sĩ.",
+          "en": "My sister is doing a master's."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.boshi",
+      "conceptId": "zh-boshi",
+      "hanzi": "博士",
+      "pinyin": "bóshì",
+      "hanViet": "bác sĩ (tiến sĩ)",
+      "vi": "tiến sĩ",
+      "en": "doctorate; PhD",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他想读博士。",
+          "pinyin": "Tā xiǎng dú bóshì.",
+          "vi": "Anh ấy muốn học tiến sĩ.",
+          "en": "He wants to do a PhD."
+        }
+      ],
+      "bridge": {
+        "vi": "博士 là tiến sĩ, không phải \"bác sĩ\" (医生).",
+        "en": "PhD, not a medical doctor (医生)."
+      }
+    },
+    {
+      "id": "zh.hsk4.yanjiu",
+      "conceptId": "zh-yanjiu",
+      "hanzi": "研究",
+      "pinyin": "yánjiū",
+      "hanViet": "nghiên cứu",
+      "vi": "nghiên cứu",
+      "en": "to research",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他在研究中国历史。",
+          "pinyin": "Tā zài yánjiū Zhōngguó lìshǐ.",
+          "vi": "Anh ấy đang nghiên cứu lịch sử Trung Quốc.",
+          "en": "He is researching Chinese history."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.yanjiusheng",
+      "conceptId": "zh-yanjiusheng",
+      "hanzi": "研究生",
+      "pinyin": "yánjiūshēng",
+      "hanViet": "nghiên cứu sinh",
+      "vi": "học viên cao học",
+      "en": "postgraduate",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她是北京大学的研究生。",
+          "pinyin": "Tā shì Běijīng Dàxué de yánjiūshēng.",
+          "vi": "Cô ấy là học viên cao học Đại học Bắc Kinh.",
+          "en": "She is a postgraduate at Peking University."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.xueyuan",
+      "conceptId": "zh-xueyuan",
+      "hanzi": "学院",
+      "pinyin": "xuéyuàn",
+      "hanViet": "học viện",
+      "vi": "học viện, khoa",
+      "en": "college; institute",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们学院有很多留学生。",
+          "pinyin": "Wǒmen xuéyuàn yǒu hěn duō liúxuéshēng.",
+          "vi": "Khoa chúng tôi có nhiều du học sinh.",
+          "en": "Our college has many international students."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jiaoshou",
+      "conceptId": "zh-jiaoshou",
+      "hanzi": "教授",
+      "pinyin": "jiàoshòu",
+      "hanViet": "giáo thụ",
+      "vi": "giáo sư",
+      "en": "professor",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这位教授的课很有意思。",
+          "pinyin": "Zhè wèi jiàoshòu de kè hěn yǒu yìsi.",
+          "vi": "Giờ của vị giáo sư này rất hay.",
+          "en": "This professor's class is very interesting."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jiaoshi-2",
+      "conceptId": "zh-jiaoshi-2",
+      "hanzi": "教师",
+      "pinyin": "jiàoshī",
+      "hanViet": "giáo sư (thầy giáo)",
+      "vi": "giáo viên",
+      "en": "teacher",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她的理想是做教师。",
+          "pinyin": "Tā de lǐxiǎng shì zuò jiàoshī.",
+          "vi": "Ước mơ của cô ấy là làm giáo viên.",
+          "en": "Her dream is to be a teacher."
+        }
+      ],
+      "bridge": {
+        "vi": "教师 là giáo viên nói chung; \"giáo sư\" là 教授.",
+        "en": "教师 = teacher; 教授 = professor."
+      }
+    },
+    {
+      "id": "zh.hsk4.lixiang",
+      "conceptId": "zh-lixiang",
+      "hanzi": "理想",
+      "pinyin": "lǐxiǎng",
+      "hanViet": "lý tưởng",
+      "vi": "ước mơ; lý tưởng",
+      "en": "ideal; dream",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你的理想是什么？",
+          "pinyin": "Nǐ de lǐxiǎng shì shénme?",
+          "vi": "Ước mơ của bạn là gì?",
+          "en": "What is your dream?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jiaoxue",
+      "conceptId": "zh-jiaoxue",
+      "hanzi": "教学",
+      "pinyin": "jiàoxué",
+      "hanViet": "giáo học",
+      "vi": "việc dạy học",
+      "en": "teaching",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个学校的教学很好。",
+          "pinyin": "Zhège xuéxiào de jiàoxué hěn hǎo.",
+          "vi": "Việc dạy học ở trường này rất tốt.",
+          "en": "Teaching at this school is good."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jiaoyu",
+      "conceptId": "zh-jiaoyu",
+      "hanzi": "教育",
+      "pinyin": "jiàoyù",
+      "hanViet": "giáo dục",
+      "vi": "giáo dục",
+      "en": "education",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "父母很重视孩子的教育。",
+          "pinyin": "Fùmǔ hěn zhòngshì háizi de jiàoyù.",
+          "vi": "Bố mẹ rất coi trọng việc giáo dục con.",
+          "en": "Parents care a lot about their children's education."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zhongshi",
+      "conceptId": "zh-zhongshi",
+      "hanzi": "重视",
+      "pinyin": "zhòngshì",
+      "hanViet": "trọng thị",
+      "vi": "coi trọng",
+      "en": "to value",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们学校很重视运动。",
+          "pinyin": "Wǒmen xuéxiào hěn zhòngshì yùndòng.",
+          "vi": "Trường chúng tôi rất coi trọng thể thao.",
+          "en": "Our school takes sport seriously."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.kecheng",
+      "conceptId": "zh-kecheng",
+      "hanzi": "课程",
+      "pinyin": "kèchéng",
+      "hanViet": "khóa trình",
+      "vi": "chương trình học, môn học",
+      "en": "course",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个学期的课程很多。",
+          "pinyin": "Zhège xuéqī de kèchéng hěn duō.",
+          "vi": "Học kỳ này nhiều môn.",
+          "en": "There are a lot of courses this term."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.ketang",
+      "conceptId": "zh-ketang",
+      "hanzi": "课堂",
+      "pinyin": "kètáng",
+      "hanViet": "khóa đường",
+      "vi": "giờ học, lớp học",
+      "en": "classroom (in class)",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "课堂上不能玩儿手机。",
+          "pinyin": "Kètáng shàng bù néng wánr shǒujī.",
+          "vi": "Trong giờ học không được chơi điện thoại.",
+          "en": "No phones in class."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.yuxi",
+      "conceptId": "zh-yuxi",
+      "hanzi": "预习",
+      "pinyin": "yùxí",
+      "hanViet": "dự tập",
+      "vi": "chuẩn bị bài trước",
+      "en": "to preview a lesson",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "上课以前要预习。",
+          "pinyin": "Shàngkè yǐqián yào yùxí.",
+          "vi": "Trước giờ học phải xem bài trước.",
+          "en": "Preview the lesson before class."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.yufa",
+      "conceptId": "zh-yufa",
+      "hanzi": "语法",
+      "pinyin": "yǔfǎ",
+      "hanViet": "ngữ pháp",
+      "vi": "ngữ pháp",
+      "en": "grammar",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "汉语的语法不太难。",
+          "pinyin": "Hànyǔ de yǔfǎ bú tài nán.",
+          "vi": "Ngữ pháp tiếng Hán không quá khó.",
+          "en": "Chinese grammar is not too hard."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.ciyu",
+      "conceptId": "zh-ciyu",
+      "hanzi": "词语",
+      "pinyin": "cíyǔ",
+      "hanViet": "từ ngữ",
+      "vi": "từ ngữ",
+      "en": "words and expressions",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请用这些词语写一个句子。",
+          "pinyin": "Qǐng yòng zhèxiē cíyǔ xiě yí gè jùzi.",
+          "vi": "Hãy dùng các từ này viết một câu.",
+          "en": "Write a sentence with these words."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.tingli",
+      "conceptId": "zh-tingli",
+      "hanzi": "听力",
+      "pinyin": "tīnglì",
+      "hanViet": "thính lực",
+      "vi": "nghe hiểu",
+      "en": "listening",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的听力还不太好。",
+          "pinyin": "Wǒ de tīnglì hái bú tài hǎo.",
+          "vi": "Kỹ năng nghe của tôi chưa tốt lắm.",
+          "en": "My listening is not very good yet."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.kouyu",
+      "conceptId": "zh-kouyu",
+      "hanzi": "口语",
+      "pinyin": "kǒuyǔ",
+      "hanViet": "khẩu ngữ",
+      "vi": "nói, khẩu ngữ",
+      "en": "spoken language",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的口语很流利。",
+          "pinyin": "Tā de kǒuyǔ hěn liúlì.",
+          "vi": "Anh ấy nói rất lưu loát.",
+          "en": "His spoken language is very fluent."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.liuli",
+      "conceptId": "zh-liuli",
+      "hanzi": "流利",
+      "pinyin": "liúlì",
+      "hanViet": "lưu lợi",
+      "vi": "lưu loát",
+      "en": "fluent",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你汉语说得真流利。",
+          "pinyin": "Nǐ Hànyǔ shuō de zhēn liúlì.",
+          "vi": "Bạn nói tiếng Hán lưu loát thật.",
+          "en": "You speak Chinese really fluently."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.yuedu",
+      "conceptId": "zh-yuedu",
+      "hanzi": "阅读",
+      "pinyin": "yuèdú",
+      "hanViet": "duyệt độc",
+      "vi": "đọc hiểu, đọc",
+      "en": "reading",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "阅读能让我们学到很多知识。",
+          "pinyin": "Yuèdú néng ràng wǒmen xué dào hěn duō zhīshi.",
+          "vi": "Đọc sách giúp ta học được nhiều kiến thức.",
+          "en": "Reading teaches us a lot."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zhishi-2",
+      "conceptId": "zh-zhishi-2",
+      "hanzi": "知识",
+      "pinyin": "zhīshi",
+      "hanViet": "tri thức",
+      "vi": "kiến thức",
+      "en": "knowledge",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的历史知识很丰富。",
+          "pinyin": "Tā de lìshǐ zhīshi hěn fēngfù.",
+          "vi": "Kiến thức lịch sử của anh ấy rất phong phú.",
+          "en": "He knows a lot of history."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.fengfu",
+      "conceptId": "zh-fengfu",
+      "hanzi": "丰富",
+      "pinyin": "fēngfù",
+      "hanViet": "phong phú",
+      "vi": "phong phú",
+      "en": "rich; abundant",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学校的活动很丰富。",
+          "pinyin": "Xuéxiào de huódòng hěn fēngfù.",
+          "vi": "Hoạt động của trường rất phong phú.",
+          "en": "The school offers plenty of activities."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.huodong",
+      "conceptId": "zh-huodong",
+      "hanzi": "活动",
+      "pinyin": "huódòng",
+      "hanViet": "hoạt động",
+      "vi": "hoạt động",
+      "en": "activity",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个周末有什么活动？",
+          "pinyin": "Zhège zhōumò yǒu shénme huódòng?",
+          "vi": "Cuối tuần này có hoạt động gì?",
+          "en": "What's on this weekend?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.zuowen",
+      "conceptId": "zh-zuowen",
+      "hanzi": "作文",
+      "pinyin": "zuòwén",
+      "hanViet": "tác văn",
+      "vi": "bài tập làm văn",
+      "en": "composition",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "老师让我们写一篇作文。",
+          "pinyin": "Lǎoshī ràng wǒmen xiě yì piān zuòwén.",
+          "vi": "Cô bảo chúng tôi viết một bài văn.",
+          "en": "The teacher asked us to write an essay."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.pian",
+      "conceptId": "zh-pian",
+      "hanzi": "篇",
+      "pinyin": "piān",
+      "hanViet": "thiên",
+      "vi": "bài (lượng từ cho bài viết)",
+      "en": "measure for articles",
+      "pos": "measure",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这篇作文写得很好。",
+          "pinyin": "Zhè piān zuòwén xiě de hěn hǎo.",
+          "vi": "Bài văn này viết rất hay.",
+          "en": "This essay is well written."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.da-an",
+      "conceptId": "zh-da-an",
+      "hanzi": "答案",
+      "pinyin": "dá'àn",
+      "hanViet": "đáp án",
+      "vi": "đáp án",
+      "en": "answer",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个问题的答案是什么？",
+          "pinyin": "Zhège wèntí de dá’àn shì shénme?",
+          "vi": "Đáp án câu này là gì?",
+          "en": "What is the answer to this?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shiti",
+      "conceptId": "zh-shiti",
+      "hanzi": "试题",
+      "pinyin": "shìtí",
+      "hanViet": "thí đề",
+      "vi": "đề thi",
+      "en": "exam questions",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今年的试题比较难。",
+          "pinyin": "Jīnnián de shìtí bǐjiào nán.",
+          "vi": "Đề năm nay khá khó.",
+          "en": "This year's paper is rather hard."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.bishi",
+      "conceptId": "zh-bishi",
+      "hanzi": "笔试",
+      "pinyin": "bǐshì",
+      "hanViet": "bút thí",
+      "vi": "thi viết",
+      "en": "written exam",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "笔试以后还有面试。",
+          "pinyin": "Bǐshì yǐhòu hái yǒu miànshì.",
+          "vi": "Sau thi viết còn có phỏng vấn.",
+          "en": "There is an interview after the written test."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.mianshi",
+      "conceptId": "zh-mianshi",
+      "hanzi": "面试",
+      "pinyin": "miànshì",
+      "hanViet": "diện thí",
+      "vi": "phỏng vấn",
+      "en": "interview",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "明天我有一个面试。",
+          "pinyin": "Míngtiān wǒ yǒu yí gè miànshì.",
+          "vi": "Ngày mai tôi có buổi phỏng vấn.",
+          "en": "I have an interview tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.gaokao",
+      "conceptId": "zh-gaokao",
+      "hanzi": "高考",
+      "pinyin": "gāokǎo",
+      "hanViet": "cao khảo",
+      "vi": "thi đại học",
+      "en": "college entrance exam",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "高考对很多学生很重要。",
+          "pinyin": "Gāokǎo duì hěn duō xuésheng hěn zhòngyào.",
+          "vi": "Thi đại học rất quan trọng với nhiều học sinh.",
+          "en": "The gaokao matters a great deal to many students."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.baoming",
+      "conceptId": "zh-baoming",
+      "hanzi": "报名",
+      "pinyin": "bàomíng",
+      "hanViet": "báo danh",
+      "vi": "đăng ký",
+      "en": "to sign up",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我已经报名参加比赛了。",
+          "pinyin": "Wǒ yǐjīng bàomíng cānjiā bǐsài le.",
+          "vi": "Tôi đã đăng ký thi đấu rồi.",
+          "en": "I've signed up for the competition."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.fenshu",
+      "conceptId": "zh-fenshu",
+      "hanzi": "分数",
+      "pinyin": "fēnshù",
+      "hanViet": "phân số (điểm số)",
+      "vi": "điểm số",
+      "en": "mark; score",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "别只看分数。",
+          "pinyin": "Bié zhǐ kàn fēnshù.",
+          "vi": "Đừng chỉ nhìn vào điểm.",
+          "en": "Don't just look at the score."
+        }
+      ],
+      "bridge": {
+        "vi": "分数 ở đây là điểm số, cũng có nghĩa phân số trong toán.",
+        "en": "Score; also a fraction in maths."
+      }
+    },
+    {
+      "id": "zh.hsk4.hege",
+      "conceptId": "zh-hege",
+      "hanzi": "合格",
+      "pinyin": "hégé",
+      "hanViet": "hợp cách",
+      "vi": "đạt yêu cầu",
+      "en": "to pass; qualified",
+      "pos": "adjective",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "六十分才合格。",
+          "pinyin": "Liùshí fēn cái hégé.",
+          "vi": "Sáu mươi điểm mới đạt.",
+          "en": "You need sixty to pass."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.qizhong",
+      "conceptId": "zh-qizhong",
+      "hanzi": "期中",
+      "pinyin": "qīzhōng",
+      "hanViet": "kỳ trung",
+      "vi": "giữa kỳ",
+      "en": "mid-term",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "下个星期期中考试。",
+          "pinyin": "Xià gè xīngqī qīzhōng kǎoshì.",
+          "vi": "Tuần sau thi giữa kỳ.",
+          "en": "Mid-terms are next week."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.qimo",
+      "conceptId": "zh-qimo",
+      "hanzi": "期末",
+      "pinyin": "qīmò",
+      "hanViet": "kỳ mạt",
+      "vi": "cuối kỳ",
+      "en": "end of term",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "期末大家都很忙。",
+          "pinyin": "Qīmò dàjiā dōu hěn máng.",
+          "vi": "Cuối kỳ ai cũng bận.",
+          "en": "Everyone is busy at the end of term."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.hanjia",
+      "conceptId": "zh-hanjia",
+      "hanzi": "寒假",
+      "pinyin": "hánjià",
+      "hanViet": "hàn giả",
+      "vi": "nghỉ đông",
+      "en": "winter holiday",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "寒假你回家吗？",
+          "pinyin": "Hánjià nǐ huí jiā ma?",
+          "vi": "Nghỉ đông bạn về nhà không?",
+          "en": "Are you going home for the winter break?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.shujia",
+      "conceptId": "zh-shujia",
+      "hanzi": "暑假",
+      "pinyin": "shǔjià",
+      "hanViet": "thử giả",
+      "vi": "nghỉ hè",
+      "en": "summer holiday",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "暑假我打算去中国。",
+          "pinyin": "Shǔjià wǒ dǎsuàn qù Zhōngguó.",
+          "vi": "Nghỉ hè tôi định đi Trung Quốc.",
+          "en": "I plan to go to China this summer."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.biye",
+      "conceptId": "zh-biye",
+      "hanzi": "毕业",
+      "pinyin": "bìyè",
+      "hanViet": "tất nghiệp",
+      "vi": "tốt nghiệp",
+      "en": "to graduate",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你什么时候毕业？",
+          "pinyin": "Nǐ shénme shíhou bìyè?",
+          "vi": "Khi nào bạn tốt nghiệp?",
+          "en": "When do you graduate?"
+        }
+      ],
+      "bridge": {
+        "vi": "毕业 không mang tân ngữ: 大学毕业, không nói 毕业大学.",
+        "en": "No object: say 大学毕业."
+      }
+    },
+    {
+      "id": "zh.hsk4.jiangxuejin",
+      "conceptId": "zh-jiangxuejin",
+      "hanzi": "奖学金",
+      "pinyin": "jiǎngxuéjīn",
+      "hanViet": "tưởng học kim",
+      "vi": "học bổng",
+      "en": "scholarship",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她拿到了奖学金。",
+          "pinyin": "Tā ná dào le jiǎngxuéjīn.",
+          "vi": "Cô ấy nhận được học bổng.",
+          "en": "She won a scholarship."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.xuefei",
+      "conceptId": "zh-xuefei",
+      "hanzi": "学费",
+      "pinyin": "xuéfèi",
+      "hanViet": "học phí",
+      "vi": "học phí",
+      "en": "tuition fee",
+      "pos": "noun",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个学校的学费很贵。",
+          "pinyin": "Zhège xuéxiào de xuéfèi hěn guì.",
+          "vi": "Học phí trường này rất đắt.",
+          "en": "Fees at this school are high."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jilei",
+      "conceptId": "zh-jilei",
+      "hanzi": "积累",
+      "pinyin": "jīlěi",
+      "hanViet": "tích lũy",
+      "vi": "tích lũy",
+      "en": "to accumulate",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学语言要慢慢积累。",
+          "pinyin": "Xué yǔyán yào mànmàn jīlěi.",
+          "vi": "Học ngoại ngữ phải tích lũy dần.",
+          "en": "Learning a language is a matter of building up slowly."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.tongguo",
+      "conceptId": "zh-tongguo",
+      "hanzi": "通过",
+      "pinyin": "tōngguò",
+      "hanViet": "thông qua",
+      "vi": "thông qua; đỗ",
+      "en": "through; to pass",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他通过了这次考试。",
+          "pinyin": "Tā tōngguò le zhè cì kǎoshì.",
+          "vi": "Anh ấy đã đỗ kỳ thi này.",
+          "en": "He passed this exam."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.youyu",
+      "conceptId": "zh-youyu",
+      "hanzi": "由于",
+      "pinyin": "yóuyú",
+      "hanViet": "do ư",
+      "vi": "do, vì",
+      "en": "owing to",
+      "pos": "other",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "由于天气不好，活动取消了。",
+          "pinyin": "Yóuyú tiānqì bù hǎo, huódòng qǔxiāo le.",
+          "vi": "Do thời tiết xấu, hoạt động bị hủy.",
+          "en": "The event was cancelled owing to bad weather."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.quxiao",
+      "conceptId": "zh-quxiao",
+      "hanzi": "取消",
+      "pinyin": "qǔxiāo",
+      "hanViet": "thủ tiêu",
+      "vi": "hủy bỏ",
+      "en": "to cancel",
+      "pos": "verb",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "明天的课取消了。",
+          "pinyin": "Míngtiān de kè qǔxiāo le.",
+          "vi": "Giờ học ngày mai bị hủy.",
+          "en": "Tomorrow's class is cancelled."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.yinci",
+      "conceptId": "zh-yinci",
+      "hanzi": "因此",
+      "pinyin": "yīncǐ",
+      "hanViet": "nhân thử",
+      "vi": "vì vậy",
+      "en": "therefore",
+      "pos": "other",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他每天练习，因此学得很快。",
+          "pinyin": "Tā měi tiān liànxí, yīncǐ xué de hěn kuài.",
+          "vi": "Anh ấy luyện hằng ngày, vì vậy học rất nhanh.",
+          "en": "He practises daily and so learns fast."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk4.jiran",
+      "conceptId": "zh-jiran",
+      "hanzi": "既然",
+      "pinyin": "jìrán",
+      "hanViet": "ký nhiên",
+      "vi": "đã … thì",
+      "en": "since; given that",
+      "pos": "other",
+      "level": 4,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "既然来了，就多住几天吧。",
+          "pinyin": "Jìrán lái le, jiù duō zhù jǐ tiān ba.",
+          "vi": "Đã đến rồi thì ở thêm mấy ngày đi.",
+          "en": "Since you're here, stay a few more days."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk4.g.youyu",
+      "title": {
+        "vi": "Do … vì vậy …: 由于 … 因此",
+        "en": "Owing to … therefore"
+      },
+      "pattern": "由于 + nguyên nhân，(因此/所以) + kết quả",
+      "explain": {
+        "vi": "由于 giống 因为 nhưng trang trọng hơn, hay dùng khi viết. Vế sau mở bằng 因此 hoặc 所以.",
+        "en": "Formal cause and effect."
+      },
+      "examples": [
+        {
+          "text": "由于工作太忙，因此他没有时间旅游。",
+          "pinyin": "Yóuyú gōngzuò tài máng, yīncǐ tā méiyǒu shíjiān lǚyóu.",
+          "vi": "Do công việc quá bận nên anh ấy không có thời gian du lịch.",
+          "en": "He is too busy at work to travel."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "下大雪，学校今天不上课。",
+          "answer": "由于",
+          "options": [
+            "由于",
+            "尽管",
+            "不仅"
+          ],
+          "vi": "Do tuyết lớn, hôm nay trường nghỉ.",
+          "en": "No school today because of heavy snow."
+        },
+        {
+          "type": "order",
+          "text": "他很努力，因此成绩很好。",
+          "vi": "Anh ấy chăm nên kết quả tốt.",
+          "en": "He works hard, so his marks are good."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk4.g.jiran",
+      "title": {
+        "vi": "Đã vậy thì …: 既然 … 就",
+        "en": "Since … then"
+      },
+      "pattern": "既然 + việc đã rõ，(chủ ngữ) + 就 + đề nghị/kết luận",
+      "explain": {
+        "vi": "Dựa vào một việc cả hai đã biết để đưa ra lời khuyên. Khác 因为 (nói nguyên nhân), 既然 dẫn đến quyết định.",
+        "en": "Draw a conclusion from a known fact."
+      },
+      "examples": [
+        {
+          "text": "既然你不喜欢，就别买了。",
+          "pinyin": "Jìrán nǐ bù xǐhuan, jiù bié mǎi le.",
+          "vi": "Đã không thích thì đừng mua.",
+          "en": "If you don't like it, don't buy it."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "决定了，就认真做吧。",
+          "answer": "既然",
+          "options": [
+            "既然",
+            "虽然",
+            "由于"
+          ],
+          "vi": "Đã quyết rồi thì làm cho nghiêm túc.",
+          "en": "Now that you've decided, do it properly."
+        },
+        {
+          "type": "order",
+          "text": "既然下雨了，我们就在家看书吧。",
+          "vi": "Mưa rồi thì mình ở nhà đọc sách đi.",
+          "en": "Since it's raining, let's stay in and read."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk4.g.tongguo",
+      "title": {
+        "vi": "Bằng cách, qua: 通过",
+        "en": "By means of: 通过"
+      },
+      "pattern": "通过 + phương tiện/cách làm，+ kết quả · 通过 + 考试 (đỗ)",
+      "explain": {
+        "vi": "通过 + việc đã làm để đạt kết quả: 通过看电影学汉语. Làm động từ thì nghĩa là đỗ, vượt qua.",
+        "en": "Through / by; also \"to pass\"."
+      },
+      "examples": [
+        {
+          "text": "通过看电视，我学会了很多词语。",
+          "pinyin": "Tōngguò kàn diànshì, wǒ xuéhuì le hěn duō cíyǔ.",
+          "vi": "Qua xem tivi, tôi học được nhiều từ.",
+          "en": "I picked up many words by watching TV."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "这次旅游，我们更理解了。",
+          "answer": "通过",
+          "options": [
+            "通过",
+            "由于",
+            "为了"
+          ],
+          "vi": "Qua chuyến đi này, chúng tôi hiểu nhau hơn.",
+          "en": "The trip helped us understand each other."
+        },
+        {
+          "type": "order",
+          "text": "我希望能通过面试。",
+          "vi": "Tôi mong đỗ phỏng vấn.",
+          "en": "I hope I pass the interview."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk4.r.biyehou",
+      "title": {
+        "vi": "Hội thoại: Sau khi tốt nghiệp",
+        "en": "Dialogue: After graduation"
+      },
+      "lines": [
+        {
+          "text": "你快毕业了，以后打算做什么？",
+          "pinyin": "Nǐ kuài bìyè le, yǐhòu dǎsuàn zuò shénme?",
+          "vi": "Bạn sắp tốt nghiệp rồi, sau này định làm gì?",
+          "en": "You graduate soon. What next?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "我想读硕士，已经报名了。",
+          "pinyin": "Wǒ xiǎng dú shuòshì, yǐjīng bàomíng le.",
+          "vi": "Mình muốn học thạc sĩ, đã đăng ký rồi.",
+          "en": "I want to do a master's; I've applied.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "既然报名了，就好好准备吧。有笔试吗？",
+          "pinyin": "Jìrán bàomíng le, jiù hǎohāo zhǔnbèi ba. Yǒu bǐshì ma?",
+          "vi": "Đã đăng ký thì chuẩn bị cho kỹ. Có thi viết không?",
+          "en": "Then prepare well. Is there a written test?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "有，笔试通过以后还有面试。我最怕听力和口语。",
+          "pinyin": "Yǒu, bǐshì tōngguò yǐhòu hái yǒu miànshì. Wǒ zuì pà tīnglì hé kǒuyǔ.",
+          "vi": "Có, đỗ viết còn phỏng vấn. Mình sợ nhất nghe và nói.",
+          "en": "Yes, then an interview. Listening and speaking scare me most.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "你可以通过看电影练习听力。",
+          "pinyin": "Nǐ kěyǐ tōngguò kàn diànyǐng liànxí tīnglì.",
+          "vi": "Bạn có thể luyện nghe bằng cách xem phim.",
+          "en": "You could practise listening with films.",
+          "speaker": "Minh"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Lan muốn làm gì?",
+            "en": "What does Lan want to do?"
+          },
+          "options": [
+            {
+              "vi": "Học thạc sĩ",
+              "en": "Do a master's"
+            },
+            {
+              "vi": "Đi làm ngay",
+              "en": "Start work"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Lan sợ nhất phần nào?",
+            "en": "What worries Lan most?"
+          },
+          "options": [
+            {
+              "vi": "Nghe và nói",
+              "en": "Listening and speaking"
+            },
+            {
+              "vi": "Ngữ pháp",
+              "en": "Grammar"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
