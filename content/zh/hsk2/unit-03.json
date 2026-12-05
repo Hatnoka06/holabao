@@ -1,0 +1,1162 @@
+{
+  "id": "zh.hsk2.u03",
+  "lang": "zh",
+  "level": 2,
+  "unit": 3,
+  "title": {
+    "vi": "Trường lớp, màu sắc, mua đồ",
+    "en": "School, colours and shopping"
+  },
+  "words": [
+    {
+      "id": "zh.hsk2.ban-2",
+      "conceptId": "zh-ban-2",
+      "hanzi": "班",
+      "pinyin": "bān",
+      "hanViet": "ban",
+      "vi": "lớp",
+      "en": "class",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们班有三十个学生。",
+          "pinyin": "Wǒmen bān yǒu sānshí gè xuésheng.",
+          "vi": "Lớp chúng tôi có ba mươi học sinh.",
+          "en": "Our class has thirty students."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.jiaoshi",
+      "conceptId": "zh-jiaoshi",
+      "hanzi": "教室",
+      "pinyin": "jiàoshì",
+      "hanViet": "giáo thất",
+      "vi": "phòng học",
+      "en": "classroom",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "老师在教室里。",
+          "pinyin": "Lǎoshī zài jiàoshì lǐ.",
+          "vi": "Thầy giáo ở trong lớp.",
+          "en": "The teacher is in the classroom."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.jiao-2",
+      "conceptId": "zh-jiao-2",
+      "hanzi": "教",
+      "pinyin": "jiāo",
+      "hanViet": "giáo",
+      "vi": "dạy",
+      "en": "to teach",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "张老师教我们中文。",
+          "pinyin": "Zhāng lǎoshī jiāo wǒmen Zhōngwén.",
+          "vi": "Thầy Trương dạy chúng tôi tiếng Trung.",
+          "en": "Mr Zhang teaches us Chinese."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.kaixue",
+      "conceptId": "zh-kaixue",
+      "hanzi": "开学",
+      "pinyin": "kāixué",
+      "hanViet": "khai học",
+      "vi": "khai giảng, vào năm học",
+      "en": "school starts",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "九月一日开学。",
+          "pinyin": "Jiǔ yuè yī rì kāixué.",
+          "vi": "Ngày 1 tháng 9 khai giảng.",
+          "en": "School starts on September 1st."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.kao",
+      "conceptId": "zh-kao",
+      "hanzi": "考",
+      "pinyin": "kǎo",
+      "hanViet": "khảo",
+      "vi": "thi",
+      "en": "to take an exam",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你考得怎么样？",
+          "pinyin": "Nǐ kǎo de zěnmeyàng?",
+          "vi": "Bạn thi thế nào?",
+          "en": "How did your exam go?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.kaoshi",
+      "conceptId": "zh-kaoshi",
+      "hanzi": "考试",
+      "pinyin": "kǎoshì",
+      "hanViet": "khảo thí",
+      "vi": "kỳ thi; thi",
+      "en": "exam",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "明天有考试。",
+          "pinyin": "Míngtiān yǒu kǎoshì.",
+          "vi": "Mai có bài thi.",
+          "en": "There's an exam tomorrow."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"khảo thí\" (thi cử).",
+        "en": "As in \"khảo thí\"."
+      }
+    },
+    {
+      "id": "zh.hsk2.ti-2",
+      "conceptId": "zh-ti-2",
+      "hanzi": "题",
+      "pinyin": "tí",
+      "hanViet": "đề",
+      "vi": "câu hỏi, đề bài",
+      "en": "question (exam)",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个题我不会。",
+          "pinyin": "Zhège tí wǒ bú huì.",
+          "vi": "Câu này tôi không biết làm.",
+          "en": "I can't do this question."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.ci",
+      "conceptId": "zh-ci",
+      "hanzi": "词",
+      "pinyin": "cí",
+      "hanViet": "từ",
+      "vi": "từ",
+      "en": "word",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个词是什么意思？",
+          "pinyin": "Zhège cí shì shénme yìsi?",
+          "vi": "Từ này nghĩa là gì?",
+          "en": "What does this word mean?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.yisi",
+      "conceptId": "zh-yisi",
+      "hanzi": "意思",
+      "pinyin": "yìsi",
+      "hanViet": "ý tứ",
+      "vi": "ý nghĩa",
+      "en": "meaning",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你是什么意思？",
+          "pinyin": "Nǐ shì shénme yìsi?",
+          "vi": "Ý bạn là gì?",
+          "en": "What do you mean?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.youyisi",
+      "conceptId": "zh-youyisi",
+      "hanzi": "有意思",
+      "pinyin": "yǒuyìsi",
+      "hanViet": "hữu ý tứ",
+      "vi": "thú vị, hay",
+      "en": "interesting",
+      "pos": "adjective",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这本书很有意思。",
+          "pinyin": "Zhè běn shū hěn yǒu yìsi.",
+          "vi": "Quyển sách này rất hay.",
+          "en": "This book is interesting."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.meiyisi",
+      "conceptId": "zh-meiyisi",
+      "hanzi": "没意思",
+      "pinyin": "méiyìsi",
+      "hanViet": "một ý tứ",
+      "vi": "chán, nhạt",
+      "en": "boring",
+      "pos": "adjective",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个电影没意思。",
+          "pinyin": "Zhège diànyǐng méi yìsi.",
+          "vi": "Phim này chán.",
+          "en": "This film is boring."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.dong-2",
+      "conceptId": "zh-dong-2",
+      "hanzi": "懂",
+      "pinyin": "dǒng",
+      "hanViet": "đổng",
+      "vi": "hiểu",
+      "en": "to understand",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你听懂了吗？",
+          "pinyin": "Nǐ tīng dǒng le ma?",
+          "vi": "Bạn nghe hiểu chưa?",
+          "en": "Did you understand?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.cuo",
+      "conceptId": "zh-cuo",
+      "hanzi": "错",
+      "pinyin": "cuò",
+      "hanViet": "thác",
+      "vi": "sai",
+      "en": "wrong",
+      "pos": "adjective",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "对不起，我写错了。",
+          "pinyin": "Duìbuqǐ, wǒ xiě cuò le.",
+          "vi": "Xin lỗi, tôi viết sai rồi.",
+          "en": "Sorry, I wrote it wrong."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.wan-3",
+      "conceptId": "zh-wan-3",
+      "hanzi": "完",
+      "pinyin": "wán",
+      "hanViet": "hoàn",
+      "vi": "xong, hết",
+      "en": "to finish",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我看完了这本书。",
+          "pinyin": "Wǒ kàn wán le zhè běn shū.",
+          "vi": "Tôi đọc xong quyển sách này rồi.",
+          "en": "I've finished this book."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"hoàn\" như hoàn thành. Đặt sau động từ: 吃完, 看完.",
+        "en": "After a verb: done."
+      }
+    },
+    {
+      "id": "zh.hsk2.ci-2",
+      "conceptId": "zh-ci-2",
+      "hanzi": "次",
+      "pinyin": "cì",
+      "hanViet": "thứ",
+      "vi": "lần",
+      "en": "time (occurrence)",
+      "pos": "measure",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我去了两次北京。",
+          "pinyin": "Wǒ qù le liǎng cì Běijīng.",
+          "vi": "Tôi đã đi Bắc Kinh hai lần.",
+          "en": "I've been to Beijing twice."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.bang",
+      "conceptId": "zh-bang",
+      "hanzi": "帮",
+      "pinyin": "bāng",
+      "hanViet": "bang",
+      "vi": "giúp",
+      "en": "to help",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你能帮我吗？",
+          "pinyin": "Nǐ néng bāng wǒ ma?",
+          "vi": "Bạn giúp tôi được không?",
+          "en": "Can you help me?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.bangmang",
+      "conceptId": "zh-bangmang",
+      "hanzi": "帮忙",
+      "pinyin": "bāngmáng",
+      "hanViet": "bang mang",
+      "vi": "giúp đỡ",
+      "en": "to help out",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "谢谢你帮忙！",
+          "pinyin": "Xièxie nǐ bāngmáng!",
+          "vi": "Cảm ơn bạn đã giúp!",
+          "en": "Thanks for helping!"
+        }
+      ],
+      "bridge": {
+        "vi": "帮 + người + việc; 帮忙 đứng một mình, không có tân ngữ sau: 帮我一个忙.",
+        "en": "帮忙 takes no object."
+      }
+    },
+    {
+      "id": "zh.hsk2.gaosu",
+      "conceptId": "zh-gaosu",
+      "hanzi": "告诉",
+      "pinyin": "gàosu",
+      "hanViet": "cáo tố",
+      "vi": "nói cho biết",
+      "en": "to tell",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请告诉我你的电话。",
+          "pinyin": "Qǐng gàosu wǒ nǐ de diànhuà.",
+          "vi": "Xin cho tôi biết số điện thoại của bạn.",
+          "en": "Please tell me your phone number."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.benzi",
+      "conceptId": "zh-benzi",
+      "hanzi": "本子",
+      "pinyin": "běnzi",
+      "hanViet": "bản tử",
+      "vi": "quyển vở",
+      "en": "notebook",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我买了三个本子。",
+          "pinyin": "Wǒ mǎi le sān gè běnzi.",
+          "vi": "Tôi mua ba quyển vở.",
+          "en": "I bought three notebooks."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.bi",
+      "conceptId": "zh-bi",
+      "hanzi": "笔",
+      "pinyin": "bǐ",
+      "hanViet": "bút",
+      "vi": "bút",
+      "en": "pen",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你有笔吗？",
+          "pinyin": "Nǐ yǒu bǐ ma?",
+          "vi": "Bạn có bút không?",
+          "en": "Do you have a pen?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"bút\".",
+        "en": "Same as \"bút\"."
+      }
+    },
+    {
+      "id": "zh.hsk2.shubao",
+      "conceptId": "zh-shubao",
+      "hanzi": "书包",
+      "pinyin": "shūbāo",
+      "hanViet": "thư bao",
+      "vi": "cặp sách",
+      "en": "schoolbag",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的书包里有很多书。",
+          "pinyin": "Wǒ de shūbāo lǐ yǒu hěn duō shū.",
+          "vi": "Trong cặp tôi có nhiều sách.",
+          "en": "There are lots of books in my bag."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.bao",
+      "conceptId": "zh-bao",
+      "hanzi": "包",
+      "pinyin": "bāo",
+      "hanViet": "bao",
+      "vi": "túi, cặp",
+      "en": "bag",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个包多少钱？",
+          "pinyin": "Zhège bāo duōshao qián?",
+          "vi": "Cái túi này bao nhiêu tiền?",
+          "en": "How much is this bag?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.dakai",
+      "conceptId": "zh-dakai",
+      "hanzi": "打开",
+      "pinyin": "dǎkāi",
+      "hanViet": "đả khai",
+      "vi": "mở ra",
+      "en": "to open",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请打开书。",
+          "pinyin": "Qǐng dǎkāi shū.",
+          "vi": "Xin mở sách ra.",
+          "en": "Please open your books."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.shangwang",
+      "conceptId": "zh-shangwang",
+      "hanzi": "上网",
+      "pinyin": "shàngwǎng",
+      "hanViet": "thượng võng",
+      "vi": "lên mạng",
+      "en": "to go online",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "晚上我经常上网。",
+          "pinyin": "Wǎnshang wǒ jīngcháng shàngwǎng.",
+          "vi": "Buổi tối tôi thường lên mạng.",
+          "en": "I often go online in the evening."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.wangshang",
+      "conceptId": "zh-wangshang",
+      "hanzi": "网上",
+      "pinyin": "wǎngshàng",
+      "hanViet": "võng thượng",
+      "vi": "trên mạng",
+      "en": "online",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我在网上买东西。",
+          "pinyin": "Wǒ zài wǎngshàng mǎi dōngxi.",
+          "vi": "Tôi mua đồ trên mạng.",
+          "en": "I shop online."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.yijing",
+      "conceptId": "zh-yijing",
+      "hanzi": "已经",
+      "pinyin": "yǐjīng",
+      "hanViet": "dĩ kinh",
+      "vi": "đã",
+      "en": "already",
+      "pos": "adverb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我已经吃饭了。",
+          "pinyin": "Wǒ yǐjīng chī fàn le.",
+          "vi": "Tôi ăn cơm rồi.",
+          "en": "I've already eaten."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"dĩ kinh\" = đã từng. 已经…了 = đã… rồi.",
+        "en": "已经…了 = already."
+      }
+    },
+    {
+      "id": "zh.hsk2.jingchang",
+      "conceptId": "zh-jingchang",
+      "hanzi": "经常",
+      "pinyin": "jīngcháng",
+      "hanViet": "kinh thường",
+      "vi": "thường xuyên",
+      "en": "often",
+      "pos": "adverb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他经常来我家玩。",
+          "pinyin": "Tā jīngcháng lái wǒ jiā wán.",
+          "vi": "Anh ấy thường đến nhà tôi chơi.",
+          "en": "He often comes over."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.youshi",
+      "conceptId": "zh-youshi",
+      "hanzi": "有时",
+      "pinyin": "yǒushí",
+      "hanViet": "hữu thời",
+      "vi": "đôi khi",
+      "en": "sometimes",
+      "pos": "adverb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我有时走路，有时坐公交车。",
+          "pinyin": "Wǒ yǒushí zǒulù, yǒushí zuò gōngjiāochē.",
+          "vi": "Đôi khi tôi đi bộ, đôi khi đi xe buýt.",
+          "en": "Sometimes I walk, sometimes I take the bus."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.yihuir",
+      "conceptId": "zh-yihuir",
+      "hanzi": "一会儿",
+      "pinyin": "yíhuìr",
+      "hanViet": "nhất hội nhi",
+      "vi": "một lát",
+      "en": "a moment",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请等一会儿。",
+          "pinyin": "Qǐng děng yíhuìr.",
+          "vi": "Xin đợi một lát.",
+          "en": "Please wait a moment."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.baise",
+      "conceptId": "zh-baise",
+      "hanzi": "白色",
+      "pinyin": "báisè",
+      "hanViet": "bạch sắc",
+      "vi": "màu trắng",
+      "en": "white",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我喜欢白色的衣服。",
+          "pinyin": "Wǒ xǐhuan báisè de yīfu.",
+          "vi": "Tôi thích quần áo màu trắng.",
+          "en": "I like white clothes."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.heise",
+      "conceptId": "zh-heise",
+      "hanzi": "黑色",
+      "pinyin": "hēisè",
+      "hanViet": "hắc sắc",
+      "vi": "màu đen",
+      "en": "black",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的书包是黑色的。",
+          "pinyin": "Tā de shūbāo shì hēisè de.",
+          "vi": "Cặp của anh ấy màu đen.",
+          "en": "His bag is black."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.hongse",
+      "conceptId": "zh-hongse",
+      "hanzi": "红色",
+      "pinyin": "hóngsè",
+      "hanViet": "hồng sắc",
+      "vi": "màu đỏ",
+      "en": "red",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "中国人喜欢红色。",
+          "pinyin": "Zhōngguó rén xǐhuan hóngsè.",
+          "vi": "Người Trung Quốc thích màu đỏ.",
+          "en": "Chinese people like red."
+        }
+      ],
+      "bridge": {
+        "vi": "红 là ĐỎ, không phải hồng. Hồng (nhạt) là 粉红.",
+        "en": "红 = red."
+      }
+    },
+    {
+      "id": "zh.hsk2.luse",
+      "conceptId": "zh-luse",
+      "hanzi": "绿色",
+      "pinyin": "lǜsè",
+      "hanViet": "lục sắc",
+      "vi": "màu xanh lá",
+      "en": "green",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公园里都是绿色。",
+          "pinyin": "Gōngyuán lǐ dōu shì lǜsè.",
+          "vi": "Trong công viên toàn màu xanh lá.",
+          "en": "The park is all green."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.kuzi",
+      "conceptId": "zh-kuzi",
+      "hanzi": "裤子",
+      "pinyin": "kùzi",
+      "hanViet": "khố tử",
+      "vi": "quần",
+      "en": "trousers",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这条裤子太长了。",
+          "pinyin": "Zhè tiáo kùzi tài cháng le.",
+          "vi": "Cái quần này dài quá.",
+          "en": "These trousers are too long."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.tiao",
+      "conceptId": "zh-tiao",
+      "hanzi": "条",
+      "pinyin": "tiáo",
+      "hanViet": "điều",
+      "vi": "(lượng từ) cái, con, con đường",
+      "en": "measure word for long things",
+      "pos": "measure",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "一条裤子",
+          "pinyin": "yì tiáo kùzi",
+          "vi": "một cái quần",
+          "en": "a pair of trousers"
+        }
+      ],
+      "bridge": {
+        "vi": "Lượng từ cho vật dài: quần, đường, cá, sông.",
+        "en": "For long thin things."
+      }
+    },
+    {
+      "id": "zh.hsk2.shoubiao",
+      "conceptId": "zh-shoubiao",
+      "hanzi": "手表",
+      "pinyin": "shǒubiǎo",
+      "hanViet": "thủ biểu",
+      "vi": "đồng hồ đeo tay",
+      "en": "wristwatch",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个手表很贵。",
+          "pinyin": "Zhège shǒubiǎo hěn guì.",
+          "vi": "Cái đồng hồ này rất đắt.",
+          "en": "This watch is expensive."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.shangchang",
+      "conceptId": "zh-shangchang",
+      "hanzi": "商场",
+      "pinyin": "shāngchǎng",
+      "hanViet": "thương trường",
+      "vi": "trung tâm thương mại",
+      "en": "shopping mall",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "星期天商场里人很多。",
+          "pinyin": "Xīngqītiān shāngchǎng lǐ rén hěn duō.",
+          "vi": "Chủ nhật trung tâm thương mại rất đông.",
+          "en": "The mall is crowded on Sundays."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.wan-4",
+      "conceptId": "zh-wan-4",
+      "hanzi": "万",
+      "pinyin": "wàn",
+      "hanViet": "vạn",
+      "vi": "mười nghìn",
+      "en": "ten thousand",
+      "pos": "number",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个手机一万块。",
+          "pinyin": "Zhège shǒujī yí wàn kuài.",
+          "vi": "Điện thoại này mười nghìn tệ.",
+          "en": "This phone costs ten thousand yuan."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"vạn\". Tiếng Trung đếm theo vạn: 一万 = 10.000.",
+        "en": "一万 = 10,000."
+      }
+    },
+    {
+      "id": "zh.hsk2.wei-2",
+      "conceptId": "zh-wei-2",
+      "hanzi": "位",
+      "pinyin": "wèi",
+      "hanViet": "vị",
+      "vi": "(lượng từ lịch sự cho người)",
+      "en": "polite measure word for people",
+      "pos": "measure",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这位是张老师。",
+          "pinyin": "Zhè wèi shì Zhāng lǎoshī.",
+          "vi": "Vị này là thầy Trương.",
+          "en": "This is Mr Zhang."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.a",
+      "conceptId": "zh-a",
+      "hanzi": "啊",
+      "pinyin": "a",
+      "hanViet": "a",
+      "vi": "à, nhỉ (trợ từ)",
+      "en": "sentence particle",
+      "pos": "other",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "好啊！",
+          "pinyin": "Hǎo a!",
+          "vi": "Được đấy!",
+          "en": "Sure!"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk2.g.result",
+      "title": {
+        "vi": "Kết quả của hành động: 完, 懂, 错, 好",
+        "en": "Result complements: 完, 懂, 错, 好"
+      },
+      "pattern": "Động từ + 完 / 懂 / 错 / 好 (+ 了) · phủ định: 没 (有) + động từ + kết quả",
+      "explain": {
+        "vi": "Thêm một từ sau động từ để nói kết quả: 看完 (xem xong), 听懂 (nghe hiểu), 写错 (viết sai), 做好 (làm xong, làm tốt). Phủ định dùng 没有: 我没有听懂.",
+        "en": "A second verb/adjective after the verb shows the result."
+      },
+      "examples": [
+        {
+          "text": "我做完了。",
+          "pinyin": "Wǒ zuò wán le.",
+          "vi": "Tôi làm xong rồi.",
+          "en": "I'm done."
+        },
+        {
+          "text": "老师说的我都听懂了。",
+          "pinyin": "Lǎoshī shuō de wǒ dōu tīng dǒng le.",
+          "vi": "Lời thầy nói tôi đều nghe hiểu.",
+          "en": "I understood everything the teacher said."
+        },
+        {
+          "text": "我没有听懂。",
+          "pinyin": "Wǒ méiyǒu tīng dǒng.",
+          "vi": "Tôi nghe không hiểu.",
+          "en": "I didn't understand."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "你吃",
+          "after": "了吗？",
+          "answer": "完",
+          "options": [
+            "完",
+            "错",
+            "次"
+          ],
+          "vi": "Bạn ăn xong chưa?",
+          "en": "Have you finished eating?"
+        },
+        {
+          "type": "cloze",
+          "before": "对不起，我写",
+          "after": "了。",
+          "answer": "错",
+          "options": [
+            "错",
+            "懂",
+            "完"
+          ],
+          "vi": "Xin lỗi, tôi viết sai.",
+          "en": "Sorry, I wrote it wrong."
+        },
+        {
+          "type": "order",
+          "text": "这个题我没有看懂。",
+          "vi": "Câu này tôi đọc không hiểu.",
+          "en": "I didn't understand this question."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk2.g.ci",
+      "title": {
+        "vi": "Đếm số lần: động từ + số + 次",
+        "en": "How many times: verb + number + 次"
+      },
+      "pattern": "Động từ + 了 + số + 次 (+ tân ngữ)",
+      "explain": {
+        "vi": "次 đếm số lần làm việc gì: 我去了两次 = tôi đi hai lần. Có tân ngữ là đồ vật thì đặt sau 次: 看了三次电影.",
+        "en": "次 counts occurrences; it follows the verb."
+      },
+      "examples": [
+        {
+          "text": "我看了两次这个电影。",
+          "pinyin": "Wǒ kàn le liǎng cì zhège diànyǐng.",
+          "vi": "Tôi xem phim này hai lần.",
+          "en": "I've seen this film twice."
+        },
+        {
+          "text": "请再说一次。",
+          "pinyin": "Qǐng zài shuō yí cì.",
+          "vi": "Xin nói lại một lần nữa.",
+          "en": "Please say it once more."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我去了三",
+          "after": "。",
+          "answer": "次",
+          "options": [
+            "次",
+            "个",
+            "条"
+          ],
+          "vi": "Tôi đi ba lần.",
+          "en": "I went three times."
+        },
+        {
+          "type": "order",
+          "text": "这个词我写了五次。",
+          "vi": "Từ này tôi viết năm lần.",
+          "en": "I wrote this word five times."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk2.g.yijing",
+      "title": {
+        "vi": "Đã… rồi: 已经…了 · thường, đôi khi: 经常, 有时",
+        "en": "Already: 已经…了; often, sometimes"
+      },
+      "pattern": "已经 + động từ / tính từ + 了 · 经常 / 有时 + động từ",
+      "explain": {
+        "vi": "已经…了 nhấn mạnh việc đã xảy ra: 他已经回家了. 经常 = thường xuyên, 有时 = đôi khi, đặt trước động từ.",
+        "en": "已经…了 = already; 经常 often; 有时 sometimes."
+      },
+      "examples": [
+        {
+          "text": "电影已经开始了。",
+          "pinyin": "Diànyǐng yǐjīng kāishǐ le.",
+          "vi": "Phim đã bắt đầu rồi.",
+          "en": "The film has already started."
+        },
+        {
+          "text": "我经常上网学中文。",
+          "pinyin": "Wǒ jīngcháng shàngwǎng xué Zhōngwén.",
+          "vi": "Tôi thường lên mạng học tiếng Trung.",
+          "en": "I often study Chinese online."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "他",
+          "after": "走了。",
+          "answer": "已经",
+          "options": [
+            "已经",
+            "经常",
+            "有时"
+          ],
+          "vi": "Anh ấy đi rồi.",
+          "en": "He has already left."
+        },
+        {
+          "type": "order",
+          "text": "我有时在网上买书。",
+          "vi": "Đôi khi tôi mua sách trên mạng.",
+          "en": "Sometimes I buy books online."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk2.r.kaoshi",
+      "title": {
+        "vi": "Hội thoại: Trước kỳ thi",
+        "en": "Dialogue: Before the exam"
+      },
+      "lines": [
+        {
+          "text": "明天考试，你准备好了吗？",
+          "pinyin": "Míngtiān kǎoshì, nǐ zhǔnbèi hǎo le ma?",
+          "vi": "Mai thi rồi, bạn chuẩn bị xong chưa?",
+          "en": "The exam's tomorrow. Are you ready?",
+          "speaker": "Minh"
+        },
+        {
+          "text": "还没有。这个题我没有看懂，你能帮我吗？",
+          "pinyin": "Hái méiyǒu. Zhège tí wǒ méiyǒu kàn dǒng, nǐ néng bāng wǒ ma?",
+          "vi": "Chưa. Câu này mình đọc không hiểu, bạn giúp mình được không?",
+          "en": "Not yet. I don't get this question. Can you help?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "好啊。这个词的意思是一会儿。",
+          "pinyin": "Hǎo a. Zhège cí de yìsi shì yíhuìr.",
+          "vi": "Được chứ. Từ này nghĩa là \"một lát\".",
+          "en": "Sure. This word means \"a moment\".",
+          "speaker": "Minh"
+        },
+        {
+          "text": "我懂了！谢谢你帮忙。",
+          "pinyin": "Wǒ dǒng le! Xièxie nǐ bāngmáng.",
+          "vi": "Mình hiểu rồi! Cảm ơn bạn đã giúp.",
+          "en": "I get it! Thanks for your help.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "不客气。我们一起去教室吧。",
+          "pinyin": "Bú kèqi. Wǒmen yìqǐ qù jiàoshì ba.",
+          "vi": "Không có gì. Mình cùng lên lớp nhé.",
+          "en": "You're welcome. Let's go to class together.",
+          "speaker": "Minh"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Khi nào thi?",
+            "en": "When is the exam?"
+          },
+          "options": [
+            {
+              "vi": "Ngày mai",
+              "en": "Tomorrow"
+            },
+            {
+              "vi": "Hôm nay",
+              "en": "Today"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Lan nhờ Minh việc gì?",
+            "en": "What does Lan ask for?"
+          },
+          "options": [
+            {
+              "vi": "Giải thích một câu",
+              "en": "Explain a question"
+            },
+            {
+              "vi": "Mua bút",
+              "en": "Buy a pen"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk2.r.shangchang",
+      "title": {
+        "vi": "Đi trung tâm thương mại",
+        "en": "At the mall"
+      },
+      "lines": [
+        {
+          "text": "星期天我和妈妈去商场买东西。",
+          "pinyin": "Xīngqītiān wǒ hé māma qù shāngchǎng mǎi dōngxi.",
+          "vi": "Chủ nhật tôi cùng mẹ đi trung tâm thương mại mua đồ.",
+          "en": "On Sunday I went shopping at the mall with Mum."
+        },
+        {
+          "text": "开学了，我要买一个新书包、几个本子和笔。",
+          "pinyin": "Kāixué le, wǒ yào mǎi yí gè xīn shūbāo, jǐ gè běnzi hé bǐ.",
+          "vi": "Sắp vào năm học, tôi cần mua cặp mới, vài quyển vở và bút.",
+          "en": "School has started, so I need a new bag, notebooks and pens."
+        },
+        {
+          "text": "我喜欢黑色的书包，妈妈喜欢红色的。",
+          "pinyin": "Wǒ xǐhuan hēisè de shūbāo, māma xǐhuan hóngsè de.",
+          "vi": "Tôi thích cặp màu đen, mẹ thích màu đỏ.",
+          "en": "I like the black bag; Mum likes the red one."
+        },
+        {
+          "text": "妈妈还给自己买了一条白色的裤子。",
+          "pinyin": "Māma hái gěi zìjǐ mǎi le yì tiáo báisè de kùzi.",
+          "vi": "Mẹ còn mua cho mình một cái quần trắng.",
+          "en": "Mum also bought herself white trousers."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Họ đi đâu?",
+            "en": "Where did they go?"
+          },
+          "options": [
+            {
+              "vi": "Trung tâm thương mại",
+              "en": "The mall"
+            },
+            {
+              "vi": "Trường học",
+              "en": "School"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Mẹ mua gì cho mình?",
+            "en": "What did Mum buy herself?"
+          },
+          "options": [
+            {
+              "vi": "Quần trắng",
+              "en": "White trousers"
+            },
+            {
+              "vi": "Túi đỏ",
+              "en": "A red bag"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
