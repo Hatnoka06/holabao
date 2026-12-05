@@ -1,0 +1,1214 @@
+{
+  "id": "zh.hsk5.u15",
+  "lang": "zh",
+  "level": 5,
+  "unit": 15,
+  "title": {
+    "vi": "Địa lý, thời tiết và môi trường",
+    "en": "Geography, weather and environment"
+  },
+  "words": [
+    {
+      "id": "zh.hsk5.dili",
+      "conceptId": "zh-dili",
+      "hanzi": "地理",
+      "pinyin": "dìlǐ",
+      "hanViet": "địa lý",
+      "vi": "địa lý",
+      "en": "geography",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他地理学得很好。",
+          "pinyin": "Tā dìlǐ xué de hěn hǎo.",
+          "vi": "Cậu học địa lý giỏi.",
+          "en": "He is good at geography."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dimian",
+      "conceptId": "zh-dimian",
+      "hanzi": "地面",
+      "pinyin": "dìmiàn",
+      "hanViet": "địa diện",
+      "vi": "mặt đất",
+      "en": "ground",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "地面上有很多水。",
+          "pinyin": "Dìmiàn shàng yǒu hěn duō shuǐ.",
+          "vi": "Mặt đất nhiều nước.",
+          "en": "There is a lot of water on the ground."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.diqu",
+      "conceptId": "zh-diqu",
+      "hanzi": "地区",
+      "pinyin": "dìqū",
+      "hanViet": "địa khu",
+      "vi": "khu vực",
+      "en": "region",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个地区很少下雨。",
+          "pinyin": "Zhè ge dìqū hěn shǎo xiàyǔ.",
+          "vi": "Vùng này ít mưa.",
+          "en": "It seldom rains in this region."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dixia-2",
+      "conceptId": "zh-dixia-2",
+      "hanzi": "地下",
+      "pinyin": "dìxià",
+      "hanViet": "địa hạ",
+      "vi": "dưới đất",
+      "en": "underground",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "地下有丰富的水。",
+          "pinyin": "Dìxià yǒu fēngfù de shuǐ.",
+          "vi": "Dưới đất nhiều nước.",
+          "en": "There is plenty of water underground."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dizhen",
+      "conceptId": "zh-dizhen",
+      "hanzi": "地震",
+      "pinyin": "dìzhèn",
+      "hanViet": "địa chấn",
+      "vi": "động đất",
+      "en": "earthquake",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "昨天发生了地震。",
+          "pinyin": "Zuótiān fāshēng le dìzhèn.",
+          "vi": "Hôm qua có động đất.",
+          "en": "There was an earthquake yesterday."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.baoyu",
+      "conceptId": "zh-baoyu",
+      "hanzi": "暴雨",
+      "pinyin": "bàoyǔ",
+      "hanViet": "bạo vũ",
+      "vi": "mưa bão",
+      "en": "rainstorm",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "气象台说明天有暴雨。",
+          "pinyin": "Qìxiàng tái shuōmíng tiān yǒu bàoyǔ.",
+          "vi": "Đài báo mai mưa to.",
+          "en": "A downpour is forecast for tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yushui",
+      "conceptId": "zh-yushui",
+      "hanzi": "雨水",
+      "pinyin": "yǔshuǐ",
+      "hanViet": "vũ thủy",
+      "vi": "nước mưa",
+      "en": "rainwater",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今年雨水很多。",
+          "pinyin": "Jīnnián yǔshuǐ hěn duō.",
+          "vi": "Năm nay mưa nhiều.",
+          "en": "It has been a wet year."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yubao",
+      "conceptId": "zh-yubao",
+      "hanzi": "预报",
+      "pinyin": "yùbào",
+      "hanViet": "dự báo",
+      "vi": "dự báo",
+      "en": "forecast",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "天气预报说今天很热。",
+          "pinyin": "Tiānqì yùbào shuō jīntiān hěn rè.",
+          "vi": "Dự báo nói hôm nay nóng.",
+          "en": "The forecast says it will be hot."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yuce",
+      "conceptId": "zh-yuce",
+      "hanzi": "预测",
+      "pinyin": "yùcè",
+      "hanViet": "dự trắc",
+      "vi": "dự đoán",
+      "en": "to predict",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "地震很难预测。",
+          "pinyin": "Dìzhèn hěn nán yùcè.",
+          "vi": "Động đất khó dự đoán.",
+          "en": "Earthquakes are hard to predict."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yufang",
+      "conceptId": "zh-yufang",
+      "hanzi": "预防",
+      "pinyin": "yùfáng",
+      "hanViet": "dự phòng",
+      "vi": "phòng ngừa",
+      "en": "to prevent",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们要预防火灾。",
+          "pinyin": "Wǒmen yào yùfáng huǒzāi.",
+          "vi": "Phải phòng cháy.",
+          "en": "We must guard against fire."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.wu-3",
+      "conceptId": "zh-wu-3",
+      "hanzi": "雾",
+      "pinyin": "wù",
+      "hanViet": "vụ",
+      "vi": "sương mù",
+      "en": "fog",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天早上雾很大。",
+          "pinyin": "Jīntiān zǎoshang wù hěn dà.",
+          "vi": "Sáng nay sương mù dày.",
+          "en": "It was very foggy this morning."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dong-4",
+      "conceptId": "zh-dong-4",
+      "hanzi": "冻",
+      "pinyin": "dòng",
+      "hanViet": "đống",
+      "vi": "đóng băng; lạnh cóng",
+      "en": "to freeze",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "外面太冷，我快冻坏了。",
+          "pinyin": "Wàimiàn tài lěng, wǒ kuài dòng huài le.",
+          "vi": "Ngoài lạnh, tôi sắp cóng rồi.",
+          "en": "It's so cold I'm freezing."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shengwen",
+      "conceptId": "zh-shengwen",
+      "hanzi": "升温",
+      "pinyin": "shēngwēn",
+      "hanViet": "thăng ôn",
+      "vi": "tăng nhiệt",
+      "en": "to warm up",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "下周气温开始升温。",
+          "pinyin": "Xiàzhōu qìwēn kāishǐ shēngwēn.",
+          "vi": "Tuần sau trời ấm lên.",
+          "en": "It warms up next week."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.wennuan",
+      "conceptId": "zh-wennuan",
+      "hanzi": "温暖",
+      "pinyin": "wēnnuǎn",
+      "hanViet": "ôn noãn",
+      "vi": "ấm áp",
+      "en": "warm",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "南方的冬天很温暖。",
+          "pinyin": "Nánfāng de dōngtiān hěn wēnnuǎn.",
+          "vi": "Mùa đông miền Nam ấm.",
+          "en": "Southern winters are mild."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shi-8",
+      "conceptId": "zh-shi-8",
+      "hanzi": "湿",
+      "pinyin": "shī",
+      "hanViet": "thấp",
+      "vi": "ướt",
+      "en": "wet, damp",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的衣服都湿了。",
+          "pinyin": "Wǒ de yīfu dōu shī le.",
+          "vi": "Áo tôi ướt hết.",
+          "en": "My clothes are soaked."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shai",
+      "conceptId": "zh-shai",
+      "hanzi": "晒",
+      "pinyin": "shài",
+      "hanViet": "sái",
+      "vi": "phơi nắng",
+      "en": "to sun, dry in the sun",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天太阳好，可以晒被子。",
+          "pinyin": "Jīntiān tàiyang hǎo, kěyǐ shài bèizi.",
+          "vi": "Nắng đẹp, phơi chăn được.",
+          "en": "A good day to air the quilts."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.guangxian",
+      "conceptId": "zh-guangxian",
+      "hanzi": "光线",
+      "pinyin": "guāngxiàn",
+      "hanViet": "quang tuyến",
+      "vi": "tia sáng, ánh sáng",
+      "en": "light",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个房间光线不好。",
+          "pinyin": "Zhè ge fángjiān guāngxiàn bù hǎo.",
+          "vi": "Phòng này thiếu sáng.",
+          "en": "This room is poorly lit."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tiankong",
+      "conceptId": "zh-tiankong",
+      "hanzi": "天空",
+      "pinyin": "tiānkōng",
+      "hanViet": "thiên không",
+      "vi": "bầu trời",
+      "en": "sky",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "天空蓝蓝的。",
+          "pinyin": "Tiānkōng lán lán de.",
+          "vi": "Trời xanh biếc.",
+          "en": "The sky is bright blue."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tianshang",
+      "conceptId": "zh-tianshang",
+      "hanzi": "天上",
+      "pinyin": "tiānshàng",
+      "hanViet": "thiên thượng",
+      "vi": "trên trời",
+      "en": "in the sky",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "天上没有一朵云。",
+          "pinyin": "Tiānshàng méiyǒu yì duǒ yún.",
+          "vi": "Trời không gợn mây.",
+          "en": "There isn't a cloud in the sky."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.kongzhong",
+      "conceptId": "zh-kongzhong",
+      "hanzi": "空中",
+      "pinyin": "kōngzhōng",
+      "hanViet": "không trung",
+      "vi": "trên không",
+      "en": "in the air",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "气球在空中飞。",
+          "pinyin": "Qìqiú zài kōngzhōng fēi.",
+          "vi": "Bóng bay trên không.",
+          "en": "The balloon floats in the air."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.qiqiu",
+      "conceptId": "zh-qiqiu",
+      "hanzi": "气球",
+      "pinyin": "qìqiú",
+      "hanViet": "khí cầu",
+      "vi": "bóng bay",
+      "en": "balloon",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "孩子手里拿着气球。",
+          "pinyin": "Háizi shǒulǐ ná zhe qìqiú.",
+          "vi": "Bé cầm bóng bay.",
+          "en": "The child is holding a balloon."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.heliu",
+      "conceptId": "zh-heliu",
+      "hanzi": "河流",
+      "pinyin": "héliú",
+      "hanViet": "hà lưu",
+      "vi": "sông ngòi",
+      "en": "river",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这条河流很长。",
+          "pinyin": "Zhè tiáo héliú hěn cháng.",
+          "vi": "Con sông này dài.",
+          "en": "This river is long."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.hu",
+      "conceptId": "zh-hu",
+      "hanzi": "湖",
+      "pinyin": "hú",
+      "hanViet": "hồ",
+      "vi": "cái hồ",
+      "en": "lake",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公园里有一个美丽的湖。",
+          "pinyin": "Gōngyuán lǐ yǒu yí gè měilì de hú.",
+          "vi": "Công viên có hồ đẹp.",
+          "en": "There is a lovely lake in the park."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shanqu",
+      "conceptId": "zh-shanqu",
+      "hanzi": "山区",
+      "pinyin": "shānqū",
+      "hanViet": "sơn khu",
+      "vi": "vùng núi",
+      "en": "mountain area",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "山区的空气很新鲜。",
+          "pinyin": "Shānqū de kōngqì hěn xīnxiān.",
+          "vi": "Không khí vùng núi trong lành.",
+          "en": "Mountain air is fresh."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shamo",
+      "conceptId": "zh-shamo",
+      "hanzi": "沙漠",
+      "pinyin": "shāmò",
+      "hanViet": "sa mạc",
+      "vi": "sa mạc",
+      "en": "desert",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "沙漠里很少下雨。",
+          "pinyin": "Shāmò lǐ hěn shǎo xiàyǔ.",
+          "vi": "Sa mạc ít mưa.",
+          "en": "It rarely rains in the desert."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shazi",
+      "conceptId": "zh-shazi",
+      "hanzi": "沙子",
+      "pinyin": "shāzi",
+      "hanViet": "sa tử",
+      "vi": "cát",
+      "en": "sand",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "孩子们在玩沙子。",
+          "pinyin": "Háizi men zài wán shāzi.",
+          "vi": "Trẻ con nghịch cát.",
+          "en": "The children are playing with sand."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shitou",
+      "conceptId": "zh-shitou",
+      "hanzi": "石头",
+      "pinyin": "shítou",
+      "hanViet": "thạch đầu",
+      "vi": "đá",
+      "en": "stone",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "河边有很多石头。",
+          "pinyin": "Hé biān yǒu hěn duō shítou.",
+          "vi": "Bờ sông nhiều đá.",
+          "en": "There are many stones by the river."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tudi",
+      "conceptId": "zh-tudi",
+      "hanzi": "土地",
+      "pinyin": "tǔdì",
+      "hanViet": "thổ địa",
+      "vi": "đất đai",
+      "en": "land",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "农民爱自己的土地。",
+          "pinyin": "Nóngmín ài zìjǐ de tǔdì.",
+          "vi": "Nông dân yêu đất mình.",
+          "en": "Farmers love their land."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.ludi",
+      "conceptId": "zh-ludi",
+      "hanzi": "陆地",
+      "pinyin": "lùdì",
+      "hanViet": "lục địa",
+      "vi": "đất liền",
+      "en": "dry land",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "船终于靠近了陆地。",
+          "pinyin": "Chuán zhōngyú kàojìn le lùdì.",
+          "vi": "Tàu cuối cùng cũng gần bờ.",
+          "en": "At last the ship neared land."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dong-5",
+      "conceptId": "zh-dong-5",
+      "hanzi": "洞",
+      "pinyin": "dòng",
+      "hanViet": "động",
+      "vi": "hang, lỗ",
+      "en": "hole, cave",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "墙上有一个洞。",
+          "pinyin": "Qiáng shàng yǒu yí gè dòng.",
+          "vi": "Tường có cái lỗ.",
+          "en": "There is a hole in the wall."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.huangjin",
+      "conceptId": "zh-huangjin",
+      "hanzi": "黄金",
+      "pinyin": "huángjīn",
+      "hanViet": "hoàng kim",
+      "vi": "vàng",
+      "en": "gold",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "黄金的价格上涨了。",
+          "pinyin": "Huángjīn de jiàgé shàngzhǎng le.",
+          "vi": "Giá vàng tăng.",
+          "en": "The price of gold has risen."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.qiyou",
+      "conceptId": "zh-qiyou",
+      "hanzi": "汽油",
+      "pinyin": "qìyóu",
+      "hanViet": "khí du",
+      "vi": "xăng",
+      "en": "petrol",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "汽车没有汽油了。",
+          "pinyin": "Qìchē méiyǒu qìyóu le.",
+          "vi": "Xe hết xăng.",
+          "en": "The car is out of petrol."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.ziyuan",
+      "conceptId": "zh-ziyuan",
+      "hanzi": "资源",
+      "pinyin": "zīyuán",
+      "hanViet": "tư nguyên",
+      "vi": "tài nguyên",
+      "en": "resources",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个地区资源丰富。",
+          "pinyin": "Zhè ge dìqū zīyuán fēngfù.",
+          "vi": "Vùng này giàu tài nguyên.",
+          "en": "The region is rich in resources."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.wuzhi",
+      "conceptId": "zh-wuzhi",
+      "hanzi": "物质",
+      "pinyin": "wùzhì",
+      "hanViet": "vật chất",
+      "vi": "vật chất",
+      "en": "matter, material",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "有些物质对环境有害。",
+          "pinyin": "Yǒuxiē wùzhì duì huánjìng yǒuhài.",
+          "vi": "Một số chất hại môi trường.",
+          "en": "Some substances harm the environment."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.huishou",
+      "conceptId": "zh-huishou",
+      "hanzi": "回收",
+      "pinyin": "huíshōu",
+      "hanViet": "hồi thu",
+      "vi": "thu hồi, tái chế",
+      "en": "to recycle",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "旧电池应该回收。",
+          "pinyin": "Jiù diànchí yīnggāi huíshōu.",
+          "vi": "Pin cũ nên thu hồi.",
+          "en": "Old batteries should be recycled."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.fenlei",
+      "conceptId": "zh-fenlei",
+      "hanzi": "分类",
+      "pinyin": "fēnlèi",
+      "hanViet": "phân loại",
+      "vi": "phân loại",
+      "en": "to sort",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "垃圾要分类。",
+          "pinyin": "Lājī yào fēnlèi.",
+          "vi": "Rác phải phân loại.",
+          "en": "Rubbish must be sorted."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.pohuai",
+      "conceptId": "zh-pohuai",
+      "hanzi": "破坏",
+      "pinyin": "pòhuài",
+      "hanViet": "phá hoại",
+      "vi": "phá hoại",
+      "en": "to destroy",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "不要破坏自然环境。",
+          "pinyin": "Búyào pòhuài zìrán huánjìng.",
+          "vi": "Đừng phá hoại thiên nhiên.",
+          "en": "Don't damage nature."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.weihai",
+      "conceptId": "zh-weihai",
+      "hanzi": "危害",
+      "pinyin": "wēihài",
+      "hanViet": "nguy hại",
+      "vi": "gây hại",
+      "en": "to endanger",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "污染危害健康。",
+          "pinyin": "Wūrǎn wēihài jiànkāng.",
+          "vi": "Ô nhiễm hại sức khỏe.",
+          "en": "Pollution endangers health."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.sunhai",
+      "conceptId": "zh-sunhai",
+      "hanzi": "损害",
+      "pinyin": "sǔnhài",
+      "hanViet": "tổn hại",
+      "vi": "làm tổn hại",
+      "en": "to damage",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "暴雨损害了很多房屋。",
+          "pinyin": "Bàoyǔ sǔnhài le hěn duō fángwū.",
+          "vi": "Mưa lũ làm hư nhiều nhà.",
+          "en": "The storm damaged many homes."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.fangwu",
+      "conceptId": "zh-fangwu",
+      "hanzi": "房屋",
+      "pinyin": "fángwū",
+      "hanViet": "phòng ốc",
+      "vi": "nhà cửa",
+      "en": "houses",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "地震以后很多房屋倒了。",
+          "pinyin": "Dìzhèn yǐhòu hěn duō fángwū dǎo le.",
+          "vi": "Sau động đất nhiều nhà đổ.",
+          "en": "Many houses fell in the quake."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.weixie",
+      "conceptId": "zh-weixie",
+      "hanzi": "威胁",
+      "pinyin": "wēixié",
+      "hanViet": "uy hiếp",
+      "vi": "đe dọa",
+      "en": "to threaten",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "污染威胁着人类的健康。",
+          "pinyin": "Wūrǎn wēixié zhe rénlèi de jiànkāng.",
+          "vi": "Ô nhiễm đe dọa sức khỏe con người.",
+          "en": "Pollution threatens human health."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.cuoshi",
+      "conceptId": "zh-cuoshi",
+      "hanzi": "措施",
+      "pinyin": "cuòshī",
+      "hanViet": "thố thi",
+      "vi": "biện pháp",
+      "en": "measure",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "政府采取了保护措施。",
+          "pinyin": "Zhèngfǔ cǎiqǔ le bǎohù cuòshī.",
+          "vi": "Chính phủ đã có biện pháp bảo vệ.",
+          "en": "The government has taken protective measures."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.gaishan",
+      "conceptId": "zh-gaishan",
+      "hanzi": "改善",
+      "pinyin": "gǎishàn",
+      "hanViet": "cải thiện",
+      "vi": "cải thiện",
+      "en": "to improve",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这几年环境改善了很多。",
+          "pinyin": "Zhè jǐ nián huánjìng gǎishàn le hěn duō.",
+          "vi": "Mấy năm nay môi trường tốt lên nhiều.",
+          "en": "The environment has improved a lot."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jiesheng",
+      "conceptId": "zh-jiesheng",
+      "hanzi": "节省",
+      "pinyin": "jiéshěng",
+      "hanViet": "tiết tỉnh",
+      "vi": "tiết kiệm",
+      "en": "to save",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们要节省用水。",
+          "pinyin": "Wǒmen yào jiéshěng yòng shuǐ.",
+          "vi": "Ta phải tiết kiệm nước.",
+          "en": "We must save water."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk5.g.suizhe-",
+      "title": {
+        "vi": "受…影响",
+        "en": "affected by"
+      },
+      "pattern": "受 + N + (的)影响",
+      "explain": {
+        "vi": "\"Chịu ảnh hưởng của\".",
+        "en": "Under the influence of."
+      },
+      "examples": [
+        {
+          "text": "受暴雨影响，列车停运了。",
+          "pinyin": "Shòu bàoyǔ yǐngxiǎng, lièchē tíng yùn le.",
+          "vi": "Do mưa to, tàu ngừng chạy.",
+          "en": "Trains stopped because of the downpour."
+        },
+        {
+          "text": "受天气影响，水果涨价了。",
+          "pinyin": "Shòu tiānqì yǐngxiǎng, shuǐguǒ zhǎngjià le.",
+          "vi": "Do thời tiết, hoa quả tăng giá.",
+          "en": "Weather has pushed up fruit prices."
+        },
+        {
+          "text": "受父亲影响，他喜欢地理。",
+          "pinyin": "Shòu fùqīn yǐngxiǎng, tā xǐhuan dìlǐ.",
+          "vi": "Chịu ảnh hưởng của bố, cậu thích địa lý.",
+          "en": "Thanks to his father's influence he likes geography."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "大雾影响，航班推迟了。",
+          "answer": "受",
+          "options": [
+            "受",
+            "让",
+            "对"
+          ],
+          "vi": "Do sương mù, chuyến bay hoãn.",
+          "en": "Fog delayed the flight."
+        },
+        {
+          "type": "cloze",
+          "before": "受地震",
+          "after": "，很多房屋坏了。",
+          "answer": "影响",
+          "options": [
+            "影响",
+            "反应",
+            "响声的"
+          ],
+          "vi": "Động đất làm hỏng nhiều nhà.",
+          "en": "The quake damaged many homes."
+        },
+        {
+          "type": "cloze",
+          "before": "受气温升高的影响，花开得很",
+          "after": "。",
+          "answer": "早",
+          "options": [
+            "早",
+            "迟到",
+            "快要"
+          ],
+          "vi": "Trời ấm, hoa nở sớm.",
+          "en": "With warmer weather the flowers came early."
+        },
+        {
+          "type": "order",
+          "text": "受天气影响，今天的比赛取消了。",
+          "vi": "Do thời tiết, trận hôm nay hủy.",
+          "en": "Today's match was called off due to weather."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.budan-fan",
+      "title": {
+        "vi": "不但不/没…反而…",
+        "en": "not only not… but instead"
+      },
+      "pattern": "不但不 A，反而 B",
+      "explain": {
+        "vi": "\"Không những không… mà trái lại…\".",
+        "en": "Quite the opposite happens."
+      },
+      "examples": [
+        {
+          "text": "雨不但没停，反而更大了。",
+          "pinyin": "Yǔ búdàn méi tíng, fǎn’ér gèng dà le.",
+          "vi": "Mưa không tạnh mà còn to hơn.",
+          "en": "Far from stopping, the rain got heavier."
+        },
+        {
+          "text": "他不但不节省，反而浪费。",
+          "pinyin": "Tā búdàn bù jiéshěng, fǎn’ér làngfèi.",
+          "vi": "Anh không tiết kiệm mà còn lãng phí.",
+          "en": "Instead of saving, he wastes."
+        },
+        {
+          "text": "环境不但没改善，反而更差了。",
+          "pinyin": "Huánjìng búdàn méi gǎishàn, fǎn’ér gèng chà le.",
+          "vi": "Môi trường không khá lên mà còn tệ đi.",
+          "en": "The environment has got worse, not better."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "天气不但没升温，",
+          "after": "更冷了。",
+          "answer": "反而",
+          "options": [
+            "反而",
+            "反正",
+            "反对"
+          ],
+          "vi": "Trời không ấm lên mà lạnh thêm.",
+          "en": "Instead of warming, it got colder."
+        },
+        {
+          "type": "cloze",
+          "before": "他",
+          "after": "不帮忙，反而添麻烦。",
+          "answer": "不但",
+          "options": [
+            "不但",
+            "不然",
+            "不如"
+          ],
+          "vi": "Anh không giúp còn gây phiền.",
+          "en": "He not only fails to help but makes trouble."
+        },
+        {
+          "type": "cloze",
+          "before": "吃了药，不但没好，反而更",
+          "after": "了。",
+          "answer": "严重",
+          "options": [
+            "严重",
+            "重要了",
+            "尊重"
+          ],
+          "vi": "Uống thuốc không đỡ còn nặng hơn.",
+          "en": "The medicine made it worse."
+        },
+        {
+          "type": "order",
+          "text": "问题不但没解决，反而更多了。",
+          "vi": "Vấn đề chưa xong mà còn thêm.",
+          "en": "The problems multiplied instead of being solved."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.caiqu",
+      "title": {
+        "vi": "采取…措施",
+        "en": "to take measures"
+      },
+      "pattern": "采取 + (有效)措施 + 来 + V",
+      "explain": {
+        "vi": "采取 đi với 措施、办法、行动.",
+        "en": "The set phrase for taking action."
+      },
+      "examples": [
+        {
+          "text": "我们必须采取措施保护水资源。",
+          "pinyin": "Wǒmen bìxū cǎiqǔ cuòshī bǎohù shuǐ zīyuán.",
+          "vi": "Ta phải có biện pháp bảo vệ nguồn nước.",
+          "en": "We must take steps to protect water."
+        },
+        {
+          "text": "政府采取措施减少污染。",
+          "pinyin": "Zhèngfǔ cǎiqǔ cuòshī jiǎnshǎo wūrǎn.",
+          "vi": "Chính phủ có biện pháp giảm ô nhiễm.",
+          "en": "The government acted to cut pollution."
+        },
+        {
+          "text": "学校采取了安全措施。",
+          "pinyin": "Xuéxiào cǎiqǔ le ānquán cuòshī.",
+          "vi": "Trường đã áp dụng biện pháp an toàn.",
+          "en": "The school took safety measures."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "各地应该",
+          "after": "措施预防火灾。",
+          "answer": "采取",
+          "options": [
+            "采取",
+            "采访",
+            "彩色"
+          ],
+          "vi": "Các nơi nên có biện pháp phòng cháy.",
+          "en": "Every area should act to prevent fires."
+        },
+        {
+          "type": "cloze",
+          "before": "这些",
+          "after": "很有效果。",
+          "answer": "措施",
+          "options": [
+            "措施",
+            "错事",
+            "错误"
+          ],
+          "vi": "Biện pháp này hiệu quả.",
+          "en": "These measures work well."
+        },
+        {
+          "type": "cloze",
+          "before": "采取行动",
+          "after": "，情况改善了。",
+          "answer": "以后",
+          "options": [
+            "以后",
+            "以及",
+            "以免"
+          ],
+          "vi": "Hành động xong, tình hình khá lên.",
+          "en": "Things improved after action was taken."
+        },
+        {
+          "type": "order",
+          "text": "我们要马上采取措施。",
+          "vi": "Ta phải có biện pháp ngay.",
+          "en": "We must act at once."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk5.r.baoyu",
+      "title": {
+        "vi": "暴雨以后",
+        "en": "After the downpour"
+      },
+      "lines": [
+        {
+          "text": "昨天晚上，我们这个地区下了一场暴雨。",
+          "pinyin": "Zuótiān wǎnshang, wǒmen zhè ge dìqū xià le yì chǎng bàoyǔ.",
+          "vi": "Tối qua vùng tôi mưa một trận lớn.",
+          "en": "Last night a downpour hit our area."
+        },
+        {
+          "text": "受暴雨影响，很多房屋进了水，列车也停了。",
+          "pinyin": "Shòu bàoyǔ yǐngxiǎng, hěn duō fángwū jìn le shuǐ, lièchē yě tíng le.",
+          "vi": "Do mưa, nhiều nhà bị ngập, tàu cũng ngừng.",
+          "en": "Many homes flooded and trains stopped."
+        },
+        {
+          "text": "社区马上采取措施，帮助老人离开危险的地方。",
+          "pinyin": "Shèqū mǎshàng cǎiqǔ cuòshī, bāngzhù lǎorén líkāi wēixiǎn de dìfāng.",
+          "vi": "Khu phố lập tức hành động, giúp người già rời chỗ nguy hiểm.",
+          "en": "The community acted at once, moving the elderly to safety."
+        },
+        {
+          "text": "大家希望以后能更好地预防这样的情况。",
+          "pinyin": "Dàjiā xīwàng yǐhòu néng gèng hǎo dì yùfáng zhèyàng de qíngkuàng.",
+          "vi": "Ai cũng mong sau này phòng ngừa tốt hơn.",
+          "en": "Everyone hopes such things can be better prevented."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Điều gì xảy ra?",
+            "en": "What happened?"
+          },
+          "options": [
+            {
+              "vi": "Mưa lớn gây ngập",
+              "en": "Floods after heavy rain"
+            },
+            {
+              "vi": "Động đất",
+              "en": "An earthquake"
+            },
+            {
+              "vi": "Hạn hán",
+              "en": "A drought"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Khu phố làm gì?",
+            "en": "What did the community do?"
+          },
+          "options": [
+            {
+              "vi": "Giúp người già rời đi",
+              "en": "Moved the elderly"
+            },
+            {
+              "vi": "Đợi trời tạnh",
+              "en": "Waited it out"
+            },
+            {
+              "vi": "Đóng ga",
+              "en": "Shut the station"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

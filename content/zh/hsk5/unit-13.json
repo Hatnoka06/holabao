@@ -1,0 +1,1214 @@
+{
+  "id": "zh.hsk5.u13",
+  "lang": "zh",
+  "level": 5,
+  "unit": 13,
+  "title": {
+    "vi": "Thể thao và thi đấu",
+    "en": "Sport and competition"
+  },
+  "words": [
+    {
+      "id": "zh.hsk5.caipan",
+      "conceptId": "zh-caipan",
+      "hanzi": "裁判",
+      "pinyin": "cáipàn",
+      "hanViet": "tài phán",
+      "vi": "trọng tài",
+      "en": "referee",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "裁判吹了哨子。",
+          "pinyin": "Cáipàn chuīle shào zǐ.",
+          "vi": "Trọng tài thổi còi.",
+          "en": "The referee blew the whistle."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.guanjun",
+      "conceptId": "zh-guanjun",
+      "hanzi": "冠军",
+      "pinyin": "guànjūn",
+      "hanViet": "quán quân",
+      "vi": "quán quân",
+      "en": "champion",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他得了游泳冠军。",
+          "pinyin": "Tā déle yóuyǒng guànjūn.",
+          "vi": "Anh đoạt chức vô địch bơi.",
+          "en": "He won the swimming title."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.juesai",
+      "conceptId": "zh-juesai",
+      "hanzi": "决赛",
+      "pinyin": "juésài",
+      "hanViet": "quyết tái",
+      "vi": "chung kết",
+      "en": "final",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们班进了决赛。",
+          "pinyin": "Wǒmen bān jìn le juésài.",
+          "vi": "Lớp tôi vào chung kết.",
+          "en": "Our class reached the final."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.bifen",
+      "conceptId": "zh-bifen",
+      "hanzi": "比分",
+      "pinyin": "bǐfēn",
+      "hanViet": "tỷ phân",
+      "vi": "tỷ số",
+      "en": "score",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "现在的比分是二比一。",
+          "pinyin": "Xiànzài de bǐfēn shì èr bǐ yī.",
+          "vi": "Tỷ số hiện là hai một.",
+          "en": "The score is two to one."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.sheng-4",
+      "conceptId": "zh-sheng-4",
+      "hanzi": "胜",
+      "pinyin": "shèng",
+      "hanViet": "thắng",
+      "vi": "thắng",
+      "en": "to win",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们队以三比零胜了。",
+          "pinyin": "Wǒmen duì yǐ sān bǐ líng shèng le.",
+          "vi": "Đội ta thắng ba không.",
+          "en": "Our side won three nil."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.saichang",
+      "conceptId": "zh-saichang",
+      "hanzi": "赛场",
+      "pinyin": "sàichǎng",
+      "hanViet": "tái trường",
+      "vi": "sân thi đấu",
+      "en": "arena",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "运动员走进了赛场。",
+          "pinyin": "Yùndòngyuán zǒujìn le sàichǎng.",
+          "vi": "Vận động viên bước vào sân.",
+          "en": "The athletes entered the arena."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.paodao",
+      "conceptId": "zh-paodao",
+      "hanzi": "跑道",
+      "pinyin": "pǎodào",
+      "hanViet": "bào đạo",
+      "vi": "đường chạy",
+      "en": "running track",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他在跑道上练习。",
+          "pinyin": "Tā zài pǎodào shàng liànxí.",
+          "vi": "Anh tập trên đường chạy.",
+          "en": "He is training on the track."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tiaogao",
+      "conceptId": "zh-tiaogao",
+      "hanzi": "跳高",
+      "pinyin": "tiàogāo",
+      "hanViet": "khiêu cao",
+      "vi": "nhảy cao",
+      "en": "high jump",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她参加了跳高比赛。",
+          "pinyin": "Tā cānjiā le tiàogāo bǐsài.",
+          "vi": "Cô thi nhảy cao.",
+          "en": "She entered the high jump."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tiaoyuan",
+      "conceptId": "zh-tiaoyuan",
+      "hanzi": "跳远",
+      "pinyin": "tiàoyuǎn",
+      "hanViet": "khiêu viễn",
+      "vi": "nhảy xa",
+      "en": "long jump",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "弟弟跳远得了第一。",
+          "pinyin": "Dìdi tiàoyuǎn déle dìyī.",
+          "vi": "Em trai nhất môn nhảy xa.",
+          "en": "My brother won the long jump."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.duiwu",
+      "conceptId": "zh-duiwu",
+      "hanzi": "队伍",
+      "pinyin": "duìwǔ",
+      "hanViet": "đội ngũ",
+      "vi": "hàng ngũ, đội",
+      "en": "ranks, team",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "队伍排得很整齐。",
+          "pinyin": "Duìwǔ pái de hěn zhěngqí.",
+          "vi": "Hàng ngũ ngay ngắn.",
+          "en": "The ranks are neat."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tuandui",
+      "conceptId": "zh-tuandui",
+      "hanzi": "团队",
+      "pinyin": "tuánduì",
+      "hanViet": "đoàn đội",
+      "vi": "tập thể, nhóm",
+      "en": "team",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "团队合作很重要。",
+          "pinyin": "Tuánduì hézuò hěn zhòngyào.",
+          "vi": "Làm việc nhóm quan trọng.",
+          "en": "Teamwork matters."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tuan",
+      "conceptId": "zh-tuan",
+      "hanzi": "团",
+      "pinyin": "tuán",
+      "hanViet": "đoàn",
+      "vi": "đoàn, nhóm",
+      "en": "group, troupe",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他参加了学校的足球团。",
+          "pinyin": "Tā cānjiā le xuéxiào de zúqiú tuán.",
+          "vi": "Cậu vào đội bóng của trường.",
+          "en": "He joined the school football club."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tiaozhan",
+      "conceptId": "zh-tiaozhan",
+      "hanzi": "挑战",
+      "pinyin": "tiǎozhàn",
+      "hanViet": "khiêu chiến",
+      "vi": "thử thách",
+      "en": "challenge",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这对我是一个新挑战。",
+          "pinyin": "Zhè duì wǒ shì yí gè xīn tiǎozhàn.",
+          "vi": "Đây là thử thách mới với tôi.",
+          "en": "This is a new challenge for me."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xunlian",
+      "conceptId": "zh-xunlian",
+      "hanzi": "训练",
+      "pinyin": "xùnliàn",
+      "hanViet": "huấn luyện",
+      "vi": "huấn luyện",
+      "en": "training",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他每天训练三个小时。",
+          "pinyin": "Tā měi tiān xùnliàn sān gè xiǎoshí.",
+          "vi": "Ngày nào anh cũng tập ba tiếng.",
+          "en": "He trains three hours a day."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jineng",
+      "conceptId": "zh-jineng",
+      "hanzi": "技能",
+      "pinyin": "jìnéng",
+      "hanViet": "kỹ năng",
+      "vi": "kỹ năng",
+      "en": "skill",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他掌握了很多运动技能。",
+          "pinyin": "Tā zhǎngwò le hěn duō yùndòng jìnéng.",
+          "vi": "Anh nắm nhiều kỹ năng thể thao.",
+          "en": "He has mastered many sporting skills."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dongshou",
+      "conceptId": "zh-dongshou",
+      "hanzi": "动手",
+      "pinyin": "dòngshǒu",
+      "hanViet": "động thủ",
+      "vi": "bắt tay làm; ra tay",
+      "en": "to set to work",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "大家一起动手打扫赛场。",
+          "pinyin": "Dàjiā yìqǐ dòngshǒu dǎsǎo sàichǎng.",
+          "vi": "Mọi người cùng bắt tay dọn sân.",
+          "en": "Everyone pitched in to clean the ground."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.pin",
+      "conceptId": "zh-pin",
+      "hanzi": "拼",
+      "pinyin": "pīn",
+      "hanViet": "bính",
+      "vi": "ghép; liều sức",
+      "en": "to put together; to go all out",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们在比赛中拼到最后。",
+          "pinyin": "Tāmen zài bǐsài zhōng pīn dào zuìhòu.",
+          "vi": "Họ thi đấu hết mình đến phút cuối.",
+          "en": "They fought to the very end."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zheng-4",
+      "conceptId": "zh-zheng-4",
+      "hanzi": "争",
+      "pinyin": "zhēng",
+      "hanViet": "tranh",
+      "vi": "tranh giành",
+      "en": "to contend",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "两个队都在争第一。",
+          "pinyin": "Liǎng gè duì dōu zài zhēng dìyī.",
+          "vi": "Hai đội cùng tranh ngôi đầu.",
+          "en": "Both teams are after first place."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhengqu",
+      "conceptId": "zh-zhengqu",
+      "hanzi": "争取",
+      "pinyin": "zhēngqǔ",
+      "hanViet": "tranh thủ",
+      "vi": "cố giành",
+      "en": "to strive for",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们要争取好成绩。",
+          "pinyin": "Wǒmen yào zhēngqǔ hǎo chéngjì.",
+          "vi": "Ta phải cố giành kết quả tốt.",
+          "en": "Let's go for a good result."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.fendou",
+      "conceptId": "zh-fendou",
+      "hanzi": "奋斗",
+      "pinyin": "fèndòu",
+      "hanViet": "phấn đấu",
+      "vi": "phấn đấu",
+      "en": "to struggle, strive",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他为理想奋斗了多年。",
+          "pinyin": "Tā wèi lǐxiǎng fèndòu le duōnián.",
+          "vi": "Anh phấn đấu vì lý tưởng nhiều năm.",
+          "en": "He strove for years for his dream."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chuse",
+      "conceptId": "zh-chuse",
+      "hanzi": "出色",
+      "pinyin": "chūsè",
+      "hanViet": "xuất sắc",
+      "vi": "xuất sắc",
+      "en": "outstanding",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她在比赛中表现出色。",
+          "pinyin": "Tā zài bǐsài zhōng biǎoxiàn chūsè.",
+          "vi": "Cô thể hiện xuất sắc.",
+          "en": "She performed outstandingly."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.qiangda",
+      "conceptId": "zh-qiangda",
+      "hanzi": "强大",
+      "pinyin": "qiángdà",
+      "hanViet": "cường đại",
+      "vi": "hùng mạnh",
+      "en": "powerful",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "对方是一支强大的队伍。",
+          "pinyin": "Duìfāng shì yì zhī qiángdà de duìwǔ.",
+          "vi": "Đối phương là đội mạnh.",
+          "en": "They are a formidable side."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.qiangdu",
+      "conceptId": "zh-qiangdu",
+      "hanzi": "强度",
+      "pinyin": "qiángdù",
+      "hanViet": "cường độ",
+      "vi": "cường độ",
+      "en": "intensity",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天的训练强度很大。",
+          "pinyin": "Jīntiān de xùnliàn qiángdù hěn dà.",
+          "vi": "Buổi tập hôm nay cường độ cao.",
+          "en": "Today's session was intense."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jilie",
+      "conceptId": "zh-jilie",
+      "hanzi": "激烈",
+      "pinyin": "jīliè",
+      "hanViet": "kích liệt",
+      "vi": "kịch liệt",
+      "en": "fierce",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "比赛非常激烈。",
+          "pinyin": "Bǐsài fēicháng jīliè.",
+          "vi": "Trận đấu quyết liệt.",
+          "en": "The match was fiercely contested."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.fengkuang",
+      "conceptId": "zh-fengkuang",
+      "hanzi": "疯狂",
+      "pinyin": "fēngkuáng",
+      "hanViet": "phong cuồng",
+      "vi": "điên cuồng",
+      "en": "crazy, wild",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "球迷们疯狂地喊着。",
+          "pinyin": "Qiúmí men fēngkuáng dì hǎn zhe.",
+          "vi": "Người hâm mộ hò hét điên cuồng.",
+          "en": "The fans yelled wildly."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.re-ai",
+      "conceptId": "zh-re-ai",
+      "hanzi": "热爱",
+      "pinyin": "rè’ài",
+      "hanViet": "nhiệt ái",
+      "vi": "yêu say mê",
+      "en": "to love ardently",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他热爱运动。",
+          "pinyin": "Tā rè’ài yùndòng.",
+          "vi": "Anh say mê thể thao.",
+          "en": "He loves sport."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jinbu",
+      "conceptId": "zh-jinbu",
+      "hanzi": "进步",
+      "pinyin": "jìnbù",
+      "hanViet": "tiến bộ",
+      "vi": "tiến bộ",
+      "en": "progress",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "最近你进步很大。",
+          "pinyin": "Zuìjìn nǐ jìnbù hěn dà.",
+          "vi": "Dạo này bạn tiến bộ nhiều.",
+          "en": "You have made great progress lately."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jilu",
+      "conceptId": "zh-jilu",
+      "hanzi": "记录",
+      "pinyin": "jìlù",
+      "hanViet": "ký lục",
+      "vi": "ghi chép",
+      "en": "record, notes",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他认真做了记录。",
+          "pinyin": "Tā rènzhēn zuò le jìlù.",
+          "vi": "Anh ghi chép cẩn thận.",
+          "en": "He took careful notes."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jilu-2",
+      "conceptId": "zh-jilu-2",
+      "hanzi": "纪录",
+      "pinyin": "jìlù",
+      "hanViet": "kỷ lục",
+      "vi": "kỷ lục",
+      "en": "(sporting) record",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她打破了世界纪录。",
+          "pinyin": "Tā dǎpò le shìjiè jìlù.",
+          "vi": "Cô phá kỷ lục thế giới.",
+          "en": "She broke the world record."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dapo",
+      "conceptId": "zh-dapo",
+      "hanzi": "打破",
+      "pinyin": "dǎpò",
+      "hanViet": "đả phá",
+      "vi": "phá vỡ",
+      "en": "to break",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他打破了学校的纪录。",
+          "pinyin": "Tā dǎpò le xuéxiào de jìlù.",
+          "vi": "Cậu phá kỷ lục của trường.",
+          "en": "He broke the school record."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chuangzao",
+      "conceptId": "zh-chuangzao",
+      "hanzi": "创造",
+      "pinyin": "chuàngzào",
+      "hanViet": "sáng tạo",
+      "vi": "tạo ra",
+      "en": "to create, set",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们创造了新的成绩。",
+          "pinyin": "Tāmen chuàngzào le xīn de chéngjì.",
+          "vi": "Họ lập thành tích mới.",
+          "en": "They set a new mark."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chengjiu",
+      "conceptId": "zh-chengjiu",
+      "hanzi": "成就",
+      "pinyin": "chéngjiù",
+      "hanViet": "thành tựu",
+      "vi": "thành tựu",
+      "en": "achievement",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他在体育方面很有成就。",
+          "pinyin": "Tā zài tǐyù fāngmiàn hěn yǒu chéngjiù.",
+          "vi": "Anh có nhiều thành tựu thể thao.",
+          "en": "He has achieved much in sport."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chongman",
+      "conceptId": "zh-chongman",
+      "hanzi": "充满",
+      "pinyin": "chōngmǎn",
+      "hanViet": "sung mãn",
+      "vi": "tràn đầy",
+      "en": "to be full of",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "队员们充满信心。",
+          "pinyin": "Duìyuán men chōngmǎn xìnxīn.",
+          "vi": "Đội viên đầy tự tin.",
+          "en": "The players are full of confidence."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chixu",
+      "conceptId": "zh-chixu",
+      "hanzi": "持续",
+      "pinyin": "chíxù",
+      "hanViet": "trì tục",
+      "vi": "kéo dài",
+      "en": "to continue",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "比赛持续了两个小时。",
+          "pinyin": "Bǐsài chíxù le liǎng gè xiǎoshí.",
+          "vi": "Trận đấu kéo dài hai tiếng.",
+          "en": "The match lasted two hours."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chao-2",
+      "conceptId": "zh-chao-2",
+      "hanzi": "超",
+      "pinyin": "chāo",
+      "hanViet": "siêu",
+      "vi": "vượt",
+      "en": "to exceed",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他超过了所有对手。",
+          "pinyin": "Tā chāoguò le suǒyǒu duìshǒu.",
+          "vi": "Anh vượt mọi đối thủ.",
+          "en": "He outpaced all rivals."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chaochu",
+      "conceptId": "zh-chaochu",
+      "hanzi": "超出",
+      "pinyin": "chāochū",
+      "hanViet": "siêu xuất",
+      "vi": "vượt quá",
+      "en": "to go beyond",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "结果超出了我们的想象。",
+          "pinyin": "Jiéguǒ chāochū le wǒmen de xiǎngxiàng.",
+          "vi": "Kết quả vượt ngoài tưởng tượng.",
+          "en": "The result exceeded our imagination."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chaoji",
+      "conceptId": "zh-chaoji",
+      "hanzi": "超级",
+      "pinyin": "chāojí",
+      "hanViet": "siêu cấp",
+      "vi": "siêu",
+      "en": "super",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他是一个超级球迷。",
+          "pinyin": "Tā shì yí gè chāojí qiúmí.",
+          "vi": "Anh là fan bóng cuồng nhiệt.",
+          "en": "He is a super fan."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.buxing-3",
+      "conceptId": "zh-buxing-3",
+      "hanzi": "不幸",
+      "pinyin": "bùxìng",
+      "hanViet": "bất hạnh",
+      "vi": "không may",
+      "en": "unfortunate",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他不幸在比赛中受了伤。",
+          "pinyin": "Tā bùxìng zài bǐsài zhōng shòu le shāng.",
+          "vi": "Không may anh bị thương khi thi đấu.",
+          "en": "Unfortunately he was injured in the match."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xingyun",
+      "conceptId": "zh-xingyun",
+      "hanzi": "幸运",
+      "pinyin": "xìngyùn",
+      "hanViet": "hạnh vận",
+      "vi": "may mắn",
+      "en": "lucky",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们很幸运地赢了。",
+          "pinyin": "Wǒmen hěn xìngyùn dì yíng le.",
+          "vi": "Chúng ta may mắn thắng.",
+          "en": "We were lucky to win."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yunqi",
+      "conceptId": "zh-yunqi",
+      "hanzi": "运气",
+      "pinyin": "yùnqi",
+      "hanViet": "vận khí",
+      "vi": "vận may",
+      "en": "luck",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天运气不好。",
+          "pinyin": "Jīntiān yùnqi bù hǎo.",
+          "vi": "Hôm nay xui.",
+          "en": "Luck was against us today."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.haoyun",
+      "conceptId": "zh-haoyun",
+      "hanzi": "好运",
+      "pinyin": "hǎoyùn",
+      "hanViet": "hảo vận",
+      "vi": "vận may tốt",
+      "en": "good luck",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "祝你好运！",
+          "pinyin": "Zhù nǐ hǎoyùn!",
+          "vi": "Chúc bạn may mắn!",
+          "en": "Good luck!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.fu-5",
+      "conceptId": "zh-fu-5",
+      "hanzi": "扶",
+      "pinyin": "fú",
+      "hanViet": "phù",
+      "vi": "đỡ, dìu",
+      "en": "to support with the hand",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "队友扶他走下赛场。",
+          "pinyin": "Duì yǒu fú tā zǒu xià sàichǎng.",
+          "vi": "Đồng đội dìu anh rời sân.",
+          "en": "A team-mate helped him off."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shuai-2",
+      "conceptId": "zh-shuai-2",
+      "hanzi": "摔",
+      "pinyin": "shuāi",
+      "hanViet": "suất",
+      "vi": "ngã; quăng",
+      "en": "to fall; to throw down",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他跑步时摔了一跤。",
+          "pinyin": "Tā pǎobù shí shuāi le yì jiāo.",
+          "vi": "Anh chạy bị ngã một cú.",
+          "en": "He took a fall while running."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shen-2",
+      "conceptId": "zh-shen-2",
+      "hanzi": "伸",
+      "pinyin": "shēn",
+      "hanViet": "thân",
+      "vi": "duỗi, vươn",
+      "en": "to stretch",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "运动前先伸一伸腿。",
+          "pinyin": "Yùndòng qián xiān shēn yi shēn tuǐ.",
+          "vi": "Trước khi tập duỗi chân đã.",
+          "en": "Stretch your legs before exercising."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk5.g.jinguan",
+      "title": {
+        "vi": "尽管…还是/仍然…",
+        "en": "even though"
+      },
+      "pattern": "尽管 + 事实，还是 + 结果",
+      "explain": {
+        "vi": "\"Mặc dù… vẫn…\", nói sự thật đã có.",
+        "en": "Concession about a real fact."
+      },
+      "examples": [
+        {
+          "text": "尽管下雨，比赛还是照常进行。",
+          "pinyin": "Jǐnguǎn xiàyǔ, bǐsài háishi zhàocháng jìnxíng.",
+          "vi": "Dù mưa, trận đấu vẫn diễn ra.",
+          "en": "Despite the rain, the match went on."
+        },
+        {
+          "text": "尽管受了伤，他还是跑完了。",
+          "pinyin": "Jǐnguǎn shòu le shāng, tā háishi pǎo wánle.",
+          "vi": "Dù bị thương, anh vẫn chạy hết.",
+          "en": "Injured as he was, he finished."
+        },
+        {
+          "text": "尽管对手很强，我们还是赢了。",
+          "pinyin": "Jǐnguǎn duìshǒu hěn qiáng, wǒmen háishi yíng le.",
+          "vi": "Dù đối thủ mạnh, ta vẫn thắng.",
+          "en": "Strong as they were, we won."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "很累，他还是继续训练。",
+          "answer": "尽管",
+          "options": [
+            "尽管",
+            "尽量",
+            "尽快"
+          ],
+          "vi": "Dù mệt anh vẫn tập tiếp.",
+          "en": "Tired as he was, he trained on."
+        },
+        {
+          "type": "cloze",
+          "before": "尽管输了，大家",
+          "after": "很高兴。",
+          "answer": "还是",
+          "options": [
+            "还是",
+            "所以",
+            "因此"
+          ],
+          "vi": "Thua mà ai cũng vui.",
+          "en": "We lost but were still happy."
+        },
+        {
+          "type": "cloze",
+          "before": "尽管天气很热，运动员们仍然",
+          "after": "比赛。",
+          "answer": "认真",
+          "options": [
+            "认真",
+            "认出了",
+            "承认"
+          ],
+          "vi": "Trời nóng, vận động viên vẫn thi đấu nghiêm túc.",
+          "en": "Despite the heat the athletes competed seriously."
+        },
+        {
+          "type": "order",
+          "text": "尽管时间不多，我们还是要试一试。",
+          "vi": "Dù ít thời gian vẫn phải thử.",
+          "en": "Short of time though we are, let's try."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.yi-ge",
+      "title": {
+        "vi": "以…比…/ 以…的成绩",
+        "en": "by a score of"
+      },
+      "pattern": "以 + 比分/成绩 + V",
+      "explain": {
+        "vi": "以 nêu tỷ số hoặc thành tích.",
+        "en": "Stating the score or result."
+      },
+      "examples": [
+        {
+          "text": "他们以两分的优势赢了。",
+          "pinyin": "Tāmen yǐ liǎng fēn de yōushì yíng le.",
+          "vi": "Họ thắng với cách biệt hai điểm.",
+          "en": "They won by two points."
+        },
+        {
+          "text": "她以第一名的成绩进入决赛。",
+          "pinyin": "Tā yǐ dìyī míng de chéngjì jìnrù juésài.",
+          "vi": "Cô vào chung kết với hạng nhất.",
+          "en": "She reached the final in first place."
+        },
+        {
+          "text": "我们队以一比三输了。",
+          "pinyin": "Wǒmen duì yǐ yì bǐ sān shū le.",
+          "vi": "Đội ta thua một ba.",
+          "en": "We lost one to three."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "他",
+          "after": "十秒的成绩打破了纪录。",
+          "answer": "以",
+          "options": [
+            "以",
+            "用着",
+            "把"
+          ],
+          "vi": "Anh phá kỷ lục với mười giây.",
+          "en": "He broke the record with ten seconds."
+        },
+        {
+          "type": "cloze",
+          "before": "主队以二",
+          "after": "零胜了。",
+          "answer": "比",
+          "options": [
+            "比",
+            "和着",
+            "对于"
+          ],
+          "vi": "Đội chủ nhà thắng hai không.",
+          "en": "The home side won two nil."
+        },
+        {
+          "type": "cloze",
+          "before": "她以优秀的成绩",
+          "after": "了。",
+          "answer": "毕业",
+          "options": [
+            "毕业",
+            "结束业",
+            "作业"
+          ],
+          "vi": "Cô tốt nghiệp loại ưu.",
+          "en": "She graduated with distinction."
+        },
+        {
+          "type": "order",
+          "text": "北京队以五分的优势胜了。",
+          "vi": "Đội Bắc Kinh thắng hơn năm điểm.",
+          "en": "Beijing won by five points."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.mian-yu",
+      "title": {
+        "vi": "难免",
+        "en": "hard to avoid"
+      },
+      "pattern": "难免 + (会) + V",
+      "explain": {
+        "vi": "\"Khó tránh khỏi\".",
+        "en": "It's bound to happen."
+      },
+      "examples": [
+        {
+          "text": "第一次比赛，难免紧张。",
+          "pinyin": "Dìyī cì bǐsài, nánmiǎn jǐnzhāng.",
+          "vi": "Lần đầu thi đấu khó tránh hồi hộp.",
+          "en": "A first match is bound to make you nervous."
+        },
+        {
+          "text": "训练强度大，难免会累。",
+          "pinyin": "Xùnliàn qiángdù dà, nánmiǎn huì lèi.",
+          "vi": "Tập nặng khó tránh mệt.",
+          "en": "Hard training is bound to tire you."
+        },
+        {
+          "text": "人难免会犯错误。",
+          "pinyin": "Rén nánmiǎn huì fàn cuòwù.",
+          "vi": "Con người ai chẳng có lúc sai.",
+          "en": "Everyone makes mistakes."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "刚学的时候",
+          "after": "会摔倒。",
+          "answer": "难免",
+          "options": [
+            "难免",
+            "难得",
+            "难忘"
+          ],
+          "vi": "Mới học khó tránh bị ngã.",
+          "en": "Beginners are bound to fall."
+        },
+        {
+          "type": "cloze",
+          "before": "输了比赛，难免",
+          "after": "。",
+          "answer": "难过",
+          "options": [
+            "难过",
+            "难度的",
+            "困难地"
+          ],
+          "vi": "Thua trận khó tránh buồn.",
+          "en": "Losing is bound to hurt."
+        },
+        {
+          "type": "cloze",
+          "before": "工作太多，难免",
+          "after": "出错。",
+          "answer": "会",
+          "options": [
+            "会",
+            "把",
+            "被"
+          ],
+          "vi": "Việc nhiều khó tránh sai.",
+          "en": "With so much work, errors will happen."
+        },
+        {
+          "type": "order",
+          "text": "年轻人难免缺少经验。",
+          "vi": "Người trẻ khó tránh thiếu kinh nghiệm.",
+          "en": "The young are bound to lack experience."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk5.r.juesai",
+      "title": {
+        "vi": "决赛那一天",
+        "en": "The day of the final"
+      },
+      "lines": [
+        {
+          "text": "上个月，我们学校的足球队进了决赛。",
+          "pinyin": "Shànggèyuè, wǒmen xuéxiào de zúqiú duì jìn le juésài.",
+          "vi": "Tháng trước đội bóng trường tôi vào chung kết.",
+          "en": "Last month our school team reached the final."
+        },
+        {
+          "text": "对手很强大，比赛非常激烈。",
+          "pinyin": "Duìshǒu hěn qiángdà, bǐsài fēicháng jīliè.",
+          "vi": "Đối thủ mạnh, trận đấu quyết liệt.",
+          "en": "The opponents were strong and the match was fierce."
+        },
+        {
+          "text": "尽管队长摔了一跤，他还是坚持到最后。",
+          "pinyin": "Jǐnguǎn duìzhǎng shuāi le yì jiāo, tā háishi jiānchí dào zuìhòu.",
+          "vi": "Dù đội trưởng ngã một cú, anh vẫn trụ đến cuối.",
+          "en": "Although the captain took a fall, he played to the end."
+        },
+        {
+          "text": "最后我们以二比一赢了，大家疯狂地欢呼。",
+          "pinyin": "Zuìhòu wǒmen yǐ èr bǐ yì yíng le, dàjiā fēngkuáng dì huānhū.",
+          "vi": "Cuối cùng ta thắng hai một, mọi người reo hò cuồng nhiệt.",
+          "en": "We won two to one and everyone cheered wildly."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Tỷ số chung cuộc?",
+            "en": "The final score?"
+          },
+          "options": [
+            {
+              "vi": "Hai một",
+              "en": "Two to one"
+            },
+            {
+              "vi": "Ba không",
+              "en": "Three nil"
+            },
+            {
+              "vi": "Hòa",
+              "en": "A draw"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Đội trưởng làm gì sau khi ngã?",
+            "en": "After falling the captain…"
+          },
+          "options": [
+            {
+              "vi": "Chơi đến cuối",
+              "en": "Played on"
+            },
+            {
+              "vi": "Rời sân",
+              "en": "Left the pitch"
+            },
+            {
+              "vi": "Làm trọng tài",
+              "en": "Became referee"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

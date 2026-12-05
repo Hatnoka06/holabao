@@ -1,0 +1,1214 @@
+{
+  "id": "zh.hsk5.u16",
+  "lang": "zh",
+  "level": 5,
+  "unit": 16,
+  "title": {
+    "vi": "Xã hội, pháp luật và trật tự",
+    "en": "Society, law and order"
+  },
+  "words": [
+    {
+      "id": "zh.hsk5.fayuan",
+      "conceptId": "zh-fayuan",
+      "hanzi": "法院",
+      "pinyin": "fǎyuàn",
+      "hanViet": "pháp viện",
+      "vi": "tòa án",
+      "en": "court",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他在法院工作。",
+          "pinyin": "Tā zài fǎyuàn gōngzuò.",
+          "vi": "Anh làm ở tòa án.",
+          "en": "He works at the court."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.hefa",
+      "conceptId": "zh-hefa",
+      "hanzi": "合法",
+      "pinyin": "héfǎ",
+      "hanViet": "hợp pháp",
+      "vi": "hợp pháp",
+      "en": "legal",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这样做是合法的。",
+          "pinyin": "Zhèyàng zuò shì héfǎ de.",
+          "vi": "Làm vậy là hợp pháp.",
+          "en": "Doing this is legal."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.weifa",
+      "conceptId": "zh-weifa",
+      "hanzi": "违法",
+      "pinyin": "wéifǎ",
+      "hanViet": "vi pháp",
+      "vi": "phạm pháp",
+      "en": "illegal",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "超速是违法行为。",
+          "pinyin": "Chāosù shì wéifǎ xíngwéi.",
+          "vi": "Chạy quá tốc độ là phạm luật.",
+          "en": "Speeding is against the law."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.weifan",
+      "conceptId": "zh-weifan",
+      "hanzi": "违反",
+      "pinyin": "wéifǎn",
+      "hanViet": "vi phản",
+      "vi": "vi phạm",
+      "en": "to violate",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他违反了交通规则。",
+          "pinyin": "Tā wéifǎn le jiāotōng guīzé.",
+          "vi": "Anh vi phạm luật giao thông.",
+          "en": "He broke the traffic rules."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.guize",
+      "conceptId": "zh-guize",
+      "hanzi": "规则",
+      "pinyin": "guīzé",
+      "hanViet": "quy tắc",
+      "vi": "quy tắc",
+      "en": "rule",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "比赛以前要了解规则。",
+          "pinyin": "Bǐsài yǐqián yào liǎojiě guīzé.",
+          "vi": "Thi đấu phải hiểu luật trước.",
+          "en": "Learn the rules before competing."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.guilu",
+      "conceptId": "zh-guilu",
+      "hanzi": "规律",
+      "pinyin": "guīlǜ",
+      "hanViet": "quy luật",
+      "vi": "quy luật",
+      "en": "law, regularity",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的生活很有规律。",
+          "pinyin": "Tā de shēnghuó hěn yǒu guīlǜ.",
+          "vi": "Anh sống điều độ.",
+          "en": "He leads a very regular life."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhidu",
+      "conceptId": "zh-zhidu",
+      "hanzi": "制度",
+      "pinyin": "zhìdù",
+      "hanViet": "chế độ",
+      "vi": "chế độ",
+      "en": "system",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公司有严格的管理制度。",
+          "pinyin": "Gōngsī yǒu yángé de guǎnlǐ zhìdù.",
+          "vi": "Công ty có chế độ quản lý nghiêm.",
+          "en": "The firm has a strict management system."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhiding",
+      "conceptId": "zh-zhiding",
+      "hanzi": "制定",
+      "pinyin": "zhìdìng",
+      "hanViet": "chế định",
+      "vi": "định ra",
+      "en": "to draw up",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学校制定了新规定。",
+          "pinyin": "Xuéxiào zhìdìng le xīn guīdìng.",
+          "vi": "Trường đặt quy định mới.",
+          "en": "The school has drawn up new rules."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhiding-2",
+      "conceptId": "zh-zhiding-2",
+      "hanzi": "制订",
+      "pinyin": "zhìdìng",
+      "hanViet": "chế đính",
+      "vi": "soạn thảo",
+      "en": "to work out",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们一起制订学习计划。",
+          "pinyin": "Wǒmen yìqǐ zhìdìng xuéxí jìhuà.",
+          "vi": "Cùng soạn kế hoạch học.",
+          "en": "Let's work out a study plan together."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhixing",
+      "conceptId": "zh-zhixing",
+      "hanzi": "执行",
+      "pinyin": "zhíxíng",
+      "hanViet": "chấp hành",
+      "vi": "thi hành",
+      "en": "to carry out",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "大家都要执行这个决定。",
+          "pinyin": "Dàjiā dōu yào zhíxíng zhè ge juédìng.",
+          "vi": "Ai cũng phải thi hành quyết định này.",
+          "en": "Everyone must carry out this decision."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shishi-2",
+      "conceptId": "zh-shishi-2",
+      "hanzi": "实施",
+      "pinyin": "shíshī",
+      "hanViet": "thực thi",
+      "vi": "thực thi",
+      "en": "to implement",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "新规定下个月开始实施。",
+          "pinyin": "Xīn guīdìng xiàgèyuè kāishǐ shíshī.",
+          "vi": "Quy định mới tháng sau áp dụng.",
+          "en": "The new rule takes effect next month."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shixing",
+      "conceptId": "zh-shixing",
+      "hanzi": "实行",
+      "pinyin": "shíxíng",
+      "hanViet": "thực hành",
+      "vi": "thực hiện",
+      "en": "to put into practice",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个城市实行垃圾分类。",
+          "pinyin": "Zhè ge chéngshì shíxíng lājī fēnlèi.",
+          "vi": "Thành phố này thực hiện phân loại rác.",
+          "en": "The city practises waste sorting."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.fa-3",
+      "conceptId": "zh-fa-3",
+      "hanzi": "罚",
+      "pinyin": "fá",
+      "hanViet": "phạt",
+      "vi": "phạt",
+      "en": "to punish, fine",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "超速要被罚钱。",
+          "pinyin": "Chāosù yào bèi fá qián.",
+          "vi": "Quá tốc độ bị phạt tiền.",
+          "en": "You are fined for speeding."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.fakuan",
+      "conceptId": "zh-fakuan",
+      "hanzi": "罚款",
+      "pinyin": "fákuǎn",
+      "hanViet": "phạt khoản",
+      "vi": "tiền phạt",
+      "en": "fine",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他交了两百元罚款。",
+          "pinyin": "Tā jiāo le liǎng bǎi yuán fákuǎn.",
+          "vi": "Anh nộp phạt hai trăm tệ.",
+          "en": "He paid a two-hundred-yuan fine."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.baojing",
+      "conceptId": "zh-baojing",
+      "hanzi": "报警",
+      "pinyin": "bàojǐng",
+      "hanViet": "báo cảnh",
+      "vi": "báo công an",
+      "en": "to call the police",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "丢了钱包，他马上报警。",
+          "pinyin": "Diū le qiánbāo, tā mǎshàng bàojǐng.",
+          "vi": "Mất ví, anh báo công an ngay.",
+          "en": "Having lost his wallet he called the police."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.bao-an",
+      "conceptId": "zh-bao-an",
+      "hanzi": "保安",
+      "pinyin": "bǎo’ān",
+      "hanViet": "bảo an",
+      "vi": "bảo vệ",
+      "en": "security guard",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "门口的保安很认真。",
+          "pinyin": "Ménkǒu de bǎo’ān hěn rènzhēn.",
+          "vi": "Bảo vệ cổng rất nghiêm túc.",
+          "en": "The guard at the gate is diligent."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shigu",
+      "conceptId": "zh-shigu",
+      "hanzi": "事故",
+      "pinyin": "shìgù",
+      "hanViet": "sự cố",
+      "vi": "sự cố, tai nạn",
+      "en": "accident",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "路上发生了一起事故。",
+          "pinyin": "Lùshang fāshēng le yìqǐ shìgù.",
+          "vi": "Đường xảy ra tai nạn.",
+          "en": "There was an accident on the road."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shijian-2",
+      "conceptId": "zh-shijian-2",
+      "hanzi": "事件",
+      "pinyin": "shìjiàn",
+      "hanViet": "sự kiện",
+      "vi": "sự kiện",
+      "en": "incident",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个事件引起了关注。",
+          "pinyin": "Zhè ge shìjiàn yǐnqǐ le guānzhù.",
+          "vi": "Sự việc này gây chú ý.",
+          "en": "The incident drew attention."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xianchang",
+      "conceptId": "zh-xianchang",
+      "hanzi": "现场",
+      "pinyin": "xiànchǎng",
+      "hanViet": "hiện trường",
+      "vi": "hiện trường",
+      "en": "scene",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "警察很快到了现场。",
+          "pinyin": "Jǐngchá hěn kuài dào le xiànchǎng.",
+          "vi": "Công an đến hiện trường nhanh.",
+          "en": "The police were soon at the scene."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhengju",
+      "conceptId": "zh-zhengju",
+      "hanzi": "证据",
+      "pinyin": "zhèngjù",
+      "hanViet": "chứng cứ",
+      "vi": "chứng cứ",
+      "en": "evidence",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "法院需要证据。",
+          "pinyin": "Fǎyuàn xūyào zhèngjù.",
+          "vi": "Tòa cần chứng cứ.",
+          "en": "The court needs evidence."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhengfu",
+      "conceptId": "zh-zhengfu",
+      "hanzi": "政府",
+      "pinyin": "zhèngfǔ",
+      "hanViet": "chính phủ",
+      "vi": "chính phủ",
+      "en": "government",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "政府很重视教育。",
+          "pinyin": "Zhèngfǔ hěn zhòngshì jiàoyù.",
+          "vi": "Chính phủ coi trọng giáo dục.",
+          "en": "The government values education."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhengzhi",
+      "conceptId": "zh-zhengzhi",
+      "hanzi": "政治",
+      "pinyin": "zhèngzhì",
+      "hanViet": "chính trị",
+      "vi": "chính trị",
+      "en": "politics",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他对政治很感兴趣。",
+          "pinyin": "Tā duì zhèngzhì hěn gǎnxìngqù.",
+          "vi": "Anh quan tâm chính trị.",
+          "en": "He is interested in politics."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zongtong",
+      "conceptId": "zh-zongtong",
+      "hanzi": "总统",
+      "pinyin": "zǒngtǒng",
+      "hanViet": "tổng thống",
+      "vi": "tổng thống",
+      "en": "president",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "总统发表了讲话。",
+          "pinyin": "Zǒngtǒng fābiǎo le jiǎnghuà.",
+          "vi": "Tổng thống phát biểu.",
+          "en": "The president gave a speech."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhuxi",
+      "conceptId": "zh-zhuxi",
+      "hanzi": "主席",
+      "pinyin": "zhǔxí",
+      "hanViet": "chủ tịch",
+      "vi": "chủ tịch",
+      "en": "chairperson",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他被选为学生会主席。",
+          "pinyin": "Tā bèi xuǎn wèi xuésheng huì zhǔxí.",
+          "vi": "Cậu được bầu làm chủ tịch hội sinh viên.",
+          "en": "He was elected student union president."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.quan-2",
+      "conceptId": "zh-quan-2",
+      "hanzi": "权",
+      "pinyin": "quán",
+      "hanViet": "quyền",
+      "vi": "quyền",
+      "en": "right, power",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "每个人都有发言权。",
+          "pinyin": "Měi gè rén dōu yǒu fāyán quán.",
+          "vi": "Ai cũng có quyền phát biểu.",
+          "en": "Everyone has the right to speak."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.quanli",
+      "conceptId": "zh-quanli",
+      "hanzi": "权利",
+      "pinyin": "quánlì",
+      "hanViet": "quyền lợi",
+      "vi": "quyền lợi",
+      "en": "right",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "受教育是孩子的权利。",
+          "pinyin": "Shòu jiàoyù shì háizi de quánlì.",
+          "vi": "Được học là quyền của trẻ.",
+          "en": "Education is a child's right."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yiwu",
+      "conceptId": "zh-yiwu",
+      "hanzi": "义务",
+      "pinyin": "yìwù",
+      "hanViet": "nghĩa vụ",
+      "vi": "nghĩa vụ",
+      "en": "duty",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "保护环境是我们的义务。",
+          "pinyin": "Bǎohù huánjìng shì wǒmen de yìwù.",
+          "vi": "Bảo vệ môi trường là nghĩa vụ.",
+          "en": "Protecting the environment is our duty."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.gongping",
+      "conceptId": "zh-gongping",
+      "hanzi": "公平",
+      "pinyin": "gōngpíng",
+      "hanViet": "công bằng",
+      "vi": "công bằng",
+      "en": "fair",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "裁判的决定很公平。",
+          "pinyin": "Cáipàn de juédìng hěn gōngpíng.",
+          "vi": "Quyết định của trọng tài công bằng.",
+          "en": "The referee's decision was fair."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.pingdeng",
+      "conceptId": "zh-pingdeng",
+      "hanzi": "平等",
+      "pinyin": "píngděng",
+      "hanViet": "bình đẳng",
+      "vi": "bình đẳng",
+      "en": "equal",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "法律面前人人平等。",
+          "pinyin": "Fǎlǜ miànqián rén rén píngděng.",
+          "vi": "Mọi người bình đẳng trước pháp luật.",
+          "en": "All are equal before the law."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shimin",
+      "conceptId": "zh-shimin",
+      "hanzi": "市民",
+      "pinyin": "shìmín",
+      "hanViet": "thị dân",
+      "vi": "người dân thành phố",
+      "en": "city residents",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "市民对新规定很支持。",
+          "pinyin": "Shìmín duì xīn guīdìng hěn zhīchí.",
+          "vi": "Dân thành phố ủng hộ quy định mới.",
+          "en": "Residents support the new rule."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.renmin",
+      "conceptId": "zh-renmin",
+      "hanzi": "人民",
+      "pinyin": "rénmín",
+      "hanViet": "nhân dân",
+      "vi": "nhân dân",
+      "en": "the people",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "政府为人民服务。",
+          "pinyin": "Zhèngfǔ wèirén mín fúwù.",
+          "vi": "Chính phủ phục vụ nhân dân.",
+          "en": "Government serves the people."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.laobaixing",
+      "conceptId": "zh-laobaixing",
+      "hanzi": "老百姓",
+      "pinyin": "lǎobǎixìng",
+      "hanViet": "lão bách tính",
+      "vi": "dân thường",
+      "en": "ordinary people",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "老百姓最关心物价。",
+          "pinyin": "Lǎobǎixìng zuì guānxīn wùjià.",
+          "vi": "Dân thường quan tâm nhất giá cả.",
+          "en": "Ordinary people care most about prices."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.gongwu",
+      "conceptId": "zh-gongwu",
+      "hanzi": "公务",
+      "pinyin": "gōngwù",
+      "hanViet": "công vụ",
+      "vi": "việc công",
+      "en": "official business",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他因公务去北京。",
+          "pinyin": "Tā yīn gōngwù qù Běijīng.",
+          "vi": "Anh đi Bắc Kinh vì việc công.",
+          "en": "He went to Beijing on official business."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.huwai",
+      "conceptId": "zh-huwai",
+      "hanzi": "户外",
+      "pinyin": "hùwài",
+      "hanViet": "hộ ngoại",
+      "vi": "ngoài trời",
+      "en": "outdoors",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "周末他喜欢户外活动。",
+          "pinyin": "Zhōumò tā xǐhuan hùwài huódòng.",
+          "vi": "Cuối tuần anh thích hoạt động ngoài trời.",
+          "en": "He enjoys outdoor activities."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.guangchang",
+      "conceptId": "zh-guangchang",
+      "hanzi": "广场",
+      "pinyin": "guǎngchǎng",
+      "hanViet": "quảng trường",
+      "vi": "quảng trường",
+      "en": "square",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "晚上很多人在广场跳舞。",
+          "pinyin": "Wǎnshang hěn duō rén zài guǎngchǎng tiàowǔ.",
+          "vi": "Tối nhiều người nhảy ở quảng trường.",
+          "en": "Many dance in the square in the evening."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jigou",
+      "conceptId": "zh-jigou",
+      "hanzi": "机构",
+      "pinyin": "jīgòu",
+      "hanViet": "cơ cấu",
+      "vi": "cơ quan, tổ chức",
+      "en": "organisation",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是一个公益机构。",
+          "pinyin": "Zhè shì yí gè gōngyì jīgòu.",
+          "vi": "Đây là tổ chức công ích.",
+          "en": "This is a charitable body."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhiyuanzhe",
+      "conceptId": "zh-zhiyuanzhe",
+      "hanzi": "志愿者",
+      "pinyin": "zhìyuànzhě",
+      "hanViet": "chí nguyện giả",
+      "vi": "tình nguyện viên",
+      "en": "volunteer",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他是一名志愿者。",
+          "pinyin": "Tā shì yì míng zhìyuànzhě.",
+          "vi": "Anh là tình nguyện viên.",
+          "en": "He is a volunteer."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.juan",
+      "conceptId": "zh-juan",
+      "hanzi": "捐",
+      "pinyin": "juān",
+      "hanViet": "quyên",
+      "vi": "quyên góp",
+      "en": "to donate",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "大家为山区捐书。",
+          "pinyin": "Dàjiā wèi shānqū juān shū.",
+          "vi": "Mọi người quyên sách cho vùng núi.",
+          "en": "People donated books to the mountain villages."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.pinkun",
+      "conceptId": "zh-pinkun",
+      "hanzi": "贫困",
+      "pinyin": "pínkùn",
+      "hanViet": "bần khốn",
+      "vi": "nghèo khó",
+      "en": "poor",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他帮助贫困家庭。",
+          "pinyin": "Tā bāngzhù pínkùn jiātíng.",
+          "vi": "Anh giúp gia đình nghèo.",
+          "en": "He helps poor families."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.qiong",
+      "conceptId": "zh-qiong",
+      "hanzi": "穷",
+      "pinyin": "qióng",
+      "hanViet": "cùng",
+      "vi": "nghèo",
+      "en": "poor",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "小时候家里很穷。",
+          "pinyin": "Xiǎoshíhou jiālǐ hěn qióng.",
+          "vi": "Hồi nhỏ nhà rất nghèo.",
+          "en": "My family was poor when I was little."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.fu-6",
+      "conceptId": "zh-fu-6",
+      "hanzi": "富",
+      "pinyin": "fù",
+      "hanViet": "phú",
+      "vi": "giàu",
+      "en": "rich",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个村子越来越富。",
+          "pinyin": "Zhè ge cūn zǐ yuèláiyuè fù.",
+          "vi": "Làng này ngày càng giàu.",
+          "en": "The village is getting richer."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.fuyou",
+      "conceptId": "zh-fuyou",
+      "hanzi": "富有",
+      "pinyin": "fùyǒu",
+      "hanViet": "phú hữu",
+      "vi": "giàu có",
+      "en": "wealthy",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他很富有，也很善良。",
+          "pinyin": "Tā hěn fùyǒu, yě hěn shànliáng.",
+          "vi": "Ông giàu có và lương thiện.",
+          "en": "He is wealthy and kind."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.fudan",
+      "conceptId": "zh-fudan",
+      "hanzi": "负担",
+      "pinyin": "fùdān",
+      "hanViet": "phụ đảm",
+      "vi": "gánh nặng",
+      "en": "burden",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "房租是很大的负担。",
+          "pinyin": "Fángzū shì hěn dà de fùdān.",
+          "vi": "Tiền nhà là gánh nặng.",
+          "en": "Rent is a heavy burden."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xianxiang",
+      "conceptId": "zh-xianxiang",
+      "hanzi": "现象",
+      "pinyin": "xiànxiàng",
+      "hanViet": "hiện tượng",
+      "vi": "hiện tượng",
+      "en": "phenomenon",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是一个普遍现象。",
+          "pinyin": "Zhè shì yí gè pǔbiàn xiànxiàng.",
+          "vi": "Đây là hiện tượng phổ biến.",
+          "en": "This is a common phenomenon."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk5.g.fanshi",
+      "title": {
+        "vi": "凡是…都…",
+        "en": "every … that"
+      },
+      "pattern": "凡是 + N/条件，都…",
+      "explain": {
+        "vi": "\"Hễ là… đều…\".",
+        "en": "All without exception."
+      },
+      "examples": [
+        {
+          "text": "凡是违反规则的人都要受罚。",
+          "pinyin": "Fánshì wéifǎn guīzé de rén dōu yào shòu fá.",
+          "vi": "Hễ vi phạm là bị phạt.",
+          "en": "Whoever breaks the rules is punished."
+        },
+        {
+          "text": "凡是市民都有发言权。",
+          "pinyin": "Fánshì shìmín dōu yǒu fāyán quán.",
+          "vi": "Phàm là công dân đều có quyền phát biểu.",
+          "en": "Every resident has a say."
+        },
+        {
+          "text": "凡是他说的话，我都相信。",
+          "pinyin": "Fánshì tā shuō dehuà, wǒ dōu xiāngxìn.",
+          "vi": "Lời anh nói tôi đều tin.",
+          "en": "I believe everything he says."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "超速的车都被记录下来。",
+          "answer": "凡是",
+          "options": [
+            "凡是",
+            "但是",
+            "于是"
+          ],
+          "vi": "Xe nào quá tốc độ đều bị ghi.",
+          "en": "Every speeding car is recorded."
+        },
+        {
+          "type": "cloze",
+          "before": "凡是志愿者",
+          "after": "要参加培训。",
+          "answer": "都",
+          "options": [
+            "都",
+            "才",
+            "再"
+          ],
+          "vi": "Tình nguyện viên đều phải tập huấn.",
+          "en": "All volunteers must train."
+        },
+        {
+          "type": "cloze",
+          "before": "凡是需要帮助的",
+          "after": "，都可以报名。",
+          "answer": "家庭",
+          "options": [
+            "家庭",
+            "家务活",
+            "大家"
+          ],
+          "vi": "Gia đình nào cần giúp đều đăng ký được.",
+          "en": "Any family needing help may apply."
+        },
+        {
+          "type": "order",
+          "text": "凡是合法的权利都应该保护。",
+          "vi": "Quyền hợp pháp nào cũng cần bảo vệ.",
+          "en": "Every legal right should be protected."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.yiju",
+      "title": {
+        "vi": "根据 / 依据",
+        "en": "according to"
+      },
+      "pattern": "根据 + N，…",
+      "explain": {
+        "vi": "\"Căn cứ vào\".",
+        "en": "On the basis of."
+      },
+      "examples": [
+        {
+          "text": "根据规定，这里不能停车。",
+          "pinyin": "Gēnjù guīdìng, zhèlǐ bù néng tíngchē.",
+          "vi": "Theo quy định, đây cấm đỗ.",
+          "en": "Under the rules you cannot park here."
+        },
+        {
+          "text": "根据现场的情况，是一起事故。",
+          "pinyin": "Gēnjù xiànchǎng de qíngkuàng, shì yìqǐ shìgù.",
+          "vi": "Theo hiện trường, đây là tai nạn.",
+          "en": "From the scene, it was an accident."
+        },
+        {
+          "text": "法院根据证据作出决定。",
+          "pinyin": "Fǎyuàn gēnjù zhèngjù zuòchū juédìng.",
+          "vi": "Tòa quyết định dựa trên chứng cứ.",
+          "en": "The court decides on the evidence."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "新制度，员工可以多休息。",
+          "answer": "根据",
+          "options": [
+            "根据",
+            "关于是",
+            "跟着"
+          ],
+          "vi": "Theo chế độ mới, nhân viên được nghỉ thêm.",
+          "en": "Under the new system staff get more time off."
+        },
+        {
+          "type": "cloze",
+          "before": "根据市民的",
+          "after": "，政府改了计划。",
+          "answer": "意见",
+          "options": [
+            "意见",
+            "意外的",
+            "遇见"
+          ],
+          "vi": "Theo ý dân, chính phủ sửa kế hoạch.",
+          "en": "The plan changed in line with residents' views."
+        },
+        {
+          "type": "cloze",
+          "before": "请根据实际情况",
+          "after": "。",
+          "answer": "决定",
+          "options": [
+            "决定",
+            "确定地",
+            "决赛"
+          ],
+          "vi": "Hãy quyết theo tình hình thực tế.",
+          "en": "Decide according to the facts."
+        },
+        {
+          "type": "order",
+          "text": "根据法律，每个孩子都能上学。",
+          "vi": "Theo luật, trẻ nào cũng được đi học.",
+          "en": "By law every child may attend school."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.jinyibu",
+      "title": {
+        "vi": "进一步",
+        "en": "further"
+      },
+      "pattern": "进一步 + V",
+      "explain": {
+        "vi": "\"Thêm một bước\".",
+        "en": "To a further degree."
+      },
+      "examples": [
+        {
+          "text": "我们需要进一步了解情况。",
+          "pinyin": "Wǒmen xūyào jìnyíbù liǎojiě qíngkuàng.",
+          "vi": "Cần tìm hiểu thêm.",
+          "en": "We need to find out more."
+        },
+        {
+          "text": "政府将进一步改善环境。",
+          "pinyin": "Zhèngfǔ jiāng jìnyíbù gǎishàn huánjìng.",
+          "vi": "Chính phủ sẽ cải thiện thêm môi trường.",
+          "en": "The government will improve things further."
+        },
+        {
+          "text": "警察在进一步调查。",
+          "pinyin": "Jǐngchá zài jìnyíbù diàochá.",
+          "vi": "Công an đang điều tra thêm.",
+          "en": "Police are investigating further."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "这个问题要",
+          "after": "讨论。",
+          "answer": "进一步",
+          "options": [
+            "进一步",
+            "进步的",
+            "一步步地是"
+          ],
+          "vi": "Vấn đề này cần bàn thêm.",
+          "en": "This needs further discussion."
+        },
+        {
+          "type": "cloze",
+          "before": "双方希望进一步",
+          "after": "。",
+          "answer": "合作",
+          "options": [
+            "合作",
+            "合适",
+            "合格的"
+          ],
+          "vi": "Hai bên muốn hợp tác sâu hơn.",
+          "en": "Both sides wish to cooperate further."
+        },
+        {
+          "type": "cloze",
+          "before": "新措施实施后，治安进一步",
+          "after": "了。",
+          "answer": "改善",
+          "options": [
+            "改善",
+            "改正式",
+            "善良"
+          ],
+          "vi": "Áp dụng biện pháp mới, trật tự tốt thêm.",
+          "en": "With the new measures public order improved further."
+        },
+        {
+          "type": "order",
+          "text": "我们要进一步提高服务质量。",
+          "vi": "Ta phải nâng thêm chất lượng phục vụ.",
+          "en": "We must raise service quality further."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk5.r.qianbao",
+      "title": {
+        "vi": "丢钱包以后",
+        "en": "After losing a wallet"
+      },
+      "lines": [
+        {
+          "text": "周末，一位老人在广场上丢了钱包。",
+          "pinyin": "Zhōumò, yí wèi lǎorén zài guǎngchǎng shàng diū le qiánbāo.",
+          "vi": "Cuối tuần, một cụ làm rơi ví ở quảng trường.",
+          "en": "At the weekend an old man lost his wallet in the square."
+        },
+        {
+          "text": "他很着急，马上报警。",
+          "pinyin": "Tā hěn zháojí, mǎshàng bàojǐng.",
+          "vi": "Cụ lo lắng, báo công an ngay.",
+          "en": "Worried, he called the police at once."
+        },
+        {
+          "text": "根据现场的情况，保安很快找到了拾到钱包的志愿者。",
+          "pinyin": "Gēnjù xiànchǎng de qíngkuàng, bǎo’ān hěn kuài zhǎodào le shí dào qiánbāo de zhìyuànzhě.",
+          "vi": "Theo hiện trường, bảo vệ nhanh chóng tìm được tình nguyện viên nhặt ví.",
+          "en": "From the scene, a guard soon found the volunteer who had picked it up."
+        },
+        {
+          "text": "老人拿回钱包，高兴得不知道说什么好。",
+          "pinyin": "Lǎorén ná huí qiánbāo, gāoxìng de bùzhī dào shuō shénme hǎo.",
+          "vi": "Cụ nhận lại ví, mừng không biết nói gì.",
+          "en": "The old man got it back and was lost for words."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Cụ mất ví ở đâu?",
+            "en": "Where was it lost?"
+          },
+          "options": [
+            {
+              "vi": "Quảng trường",
+              "en": "In the square"
+            },
+            {
+              "vi": "Tàu điện",
+              "en": "On the metro"
+            },
+            {
+              "vi": "Siêu thị",
+              "en": "In a supermarket"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Ai nhặt được?",
+            "en": "Who found it?"
+          },
+          "options": [
+            {
+              "vi": "Tình nguyện viên",
+              "en": "A volunteer"
+            },
+            {
+              "vi": "Trọng tài",
+              "en": "A referee"
+            },
+            {
+              "vi": "Không ai",
+              "en": "Nobody"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
