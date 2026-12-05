@@ -1,0 +1,1069 @@
+{
+  "id": "zh.hsk3.u05",
+  "lang": "zh",
+  "level": 3,
+  "unit": 5,
+  "title": {
+    "vi": "Đi lại, du lịch, phương hướng",
+    "en": "Travel and directions"
+  },
+  "words": [
+    {
+      "id": "zh.hsk3.chufa",
+      "conceptId": "zh-chufa",
+      "hanzi": "出发",
+      "pinyin": "chūfā",
+      "hanViet": "xuất phát",
+      "vi": "xuất phát",
+      "en": "to set off",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们早上八点出发。",
+          "pinyin": "Wǒmen zǎoshang bā diǎn chūfā.",
+          "vi": "Chúng ta xuất phát lúc tám giờ sáng.",
+          "en": "We set off at eight in the morning."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"xuất phát\".",
+        "en": "Same as \"xuất phát\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.qifei",
+      "conceptId": "zh-qifei",
+      "hanzi": "起飞",
+      "pinyin": "qǐfēi",
+      "hanViet": "khởi phi",
+      "vi": "cất cánh",
+      "en": "to take off",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "飞机马上要起飞了。",
+          "pinyin": "Fēijī mǎshàng yào qǐfēi le.",
+          "vi": "Máy bay sắp cất cánh.",
+          "en": "The plane is about to take off."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.gaotie",
+      "conceptId": "zh-gaotie",
+      "hanzi": "高铁",
+      "pinyin": "gāotiě",
+      "hanViet": "cao thiết",
+      "vi": "tàu cao tốc",
+      "en": "high-speed rail",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "坐高铁去北京很快。",
+          "pinyin": "Zuò gāotiě qù Běijīng hěn kuài.",
+          "vi": "Đi tàu cao tốc đến Bắc Kinh rất nhanh.",
+          "en": "The high-speed train to Beijing is fast."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.qiche",
+      "conceptId": "zh-qiche",
+      "hanzi": "汽车",
+      "pinyin": "qìchē",
+      "hanViet": "khí xa",
+      "vi": "ô tô",
+      "en": "car",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他买了一辆新汽车。",
+          "pinyin": "Tā mǎi le yí liàng xīn qìchē.",
+          "vi": "Anh ấy mua một chiếc ô tô mới.",
+          "en": "He bought a new car."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zixingche",
+      "conceptId": "zh-zixingche",
+      "hanzi": "自行车",
+      "pinyin": "zìxíngchē",
+      "hanViet": "tự hành xa",
+      "vi": "xe đạp",
+      "en": "bicycle",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我骑自行车上学。",
+          "pinyin": "Wǒ qí zìxíngchē shàngxué.",
+          "vi": "Tôi đạp xe đi học.",
+          "en": "I cycle to school."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.qi-2",
+      "conceptId": "zh-qi-2",
+      "hanzi": "骑",
+      "pinyin": "qí",
+      "hanViet": "kỵ",
+      "vi": "cưỡi, đi (xe đạp, xe máy)",
+      "en": "to ride",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你会骑自行车吗？",
+          "pinyin": "Nǐ huì qí zìxíngchē ma?",
+          "vi": "Bạn biết đi xe đạp không?",
+          "en": "Can you ride a bike?"
+        }
+      ],
+      "bridge": {
+        "vi": "Xe đạp, xe máy, ngựa (ngồi dạng chân) dùng 骑; ô tô, tàu dùng 坐 hoặc 开.",
+        "en": "骑 for bikes; 坐 for cars."
+      }
+    },
+    {
+      "id": "zh.hsk3.liang-2",
+      "conceptId": "zh-liang-2",
+      "hanzi": "辆",
+      "pinyin": "liàng",
+      "hanViet": "lượng",
+      "vi": "(lượng từ cho xe)",
+      "en": "measure word for vehicles",
+      "pos": "measure",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "门口有一辆车。",
+          "pinyin": "Ménkǒu yǒu yí liàng chē.",
+          "vi": "Trước cửa có một chiếc xe.",
+          "en": "There's a car at the door."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.chuan-2",
+      "conceptId": "zh-chuan-2",
+      "hanzi": "船",
+      "pinyin": "chuán",
+      "hanViet": "thuyền",
+      "vi": "thuyền, tàu thủy",
+      "en": "boat",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们坐船去吧。",
+          "pinyin": "Wǒmen zuò chuán qù ba.",
+          "vi": "Mình đi thuyền nhé.",
+          "en": "Let's go by boat."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.siji",
+      "conceptId": "zh-siji",
+      "hanzi": "司机",
+      "pinyin": "sījī",
+      "hanViet": "tư cơ",
+      "vi": "tài xế",
+      "en": "driver",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他是公交车司机。",
+          "pinyin": "Tā shì gōngjiāochē sījī.",
+          "vi": "Anh ấy là tài xế xe buýt.",
+          "en": "He's a bus driver."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.huzhao",
+      "conceptId": "zh-huzhao",
+      "hanzi": "护照",
+      "pinyin": "hùzhào",
+      "hanViet": "hộ chiếu",
+      "vi": "hộ chiếu",
+      "en": "passport",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请给我看一下你的护照。",
+          "pinyin": "Qǐng gěi wǒ kàn yíxià nǐ de hùzhào.",
+          "vi": "Cho tôi xem hộ chiếu của bạn.",
+          "en": "Please show me your passport."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"hộ chiếu\".",
+        "en": "Same as \"hộ chiếu\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.xingli",
+      "conceptId": "zh-xingli",
+      "hanzi": "行李",
+      "pinyin": "xíngli",
+      "hanViet": "hành lý",
+      "vi": "hành lý",
+      "en": "luggage",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你的行李多吗？",
+          "pinyin": "Nǐ de xíngli duō ma?",
+          "vi": "Hành lý của bạn có nhiều không?",
+          "en": "Do you have much luggage?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"hành lý\".",
+        "en": "Same as \"hành lý\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.binguan",
+      "conceptId": "zh-binguan",
+      "hanzi": "宾馆",
+      "pinyin": "bīnguǎn",
+      "hanViet": "tân quán",
+      "vi": "khách sạn",
+      "en": "hotel",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们住在机场附近的宾馆。",
+          "pinyin": "Wǒmen zhù zài jīchǎng fùjìn de bīnguǎn.",
+          "vi": "Chúng tôi ở khách sạn gần sân bay.",
+          "en": "We're staying at a hotel near the airport."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.youke",
+      "conceptId": "zh-youke",
+      "hanzi": "游客",
+      "pinyin": "yóukè",
+      "hanViet": "du khách",
+      "vi": "du khách",
+      "en": "tourist",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "北京有很多游客。",
+          "pinyin": "Běijīng yǒu hěn duō yóukè.",
+          "vi": "Bắc Kinh có rất nhiều du khách.",
+          "en": "Beijing has many tourists."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"du khách\".",
+        "en": "Same as \"du khách\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.ditu",
+      "conceptId": "zh-ditu",
+      "hanzi": "地图",
+      "pinyin": "dìtú",
+      "hanViet": "địa đồ",
+      "vi": "bản đồ",
+      "en": "map",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我在手机上看地图。",
+          "pinyin": "Wǒ zài shǒujī shàng kàn dìtú.",
+          "vi": "Tôi xem bản đồ trên điện thoại.",
+          "en": "I check the map on my phone."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.difang",
+      "conceptId": "zh-difang",
+      "hanzi": "地方",
+      "pinyin": "dìfang",
+      "hanViet": "địa phương",
+      "vi": "nơi, chỗ",
+      "en": "place",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是一个很漂亮的地方。",
+          "pinyin": "Zhè shì yí gè hěn piàoliang de dìfang.",
+          "vi": "Đây là một nơi rất đẹp.",
+          "en": "This is a beautiful place."
+        }
+      ],
+      "bridge": {
+        "vi": "Đọc dìfang (nhẹ) nghĩa là \"nơi, chỗ\", không phải \"địa phương\".",
+        "en": "dìfang = place."
+      }
+    },
+    {
+      "id": "zh.hsk3.didian",
+      "conceptId": "zh-didian",
+      "hanzi": "地点",
+      "pinyin": "dìdiǎn",
+      "hanViet": "địa điểm",
+      "vi": "địa điểm",
+      "en": "location",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "见面的地点在哪儿？",
+          "pinyin": "Jiànmiàn de dìdiǎn zài nǎr?",
+          "vi": "Địa điểm gặp ở đâu?",
+          "en": "Where is the meeting place?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.fangxiang",
+      "conceptId": "zh-fangxiang",
+      "hanzi": "方向",
+      "pinyin": "fāngxiàng",
+      "hanViet": "phương hướng",
+      "vi": "phương hướng",
+      "en": "direction",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "机场在哪个方向？",
+          "pinyin": "Jīchǎng zài nǎge fāngxiàng?",
+          "vi": "Sân bay ở hướng nào?",
+          "en": "Which direction is the airport?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.dong-3",
+      "conceptId": "zh-dong-3",
+      "hanzi": "东",
+      "pinyin": "dōng",
+      "hanViet": "đông",
+      "vi": "đông",
+      "en": "east",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "银行在学校东边。",
+          "pinyin": "Yínháng zài xuéxiào dōngbian.",
+          "vi": "Ngân hàng ở phía đông trường.",
+          "en": "The bank is east of the school."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.xi-2",
+      "conceptId": "zh-xi-2",
+      "hanzi": "西",
+      "pinyin": "xī",
+      "hanViet": "tây",
+      "vi": "tây",
+      "en": "west",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "往西走十分钟就到了。",
+          "pinyin": "Wǎng xī zǒu shí fēnzhōng jiù dào le.",
+          "vi": "Đi về phía tây mười phút là tới.",
+          "en": "Head west for ten minutes and you're there."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.nan-2",
+      "conceptId": "zh-nan-2",
+      "hanzi": "南",
+      "pinyin": "nán",
+      "hanViet": "nam",
+      "vi": "nam",
+      "en": "south",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学校在我家南边。",
+          "pinyin": "Xuéxiào zài wǒ jiā nánbian.",
+          "vi": "Trường ở phía nam nhà tôi.",
+          "en": "The school is south of my home."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.bei-2",
+      "conceptId": "zh-bei-2",
+      "hanzi": "北",
+      "pinyin": "běi",
+      "hanViet": "bắc",
+      "vi": "bắc",
+      "en": "north",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "北京在中国的北边。",
+          "pinyin": "Běijīng zài Zhōngguó de běibian.",
+          "vi": "Bắc Kinh ở phía bắc Trung Quốc.",
+          "en": "Beijing is in the north of China."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.dongbei",
+      "conceptId": "zh-dongbei",
+      "hanzi": "东北",
+      "pinyin": "dōngběi",
+      "hanViet": "đông bắc",
+      "vi": "đông bắc",
+      "en": "northeast",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "东北很冷。",
+          "pinyin": "Dōngběi hěn lěng.",
+          "vi": "Vùng Đông Bắc rất lạnh.",
+          "en": "The northeast is cold."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.dongnan",
+      "conceptId": "zh-dongnan",
+      "hanzi": "东南",
+      "pinyin": "dōngnán",
+      "hanViet": "đông nam",
+      "vi": "đông nam",
+      "en": "southeast",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "越南在中国的东南边。",
+          "pinyin": "Yuènán zài Zhōngguó de dōngnánbian.",
+          "vi": "Việt Nam ở phía đông nam Trung Quốc.",
+          "en": "Vietnam is southeast of China."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.xibei",
+      "conceptId": "zh-xibei",
+      "hanzi": "西北",
+      "pinyin": "xīběi",
+      "hanViet": "tây bắc",
+      "vi": "tây bắc",
+      "en": "northwest",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他是西北人。",
+          "pinyin": "Tā shì xīběi rén.",
+          "vi": "Anh ấy là người Tây Bắc.",
+          "en": "He's from the northwest."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.xinan",
+      "conceptId": "zh-xinan",
+      "hanzi": "西南",
+      "pinyin": "xīnán",
+      "hanViet": "tây nam",
+      "vi": "tây nam",
+      "en": "southwest",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "飞机往西南方向飞。",
+          "pinyin": "Fēijī wǎng xīnán fāngxiàng fēi.",
+          "vi": "Máy bay bay về hướng tây nam.",
+          "en": "The plane is flying southwest."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.dongfang",
+      "conceptId": "zh-dongfang",
+      "hanzi": "东方",
+      "pinyin": "dōngfāng",
+      "hanViet": "đông phương",
+      "vi": "phương Đông",
+      "en": "the East",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我很喜欢东方文化。",
+          "pinyin": "Wǒ hěn xǐhuan dōngfāng wénhuà.",
+          "vi": "Tôi rất thích văn hóa phương Đông.",
+          "en": "I love Eastern culture."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.xifang",
+      "conceptId": "zh-xifang",
+      "hanzi": "西方",
+      "pinyin": "xīfāng",
+      "hanViet": "tây phương",
+      "vi": "phương Tây",
+      "en": "the West",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他很喜欢西方文化。",
+          "pinyin": "Tā hěn xǐhuan xīfāng wénhuà.",
+          "vi": "Anh ấy rất thích văn hóa phương Tây.",
+          "en": "He likes Western culture."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.beifang",
+      "conceptId": "zh-beifang",
+      "hanzi": "北方",
+      "pinyin": "běifāng",
+      "hanViet": "bắc phương",
+      "vi": "miền Bắc",
+      "en": "the north",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "北方人喜欢吃面。",
+          "pinyin": "Běifāng rén xǐhuan chī miàn.",
+          "vi": "Người miền Bắc thích ăn mì.",
+          "en": "Northerners like noodles."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.nanfang",
+      "conceptId": "zh-nanfang",
+      "hanzi": "南方",
+      "pinyin": "nánfāng",
+      "hanViet": "nam phương",
+      "vi": "miền Nam",
+      "en": "the south",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "南方人喜欢吃米饭。",
+          "pinyin": "Nánfāng rén xǐhuan chī mǐfàn.",
+          "vi": "Người miền Nam thích ăn cơm.",
+          "en": "Southerners like rice."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.chengshi",
+      "conceptId": "zh-chengshi",
+      "hanzi": "城市",
+      "pinyin": "chéngshì",
+      "hanViet": "thành thị",
+      "vi": "thành phố",
+      "en": "city",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "北京是一个大城市。",
+          "pinyin": "Běijīng shì yí gè dà chéngshì.",
+          "vi": "Bắc Kinh là một thành phố lớn.",
+          "en": "Beijing is a big city."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.guojia",
+      "conceptId": "zh-guojia",
+      "hanzi": "国家",
+      "pinyin": "guójiā",
+      "hanViet": "quốc gia",
+      "vi": "đất nước, quốc gia",
+      "en": "country",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你去过几个国家？",
+          "pinyin": "Nǐ qù guo jǐ gè guójiā?",
+          "vi": "Bạn đã đến mấy nước rồi?",
+          "en": "How many countries have you visited?"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"quốc gia\".",
+        "en": "Same as \"quốc gia\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.shijie",
+      "conceptId": "zh-shijie",
+      "hanzi": "世界",
+      "pinyin": "shìjiè",
+      "hanViet": "thế giới",
+      "vi": "thế giới",
+      "en": "world",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我想去世界很多国家旅游。",
+          "pinyin": "Wǒ xiǎng qù shìjiè hěn duō guójiā lǚyóu.",
+          "vi": "Tôi muốn đi du lịch nhiều nước trên thế giới.",
+          "en": "I want to travel to many countries."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"thế giới\".",
+        "en": "Same as \"thế giới\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.waidi",
+      "conceptId": "zh-waidi",
+      "hanzi": "外地",
+      "pinyin": "wàidì",
+      "hanViet": "ngoại địa",
+      "vi": "nơi khác (tỉnh khác)",
+      "en": "another place",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他是外地人，不是北京人。",
+          "pinyin": "Tā shì wàidì rén, bú shì Běijīng rén.",
+          "vi": "Anh ấy là người nơi khác, không phải người Bắc Kinh.",
+          "en": "He's not from Beijing."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.jie",
+      "conceptId": "zh-jie",
+      "hanzi": "街",
+      "pinyin": "jiē",
+      "hanViet": "nhai",
+      "vi": "phố",
+      "en": "street",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这条街上有很多商店。",
+          "pinyin": "Zhè tiáo jiē shàng yǒu hěn duō shāngdiàn.",
+          "vi": "Phố này có nhiều cửa hàng.",
+          "en": "There are many shops on this street."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.malu",
+      "conceptId": "zh-malu",
+      "hanzi": "马路",
+      "pinyin": "mǎlù",
+      "hanViet": "mã lộ",
+      "vi": "đường cái",
+      "en": "road",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "过马路要小心。",
+          "pinyin": "Guò mǎlù yào xiǎoxīn.",
+          "vi": "Qua đường phải cẩn thận.",
+          "en": "Be careful crossing the road."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.lukou",
+      "conceptId": "zh-lukou",
+      "hanzi": "路口",
+      "pinyin": "lùkǒu",
+      "hanViet": "lộ khẩu",
+      "vi": "ngã tư, giao lộ",
+      "en": "intersection",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "到了路口往左走。",
+          "pinyin": "Dào le lùkǒu wǎng zuǒ zǒu.",
+          "vi": "Đến ngã tư thì rẽ trái.",
+          "en": "Turn left at the intersection."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.lubian",
+      "conceptId": "zh-lubian",
+      "hanzi": "路边",
+      "pinyin": "lùbiān",
+      "hanViet": "lộ biên",
+      "vi": "lề đường",
+      "en": "roadside",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们在路边等车。",
+          "pinyin": "Wǒmen zài lùbiān děng chē.",
+          "vi": "Chúng tôi đợi xe ở lề đường.",
+          "en": "We're waiting by the road."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.jingguo",
+      "conceptId": "zh-jingguo",
+      "hanzi": "经过",
+      "pinyin": "jīngguò",
+      "hanViet": "kinh quá",
+      "vi": "đi qua; trải qua",
+      "en": "to pass by",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "去机场要经过我们学校。",
+          "pinyin": "Qù jīchǎng yào jīngguò wǒmen xuéxiào.",
+          "vi": "Ra sân bay phải đi qua trường chúng tôi.",
+          "en": "The way to the airport passes our school."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.likai",
+      "conceptId": "zh-likai",
+      "hanzi": "离开",
+      "pinyin": "líkāi",
+      "hanViet": "ly khai",
+      "vi": "rời khỏi",
+      "en": "to leave",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他昨天离开了北京。",
+          "pinyin": "Tā zuótiān líkāi le Běijīng.",
+          "vi": "Hôm qua anh ấy rời Bắc Kinh.",
+          "en": "He left Beijing yesterday."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.laizi",
+      "conceptId": "zh-laizi",
+      "hanzi": "来自",
+      "pinyin": "láizì",
+      "hanViet": "lai tự",
+      "vi": "đến từ",
+      "en": "to come from",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我来自越南。",
+          "pinyin": "Wǒ láizì Yuènán.",
+          "vi": "Tôi đến từ Việt Nam.",
+          "en": "I'm from Vietnam."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk3.g.fangxiang",
+      "title": {
+        "vi": "Phương hướng: 东/西/南/北 + 边",
+        "en": "Compass directions"
+      },
+      "pattern": "nơi A + 在 + nơi B + 的 + 东边 / 西边 / 南边 / 北边 · hướng ghép: 东北, 东南, 西北, 西南",
+      "explain": {
+        "vi": "Hướng ghép đọc cùng thứ tự với tiếng Việt và luôn bắt đầu bằng 东 hoặc 西: 东北 = đông bắc, 东南 = đông nam, 西北 = tây bắc, 西南 = tây nam. Nói vị trí: A 在 B 的 + hướng + 边.",
+        "en": "Compound directions start with 东/西."
+      },
+      "examples": [
+        {
+          "text": "银行在超市的北边。",
+          "pinyin": "Yínháng zài chāoshì de běibian.",
+          "vi": "Ngân hàng ở phía bắc siêu thị.",
+          "en": "The bank is north of the supermarket."
+        },
+        {
+          "text": "越南在中国的南边。",
+          "pinyin": "Yuènán zài Zhōngguó de nánbian.",
+          "vi": "Việt Nam ở phía nam Trung Quốc.",
+          "en": "Vietnam is south of China."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "北京在中国的",
+          "after": "边。",
+          "answer": "北",
+          "options": [
+            "北",
+            "南",
+            "左"
+          ],
+          "vi": "Bắc Kinh ở phía bắc Trung Quốc.",
+          "en": "Beijing is in the north of China."
+        },
+        {
+          "type": "order",
+          "text": "学校在我家东边。",
+          "vi": "Trường ở phía đông nhà tôi.",
+          "en": "The school is east of my house."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk3.g.zuo-qi",
+      "title": {
+        "vi": "Phương tiện: 坐, 骑, 开 + xe",
+        "en": "Transport verbs: 坐 / 骑 / 开"
+      },
+      "pattern": "坐 + 车 / 飞机 / 船 / 地铁 (ngồi, đi) · 骑 + 自行车 (cưỡi) · 开 + 车 (lái)",
+      "explain": {
+        "vi": "Đi bằng gì dùng 坐 (là hành khách); xe đạp dùng 骑; tự lái ô tô dùng 开. Lượng từ cho xe là 辆: 一辆汽车.",
+        "en": "坐 as passenger, 骑 bikes, 开 to drive."
+      },
+      "examples": [
+        {
+          "text": "我坐高铁去，他开车去。",
+          "pinyin": "Wǒ zuò gāotiě qù, tā kāichē qù.",
+          "vi": "Tôi đi tàu cao tốc, anh ấy lái xe.",
+          "en": "I'm taking the train; he's driving."
+        },
+        {
+          "text": "她每天骑自行车上班。",
+          "pinyin": "Tā měi tiān qí zìxíngchē shàngbān.",
+          "vi": "Ngày nào cô ấy cũng đạp xe đi làm.",
+          "en": "She cycles to work every day."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我",
+          "after": "自行车去学校。",
+          "answer": "骑",
+          "options": [
+            "骑",
+            "坐",
+            "开"
+          ],
+          "vi": "Tôi đạp xe đến trường.",
+          "en": "I cycle to school."
+        },
+        {
+          "type": "cloze",
+          "before": "我们",
+          "after": "船去吧。",
+          "answer": "坐",
+          "options": [
+            "坐",
+            "骑",
+            "开"
+          ],
+          "vi": "Mình đi thuyền nhé.",
+          "en": "Let's go by boat."
+        },
+        {
+          "type": "order",
+          "text": "门口有两辆汽车。",
+          "vi": "Trước cửa có hai chiếc ô tô.",
+          "en": "There are two cars at the door."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk3.g.jingguo",
+      "title": {
+        "vi": "Lộ trình: 从 A 出发，经过 B，到 C",
+        "en": "Routes: 从 … 出发, 经过 …, 到 …"
+      },
+      "pattern": "从 + điểm đi + 出发 · 经过 + nơi đi qua · 到 + điểm đến",
+      "explain": {
+        "vi": "Mô tả hành trình theo thứ tự: 从北京出发，经过上海，到广州. 离开 = rời khỏi (có tân ngữ nơi chốn).",
+        "en": "Describing a route in order."
+      },
+      "examples": [
+        {
+          "text": "我们从学校出发，经过公园，到了宾馆。",
+          "pinyin": "Wǒmen cóng xuéxiào chūfā, jīngguò gōngyuán, dào le bīnguǎn.",
+          "vi": "Chúng tôi xuất phát từ trường, qua công viên, đến khách sạn.",
+          "en": "We set off from school, passed the park and reached the hotel."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我们明天从北京",
+          "after": "。",
+          "answer": "出发",
+          "options": [
+            "出发",
+            "离开",
+            "经过"
+          ],
+          "vi": "Mai chúng tôi xuất phát từ Bắc Kinh.",
+          "en": "We leave from Beijing tomorrow."
+        },
+        {
+          "type": "order",
+          "text": "去机场要经过这个路口。",
+          "vi": "Ra sân bay phải đi qua ngã tư này.",
+          "en": "The way to the airport goes through this intersection."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk3.r.lvyou",
+      "title": {
+        "vi": "Chuyến đi đầu tiên",
+        "en": "My first trip"
+      },
+      "lines": [
+        {
+          "text": "我来自越南南方，这是我第一次来中国。",
+          "pinyin": "Wǒ láizì Yuènán nánfāng, zhè shì wǒ dì yī cì lái Zhōngguó.",
+          "vi": "Tôi đến từ miền Nam Việt Nam, đây là lần đầu tôi đến Trung Quốc.",
+          "en": "I'm from southern Vietnam; this is my first time in China."
+        },
+        {
+          "text": "飞机晚点了一个小时，我们下午才起飞。",
+          "pinyin": "Fēijī wǎndiǎn le yí gè xiǎoshí, wǒmen xiàwǔ cái qǐfēi.",
+          "vi": "Máy bay trễ một tiếng, chiều mới cất cánh.",
+          "en": "The flight was an hour late, so we took off in the afternoon."
+        },
+        {
+          "text": "到了北京，司机开车送我们去宾馆，路上经过很多大街。",
+          "pinyin": "Dào le Běijīng, sījī kāichē sòng wǒmen qù bīnguǎn, lùshang jīngguò hěn duō dà jiē.",
+          "vi": "Đến Bắc Kinh, tài xế lái xe đưa chúng tôi về khách sạn, đi qua nhiều phố lớn.",
+          "en": "In Beijing, a driver took us to the hotel along many big streets."
+        },
+        {
+          "text": "北方的天气比南方冷多了。北京有很多游客，有东方人，也有西方人。",
+          "pinyin": "Běifāng de tiānqì bǐ nánfāng lěng duō le. Běijīng yǒu hěn duō yóukè, yǒu dōngfāng rén, yě yǒu xīfāng rén.",
+          "vi": "Thời tiết miền Bắc lạnh hơn miền Nam nhiều. Bắc Kinh có nhiều du khách, cả người phương Đông lẫn phương Tây.",
+          "en": "The north is much colder than the south. Beijing has many tourists from East and West."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Người viết đến từ đâu?",
+            "en": "Where is the writer from?"
+          },
+          "options": [
+            {
+              "vi": "Miền Nam Việt Nam",
+              "en": "Southern Vietnam"
+            },
+            {
+              "vi": "Bắc Kinh",
+              "en": "Beijing"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Máy bay trễ bao lâu?",
+            "en": "How late was the flight?"
+          },
+          "options": [
+            {
+              "vi": "Một tiếng",
+              "en": "One hour"
+            },
+            {
+              "vi": "Ba tiếng",
+              "en": "Three hours"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
