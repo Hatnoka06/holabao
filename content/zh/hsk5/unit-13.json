@@ -9,6 +9,26 @@
   },
   "words": [
     {
+      "id": "zh.hsk5.nanmian",
+      "conceptId": "zh-nanmian",
+      "hanzi": "难免",
+      "pinyin": "nánmiǎn",
+      "hanViet": "nan miễn",
+      "vi": "khó tránh",
+      "en": "hard to avoid",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "刚开始学，出错是难免的。",
+          "pinyin": "Gāng kāishǐ xué, chū cuò shì nánmiǎn de.",
+          "vi": "Mới học, sai là khó tránh.",
+          "en": "Mistakes are bound to happen at first."
+        }
+      ]
+    },
+    {
       "id": "zh.hsk5.caipan",
       "conceptId": "zh-caipan",
       "hanzi": "裁判",
@@ -21,10 +41,10 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "裁判吹了哨子。",
-          "pinyin": "Cáipàn chuīle shào zǐ.",
-          "vi": "Trọng tài thổi còi.",
-          "en": "The referee blew the whistle."
+          "text": "裁判宣布比赛开始。",
+          "pinyin": "Cáipàn xuānbù bǐsài kāishǐ.",
+          "vi": "Trọng tài tuyên bố bắt đầu.",
+          "en": "The referee started the match."
         }
       ]
     },
@@ -841,8 +861,8 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "队友扶他走下赛场。",
-          "pinyin": "Duì yǒu fú tā zǒu xià sàichǎng.",
+          "text": "队员扶他走下赛场。",
+          "pinyin": "Duìyuán fú tā zǒu xià sàichǎng.",
           "vi": "Đồng đội dìu anh rời sân.",
           "en": "A team-mate helped him off."
         }
@@ -861,9 +881,9 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "他跑步时摔了一跤。",
-          "pinyin": "Tā pǎobù shí shuāi le yì jiāo.",
-          "vi": "Anh chạy bị ngã một cú.",
+          "text": "他跑步时摔了一下。",
+          "pinyin": "Tā pǎobù shí shuāi le yí xià.",
+          "vi": "Anh chạy bị ngã một cái.",
           "en": "He took a fall while running."
         }
       ]
@@ -1017,7 +1037,7 @@
         },
         {
           "type": "cloze",
-          "before": "主队以二",
+          "before": "红队以二",
           "after": "零胜了。",
           "answer": "比",
           "options": [
@@ -1025,8 +1045,8 @@
             "和着",
             "对于"
           ],
-          "vi": "Đội chủ nhà thắng hai không.",
-          "en": "The home side won two nil."
+          "vi": "Đội đỏ thắng hai không.",
+          "en": "The red team won two nil."
         },
         {
           "type": "cloze",
@@ -1075,8 +1095,8 @@
           "en": "Hard training is bound to tire you."
         },
         {
-          "text": "人难免会犯错误。",
-          "pinyin": "Rén nánmiǎn huì fàn cuòwù.",
+          "text": "人难免会有错误。",
+          "pinyin": "Rén nánmiǎn huì yǒu cuòwù.",
           "vi": "Con người ai chẳng có lúc sai.",
           "en": "Everyone makes mistakes."
         }
@@ -1152,16 +1172,16 @@
           "en": "The opponents were strong and the match was fierce."
         },
         {
-          "text": "尽管队长摔了一跤，他还是坚持到最后。",
-          "pinyin": "Jǐnguǎn duìzhǎng shuāi le yì jiāo, tā háishi jiānchí dào zuìhòu.",
+          "text": "尽管队长摔倒了，他还是坚持到最后。",
+          "pinyin": "Jǐnguǎn duìzhǎng shuāidǎo le, tā háishi jiānchí dào zuìhòu.",
           "vi": "Dù đội trưởng ngã một cú, anh vẫn trụ đến cuối.",
           "en": "Although the captain took a fall, he played to the end."
         },
         {
-          "text": "最后我们以二比一赢了，大家疯狂地欢呼。",
-          "pinyin": "Zuìhòu wǒmen yǐ èr bǐ yì yíng le, dàjiā fēngkuáng dì huānhū.",
-          "vi": "Cuối cùng ta thắng hai một, mọi người reo hò cuồng nhiệt.",
-          "en": "We won two to one and everyone cheered wildly."
+          "text": "最后我们以二比一赢了，大家高兴得不得了。",
+          "pinyin": "Zuìhòu wǒmen yǐ èr bǐ yì yíng le, dàjiā gāoxìng de bùdéliǎo.",
+          "vi": "Cuối cùng ta thắng hai một, mọi người mừng khôn xiết.",
+          "en": "We won two to one and everyone was overjoyed."
         }
       ],
       "questions": [

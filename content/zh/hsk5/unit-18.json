@@ -9,6 +9,26 @@
   },
   "words": [
     {
+      "id": "zh.hsk5.bingfei",
+      "conceptId": "zh-bingfei",
+      "hanzi": "并非",
+      "pinyin": "bìngfēi",
+      "hanViet": "tịnh phi",
+      "vi": "không hề phải",
+      "en": "by no means",
+      "pos": "adverb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "事情并非这么简单。",
+          "pinyin": "Shìqing bìngfēi zhème jiǎndān.",
+          "vi": "Việc không đơn giản thế.",
+          "en": "It is by no means that simple."
+        }
+      ]
+    },
+    {
       "id": "zh.hsk5.sikao",
       "conceptId": "zh-sikao",
       "hanzi": "思考",
@@ -681,8 +701,8 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "他下决心戒烟。",
-          "pinyin": "Tā xiàjuéxīn jièyān.",
+          "text": "他下决心不再抽烟。",
+          "pinyin": "Tā xiàjuéxīn búzài chōuyān.",
           "vi": "Anh quyết tâm bỏ thuốc.",
           "en": "He resolved to quit smoking."
         }

@@ -121,8 +121,8 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "气象台说明天有暴雨。",
-          "pinyin": "Qìxiàng tái shuōmíng tiān yǒu bàoyǔ.",
+          "text": "天气预报说明天有暴雨。",
+          "pinyin": "Tiānqì yùbào shuōmíng tiān yǒu bàoyǔ.",
           "vi": "Đài báo mai mưa to.",
           "en": "A downpour is forecast for tomorrow."
         }
@@ -201,10 +201,10 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "我们要预防火灾。",
-          "pinyin": "Wǒmen yào yùfáng huǒzāi.",
-          "vi": "Phải phòng cháy.",
-          "en": "We must guard against fire."
+          "text": "我们要预防疾病。",
+          "pinyin": "Wǒmen yào yùfáng jíbìng.",
+          "vi": "Phải phòng bệnh.",
+          "en": "We must guard against disease."
         }
       ]
     },
@@ -1018,7 +1018,7 @@
         {
           "type": "cloze",
           "before": "他",
-          "after": "不帮忙，反而添麻烦。",
+          "after": "不帮忙，反而找麻烦。",
           "answer": "不但",
           "options": [
             "不但",
@@ -1085,15 +1085,15 @@
         {
           "type": "cloze",
           "before": "各地应该",
-          "after": "措施预防火灾。",
+          "after": "措施预防疾病。",
           "answer": "采取",
           "options": [
             "采取",
             "采访",
             "彩色"
           ],
-          "vi": "Các nơi nên có biện pháp phòng cháy.",
-          "en": "Every area should act to prevent fires."
+          "vi": "Các nơi nên có biện pháp phòng bệnh.",
+          "en": "Every area should act to prevent disease."
         },
         {
           "type": "cloze",

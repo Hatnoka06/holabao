@@ -261,10 +261,10 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "他说话的语气很温和。",
-          "pinyin": "Tā shuōhuà de yǔqì hěn wēnhé.",
-          "vi": "Giọng anh ôn hòa.",
-          "en": "He speaks gently."
+          "text": "他说话的语气很客气。",
+          "pinyin": "Tā shuōhuà de yǔqì hěn kèqi.",
+          "vi": "Giọng anh lịch sự.",
+          "en": "He speaks politely."
         }
       ]
     },
@@ -321,10 +321,10 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "英语有二十六个字母。",
-          "pinyin": "Yīngyǔ yǒu èr shí liù gè zìmǔ.",
-          "vi": "Tiếng Anh có 26 chữ cái.",
-          "en": "English has twenty-six letters."
+          "text": "这种语言有二十六个字母。",
+          "pinyin": "Zhè zhǒng yǔyán yǒu èr shí liù gè zìmǔ.",
+          "vi": "Ngôn ngữ này có 26 chữ cái.",
+          "en": "This language has twenty-six letters."
         }
       ]
     },
@@ -389,10 +389,10 @@
       ]
     },
     {
-      "id": "zh.hsk5.chen",
-      "conceptId": "zh-chen",
+      "id": "zh.hsk5.cheng-3",
+      "conceptId": "zh-cheng-3",
       "hanzi": "称",
-      "pinyin": "chèn",
+      "pinyin": "chēng",
       "hanViet": "xưng",
       "vi": "gọi là",
       "en": "to call",
@@ -791,7 +791,7 @@
   ],
   "grammar": [
     {
-      "id": "zh.hsk5.g.xiang-V",
+      "id": "zh.hsk5.g.xiang-v",
       "title": {
         "vi": "向 + người + động từ",
         "en": "to … someone"
@@ -943,7 +943,7 @@
         },
         {
           "type": "order",
-          "text": "既然是朋友，就应该说实话。",
+          "text": "既然是朋友，就应该说真话。",
           "vi": "Đã là bạn thì phải nói thật.",
           "en": "Friends should tell the truth."
         }
@@ -963,10 +963,10 @@
       },
       "examples": [
         {
-          "text": "难道你没收到邀请函吗？",
-          "pinyin": "Nándào nǐ mòshōu dào yāoqǐng hán ma?",
-          "vi": "Chẳng lẽ bạn không nhận thư mời?",
-          "en": "Surely you got the invitation?"
+          "text": "难道你没收到通知吗？",
+          "pinyin": "Nándào nǐ mòshōu dào tōngzhī ma?",
+          "vi": "Chẳng lẽ bạn không nhận thông báo?",
+          "en": "Surely you got the notice?"
         },
         {
           "text": "难道我说错了吗？",
@@ -1052,8 +1052,8 @@
           "en": "At first I was nervous and sounded stiff."
         },
         {
-          "text": "讲到一半，我沉默了几秒钟，观众用掌声鼓励我。",
-          "pinyin": "Jiǎng dào yíbàn, wǒ chénmò le jǐ miǎo zhōng, guānzhòng yòng zhǎngshēng gǔlì wǒ.",
+          "text": "讲到一半，我沉默了一会儿，观众用掌声鼓励我。",
+          "pinyin": "Jiǎng dào yíbàn, wǒ chénmò le yíhuì’er, guānzhòng yòng zhǎngshēng gǔlì wǒ.",
           "vi": "Nói được nửa chừng, tôi khựng vài giây, khán giả vỗ tay động viên.",
           "en": "Halfway through I froze, and the audience clapped to encourage me."
         },

@@ -9,6 +9,26 @@
   },
   "words": [
     {
+      "id": "zh.hsk5.gezhonggeyang",
+      "conceptId": "zh-gezhonggeyang",
+      "hanzi": "各种各样",
+      "pinyin": "gèzhǒnggèyàng",
+      "hanViet": "các chủng các dạng",
+      "vi": "đủ mọi loại",
+      "en": "all kinds of",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "超市里有各种各样的水果。",
+          "pinyin": "Chāoshì lǐ yǒu gèzhǒnggèyàng de shuǐguǒ.",
+          "vi": "Siêu thị đủ loại hoa quả.",
+          "en": "The supermarket has all sorts of fruit."
+        }
+      ]
+    },
+    {
       "id": "zh.hsk5.chongwu",
       "conceptId": "zh-chongwu",
       "hanzi": "宠物",
@@ -41,10 +61,10 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "树叶上有一条虫子。",
-          "pinyin": "Shùyè shàng yǒu yì tiáo chóngzi.",
-          "vi": "Trên lá có con sâu.",
-          "en": "There's a bug on the leaf."
+          "text": "菜上有一条虫子。",
+          "pinyin": "Cài shàng yǒu yì tiáo chóngzi.",
+          "vi": "Trên rau có con sâu.",
+          "en": "There's a bug on the greens."
         }
       ]
     },
@@ -252,7 +272,7 @@
       "id": "zh.hsk5.pi",
       "conceptId": "zh-pi",
       "hanzi": "匹",
-      "pinyin": "pī",
+      "pinyin": "pǐ",
       "hanViet": "thất",
       "vi": "con (ngựa), xấp (vải)",
       "en": "measure for horses, cloth",
@@ -541,8 +561,8 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "我们去果园摘水果。",
-          "pinyin": "Wǒmen qù guǒyuán zhāi shuǐguǒ.",
+          "text": "我们去农村摘水果。",
+          "pinyin": "Wǒmen qù nóngcūn zhāi shuǐguǒ.",
           "vi": "Chúng tôi ra vườn hái quả.",
           "en": "We went fruit picking."
         }
@@ -589,10 +609,10 @@
       ]
     },
     {
-      "id": "zh.hsk5.dui-3",
-      "conceptId": "zh-dui-3",
+      "id": "zh.hsk5.zhui",
+      "conceptId": "zh-zhui",
       "hanzi": "追",
-      "pinyin": "duī",
+      "pinyin": "zhuī",
       "hanViet": "truy",
       "vi": "đuổi",
       "en": "to chase",
@@ -701,9 +721,9 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "昨晚我听见一个怪声音。",
-          "pinyin": "Zuó wǎn wǒ tīngjiàn yí gè guài shēngyīn.",
-          "vi": "Đêm qua tôi nghe tiếng lạ.",
+          "text": "晚上我听见一个怪声音。",
+          "pinyin": "Wǎnshang wǒ tīngjiàn yí gè guài shēngyīn.",
+          "vi": "Buổi tối tôi nghe tiếng lạ.",
           "en": "I heard a strange noise last night."
         }
       ]
@@ -810,7 +830,7 @@
         },
         {
           "type": "cloze",
-          "before": "树叶被虫子给吃",
+          "before": "菜被虫子给吃",
           "after": "了。",
           "answer": "光",
           "options": [
@@ -818,8 +838,8 @@
             "完成",
             "过去"
           ],
-          "vi": "Lá bị sâu ăn trụi.",
-          "en": "The leaves were stripped by insects."
+          "vi": "Rau bị sâu ăn trụi.",
+          "en": "The greens were stripped by insects."
         },
         {
           "type": "order",
@@ -924,19 +944,19 @@
       "examples": [
         {
           "text": "动物园里有各种各样的动物。",
-          "pinyin": "Dòngwùyuán lǐ yǒu gèzhǒng gè yàng de dòngwù.",
+          "pinyin": "Dòngwùyuán lǐ yǒu gèzhǒnggèyàng de dòngwù.",
           "vi": "Vườn thú đủ loại thú.",
           "en": "The zoo has all sorts of animals."
         },
         {
           "text": "花园里开着各种各样的花。",
-          "pinyin": "Huāyuán lǐ kāi zhe gèzhǒng gè yàng de huā.",
+          "pinyin": "Huāyuán lǐ kāi zhe gèzhǒnggèyàng de huā.",
           "vi": "Vườn nở đủ loại hoa.",
           "en": "All kinds of flowers bloom in the garden."
         },
         {
           "text": "他养过各种各样的宠物。",
-          "pinyin": "Tā yǎng guò gèzhǒng gè yàng de chǒngwù.",
+          "pinyin": "Tā yǎng guò gèzhǒnggèyàng de chǒngwù.",
           "vi": "Anh từng nuôi đủ loại thú cưng.",
           "en": "He has kept all manner of pets."
         }

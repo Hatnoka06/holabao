@@ -162,6 +162,7 @@ unit(2, 'Tình yêu, cưới hỏi và lễ tết', 'Love, weddings and festival
 ])
 
 unit(3, 'Sức khỏe và y tế', 'Health and medicine', """
+以免|dĩ miễn|để tránh|so as to avoid|o|多穿点儿，以免生病。|Mặc thêm kẻo ốm.|Wrap up so you don't fall ill.
 病房|bệnh phòng|phòng bệnh|ward|n|病房里很安静。|Phòng bệnh rất yên tĩnh.|The ward is quiet.
 病情|bệnh tình|bệnh tình|patient's condition|n|他的病情好转了。|Bệnh tình ông ấy đã đỡ.|His condition has improved.
 好转|hảo chuyển|chuyển biến tốt|to take a turn for the better|v|天气开始好转。|Thời tiết bắt đầu khá lên.|The weather is improving.
@@ -190,7 +191,7 @@ unit(3, 'Sức khỏe và y tế', 'Health and medicine', """
 伤害|thương hại|làm tổn hại|to harm|v|抽烟伤害身体。|Hút thuốc hại người.|Smoking harms your health.
 呼吸|hô hấp|hít thở|to breathe|v|请深呼吸。|Hãy hít sâu.|Take a deep breath.
 睡眠|thuỵ miên|giấc ngủ|sleep|n|睡眠不足对身体不好。|Thiếu ngủ hại sức khỏe.|Lack of sleep is bad for you.
-失眠|thất miên|mất ngủ|insomnia|v|我昨晚失眠了。|Đêm qua tôi mất ngủ.|I couldn't sleep last night.
+失眠|thất miên|mất ngủ|insomnia|v|我晚上常常失眠。|Tối tôi hay mất ngủ.|I often can't sleep at night.
 熬夜|ngao dạ|thức khuya|to stay up late|v|经常熬夜容易生病。|Thức khuya hoài dễ ốm.|Staying up late makes you ill.
 营养|dinh dưỡng|dinh dưỡng|nutrition|n|牛奶很有营养。|Sữa rất bổ.|Milk is nutritious.
 减肥|giảm phì|giảm cân|to lose weight|v|她为了减肥不吃晚饭。|Cô ấy bỏ bữa tối để giảm cân.|She skips dinner to lose weight.
@@ -208,7 +209,7 @@ unit(3, 'Sức khỏe và y tế', 'Health and medicine', """
 """, [
   ('dui-guomin', '对…过敏 / 对…有害', 'allergic to / harmful to', '对 + N + 过敏 / 有害 / 有益', '对 nêu đối tượng chịu tác động.',
    'Dui marks what is affected.',
-   [('我对花粉过敏。', 'Tôi dị ứng phấn hoa.', "I'm allergic to pollen."),
+   [('我对牛奶过敏。', 'Tôi dị ứng sữa.', "I'm allergic to milk."),
     ('熬夜对健康有害。', 'Thức khuya có hại.', 'Late nights harm your health.'),
     ('散步对身体有益。', 'Đi bộ có lợi cho cơ thể.', 'Walking does you good.')],
    [('c', '他', '对', '牛奶过敏。', ['对', '给', '向'], 'Anh dị ứng sữa.', "He's allergic to milk."),
@@ -230,7 +231,7 @@ unit(3, 'Sức khỏe và y tế', 'Health and medicine', """
     ('与其在家躺着，不如出去走走。', 'Nằm nhà không bằng ra ngoài đi dạo.', 'Rather than lie at home, go for a walk.'),
     ('与其担心，不如去检查一下。', 'Lo không bằng đi khám.', "Rather than worry, get checked.")],
    [('c', '', '与其', '熬夜，不如早点儿起床。', ['与其', '因为', '虽然'], 'Thức khuya không bằng dậy sớm.', 'Better to rise early than stay up late.'),
-    ('c', '与其节食，', '不如', '运动。', ['不如', '但是', '所以'], 'Nhịn ăn không bằng vận động.', 'Exercise beats dieting.'),
+    ('c', '与其不吃饭，', '不如', '运动。', ['不如', '但是', '所以'], 'Nhịn ăn không bằng vận động.', 'Exercise beats dieting.'),
     ('c', '与其等他，不如我们自己', '去', '。', ['去', '去过了', '不去过'], 'Đợi anh ấy không bằng ta tự đi.', "Rather than wait for him, let's go ourselves."),
     ('o', '与其生气，不如想想办法。', 'Giận không bằng nghĩ cách.', 'Better to find a solution than get angry.')]),
 ], [
@@ -274,7 +275,7 @@ unit(4, 'Ăn uống', 'Food and drink', """
 水分|thủy phân|lượng nước|moisture|n|天气热，要多补充水分。|Trời nóng phải bù nước.|Drink more in hot weather.
 补充|bổ sung|bổ sung|to replenish, add|v|我还想补充一点。|Tôi muốn bổ sung một ý.|I'd like to add a point.
 口味|khẩu vị|khẩu vị|flavour, taste|n|这个菜很合我的口味。|Món này hợp khẩu vị tôi.|This dish suits my taste.
-美味|mỹ vị|món ngon; ngon|delicious|a|妈妈做了一桌美味的菜。|Mẹ nấu một bàn món ngon.|Mum cooked a delicious spread.
+美味|mỹ vị|món ngon; ngon|delicious|a|妈妈做了很多美味的菜。|Mẹ nấu nhiều món ngon.|Mum cooked many delicious dishes.
 淡|đạm|nhạt|bland, light|a|这个汤太淡了。|Canh này nhạt quá.|This soup is bland.
 浓|nùng|đậm, đặc|strong, thick|a|我喜欢喝浓茶。|Tôi thích trà đặc.|I like strong tea.
 酸甜苦辣|toan điềm khổ lạt|chua ngọt đắng cay|the ups and downs (of taste and life)|p|他尝过生活的酸甜苦辣。|Ông đã nếm đủ đắng cay ngọt bùi.|He has tasted life's ups and downs.
@@ -283,11 +284,11 @@ unit(4, 'Ăn uống', 'Food and drink', """
 煮|chử|luộc, nấu|to boil|v|水开了，可以煮面了。|Nước sôi, nấu mì được rồi.|The water's boiling; cook the noodles.
 烧|thiêu|nấu; đốt|to cook; to burn|v|他很会烧鱼。|Anh kho cá giỏi.|He cooks fish well.
 加热|gia nhiệt|hâm nóng|to heat|v|饭凉了，加热一下吧。|Cơm nguội rồi, hâm lại đi.|The food is cold, heat it up.
-开水|khai thủy|nước sôi|boiled water|n|小心，开水很烫。|Cẩn thận, nước sôi nóng lắm.|Careful, the water is scalding.
+开水|khai thủy|nước sôi|boiled water|n|小心，开水很热。|Cẩn thận, nước sôi nóng lắm.|Careful, the water is very hot.
 锅|oa|nồi, chảo|pot, pan|n|锅里还有汤。|Trong nồi còn canh.|There's soup left in the pot.
-盆|bồn|chậu|basin|n|她端来一盆水果。|Cô bưng ra một chậu hoa quả.|She brought a bowl of fruit.
+盆|bồn|chậu|basin|n|她拿来一盆水果。|Cô mang ra một chậu hoa quả.|She brought out a bowl of fruit.
 叉子|xoa tử|cái nĩa|fork|n|请给我一把叉子。|Cho tôi một cái nĩa.|May I have a fork?
-剪刀|tiễn đao|cái kéo|scissors|n|剪刀放在抽屉里。|Kéo để trong ngăn kéo.|The scissors are in the drawer.
+剪刀|tiễn đao|cái kéo|scissors|n|剪刀放在包里。|Kéo để trong túi.|The scissors are in the bag.
 吸管|hấp quản|ống hút|drinking straw|n|喝豆浆不用吸管。|Uống sữa đậu không cần ống hút.|No straw needed for soya milk.
 """, [
   ('han-you', '含有 / 包含', 'to contain', 'N + 含有 / 包含 + N', '含有: chứa chất; 包含: bao gồm nội dung.',
@@ -297,7 +298,7 @@ unit(4, 'Ăn uống', 'Food and drink', """
     ('这种食品不含有糖。', 'Thực phẩm này không chứa đường.', 'This food contains no sugar.')],
    [('c', '蔬菜', '含有', '很多水分。', ['含有', '含量', '成分'], 'Rau chứa nhiều nước.', 'Vegetables contain much water.'),
     ('c', '房费', '包含', '早餐。', ['包含', '包装', '含量'], 'Tiền phòng gồm bữa sáng.', 'The room rate includes breakfast.'),
-    ('c', '可乐的糖', '含量', '很高。', ['含量', '含有', '包含'], 'Hàm lượng đường của cola cao.', "Cola's sugar content is high."),
+    ('c', '这种饮料的糖', '含量', '很高。', ['含量', '含有', '包含'], 'Đồ uống này nhiều đường.', "This drink's sugar content is high."),
     ('o', '这句话包含很深的意思。', 'Câu này hàm ý sâu.', 'This remark carries deep meaning.')]),
   ('you-you', '又…又…', 'both … and', '又 + adj + 又 + adj', '"Vừa… vừa…", hai tính chất cùng có.',
    'Both … and.',

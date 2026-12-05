@@ -9,6 +9,26 @@
   },
   "words": [
     {
+      "id": "zh.hsk5.yu-4",
+      "conceptId": "zh-yu-4",
+      "hanzi": "于",
+      "pinyin": "yú",
+      "hanViet": "vu",
+      "vi": "ở, đối với",
+      "en": "in, to (formal)",
+      "pos": "other",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他生于北京。",
+          "pinyin": "Tā shēng yú Běijīng.",
+          "vi": "Anh sinh ở Bắc Kinh.",
+          "en": "He was born in Beijing."
+        }
+      ]
+    },
+    {
       "id": "zh.hsk5.zuzhi",
       "conceptId": "zh-zuzhi",
       "hanzi": "组织",
@@ -1050,7 +1070,7 @@
         },
         {
           "type": "cloze",
-          "before": "委员会由五名专家",
+          "before": "这个小组由五名专家",
           "after": "。",
           "answer": "构成",
           "options": [
@@ -1058,8 +1078,8 @@
             "结构化",
             "成绩"
           ],
-          "vi": "Hội đồng gồm năm chuyên gia.",
-          "en": "The committee comprises five experts."
+          "vi": "Nhóm gồm năm chuyên gia.",
+          "en": "The panel comprises five experts."
         },
         {
           "type": "order",

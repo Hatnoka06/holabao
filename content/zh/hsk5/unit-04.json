@@ -621,10 +621,10 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "妈妈做了一桌美味的菜。",
-          "pinyin": "Māma zuò le yì zhuō měiwèi de cài.",
-          "vi": "Mẹ nấu một bàn món ngon.",
-          "en": "Mum cooked a delicious spread."
+          "text": "妈妈做了很多美味的菜。",
+          "pinyin": "Māma zuò le hěn duō měiwèi de cài.",
+          "vi": "Mẹ nấu nhiều món ngon.",
+          "en": "Mum cooked many delicious dishes."
         }
       ]
     },
@@ -801,10 +801,10 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "小心，开水很烫。",
-          "pinyin": "Xiǎoxīn, kāishuǐ hěn tàng.",
+          "text": "小心，开水很热。",
+          "pinyin": "Xiǎoxīn, kāishuǐ hěn rè.",
           "vi": "Cẩn thận, nước sôi nóng lắm.",
-          "en": "Careful, the water is scalding."
+          "en": "Careful, the water is very hot."
         }
       ]
     },
@@ -841,10 +841,10 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "她端来一盆水果。",
-          "pinyin": "Tā duān lái yì pén shuǐguǒ.",
-          "vi": "Cô bưng ra một chậu hoa quả.",
-          "en": "She brought a bowl of fruit."
+          "text": "她拿来一盆水果。",
+          "pinyin": "Tā ná lái yì pén shuǐguǒ.",
+          "vi": "Cô mang ra một chậu hoa quả.",
+          "en": "She brought out a bowl of fruit."
         }
       ]
     },
@@ -881,10 +881,10 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "剪刀放在抽屉里。",
-          "pinyin": "Jiǎndāo fàng zài chōuti lǐ.",
-          "vi": "Kéo để trong ngăn kéo.",
-          "en": "The scissors are in the drawer."
+          "text": "剪刀放在包里。",
+          "pinyin": "Jiǎndāo fàng zài bāo lǐ.",
+          "vi": "Kéo để trong túi.",
+          "en": "The scissors are in the bag."
         }
       ]
     },
@@ -970,7 +970,7 @@
         },
         {
           "type": "cloze",
-          "before": "可乐的糖",
+          "before": "这种饮料的糖",
           "after": "很高。",
           "answer": "含量",
           "options": [
@@ -978,8 +978,8 @@
             "含有",
             "包含"
           ],
-          "vi": "Hàm lượng đường của cola cao.",
-          "en": "Cola's sugar content is high."
+          "vi": "Đồ uống này nhiều đường.",
+          "en": "This drink's sugar content is high."
         },
         {
           "type": "order",

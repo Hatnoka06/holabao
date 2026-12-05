@@ -9,6 +9,26 @@
   },
   "words": [
     {
+      "id": "zh.hsk5.weibi",
+      "conceptId": "zh-weibi",
+      "hanzi": "未必",
+      "pinyin": "wèibì",
+      "hanViet": "vị tất",
+      "vi": "chưa chắc",
+      "en": "not necessarily",
+      "pos": "adverb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他说的未必对。",
+          "pinyin": "Tā shuō de wèibì duì.",
+          "vi": "Lời anh chưa chắc đúng.",
+          "en": "He isn't necessarily right."
+        }
+      ]
+    },
+    {
       "id": "zh.hsk5.ai-2",
       "conceptId": "zh-ai-2",
       "hanzi": "哎",
@@ -32,7 +52,7 @@
       "id": "zh.hsk5.ai-3",
       "conceptId": "zh-ai-3",
       "hanzi": "唉",
-      "pinyin": "āi",
+      "pinyin": "ài",
       "hanViet": "ai",
       "vi": "haizz",
       "en": "sigh",
@@ -69,10 +89,10 @@
       ]
     },
     {
-      "id": "zh.hsk5.e-2",
-      "conceptId": "zh-e-2",
+      "id": "zh.hsk5.o",
+      "conceptId": "zh-o",
       "hanzi": "哦",
-      "pinyin": "é",
+      "pinyin": "ò",
       "hanViet": "nga",
       "vi": "ồ, à",
       "en": "oh",
@@ -601,9 +621,9 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "我们要避免犯同样的错。",
-          "pinyin": "Wǒmen yào bìmiǎn fàn tóngyàng de cuò.",
-          "vi": "Tránh phạm lại lỗi đó.",
+          "text": "我们要避免同样的错误。",
+          "pinyin": "Wǒmen yào bìmiǎn tóngyàng de cuòwù.",
+          "vi": "Tránh lặp lại lỗi đó.",
           "en": "Let's avoid repeating the mistake."
         }
       ]
@@ -781,10 +801,10 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "广州是广东省的省会。",
-          "pinyin": "Guǎng zhōu shì guǎng dōng shěng de shěnghuì.",
-          "vi": "Quảng Châu là tỉnh lỵ Quảng Đông.",
-          "en": "Guangzhou is Guangdong's capital."
+          "text": "这个城市是省会。",
+          "pinyin": "Zhè ge chéngshì shì shěnghuì.",
+          "vi": "Thành phố này là tỉnh lỵ.",
+          "en": "This city is the provincial capital."
         }
       ]
     },
@@ -1197,7 +1217,7 @@
         },
         {
           "type": "cloze",
-          "before": "天气变冷，树叶",
+          "before": "天气变冷，树上的叶子",
           "after": "落下。",
           "answer": "必然",
           "options": [
@@ -1223,7 +1243,7 @@
         },
         {
           "type": "order",
-          "text": "经验多的人未必不犯错。",
+          "text": "经验多的人未必不出错。",
           "vi": "Người nhiều kinh nghiệm chưa chắc không sai.",
           "en": "Experienced people can still err."
         }

@@ -9,6 +9,26 @@
   },
   "words": [
     {
+      "id": "zh.hsk5.eryan",
+      "conceptId": "zh-eryan",
+      "hanzi": "而言",
+      "pinyin": "éryán",
+      "hanViet": "nhi ngôn",
+      "vi": "mà nói",
+      "en": "as far as … goes",
+      "pos": "other",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "对我而言，健康最重要。",
+          "pinyin": "Duì wǒ éryán, jiànkāng zuì zhòngyào.",
+          "vi": "Với tôi, sức khỏe quan trọng nhất.",
+          "en": "For me, health matters most."
+        }
+      ]
+    },
+    {
       "id": "zh.hsk5.meiti",
       "conceptId": "zh-meiti",
       "hanzi": "媒体",
@@ -301,8 +321,8 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "今晚直播足球比赛。",
-          "pinyin": "Jīn wǎn zhíbō zúqiú bǐsài.",
+          "text": "晚上直播足球比赛。",
+          "pinyin": "Wǎnshang zhíbō zúqiú bǐsài.",
           "vi": "Tối nay truyền trực tiếp bóng đá.",
           "en": "Tonight the football is live."
         }
@@ -904,19 +924,19 @@
       "examples": [
         {
           "text": "就内容而言，这部影片很好。",
-          "pinyin": "Jiù nèiróng ér yán, zhè bù yǐngpiàn hěn hǎo.",
+          "pinyin": "Jiù nèiróng éryán, zhè bù yǐngpiàn hěn hǎo.",
           "vi": "Về nội dung, phim này hay.",
           "en": "As for content, the film is good."
         },
         {
           "text": "就年龄而言，他还很年轻。",
-          "pinyin": "Jiù niánlíng ér yán, tā hái hěn niánqīng.",
+          "pinyin": "Jiù niánlíng éryán, tā hái hěn niánqīng.",
           "vi": "Xét tuổi, anh còn trẻ.",
           "en": "As far as age goes, he is still young."
         },
         {
           "text": "就影响而言，网络超过了电视。",
-          "pinyin": "Jiù yǐngxiǎng ér yán, wǎngluò chāoguò le diànshì.",
+          "pinyin": "Jiù yǐngxiǎng éryán, wǎngluò chāoguò le diànshì.",
           "vi": "Về ảnh hưởng, mạng đã vượt truyền hình.",
           "en": "In influence, the internet has passed television."
         }
@@ -1017,7 +1037,7 @@
         },
         {
           "type": "cloze",
-          "before": "节目结束后，观众纷纷",
+          "before": "节目结束以后，观众纷纷",
           "after": "。",
           "answer": "离开",
           "options": [
@@ -1153,14 +1173,14 @@
         },
         {
           "text": "导演说，就他而言，拍摄纪录片最大的乐趣是认识普通人。",
-          "pinyin": "Dǎoyǎn shuō, jiù tā ér yán, pāishè jìlùpiàn zuì dà de lèqù shì rènshi pǔtōngrén.",
+          "pinyin": "Dǎoyǎn shuō, jiù tā éryán, pāishè jìlùpiàn zuì dà de lèqù shì rènshi pǔtōngrén.",
           "vi": "Đạo diễn nói, với anh niềm vui lớn nhất khi làm phim tài liệu là quen biết người bình thường.",
           "en": "He said that for him the great joy of documentaries is meeting ordinary people."
         },
         {
-          "text": "节目播出后，观众纷纷留言表示支持。",
-          "pinyin": "Jiémù bōchū hòu, guānzhòng fēnfēn liúyán biǎoshì zhīchí.",
-          "vi": "Chương trình phát xong, khán giả đua nhau bình luận ủng hộ.",
+          "text": "节目结束以后，观众纷纷留言支持他。",
+          "pinyin": "Jiémù jiéshù yǐhòu, guānzhòng fēnfēn liúyán zhīchí tā.",
+          "vi": "Chương trình kết thúc, khán giả đua nhau bình luận ủng hộ.",
           "en": "After the broadcast viewers sent many messages of support."
         }
       ],

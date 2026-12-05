@@ -12,13 +12,18 @@ function unknownChars(text: string, known: Set<string>): string[] {
   const chars = [...text]
   const best: string[][] = Array.from({ length: chars.length + 1 }, () => [])
   for (let i = chars.length - 1; i >= 0; i--) {
-    let pick = /\p{Script=Han}/u.test(chars[i]) ? [chars[i], ...best[i + 1]] : best[i + 1]
+    // 儿 sau một chữ Hán là âm "er hóa" (一点儿, 玩儿), không phải từ mới
+    const erhua = chars[i] === '儿' && i > 0 && /\p{Script=Han}/u.test(chars[i - 1])
+    let pick = !erhua && /\p{Script=Han}/u.test(chars[i]) ? [chars[i], ...best[i + 1]] : best[i + 1]
     for (let end = i + 1; end <= chars.length; end++)
       if (best[end].length < pick.length && known.has(chars.slice(i, end).join(''))) pick = best[end]
     best[i] = pick
   }
   return best[0]
 }
+
+// Không có mục riêng trong danh sách HSK nhưng người học gặp từ cấp 1 (没 trong 没有) và họ người Trung phổ biến
+const ALWAYS_KNOWN = ['没', '话', '房', '王', '李', '林']
 
 export function validate(files: SourceFile[]) {
   const errors: string[] = []
@@ -61,7 +66,7 @@ export function validate(files: SourceFile[]) {
     for (const item of [...unit.grammar, ...unit.readings]) claim(item.id, path)
     if (unit.lang !== 'zh') continue
 
-    const known = new Set(zhWords.filter((w) => w.level <= unit.level).map((w) => w.hanzi))
+    const known = new Set([...ALWAYS_KNOWN, ...zhWords.filter((w) => w.level <= unit.level).map((w) => w.hanzi)])
     const sentences = [...unit.grammar.flatMap((g) => g.examples), ...unit.readings.flatMap((r) => r.lines)]
     for (const s of sentences) {
       if (!s.pinyin || !PINYIN_CHARS.test(s.pinyin)) errors.push(`${path}: câu "${s.text}": thiếu pinyin hoặc dấu thanh không hợp lệ`)

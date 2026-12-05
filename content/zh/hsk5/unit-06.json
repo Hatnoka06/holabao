@@ -9,6 +9,26 @@
   },
   "words": [
     {
+      "id": "zh.hsk5.weizhu",
+      "conceptId": "zh-weizhu",
+      "hanzi": "为主",
+      "pinyin": "wéizhǔ",
+      "hanViet": "vi chủ",
+      "vi": "lấy làm chính",
+      "en": "to give priority to",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "早饭以牛奶为主。",
+          "pinyin": "Zǎofàn yǐ niúnǎi wéizhǔ.",
+          "vi": "Bữa sáng chủ yếu là sữa.",
+          "en": "Breakfast is mainly milk."
+        }
+      ]
+    },
+    {
       "id": "zh.hsk5.qiye",
       "conceptId": "zh-qiye",
       "hanzi": "企业",
@@ -241,8 +261,8 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "他给报社投了一篇文章。",
-          "pinyin": "Tā gěi bàoshè tóu le yì piān wénzhāng.",
+          "text": "他给报纸投了一篇文章。",
+          "pinyin": "Tā gěi bàozhǐ tóu le yì piān wénzhāng.",
           "vi": "Anh gửi báo một bài.",
           "en": "He submitted an article to the paper."
         }
@@ -1140,10 +1160,10 @@
       },
       "lines": [
         {
-          "text": "王明和一个伙伴经营一家小书店。",
-          "pinyin": "Wáng míng hé yí gè huǒbàn jīngyíng yì jiā xiǎo shūdiàn.",
-          "vi": "Vương Minh và một người bạn kinh doanh hiệu sách nhỏ.",
-          "en": "Wang Ming runs a small bookshop with a partner."
+          "text": "小王和一个伙伴经营一家小书店。",
+          "pinyin": "Xiǎo wáng hé yí gè huǒbàn jīngyíng yì jiā xiǎo shūdiàn.",
+          "vi": "Tiểu Vương và một người bạn kinh doanh hiệu sách nhỏ.",
+          "en": "Xiao Wang runs a small bookshop with a partner."
         },
         {
           "text": "开业第一年，由于成本高，他们亏了不少钱。",

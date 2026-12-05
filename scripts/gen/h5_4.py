@@ -3,7 +3,8 @@ from zhlib2 import unit as _u
 unit = partial(_u, 5)
 
 unit(13, 'Thể thao và thi đấu', 'Sport and competition', """
-裁判|tài phán|trọng tài|referee|n|裁判吹了哨子。|Trọng tài thổi còi.|The referee blew the whistle.
+难免|nan miễn|khó tránh|hard to avoid|a|刚开始学，出错是难免的。|Mới học, sai là khó tránh.|Mistakes are bound to happen at first.
+裁判|tài phán|trọng tài|referee|n|裁判宣布比赛开始。|Trọng tài tuyên bố bắt đầu.|The referee started the match.
 冠军|quán quân|quán quân|champion|n|他得了游泳冠军。|Anh đoạt chức vô địch bơi.|He won the swimming title.
 决赛|quyết tái|chung kết|final|n|我们班进了决赛。|Lớp tôi vào chung kết.|Our class reached the final.
 比分|tỷ phân|tỷ số|score|n|现在的比分是二比一。|Tỷ số hiện là hai một.|The score is two to one.
@@ -45,8 +46,8 @@ unit(13, 'Thể thao và thi đấu', 'Sport and competition', """
 幸运|hạnh vận|may mắn|lucky|a|我们很幸运地赢了。|Chúng ta may mắn thắng.|We were lucky to win.
 运气|vận khí|vận may|luck|n|今天运气不好。|Hôm nay xui.|Luck was against us today.
 好运|hảo vận|vận may tốt|good luck|n|祝你好运！|Chúc bạn may mắn!|Good luck!
-扶|phù|đỡ, dìu|to support with the hand|v|队友扶他走下赛场。|Đồng đội dìu anh rời sân.|A team-mate helped him off.
-摔|suất|ngã; quăng|to fall; to throw down|v|他跑步时摔了一跤。|Anh chạy bị ngã một cú.|He took a fall while running.
+扶|phù|đỡ, dìu|to support with the hand|v|队员扶他走下赛场。|Đồng đội dìu anh rời sân.|A team-mate helped him off.
+摔|suất|ngã; quăng|to fall; to throw down|v|他跑步时摔了一下。|Anh chạy bị ngã một cái.|He took a fall while running.
 伸|thân|duỗi, vươn|to stretch|v|运动前先伸一伸腿。|Trước khi tập duỗi chân đã.|Stretch your legs before exercising.
 """, [
   ('jinguan', '尽管…还是/仍然…', 'even though', '尽管 + 事实，还是 + 结果', '"Mặc dù… vẫn…", nói sự thật đã có.', 'Concession about a real fact.',
@@ -62,13 +63,13 @@ unit(13, 'Thể thao và thi đấu', 'Sport and competition', """
     ('她以第一名的成绩进入决赛。', 'Cô vào chung kết với hạng nhất.', 'She reached the final in first place.'),
     ('我们队以一比三输了。', 'Đội ta thua một ba.', 'We lost one to three.')],
    [('c', '他', '以', '十秒的成绩打破了纪录。', ['以', '用着', '把'], 'Anh phá kỷ lục với mười giây.', 'He broke the record with ten seconds.'),
-    ('c', '主队以二', '比', '零胜了。', ['比', '和着', '对于'], 'Đội chủ nhà thắng hai không.', 'The home side won two nil.'),
+    ('c', '红队以二', '比', '零胜了。', ['比', '和着', '对于'], 'Đội đỏ thắng hai không.', 'The red team won two nil.'),
     ('c', '她以优秀的成绩', '毕业', '了。', ['毕业', '结束业', '作业'], 'Cô tốt nghiệp loại ưu.', 'She graduated with distinction.'),
     ('o', '北京队以五分的优势胜了。', 'Đội Bắc Kinh thắng hơn năm điểm.', 'Beijing won by five points.')]),
   ('mian-yu', '难免', 'hard to avoid', '难免 + (会) + V', '"Khó tránh khỏi".', "It's bound to happen.",
    [('第一次比赛，难免紧张。', 'Lần đầu thi đấu khó tránh hồi hộp.', 'A first match is bound to make you nervous.'),
     ('训练强度大，难免会累。', 'Tập nặng khó tránh mệt.', 'Hard training is bound to tire you.'),
-    ('人难免会犯错误。', 'Con người ai chẳng có lúc sai.', 'Everyone makes mistakes.')],
+    ('人难免会有错误。', 'Con người ai chẳng có lúc sai.', 'Everyone makes mistakes.')],
    [('c', '刚学的时候', '难免', '会摔倒。', ['难免', '难得', '难忘'], 'Mới học khó tránh bị ngã.', 'Beginners are bound to fall.'),
     ('c', '输了比赛，难免', '难过', '。', ['难过', '难度的', '困难地'], 'Thua trận khó tránh buồn.', 'Losing is bound to hurt.'),
     ('c', '工作太多，难免', '会', '出错。', ['会', '把', '被'], 'Việc nhiều khó tránh sai.', 'With so much work, errors will happen.'),
@@ -77,15 +78,16 @@ unit(13, 'Thể thao và thi đấu', 'Sport and competition', """
   ('juesai', '决赛那一天', 'The day of the final', [
     (None, '上个月，我们学校的足球队进了决赛。', 'Tháng trước đội bóng trường tôi vào chung kết.', 'Last month our school team reached the final.'),
     (None, '对手很强大，比赛非常激烈。', 'Đối thủ mạnh, trận đấu quyết liệt.', 'The opponents were strong and the match was fierce.'),
-    (None, '尽管队长摔了一跤，他还是坚持到最后。', 'Dù đội trưởng ngã một cú, anh vẫn trụ đến cuối.', 'Although the captain took a fall, he played to the end.'),
-    (None, '最后我们以二比一赢了，大家疯狂地欢呼。', 'Cuối cùng ta thắng hai một, mọi người reo hò cuồng nhiệt.', 'We won two to one and everyone cheered wildly.'),
+    (None, '尽管队长摔倒了，他还是坚持到最后。', 'Dù đội trưởng ngã một cú, anh vẫn trụ đến cuối.', 'Although the captain took a fall, he played to the end.'),
+    (None, '最后我们以二比一赢了，大家高兴得不得了。', 'Cuối cùng ta thắng hai một, mọi người mừng khôn xiết.', 'We won two to one and everyone was overjoyed.'),
   ], [('Tỷ số chung cuộc?', 'The final score?', [('Hai một', 'Two to one'), ('Ba không', 'Three nil'), ('Hòa', 'A draw')], 0),
       ('Đội trưởng làm gì sau khi ngã?', 'After falling the captain…', [('Chơi đến cuối', 'Played on'), ('Rời sân', 'Left the pitch'), ('Làm trọng tài', 'Became referee')], 0)]),
 ])
 
 unit(14, 'Động vật và cây cối', 'Animals and plants', """
+各种各样~gè zhǒng gè yàng|các chủng các dạng|đủ mọi loại|all kinds of|a|超市里有各种各样的水果。|Siêu thị đủ loại hoa quả.|The supermarket has all sorts of fruit.
 宠物|sủng vật|thú cưng|pet|n|很多人把宠物当成家人。|Nhiều người coi thú cưng như người nhà.|Many see pets as family.
-虫子|trùng tử|con sâu, bọ|insect, bug|n|树叶上有一条虫子。|Trên lá có con sâu.|There's a bug on the leaf.
+虫子|trùng tử|con sâu, bọ|insect, bug|n|菜上有一条虫子。|Trên rau có con sâu.|There's a bug on the greens.
 昆虫|côn trùng|côn trùng|insect|n|蝴蝶是一种昆虫。|Bướm là một loại côn trùng.|A butterfly is an insect.
 蝴蝶|hồ điệp|con bướm|butterfly|n|花园里有很多蝴蝶。|Vườn nhiều bướm.|The garden is full of butterflies.
 猴子|hầu tử|con khỉ|monkey|n|动物园的猴子很调皮。|Khỉ vườn thú nghịch lắm.|The zoo monkeys are mischievous.
@@ -96,7 +98,7 @@ unit(14, 'Động vật và cây cối', 'Animals and plants', """
 龙|long|rồng|dragon|n|龙是中华文化的象征。|Rồng là biểu tượng văn hóa Trung Hoa.|The dragon symbolises Chinese culture.
 翅膀|sí bàng|cánh|wing|n|小鸟张开了翅膀。|Chim non dang cánh.|The little bird spread its wings.
 尾巴|vĩ ba|cái đuôi|tail|n|小狗摇着尾巴。|Cún vẫy đuôi.|The puppy is wagging its tail.
-匹|thất|con (ngựa), xấp (vải)|measure for horses, cloth|m|草地上有一匹马。|Bãi cỏ có một con ngựa.|There is a horse on the grass.
+匹~pǐ|thất|con (ngựa), xấp (vải)|measure for horses, cloth|m|草地上有一匹马。|Bãi cỏ có một con ngựa.|There is a horse on the grass.
 颗|khỏa|viên, hạt|measure for small round things|m|天上有很多颗星星。|Trời nhiều sao.|There are many stars in the sky.
 朵|đóa|đám (mây), bông|measure for flowers, clouds|m|天上飘着一朵白云。|Trời có đám mây trắng.|A white cloud drifts by.
 种子|chủng tử|hạt giống|seed|n|春天农民种下种子。|Xuân đến nông dân gieo hạt.|Farmers sow seed in spring.
@@ -111,18 +113,18 @@ unit(14, 'Động vật và cây cối', 'Animals and plants', """
 群|quần|đàn, nhóm|group, flock|m|天上飞过一群鸟。|Một đàn chim bay qua.|A flock of birds flew past.
 群体|quần thể|quần thể, nhóm|community, group|n|老年人是一个特殊群体。|Người già là nhóm đặc biệt.|The elderly are a special group.
 成熟|thành thục|chín; trưởng thành|ripe; mature|a|苹果成熟了。|Táo chín rồi.|The apples are ripe.
-摘|trích|hái|to pick|v|我们去果园摘水果。|Chúng tôi ra vườn hái quả.|We went fruit picking.
+摘|trích|hái|to pick|v|我们去农村摘水果。|Chúng tôi ra vườn hái quả.|We went fruit picking.
 浇|kiêu|tưới|to water|v|奶奶每天给花浇水。|Ngày nào bà cũng tưới hoa.|Grandma waters the flowers daily.
 养|dưỡng|nuôi|to raise, keep|v|他在家养了一只猫。|Anh nuôi con mèo.|He keeps a cat.
 咬|giảo|cắn|to bite|v|那只狗不咬人。|Con chó đó không cắn.|That dog doesn't bite.
-追|truy|đuổi|to chase|v|小狗在追蝴蝶。|Cún đuổi bướm.|The puppy is chasing a butterfly.
+追~zhuī|truy|đuổi|to chase|v|小狗在追蝴蝶。|Cún đuổi bướm.|The puppy is chasing a butterfly.
 抓|trảo|tóm, bắt|to catch, grab|v|猫抓住了一只虫子。|Mèo tóm được con bọ.|The cat caught a bug.
 摸|mô|sờ|to touch|v|不要随便摸动物。|Đừng tùy tiện sờ thú.|Don't just touch the animals.
 喂|uy|cho ăn|to feed|v|请不要喂猴子。|Xin đừng cho khỉ ăn.|Please don't feed the monkeys.
 可爱|khả ái|đáng yêu|lovely|a|这只兔子很可爱。|Thỏ này đáng yêu.|This rabbit is adorable.
 凶|hung|dữ|fierce|a|这只狗看起来很凶。|Con chó này trông dữ.|This dog looks fierce.
 丑|xú|xấu|ugly|a|小鸭子觉得自己很丑。|Vịt con thấy mình xấu.|The duckling thought itself ugly.
-怪|quái|kỳ lạ; trách|strange; to blame|a|昨晚我听见一个怪声音。|Đêm qua tôi nghe tiếng lạ.|I heard a strange noise last night.
+怪|quái|kỳ lạ; trách|strange; to blame|a|晚上我听见一个怪声音。|Buổi tối tôi nghe tiếng lạ.|I heard a strange noise last night.
 可怕|khả phạ|đáng sợ|frightening|a|那条蛇太可怕了。|Con rắn ấy đáng sợ quá.|That snake was terrifying.
 善良|thiện lương|lương thiện|kind-hearted|a|她是个善良的人。|Cô là người tốt bụng.|She is a kind soul.
 保护|bảo hộ|bảo vệ|to protect|v|我们应该保护动物。|Ta nên bảo vệ động vật.|We should protect animals.
@@ -133,7 +135,7 @@ unit(14, 'Động vật và cây cối', 'Animals and plants', """
     ('水果被猴子给拿走了。', 'Quả bị khỉ lấy mất.', 'The fruit was snatched by a monkey.')],
    [('c', '面包被鸭子', '给', '吃了。', ['给', '让过', '把'], 'Bánh bị vịt ăn mất.', 'The ducks ate the bread.'),
     ('c', '我的帽子', '被', '风给刮走了。', ['被', '把', '对'], 'Mũ tôi bị gió thổi bay.', 'My hat was blown away.'),
-    ('c', '树叶被虫子给吃', '光', '了。', ['光', '完成', '过去'], 'Lá bị sâu ăn trụi.', 'The leaves were stripped by insects.'),
+    ('c', '菜被虫子给吃', '光', '了。', ['光', '完成', '过去'], 'Rau bị sâu ăn trụi.', 'The greens were stripped by insects.'),
     ('o', '那只兔子被我弟弟给放走了。', 'Con thỏ bị em tôi thả mất.', 'My brother let the rabbit go.')]),
   ('shenzhi', '甚至', 'even', '…，甚至…', '"Thậm chí".', 'Even, going so far as.',
    [('他很怕蛇，甚至不敢看照片。', 'Anh sợ rắn, thậm chí không dám nhìn ảnh.', "He's so afraid of snakes he won't even look at photos."),
@@ -167,11 +169,11 @@ unit(15, 'Địa lý, thời tiết và môi trường', 'Geography, weather and
 地区|địa khu|khu vực|region|n|这个地区很少下雨。|Vùng này ít mưa.|It seldom rains in this region.
 地下|địa hạ|dưới đất|underground|n|地下有丰富的水。|Dưới đất nhiều nước.|There is plenty of water underground.
 地震|địa chấn|động đất|earthquake|n|昨天发生了地震。|Hôm qua có động đất.|There was an earthquake yesterday.
-暴雨|bạo vũ|mưa bão|rainstorm|n|气象台说明天有暴雨。|Đài báo mai mưa to.|A downpour is forecast for tomorrow.
+暴雨|bạo vũ|mưa bão|rainstorm|n|天气预报说明天有暴雨。|Đài báo mai mưa to.|A downpour is forecast for tomorrow.
 雨水|vũ thủy|nước mưa|rainwater|n|今年雨水很多。|Năm nay mưa nhiều.|It has been a wet year.
 预报|dự báo|dự báo|forecast|n|天气预报说今天很热。|Dự báo nói hôm nay nóng.|The forecast says it will be hot.
 预测|dự trắc|dự đoán|to predict|v|地震很难预测。|Động đất khó dự đoán.|Earthquakes are hard to predict.
-预防|dự phòng|phòng ngừa|to prevent|v|我们要预防火灾。|Phải phòng cháy.|We must guard against fire.
+预防|dự phòng|phòng ngừa|to prevent|v|我们要预防疾病。|Phải phòng bệnh.|We must guard against disease.
 雾|vụ|sương mù|fog|n|今天早上雾很大。|Sáng nay sương mù dày.|It was very foggy this morning.
 冻|đống|đóng băng; lạnh cóng|to freeze|v|外面太冷，我快冻坏了。|Ngoài lạnh, tôi sắp cóng rồi.|It's so cold I'm freezing.
 升温|thăng ôn|tăng nhiệt|to warm up|v|下周气温开始升温。|Tuần sau trời ấm lên.|It warms up next week.
@@ -220,14 +222,14 @@ unit(15, 'Địa lý, thời tiết và môi trường', 'Geography, weather and
     ('他不但不节省，反而浪费。', 'Anh không tiết kiệm mà còn lãng phí.', 'Instead of saving, he wastes.'),
     ('环境不但没改善，反而更差了。', 'Môi trường không khá lên mà còn tệ đi.', 'The environment has got worse, not better.')],
    [('c', '天气不但没升温，', '反而', '更冷了。', ['反而', '反正', '反对'], 'Trời không ấm lên mà lạnh thêm.', 'Instead of warming, it got colder.'),
-    ('c', '他', '不但', '不帮忙，反而添麻烦。', ['不但', '不然', '不如'], 'Anh không giúp còn gây phiền.', 'He not only fails to help but makes trouble.'),
+    ('c', '他', '不但', '不帮忙，反而找麻烦。', ['不但', '不然', '不如'], 'Anh không giúp còn gây phiền.', 'He not only fails to help but makes trouble.'),
     ('c', '吃了药，不但没好，反而更', '严重', '了。', ['严重', '重要了', '尊重'], 'Uống thuốc không đỡ còn nặng hơn.', 'The medicine made it worse.'),
     ('o', '问题不但没解决，反而更多了。', 'Vấn đề chưa xong mà còn thêm.', 'The problems multiplied instead of being solved.')]),
   ('caiqu', '采取…措施', 'to take measures', '采取 + (有效)措施 + 来 + V', '采取 đi với 措施、办法、行动.', 'The set phrase for taking action.',
    [('我们必须采取措施保护水资源。', 'Ta phải có biện pháp bảo vệ nguồn nước.', 'We must take steps to protect water.'),
     ('政府采取措施减少污染。', 'Chính phủ có biện pháp giảm ô nhiễm.', 'The government acted to cut pollution.'),
     ('学校采取了安全措施。', 'Trường đã áp dụng biện pháp an toàn.', 'The school took safety measures.')],
-   [('c', '各地应该', '采取', '措施预防火灾。', ['采取', '采访', '彩色'], 'Các nơi nên có biện pháp phòng cháy.', 'Every area should act to prevent fires.'),
+   [('c', '各地应该', '采取', '措施预防疾病。', ['采取', '采访', '彩色'], 'Các nơi nên có biện pháp phòng bệnh.', 'Every area should act to prevent disease.'),
     ('c', '这些', '措施', '很有效果。', ['措施', '错事', '错误'], 'Biện pháp này hiệu quả.', 'These measures work well.'),
     ('c', '采取行动', '以后', '，情况改善了。', ['以后', '以及', '以免'], 'Hành động xong, tình hình khá lên.', 'Things improved after action was taken.'),
     ('o', '我们要马上采取措施。', 'Ta phải có biện pháp ngay.', 'We must act at once.')]),
@@ -242,6 +244,7 @@ unit(15, 'Địa lý, thời tiết và môi trường', 'Geography, weather and
 ])
 
 unit(16, 'Xã hội, pháp luật và trật tự', 'Society, law and order', """
+凡是|phàm thị|hễ là|every, whatever|adv|凡是学生都可以参加。|Hễ là học sinh đều được tham gia.|Any student may take part.
 法院|pháp viện|tòa án|court|n|他在法院工作。|Anh làm ở tòa án.|He works at the court.
 合法|hợp pháp|hợp pháp|legal|a|这样做是合法的。|Làm vậy là hợp pháp.|Doing this is legal.
 违法|vi pháp|phạm pháp|illegal|v|超速是违法行为。|Chạy quá tốc độ là phạm luật.|Speeding is against the law.
@@ -274,10 +277,10 @@ unit(16, 'Xã hội, pháp luật và trật tự', 'Society, law and order', ""
 市民|thị dân|người dân thành phố|city residents|n|市民对新规定很支持。|Dân thành phố ủng hộ quy định mới.|Residents support the new rule.
 人民|nhân dân|nhân dân|the people|n|政府为人民服务。|Chính phủ phục vụ nhân dân.|Government serves the people.
 老百姓|lão bách tính|dân thường|ordinary people|n|老百姓最关心物价。|Dân thường quan tâm nhất giá cả.|Ordinary people care most about prices.
-公务|công vụ|việc công|official business|n|他因公务去北京。|Anh đi Bắc Kinh vì việc công.|He went to Beijing on official business.
+公务|công vụ|việc công|official business|n|他去北京办公务。|Anh đi Bắc Kinh vì việc công.|He went to Beijing on official business.
 户外|hộ ngoại|ngoài trời|outdoors|n|周末他喜欢户外活动。|Cuối tuần anh thích hoạt động ngoài trời.|He enjoys outdoor activities.
 广场|quảng trường|quảng trường|square|n|晚上很多人在广场跳舞。|Tối nhiều người nhảy ở quảng trường.|Many dance in the square in the evening.
-机构|cơ cấu|cơ quan, tổ chức|organisation|n|这是一个公益机构。|Đây là tổ chức công ích.|This is a charitable body.
+机构|cơ cấu|cơ quan, tổ chức|organisation|n|这是一个帮助老人的机构。|Đây là tổ chức giúp người già.|This body helps the elderly.
 志愿者|chí nguyện giả|tình nguyện viên|volunteer|n|他是一名志愿者。|Anh là tình nguyện viên.|He is a volunteer.
 捐|quyên|quyên góp|to donate|v|大家为山区捐书。|Mọi người quyên sách cho vùng núi.|People donated books to the mountain villages.
 贫困|bần khốn|nghèo khó|poor|a|他帮助贫困家庭。|Anh giúp gia đình nghèo.|He helps poor families.
@@ -315,7 +318,7 @@ unit(16, 'Xã hội, pháp luật và trật tự', 'Society, law and order', ""
   ('qianbao', '丢钱包以后', 'After losing a wallet', [
     (None, '周末，一位老人在广场上丢了钱包。', 'Cuối tuần, một cụ làm rơi ví ở quảng trường.', 'At the weekend an old man lost his wallet in the square.'),
     (None, '他很着急，马上报警。', 'Cụ lo lắng, báo công an ngay.', 'Worried, he called the police at once.'),
-    (None, '根据现场的情况，保安很快找到了拾到钱包的志愿者。', 'Theo hiện trường, bảo vệ nhanh chóng tìm được tình nguyện viên nhặt ví.', 'From the scene, a guard soon found the volunteer who had picked it up.'),
+    (None, '根据现场的情况，保安很快找到了捡到钱包的志愿者。', 'Theo hiện trường, bảo vệ nhanh chóng tìm được tình nguyện viên nhặt ví.', 'From the scene, a guard soon found the volunteer who had picked it up.'),
     (None, '老人拿回钱包，高兴得不知道说什么好。', 'Cụ nhận lại ví, mừng không biết nói gì.', 'The old man got it back and was lost for words.'),
   ], [('Cụ mất ví ở đâu?', 'Where was it lost?', [('Quảng trường', 'In the square'), ('Tàu điện', 'On the metro'), ('Siêu thị', 'In a supermarket')], 0),
       ('Ai nhặt được?', 'Who found it?', [('Tình nguyện viên', 'A volunteer'), ('Trọng tài', 'A referee'), ('Không ai', 'Nobody')], 0)]),

@@ -301,8 +301,8 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "据我所知，他回国了。",
-          "pinyin": "Jù wǒ suǒ zhī, tā huíguó le.",
+          "text": "据我了解，他回国了。",
+          "pinyin": "Jù wǒ liǎojiě, tā huíguó le.",
           "vi": "Theo tôi biết anh đã về nước.",
           "en": "As far as I know, he's gone home."
         }
@@ -401,10 +401,10 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "据说这里很灵。",
-          "pinyin": "Jùshuō zhèlǐ hěn líng.",
-          "vi": "Nghe nói nơi này thiêng.",
-          "en": "This place is said to be special."
+          "text": "据说这里很好玩。",
+          "pinyin": "Jùshuō zhèlǐ hěn hǎo wán.",
+          "vi": "Nghe nói nơi này vui lắm.",
+          "en": "This place is said to be fun."
         }
       ]
     },
@@ -552,7 +552,7 @@
       "id": "zh.hsk5.ling-5",
       "conceptId": "zh-ling-5",
       "hanzi": "令",
-      "pinyin": "líng",
+      "pinyin": "lìng",
       "hanViet": "lệnh",
       "vi": "khiến",
       "en": "to make (sb feel)",
@@ -971,7 +971,7 @@
   ],
   "grammar": [
     {
-      "id": "zh.hsk5.g.ju-X",
+      "id": "zh.hsk5.g.ju-x",
       "title": {
         "vi": "距 / 离 + 地点/时间",
         "en": "distance from"
@@ -1030,7 +1030,7 @@
         },
         {
           "type": "cloze",
-          "before": "两个城市相距很",
+          "before": "两个城市距离很",
           "after": "。",
           "answer": "远",
           "options": [
@@ -1165,7 +1165,7 @@
         {
           "type": "cloze",
           "before": "她",
-          "after": "午休时间背单词。",
+          "after": "中午时间记生词。",
           "answer": "利用",
           "options": [
             "利用",
@@ -1238,8 +1238,8 @@
           "en": "I clean at weekends, Dad cooks, and we work together."
         },
         {
-          "text": "妈妈明显轻松多了，家里的气氛也更好了。",
-          "pinyin": "Māma míngxiǎn qīngsōng duō le, jiālǐ de qìfēn yě gèng hǎo le.",
+          "text": "妈妈明显轻松多了，家里也更快乐了。",
+          "pinyin": "Māma míngxiǎn qīngsōng duō le, jiālǐ yě gèng kuàilè le.",
           "vi": "Mẹ nhẹ nhõm hẳn, không khí nhà cũng tốt hơn.",
           "en": "Mum is clearly far more relaxed and home is happier."
         }

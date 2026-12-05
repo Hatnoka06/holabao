@@ -9,6 +9,26 @@
   },
   "words": [
     {
+      "id": "zh.hsk5.yimian",
+      "conceptId": "zh-yimian",
+      "hanzi": "以免",
+      "pinyin": "yǐmiǎn",
+      "hanViet": "dĩ miễn",
+      "vi": "để tránh",
+      "en": "so as to avoid",
+      "pos": "other",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "多穿点儿，以免生病。",
+          "pinyin": "Duō chuān diǎn ér, yǐmiǎn shēngbìng.",
+          "vi": "Mặc thêm kẻo ốm.",
+          "en": "Wrap up so you don't fall ill."
+        }
+      ]
+    },
+    {
       "id": "zh.hsk5.bingfang",
       "conceptId": "zh-bingfang",
       "hanzi": "病房",
@@ -581,10 +601,10 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "我昨晚失眠了。",
-          "pinyin": "Wǒ zuó wǎn shīmián le.",
-          "vi": "Đêm qua tôi mất ngủ.",
-          "en": "I couldn't sleep last night."
+          "text": "我晚上常常失眠。",
+          "pinyin": "Wǒ wǎnshang chángcháng shīmián.",
+          "vi": "Tối tôi hay mất ngủ.",
+          "en": "I often can't sleep at night."
         }
       ]
     },
@@ -883,10 +903,10 @@
       },
       "examples": [
         {
-          "text": "我对花粉过敏。",
-          "pinyin": "Wǒ duì huā fěn guòmǐn.",
-          "vi": "Tôi dị ứng phấn hoa.",
-          "en": "I'm allergic to pollen."
+          "text": "我对牛奶过敏。",
+          "pinyin": "Wǒ duì niúnǎi guòmǐn.",
+          "vi": "Tôi dị ứng sữa.",
+          "en": "I'm allergic to milk."
         },
         {
           "text": "熬夜对健康有害。",
@@ -1077,7 +1097,7 @@
         },
         {
           "type": "cloze",
-          "before": "与其节食，",
+          "before": "与其不吃饭，",
           "after": "运动。",
           "answer": "不如",
           "options": [

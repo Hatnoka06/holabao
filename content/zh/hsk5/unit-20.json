@@ -321,8 +321,8 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "作文的题目是《我的家》。",
-          "pinyin": "Zuòwén de tímù shì \"wǒ de jiā\".",
+          "text": "作文的题目是我的家庭。",
+          "pinyin": "Zuòwén de tímù shì wǒ de jiātíng.",
           "vi": "Đề văn là \"Nhà tôi\".",
           "en": "The essay title is \"My Home\"."
         }
@@ -641,10 +641,10 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "知识要在实践中检验。",
-          "pinyin": "Zhīshi yào zài shíjiàn zhōng jiǎnyàn.",
-          "vi": "Kiến thức phải kiểm trong thực tế.",
-          "en": "Knowledge is tested in practice."
+          "text": "知识要在实践中应用。",
+          "pinyin": "Zhīshi yào zài shíjiàn zhōng yìngyòng.",
+          "vi": "Kiến thức phải dùng trong thực tế.",
+          "en": "Knowledge is applied in practice."
         }
       ]
     },
@@ -1012,9 +1012,9 @@
           "type": "cloze",
           "before": "学生被",
           "after": "四个小组。",
-          "answer": "分成",
+          "answer": "分为",
           "options": [
-            "分成",
+            "分为",
             "成分",
             "成为是"
           ],

@@ -241,10 +241,10 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "桌上有一层灰。",
-          "pinyin": "Zhuō shàng yǒu yì céng huī.",
-          "vi": "Bàn phủ lớp bụi.",
-          "en": "There is a layer of dust on the table."
+          "text": "床上有一层灰。",
+          "pinyin": "Chuáng shàng yǒu yì céng huī.",
+          "vi": "Giường phủ lớp bụi.",
+          "en": "There is a layer of dust on the bed."
         }
       ]
     },
@@ -281,8 +281,8 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "她喜欢紫色。",
-          "pinyin": "Tā xǐhuan zǐ sè.",
+          "text": "她喜欢紫颜色。",
+          "pinyin": "Tā xǐhuan zǐ yánsè.",
           "vi": "Cô thích màu tím.",
           "en": "She likes purple."
         }
@@ -721,8 +721,8 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "货物放在仓库里。",
-          "pinyin": "Huòwù fàng zài cāngkù lǐ.",
+          "text": "货物放在库里。",
+          "pinyin": "Huòwù fàng zài kù lǐ.",
           "vi": "Hàng để trong kho.",
           "en": "The goods are in the warehouse."
         }
@@ -761,8 +761,8 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "农民在田里劳动。",
-          "pinyin": "Nóngmín zài tián lǐ láodòng.",
+          "text": "农民在地里劳动。",
+          "pinyin": "Nóngmín zài dì lǐ láodòng.",
           "vi": "Nông dân làm ruộng.",
           "en": "The farmers are working the fields."
         }
@@ -1085,15 +1085,15 @@
         {
           "type": "cloze",
           "before": "暴雨",
-          "after": "房屋损坏。",
+          "after": "房屋进水。",
           "answer": "造成",
           "options": [
             "造成",
             "制作",
             "组成"
           ],
-          "vi": "Mưa lớn làm nhà hư.",
-          "en": "The storm damaged homes."
+          "vi": "Mưa lớn làm nhà ngập.",
+          "en": "The storm flooded homes."
         },
         {
           "type": "cloze",

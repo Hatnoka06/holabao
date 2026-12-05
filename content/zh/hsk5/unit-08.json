@@ -9,6 +9,26 @@
   },
   "words": [
     {
+      "id": "zh.hsk5.chufei",
+      "conceptId": "zh-chufei",
+      "hanzi": "除非",
+      "pinyin": "chúfēi",
+      "hanViet": "trừ phi",
+      "vi": "trừ khi",
+      "en": "unless",
+      "pos": "other",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "除非下雨，我们才不去。",
+          "pinyin": "Chúfēi xiàyǔ, wǒmen cái bú qù.",
+          "vi": "Chỉ khi mưa ta mới không đi.",
+          "en": "Only rain would stop us going."
+        }
+      ]
+    },
+    {
       "id": "zh.hsk5.zhufang",
       "conceptId": "zh-zhufang",
       "hanzi": "住房",
@@ -712,7 +732,7 @@
       "id": "zh.hsk5.shan-2",
       "conceptId": "zh-shan-2",
       "hanzi": "扇",
-      "pinyin": "shān",
+      "pinyin": "shàn",
       "hanViet": "phiến",
       "vi": "cánh (cửa)",
       "en": "measure for doors, windows",
@@ -781,10 +801,10 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "遥控器没电池了。",
-          "pinyin": "Yáokòng qì méi diànchí le.",
-          "vi": "Điều khiển hết pin.",
-          "en": "The remote needs batteries."
+          "text": "玩具车没有电池了。",
+          "pinyin": "Wánjù chē méiyǒu diànchí le.",
+          "vi": "Xe đồ chơi hết pin.",
+          "en": "The toy car needs batteries."
         }
       ]
     },

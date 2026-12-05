@@ -6,7 +6,7 @@ unit(22, 'Số lượng và phạm vi', 'Quantity and range', """
 比例|tỷ lệ|tỷ lệ|proportion|n|男女学生的比例差不多。|Tỷ lệ nam nữ xấp xỉ.|The ratio of boys to girls is about even.
 差别|sai biệt|khác biệt|difference|n|这两种茶差别很大。|Hai loại trà khác nhau nhiều.|The two teas differ greatly.
 差距|sai cự|chênh lệch|gap|n|城乡差距在缩小。|Chênh lệch thành thị nông thôn đang thu hẹp.|The urban-rural gap is narrowing.
-长度|trường độ|chiều dài|length|n|请量一下绳子的长度。|Đo chiều dài sợi dây.|Measure the length of the rope.
+长度|trường độ|chiều dài|length|n|请量一下路的长度。|Đo chiều dài con đường.|Measure the length of the road.
 高度|cao độ|độ cao|height|n|这座山的高度是多少？|Núi này cao bao nhiêu?|How high is this mountain?
 深度|thâm độ|độ sâu|depth|n|湖的深度超过十米。|Hồ sâu hơn mười mét.|The lake is over ten metres deep.
 厚度|hậu độ|độ dày|thickness|n|这本书的厚度让人害怕。|Độ dày cuốn sách phát sợ.|The thickness of this book is daunting.
@@ -16,14 +16,14 @@ unit(22, 'Số lượng và phạm vi', 'Quantity and range', """
 吨|đốn|tấn|tonne|m|这辆车能装五吨货。|Xe này chở năm tấn.|The lorry carries five tonnes.
 亿|ức|trăm triệu|hundred million|num|中国有十四亿人。|Trung Quốc có 1,4 tỷ người.|China has 1.4 billion people.
 批|phê|đợt, lô|batch|m|第一批学生已经到了。|Đợt học sinh đầu đã đến.|The first group of students has arrived.
-堆|đôi|đống|pile|m|桌上有一堆书。|Bàn có một chồng sách.|There is a pile of books on the table.
+堆|đôi|đống|pile|m|床上有一堆书。|Giường có một chồng sách.|There is a pile of books on the bed.
 阵|trận|cơn, trận|burst, spell|m|刚才下了一阵雨。|Vừa rồi mưa một trận.|There was a shower just now.
 类|loại|loại|kind, category|n|这类问题很常见。|Loại vấn đề này thường gặp.|Problems of this kind are common.
 类型|loại hình|loại hình|type|n|你喜欢什么类型的电影？|Bạn thích thể loại phim nào?|What type of film do you like?
 类似|loại tự|tương tự|similar|a|我也遇到过类似的情况。|Tôi cũng gặp tình huống tương tự.|I've met a similar situation.
 相似|tương tự|giống nhau|alike|a|他们的性格很相似。|Tính họ giống nhau.|Their characters are alike.
 相关|tương quan|liên quan|related|a|请查一下相关资料。|Tra tài liệu liên quan.|Look up the relevant material.
-相对|tương đối|tương đối|relatively|a|这里的房价相对便宜。|Giá nhà đây tương đối rẻ.|Homes here are relatively cheap.
+相对|tương đối|tương đối|relatively|a|这里的房子相对便宜。|Giá nhà đây tương đối rẻ.|Homes here are relatively cheap.
 相当|tương đương|khá; tương đương|quite; equivalent|adv|他的汉语相当好。|Tiếng Hán anh khá giỏi.|His Chinese is rather good.
 大多|đại đa|phần lớn|mostly|adv|客人大多是年轻人。|Khách phần lớn là người trẻ.|The guests are mostly young.
 大批|đại phê|hàng loạt|large numbers of|a|大批游客来到这里。|Hàng loạt du khách đến đây.|Crowds of tourists come here.
@@ -51,7 +51,7 @@ unit(22, 'Số lượng và phạm vi', 'Quantity and range', """
 充足|sung túc|dồi dào|ample|a|这里阳光很充足。|Đây đầy nắng.|There is plenty of sunshine here.
 不足|bất túc|thiếu|insufficient|a|经验不足可以慢慢学。|Thiếu kinh nghiệm thì học dần.|Inexperience can be made up in time.
 缺乏|khuyết phạp|thiếu|to lack|v|他缺乏锻炼。|Anh thiếu vận động.|He lacks exercise.
-合|hợp|hợp, tổng cộng|to combine; to suit|v|这些东西合起来多少钱？|Những thứ này cộng lại bao nhiêu?|What do these come to altogether?
+合~hé|hợp|hợp, tổng cộng|to combine; to suit|v|这些东西合起来多少钱？|Những thứ này cộng lại bao nhiêu?|What do these come to altogether?
 各|các|các, mỗi|each|pr|各人有各人的看法。|Mỗi người một ý.|Each has their own view.
 某|mỗ|nào đó|a certain|pr|某一天，他突然回来了。|Một ngày nọ anh đột nhiên về.|One day he suddenly returned.
 个别|cá biệt|cá biệt|a few; individual|a|只有个别人没来。|Chỉ vài người không đến.|Only one or two did not come.
@@ -125,7 +125,7 @@ unit(23, 'Thời gian và thay đổi', 'Time and change', """
 缓慢|hoãn mạn|chậm chạp|slow|a|老人走路很缓慢。|Cụ đi chậm rãi.|The old man walks slowly.
 迅速|tấn tốc|nhanh chóng|rapid|a|城市发展得很迅速。|Thành phố phát triển nhanh.|The city is developing fast.
 移动|di động|di chuyển|to move|v|请不要移动这些东西。|Đừng xê dịch đồ này.|Please don't move these things.
-移|di|dời|to shift|v|把桌子移到窗边。|Dời bàn ra cửa sổ.|Move the table to the window.
+移|di|dời|to shift|v|把桌子移到门边。|Dời bàn ra cửa.|Move the table to the door.
 上升|thượng thăng|tăng lên|to rise|v|气温开始上升。|Nhiệt độ bắt đầu tăng.|Temperatures are rising.
 上下|thượng hạ|trên dưới|up and down; about|n|全家上下都很高兴。|Cả nhà trên dưới đều vui.|The whole family were delighted.
 提升|đề thăng|nâng cao|to raise, promote|v|培训能提升能力。|Tập huấn nâng năng lực.|Training raises ability.
@@ -135,10 +135,10 @@ unit(23, 'Thời gian và thay đổi', 'Time and change', """
 更换|canh hoán|thay|to replace|v|电池该更换了。|Phải thay pin rồi.|The battery needs replacing.
 修改|tu cải|sửa đổi|to revise|v|论文还要修改。|Luận văn còn phải sửa.|The thesis needs revising.
 调整|điều chỉnh|điều chỉnh|to adjust|v|我们调整了计划。|Chúng tôi chỉnh kế hoạch.|We have adjusted the plan.
-调|điều|chỉnh; pha|to adjust; to mix|v|请把空调温度调高一点。|Chỉnh điều hòa cao lên chút.|Turn the air-con up a bit.
+调~tiáo|điều|chỉnh; pha|to adjust; to mix|v|请把空调温度调高一点。|Chỉnh điều hòa cao lên chút.|Turn the air-con up a bit.
 变动|biến động|thay đổi|change|n|时间有一些变动。|Giờ giấc có thay đổi.|There are some changes to the times.
 转变|chuyển biến|chuyển biến|to transform|v|他的态度转变了。|Thái độ anh đã đổi.|His attitude has changed.
-化|hóa|hóa (hậu tố)|-ise, -isation|o|城市绿化越来越好。|Cây xanh đô thị ngày càng tốt.|The city is greener and greener.
+化~huà|hóa|hóa (hậu tố)|-ise, -isation|o|城市越来越现代化了。|Thành phố ngày càng hiện đại hóa.|The city is modernising.
 升|thăng|lên|to rise|v|太阳从东边升起来。|Mặt trời mọc đằng đông.|The sun rises in the east.
 上涨|thượng trướng|dâng lên|to go up|v|河水上涨了。|Nước sông dâng.|The river has risen.
 消失|tiêu thất|biến mất|to vanish|v|他消失在人群中。|Anh mất hút trong đám đông.|He vanished into the crowd.
@@ -169,13 +169,13 @@ unit(23, 'Thời gian và thay đổi', 'Time and change', """
     ('改善服务，进而提升形象。', 'Cải thiện dịch vụ, tiến tới nâng hình ảnh.', 'Better service, and thence a better image.')],
    [('c', '她先当翻译，', '进而', '自己写书。', ['进而', '进口', '反而'], 'Cô làm dịch rồi tiến tới viết sách.', 'She translated and went on to write.'),
     ('c', '先解决小问题，进而', '改革', '整个制度。', ['改革', '改天', '变化的'], 'Giải quyết việc nhỏ rồi cải cách cả chế độ.', 'Fix small things, then reform the system.'),
-    ('c', '孩子先模仿，进而学会', '创造', '。', ['创造', '制成的是', '造句子'], 'Trẻ bắt chước rồi biết sáng tạo.', 'Children imitate and then learn to create.'),
+    ('c', '孩子先学别人，进而学会', '创造', '。', ['创造', '制成的是', '造句子'], 'Trẻ bắt chước rồi biết sáng tạo.', 'Children imitate and then learn to create.'),
     ('o', '我们应该先了解问题，进而找出办法。', 'Hiểu vấn đề rồi tìm cách giải.', 'Understand the problem, then find a way.')]),
 ], [
   ('bianhua', '老家的变化', 'Changes back home', [
     (None, '近年来，我老家发生了很大的变化。', 'Mấy năm nay quê tôi đổi thay lớn.', 'My home town has changed greatly in recent years.'),
     (None, '高铁开通以后，回家的时间缩短了一半。', 'Có tàu cao tốc, thời gian về nhà giảm nửa.', 'High-speed rail has halved the journey home.'),
-    (None, '当年的小路变成了大街，房价也迅速上升。', 'Đường nhỏ năm xưa thành phố lớn, giá nhà cũng tăng nhanh.', 'The old lanes are now wide streets and house prices have shot up.'),
+    (None, '当年的小路变成了大街，房子的价格也迅速上升。', 'Đường nhỏ năm xưa thành phố lớn, giá nhà cũng tăng nhanh.', 'The old lanes are now wide streets and house prices have shot up.'),
     (None, '不过，邻居们的热情始终没有改变。', 'Nhưng sự nhiệt tình của hàng xóm vẫn vậy.', 'The neighbours\' warmth, though, has never changed.'),
   ], [('Điều gì rút ngắn đường về?', 'What shortened the trip?', [('Tàu cao tốc', 'High-speed rail'), ('Máy bay', 'Flights'), ('Xe máy', 'A motorbike')], 0),
       ('Điều gì không đổi?', 'What has not changed?', [('Tình hàng xóm', "Neighbours' warmth"), ('Giá nhà', 'House prices'), ('Đường nhỏ', 'The lanes')], 0)]),
@@ -187,7 +187,7 @@ unit(24, 'Từ nối và giới từ', 'Connectors and prepositions', """
 要不是|yếu bất thị|nếu không nhờ|if it weren't for|o|要不是你帮忙，我就迟到了。|Không nhờ bạn thì tôi trễ.|But for your help I'd have been late.
 从而|tòng nhi|nhờ đó|thus|o|他改变方法，从而提高了成绩。|Đổi phương pháp, nhờ đó điểm cao.|He changed method and so did better.
 反而|phản nhi|trái lại|on the contrary|adv|休息以后反而更累了。|Nghỉ xong lại mệt hơn.|Resting only made me more tired.
-因而|nhân nhi|do đó|therefore|o|天气恶劣，因而航班取消。|Thời tiết xấu, do đó hủy chuyến.|The weather was foul, so the flight was cancelled.
+因而|nhân nhi|do đó|therefore|o|天气很糟，因而航班取消。|Thời tiết xấu, do đó hủy chuyến.|The weather was foul, so the flight was cancelled.
 由此|do thử|từ đây|from this|o|问题由此产生。|Vấn đề nảy sinh từ đó.|The problem arose from this.
 或是|hoặc thị|hoặc là|or|o|坐车或是步行都可以。|Đi xe hay đi bộ đều được.|By bus or on foot, either will do.
 或许|hoặc hứa|có lẽ|perhaps|adv|他或许已经知道了。|Có lẽ anh biết rồi.|Perhaps he already knows.
@@ -202,8 +202,8 @@ unit(24, 'Từ nối và giới từ', 'Connectors and prepositions', """
 可见|khả kiến|đủ thấy|it is evident|o|他一夜没睡，可见多着急。|Thức trắng đêm, đủ thấy lo thế nào.|He didn't sleep: clearly he was worried.
 至|chí|đến|until, to|prep|营业时间为早九点至晚九点。|Giờ mở cửa chín giờ sáng đến chín giờ tối.|Open 9 a.m. to 9 p.m.
 至今|chí kim|đến nay|so far|adv|我至今忘不了那一天。|Đến nay tôi chưa quên ngày đó.|I still can't forget that day.
-以|dĩ|để; bằng|in order to; with|prep|他早起以避开高峰。|Anh dậy sớm để tránh cao điểm.|He rises early to beat the rush.
-以来|dĩ lai|đến nay|since|o|入秋以来很少下雨。|Từ vào thu ít mưa.|Little rain has fallen since autumn began.
+以|dĩ|để; bằng|in order to; with|prep|他早起以避免堵车。|Anh dậy sớm để tránh kẹt xe.|He rises early to avoid jams.
+以来|dĩ lai|đến nay|since|o|放假以来很少下雨。|Từ khi nghỉ lễ ít mưa.|Little rain has fallen since the holiday began.
 便于|tiện vu|tiện cho|easy to|v|请写清楚，便于查找。|Viết rõ cho tiện tra.|Write clearly so it's easy to find.
 有助于|hữu trợ vu|có ích cho|conducive to|v|运动有助于睡眠。|Vận động giúp ngủ ngon.|Exercise helps you sleep.
 在于|tại vu|ở chỗ|to lie in|v|成功在于坚持。|Thành công nằm ở kiên trì.|Success lies in persistence.
@@ -275,7 +275,7 @@ unit(25, 'Động tác tay chân', 'Actions of hand and body', """
 低头|đê đầu|cúi đầu|to lower one's head|v|他低头看手机。|Anh cúi nhìn điện thoại.|He looked down at his phone.
 递|đệ|đưa|to hand over|v|请把盐递给我。|Đưa giúp lọ muối.|Pass me the salt, please.
 丢失|đâu thất|đánh mất|to lose|v|他丢失了护照。|Anh mất hộ chiếu.|He lost his passport.
-断|đoạn|đứt|to break, cut off|v|绳子断了。|Dây đứt rồi.|The rope has snapped.
+断|đoạn|đứt|to break, cut off|v|树上的花断了。|Cành hoa trên cây gãy rồi.|A flower stem on the tree has snapped.
 躲|đóa|trốn|to hide|v|小猫躲在床下。|Mèo con trốn gầm giường.|The kitten is hiding under the bed.
 翻|phiên|lật|to turn over, flip|v|他翻开书看了看。|Anh lật sách xem.|He leafed through the book.
 盖|cái|đậy, đắp|to cover|v|睡觉要盖好被子。|Ngủ phải đắp chăn.|Cover up properly when you sleep.
@@ -288,13 +288,13 @@ unit(25, 'Động tác tay chân', 'Actions of hand and body', """
 架|giá|cái giá; chiếc (máy)|frame; measure for planes|m|天上飞过一架飞机。|Một chiếc máy bay bay qua.|A plane flew over.
 捡|kiểm|nhặt|to pick up|v|他捡到了一个钱包。|Anh nhặt được cái ví.|He picked up a wallet.
 剪|tiễn|cắt|to cut with scissors|v|我去剪头发。|Tôi đi cắt tóc.|I'm off for a haircut.
-结|kết|buộc; kết|to tie; to form|v|湖面结冰了。|Mặt hồ đóng băng.|The lake has frozen over.
+结~jié|kết|buộc; kết|to tie; to form|v|湖面结冰了。|Mặt hồ đóng băng.|The lake has frozen over.
 漏|lậu|rò, sót|to leak; to omit|v|水管漏水了。|Ống nước rò.|The pipe is leaking.
 碰|bính|đụng|to touch, bump|v|别碰那个杯子。|Đừng đụng cái cốc.|Don't touch that cup.
 碰见|bính kiến|tình cờ gặp|to run into|v|我在超市碰见了老师。|Tôi tình cờ gặp thầy ở siêu thị.|I bumped into my teacher.
-抢|thưởng|giành, cướp|to grab, snatch|v|孩子们抢着回答。|Bọn trẻ giành trả lời.|The children vied to answer.
+抢~qiǎng|thưởng|giành, cướp|to grab, snatch|v|孩子们抢着回答。|Bọn trẻ giành trả lời.|The children vied to answer.
 切|thiết|cắt, thái|to cut|v|妈妈在切水果。|Mẹ đang cắt hoa quả.|Mum is cutting fruit.
-洒|sái|vẩy, đổ|to sprinkle, spill|v|汤洒在桌子上了。|Canh đổ ra bàn.|Soup spilt on the table.
+洒|sái|vẩy, đổ|to sprinkle, spill|v|汤洒在桌子上了。|Canh đổ ra bàn.|Soup spilt on the bed.
 碎|toái|vỡ vụn|broken to pieces|a|杯子摔碎了。|Cốc rơi vỡ tan.|The cup smashed.
 锁|tỏa|khóa|lock; to lock|v|出门别忘了锁门。|Ra ngoài nhớ khóa cửa.|Remember to lock the door.
 替|thế|thay|to substitute|v|今天我替你值班。|Nay tôi trực thay.|I'll cover your shift today.
@@ -333,7 +333,7 @@ unit(25, 'Động tác tay chân', 'Actions of hand and body', """
    [('c', '药要每', '隔', '六个小时吃一次。', ['隔', '过着', '个'], 'Cứ sáu tiếng uống thuốc.', 'Take the medicine every six hours.'),
     ('c', '他', '每隔', '几天就给家里打电话。', ['每隔', '每当是', '隔壁的'], 'Cứ vài ngày anh gọi về.', 'He rings home every few days.'),
     ('c', '路边每隔十米种一', '棵', '树。', ['棵', '颗心', '课'], 'Ven đường cứ mười mét một cây.', 'A tree is planted every ten metres.'),
-    ('o', '列车每隔一刻钟就来一趟。', 'Cứ mười lăm phút có một chuyến.', 'A train comes every quarter of an hour.')]),
+    ('o', '列车每隔十五分钟就来一趟。', 'Cứ mười lăm phút có một chuyến.', 'A train comes every quarter of an hour.')]),
   ('ti-wei', '替 / 为 + người + V', 'on behalf of', '替/为 + 人 + V', '"Thay cho, cho".', 'For someone.',
    [('我替你拿行李。', 'Tôi xách hành lý giúp.', "I'll carry your luggage."),
     ('我们都替他高兴。', 'Chúng tôi mừng cho anh.', "We're all glad for him."),
@@ -353,6 +353,7 @@ unit(25, 'Động tác tay chân', 'Actions of hand and body', """
 ])
 
 unit(26, 'Tổ chức và quản lý', 'Organising and managing', """
+于|vu|ở, đối với|in, to (formal)|prep|他生于北京。|Anh sinh ở Bắc Kinh.|He was born in Beijing.
 组织|tổ chức|tổ chức|to organise|v|学校组织了一次活动。|Trường tổ chức một hoạt động.|The school organised an event.
 组成|tổ thành|hợp thành|to form|v|这个队由五个人组成。|Đội gồm năm người.|The team consists of five people.
 组合|tổ hợp|kết hợp|combination|n|这是一个很好的组合。|Đây là sự kết hợp hay.|It is a great combination.
@@ -410,7 +411,7 @@ unit(26, 'Tổ chức và quản lý', 'Organising and managing', """
     ('这支队伍由志愿者组成。', 'Đội này gồm tình nguyện viên.', 'The team is made up of volunteers.')],
    [('c', '考试', '由', '听、读、写组成。', ['由', '把', '给'], 'Bài thi gồm nghe, đọc, viết.', 'The exam consists of listening, reading, writing.'),
     ('c', '家庭是社会的基本', '组成', '部分。', ['组成', '组织人', '成组的'], 'Gia đình là bộ phận cơ bản của xã hội.', 'The family is a basic part of society.'),
-    ('c', '委员会由五名专家', '构成', '。', ['构成', '结构化', '成绩'], 'Hội đồng gồm năm chuyên gia.', 'The committee comprises five experts.'),
+    ('c', '这个小组由五名专家', '构成', '。', ['构成', '结构化', '成绩'], 'Nhóm gồm năm chuyên gia.', 'The panel comprises five experts.'),
     ('o', '这个节目由学生组织。', 'Chương trình do học sinh tổ chức.', 'The show is organised by pupils.')]),
   ('shiyong-yu', 'adj/V + 于', 'verb + yu (formal)', '适用于 / 属于 / 有利于 + N', '于 văn viết: "đối với, cho".', 'Formal complement with yu.',
    [('本规定适用于全体员工。', 'Quy định áp dụng cho toàn thể nhân viên.', 'The rule applies to all staff.'),

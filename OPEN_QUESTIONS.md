@@ -45,3 +45,5 @@
 
 
 20. (06/12/2026) Từ vựng tiếng Tây Ban Nha còn thiếu: B2 tích lũy 3.842 (mục tiêu SPEC khoảng 4.000); C1 thêm 739 từ, tích lũy 4.581. SPEC không ghi mục tiêu cho C1, nhưng C1 thật thường cần nhiều hơn đáng kể. Đề xuất: sau khi có danh sách PCIC trong `reference/`, đối chiếu và bổ sung Unit cho B2 và C1. Bạn muốn làm việc này trước hay sau HSK 5–6 và C2?
+
+21. (06/12/2026) Mình đã chỉnh `validate:content` cho đúng SPEC mục 8: câu tiếng Trung được dùng từ của cấp hiện tại trở xuống (trước đây chặt hơn: chỉ từ đã học tới Unit đó). Vì vậy một câu ở Unit đầu HSK 5 có thể chứa từ của Unit sau cùng cấp. Ngoài ra cho phép 没, 话, 房, 王, 李, 林 và âm 儿 vì danh sách HSK không có mục riêng. Nếu bạn muốn quy tắc chặt hơn (theo từng Unit) thì báo mình.

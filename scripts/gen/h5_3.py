@@ -15,7 +15,7 @@ unit(9, 'Giao thông và du lịch', 'Transport and travel', """
 驾照|giá chiếu|bằng lái|driving licence|n|我今年拿到了驾照。|Năm nay tôi lấy được bằng lái.|I got my licence this year.
 行驶|hành sử|chạy (xe, tàu)|to travel (of vehicles)|v|汽车在山路上行驶。|Xe chạy trên đường núi.|The car drove along the mountain road.
 铁路|thiết lộ|đường sắt|railway|n|这条铁路是新建的。|Tuyến đường sắt này mới xây.|This railway is newly built.
-线路|tuyến lộ|tuyến, đường dây|route, line|n|这条公交线路很长。|Tuyến buýt này dài.|This bus route is long.
+线路|tuyến lộ|tuyến, đường dây|route, line|n|这条汽车线路很长。|Tuyến xe này dài.|This bus route is long.
 路线|lộ tuyến|lộ trình|route|n|我们先看看旅游路线。|Xem lộ trình du lịch trước đã.|Let's check the tour route first.
 路人|lộ nhân|người qua đường|passer-by|n|我向路人问路。|Tôi hỏi đường người đi đường.|I asked a passer-by the way.
 行人|hành nhân|người đi bộ|pedestrian|n|开车要注意行人。|Lái xe phải để ý người đi bộ.|Drivers must watch for pedestrians.
@@ -32,7 +32,7 @@ unit(9, 'Giao thông và du lịch', 'Transport and travel', """
 靠近|kháo cận|gần, sát|to be close to|v|酒店靠近海边。|Khách sạn gần biển.|The hotel is near the sea.
 旅行社|lữ hành xã|công ty du lịch|travel agency|n|旅行社帮我们订了票。|Công ty du lịch đặt vé giúp.|The agency booked our tickets.
 游览|du lãm|tham quan|to tour|v|我们游览了长城。|Chúng tôi tham quan Trường Thành.|We toured the Great Wall.
-欧洲|âu châu|châu Âu|Europe|n|他打算去欧洲旅行。|Anh định đi du lịch châu Âu.|He plans a trip to Europe.
+欧洲~ōu zhōu|âu châu|châu Âu|Europe|n|他打算去欧洲旅行。|Anh định đi du lịch châu Âu.|He plans a trip to Europe.
 海外|hải ngoại|nước ngoài|overseas|n|他在海外生活了多年。|Ông sống ở nước ngoài nhiều năm.|He lived abroad for years.
 海关|hải quan|hải quan|customs|n|过海关要看护照。|Qua hải quan phải xem hộ chiếu.|Customs will check your passport.
 住宿|trú túc|chỗ ở qua đêm|accommodation|n|旅行社安排住宿。|Công ty du lịch lo chỗ ở.|The agency arranges lodging.
@@ -157,15 +157,16 @@ unit(10, 'Công nghệ và mạng', 'Technology and the internet', """
     ('o', '在线学习使得时间更自由。', 'Học trực tuyến giúp thời gian tự do hơn.', 'Online study frees up your time.')]),
 ], [
   ('wangshang', '网上学汉语', 'Learning Chinese online', [
-    (None, '玛丽通过一个在线平台学汉语。', 'Mary học tiếng Trung qua một nền tảng trực tuyến.', 'Mary learns Chinese on an online platform.'),
+    (None, '小美通过一个在线平台学汉语。', 'Tiểu Mỹ học tiếng Trung qua một nền tảng trực tuyến.', 'Xiaomei learns Chinese on an online platform.'),
     (None, '她先注册账号，然后下载了学习软件。', 'Cô đăng ký tài khoản rồi tải phần mềm học.', 'She signed up and downloaded the app.'),
     (None, '软件不断更新，老师也常常跟学生互动。', 'Phần mềm cập nhật liên tục, thầy cũng hay tương tác.', 'The app is updated often and teachers interact with pupils.'),
     (None, '这样使得她的汉语进步很快。', 'Nhờ vậy tiếng Trung của cô tiến bộ nhanh.', 'As a result her Chinese has improved fast.'),
-  ], [('Mary làm gì trước?', 'What did Mary do first?', [('Đăng ký tài khoản', 'Signed up'), ('Mua máy tính', 'Bought a computer'), ('Thi', 'Took an exam')], 0),
+  ], [('Tiểu Mỹ làm gì trước?', 'What did Xiaomei do first?', [('Đăng ký tài khoản', 'Signed up'), ('Mua máy tính', 'Bought a computer'), ('Thi', 'Took an exam')], 0),
       ('Kết quả?', 'The result?', [('Tiến bộ nhanh', 'Rapid progress'), ('Bỏ học', 'She gave up'), ('Mất tài khoản', 'Lost the account')], 0)]),
 ])
 
 unit(11, 'Truyền thông và giải trí', 'Media and entertainment', """
+而言~ér yán|nhi ngôn|mà nói|as far as … goes|o|对我而言，健康最重要。|Với tôi, sức khỏe quan trọng nhất.|For me, health matters most.
 媒体|môi thể|truyền thông|media|n|这件事引起了媒体的关注。|Việc này được báo chí chú ý.|The media took an interest.
 传播|truyền bá|lan truyền|to spread|v|消息传播得很快。|Tin lan rất nhanh.|The news spread fast.
 传|truyền|truyền|to pass on|v|请把话传给他。|Nhờ nhắn lại cho anh ấy.|Please pass the message on to him.
@@ -180,7 +181,7 @@ unit(11, 'Truyền thông và giải trí', 'Media and entertainment', """
 宣传|tuyên truyền|tuyên truyền, quảng bá|publicity|v|他们在宣传环保知识。|Họ đang tuyên truyền bảo vệ môi trường.|They are promoting environmental awareness.
 推广|suy quảng|phổ biến, quảng bá|to popularise|v|公司在推广新软件。|Công ty đang quảng bá phần mềm mới.|The firm is promoting new software.
 电视台|điện thị đài|đài truyền hình|TV station|n|她在电视台工作。|Cô làm ở đài truyền hình.|She works at a TV station.
-直播|trực bá|phát trực tiếp|live broadcast|v|今晚直播足球比赛。|Tối nay truyền trực tiếp bóng đá.|Tonight the football is live.
+直播|trực bá|phát trực tiếp|live broadcast|v|晚上直播足球比赛。|Tối nay truyền trực tiếp bóng đá.|Tonight the football is live.
 收看|thu khán|theo dõi (TV)|to watch (broadcast)|v|欢迎收看我们的节目。|Mời đón xem chương trình.|Thank you for watching our programme.
 影视|ảnh thị|điện ảnh truyền hình|film and television|n|他很喜欢影视作品。|Anh thích phim ảnh.|He loves films and TV drama.
 影片|ảnh phiến|bộ phim|film|n|这部影片很动人。|Bộ phim này cảm động.|This film is moving.
@@ -226,7 +227,7 @@ unit(11, 'Truyền thông và giải trí', 'Media and entertainment', """
     ('媒体纷纷报道这件事。', 'Báo chí đồng loạt đưa tin.', 'Outlets one after another reported it.'),
     ('同学们纷纷发表看法。', 'Học sinh lần lượt phát biểu.', 'The students all voiced views.')],
    [('c', '消息一发布，网友', '纷纷', '留言。', ['纷纷', '分别是', '分分钟地'], 'Tin vừa ra, cư dân mạng đua nhau bình luận.', 'As soon as the news broke, comments poured in.'),
-    ('c', '节目结束后，观众纷纷', '离开', '。', ['离开', '分离着', '开离'], 'Hết chương trình, khán giả lục tục ra về.', 'After the show people drifted away.'),
+    ('c', '节目结束以后，观众纷纷', '离开', '。', ['离开', '分离着', '开离'], 'Hết chương trình, khán giả lục tục ra về.', 'After the show people drifted away.'),
     ('c', '大家', '纷纷', '拿出手机拍照。', ['纷纷', '往往要', '偶尔'], 'Mọi người đua nhau lấy máy chụp.', 'Everyone got their phones out to take pictures.'),
     ('o', '歌迷们纷纷为她鼓掌。', 'Người hâm mộ vỗ tay cổ vũ cô.', 'Fans applauded her.')]),
   ('zhiqiyizhi', '…之一', 'one of', '…（最…的）+ N + 之一', '"Một trong những".', 'One of.',
@@ -242,7 +243,7 @@ unit(11, 'Truyền thông và giải trí', 'Media and entertainment', """
     (None, '小林是电视台的记者。', 'Tiểu Lâm là phóng viên đài truyền hình.', 'Xiao Lin is a TV reporter.'),
     (None, '上周，她采访了一位年轻的导演。', 'Tuần trước cô phỏng vấn một đạo diễn trẻ.', 'Last week she interviewed a young director.'),
     (None, '导演说，就他而言，拍摄纪录片最大的乐趣是认识普通人。', 'Đạo diễn nói, với anh niềm vui lớn nhất khi làm phim tài liệu là quen biết người bình thường.', 'He said that for him the great joy of documentaries is meeting ordinary people.'),
-    (None, '节目播出后，观众纷纷留言表示支持。', 'Chương trình phát xong, khán giả đua nhau bình luận ủng hộ.', 'After the broadcast viewers sent many messages of support.'),
+    (None, '节目结束以后，观众纷纷留言支持他。', 'Chương trình kết thúc, khán giả đua nhau bình luận ủng hộ.', 'After the broadcast viewers sent many messages of support.'),
   ], [('Cô phỏng vấn ai?', 'Whom did she interview?', [('Đạo diễn trẻ', 'A young director'), ('Ca sĩ', 'A singer'), ('Vận động viên', 'An athlete')], 0),
       ('Niềm vui lớn nhất của anh?', 'His greatest joy?', [('Quen người bình thường', 'Meeting ordinary people'), ('Kiếm tiền', 'Making money'), ('Nổi tiếng', 'Fame')], 0)]),
 ])
@@ -286,15 +287,15 @@ unit(12, 'Nghệ thuật, văn học và truyền thống', 'Arts, literature an
 古老|cổ lão|cổ xưa|age-old|a|这是一个古老的城市。|Đây là thành phố cổ.|This is an old city.
 古|cổ|xưa|ancient|a|村子里有很多古树。|Làng nhiều cổ thụ.|The village has many ancient trees.
 近代|cận đại|cận đại|modern era (19th–20th c.)|n|他研究中国近代历史。|Anh nghiên cứu sử cận đại.|He studies modern history.
-现代|hiện đại|hiện đại|modern|n|现代人的生活节奏很快。|Nhịp sống người hiện đại nhanh.|Modern life is fast-paced.
+现代|hiện đại|hiện đại|modern|n|现代人的生活很忙。|Người hiện đại sống bận rộn.|Modern life is busy.
 现代化|hiện đại hóa|hiện đại hóa|modernisation|n|城市越来越现代化。|Thành phố ngày càng hiện đại.|The city is modernising.
 时代|thời đại|thời đại|era|n|我们生活在网络时代。|Ta sống trong thời đại mạng.|We live in the internet age.
 传说|truyền thuyết|truyền thuyết|legend|n|这个地方有很多传说。|Vùng này nhiều truyền thuyết.|There are many legends here.
 神话|thần thoại|thần thoại|myth|n|孩子们喜欢听神话故事。|Trẻ em thích nghe thần thoại.|Children love myths.
-传统|truyền thống|truyền thống|tradition|n|春节是中国的传统节日。|Tết là lễ truyền thống.|Spring Festival is a traditional holiday.
+传统|truyền thống|truyền thống|tradition|n|过年是中国的传统节日。|Tết là lễ truyền thống.|Spring Festival is a traditional holiday.
 流传|lưu truyền|lưu truyền|to be handed down|v|这个故事流传了很久。|Chuyện này lưu truyền đã lâu.|The story has been handed down for ages.
 中华|trung hoa|Trung Hoa|China (cultural)|n|书法是中华文化的一部分。|Thư pháp là một phần văn hóa Trung Hoa.|Calligraphy is part of Chinese culture.
-中华民族|trung hoa dân tộc|dân tộc Trung Hoa|the Chinese nation|n|春节是中华民族的节日。|Tết là lễ của dân tộc Trung Hoa.|Spring Festival belongs to the Chinese nation.
+中华民族|trung hoa dân tộc|dân tộc Trung Hoa|the Chinese nation|n|过年是中华民族的节日。|Tết là lễ của dân tộc Trung Hoa.|Spring Festival belongs to the Chinese nation.
 胡同|hồ đồng|ngõ hẻm (Bắc Kinh)|hutong|n|我们去北京逛胡同。|Chúng tôi dạo ngõ cổ Bắc Kinh.|We strolled the Beijing hutongs.
 """, [
   ('zhengru', '正如', 'just as', '正如 + 所说/所想，…', '"Đúng như".', 'Just as.',

@@ -75,3 +75,4 @@
 - Tiếng TBN C1 Unit 9–12 (sinh thái, phê bình văn học, xã hội số, quan hệ quốc tế): needsReview.
 - Tiếng TBN C1 Unit 13–16 (tả người, động từ chính xác, thành ngữ–tục ngữ, văn bản học thuật): needsReview.
 - Tiếng TBN C1 Unit 17–20 (giác quan, đạo đức công nghệ, biến thể tiếng TBN, diễn đạt tinh tế): C1 = 20 Unit, 739 từ, tích lũy A1–C1 = 4.581. Từ vựng C1 còn ít so với trình độ C1 thật; chưa đối chiếu PCIC/DELE, chưa có người bản ngữ kiểm; needsReview.
+- HSK 5 Unit 1–34 (06/12/2026): đủ 1.530/1.530 từ cấp 5 chuẩn 2026 (1.566 mục, gồm một số từ ngoài danh sách), mỗi Unit 3 điểm ngữ pháp + 1 bài đọc, needsReview. Pinyin câu ví dụ sinh tự động (pinyin-pro + danh sách HSK), chưa rà từng câu; pinyin từ nhiều âm đọc đã rà. Cảnh báo pinyin còn lại phần lớn là thanh nhẹ.

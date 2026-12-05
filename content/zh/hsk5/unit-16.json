@@ -9,6 +9,26 @@
   },
   "words": [
     {
+      "id": "zh.hsk5.fanshi",
+      "conceptId": "zh-fanshi",
+      "hanzi": "凡是",
+      "pinyin": "fánshì",
+      "hanViet": "phàm thị",
+      "vi": "hễ là",
+      "en": "every, whatever",
+      "pos": "adverb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "凡是学生都可以参加。",
+          "pinyin": "Fánshì xuésheng dōu kěyǐ cānjiā.",
+          "vi": "Hễ là học sinh đều được tham gia.",
+          "en": "Any student may take part."
+        }
+      ]
+    },
+    {
       "id": "zh.hsk5.fayuan",
       "conceptId": "zh-fayuan",
       "hanzi": "法院",
@@ -661,8 +681,8 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "他因公务去北京。",
-          "pinyin": "Tā yīn gōngwù qù Běijīng.",
+          "text": "他去北京办公务。",
+          "pinyin": "Tā qù Běijīng bàngōng wù.",
           "vi": "Anh đi Bắc Kinh vì việc công.",
           "en": "He went to Beijing on official business."
         }
@@ -721,10 +741,10 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "这是一个公益机构。",
-          "pinyin": "Zhè shì yí gè gōngyì jīgòu.",
-          "vi": "Đây là tổ chức công ích.",
-          "en": "This is a charitable body."
+          "text": "这是一个帮助老人的机构。",
+          "pinyin": "Zhè shì yí gè bāngzhù lǎorén de jīgòu.",
+          "vi": "Đây là tổ chức giúp người già.",
+          "en": "This body helps the elderly."
         }
       ]
     },
@@ -1152,8 +1172,8 @@
           "en": "Worried, he called the police at once."
         },
         {
-          "text": "根据现场的情况，保安很快找到了拾到钱包的志愿者。",
-          "pinyin": "Gēnjù xiànchǎng de qíngkuàng, bǎo’ān hěn kuài zhǎodào le shí dào qiánbāo de zhìyuànzhě.",
+          "text": "根据现场的情况，保安很快找到了捡到钱包的志愿者。",
+          "pinyin": "Gēnjù xiànchǎng de qíngkuàng, bǎo’ān hěn kuài zhǎodào le jiǎn dào qiánbāo de zhìyuànzhě.",
           "vi": "Theo hiện trường, bảo vệ nhanh chóng tìm được tình nguyện viên nhặt ví.",
           "en": "From the scene, a guard soon found the volunteer who had picked it up."
         },

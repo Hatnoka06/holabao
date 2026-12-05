@@ -19,7 +19,7 @@ unit(17, 'Tính cách và cảm xúc', 'Character and emotions', """
 自觉|tự giác|tự giác|conscientious|a|孩子很自觉，每天按时做作业。|Bé tự giác làm bài đúng giờ.|The child does homework on time unprompted.
 独立|độc lập|độc lập, tự lập|independent|a|她很早就独立了。|Cô tự lập từ sớm.|She became independent early.
 自由|tự do|tự do|free|a|周末的时间很自由。|Cuối tuần giờ giấc tự do.|Weekends are free and easy.
-调皮|điều bì|nghịch ngợm|naughty|a|这个男孩很调皮。|Thằng bé nghịch lắm.|The boy is a rascal.
+调皮|điều bì|nghịch ngợm|naughty|a|这个小男生很调皮。|Thằng bé nghịch lắm.|The boy is a rascal.
 傻|sọa|ngốc|silly|a|别做傻事。|Đừng làm chuyện ngốc.|Don't do anything silly.
 好奇|hiếu kỳ|tò mò|curious|a|孩子对什么都很好奇。|Trẻ gì cũng tò mò.|Children are curious about everything.
 情绪|tình tự|tâm trạng|mood|n|他今天情绪不太好。|Hôm nay anh không vui.|He is in a low mood today.
@@ -85,6 +85,7 @@ unit(17, 'Tính cách và cảm xúc', 'Character and emotions', """
 ])
 
 unit(18, 'Suy nghĩ và quan điểm', 'Thinking and opinions', """
+并非|tịnh phi|không hề phải|by no means|adv|事情并非这么简单。|Việc không đơn giản thế.|It is by no means that simple.
 思考|tư khảo|suy ngẫm|to think over|v|这个问题值得思考。|Vấn đề này đáng suy ngẫm.|This is worth thinking about.
 思维|tư duy|tư duy|thinking|n|数学可以锻炼思维。|Toán rèn tư duy.|Maths trains the mind.
 思想|tư tưởng|tư tưởng|thought, ideas|n|他的思想很开放。|Tư tưởng ông thoáng.|He has an open mind.
@@ -120,7 +121,7 @@ unit(18, 'Suy nghĩ và quan điểm', 'Thinking and opinions', """
 意外|ý ngoại|bất ngờ; tai nạn|unexpected|a|结果让人很意外。|Kết quả khiến người ta bất ngờ.|The result was a surprise.
 愿|nguyện|mong|to wish|v|愿你天天快乐。|Chúc bạn ngày nào cũng vui.|May you be happy every day.
 愿望|nguyện vọng|nguyện vọng|wish|n|我的愿望实现了。|Nguyện vọng của tôi đã thành.|My wish has come true.
-决心|quyết tâm|quyết tâm|determination|n|他下决心戒烟。|Anh quyết tâm bỏ thuốc.|He resolved to quit smoking.
+决心|quyết tâm|quyết tâm|determination|n|他下决心不再抽烟。|Anh quyết tâm bỏ thuốc.|He resolved to quit smoking.
 记忆|ký ức|ký ức, trí nhớ|memory|n|童年的记忆很美好。|Ký ức tuổi thơ đẹp.|Childhood memories are lovely.
 忽视|hốt thị|xem nhẹ|to neglect|v|不能忽视健康问题。|Không được xem nhẹ sức khỏe.|Health must not be neglected.
 注重|chú trọng|chú trọng|to pay attention to|v|公司很注重质量。|Công ty chú trọng chất lượng.|The firm cares about quality.
@@ -183,14 +184,14 @@ unit(19, 'Lời nói và giao tiếp', 'Speech and communication', """
 咨询|tư tuân|tư vấn|to consult|v|我想咨询一下报名的事。|Tôi muốn hỏi tư vấn việc ghi danh.|I'd like advice about enrolling.
 转告|chuyển cáo|nhắn lại|to pass on a message|v|请转告他明天开会。|Nhắn giúp anh ấy mai họp.|Please tell him there's a meeting tomorrow.
 对话|đối thoại|đối thoại|dialogue|n|请听下面的对话。|Hãy nghe đoạn hội thoại sau.|Listen to the following dialogue.
-语气|ngữ khí|giọng điệu|tone|n|他说话的语气很温和。|Giọng anh ôn hòa.|He speaks gently.
+语气|ngữ khí|giọng điệu|tone|n|他说话的语气很客气。|Giọng anh lịch sự.|He speaks politely.
 语音|ngữ âm|giọng nói, âm|speech sounds, voice|n|你可以给我发语音。|Bạn có thể gửi tôi tin thoại.|You can send me a voice message.
 词汇|từ vị|từ vựng|vocabulary|n|学外语要积累词汇。|Học ngoại ngữ phải tích lũy từ.|Languages need vocabulary.
-字母|tự mẫu|chữ cái|letter of alphabet|n|英语有二十六个字母。|Tiếng Anh có 26 chữ cái.|English has twenty-six letters.
+字母|tự mẫu|chữ cái|letter of alphabet|n|这种语言有二十六个字母。|Ngôn ngữ này có 26 chữ cái.|This language has twenty-six letters.
 读音|độc âm|cách đọc|pronunciation|n|这个字的读音很难。|Âm đọc chữ này khó.|This character is hard to pronounce.
 用法|dụng pháp|cách dùng|usage|n|请说明这个词的用法。|Giải thích cách dùng từ này.|Explain how this word is used.
 名称|danh xưng|tên gọi|name|n|这种花的名称很特别。|Tên loài hoa này đặc biệt.|This flower has an unusual name.
-称|xưng|gọi là|to call|v|大家称他为老师。|Mọi người gọi ông là thầy.|People call him teacher.
+称~chēng|xưng|gọi là|to call|v|大家称他为老师。|Mọi người gọi ông là thầy.|People call him teacher.
 称为|xưng vi|được gọi là|to be called|v|这里被称为花城。|Nơi đây được gọi là thành phố hoa.|This is known as the city of flowers.
 名片|danh phiến|danh thiếp|business card|n|这是我的名片。|Đây là danh thiếp của tôi.|Here is my card.
 信封|tín phong|phong bì|envelope|n|请把信放进信封。|Cho thư vào phong bì.|Put the letter in the envelope.
@@ -214,7 +215,7 @@ unit(19, 'Lời nói và giao tiếp', 'Speech and communication', """
 打听|đả thính|dò hỏi|to ask around|v|我向他打听一个人。|Tôi hỏi anh ấy về một người.|I asked him about someone.
 夸张|khoa trương|phóng đại|to exaggerate|a|他说得太夸张了。|Anh nói quá lên.|He is exaggerating.
 """, [
-  ('xiang-V', '向 + người + động từ', 'to … someone', '向 + 人 + 请教/询问/告别/打听', 'Các động từ này không nhận tân ngữ người trực tiếp.', 'Use xiang for the person addressed.',
+  ('xiang-v', '向 + người + động từ', 'to … someone', '向 + 人 + 请教/询问/告别/打听', 'Các động từ này không nhận tân ngữ người trực tiếp.', 'Use xiang for the person addressed.',
    [('我向老师请教问题。', 'Tôi thỉnh giáo thầy.', 'I asked the teacher for advice.'),
     ('他向路人打听地址。', 'Anh hỏi thăm địa chỉ người đi đường.', 'He asked a passer-by for the address.'),
     ('她向同事告别。', 'Cô từ biệt đồng nghiệp.', 'She said goodbye to colleagues.')],
@@ -229,9 +230,9 @@ unit(19, 'Lời nói và giao tiếp', 'Speech and communication', """
    [('c', '', '既然', '决定了，就别后悔。', ['既然', '竟然', '虽然'], 'Đã quyết thì đừng hối.', "Since you've decided, no regrets."),
     ('c', '既然你知道，', '就', '告诉我吧。', ['就', '才', '却'], 'Biết thì nói tôi đi.', 'Since you know, tell me.'),
     ('c', '既然大家都同意，我就不', '反对', '了。', ['反对', '反正着', '相反的'], 'Mọi người đồng ý thì tôi không phản đối.', "As all agree, I won't object."),
-    ('o', '既然是朋友，就应该说实话。', 'Đã là bạn thì phải nói thật.', 'Friends should tell the truth.')]),
+    ('o', '既然是朋友，就应该说真话。', 'Đã là bạn thì phải nói thật.', 'Friends should tell the truth.')]),
   ('nandao', '难道…吗？', "don't tell me…?", '难道 + 陈述 + 吗？', 'Câu hỏi phản vấn: "chẳng lẽ".', 'Rhetorical question.',
-   [('难道你没收到邀请函吗？', 'Chẳng lẽ bạn không nhận thư mời?', "Surely you got the invitation?"),
+   [('难道你没收到通知吗？', 'Chẳng lẽ bạn không nhận thông báo?', "Surely you got the notice?"),
     ('难道我说错了吗？', 'Chẳng lẽ tôi nói sai?', 'Did I say something wrong?'),
     ('难道他一点儿都不知道吗？', 'Chẳng lẽ anh không hay biết gì?', "Don't tell me he knows nothing?")],
    [('c', '', '难道', '你忘了吗？', ['难道', '难免', '难过'], 'Chẳng lẽ bạn quên rồi?', "Don't say you forgot?"),
@@ -242,7 +243,7 @@ unit(19, 'Lời nói và giao tiếp', 'Speech and communication', """
   ('yanjiang', '第一次演讲', 'My first speech', [
     (None, '上个星期，我第一次在大会上演讲。', 'Tuần trước lần đầu tôi diễn thuyết ở đại hội.', 'Last week I spoke at an assembly for the first time.'),
     (None, '开始时我很紧张，说话的语气不太自然。', 'Lúc đầu tôi căng thẳng, giọng không tự nhiên.', 'At first I was nervous and sounded stiff.'),
-    (None, '讲到一半，我沉默了几秒钟，观众用掌声鼓励我。', 'Nói được nửa chừng, tôi khựng vài giây, khán giả vỗ tay động viên.', 'Halfway through I froze, and the audience clapped to encourage me.'),
+    (None, '讲到一半，我沉默了一会儿，观众用掌声鼓励我。', 'Nói được nửa chừng, tôi khựng vài giây, khán giả vỗ tay động viên.', 'Halfway through I froze, and the audience clapped to encourage me.'),
     (None, '结束后，很多人过来跟我握手。', 'Xong, nhiều người đến bắt tay tôi.', 'Afterwards many came to shake my hand.'),
   ], [('Khán giả làm gì khi người nói khựng lại?', 'What did the audience do?', [('Vỗ tay động viên', 'Clapped'), ('Bỏ về', 'Left'), ('Cười chê', 'Laughed at them')], 0),
       ('Sau bài nói?', 'Afterwards?', [('Nhiều người bắt tay', 'Handshakes'), ('Không ai nói gì', 'Silence'), ('Phải nói lại', 'A repeat')], 0)]),
@@ -264,7 +265,7 @@ unit(20, 'Giáo dục và học thuật', 'Education and scholarship', """
 统计|thống kê|thống kê|statistics; to count|v|据统计，参加人数增加了。|Theo thống kê, số người dự tăng.|Figures show attendance has risen.
 问卷|vấn quyển|bảng hỏi|questionnaire|n|请填写这份问卷。|Xin điền bảng hỏi.|Please fill in this questionnaire.
 试卷|thí quyển|đề thi, bài thi|exam paper|n|考完试要交试卷。|Thi xong nộp bài.|Hand in your paper after the exam.
-题目|đề mục|đề bài|title, question|n|作文的题目是《我的家》。|Đề văn là "Nhà tôi".|The essay title is "My Home".
+题目|đề mục|đề bài|title, question|n|作文的题目是我的家庭。|Đề văn là "Nhà tôi".|The essay title is "My Home".
 及格|cập cách|đạt (thi)|to pass|v|这次考试我及格了。|Lần này tôi qua.|I passed this time.
 初级|sơ cấp|sơ cấp|elementary|a|我在初级班学习。|Tôi học lớp sơ cấp.|I'm in the beginners' class.
 中级|trung cấp|trung cấp|intermediate|a|她通过了中级考试。|Cô qua kỳ thi trung cấp.|She passed the intermediate exam.
@@ -280,7 +281,7 @@ unit(20, 'Giáo dục và học thuật', 'Education and scholarship', """
 实验|thực nghiệm|thí nghiệm|experiment|n|学生们在做实验。|Học sinh đang làm thí nghiệm.|The pupils are doing an experiment.
 实验室|thực nghiệm thất|phòng thí nghiệm|laboratory|n|他整天在实验室里。|Anh ở phòng thí nghiệm cả ngày.|He spends all day in the lab.
 试验|thí nghiệm|thử nghiệm|trial|n|新产品正在试验中。|Sản phẩm mới đang thử nghiệm.|The product is on trial.
-实践|thực tiễn|thực hành|practice|n|知识要在实践中检验。|Kiến thức phải kiểm trong thực tế.|Knowledge is tested in practice.
+实践|thực tiễn|thực hành|practice|n|知识要在实践中应用。|Kiến thức phải dùng trong thực tế.|Knowledge is applied in practice.
 实习|thực tập|thực tập|internship|v|她在公司实习。|Cô thực tập ở công ty.|She is interning at a firm.
 教导~jiào dǎo|giáo đạo|dạy bảo|to instruct|v|老师的教导我记得很清楚。|Lời thầy dạy tôi nhớ rõ.|I remember my teacher's guidance well.
 讲解|giảng giải|giảng giải|to explain|v|老师耐心地讲解语法。|Thầy kiên nhẫn giảng ngữ pháp.|The teacher patiently explains grammar.
@@ -311,7 +312,7 @@ unit(20, 'Giáo dục và học thuật', 'Education and scholarship', """
     ('研究分为三个阶段。', 'Nghiên cứu chia ba giai đoạn.', 'The research has three stages.')],
    [('c', '课程', '分为', '初级和高级。', ['分为', '分别', '分手'], 'Khóa học chia sơ cấp và cao cấp.', 'Courses are elementary or advanced.'),
     ('c', '一个学年分为两个', '学期', '。', ['学期', '学分制', '学历'], 'Một năm học chia hai kỳ.', 'The year has two terms.'),
-    ('c', '学生被', '分成', '四个小组。', ['分成', '成分', '成为是'], 'Học sinh chia bốn nhóm.', 'The pupils were split into four groups.'),
+    ('c', '学生被', '分为', '四个小组。', ['分为', '成分', '成为是'], 'Học sinh chia bốn nhóm.', 'The pupils were split into four groups.'),
     ('o', '这篇论文分为三个部分。', 'Luận văn chia ba phần.', 'The thesis is in three parts.')]),
 ], [
   ('biye', '写毕业论文', 'Writing a thesis', [
@@ -325,7 +326,7 @@ unit(20, 'Giáo dục và học thuật', 'Education and scholarship', """
 
 unit(21, 'Trạng từ thường dùng', 'Common adverbs', """
 毕竟|tất cánh|dù sao cũng|after all|adv|他毕竟还是个孩子。|Dù sao nó vẫn là trẻ con.|He is still a child, after all.
-必|tất|ắt|surely, must|adv|有志者事必成。|Có chí ắt nên.|Where there's a will there's a way.
+必|tất|ắt|surely, must|adv|努力的人必会成功。|Người cố gắng ắt thành công.|Those who strive will surely succeed.
 便|tiện|liền, thì|then (formal)|adv|他一到家便睡了。|Vừa về đến nhà anh ngủ luôn.|He fell asleep the moment he got home.
 曾经|tằng kinh|đã từng|once|adv|我曾经在这里住过。|Tôi từng sống ở đây.|I once lived here.
 曾|tằng|từng|ever (formal)|adv|他曾去过欧洲。|Ông từng đến châu Âu.|He has been to Europe.
@@ -389,7 +390,7 @@ unit(21, 'Trạng từ thường dùng', 'Common adverbs', """
     ('毕竟是老朋友，应该帮忙。', 'Dù sao là bạn cũ, nên giúp.', "We're old friends after all."),
     ('身体毕竟最重要。', 'Rốt cuộc sức khỏe quan trọng nhất.', 'Health, after all, comes first.')],
    [('c', '他', '毕竟', '经验少，慢一点儿很正常。', ['毕竟', '毕业', '竟然'], 'Dù sao anh ít kinh nghiệm, chậm là thường.', 'He lacks experience after all.'),
-    ('c', '票价虽高，毕竟难得看一', '次', '。', ['次', '番号', '趟的'], 'Vé đắt nhưng hiếm khi được xem.', 'Dear, but a rare chance after all.'),
+    ('c', '票虽然贵，毕竟难得看一', '次', '。', ['次', '番号', '趟的'], 'Vé đắt nhưng hiếm khi được xem.', 'Dear, but a rare chance after all.'),
     ('c', '毕竟是冬天，天黑得', '早', '。', ['早', '快一早', '迟到'], 'Mùa đông mà, tối sớm.', "It's winter, after all; it gets dark early."),
     ('o', '孩子毕竟是孩子。', 'Trẻ con vẫn là trẻ con.', 'Children will be children.')]),
   ('shide2', '像…似的', 'as if', '像/好像 + N/V + 似的', '"Y như".', 'Just like.',

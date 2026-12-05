@@ -621,10 +621,10 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "把桌子移到窗边。",
-          "pinyin": "Bǎ zhuōzi yí dào chuāng biān.",
-          "vi": "Dời bàn ra cửa sổ.",
-          "en": "Move the table to the window."
+          "text": "把桌子移到门边。",
+          "pinyin": "Bǎ zhuōzi yí dào mén biān.",
+          "vi": "Dời bàn ra cửa.",
+          "en": "Move the table to the door."
         }
       ]
     },
@@ -809,10 +809,10 @@
       ]
     },
     {
-      "id": "zh.hsk5.diao-2",
-      "conceptId": "zh-diao-2",
+      "id": "zh.hsk5.tiao-4",
+      "conceptId": "zh-tiao-4",
       "hanzi": "调",
-      "pinyin": "diào",
+      "pinyin": "tiáo",
       "hanViet": "điều",
       "vi": "chỉnh; pha",
       "en": "to adjust; to mix",
@@ -872,7 +872,7 @@
       "id": "zh.hsk5.hua-4",
       "conceptId": "zh-hua-4",
       "hanzi": "化",
-      "pinyin": "huā",
+      "pinyin": "huà",
       "hanViet": "hóa",
       "vi": "hóa (hậu tố)",
       "en": "-ise, -isation",
@@ -881,10 +881,10 @@
       "needsReview": true,
       "examples": [
         {
-          "text": "城市绿化越来越好。",
-          "pinyin": "Chéngshì lǜhuà yuèláiyuè hǎo.",
-          "vi": "Cây xanh đô thị ngày càng tốt.",
-          "en": "The city is greener and greener."
+          "text": "城市越来越现代化了。",
+          "pinyin": "Chéngshì yuèláiyuè xiàndàihuà le.",
+          "vi": "Thành phố ngày càng hiện đại hóa.",
+          "en": "The city is modernising."
         }
       ]
     },
@@ -1230,7 +1230,7 @@
         },
         {
           "type": "cloze",
-          "before": "孩子先模仿，进而学会",
+          "before": "孩子先学别人，进而学会",
           "after": "。",
           "answer": "创造",
           "options": [
@@ -1272,8 +1272,8 @@
           "en": "High-speed rail has halved the journey home."
         },
         {
-          "text": "当年的小路变成了大街，房价也迅速上升。",
-          "pinyin": "Dāngnián de xiǎolù biànchéng le dàjiē, fángjià yě xùnsù shàngshēng.",
+          "text": "当年的小路变成了大街，房子的价格也迅速上升。",
+          "pinyin": "Dāngnián de xiǎolù biànchéng le dàjiē, fángzi de jiàgé yě xùnsù shàngshēng.",
           "vi": "Đường nhỏ năm xưa thành phố lớn, giá nhà cũng tăng nhanh.",
           "en": "The old lanes are now wide streets and house prices have shot up."
         },

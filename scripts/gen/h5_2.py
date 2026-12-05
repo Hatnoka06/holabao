@@ -80,6 +80,7 @@ unit(5, 'Công việc và nghề nghiệp', 'Work and careers', """
 ])
 
 unit(6, 'Công ty và kinh tế', 'Companies and the economy', """
+为主|vi chủ|lấy làm chính|to give priority to|v|早饭以牛奶为主。|Bữa sáng chủ yếu là sữa.|Breakfast is mainly milk.
 企业|xí nghiệp|doanh nghiệp|enterprise|n|这是一家大企业。|Đây là doanh nghiệp lớn.|This is a large enterprise.
 产业|sản nghiệp|ngành công nghiệp|industry, sector|n|旅游是当地的重要产业。|Du lịch là ngành quan trọng ở địa phương.|Tourism is a key local industry.
 工业|công nghiệp|công nghiệp|industry|n|这个城市的工业很发达。|Công nghiệp thành phố này phát triển.|This city is highly industrialised.
@@ -91,7 +92,7 @@ unit(6, 'Công ty và kinh tế', 'Companies and the economy', """
 利润|lợi nhuận|lợi nhuận|profit|n|今年公司的利润增加了。|Năm nay lợi nhuận công ty tăng.|Profits rose this year.
 利益|lợi ích|lợi ích|interest, benefit|n|我们要考虑大家的利益。|Phải tính đến lợi ích chung.|We must consider everyone's interests.
 资金|tư kim|vốn|funds|n|创业需要资金。|Khởi nghiệp cần vốn.|Starting up takes capital.
-投|đầu|ném; đầu tư, gửi|to throw; to put in|v|他给报社投了一篇文章。|Anh gửi báo một bài.|He submitted an article to the paper.
+投|đầu|ném; đầu tư, gửi|to throw; to put in|v|他给报纸投了一篇文章。|Anh gửi báo một bài.|He submitted an article to the paper.
 投入|đầu nhập|đầu tư, dồn vào|to invest; devoted|v|公司投入了很多资金。|Công ty đổ nhiều vốn.|The company invested heavily.
 交易|giao dịch|giao dịch|transaction|n|这笔交易很顺利。|Giao dịch này thuận lợi.|The deal went smoothly.
 合同|hợp đồng|hợp đồng|contract|n|签合同以前要看清楚。|Ký hợp đồng phải đọc kỹ.|Read carefully before signing a contract.
@@ -151,7 +152,7 @@ unit(6, 'Công ty và kinh tế', 'Companies and the economy', """
     ('o', '大家一起合作，从而完成了任务。', 'Cùng hợp tác, nhờ vậy xong nhiệm vụ.', 'By working together they completed the task.')]),
 ], [
   ('shudian', '一家小书店', 'A small bookshop', [
-    (None, '王明和一个伙伴经营一家小书店。', 'Vương Minh và một người bạn kinh doanh hiệu sách nhỏ.', 'Wang Ming runs a small bookshop with a partner.'),
+    (None, '小王和一个伙伴经营一家小书店。', 'Tiểu Vương và một người bạn kinh doanh hiệu sách nhỏ.', 'Xiao Wang runs a small bookshop with a partner.'),
     (None, '开业第一年，由于成本高，他们亏了不少钱。', 'Năm đầu khai trương, do chi phí cao họ lỗ khá nhiều.', 'In the first year high costs lost them a lot of money.'),
     (None, '后来他们在书店里卖咖啡，从而吸引了很多年轻人。', 'Sau họ bán cà phê trong tiệm, nhờ đó thu hút nhiều bạn trẻ.', 'Later they sold coffee in the shop and so drew many young people.'),
     (None, '现在书店的利润越来越高。', 'Giờ lãi ngày càng cao.', 'Now profits keep rising.'),
@@ -171,7 +172,7 @@ unit(7, 'Mua sắm và tiêu dùng', 'Shopping and consumption', """
 售价|thụ giá|giá bán|selling price|n|新手机的售价很高。|Điện thoại mới giá cao.|The new phone is priced high.
 价值|giá trị|giá trị|value|n|这本书很有价值。|Sách này rất giá trị.|This book is very valuable.
 物价|vật giá|vật giá|prices|n|今年物价上涨了。|Năm nay giá cả tăng.|Prices have risen this year.
-涨|trướng|tăng, dâng|to rise|v|油价又涨了。|Giá xăng lại tăng.|Petrol has gone up again.
+涨|trướng|tăng, dâng|to rise|v|菜又涨价了，米也涨了。|Rau lại tăng giá, gạo cũng tăng.|Vegetables and rice have gone up again.
 涨价|trướng giá|tăng giá|to put up prices|v|房租又涨价了。|Tiền nhà lại tăng.|The rent has gone up again.
 上涨|thượng trướng|tăng lên|to go up|v|蔬菜价格上涨很快。|Giá rau tăng nhanh.|Vegetable prices are rising fast.
 折扣|chiết khấu|chiết khấu|discount|n|会员可以拿到折扣。|Hội viên được chiết khấu.|Members get a discount.
@@ -189,7 +190,7 @@ unit(7, 'Mua sắm và tiêu dùng', 'Shopping and consumption', """
 存|tồn|gửi, cất|to deposit, store|v|他每个月存一点儿钱。|Tháng nào anh cũng để dành.|He saves a little every month.
 存放|tồn phóng|cất giữ|to leave in safe keeping|v|行李可以存放在这里。|Hành lý gửi được ở đây.|You can leave luggage here.
 存款|tồn khoản|tiền gửi|savings|n|他没有多少存款。|Anh không có mấy tiền tiết kiệm.|He hasn't much in savings.
-领取|lĩnh thủ|lĩnh, nhận|to collect|v|请到门口领取礼品。|Mời ra cửa nhận quà.|Collect your gift at the entrance.
+领取|lĩnh thủ|lĩnh, nhận|to collect|v|请到门口领取礼物。|Mời ra cửa nhận quà.|Collect your gift at the entrance.
 账号|trướng hiệu|tài khoản|account number|n|请告诉我你的账号。|Cho tôi số tài khoản.|Tell me your account number.
 押金|áp kim|tiền đặt cọc|deposit|n|租房要交押金。|Thuê nhà phải đặt cọc.|Renting requires a deposit.
 租金|tô kim|tiền thuê|rent|n|这里的租金不便宜。|Tiền thuê ở đây không rẻ.|Rent here isn't cheap.
@@ -206,7 +207,7 @@ unit(7, 'Mua sắm và tiêu dùng', 'Shopping and consumption', """
 挑选|thiêu tuyển|chọn lựa|to select|v|她在挑选生日礼物。|Cô đang chọn quà sinh nhật.|She is choosing a birthday present.
 实用|thực dụng|thiết thực|practical|a|这个礼物很实用。|Món quà này thiết thực.|This is a practical present.
 高档|cao đương|cao cấp|high-grade|a|这是一家高档饭店。|Đây là nhà hàng sang.|This is an upmarket restaurant.
-划算|hoạch toán|đáng tiền|good value|a|团购比较划算。|Mua chung lời hơn.|Group buying is better value.
+划算|hoạch toán|đáng tiền|good value|a|一起买比较划算。|Mua chung lời hơn.|Buying together is better value.
 假|giả|giả|fake|a|小心买到假东西。|Coi chừng mua phải đồ giả.|Beware of buying fakes.
 骗|biển|lừa|to cheat|v|他被网上的人骗了。|Anh bị người trên mạng lừa.|He was conned online.
 """, [
@@ -245,6 +246,7 @@ unit(7, 'Mua sắm và tiêu dùng', 'Shopping and consumption', """
 ])
 
 unit(8, 'Nhà ở và đồ gia dụng', 'Housing and the home', """
+除非|trừ phi|trừ khi|unless|o|除非下雨，我们才不去。|Chỉ khi mưa ta mới không đi.|Only rain would stop us going.
 住房|trú phòng|nhà ở|housing|n|大城市的住房很贵。|Nhà ở thành phố lớn đắt.|Housing in big cities is expensive.
 住址|trú chỉ|địa chỉ nhà|home address|n|请写上你的住址。|Xin ghi địa chỉ nhà.|Write your home address.
 居住|cư trú|cư trú|to reside|v|他们居住在城市郊区。|Họ sống ở ngoại ô.|They live in the suburbs.
@@ -280,10 +282,10 @@ unit(8, 'Nhà ở và đồ gia dụng', 'Housing and the home', """
 床单|sàng đơn|ga giường|bed sheet|n|我每周换一次床单。|Tuần tôi thay ga một lần.|I change the sheets weekly.
 拖鞋|tha hài|dép lê|slippers|n|进门请换拖鞋。|Vào nhà xin đi dép.|Please put on slippers when you come in.
 扇子|phiến tử|cái quạt|hand fan|n|奶奶拿着一把扇子。|Bà cầm cái quạt.|Grandma is holding a fan.
-扇|phiến|cánh (cửa)|measure for doors, windows|m|这扇门坏了。|Cánh cửa này hỏng.|This door is broken.
+扇~shàn|phiến|cánh (cửa)|measure for doors, windows|m|这扇门坏了。|Cánh cửa này hỏng.|This door is broken.
 尺子|xích tử|cái thước|ruler|n|借我用一下尺子。|Cho mượn thước chút.|Lend me your ruler.
 工具|công cụ|công cụ|tool|n|修车需要工具。|Sửa xe cần đồ nghề.|You need tools to fix a car.
-电池|điện trì|pin|battery|n|遥控器没电池了。|Điều khiển hết pin.|The remote needs batteries.
+电池|điện trì|pin|battery|n|玩具车没有电池了。|Xe đồ chơi hết pin.|The toy car needs batteries.
 闹钟|náo chung|đồng hồ báo thức|alarm clock|n|闹钟没响，我起晚了。|Chuông không reo, tôi dậy muộn.|The alarm didn't go off and I overslept.
 空间|không gian|không gian|space|n|这个房间的空间很大。|Phòng này rộng.|This room is spacious.
 面积|diện tích|diện tích|area|n|这套房子面积一百平方米。|Căn nhà rộng một trăm mét vuông.|The flat is a hundred square metres.
