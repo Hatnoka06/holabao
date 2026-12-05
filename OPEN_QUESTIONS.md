@@ -28,3 +28,17 @@
     e. Hán Việt làm cầu nối mạnh nhất cho tiếng Trung; từ giống tiếng Anh cho tiếng Tây Ban Nha.
     f. Đủ 12 Unit A1 và 12 Unit HSK 1 trước, rồi mới lên cấp sau.
 18. (Đã chốt 05/12/2026) Chế độ tăng tốc: thêm mục tiêu 60 phút (20/16 từ mới) và 90 phút (25/20), ghi vào SPEC 10.9. Số từ do mình đề xuất; bạn muốn đổi thì báo.
+
+## Đề xuất lộ trình kết hợp 2 năm theo chuẩn HSK và DELE (CHỜ DUYỆT, 05/12/2026)
+19. Ghép lộ trình của bạn với cách app đang làm. 1,5 giờ/ngày. Mục tiêu chắc chắn: HSK 4 và DELE B2 sau 2 năm; mục tiêu cố gắng: HSK 5 và C1.
+   - Tháng 1–2: tiếng Trung 60 phút (Pinyin, Hán tự, HSK 1). Tiếng Tây Ban Nha 15–30 phút: phát âm, nghe, chưa học từ mới nhiều (giữ ý "lệch pha" của bạn).
+   - Tháng 3–6: mỗi tiếng 45 phút. HSK 2 và A1 → A2. Bắt đầu nhại theo (shadowing) và nói với người thật 1 buổi/tuần từ tháng 4, không đợi tới tháng 11.
+   - Tháng 7–12: HSK 3 → 4, A2 → B1. Thi thử theo đúng dạng đề HSK/DELE cuối mỗi cấp; thi thật DELE A2 hoặc B1 và HSK 3 nếu muốn có mốc.
+   - Năm 2: HSK 4 → 5, B1 → B2 (C1 nếu kịp). Tăng đọc, nghe nội dung bản ngữ; chuyển dần sang từ điển đơn ngữ.
+   - Không giảm giờ tiếng Trung khi bắt đầu tiếng Tây Ban Nha: số thẻ ôn tăng dần, nên giữ ít nhất 45 phút.
+   Việc app cần làm thêm nếu bạn duyệt:
+   a) Tùy chọn "lệch pha": 2 tháng đầu chỉ mở tiếng Trung, tiếng Tây Ban Nha chỉ có phần phát âm.
+   b) Bài thi thử cuối mỗi cấp theo dạng đề HSK (nghe, đọc, viết) và DELE (4 phần: đọc, nghe, viết, nói).
+   c) Đối chiếu danh sách từ với danh sách chính thức: HSK chuẩn mới (2021, 9 cấp; cấp 1 khoảng 500 từ) và Plan Curricular của Instituto Cervantes cho A1–B2. Cần bạn đặt file danh sách vào `reference/` (không commit). Hiện 12 Unit HSK 1 có khoảng 250 từ: đủ HSK 1 bản cũ (150 từ), chưa đủ HSK 1 bản mới; A1 có khoảng 265 từ, SPEC đặt mục tiêu khoảng 600.
+   d) Luyện nói nhại theo (bước 4) và ngày dự kiến đạt từng cấp (bước 5) như đã duyệt.
+   Lưu ý: đề thi HSK đang chuyển sang chuẩn mới; khi đăng ký thi cần xem lại cấp và dạng đề đang áp dụng.
