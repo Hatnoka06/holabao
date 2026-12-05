@@ -1,0 +1,1189 @@
+{
+  "id": "zh.hsk3.u01",
+  "lang": "zh",
+  "level": 3,
+  "unit": 1,
+  "title": {
+    "vi": "Học tập",
+    "en": "Studying"
+  },
+  "words": [
+    {
+      "id": "zh.hsk3.banji",
+      "conceptId": "zh-banji",
+      "hanzi": "班级",
+      "pinyin": "bānjí",
+      "hanViet": "ban cấp",
+      "vi": "lớp (tập thể)",
+      "en": "class",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们班级一共有四十个人。",
+          "pinyin": "Wǒmen bānjí yígòng yǒu sìshí gè rén.",
+          "vi": "Lớp chúng tôi có tổng cộng bốn mươi người.",
+          "en": "Our class has forty people in all."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.nianji",
+      "conceptId": "zh-nianji",
+      "hanzi": "年级",
+      "pinyin": "niánjí",
+      "hanViet": "niên cấp",
+      "vi": "khối, năm học",
+      "en": "grade, year",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我妹妹上三年级。",
+          "pinyin": "Wǒ mèimei shàng sān niánjí.",
+          "vi": "Em gái tôi học lớp ba.",
+          "en": "My sister is in third grade."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.xueqi",
+      "conceptId": "zh-xueqi",
+      "hanzi": "学期",
+      "pinyin": "xuéqī",
+      "hanViet": "học kỳ",
+      "vi": "học kỳ",
+      "en": "semester",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个学期我很忙。",
+          "pinyin": "Zhège xuéqī wǒ hěn máng.",
+          "vi": "Học kỳ này tôi rất bận.",
+          "en": "I'm busy this semester."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"học kỳ\".",
+        "en": "Same as \"học kỳ\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.chuzhong",
+      "conceptId": "zh-chuzhong",
+      "hanzi": "初中",
+      "pinyin": "chūzhōng",
+      "hanViet": "sơ trung",
+      "vi": "trung học cơ sở",
+      "en": "junior high school",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我弟弟在上初中。",
+          "pinyin": "Wǒ dìdi zài shàng chūzhōng.",
+          "vi": "Em trai tôi đang học cấp hai.",
+          "en": "My brother is in junior high."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.xiaoyuan",
+      "conceptId": "zh-xiaoyuan",
+      "hanzi": "校园",
+      "pinyin": "xiàoyuán",
+      "hanViet": "hiệu viên",
+      "vi": "khuôn viên trường",
+      "en": "campus",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们的校园很大。",
+          "pinyin": "Wǒmen de xiàoyuán hěn dà.",
+          "vi": "Khuôn viên trường chúng tôi rất rộng.",
+          "en": "Our campus is big."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.xiaozhang",
+      "conceptId": "zh-xiaozhang",
+      "hanzi": "校长",
+      "pinyin": "xiàozhǎng",
+      "hanViet": "hiệu trưởng",
+      "vi": "hiệu trưởng",
+      "en": "headmaster",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们的校长是女的。",
+          "pinyin": "Wǒmen de xiàozhǎng shì nǚ de.",
+          "vi": "Hiệu trưởng trường tôi là nữ.",
+          "en": "Our headmaster is a woman."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"hiệu trưởng\".",
+        "en": "Same as \"hiệu trưởng\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.liuxue",
+      "conceptId": "zh-liuxue",
+      "hanzi": "留学",
+      "pinyin": "liúxué",
+      "hanViet": "lưu học",
+      "vi": "du học",
+      "en": "to study abroad",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她想去中国留学。",
+          "pinyin": "Tā xiǎng qù Zhōngguó liúxué.",
+          "vi": "Cô ấy muốn đi du học Trung Quốc.",
+          "en": "She wants to study in China."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.liuxuesheng",
+      "conceptId": "zh-liuxuesheng",
+      "hanzi": "留学生",
+      "pinyin": "liúxuéshēng",
+      "hanViet": "lưu học sinh",
+      "vi": "du học sinh",
+      "en": "international student",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们学校有很多留学生。",
+          "pinyin": "Wǒmen xuéxiào yǒu hěn duō liúxuéshēng.",
+          "vi": "Trường tôi có nhiều du học sinh.",
+          "en": "Our school has many international students."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.keben",
+      "conceptId": "zh-keben",
+      "hanzi": "课本",
+      "pinyin": "kèběn",
+      "hanViet": "khóa bản",
+      "vi": "sách giáo khoa",
+      "en": "textbook",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请打开课本。",
+          "pinyin": "Qǐng dǎkāi kèběn.",
+          "vi": "Mở sách giáo khoa ra.",
+          "en": "Open your textbooks."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.kewen",
+      "conceptId": "zh-kewen",
+      "hanzi": "课文",
+      "pinyin": "kèwén",
+      "hanViet": "khóa văn",
+      "vi": "bài khóa",
+      "en": "text (lesson)",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请读一遍课文。",
+          "pinyin": "Qǐng dú yí biàn kèwén.",
+          "vi": "Đọc bài khóa một lượt.",
+          "en": "Read the text once."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.juzi",
+      "conceptId": "zh-juzi",
+      "hanzi": "句子",
+      "pinyin": "jùzi",
+      "hanViet": "cú tử",
+      "vi": "câu",
+      "en": "sentence",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个句子是什么意思？",
+          "pinyin": "Zhège jùzi shì shénme yìsi?",
+          "vi": "Câu này nghĩa là gì?",
+          "en": "What does this sentence mean?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.ju",
+      "conceptId": "zh-ju",
+      "hanzi": "句",
+      "pinyin": "jù",
+      "hanViet": "cú",
+      "vi": "(lượng từ cho câu nói)",
+      "en": "measure word for sentences",
+      "pos": "measure",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我只会说几句中文。",
+          "pinyin": "Wǒ zhǐ huì shuō jǐ jù Zhōngwén.",
+          "vi": "Tôi chỉ biết nói vài câu tiếng Trung.",
+          "en": "I can only say a few sentences in Chinese."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.cidian",
+      "conceptId": "zh-cidian",
+      "hanzi": "词典",
+      "pinyin": "cídiǎn",
+      "hanViet": "từ điển",
+      "vi": "từ điển",
+      "en": "dictionary",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个词我不懂，我查一下词典。",
+          "pinyin": "Zhège cí wǒ bù dǒng, wǒ chá yíxià cídiǎn.",
+          "vi": "Từ này tôi không hiểu, để tôi tra từ điển.",
+          "en": "I don't know this word; I'll look it up."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"từ điển\".",
+        "en": "Same as \"từ điển\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.zidian",
+      "conceptId": "zh-zidian",
+      "hanzi": "字典",
+      "pinyin": "zìdiǎn",
+      "hanViet": "tự điển",
+      "vi": "tự điển (tra chữ)",
+      "en": "character dictionary",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个字我不认识，你有字典吗？",
+          "pinyin": "Zhège zì wǒ bú rènshi, nǐ yǒu zìdiǎn ma?",
+          "vi": "Chữ này tôi không biết, bạn có tự điển không?",
+          "en": "I don't know this character. Do you have a dictionary?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.biji",
+      "conceptId": "zh-biji",
+      "hanzi": "笔记",
+      "pinyin": "bǐjì",
+      "hanViet": "bút ký",
+      "vi": "ghi chép",
+      "en": "notes",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "上课的时候我写笔记。",
+          "pinyin": "Shàngkè de shíhou wǒ xiě bǐjì.",
+          "vi": "Lúc học tôi ghi chép.",
+          "en": "I take notes in class."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.bijiben",
+      "conceptId": "zh-bijiben",
+      "hanzi": "笔记本",
+      "pinyin": "bǐjìběn",
+      "hanViet": "bút ký bản",
+      "vi": "sổ tay; máy tính xách tay",
+      "en": "notebook; laptop",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我的笔记本是新买的。",
+          "pinyin": "Wǒ de bǐjìběn shì xīn mǎi de.",
+          "vi": "Sổ của tôi mới mua.",
+          "en": "My notebook is new."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.qianbi",
+      "conceptId": "zh-qianbi",
+      "hanzi": "铅笔",
+      "pinyin": "qiānbǐ",
+      "hanViet": "duyên bút",
+      "vi": "bút chì",
+      "en": "pencil",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "考试的时候要用铅笔。",
+          "pinyin": "Kǎoshì de shíhou yào yòng qiānbǐ.",
+          "vi": "Lúc thi phải dùng bút chì.",
+          "en": "Use a pencil in the exam."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zhi",
+      "conceptId": "zh-zhi",
+      "hanzi": "纸",
+      "pinyin": "zhǐ",
+      "hanViet": "chỉ",
+      "vi": "giấy",
+      "en": "paper",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "给我一张纸，好吗？",
+          "pinyin": "Gěi wǒ yì zhāng zhǐ, hǎo ma?",
+          "vi": "Cho tôi một tờ giấy được không?",
+          "en": "Could I have a sheet of paper?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.ye-2",
+      "conceptId": "zh-ye-2",
+      "hanzi": "页",
+      "pinyin": "yè",
+      "hanViet": "hiệt",
+      "vi": "trang",
+      "en": "page",
+      "pos": "measure",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请看第十页。",
+          "pinyin": "Qǐng kàn dì shí yè.",
+          "vi": "Xem trang mười.",
+          "en": "Look at page ten."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.heiban",
+      "conceptId": "zh-heiban",
+      "hanzi": "黑板",
+      "pinyin": "hēibǎn",
+      "hanViet": "hắc bản",
+      "vi": "bảng đen",
+      "en": "blackboard",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "老师在黑板上写字。",
+          "pinyin": "Lǎoshī zài hēibǎn shàng xiě zì.",
+          "vi": "Thầy viết chữ trên bảng.",
+          "en": "The teacher writes on the blackboard."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zuoye",
+      "conceptId": "zh-zuoye",
+      "hanzi": "作业",
+      "pinyin": "zuòyè",
+      "hanViet": "tác nghiệp",
+      "vi": "bài tập về nhà",
+      "en": "homework",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你做完作业了吗？",
+          "pinyin": "Nǐ zuò wán zuòyè le ma?",
+          "vi": "Bạn làm xong bài tập chưa?",
+          "en": "Have you finished your homework?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.fuxi",
+      "conceptId": "zh-fuxi",
+      "hanzi": "复习",
+      "pinyin": "fùxí",
+      "hanViet": "phục tập",
+      "vi": "ôn tập",
+      "en": "to review",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "考试前要好好复习。",
+          "pinyin": "Kǎoshì qián yào hǎohǎo fùxí.",
+          "vi": "Trước khi thi phải ôn kỹ.",
+          "en": "Review well before the exam."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.lian",
+      "conceptId": "zh-lian",
+      "hanzi": "练",
+      "pinyin": "liàn",
+      "hanViet": "luyện",
+      "vi": "luyện",
+      "en": "to practise",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我每天练写汉字。",
+          "pinyin": "Wǒ měi tiān liàn xiě Hànzì.",
+          "vi": "Ngày nào tôi cũng luyện viết chữ Hán.",
+          "en": "I practise writing characters every day."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.lianxi",
+      "conceptId": "zh-lianxi",
+      "hanzi": "练习",
+      "pinyin": "liànxí",
+      "hanViet": "luyện tập",
+      "vi": "luyện tập; bài tập",
+      "en": "to practise; exercise",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们一起练习说中文吧。",
+          "pinyin": "Wǒmen yìqǐ liànxí shuō Zhōngwén ba.",
+          "vi": "Mình cùng luyện nói tiếng Trung nhé.",
+          "en": "Let's practise speaking Chinese together."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"luyện tập\".",
+        "en": "Same as \"luyện tập\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.bian-2",
+      "conceptId": "zh-bian-2",
+      "hanzi": "遍",
+      "pinyin": "biàn",
+      "hanViet": "biến",
+      "vi": "lượt (từ đầu đến cuối)",
+      "en": "time (start to finish)",
+      "pos": "measure",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个电影我看了两遍。",
+          "pinyin": "Zhège diànyǐng wǒ kàn le liǎng biàn.",
+          "vi": "Phim này tôi xem hai lượt.",
+          "en": "I've watched this film twice."
+        }
+      ],
+      "bridge": {
+        "vi": "遍 nhấn làm trọn từ đầu đến cuối; 次 chỉ đếm số lần.",
+        "en": "遍 = whole run-through; 次 = occurrence."
+      }
+    },
+    {
+      "id": "zh.hsk3.jiang",
+      "conceptId": "zh-jiang",
+      "hanzi": "讲",
+      "pinyin": "jiǎng",
+      "hanViet": "giảng",
+      "vi": "giảng, kể, nói",
+      "en": "to explain; to tell",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "老师讲得很清楚。",
+          "pinyin": "Lǎoshī jiǎng de hěn qīngchu.",
+          "vi": "Thầy giảng rất rõ.",
+          "en": "The teacher explains clearly."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.huida",
+      "conceptId": "zh-huida",
+      "hanzi": "回答",
+      "pinyin": "huídá",
+      "hanViet": "hồi đáp",
+      "vi": "trả lời",
+      "en": "to answer",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请回答我的问题。",
+          "pinyin": "Qǐng huídá wǒ de wèntí.",
+          "vi": "Hãy trả lời câu hỏi của tôi.",
+          "en": "Please answer my question."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.mingbai",
+      "conceptId": "zh-mingbai",
+      "hanzi": "明白",
+      "pinyin": "míngbai",
+      "hanViet": "minh bạch",
+      "vi": "hiểu; rõ ràng",
+      "en": "to understand; clear",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你明白我的意思吗？",
+          "pinyin": "Nǐ míngbai wǒ de yìsi ma?",
+          "vi": "Bạn hiểu ý tôi không?",
+          "en": "Do you understand what I mean?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.qingchu",
+      "conceptId": "zh-qingchu",
+      "hanzi": "清楚",
+      "pinyin": "qīngchu",
+      "hanViet": "thanh sở",
+      "vi": "rõ ràng",
+      "en": "clear",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我没有听清楚，请再说一遍。",
+          "pinyin": "Wǒ méiyǒu tīng qīngchu, qǐng zài shuō yí biàn.",
+          "vi": "Tôi nghe không rõ, xin nói lại một lượt.",
+          "en": "I didn't catch that; please say it again."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.liaojie",
+      "conceptId": "zh-liaojie",
+      "hanzi": "了解",
+      "pinyin": "liǎojiě",
+      "hanViet": "liễu giải",
+      "vi": "hiểu rõ, tìm hiểu",
+      "en": "to understand; to find out",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我想了解中国文化。",
+          "pinyin": "Wǒ xiǎng liǎojiě Zhōngguó wénhuà.",
+          "vi": "Tôi muốn tìm hiểu văn hóa Trung Quốc.",
+          "en": "I want to learn about Chinese culture."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.dongde",
+      "conceptId": "zh-dongde",
+      "hanzi": "懂得",
+      "pinyin": "dǒngde",
+      "hanViet": "đổng đắc",
+      "vi": "hiểu (đạo lý)",
+      "en": "to understand, to know",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他懂得很多。",
+          "pinyin": "Tā dǒngde hěn duō.",
+          "vi": "Anh ấy hiểu biết nhiều.",
+          "en": "He knows a lot."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.renzhen",
+      "conceptId": "zh-renzhen",
+      "hanzi": "认真",
+      "pinyin": "rènzhēn",
+      "hanViet": "nhận chân",
+      "vi": "nghiêm túc, chăm chỉ",
+      "en": "conscientious",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她学习很认真。",
+          "pinyin": "Tā xuéxí hěn rènzhēn.",
+          "vi": "Cô ấy học rất nghiêm túc.",
+          "en": "She studies conscientiously."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.nuli",
+      "conceptId": "zh-nuli",
+      "hanzi": "努力",
+      "pinyin": "nǔlì",
+      "hanViet": "nỗ lực",
+      "vi": "nỗ lực, cố gắng",
+      "en": "to work hard",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我会努力学习的。",
+          "pinyin": "Wǒ huì nǔlì xuéxí de.",
+          "vi": "Tôi sẽ cố gắng học.",
+          "en": "I will study hard."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"nỗ lực\".",
+        "en": "Same as \"nỗ lực\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.chengji",
+      "conceptId": "zh-chengji",
+      "hanzi": "成绩",
+      "pinyin": "chéngjì",
+      "hanViet": "thành tích",
+      "vi": "thành tích, điểm số",
+      "en": "grades, results",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的成绩很好。",
+          "pinyin": "Tā de chéngjì hěn hǎo.",
+          "vi": "Điểm của anh ấy rất tốt.",
+          "en": "His grades are good."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.shuiping",
+      "conceptId": "zh-shuiping",
+      "hanzi": "水平",
+      "pinyin": "shuǐpíng",
+      "hanViet": "thủy bình",
+      "vi": "trình độ",
+      "en": "level, standard",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你的中文水平很高。",
+          "pinyin": "Nǐ de Zhōngwén shuǐpíng hěn gāo.",
+          "vi": "Trình độ tiếng Trung của bạn rất cao.",
+          "en": "Your Chinese is at a high level."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.tigao",
+      "conceptId": "zh-tigao",
+      "hanzi": "提高",
+      "pinyin": "tígāo",
+      "hanViet": "đề cao",
+      "vi": "nâng cao",
+      "en": "to raise, to improve",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我想提高我的中文水平。",
+          "pinyin": "Wǒ xiǎng tígāo wǒ de Zhōngwén shuǐpíng.",
+          "vi": "Tôi muốn nâng cao trình độ tiếng Trung.",
+          "en": "I want to improve my Chinese."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.shuxue",
+      "conceptId": "zh-shuxue",
+      "hanzi": "数学",
+      "pinyin": "shùxué",
+      "hanViet": "số học",
+      "vi": "toán",
+      "en": "mathematics",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我数学考得不好。",
+          "pinyin": "Wǒ shùxué kǎo de bù hǎo.",
+          "vi": "Tôi thi toán không tốt.",
+          "en": "I didn't do well in maths."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.lishi",
+      "conceptId": "zh-lishi",
+      "hanzi": "历史",
+      "pinyin": "lìshǐ",
+      "hanViet": "lịch sử",
+      "vi": "lịch sử",
+      "en": "history",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "中国的历史很长。",
+          "pinyin": "Zhōngguó de lìshǐ hěn cháng.",
+          "vi": "Lịch sử Trung Quốc rất dài.",
+          "en": "China has a long history."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"lịch sử\".",
+        "en": "Same as \"lịch sử\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.waiyu",
+      "conceptId": "zh-waiyu",
+      "hanzi": "外语",
+      "pinyin": "wàiyǔ",
+      "hanViet": "ngoại ngữ",
+      "vi": "ngoại ngữ",
+      "en": "foreign language",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你会说几门外语？",
+          "pinyin": "Nǐ huì shuō jǐ mén wàiyǔ?",
+          "vi": "Bạn nói được mấy ngoại ngữ?",
+          "en": "How many foreign languages do you speak?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.yuyan",
+      "conceptId": "zh-yuyan",
+      "hanzi": "语言",
+      "pinyin": "yǔyán",
+      "hanViet": "ngữ ngôn",
+      "vi": "ngôn ngữ",
+      "en": "language",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "学一门语言要很长时间。",
+          "pinyin": "Xué yì mén yǔyán yào hěn cháng shíjiān.",
+          "vi": "Học một ngôn ngữ cần nhiều thời gian.",
+          "en": "Learning a language takes a long time."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.wenhua",
+      "conceptId": "zh-wenhua",
+      "hanzi": "文化",
+      "pinyin": "wénhuà",
+      "hanViet": "văn hóa",
+      "vi": "văn hóa",
+      "en": "culture",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我对中国文化很感兴趣。",
+          "pinyin": "Wǒ duì Zhōngguó wénhuà hěn gǎn xìngqù.",
+          "vi": "Tôi rất hứng thú với văn hóa Trung Quốc.",
+          "en": "I'm very interested in Chinese culture."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"văn hóa\".",
+        "en": "Same as \"văn hóa\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.xingqu",
+      "conceptId": "zh-xingqu",
+      "hanzi": "兴趣",
+      "pinyin": "xìngqù",
+      "hanViet": "hứng thú",
+      "vi": "hứng thú, sở thích",
+      "en": "interest",
+      "pos": "noun",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他对什么都有兴趣。",
+          "pinyin": "Tā duì shénme dōu yǒu xìngqù.",
+          "vi": "Cái gì anh ấy cũng có hứng thú.",
+          "en": "He's interested in everything."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"hứng thú\".",
+        "en": "Same as \"hứng thú\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.ganxingqu",
+      "conceptId": "zh-ganxingqu",
+      "hanzi": "感兴趣",
+      "pinyin": "gǎnxìngqù",
+      "hanViet": "cảm hứng thú",
+      "vi": "thấy hứng thú",
+      "en": "to be interested",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你对什么感兴趣？",
+          "pinyin": "Nǐ duì shénme gǎn xìngqù?",
+          "vi": "Bạn hứng thú với gì?",
+          "en": "What are you interested in?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.cha-2",
+      "conceptId": "zh-cha-2",
+      "hanzi": "查",
+      "pinyin": "chá",
+      "hanViet": "tra",
+      "vi": "tra, kiểm tra",
+      "en": "to look up; to check",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我在网上查一下。",
+          "pinyin": "Wǒ zài wǎngshàng chá yíxià.",
+          "vi": "Để tôi tra trên mạng.",
+          "en": "I'll look it up online."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.yong",
+      "conceptId": "zh-yong",
+      "hanzi": "用",
+      "pinyin": "yòng",
+      "hanViet": "dụng",
+      "vi": "dùng",
+      "en": "to use",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我可以用你的笔吗？",
+          "pinyin": "Wǒ kěyǐ yòng nǐ de bǐ ma?",
+          "vi": "Tôi dùng bút của bạn được không?",
+          "en": "May I use your pen?"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk3.g.bian",
+      "title": {
+        "vi": "Số lượt: 遍 và 次",
+        "en": "Run-throughs: 遍 vs 次"
+      },
+      "pattern": "Động từ + số + 遍 / 次 (+ tân ngữ)",
+      "explain": {
+        "vi": "遍 = làm trọn một lượt từ đầu đến cuối (đọc bài một lượt, nghe hết một bài). 次 = đếm số lần xảy ra. 请再说一遍 = nói lại toàn bộ một lần nữa.",
+        "en": "遍 for a complete run-through, 次 for occurrences."
+      },
+      "examples": [
+        {
+          "text": "这个课文我读了三遍。",
+          "pinyin": "Zhège kèwén wǒ dú le sān biàn.",
+          "vi": "Bài khóa này tôi đọc ba lượt.",
+          "en": "I've read this text three times."
+        },
+        {
+          "text": "我去过两次北京。",
+          "pinyin": "Wǒ qù guo liǎng cì Běijīng.",
+          "vi": "Tôi từng đến Bắc Kinh hai lần.",
+          "en": "I've been to Beijing twice."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "请再说一",
+          "after": "。",
+          "answer": "遍",
+          "options": [
+            "遍",
+            "个",
+            "页"
+          ],
+          "vi": "Xin nói lại một lượt.",
+          "en": "Please say it again."
+        },
+        {
+          "type": "order",
+          "text": "我听了两遍课文。",
+          "vi": "Tôi nghe bài khóa hai lượt.",
+          "en": "I listened to the text twice."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk3.g.de-qingchu",
+      "title": {
+        "vi": "Nghe / nhìn có rõ không: 听清楚, 看清楚",
+        "en": "Result: 听清楚 / 看清楚"
+      },
+      "pattern": "Động từ + 清楚 / 明白 / 懂 · phủ định: 没 + động từ + 清楚",
+      "explain": {
+        "vi": "Ghép 清楚 (rõ) sau động từ cảm giác: 听清楚 (nghe rõ), 看清楚 (nhìn rõ), 说清楚 (nói rõ). Hỏi: 你听清楚了吗？ Đáp: 没听清楚.",
+        "en": "Result complements with 清楚 / 明白."
+      },
+      "examples": [
+        {
+          "text": "黑板上的字你看清楚了吗？",
+          "pinyin": "Hēibǎn shàng de zì nǐ kàn qīngchu le ma?",
+          "vi": "Bạn nhìn rõ chữ trên bảng không?",
+          "en": "Can you see the words on the board clearly?"
+        },
+        {
+          "text": "老师讲的我都听明白了。",
+          "pinyin": "Lǎoshī jiǎng de wǒ dōu tīng míngbai le.",
+          "vi": "Thầy giảng gì tôi đều nghe hiểu.",
+          "en": "I understood everything the teacher explained."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我没有听",
+          "after": "，请再说一遍。",
+          "answer": "清楚",
+          "options": [
+            "清楚",
+            "认真",
+            "努力"
+          ],
+          "vi": "Tôi nghe không rõ, xin nói lại.",
+          "en": "I didn't catch that, please repeat."
+        },
+        {
+          "type": "order",
+          "text": "你说清楚一点儿。",
+          "vi": "Bạn nói rõ hơn chút.",
+          "en": "Say it more clearly."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk3.g.gan-xingqu",
+      "title": {
+        "vi": "Hứng thú với: 对 + … + 感兴趣",
+        "en": "Interested in: 对 … 感兴趣"
+      },
+      "pattern": "Chủ ngữ + 对 + sự vật + (很) 感兴趣",
+      "explain": {
+        "vi": "Muốn nói \"thích tìm hiểu cái gì\", dùng 对 … 感兴趣: 我对历史很感兴趣. Phủ định: 不感兴趣. Lưu ý thứ tự: 对 + đối tượng đứng TRƯỚC 感兴趣.",
+        "en": "对 X 感兴趣 = be interested in X."
+      },
+      "examples": [
+        {
+          "text": "我对数学不感兴趣。",
+          "pinyin": "Wǒ duì shùxué bù gǎn xìngqù.",
+          "vi": "Tôi không hứng thú với toán.",
+          "en": "I'm not interested in maths."
+        },
+        {
+          "text": "你对什么感兴趣？",
+          "pinyin": "Nǐ duì shénme gǎn xìngqù?",
+          "vi": "Bạn thích tìm hiểu gì?",
+          "en": "What are you interested in?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "她",
+          "after": "外语很感兴趣。",
+          "answer": "对",
+          "options": [
+            "对",
+            "跟",
+            "给"
+          ],
+          "vi": "Cô ấy rất hứng thú với ngoại ngữ.",
+          "en": "She's interested in foreign languages."
+        },
+        {
+          "type": "order",
+          "text": "我对中国历史很感兴趣。",
+          "vi": "Tôi rất thích lịch sử Trung Quốc.",
+          "en": "I'm very interested in Chinese history."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk3.r.liuxue",
+      "title": {
+        "vi": "Học kỳ mới của du học sinh",
+        "en": "An international student's new term"
+      },
+      "lines": [
+        {
+          "text": "我是越南留学生，今年在北京学习中文。",
+          "pinyin": "Wǒ shì Yuènán liúxuéshēng, jīnnián zài Běijīng xuéxí Zhōngwén.",
+          "vi": "Tôi là du học sinh Việt Nam, năm nay học tiếng Trung ở Bắc Kinh.",
+          "en": "I'm a Vietnamese student studying Chinese in Beijing this year."
+        },
+        {
+          "text": "这个学期我们班级有二十个人，都是外国人。",
+          "pinyin": "Zhège xuéqī wǒmen bānjí yǒu èrshí gè rén, dōu shì wàiguó rén.",
+          "vi": "Học kỳ này lớp tôi có hai mươi người, toàn người nước ngoài.",
+          "en": "This term our class has twenty people, all foreigners."
+        },
+        {
+          "text": "老师讲得很清楚，上课的时候我认真写笔记。",
+          "pinyin": "Lǎoshī jiǎng de hěn qīngchu, shàngkè de shíhou wǒ rènzhēn xiě bǐjì.",
+          "vi": "Thầy giảng rất rõ, lúc học tôi chăm chỉ ghi chép.",
+          "en": "The teacher explains clearly, and I take careful notes."
+        },
+        {
+          "text": "每天晚上我复习课文，读三遍，有不懂的词就查词典。",
+          "pinyin": "Měi tiān wǎnshang wǒ fùxí kèwén, dú sān biàn, yǒu bù dǒng de cí jiù chá cídiǎn.",
+          "vi": "Tối nào tôi cũng ôn bài khóa, đọc ba lượt, gặp từ không hiểu thì tra từ điển.",
+          "en": "Every evening I review the text three times and look up new words."
+        },
+        {
+          "text": "我对中国历史和文化很感兴趣，我希望能提高我的中文水平。",
+          "pinyin": "Wǒ duì Zhōngguó lìshǐ hé wénhuà hěn gǎn xìngqù, wǒ xīwàng néng tígāo wǒ de Zhōngwén shuǐpíng.",
+          "vi": "Tôi rất hứng thú với lịch sử và văn hóa Trung Quốc, mong nâng cao trình độ tiếng Trung.",
+          "en": "I love Chinese history and culture and hope to improve my Chinese."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Lớp người viết có bao nhiêu người?",
+            "en": "How many in the class?"
+          },
+          "options": [
+            {
+              "vi": "Hai mươi",
+              "en": "Twenty"
+            },
+            {
+              "vi": "Bốn mươi",
+              "en": "Forty"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Mỗi tối người viết đọc bài khóa mấy lượt?",
+            "en": "How many times is the text read?"
+          },
+          "options": [
+            {
+              "vi": "Ba lượt",
+              "en": "Three"
+            },
+            {
+              "vi": "Một lượt",
+              "en": "Once"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Người viết hứng thú với gì?",
+            "en": "What is the writer interested in?"
+          },
+          "options": [
+            {
+              "vi": "Lịch sử và văn hóa",
+              "en": "History and culture"
+            },
+            {
+              "vi": "Toán",
+              "en": "Maths"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
