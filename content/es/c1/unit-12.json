@@ -1,0 +1,1784 @@
+{
+  "id": "es.c1.u12",
+  "lang": "es",
+  "level": "C1",
+  "unit": 12,
+  "title": {
+    "vi": "Quan hệ quốc tế",
+    "en": "International relations"
+  },
+  "words": [
+    {
+      "id": "es.c1.geopolitica",
+      "conceptId": "es-c1-geopolitica",
+      "word": "geopolítica",
+      "vi": "địa chính trị",
+      "en": "geopolitics",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La geopolítica del gas.",
+          "vi": "Địa chính trị khí đốt.",
+          "en": "The geopolitics of gas."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.hegemonia",
+      "conceptId": "es-c1-hegemonia",
+      "word": "hegemonía",
+      "vi": "bá quyền",
+      "en": "hegemony",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Disputan la hegemonía.",
+          "vi": "Họ tranh bá quyền.",
+          "en": "They contest hegemony."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.bloque",
+      "conceptId": "es-c1-bloque",
+      "word": "bloque",
+      "vi": "khối; tòa nhà",
+      "en": "bloc; block",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El bloque europeo.",
+          "vi": "Khối châu Âu.",
+          "en": "The European bloc."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.organismo-internacional",
+      "conceptId": "es-c1-organismo-internacional",
+      "word": "organismo internacional",
+      "vi": "tổ chức quốc tế",
+      "en": "international body",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un organismo internacional medió.",
+          "vi": "Một tổ chức quốc tế hòa giải.",
+          "en": "An international body mediated."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.cancilleria",
+      "conceptId": "es-c1-cancilleria",
+      "word": "cancillería",
+      "vi": "bộ ngoại giao; phủ thủ tướng",
+      "en": "foreign ministry; chancellery",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La cancillería emitió una nota.",
+          "vi": "Bộ ngoại giao ra công hàm.",
+          "en": "The foreign ministry issued a note."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.embajador",
+      "conceptId": "es-c1-embajador",
+      "word": "embajador",
+      "vi": "đại sứ",
+      "en": "ambassador",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Llamaron a consultas al embajador.",
+          "vi": "Họ triệu đại sứ về.",
+          "en": "The ambassador was recalled."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.mandatario",
+      "conceptId": "es-c1-mandatario",
+      "word": "mandatario",
+      "vi": "nguyên thủ",
+      "en": "head of state",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Los mandatarios se reunieron.",
+          "vi": "Các nguyên thủ họp.",
+          "en": "The leaders met."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.mediacion",
+      "conceptId": "es-c1-mediacion",
+      "word": "mediación",
+      "vi": "sự hòa giải",
+      "en": "mediation",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Aceptaron la mediación.",
+          "vi": "Họ chấp nhận hòa giải.",
+          "en": "They accepted mediation."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.conflicto-armado",
+      "conceptId": "es-c1-conflicto-armado",
+      "word": "conflicto armado",
+      "vi": "xung đột vũ trang",
+      "en": "armed conflict",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un conflicto armado estalló.",
+          "vi": "Xung đột vũ trang bùng nổ.",
+          "en": "An armed conflict broke out."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.alto-el-fuego",
+      "conceptId": "es-c1-alto-el-fuego",
+      "word": "alto el fuego",
+      "vi": "lệnh ngừng bắn",
+      "en": "ceasefire",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Pactaron un alto el fuego.",
+          "vi": "Họ ngừng bắn.",
+          "en": "They agreed a ceasefire."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.sancion",
+      "conceptId": "es-c1-sancion",
+      "word": "sanción",
+      "vi": "trừng phạt",
+      "en": "sanction",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Impusieron sanciones.",
+          "vi": "Họ áp trừng phạt.",
+          "en": "Sanctions were imposed."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.bloqueo",
+      "conceptId": "es-c1-bloqueo",
+      "word": "bloqueo",
+      "vi": "phong tỏa; bế tắc",
+      "en": "blockade; deadlock",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El bloqueo dura meses.",
+          "vi": "Phong tỏa kéo dài.",
+          "en": "The blockade has lasted months."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.desarme",
+      "conceptId": "es-c1-desarme",
+      "word": "desarme",
+      "vi": "giải trừ quân bị",
+      "en": "disarmament",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Negocian el desarme.",
+          "vi": "Họ đàm phán giải giáp.",
+          "en": "They are negotiating disarmament."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.cooperacion",
+      "conceptId": "es-c1-cooperacion",
+      "word": "cooperación",
+      "vi": "hợp tác",
+      "en": "cooperation",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La cooperación al desarrollo.",
+          "vi": "Hợp tác phát triển.",
+          "en": "Development cooperation."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.ayuda-humanitaria",
+      "conceptId": "es-c1-ayuda-humanitaria",
+      "word": "ayuda humanitaria",
+      "vi": "viện trợ nhân đạo",
+      "en": "humanitarian aid",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Llegó la ayuda humanitaria.",
+          "vi": "Viện trợ đã đến.",
+          "en": "Humanitarian aid arrived."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.desplazado",
+      "conceptId": "es-c1-desplazado",
+      "word": "desplazado",
+      "vi": "người phải rời nhà",
+      "en": "displaced person",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Miles de desplazados.",
+          "vi": "Hàng nghìn người ly tán.",
+          "en": "Thousands of displaced people."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.apatrida",
+      "conceptId": "es-c1-apatrida",
+      "word": "apátrida",
+      "vi": "người không quốc tịch",
+      "en": "stateless person",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Quedó como apátrida.",
+          "vi": "Thành người vô quốc tịch.",
+          "en": "He was left stateless."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.anexion",
+      "conceptId": "es-c1-anexion",
+      "word": "anexión",
+      "vi": "sáp nhập lãnh thổ",
+      "en": "annexation",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Condenaron la anexión.",
+          "vi": "Họ lên án việc sáp nhập.",
+          "en": "The annexation was condemned."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.secesion",
+      "conceptId": "es-c1-secesion",
+      "word": "secesión",
+      "vi": "ly khai",
+      "en": "secession",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La secesión fracasó.",
+          "vi": "Ly khai thất bại.",
+          "en": "The secession failed."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.investidura",
+      "conceptId": "es-c1-investidura",
+      "word": "investidura",
+      "vi": "lễ nhậm chức, bỏ phiếu tín nhiệm",
+      "en": "investiture",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La investidura se aplazó.",
+          "vi": "Hoãn bỏ phiếu nhậm chức.",
+          "en": "The investiture vote was postponed."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.mandato",
+      "conceptId": "es-c1-mandato",
+      "word": "mandato",
+      "vi": "nhiệm kỳ; ủy nhiệm",
+      "en": "term; mandate",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Su mandato expira.",
+          "vi": "Nhiệm kỳ sắp hết.",
+          "en": "His term is expiring."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.ratificar",
+      "conceptId": "es-c1-ratificar",
+      "word": "ratificar",
+      "vi": "phê chuẩn",
+      "en": "to ratify",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Ratificaron el tratado.",
+          "vi": "Họ phê chuẩn hiệp định.",
+          "en": "The treaty was ratified."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "ratifico",
+          "ratificas",
+          "ratifica",
+          "ratificamos",
+          "ratificáis",
+          "ratifican"
+        ],
+        "indefinido": [
+          "ratifiqué",
+          "ratificaste",
+          "ratificó",
+          "ratificamos",
+          "ratificasteis",
+          "ratificaron"
+        ],
+        "imperfecto": [
+          "ratificaba",
+          "ratificabas",
+          "ratificaba",
+          "ratificábamos",
+          "ratificabais",
+          "ratificaban"
+        ],
+        "perfecto": [
+          "he ratificado",
+          "has ratificado",
+          "ha ratificado",
+          "hemos ratificado",
+          "habéis ratificado",
+          "han ratificado"
+        ],
+        "futuro": [
+          "ratificaré",
+          "ratificarás",
+          "ratificará",
+          "ratificaremos",
+          "ratificaréis",
+          "ratificarán"
+        ],
+        "condicional": [
+          "ratificaría",
+          "ratificarías",
+          "ratificaría",
+          "ratificaríamos",
+          "ratificaríais",
+          "ratificarían"
+        ],
+        "subjuntivo": [
+          "ratifique",
+          "ratifiques",
+          "ratifique",
+          "ratifiquemos",
+          "ratifiquéis",
+          "ratifiquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "ratificara",
+          "ratificaras",
+          "ratificara",
+          "ratificáramos",
+          "ratificarais",
+          "ratificaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera ratificado",
+          "hubieras ratificado",
+          "hubiera ratificado",
+          "hubiéramos ratificado",
+          "hubierais ratificado",
+          "hubieran ratificado"
+        ],
+        "condicional compuesto": [
+          "habría ratificado",
+          "habrías ratificado",
+          "habría ratificado",
+          "habríamos ratificado",
+          "habríais ratificado",
+          "habrían ratificado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.denegar",
+      "conceptId": "zh-jujue",
+      "word": "denegar",
+      "vi": "bác, từ chối",
+      "en": "to refuse",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Le denegaron el visado.",
+          "vi": "Anh bị từ chối thị thực.",
+          "en": "His visa was refused."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "deniego",
+          "deniegas",
+          "deniega",
+          "denegamos",
+          "denegáis",
+          "deniegan"
+        ],
+        "indefinido": [
+          "denegué",
+          "denegaste",
+          "denegó",
+          "denegamos",
+          "denegasteis",
+          "denegaron"
+        ],
+        "imperfecto": [
+          "denegaba",
+          "denegabas",
+          "denegaba",
+          "denegábamos",
+          "denegabais",
+          "denegaban"
+        ],
+        "perfecto": [
+          "he denegado",
+          "has denegado",
+          "ha denegado",
+          "hemos denegado",
+          "habéis denegado",
+          "han denegado"
+        ],
+        "futuro": [
+          "denegaré",
+          "denegarás",
+          "denegará",
+          "denegaremos",
+          "denegaréis",
+          "denegarán"
+        ],
+        "condicional": [
+          "denegaría",
+          "denegarías",
+          "denegaría",
+          "denegaríamos",
+          "denegaríais",
+          "denegarían"
+        ],
+        "subjuntivo": [
+          "deniegue",
+          "deniegues",
+          "deniegue",
+          "denieguemos",
+          "denieguéis",
+          "denieguen"
+        ],
+        "imperfecto de subjuntivo": [
+          "denegara",
+          "denegaras",
+          "denegara",
+          "denegáramos",
+          "denegarais",
+          "denegaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera denegado",
+          "hubieras denegado",
+          "hubiera denegado",
+          "hubiéramos denegado",
+          "hubierais denegado",
+          "hubieran denegado"
+        ],
+        "condicional compuesto": [
+          "habría denegado",
+          "habrías denegado",
+          "habría denegado",
+          "habríamos denegado",
+          "habríais denegado",
+          "habrían denegado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.mediar",
+      "conceptId": "es-c1-mediar",
+      "word": "mediar",
+      "vi": "làm trung gian",
+      "en": "to mediate",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "España medió en la crisis.",
+          "vi": "Tây Ban Nha làm trung gian.",
+          "en": "Spain mediated in the crisis."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "medio",
+          "medias",
+          "media",
+          "mediamos",
+          "mediáis",
+          "median"
+        ],
+        "indefinido": [
+          "medié",
+          "mediaste",
+          "medió",
+          "mediamos",
+          "mediasteis",
+          "mediaron"
+        ],
+        "imperfecto": [
+          "mediaba",
+          "mediabas",
+          "mediaba",
+          "mediábamos",
+          "mediabais",
+          "mediaban"
+        ],
+        "perfecto": [
+          "he mediado",
+          "has mediado",
+          "ha mediado",
+          "hemos mediado",
+          "habéis mediado",
+          "han mediado"
+        ],
+        "futuro": [
+          "mediaré",
+          "mediarás",
+          "mediará",
+          "mediaremos",
+          "mediaréis",
+          "mediarán"
+        ],
+        "condicional": [
+          "mediaría",
+          "mediarías",
+          "mediaría",
+          "mediaríamos",
+          "mediaríais",
+          "mediarían"
+        ],
+        "subjuntivo": [
+          "medie",
+          "medies",
+          "medie",
+          "mediemos",
+          "mediéis",
+          "medien"
+        ],
+        "imperfecto de subjuntivo": [
+          "mediara",
+          "mediaras",
+          "mediara",
+          "mediáramos",
+          "mediarais",
+          "mediaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera mediado",
+          "hubieras mediado",
+          "hubiera mediado",
+          "hubiéramos mediado",
+          "hubierais mediado",
+          "hubieran mediado"
+        ],
+        "condicional compuesto": [
+          "habría mediado",
+          "habrías mediado",
+          "habría mediado",
+          "habríamos mediado",
+          "habríais mediado",
+          "habrían mediado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.vetar",
+      "conceptId": "es-c1-vetar",
+      "word": "vetar",
+      "vi": "phủ quyết",
+      "en": "to veto",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Vetaron la resolución.",
+          "vi": "Họ phủ quyết nghị quyết.",
+          "en": "The resolution was vetoed."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "veto",
+          "vetas",
+          "veta",
+          "vetamos",
+          "vetáis",
+          "vetan"
+        ],
+        "indefinido": [
+          "veté",
+          "vetaste",
+          "vetó",
+          "vetamos",
+          "vetasteis",
+          "vetaron"
+        ],
+        "imperfecto": [
+          "vetaba",
+          "vetabas",
+          "vetaba",
+          "vetábamos",
+          "vetabais",
+          "vetaban"
+        ],
+        "perfecto": [
+          "he vetado",
+          "has vetado",
+          "ha vetado",
+          "hemos vetado",
+          "habéis vetado",
+          "han vetado"
+        ],
+        "futuro": [
+          "vetaré",
+          "vetarás",
+          "vetará",
+          "vetaremos",
+          "vetaréis",
+          "vetarán"
+        ],
+        "condicional": [
+          "vetaría",
+          "vetarías",
+          "vetaría",
+          "vetaríamos",
+          "vetaríais",
+          "vetarían"
+        ],
+        "subjuntivo": [
+          "vete",
+          "vetes",
+          "vete",
+          "vetemos",
+          "vetéis",
+          "veten"
+        ],
+        "imperfecto de subjuntivo": [
+          "vetara",
+          "vetaras",
+          "vetara",
+          "vetáramos",
+          "vetarais",
+          "vetaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera vetado",
+          "hubieras vetado",
+          "hubiera vetado",
+          "hubiéramos vetado",
+          "hubierais vetado",
+          "hubieran vetado"
+        ],
+        "condicional compuesto": [
+          "habría vetado",
+          "habrías vetado",
+          "habría vetado",
+          "habríamos vetado",
+          "habríais vetado",
+          "habrían vetado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.hostigar",
+      "conceptId": "es-c1-hostigar",
+      "word": "hostigar",
+      "vi": "quấy phá",
+      "en": "to harass (military)",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Hostigan las fronteras.",
+          "vi": "Họ quấy rối biên giới.",
+          "en": "They harass the borders."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "hostigo",
+          "hostigas",
+          "hostiga",
+          "hostigamos",
+          "hostigáis",
+          "hostigan"
+        ],
+        "indefinido": [
+          "hostigué",
+          "hostigaste",
+          "hostigó",
+          "hostigamos",
+          "hostigasteis",
+          "hostigaron"
+        ],
+        "imperfecto": [
+          "hostigaba",
+          "hostigabas",
+          "hostigaba",
+          "hostigábamos",
+          "hostigabais",
+          "hostigaban"
+        ],
+        "perfecto": [
+          "he hostigado",
+          "has hostigado",
+          "ha hostigado",
+          "hemos hostigado",
+          "habéis hostigado",
+          "han hostigado"
+        ],
+        "futuro": [
+          "hostigaré",
+          "hostigarás",
+          "hostigará",
+          "hostigaremos",
+          "hostigaréis",
+          "hostigarán"
+        ],
+        "condicional": [
+          "hostigaría",
+          "hostigarías",
+          "hostigaría",
+          "hostigaríamos",
+          "hostigaríais",
+          "hostigarían"
+        ],
+        "subjuntivo": [
+          "hostigue",
+          "hostigues",
+          "hostigue",
+          "hostiguemos",
+          "hostiguéis",
+          "hostiguen"
+        ],
+        "imperfecto de subjuntivo": [
+          "hostigara",
+          "hostigaras",
+          "hostigara",
+          "hostigáramos",
+          "hostigarais",
+          "hostigaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera hostigado",
+          "hubieras hostigado",
+          "hubiera hostigado",
+          "hubiéramos hostigado",
+          "hubierais hostigado",
+          "hubieran hostigado"
+        ],
+        "condicional compuesto": [
+          "habría hostigado",
+          "habrías hostigado",
+          "habría hostigado",
+          "habríamos hostigado",
+          "habríais hostigado",
+          "habrían hostigado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.anexionar",
+      "conceptId": "es-c1-anexionar",
+      "word": "anexionar",
+      "vi": "sáp nhập",
+      "en": "to annex",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Anexionaron la región.",
+          "vi": "Họ sáp nhập vùng ấy.",
+          "en": "The region was annexed."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "anexiono",
+          "anexionas",
+          "anexiona",
+          "anexionamos",
+          "anexionáis",
+          "anexionan"
+        ],
+        "indefinido": [
+          "anexioné",
+          "anexionaste",
+          "anexionó",
+          "anexionamos",
+          "anexionasteis",
+          "anexionaron"
+        ],
+        "imperfecto": [
+          "anexionaba",
+          "anexionabas",
+          "anexionaba",
+          "anexionábamos",
+          "anexionabais",
+          "anexionaban"
+        ],
+        "perfecto": [
+          "he anexionado",
+          "has anexionado",
+          "ha anexionado",
+          "hemos anexionado",
+          "habéis anexionado",
+          "han anexionado"
+        ],
+        "futuro": [
+          "anexionaré",
+          "anexionarás",
+          "anexionará",
+          "anexionaremos",
+          "anexionaréis",
+          "anexionarán"
+        ],
+        "condicional": [
+          "anexionaría",
+          "anexionarías",
+          "anexionaría",
+          "anexionaríamos",
+          "anexionaríais",
+          "anexionarían"
+        ],
+        "subjuntivo": [
+          "anexione",
+          "anexiones",
+          "anexione",
+          "anexionemos",
+          "anexionéis",
+          "anexionen"
+        ],
+        "imperfecto de subjuntivo": [
+          "anexionara",
+          "anexionaras",
+          "anexionara",
+          "anexionáramos",
+          "anexionarais",
+          "anexionaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera anexionado",
+          "hubieras anexionado",
+          "hubiera anexionado",
+          "hubiéramos anexionado",
+          "hubierais anexionado",
+          "hubieran anexionado"
+        ],
+        "condicional compuesto": [
+          "habría anexionado",
+          "habrías anexionado",
+          "habría anexionado",
+          "habríamos anexionado",
+          "habríais anexionado",
+          "habrían anexionado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.escindirse",
+      "conceptId": "es-c1-escindirse",
+      "word": "escindirse",
+      "vi": "tách ra",
+      "en": "to split off",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El partido se escindió.",
+          "vi": "Đảng tách đôi.",
+          "en": "The party split."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me escindo",
+          "te escindes",
+          "se escinde",
+          "nos escindimos",
+          "os escindís",
+          "se escinden"
+        ],
+        "indefinido": [
+          "me escindí",
+          "te escindiste",
+          "se escindió",
+          "nos escindimos",
+          "os escindisteis",
+          "se escindieron"
+        ],
+        "imperfecto": [
+          "me escindía",
+          "te escindías",
+          "se escindía",
+          "nos escindíamos",
+          "os escindíais",
+          "se escindían"
+        ],
+        "perfecto": [
+          "me he escindido",
+          "te has escindido",
+          "se ha escindido",
+          "nos hemos escindido",
+          "os habéis escindido",
+          "se han escindido"
+        ],
+        "futuro": [
+          "me escindiré",
+          "te escindirás",
+          "se escindirá",
+          "nos escindiremos",
+          "os escindiréis",
+          "se escindirán"
+        ],
+        "condicional": [
+          "me escindiría",
+          "te escindirías",
+          "se escindiría",
+          "nos escindiríamos",
+          "os escindiríais",
+          "se escindirían"
+        ],
+        "subjuntivo": [
+          "me escinda",
+          "te escindas",
+          "se escinda",
+          "nos escindamos",
+          "os escindáis",
+          "se escindan"
+        ],
+        "imperfecto de subjuntivo": [
+          "me escindiera",
+          "te escindieras",
+          "se escindiera",
+          "nos escindiéramos",
+          "os escindierais",
+          "se escindieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera escindido",
+          "te hubieras escindido",
+          "se hubiera escindido",
+          "nos hubiéramos escindido",
+          "os hubierais escindido",
+          "se hubieran escindido"
+        ],
+        "condicional compuesto": [
+          "me habría escindido",
+          "te habrías escindido",
+          "se habría escindido",
+          "nos habríamos escindido",
+          "os habríais escindido",
+          "se habrían escindido"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.fraguarse",
+      "conceptId": "es-c1-fraguarse",
+      "word": "fraguarse",
+      "vi": "được hun đúc, hình thành",
+      "en": "to be forged",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El acuerdo se fraguó en secreto.",
+          "vi": "Thỏa thuận hình thành trong bí mật.",
+          "en": "The deal was forged in secret."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me fraguo",
+          "te fraguas",
+          "se fragua",
+          "nos fraguamos",
+          "os fraguáis",
+          "se fraguan"
+        ],
+        "indefinido": [
+          "me fragué",
+          "te fraguaste",
+          "se fraguó",
+          "nos fraguamos",
+          "os fraguasteis",
+          "se fraguaron"
+        ],
+        "imperfecto": [
+          "me fraguaba",
+          "te fraguabas",
+          "se fraguaba",
+          "nos fraguábamos",
+          "os fraguabais",
+          "se fraguaban"
+        ],
+        "perfecto": [
+          "me he fraguado",
+          "te has fraguado",
+          "se ha fraguado",
+          "nos hemos fraguado",
+          "os habéis fraguado",
+          "se han fraguado"
+        ],
+        "futuro": [
+          "me fraguaré",
+          "te fraguarás",
+          "se fraguará",
+          "nos fraguaremos",
+          "os fraguaréis",
+          "se fraguarán"
+        ],
+        "condicional": [
+          "me fraguaría",
+          "te fraguarías",
+          "se fraguaría",
+          "nos fraguaríamos",
+          "os fraguaríais",
+          "se fraguarían"
+        ],
+        "subjuntivo": [
+          "me fragüe",
+          "te fragües",
+          "se fragüe",
+          "nos fragüemos",
+          "os fragüéis",
+          "se fragüen"
+        ],
+        "imperfecto de subjuntivo": [
+          "me fraguara",
+          "te fraguaras",
+          "se fraguara",
+          "nos fraguáramos",
+          "os fraguarais",
+          "se fraguaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera fraguado",
+          "te hubieras fraguado",
+          "se hubiera fraguado",
+          "nos hubiéramos fraguado",
+          "os hubierais fraguado",
+          "se hubieran fraguado"
+        ],
+        "condicional compuesto": [
+          "me habría fraguado",
+          "te habrías fraguado",
+          "se habría fraguado",
+          "nos habríamos fraguado",
+          "os habríais fraguado",
+          "se habrían fraguado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.zanjar",
+      "conceptId": "es-c1-zanjar",
+      "word": "zanjar",
+      "vi": "dứt điểm",
+      "en": "to settle",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Quieren zanjar la disputa.",
+          "vi": "Muốn dứt tranh chấp.",
+          "en": "They want to settle the dispute."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "zanjo",
+          "zanjas",
+          "zanja",
+          "zanjamos",
+          "zanjáis",
+          "zanjan"
+        ],
+        "indefinido": [
+          "zanjé",
+          "zanjaste",
+          "zanjó",
+          "zanjamos",
+          "zanjasteis",
+          "zanjaron"
+        ],
+        "imperfecto": [
+          "zanjaba",
+          "zanjabas",
+          "zanjaba",
+          "zanjábamos",
+          "zanjabais",
+          "zanjaban"
+        ],
+        "perfecto": [
+          "he zanjado",
+          "has zanjado",
+          "ha zanjado",
+          "hemos zanjado",
+          "habéis zanjado",
+          "han zanjado"
+        ],
+        "futuro": [
+          "zanjaré",
+          "zanjarás",
+          "zanjará",
+          "zanjaremos",
+          "zanjaréis",
+          "zanjarán"
+        ],
+        "condicional": [
+          "zanjaría",
+          "zanjarías",
+          "zanjaría",
+          "zanjaríamos",
+          "zanjaríais",
+          "zanjarían"
+        ],
+        "subjuntivo": [
+          "zanje",
+          "zanjes",
+          "zanje",
+          "zanjemos",
+          "zanjéis",
+          "zanjen"
+        ],
+        "imperfecto de subjuntivo": [
+          "zanjara",
+          "zanjaras",
+          "zanjara",
+          "zanjáramos",
+          "zanjarais",
+          "zanjaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera zanjado",
+          "hubieras zanjado",
+          "hubiera zanjado",
+          "hubiéramos zanjado",
+          "hubierais zanjado",
+          "hubieran zanjado"
+        ],
+        "condicional compuesto": [
+          "habría zanjado",
+          "habrías zanjado",
+          "habría zanjado",
+          "habríamos zanjado",
+          "habríais zanjado",
+          "habrían zanjado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.enconarse",
+      "conceptId": "es-c1-enconarse",
+      "word": "enconarse",
+      "vi": "trở nên gay gắt",
+      "en": "to become bitter",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El conflicto se enconó.",
+          "vi": "Xung đột gay gắt thêm.",
+          "en": "The conflict grew bitter."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me encono",
+          "te enconas",
+          "se encona",
+          "nos enconamos",
+          "os enconáis",
+          "se enconan"
+        ],
+        "indefinido": [
+          "me enconé",
+          "te enconaste",
+          "se enconó",
+          "nos enconamos",
+          "os enconasteis",
+          "se enconaron"
+        ],
+        "imperfecto": [
+          "me enconaba",
+          "te enconabas",
+          "se enconaba",
+          "nos enconábamos",
+          "os enconabais",
+          "se enconaban"
+        ],
+        "perfecto": [
+          "me he enconado",
+          "te has enconado",
+          "se ha enconado",
+          "nos hemos enconado",
+          "os habéis enconado",
+          "se han enconado"
+        ],
+        "futuro": [
+          "me enconaré",
+          "te enconarás",
+          "se enconará",
+          "nos enconaremos",
+          "os enconaréis",
+          "se enconarán"
+        ],
+        "condicional": [
+          "me enconaría",
+          "te enconarías",
+          "se enconaría",
+          "nos enconaríamos",
+          "os enconaríais",
+          "se enconarían"
+        ],
+        "subjuntivo": [
+          "me encone",
+          "te encones",
+          "se encone",
+          "nos enconemos",
+          "os enconéis",
+          "se enconen"
+        ],
+        "imperfecto de subjuntivo": [
+          "me enconara",
+          "te enconaras",
+          "se enconara",
+          "nos enconáramos",
+          "os enconarais",
+          "se enconaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera enconado",
+          "te hubieras enconado",
+          "se hubiera enconado",
+          "nos hubiéramos enconado",
+          "os hubierais enconado",
+          "se hubieran enconado"
+        ],
+        "condicional compuesto": [
+          "me habría enconado",
+          "te habrías enconado",
+          "se habría enconado",
+          "nos habríamos enconado",
+          "os habríais enconado",
+          "se habrían enconado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.bilateral",
+      "conceptId": "es-c1-bilateral",
+      "word": "bilateral",
+      "vi": "song phương",
+      "en": "bilateral",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un acuerdo bilateral.",
+          "vi": "Hiệp định song phương.",
+          "en": "A bilateral agreement."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.multilateral",
+      "conceptId": "es-c1-multilateral",
+      "word": "multilateral",
+      "vi": "đa phương",
+      "en": "multilateral",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El orden multilateral.",
+          "vi": "Trật tự đa phương.",
+          "en": "The multilateral order."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.beligerante",
+      "conceptId": "es-c1-beligerante",
+      "word": "beligerante",
+      "vi": "hiếu chiến",
+      "en": "belligerent",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un tono beligerante.",
+          "vi": "Giọng hiếu chiến.",
+          "en": "A belligerent tone."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.soberano",
+      "conceptId": "es-c1-soberano",
+      "word": "soberano",
+      "vi": "có chủ quyền",
+      "en": "sovereign",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un Estado soberano.",
+          "vi": "Nhà nước có chủ quyền.",
+          "en": "A sovereign state."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.fronterizo",
+      "conceptId": "es-c1-fronterizo",
+      "word": "fronterizo",
+      "vi": "thuộc biên giới",
+      "en": "border (adj.)",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un paso fronterizo.",
+          "vi": "Cửa khẩu.",
+          "en": "A border crossing."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c1.g.condicional-rumor-compuesto",
+      "title": {
+        "vi": "Văn ngoại giao thận trọng",
+        "en": "Cautious diplomatic language"
+      },
+      "pattern": "habría + participio; podría estar + gerundio",
+      "explain": {
+        "vi": "Đưa tin chưa xác nhận về việc đã xảy ra.",
+        "en": "Reporting unconfirmed past events."
+      },
+      "examples": [
+        {
+          "text": "Las partes habrían alcanzado un acuerdo.",
+          "vi": "Nghe nói các bên đã đạt thỏa thuận.",
+          "en": "The parties have reportedly reached a deal."
+        },
+        {
+          "text": "El país podría estar rearmándose.",
+          "vi": "Nước này có thể đang tái vũ trang.",
+          "en": "The country may be rearming."
+        },
+        {
+          "text": "Se habrían producido víctimas.",
+          "vi": "Có thể đã có thương vong.",
+          "en": "There have reportedly been casualties."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "El mandatario",
+          "after": "aceptado dimitir.",
+          "answer": "habría",
+          "options": [
+            "habría",
+            "habrá de",
+            "haya"
+          ],
+          "vi": "Nghe nói nguyên thủ đã nhận từ chức.",
+          "en": "The leader has reportedly agreed to resign."
+        },
+        {
+          "type": "cloze",
+          "before": "Podría estar",
+          "after": "en secreto.",
+          "answer": "negociando",
+          "options": [
+            "negociando",
+            "negociado",
+            "negociar"
+          ],
+          "vi": "Có thể đang đàm phán kín.",
+          "en": "He may be negotiating in secret."
+        },
+        {
+          "type": "cloze",
+          "before": "Fuentes oficiales no habrían",
+          "after": "el dato.",
+          "answer": "confirmado",
+          "options": [
+            "confirmado",
+            "confirmar",
+            "confirmando"
+          ],
+          "vi": "Nguồn chính thức dường như chưa xác nhận.",
+          "en": "Official sources have apparently not confirmed it."
+        },
+        {
+          "type": "order",
+          "text": "Ambos gobiernos habrían roto las conversaciones.",
+          "vi": "Nghe nói hai chính phủ đã cắt đối thoại.",
+          "en": "The two governments have reportedly broken off talks."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.temporales-formales",
+      "title": {
+        "vi": "Mốc thời gian trang trọng",
+        "en": "Formal time clauses"
+      },
+      "pattern": "una vez que, apenas, no bien, a la espera de que",
+      "explain": {
+        "vi": "\"Ngay khi / chờ cho đến khi\".",
+        "en": "Formal ways to say as soon as, pending."
+      },
+      "examples": [
+        {
+          "text": "Una vez que se ratifique, entrará en vigor.",
+          "vi": "Phê chuẩn xong sẽ có hiệu lực.",
+          "en": "Once ratified, it will take effect."
+        },
+        {
+          "text": "No bien llegó, convocó la cumbre.",
+          "vi": "Vừa đến ông triệu tập thượng đỉnh.",
+          "en": "No sooner had he arrived than he called the summit."
+        },
+        {
+          "text": "Siguen a la espera de que haya respuesta.",
+          "vi": "Vẫn chờ hồi đáp.",
+          "en": "They are still awaiting a reply."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Una vez que se",
+          "after": ", habrá paz.",
+          "answer": "firme",
+          "options": [
+            "firma",
+            "firme",
+            "firmará"
+          ],
+          "vi": "Ký xong sẽ có hòa bình.",
+          "en": "Once it is signed, there will be peace."
+        },
+        {
+          "type": "cloze",
+          "before": "A la espera de que",
+          "after": "la cancillería.",
+          "answer": "responda",
+          "options": [
+            "responde",
+            "responda",
+            "responderá"
+          ],
+          "vi": "Chờ bộ ngoại giao trả lời.",
+          "en": "Pending a reply from the foreign ministry."
+        },
+        {
+          "type": "cloze",
+          "before": "No",
+          "after": "se supo, hubo protestas.",
+          "answer": "bien",
+          "options": [
+            "bien",
+            "más",
+            "antes"
+          ],
+          "vi": "Tin vừa lộ là có biểu tình.",
+          "en": "No sooner was it known than protests broke out."
+        },
+        {
+          "type": "order",
+          "text": "Apenas firmado el pacto, surgieron las dudas.",
+          "vi": "Hiệp ước vừa ký đã nảy nghi ngờ.",
+          "en": "No sooner was the pact signed than doubts arose."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.posesivo-articulo",
+      "title": {
+        "vi": "Sở hữu: artículo thay cho posesivo",
+        "en": "Article instead of possessive"
+      },
+      "pattern": "le / se + V + el/la + bộ phận, đồ dùng",
+      "explain": {
+        "vi": "Với bộ phận cơ thể, đồ mang theo dùng mạo từ + đại từ.",
+        "en": "Use the article with a pronoun for body parts and belongings."
+      },
+      "examples": [
+        {
+          "text": "Le retiraron el pasaporte.",
+          "vi": "Họ thu hộ chiếu của ông.",
+          "en": "They took away his passport."
+        },
+        {
+          "text": "Se estrecharon la mano.",
+          "vi": "Họ bắt tay nhau.",
+          "en": "They shook hands."
+        },
+        {
+          "text": "Nos denegaron la entrada.",
+          "vi": "Chúng tôi bị từ chối cho vào.",
+          "en": "We were refused entry."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Los mandatarios se dieron",
+          "after": "mano.",
+          "answer": "la",
+          "options": [
+            "su",
+            "la",
+            "sus"
+          ],
+          "vi": "Hai nguyên thủ bắt tay.",
+          "en": "The leaders shook hands."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "quitaron el cargo.",
+          "answer": "Le",
+          "options": [
+            "Le",
+            "Lo",
+            "La"
+          ],
+          "vi": "Ông bị tước chức.",
+          "en": "He was stripped of the post."
+        },
+        {
+          "type": "cloze",
+          "before": "Me revisaron",
+          "after": "maletas.",
+          "answer": "las",
+          "options": [
+            "mis",
+            "las",
+            "mías"
+          ],
+          "vi": "Họ soát va-li của tôi.",
+          "en": "They searched my cases."
+        },
+        {
+          "type": "order",
+          "text": "Al embajador le entregaron una nota de protesta.",
+          "vi": "Đại sứ được trao công hàm phản đối.",
+          "en": "The ambassador was handed a note of protest."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c1.r.cumbre",
+      "title": {
+        "vi": "Hội nghị bế tắc",
+        "en": "A summit in deadlock"
+      },
+      "lines": [
+        {
+          "text": "La cumbre, convocada para zanjar la disputa fronteriza, terminó sin comunicado conjunto.",
+          "vi": "Hội nghị thượng đỉnh triệu tập để dứt tranh chấp biên giới kết thúc không ra tuyên bố chung.",
+          "en": "The summit, called to settle the border dispute, ended without a joint statement."
+        },
+        {
+          "text": "Según fuentes diplomáticas, una de las delegaciones habría vetado la mención al alto el fuego.",
+          "vi": "Theo nguồn ngoại giao, một phái đoàn dường như đã phủ quyết việc nhắc đến ngừng bắn.",
+          "en": "According to diplomats, one delegation reportedly vetoed any mention of a ceasefire."
+        },
+        {
+          "text": "Mientras tanto, la ayuda humanitaria sigue detenida en el paso fronterizo.",
+          "vi": "Trong khi đó, viện trợ vẫn kẹt ở cửa khẩu.",
+          "en": "Meanwhile, humanitarian aid remains held at the crossing."
+        },
+        {
+          "text": "La mediación continuará, aunque pocos esperan avances antes del invierno.",
+          "vi": "Hòa giải sẽ tiếp tục, dù ít ai mong có tiến triển trước mùa đông.",
+          "en": "Mediation will go on, though few expect progress before winter."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Hội nghị kết thúc ra sao?",
+            "en": "How did the summit end?"
+          },
+          "options": [
+            {
+              "vi": "Không có tuyên bố chung",
+              "en": "No joint statement"
+            },
+            {
+              "vi": "Ký hiệp ước",
+              "en": "With a treaty"
+            },
+            {
+              "vi": "Đình chiến",
+              "en": "With a ceasefire"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Viện trợ đang ở đâu?",
+            "en": "Where is the aid?"
+          },
+          "options": [
+            {
+              "vi": "Kẹt ở cửa khẩu",
+              "en": "Held at the border"
+            },
+            {
+              "vi": "Đã phát cho dân",
+              "en": "Distributed"
+            },
+            {
+              "vi": "Chưa gửi",
+              "en": "Not yet sent"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

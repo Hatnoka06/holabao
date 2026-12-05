@@ -1,0 +1,1803 @@
+{
+  "id": "es.c1.u11",
+  "lang": "es",
+  "level": "C1",
+  "unit": 11,
+  "title": {
+    "vi": "Xã hội số",
+    "en": "The digital society"
+  },
+  "words": [
+    {
+      "id": "es.c1.brecha-digital",
+      "conceptId": "es-c1-brecha-digital",
+      "word": "brecha digital",
+      "vi": "khoảng cách số",
+      "en": "digital divide",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La brecha digital afecta a los mayores.",
+          "vi": "Khoảng cách số ảnh hưởng người già.",
+          "en": "The digital divide affects older people."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.sobreexposicion",
+      "conceptId": "es-c1-sobreexposicion",
+      "word": "sobreexposición",
+      "vi": "phơi bày quá mức",
+      "en": "overexposure",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La sobreexposición en redes.",
+          "vi": "Phơi bày quá mức trên mạng.",
+          "en": "Overexposure on social media."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.ciberacoso",
+      "conceptId": "es-c1-ciberacoso",
+      "word": "ciberacoso",
+      "vi": "bắt nạt trên mạng",
+      "en": "cyberbullying",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Denunció ciberacoso.",
+          "vi": "Em trình báo bị bắt nạt mạng.",
+          "en": "She reported cyberbullying."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.suplantacion-de-identidad",
+      "conceptId": "es-c1-suplantacion-de-identidad",
+      "word": "suplantación de identidad",
+      "vi": "mạo danh",
+      "en": "identity theft",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Sufrió suplantación de identidad.",
+          "vi": "Anh bị mạo danh.",
+          "en": "He suffered identity theft."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.cortina-de-humo",
+      "conceptId": "es-c1-cortina-de-humo",
+      "word": "cortina de humo",
+      "vi": "màn khói đánh lạc hướng",
+      "en": "smokescreen",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es una cortina de humo.",
+          "vi": "Chỉ là màn khói.",
+          "en": "It's a smokescreen."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.camara-de-eco",
+      "conceptId": "es-c1-camara-de-eco",
+      "word": "cámara de eco",
+      "vi": "buồng vọng (thông tin)",
+      "en": "echo chamber",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Las redes crean cámaras de eco.",
+          "vi": "Mạng tạo buồng vọng.",
+          "en": "Networks create echo chambers."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.polarizacion",
+      "conceptId": "es-c1-polarizacion",
+      "word": "polarización",
+      "vi": "phân cực",
+      "en": "polarisation",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La polarización crece.",
+          "vi": "Phân cực tăng.",
+          "en": "Polarisation is growing."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.crispacion",
+      "conceptId": "es-c1-crispacion",
+      "word": "crispación",
+      "vi": "bầu không khí căng gắt",
+      "en": "tension, acrimony",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Reina la crispación política.",
+          "vi": "Chính trường căng gắt.",
+          "en": "Political acrimony prevails."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.inmediatez",
+      "conceptId": "es-c1-inmediatez",
+      "word": "inmediatez",
+      "vi": "tính tức thời",
+      "en": "immediacy",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La inmediatez impide reflexionar.",
+          "vi": "Tức thời cản suy ngẫm.",
+          "en": "Immediacy prevents reflection."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.huella-digital",
+      "conceptId": "es-c1-huella-digital",
+      "word": "huella digital",
+      "vi": "dấu vết số",
+      "en": "digital footprint",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Cuida tu huella digital.",
+          "vi": "Giữ gìn dấu vết số.",
+          "en": "Look after your digital footprint."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.consentimiento",
+      "conceptId": "es-c1-consentimiento",
+      "word": "consentimiento",
+      "vi": "sự đồng ý",
+      "en": "consent",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Sin mi consentimiento.",
+          "vi": "Không có sự đồng ý của tôi.",
+          "en": "Without my consent."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.injerencia",
+      "conceptId": "es-c1-injerencia",
+      "word": "injerencia",
+      "vi": "sự can thiệp",
+      "en": "interference",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Denuncian injerencia extranjera.",
+          "vi": "Họ tố cáo nước ngoài can thiệp.",
+          "en": "They denounce foreign interference."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.tecnocracia",
+      "conceptId": "es-c1-tecnocracia",
+      "word": "tecnocracia",
+      "vi": "chế độ kỹ trị",
+      "en": "technocracy",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Temen una tecnocracia.",
+          "vi": "Họ sợ kỹ trị.",
+          "en": "They fear a technocracy."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.automatismo",
+      "conceptId": "es-c1-automatismo",
+      "word": "automatismo",
+      "vi": "sự tự động máy móc",
+      "en": "automatism",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Respondemos por automatismo.",
+          "vi": "Ta đáp theo quán tính.",
+          "en": "We respond automatically."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.veracidad",
+      "conceptId": "es-c1-veracidad",
+      "word": "veracidad",
+      "vi": "tính xác thực",
+      "en": "truthfulness",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Comprueba la veracidad.",
+          "vi": "Kiểm tra độ xác thực.",
+          "en": "Check its accuracy."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.descredito",
+      "conceptId": "es-c1-descredito",
+      "word": "descrédito",
+      "vi": "sự mất uy tín",
+      "en": "discredit",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Cayó en el descrédito.",
+          "vi": "Mất hết uy tín.",
+          "en": "It fell into disrepute."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.escrutinio",
+      "conceptId": "es-c1-escrutinio",
+      "word": "escrutinio",
+      "vi": "sự soi xét; kiểm phiếu",
+      "en": "scrutiny; count",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Está bajo escrutinio.",
+          "vi": "Đang bị soi xét.",
+          "en": "It is under scrutiny."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.acoso",
+      "conceptId": "es-c1-acoso",
+      "word": "acoso",
+      "vi": "sự quấy rối",
+      "en": "harassment",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Sufrió acoso en el trabajo.",
+          "vi": "Bị quấy rối nơi làm.",
+          "en": "She was harassed at work."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.linchamiento",
+      "conceptId": "es-c1-linchamiento",
+      "word": "linchamiento",
+      "vi": "ném đá, hành hình tập thể",
+      "en": "lynching, pile-on",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un linchamiento mediático.",
+          "vi": "Ném đá truyền thông.",
+          "en": "A media pile-on."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.soslayar",
+      "conceptId": "es-c1-soslayar",
+      "word": "soslayar",
+      "vi": "lảng tránh",
+      "en": "to sidestep",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "No podemos soslayar el problema.",
+          "vi": "Không thể lảng vấn đề.",
+          "en": "We cannot sidestep the problem."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "soslayo",
+          "soslayas",
+          "soslaya",
+          "soslayamos",
+          "soslayáis",
+          "soslayan"
+        ],
+        "indefinido": [
+          "soslayé",
+          "soslayaste",
+          "soslayó",
+          "soslayamos",
+          "soslayasteis",
+          "soslayaron"
+        ],
+        "imperfecto": [
+          "soslayaba",
+          "soslayabas",
+          "soslayaba",
+          "soslayábamos",
+          "soslayabais",
+          "soslayaban"
+        ],
+        "perfecto": [
+          "he soslayado",
+          "has soslayado",
+          "ha soslayado",
+          "hemos soslayado",
+          "habéis soslayado",
+          "han soslayado"
+        ],
+        "futuro": [
+          "soslayaré",
+          "soslayarás",
+          "soslayará",
+          "soslayaremos",
+          "soslayaréis",
+          "soslayarán"
+        ],
+        "condicional": [
+          "soslayaría",
+          "soslayarías",
+          "soslayaría",
+          "soslayaríamos",
+          "soslayaríais",
+          "soslayarían"
+        ],
+        "subjuntivo": [
+          "soslaye",
+          "soslayes",
+          "soslaye",
+          "soslayemos",
+          "soslayéis",
+          "soslayen"
+        ],
+        "imperfecto de subjuntivo": [
+          "soslayara",
+          "soslayaras",
+          "soslayara",
+          "soslayáramos",
+          "soslayarais",
+          "soslayaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera soslayado",
+          "hubieras soslayado",
+          "hubiera soslayado",
+          "hubiéramos soslayado",
+          "hubierais soslayado",
+          "hubieran soslayado"
+        ],
+        "condicional compuesto": [
+          "habría soslayado",
+          "habrías soslayado",
+          "habría soslayado",
+          "habríamos soslayado",
+          "habríais soslayado",
+          "habrían soslayado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.recabar",
+      "conceptId": "es-c1-recabar",
+      "word": "recabar",
+      "vi": "thu thập, xin",
+      "en": "to gather, seek",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Recaban datos personales.",
+          "vi": "Họ thu thập dữ liệu cá nhân.",
+          "en": "They collect personal data."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "recabo",
+          "recabas",
+          "recaba",
+          "recabamos",
+          "recabáis",
+          "recaban"
+        ],
+        "indefinido": [
+          "recabé",
+          "recabaste",
+          "recabó",
+          "recabamos",
+          "recabasteis",
+          "recabaron"
+        ],
+        "imperfecto": [
+          "recababa",
+          "recababas",
+          "recababa",
+          "recabábamos",
+          "recababais",
+          "recababan"
+        ],
+        "perfecto": [
+          "he recabado",
+          "has recabado",
+          "ha recabado",
+          "hemos recabado",
+          "habéis recabado",
+          "han recabado"
+        ],
+        "futuro": [
+          "recabaré",
+          "recabarás",
+          "recabará",
+          "recabaremos",
+          "recabaréis",
+          "recabarán"
+        ],
+        "condicional": [
+          "recabaría",
+          "recabarías",
+          "recabaría",
+          "recabaríamos",
+          "recabaríais",
+          "recabarían"
+        ],
+        "subjuntivo": [
+          "recabe",
+          "recabes",
+          "recabe",
+          "recabemos",
+          "recabéis",
+          "recaben"
+        ],
+        "imperfecto de subjuntivo": [
+          "recabara",
+          "recabaras",
+          "recabara",
+          "recabáramos",
+          "recabarais",
+          "recabaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera recabado",
+          "hubieras recabado",
+          "hubiera recabado",
+          "hubiéramos recabado",
+          "hubierais recabado",
+          "hubieran recabado"
+        ],
+        "condicional compuesto": [
+          "habría recabado",
+          "habrías recabado",
+          "habría recabado",
+          "habríamos recabado",
+          "habríais recabado",
+          "habrían recabado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.suplantar",
+      "conceptId": "es-c1-suplantar",
+      "word": "suplantar",
+      "vi": "mạo danh, thế chỗ",
+      "en": "to impersonate",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Suplantaron a un banco.",
+          "vi": "Họ giả làm ngân hàng.",
+          "en": "They impersonated a bank."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "suplanto",
+          "suplantas",
+          "suplanta",
+          "suplantamos",
+          "suplantáis",
+          "suplantan"
+        ],
+        "indefinido": [
+          "suplanté",
+          "suplantaste",
+          "suplantó",
+          "suplantamos",
+          "suplantasteis",
+          "suplantaron"
+        ],
+        "imperfecto": [
+          "suplantaba",
+          "suplantabas",
+          "suplantaba",
+          "suplantábamos",
+          "suplantabais",
+          "suplantaban"
+        ],
+        "perfecto": [
+          "he suplantado",
+          "has suplantado",
+          "ha suplantado",
+          "hemos suplantado",
+          "habéis suplantado",
+          "han suplantado"
+        ],
+        "futuro": [
+          "suplantaré",
+          "suplantarás",
+          "suplantará",
+          "suplantaremos",
+          "suplantaréis",
+          "suplantarán"
+        ],
+        "condicional": [
+          "suplantaría",
+          "suplantarías",
+          "suplantaría",
+          "suplantaríamos",
+          "suplantaríais",
+          "suplantarían"
+        ],
+        "subjuntivo": [
+          "suplante",
+          "suplantes",
+          "suplante",
+          "suplantemos",
+          "suplantéis",
+          "suplanten"
+        ],
+        "imperfecto de subjuntivo": [
+          "suplantara",
+          "suplantaras",
+          "suplantara",
+          "suplantáramos",
+          "suplantarais",
+          "suplantaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera suplantado",
+          "hubieras suplantado",
+          "hubiera suplantado",
+          "hubiéramos suplantado",
+          "hubierais suplantado",
+          "hubieran suplantado"
+        ],
+        "condicional compuesto": [
+          "habría suplantado",
+          "habrías suplantado",
+          "habría suplantado",
+          "habríamos suplantado",
+          "habríais suplantado",
+          "habrían suplantado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.acosar",
+      "conceptId": "es-c1-acosar",
+      "word": "acosar",
+      "vi": "quấy rối",
+      "en": "to harass",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Lo acosaban por internet.",
+          "vi": "Anh bị quấy rối trên mạng.",
+          "en": "He was harassed online."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "acoso",
+          "acosas",
+          "acosa",
+          "acosamos",
+          "acosáis",
+          "acosan"
+        ],
+        "indefinido": [
+          "acosé",
+          "acosaste",
+          "acosó",
+          "acosamos",
+          "acosasteis",
+          "acosaron"
+        ],
+        "imperfecto": [
+          "acosaba",
+          "acosabas",
+          "acosaba",
+          "acosábamos",
+          "acosabais",
+          "acosaban"
+        ],
+        "perfecto": [
+          "he acosado",
+          "has acosado",
+          "ha acosado",
+          "hemos acosado",
+          "habéis acosado",
+          "han acosado"
+        ],
+        "futuro": [
+          "acosaré",
+          "acosarás",
+          "acosará",
+          "acosaremos",
+          "acosaréis",
+          "acosarán"
+        ],
+        "condicional": [
+          "acosaría",
+          "acosarías",
+          "acosaría",
+          "acosaríamos",
+          "acosaríais",
+          "acosarían"
+        ],
+        "subjuntivo": [
+          "acose",
+          "acoses",
+          "acose",
+          "acosemos",
+          "acoséis",
+          "acosen"
+        ],
+        "imperfecto de subjuntivo": [
+          "acosara",
+          "acosaras",
+          "acosara",
+          "acosáramos",
+          "acosarais",
+          "acosaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera acosado",
+          "hubieras acosado",
+          "hubiera acosado",
+          "hubiéramos acosado",
+          "hubierais acosado",
+          "hubieran acosado"
+        ],
+        "condicional compuesto": [
+          "habría acosado",
+          "habrías acosado",
+          "habría acosado",
+          "habríamos acosado",
+          "habríais acosado",
+          "habrían acosado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.polarizar",
+      "conceptId": "es-c1-polarizar",
+      "word": "polarizar",
+      "vi": "làm phân cực",
+      "en": "to polarise",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El tema polariza a la gente.",
+          "vi": "Đề tài gây phân cực.",
+          "en": "The topic polarises people."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "polarizo",
+          "polarizas",
+          "polariza",
+          "polarizamos",
+          "polarizáis",
+          "polarizan"
+        ],
+        "indefinido": [
+          "polaricé",
+          "polarizaste",
+          "polarizó",
+          "polarizamos",
+          "polarizasteis",
+          "polarizaron"
+        ],
+        "imperfecto": [
+          "polarizaba",
+          "polarizabas",
+          "polarizaba",
+          "polarizábamos",
+          "polarizabais",
+          "polarizaban"
+        ],
+        "perfecto": [
+          "he polarizado",
+          "has polarizado",
+          "ha polarizado",
+          "hemos polarizado",
+          "habéis polarizado",
+          "han polarizado"
+        ],
+        "futuro": [
+          "polarizaré",
+          "polarizarás",
+          "polarizará",
+          "polarizaremos",
+          "polarizaréis",
+          "polarizarán"
+        ],
+        "condicional": [
+          "polarizaría",
+          "polarizarías",
+          "polarizaría",
+          "polarizaríamos",
+          "polarizaríais",
+          "polarizarían"
+        ],
+        "subjuntivo": [
+          "polarice",
+          "polarices",
+          "polarice",
+          "polaricemos",
+          "polaricéis",
+          "polaricen"
+        ],
+        "imperfecto de subjuntivo": [
+          "polarizara",
+          "polarizaras",
+          "polarizara",
+          "polarizáramos",
+          "polarizarais",
+          "polarizaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera polarizado",
+          "hubieras polarizado",
+          "hubiera polarizado",
+          "hubiéramos polarizado",
+          "hubierais polarizado",
+          "hubieran polarizado"
+        ],
+        "condicional compuesto": [
+          "habría polarizado",
+          "habrías polarizado",
+          "habría polarizado",
+          "habríamos polarizado",
+          "habríais polarizado",
+          "habrían polarizado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.enardecer",
+      "conceptId": "es-c1-enardecer",
+      "word": "enardecer",
+      "vi": "làm bừng bừng",
+      "en": "to inflame",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Enardeció a sus seguidores.",
+          "vi": "Kích động người theo.",
+          "en": "He inflamed his followers."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "enardezco",
+          "enardeces",
+          "enardece",
+          "enardecemos",
+          "enardecéis",
+          "enardecen"
+        ],
+        "indefinido": [
+          "enardecí",
+          "enardeciste",
+          "enardeció",
+          "enardecimos",
+          "enardecisteis",
+          "enardecieron"
+        ],
+        "imperfecto": [
+          "enardecía",
+          "enardecías",
+          "enardecía",
+          "enardecíamos",
+          "enardecíais",
+          "enardecían"
+        ],
+        "perfecto": [
+          "he enardecido",
+          "has enardecido",
+          "ha enardecido",
+          "hemos enardecido",
+          "habéis enardecido",
+          "han enardecido"
+        ],
+        "futuro": [
+          "enardeceré",
+          "enardecerás",
+          "enardecerá",
+          "enardeceremos",
+          "enardeceréis",
+          "enardecerán"
+        ],
+        "condicional": [
+          "enardecería",
+          "enardecerías",
+          "enardecería",
+          "enardeceríamos",
+          "enardeceríais",
+          "enardecerían"
+        ],
+        "subjuntivo": [
+          "enardezca",
+          "enardezcas",
+          "enardezca",
+          "enardezcamos",
+          "enardezcáis",
+          "enardezcan"
+        ],
+        "imperfecto de subjuntivo": [
+          "enardeciera",
+          "enardecieras",
+          "enardeciera",
+          "enardeciéramos",
+          "enardecierais",
+          "enardecieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera enardecido",
+          "hubieras enardecido",
+          "hubiera enardecido",
+          "hubiéramos enardecido",
+          "hubierais enardecido",
+          "hubieran enardecido"
+        ],
+        "condicional compuesto": [
+          "habría enardecido",
+          "habrías enardecido",
+          "habría enardecido",
+          "habríamos enardecido",
+          "habríais enardecido",
+          "habrían enardecido"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.apaciguar",
+      "conceptId": "es-c1-apaciguar",
+      "word": "apaciguar",
+      "vi": "xoa dịu",
+      "en": "to appease",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Intentó apaciguar los ánimos.",
+          "vi": "Cố làm dịu tình hình.",
+          "en": "He tried to calm things down."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "apaciguo",
+          "apaciguas",
+          "apacigua",
+          "apaciguamos",
+          "apaciguáis",
+          "apaciguan"
+        ],
+        "indefinido": [
+          "apacigué",
+          "apaciguaste",
+          "apaciguó",
+          "apaciguamos",
+          "apaciguasteis",
+          "apaciguaron"
+        ],
+        "imperfecto": [
+          "apaciguaba",
+          "apaciguabas",
+          "apaciguaba",
+          "apaciguábamos",
+          "apaciguabais",
+          "apaciguaban"
+        ],
+        "perfecto": [
+          "he apaciguado",
+          "has apaciguado",
+          "ha apaciguado",
+          "hemos apaciguado",
+          "habéis apaciguado",
+          "han apaciguado"
+        ],
+        "futuro": [
+          "apaciguaré",
+          "apaciguarás",
+          "apaciguará",
+          "apaciguaremos",
+          "apaciguaréis",
+          "apaciguarán"
+        ],
+        "condicional": [
+          "apaciguaría",
+          "apaciguarías",
+          "apaciguaría",
+          "apaciguaríamos",
+          "apaciguaríais",
+          "apaciguarían"
+        ],
+        "subjuntivo": [
+          "apacigüe",
+          "apacigües",
+          "apacigüe",
+          "apacigüemos",
+          "apacigüéis",
+          "apacigüen"
+        ],
+        "imperfecto de subjuntivo": [
+          "apaciguara",
+          "apaciguaras",
+          "apaciguara",
+          "apaciguáramos",
+          "apaciguarais",
+          "apaciguaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera apaciguado",
+          "hubieras apaciguado",
+          "hubiera apaciguado",
+          "hubiéramos apaciguado",
+          "hubierais apaciguado",
+          "hubieran apaciguado"
+        ],
+        "condicional compuesto": [
+          "habría apaciguado",
+          "habrías apaciguado",
+          "habría apaciguado",
+          "habríamos apaciguado",
+          "habríais apaciguado",
+          "habrían apaciguado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.diluirse",
+      "conceptId": "es-c1-diluirse",
+      "word": "diluirse",
+      "vi": "nhòa đi",
+      "en": "to become diluted",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La responsabilidad se diluye.",
+          "vi": "Trách nhiệm bị nhòa.",
+          "en": "Responsibility gets diluted."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me diluyo",
+          "te diluyes",
+          "se diluye",
+          "nos diluimos",
+          "os diluís",
+          "se diluyen"
+        ],
+        "indefinido": [
+          "me diluí",
+          "te diluiste",
+          "se diluyó",
+          "nos diluimos",
+          "os diluisteis",
+          "se diluyeron"
+        ],
+        "imperfecto": [
+          "me diluía",
+          "te diluías",
+          "se diluía",
+          "nos diluíamos",
+          "os diluíais",
+          "se diluían"
+        ],
+        "perfecto": [
+          "me he diluido",
+          "te has diluido",
+          "se ha diluido",
+          "nos hemos diluido",
+          "os habéis diluido",
+          "se han diluido"
+        ],
+        "futuro": [
+          "me diluiré",
+          "te diluirás",
+          "se diluirá",
+          "nos diluiremos",
+          "os diluiréis",
+          "se diluirán"
+        ],
+        "condicional": [
+          "me diluiría",
+          "te diluirías",
+          "se diluiría",
+          "nos diluiríamos",
+          "os diluiríais",
+          "se diluirían"
+        ],
+        "subjuntivo": [
+          "me diluya",
+          "te diluyas",
+          "se diluya",
+          "nos diluyamos",
+          "os diluyáis",
+          "se diluyan"
+        ],
+        "imperfecto de subjuntivo": [
+          "me diluyera",
+          "te diluyeras",
+          "se diluyera",
+          "nos diluyéramos",
+          "os diluyerais",
+          "se diluyeran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera diluido",
+          "te hubieras diluido",
+          "se hubiera diluido",
+          "nos hubiéramos diluido",
+          "os hubierais diluido",
+          "se hubieran diluido"
+        ],
+        "condicional compuesto": [
+          "me habría diluido",
+          "te habrías diluido",
+          "se habría diluido",
+          "nos habríamos diluido",
+          "os habríais diluido",
+          "se habrían diluido"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.propagar",
+      "conceptId": "es-c1-propagar",
+      "word": "propagar",
+      "vi": "truyền bá",
+      "en": "to spread",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Propagan rumores.",
+          "vi": "Họ phát tán tin đồn.",
+          "en": "They spread rumours."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "propago",
+          "propagas",
+          "propaga",
+          "propagamos",
+          "propagáis",
+          "propagan"
+        ],
+        "indefinido": [
+          "propagué",
+          "propagaste",
+          "propagó",
+          "propagamos",
+          "propagasteis",
+          "propagaron"
+        ],
+        "imperfecto": [
+          "propagaba",
+          "propagabas",
+          "propagaba",
+          "propagábamos",
+          "propagabais",
+          "propagaban"
+        ],
+        "perfecto": [
+          "he propagado",
+          "has propagado",
+          "ha propagado",
+          "hemos propagado",
+          "habéis propagado",
+          "han propagado"
+        ],
+        "futuro": [
+          "propagaré",
+          "propagarás",
+          "propagará",
+          "propagaremos",
+          "propagaréis",
+          "propagarán"
+        ],
+        "condicional": [
+          "propagaría",
+          "propagarías",
+          "propagaría",
+          "propagaríamos",
+          "propagaríais",
+          "propagarían"
+        ],
+        "subjuntivo": [
+          "propague",
+          "propagues",
+          "propague",
+          "propaguemos",
+          "propaguéis",
+          "propaguen"
+        ],
+        "imperfecto de subjuntivo": [
+          "propagara",
+          "propagaras",
+          "propagara",
+          "propagáramos",
+          "propagarais",
+          "propagaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera propagado",
+          "hubieras propagado",
+          "hubiera propagado",
+          "hubiéramos propagado",
+          "hubierais propagado",
+          "hubieran propagado"
+        ],
+        "condicional compuesto": [
+          "habría propagado",
+          "habrías propagado",
+          "habría propagado",
+          "habríamos propagado",
+          "habríais propagado",
+          "habrían propagado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.usurpar",
+      "conceptId": "es-c1-usurpar",
+      "word": "usurpar",
+      "vi": "chiếm đoạt",
+      "en": "to usurp",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Usurparon su nombre.",
+          "vi": "Họ chiếm dụng tên anh.",
+          "en": "His name was usurped."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "usurpo",
+          "usurpas",
+          "usurpa",
+          "usurpamos",
+          "usurpáis",
+          "usurpan"
+        ],
+        "indefinido": [
+          "usurpé",
+          "usurpaste",
+          "usurpó",
+          "usurpamos",
+          "usurpasteis",
+          "usurparon"
+        ],
+        "imperfecto": [
+          "usurpaba",
+          "usurpabas",
+          "usurpaba",
+          "usurpábamos",
+          "usurpabais",
+          "usurpaban"
+        ],
+        "perfecto": [
+          "he usurpado",
+          "has usurpado",
+          "ha usurpado",
+          "hemos usurpado",
+          "habéis usurpado",
+          "han usurpado"
+        ],
+        "futuro": [
+          "usurparé",
+          "usurparás",
+          "usurpará",
+          "usurparemos",
+          "usurparéis",
+          "usurparán"
+        ],
+        "condicional": [
+          "usurparía",
+          "usurparías",
+          "usurparía",
+          "usurparíamos",
+          "usurparíais",
+          "usurparían"
+        ],
+        "subjuntivo": [
+          "usurpe",
+          "usurpes",
+          "usurpe",
+          "usurpemos",
+          "usurpéis",
+          "usurpen"
+        ],
+        "imperfecto de subjuntivo": [
+          "usurpara",
+          "usurparas",
+          "usurpara",
+          "usurpáramos",
+          "usurparais",
+          "usurparan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera usurpado",
+          "hubieras usurpado",
+          "hubiera usurpado",
+          "hubiéramos usurpado",
+          "hubierais usurpado",
+          "hubieran usurpado"
+        ],
+        "condicional compuesto": [
+          "habría usurpado",
+          "habrías usurpado",
+          "habría usurpado",
+          "habríamos usurpado",
+          "habríais usurpado",
+          "habrían usurpado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.incesante",
+      "conceptId": "es-c1-incesante",
+      "word": "incesante",
+      "vi": "không ngớt",
+      "en": "incessant",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un flujo incesante de noticias.",
+          "vi": "Dòng tin không ngớt.",
+          "en": "An incessant flow of news."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.omnipresente",
+      "conceptId": "es-c1-omnipresente",
+      "word": "omnipresente",
+      "vi": "có mặt khắp nơi",
+      "en": "omnipresent",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El móvil es omnipresente.",
+          "vi": "Điện thoại ở khắp nơi.",
+          "en": "Phones are everywhere."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.fidedigno",
+      "conceptId": "es-c1-fidedigno",
+      "word": "fidedigno",
+      "vi": "đáng tin",
+      "en": "reliable (source)",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Una fuente fidedigna.",
+          "vi": "Nguồn đáng tin.",
+          "en": "A reliable source."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.enganyoso",
+      "conceptId": "es-c1-enganyoso",
+      "word": "engañoso",
+      "vi": "dễ gây lầm",
+      "en": "misleading",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un anuncio engañoso.",
+          "vi": "Quảng cáo gian.",
+          "en": "A misleading advert."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.anonimo",
+      "conceptId": "es-c1-anonimo",
+      "word": "anónimo",
+      "vi": "ẩn danh",
+      "en": "anonymous",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un comentario anónimo.",
+          "vi": "Bình luận ẩn danh.",
+          "en": "An anonymous comment."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.vulnerable-a",
+      "conceptId": "es-c1-vulnerable-a",
+      "word": "vulnerable a",
+      "vi": "dễ bị tổn thương trước",
+      "en": "vulnerable to",
+      "pos": "phrase",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Somos vulnerables a la manipulación.",
+          "vi": "Ta dễ bị thao túng.",
+          "en": "We are vulnerable to manipulation."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.alfabetizacion-digital",
+      "conceptId": "es-c1-alfabetizacion-digital",
+      "word": "alfabetización digital",
+      "vi": "phổ cập kỹ năng số",
+      "en": "digital literacy",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Falta alfabetización digital.",
+          "vi": "Thiếu kỹ năng số.",
+          "en": "Digital literacy is lacking."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.nativo-digital",
+      "conceptId": "es-c1-nativo-digital",
+      "word": "nativo digital",
+      "vi": "thế hệ sinh ra cùng công nghệ",
+      "en": "digital native",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "No todo nativo digital es experto.",
+          "vi": "Không phải dân số hóa bẩm sinh nào cũng giỏi.",
+          "en": "Not every digital native is an expert."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c1.g.pasiva-ver-se",
+      "title": {
+        "vi": "Bị động với verse, resultar, quedar",
+        "en": "Alternative passives"
+      },
+      "pattern": "verse / resultar / quedar + participio",
+      "explain": {
+        "vi": "verse obligado, resultar herido, quedar prohibido.",
+        "en": "Passive-like structures with other verbs."
+      },
+      "examples": [
+        {
+          "text": "Se vio obligado a cerrar la cuenta.",
+          "vi": "Anh buộc phải đóng tài khoản.",
+          "en": "He was forced to close the account."
+        },
+        {
+          "text": "Resultaron afectados miles de usuarios.",
+          "vi": "Hàng nghìn người dùng bị ảnh hưởng.",
+          "en": "Thousands of users were affected."
+        },
+        {
+          "text": "Queda prohibido recabar datos sin permiso.",
+          "vi": "Cấm thu thập dữ liệu khi chưa được phép.",
+          "en": "Collecting data without permission is forbidden."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "La empresa se",
+          "after": "envuelta en un escándalo.",
+          "answer": "vio",
+          "options": [
+            "vio",
+            "fue de",
+            "quedó a"
+          ],
+          "vi": "Công ty vướng bê bối.",
+          "en": "The firm found itself embroiled in a scandal."
+        },
+        {
+          "type": "cloze",
+          "before": "Dos personas",
+          "after": "heridas.",
+          "answer": "resultaron",
+          "options": [
+            "resultaron",
+            "vieron",
+            "hicieron"
+          ],
+          "vi": "Hai người bị thương.",
+          "en": "Two people were injured."
+        },
+        {
+          "type": "cloze",
+          "before": "El acceso queda",
+          "after": ".",
+          "answer": "restringido",
+          "options": [
+            "restringido",
+            "restringiendo",
+            "restringir"
+          ],
+          "vi": "Lối vào bị hạn chế.",
+          "en": "Access is restricted."
+        },
+        {
+          "type": "order",
+          "text": "Muchos se ven arrastrados por la corriente de opinión.",
+          "vi": "Nhiều người bị dòng dư luận cuốn đi.",
+          "en": "Many find themselves swept along by opinion."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.subjuntivo-relativo-generico",
+      "title": {
+        "vi": "Mệnh đề khái quát",
+        "en": "Generic subjunctive clauses"
+      },
+      "pattern": "el que / quien + subjuntivo (bất kỳ ai)",
+      "explain": {
+        "vi": "Nói về người chưa xác định: \"El que quiera, que venga\".",
+        "en": "Subjunctive for any unspecified referent."
+      },
+      "examples": [
+        {
+          "text": "El que no esté de acuerdo, que lo diga.",
+          "vi": "Ai không đồng ý thì nói.",
+          "en": "Whoever disagrees, speak up."
+        },
+        {
+          "text": "Quien lo haya visto, que avise.",
+          "vi": "Ai đã thấy thì báo.",
+          "en": "Anyone who has seen it, let us know."
+        },
+        {
+          "text": "Los que quieran borrar sus datos podrán hacerlo.",
+          "vi": "Ai muốn xóa dữ liệu đều được.",
+          "en": "Those wishing to delete their data may do so."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "El que",
+          "after": "opinar, que respete.",
+          "answer": "quiera",
+          "options": [
+            "quiere",
+            "quiera",
+            "querrá"
+          ],
+          "vi": "Ai muốn nêu ý kiến thì tôn trọng người khác.",
+          "en": "Whoever wants to comment must be respectful."
+        },
+        {
+          "type": "cloze",
+          "before": "Quien",
+          "after": "libre de culpa, que tire la primera piedra.",
+          "answer": "esté",
+          "options": [
+            "está",
+            "esté",
+            "estará"
+          ],
+          "vi": "Ai vô tội hãy ném đá trước.",
+          "en": "Let whoever is without sin cast the first stone."
+        },
+        {
+          "type": "cloze",
+          "before": "Que lo",
+          "after": "quien dude.",
+          "answer": "compruebe",
+          "options": [
+            "comprueba",
+            "compruebe",
+            "comprobará"
+          ],
+          "vi": "Ai nghi thì cứ kiểm tra.",
+          "en": "Let any doubter check it."
+        },
+        {
+          "type": "order",
+          "text": "Los que no sepan usarlo recibirán ayuda.",
+          "vi": "Ai không biết dùng sẽ được giúp.",
+          "en": "Those who cannot use it will get help."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.conectores-contraargumento",
+      "title": {
+        "vi": "Từ nối phản biện",
+        "en": "Counter-argument markers"
+      },
+      "pattern": "ahora bien, en cambio, antes bien, de todos modos",
+      "explain": {
+        "vi": "ahora bien giới thiệu hạn chế; antes bien: trái lại.",
+        "en": "Markers that introduce a limitation or contrast."
+      },
+      "examples": [
+        {
+          "text": "Es útil; ahora bien, tiene riesgos.",
+          "vi": "Hữu ích; song có rủi ro.",
+          "en": "It is useful; that said, it carries risks."
+        },
+        {
+          "text": "No unen; antes bien, dividen.",
+          "vi": "Không gắn kết; trái lại chia rẽ.",
+          "en": "They do not unite; rather, they divide."
+        },
+        {
+          "text": "Ella confía; yo, en cambio, desconfío.",
+          "vi": "Cô ấy tin; tôi thì ngược lại.",
+          "en": "She trusts it; I, on the other hand, do not."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Es gratis; ahora",
+          "after": ", pagas con tus datos.",
+          "answer": "bien",
+          "options": [
+            "bien",
+            "que",
+            "mismo"
+          ],
+          "vi": "Miễn phí; nhưng bạn trả bằng dữ liệu.",
+          "en": "It is free; but you pay with your data."
+        },
+        {
+          "type": "cloze",
+          "before": "No informa; antes",
+          "after": ", confunde.",
+          "answer": "bien",
+          "options": [
+            "bien",
+            "que",
+            "de"
+          ],
+          "vi": "Không đưa tin mà làm rối.",
+          "en": "It does not inform; rather it confuses."
+        },
+        {
+          "type": "cloze",
+          "before": "De todos",
+          "after": ", habrá que regularlo.",
+          "answer": "modos",
+          "options": [
+            "modos",
+            "formas de",
+            "maneras que"
+          ],
+          "vi": "Dù sao cũng phải quản lý.",
+          "en": "In any case, it will need regulating."
+        },
+        {
+          "type": "order",
+          "text": "Los mayores, en cambio, se sienten excluidos.",
+          "vi": "Người già thì lại thấy bị gạt ra.",
+          "en": "Older people, by contrast, feel excluded."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c1.r.eco",
+      "title": {
+        "vi": "Buồng vọng",
+        "en": "The echo chamber"
+      },
+      "lines": [
+        {
+          "text": "Las plataformas nos muestran aquello que confirma lo que ya pensamos.",
+          "vi": "Các nền tảng cho ta xem điều xác nhận suy nghĩ sẵn có.",
+          "en": "Platforms show us what confirms what we already think."
+        },
+        {
+          "text": "No lo hacen por malicia, sino porque la indignación retiene nuestra atención.",
+          "vi": "Không phải do ác ý mà vì phẫn nộ giữ chân sự chú ý.",
+          "en": "Not out of malice, but because outrage holds our attention."
+        },
+        {
+          "text": "El resultado es una polarización que difícilmente se apacigua con datos.",
+          "vi": "Kết quả là sự phân cực khó xoa dịu bằng số liệu.",
+          "en": "The result is a polarisation that figures can hardly soothe."
+        },
+        {
+          "text": "Salir de la cámara de eco exige un gesto sencillo y, sin embargo, raro: leer a quien discrepa.",
+          "vi": "Muốn ra khỏi buồng vọng cần một việc đơn giản mà hiếm: đọc người bất đồng với mình.",
+          "en": "Leaving the echo chamber takes a simple yet rare act: reading those who disagree."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Vì sao nền tảng làm vậy?",
+            "en": "Why do platforms do this?"
+          },
+          "options": [
+            {
+              "vi": "Vì phẫn nộ giữ chân người dùng",
+              "en": "Outrage holds attention"
+            },
+            {
+              "vi": "Do luật bắt buộc",
+              "en": "The law requires it"
+            },
+            {
+              "vi": "Vì ngẫu nhiên",
+              "en": "By chance"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Cách thoát ra là gì?",
+            "en": "What is the way out?"
+          },
+          "options": [
+            {
+              "vi": "Đọc người bất đồng",
+              "en": "Reading those who disagree"
+            },
+            {
+              "vi": "Đăng nhiều hơn",
+              "en": "Posting more"
+            },
+            {
+              "vi": "Theo dõi ít người hơn",
+              "en": "Following fewer people"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

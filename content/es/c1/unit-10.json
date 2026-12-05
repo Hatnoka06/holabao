@@ -1,0 +1,1732 @@
+{
+  "id": "es.c1.u10",
+  "lang": "es",
+  "level": "C1",
+  "unit": 10,
+  "title": {
+    "vi": "Văn chương và phê bình",
+    "en": "Literature and criticism"
+  },
+  "words": [
+    {
+      "id": "es.c1.narrativa",
+      "conceptId": "es-c1-narrativa",
+      "word": "narrativa",
+      "vi": "văn xuôi tự sự",
+      "en": "narrative fiction",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La narrativa hispanoamericana.",
+          "vi": "Văn xuôi Mỹ Latinh.",
+          "en": "Spanish American fiction."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.lirica",
+      "conceptId": "es-c1-lirica",
+      "word": "lírica",
+      "vi": "thơ trữ tình",
+      "en": "lyric poetry",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Estudiamos la lírica medieval.",
+          "vi": "Ta học thơ trữ tình trung cổ.",
+          "en": "We study medieval lyric poetry."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.dramaturgia",
+      "conceptId": "es-c1-dramaturgia",
+      "word": "dramaturgia",
+      "vi": "kịch nghệ",
+      "en": "dramaturgy",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La dramaturgia de Lorca.",
+          "vi": "Kịch của Lorca.",
+          "en": "Lorca's drama."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.vertiente",
+      "conceptId": "es-c1-vertiente",
+      "word": "vertiente",
+      "vi": "khía cạnh; sườn núi",
+      "en": "aspect; slope",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La vertiente social de la obra.",
+          "vi": "Mặt xã hội của tác phẩm.",
+          "en": "The social side of the work."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.trasunto",
+      "conceptId": "es-c1-trasunto",
+      "word": "trasunto",
+      "vi": "hình bóng, phản ánh",
+      "en": "reflection, likeness",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El héroe es trasunto del autor.",
+          "vi": "Nhân vật là hình bóng tác giả.",
+          "en": "The hero is the author's alter ego."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.leitmotiv",
+      "conceptId": "es-c1-leitmotiv",
+      "word": "leitmotiv",
+      "vi": "mô-típ chủ đạo",
+      "en": "leitmotif",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El mar es el leitmotiv.",
+          "vi": "Biển là mô-típ xuyên suốt.",
+          "en": "The sea is the leitmotif."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.desdoblamiento",
+      "conceptId": "es-c1-desdoblamiento",
+      "word": "desdoblamiento",
+      "vi": "sự phân thân",
+      "en": "splitting, doubling",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Hay un desdoblamiento del narrador.",
+          "vi": "Người kể phân thân.",
+          "en": "The narrator splits in two."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.verosimilitud",
+      "conceptId": "es-c1-verosimilitud",
+      "word": "verosimilitud",
+      "vi": "tính hợp lý như thật",
+      "en": "plausibility",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La obra pierde verosimilitud.",
+          "vi": "Tác phẩm mất vẻ thật.",
+          "en": "The work loses plausibility."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.intertextualidad",
+      "conceptId": "es-c1-intertextualidad",
+      "word": "intertextualidad",
+      "vi": "liên văn bản",
+      "en": "intertextuality",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Abunda la intertextualidad.",
+          "vi": "Liên văn bản dày đặc.",
+          "en": "Intertextuality abounds."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.epopeya",
+      "conceptId": "es-c1-epopeya",
+      "word": "epopeya",
+      "vi": "sử thi",
+      "en": "epic",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es una epopeya moderna.",
+          "vi": "Sử thi hiện đại.",
+          "en": "It's a modern epic."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.fabula",
+      "conceptId": "es-c1-fabula",
+      "word": "fábula",
+      "vi": "truyện ngụ ngôn",
+      "en": "fable",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La fábula tiene moraleja.",
+          "vi": "Ngụ ngôn có bài học.",
+          "en": "The fable has a moral."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.moraleja",
+      "conceptId": "es-c1-moraleja",
+      "word": "moraleja",
+      "vi": "bài học luân lý",
+      "en": "moral (of a story)",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "¿Cuál es la moraleja?",
+          "vi": "Bài học là gì?",
+          "en": "What's the moral?"
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.parodia",
+      "conceptId": "es-c1-parodia",
+      "word": "parodia",
+      "vi": "giễu nhại",
+      "en": "parody",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es una parodia del género.",
+          "vi": "Giễu nhại thể loại.",
+          "en": "It's a parody of the genre."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.satira",
+      "conceptId": "es-c1-satira",
+      "word": "sátira",
+      "vi": "trào phúng",
+      "en": "satire",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Una sátira política.",
+          "vi": "Trào phúng chính trị.",
+          "en": "A political satire."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.topico-literario",
+      "conceptId": "es-c1-topico-literario",
+      "word": "tópico literario",
+      "vi": "mô-típ văn học",
+      "en": "literary topos",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El \"carpe diem\" es un tópico literario.",
+          "vi": "\"Carpe diem\" là mô-típ văn học.",
+          "en": "\"Carpe diem\" is a literary topos."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.elipsis",
+      "conceptId": "es-c1-elipsis",
+      "word": "elipsis",
+      "vi": "tỉnh lược",
+      "en": "ellipsis",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La elipsis crea tensión.",
+          "vi": "Tỉnh lược tạo căng thẳng.",
+          "en": "The ellipsis builds tension."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.prosa",
+      "conceptId": "es-c1-prosa",
+      "word": "prosa",
+      "vi": "văn xuôi",
+      "en": "prose",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Escribe una prosa limpia.",
+          "vi": "Văn xuôi trong sáng.",
+          "en": "She writes clean prose."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.opusculo",
+      "conceptId": "es-c1-opusculo",
+      "word": "opúsculo",
+      "vi": "tập sách mỏng",
+      "en": "short treatise",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Publicó un opúsculo.",
+          "vi": "In một tập mỏng.",
+          "en": "He published a short treatise."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.florilegio",
+      "conceptId": "es-c1-florilegio",
+      "word": "florilegio",
+      "vi": "hợp tuyển",
+      "en": "anthology",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un florilegio de poemas.",
+          "vi": "Hợp tuyển thơ.",
+          "en": "An anthology of poems."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.plagio",
+      "conceptId": "es-c1-plagio",
+      "word": "plagio",
+      "vi": "đạo văn",
+      "en": "plagiarism",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Lo acusan de plagio.",
+          "vi": "Anh bị tố đạo văn.",
+          "en": "He is accused of plagiarism."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.exegesis",
+      "conceptId": "es-c1-exegesis",
+      "word": "exégesis",
+      "vi": "chú giải",
+      "en": "exegesis",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Una exégesis del texto.",
+          "vi": "Chú giải văn bản.",
+          "en": "An exegesis of the text."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.encomiar",
+      "conceptId": "es-c1-encomiar",
+      "word": "encomiar",
+      "vi": "khen ngợi",
+      "en": "to praise highly",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La crítica encomió la obra.",
+          "vi": "Giới phê bình tán dương.",
+          "en": "Critics praised the work."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "encomio",
+          "encomias",
+          "encomia",
+          "encomiamos",
+          "encomiáis",
+          "encomian"
+        ],
+        "indefinido": [
+          "encomié",
+          "encomiaste",
+          "encomió",
+          "encomiamos",
+          "encomiasteis",
+          "encomiaron"
+        ],
+        "imperfecto": [
+          "encomiaba",
+          "encomiabas",
+          "encomiaba",
+          "encomiábamos",
+          "encomiabais",
+          "encomiaban"
+        ],
+        "perfecto": [
+          "he encomiado",
+          "has encomiado",
+          "ha encomiado",
+          "hemos encomiado",
+          "habéis encomiado",
+          "han encomiado"
+        ],
+        "futuro": [
+          "encomiaré",
+          "encomiarás",
+          "encomiará",
+          "encomiaremos",
+          "encomiaréis",
+          "encomiarán"
+        ],
+        "condicional": [
+          "encomiaría",
+          "encomiarías",
+          "encomiaría",
+          "encomiaríamos",
+          "encomiaríais",
+          "encomiarían"
+        ],
+        "subjuntivo": [
+          "encomie",
+          "encomies",
+          "encomie",
+          "encomiemos",
+          "encomiéis",
+          "encomien"
+        ],
+        "imperfecto de subjuntivo": [
+          "encomiara",
+          "encomiaras",
+          "encomiara",
+          "encomiáramos",
+          "encomiarais",
+          "encomiaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera encomiado",
+          "hubieras encomiado",
+          "hubiera encomiado",
+          "hubiéramos encomiado",
+          "hubierais encomiado",
+          "hubieran encomiado"
+        ],
+        "condicional compuesto": [
+          "habría encomiado",
+          "habrías encomiado",
+          "habría encomiado",
+          "habríamos encomiado",
+          "habríais encomiado",
+          "habrían encomiado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.denostar",
+      "conceptId": "es-c1-denostar",
+      "word": "denostar",
+      "vi": "mạt sát",
+      "en": "to revile",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Denostaron al autor.",
+          "vi": "Họ mạt sát tác giả.",
+          "en": "The author was reviled."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "denuesto",
+          "denuestas",
+          "denuesta",
+          "denostamos",
+          "denostáis",
+          "denuestan"
+        ],
+        "indefinido": [
+          "denosté",
+          "denostaste",
+          "denostó",
+          "denostamos",
+          "denostasteis",
+          "denostaron"
+        ],
+        "imperfecto": [
+          "denostaba",
+          "denostabas",
+          "denostaba",
+          "denostábamos",
+          "denostabais",
+          "denostaban"
+        ],
+        "perfecto": [
+          "he denostado",
+          "has denostado",
+          "ha denostado",
+          "hemos denostado",
+          "habéis denostado",
+          "han denostado"
+        ],
+        "futuro": [
+          "denostaré",
+          "denostarás",
+          "denostará",
+          "denostaremos",
+          "denostaréis",
+          "denostarán"
+        ],
+        "condicional": [
+          "denostaría",
+          "denostarías",
+          "denostaría",
+          "denostaríamos",
+          "denostaríais",
+          "denostarían"
+        ],
+        "subjuntivo": [
+          "denueste",
+          "denuestes",
+          "denueste",
+          "denostemos",
+          "denostéis",
+          "denuesten"
+        ],
+        "imperfecto de subjuntivo": [
+          "denostara",
+          "denostaras",
+          "denostara",
+          "denostáramos",
+          "denostarais",
+          "denostaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera denostado",
+          "hubieras denostado",
+          "hubiera denostado",
+          "hubiéramos denostado",
+          "hubierais denostado",
+          "hubieran denostado"
+        ],
+        "condicional compuesto": [
+          "habría denostado",
+          "habrías denostado",
+          "habría denostado",
+          "habríamos denostado",
+          "habríais denostado",
+          "habrían denostado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.vituperar",
+      "conceptId": "es-c1-vituperar",
+      "word": "vituperar",
+      "vi": "nhiếc móc",
+      "en": "to vituperate",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Vituperó a sus rivales.",
+          "vi": "Chửi đối thủ.",
+          "en": "He railed at his rivals."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "vitupero",
+          "vituperas",
+          "vitupera",
+          "vituperamos",
+          "vituperáis",
+          "vituperan"
+        ],
+        "indefinido": [
+          "vituperé",
+          "vituperaste",
+          "vituperó",
+          "vituperamos",
+          "vituperasteis",
+          "vituperaron"
+        ],
+        "imperfecto": [
+          "vituperaba",
+          "vituperabas",
+          "vituperaba",
+          "vituperábamos",
+          "vituperabais",
+          "vituperaban"
+        ],
+        "perfecto": [
+          "he vituperado",
+          "has vituperado",
+          "ha vituperado",
+          "hemos vituperado",
+          "habéis vituperado",
+          "han vituperado"
+        ],
+        "futuro": [
+          "vituperaré",
+          "vituperarás",
+          "vituperará",
+          "vituperaremos",
+          "vituperaréis",
+          "vituperarán"
+        ],
+        "condicional": [
+          "vituperaría",
+          "vituperarías",
+          "vituperaría",
+          "vituperaríamos",
+          "vituperaríais",
+          "vituperarían"
+        ],
+        "subjuntivo": [
+          "vitupere",
+          "vituperes",
+          "vitupere",
+          "vituperemos",
+          "vituperéis",
+          "vituperen"
+        ],
+        "imperfecto de subjuntivo": [
+          "vituperara",
+          "vituperaras",
+          "vituperara",
+          "vituperáramos",
+          "vituperarais",
+          "vituperaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera vituperado",
+          "hubieras vituperado",
+          "hubiera vituperado",
+          "hubiéramos vituperado",
+          "hubierais vituperado",
+          "hubieran vituperado"
+        ],
+        "condicional compuesto": [
+          "habría vituperado",
+          "habrías vituperado",
+          "habría vituperado",
+          "habríamos vituperado",
+          "habríais vituperado",
+          "habrían vituperado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.entrever",
+      "conceptId": "es-c1-entrever",
+      "word": "entrever",
+      "vi": "thoáng thấy",
+      "en": "to glimpse, sense",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Se entrevé cierta ironía.",
+          "vi": "Thấp thoáng mỉa mai.",
+          "en": "One senses a certain irony."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "entrevo",
+          "entreves",
+          "entreve",
+          "entrevemos",
+          "entrevéis",
+          "entreven"
+        ],
+        "indefinido": [
+          "entreví",
+          "entreviste",
+          "entrevió",
+          "entrevimos",
+          "entrevisteis",
+          "entrevieron"
+        ],
+        "imperfecto": [
+          "entrevía",
+          "entrevías",
+          "entrevía",
+          "entrevíamos",
+          "entrevíais",
+          "entrevían"
+        ],
+        "perfecto": [
+          "he entrevido",
+          "has entrevido",
+          "ha entrevido",
+          "hemos entrevido",
+          "habéis entrevido",
+          "han entrevido"
+        ],
+        "futuro": [
+          "entreveré",
+          "entreverás",
+          "entreverá",
+          "entreveremos",
+          "entreveréis",
+          "entreverán"
+        ],
+        "condicional": [
+          "entrevería",
+          "entreverías",
+          "entrevería",
+          "entreveríamos",
+          "entreveríais",
+          "entreverían"
+        ],
+        "subjuntivo": [
+          "entreva",
+          "entrevas",
+          "entreva",
+          "entrevamos",
+          "entreváis",
+          "entrevan"
+        ],
+        "imperfecto de subjuntivo": [
+          "entreviera",
+          "entrevieras",
+          "entreviera",
+          "entreviéramos",
+          "entrevierais",
+          "entrevieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera entrevido",
+          "hubieras entrevido",
+          "hubiera entrevido",
+          "hubiéramos entrevido",
+          "hubierais entrevido",
+          "hubieran entrevido"
+        ],
+        "condicional compuesto": [
+          "habría entrevido",
+          "habrías entrevido",
+          "habría entrevido",
+          "habríamos entrevido",
+          "habríais entrevido",
+          "habrían entrevido"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.evocar",
+      "conceptId": "es-c1-evocar",
+      "word": "evocar",
+      "vi": "gợi nhớ",
+      "en": "to evoke",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El olor evoca la infancia.",
+          "vi": "Mùi gợi tuổi thơ.",
+          "en": "The smell evokes childhood."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "evoco",
+          "evocas",
+          "evoca",
+          "evocamos",
+          "evocáis",
+          "evocan"
+        ],
+        "indefinido": [
+          "evoqué",
+          "evocaste",
+          "evocó",
+          "evocamos",
+          "evocasteis",
+          "evocaron"
+        ],
+        "imperfecto": [
+          "evocaba",
+          "evocabas",
+          "evocaba",
+          "evocábamos",
+          "evocabais",
+          "evocaban"
+        ],
+        "perfecto": [
+          "he evocado",
+          "has evocado",
+          "ha evocado",
+          "hemos evocado",
+          "habéis evocado",
+          "han evocado"
+        ],
+        "futuro": [
+          "evocaré",
+          "evocarás",
+          "evocará",
+          "evocaremos",
+          "evocaréis",
+          "evocarán"
+        ],
+        "condicional": [
+          "evocaría",
+          "evocarías",
+          "evocaría",
+          "evocaríamos",
+          "evocaríais",
+          "evocarían"
+        ],
+        "subjuntivo": [
+          "evoque",
+          "evoques",
+          "evoque",
+          "evoquemos",
+          "evoquéis",
+          "evoquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "evocara",
+          "evocaras",
+          "evocara",
+          "evocáramos",
+          "evocarais",
+          "evocaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera evocado",
+          "hubieras evocado",
+          "hubiera evocado",
+          "hubiéramos evocado",
+          "hubierais evocado",
+          "hubieran evocado"
+        ],
+        "condicional compuesto": [
+          "habría evocado",
+          "habrías evocado",
+          "habría evocado",
+          "habríamos evocado",
+          "habríais evocado",
+          "habrían evocado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.plasmar",
+      "conceptId": "es-c1-plasmar",
+      "word": "plasmar",
+      "vi": "thể hiện thành hình",
+      "en": "to capture, express",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Plasmó su angustia.",
+          "vi": "Ông trút nỗi thống khổ vào tác phẩm.",
+          "en": "He gave shape to his anguish."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "plasmo",
+          "plasmas",
+          "plasma",
+          "plasmamos",
+          "plasmáis",
+          "plasman"
+        ],
+        "indefinido": [
+          "plasmé",
+          "plasmaste",
+          "plasmó",
+          "plasmamos",
+          "plasmasteis",
+          "plasmaron"
+        ],
+        "imperfecto": [
+          "plasmaba",
+          "plasmabas",
+          "plasmaba",
+          "plasmábamos",
+          "plasmabais",
+          "plasmaban"
+        ],
+        "perfecto": [
+          "he plasmado",
+          "has plasmado",
+          "ha plasmado",
+          "hemos plasmado",
+          "habéis plasmado",
+          "han plasmado"
+        ],
+        "futuro": [
+          "plasmaré",
+          "plasmarás",
+          "plasmará",
+          "plasmaremos",
+          "plasmaréis",
+          "plasmarán"
+        ],
+        "condicional": [
+          "plasmaría",
+          "plasmarías",
+          "plasmaría",
+          "plasmaríamos",
+          "plasmaríais",
+          "plasmarían"
+        ],
+        "subjuntivo": [
+          "plasme",
+          "plasmes",
+          "plasme",
+          "plasmemos",
+          "plasméis",
+          "plasmen"
+        ],
+        "imperfecto de subjuntivo": [
+          "plasmara",
+          "plasmaras",
+          "plasmara",
+          "plasmáramos",
+          "plasmarais",
+          "plasmaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera plasmado",
+          "hubieras plasmado",
+          "hubiera plasmado",
+          "hubiéramos plasmado",
+          "hubierais plasmado",
+          "hubieran plasmado"
+        ],
+        "condicional compuesto": [
+          "habría plasmado",
+          "habrías plasmado",
+          "habría plasmado",
+          "habríamos plasmado",
+          "habríais plasmado",
+          "habrían plasmado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.subyacer",
+      "conceptId": "es-c1-subyacer",
+      "word": "subyacer",
+      "vi": "nằm bên dưới",
+      "en": "to underlie",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Subyace una crítica social.",
+          "vi": "Ẩn bên dưới là phê phán xã hội.",
+          "en": "A social critique underlies it."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "subyazco",
+          "subyaces",
+          "subyace",
+          "subyacemos",
+          "subyacéis",
+          "subyacen"
+        ],
+        "indefinido": [
+          "subyací",
+          "subyaciste",
+          "subyació",
+          "subyacimos",
+          "subyacisteis",
+          "subyacieron"
+        ],
+        "imperfecto": [
+          "subyacía",
+          "subyacías",
+          "subyacía",
+          "subyacíamos",
+          "subyacíais",
+          "subyacían"
+        ],
+        "perfecto": [
+          "he subyacido",
+          "has subyacido",
+          "ha subyacido",
+          "hemos subyacido",
+          "habéis subyacido",
+          "han subyacido"
+        ],
+        "futuro": [
+          "subyaceré",
+          "subyacerás",
+          "subyacerá",
+          "subyaceremos",
+          "subyaceréis",
+          "subyacerán"
+        ],
+        "condicional": [
+          "subyacería",
+          "subyacerías",
+          "subyacería",
+          "subyaceríamos",
+          "subyaceríais",
+          "subyacerían"
+        ],
+        "subjuntivo": [
+          "subyazca",
+          "subyazcas",
+          "subyazca",
+          "subyazcamos",
+          "subyazcáis",
+          "subyazcan"
+        ],
+        "imperfecto de subjuntivo": [
+          "subyaciera",
+          "subyacieras",
+          "subyaciera",
+          "subyaciéramos",
+          "subyacierais",
+          "subyacieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera subyacido",
+          "hubieras subyacido",
+          "hubiera subyacido",
+          "hubiéramos subyacido",
+          "hubierais subyacido",
+          "hubieran subyacido"
+        ],
+        "condicional compuesto": [
+          "habría subyacido",
+          "habrías subyacido",
+          "habría subyacido",
+          "habríamos subyacido",
+          "habríais subyacido",
+          "habrían subyacido"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.rezumar",
+      "conceptId": "es-c1-rezumar",
+      "word": "rezumar",
+      "vi": "toát ra",
+      "en": "to ooze",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El texto rezuma melancolía.",
+          "vi": "Văn bản đẫm u hoài.",
+          "en": "The text oozes melancholy."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "rezumo",
+          "rezumas",
+          "rezuma",
+          "rezumamos",
+          "rezumáis",
+          "rezuman"
+        ],
+        "indefinido": [
+          "rezumé",
+          "rezumaste",
+          "rezumó",
+          "rezumamos",
+          "rezumasteis",
+          "rezumaron"
+        ],
+        "imperfecto": [
+          "rezumaba",
+          "rezumabas",
+          "rezumaba",
+          "rezumábamos",
+          "rezumabais",
+          "rezumaban"
+        ],
+        "perfecto": [
+          "he rezumado",
+          "has rezumado",
+          "ha rezumado",
+          "hemos rezumado",
+          "habéis rezumado",
+          "han rezumado"
+        ],
+        "futuro": [
+          "rezumaré",
+          "rezumarás",
+          "rezumará",
+          "rezumaremos",
+          "rezumaréis",
+          "rezumarán"
+        ],
+        "condicional": [
+          "rezumaría",
+          "rezumarías",
+          "rezumaría",
+          "rezumaríamos",
+          "rezumaríais",
+          "rezumarían"
+        ],
+        "subjuntivo": [
+          "rezume",
+          "rezumes",
+          "rezume",
+          "rezumemos",
+          "rezuméis",
+          "rezumen"
+        ],
+        "imperfecto de subjuntivo": [
+          "rezumara",
+          "rezumaras",
+          "rezumara",
+          "rezumáramos",
+          "rezumarais",
+          "rezumaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera rezumado",
+          "hubieras rezumado",
+          "hubiera rezumado",
+          "hubiéramos rezumado",
+          "hubierais rezumado",
+          "hubieran rezumado"
+        ],
+        "condicional compuesto": [
+          "habría rezumado",
+          "habrías rezumado",
+          "habría rezumado",
+          "habríamos rezumado",
+          "habríais rezumado",
+          "habrían rezumado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.ahondar",
+      "conceptId": "es-c1-ahondar",
+      "word": "ahondar",
+      "vi": "đào sâu",
+      "en": "to delve",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Ahonda en el dolor.",
+          "vi": "Đào sâu nỗi đau.",
+          "en": "It delves into pain."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "ahondo",
+          "ahondas",
+          "ahonda",
+          "ahondamos",
+          "ahondáis",
+          "ahondan"
+        ],
+        "indefinido": [
+          "ahondé",
+          "ahondaste",
+          "ahondó",
+          "ahondamos",
+          "ahondasteis",
+          "ahondaron"
+        ],
+        "imperfecto": [
+          "ahondaba",
+          "ahondabas",
+          "ahondaba",
+          "ahondábamos",
+          "ahondabais",
+          "ahondaban"
+        ],
+        "perfecto": [
+          "he ahondado",
+          "has ahondado",
+          "ha ahondado",
+          "hemos ahondado",
+          "habéis ahondado",
+          "han ahondado"
+        ],
+        "futuro": [
+          "ahondaré",
+          "ahondarás",
+          "ahondará",
+          "ahondaremos",
+          "ahondaréis",
+          "ahondarán"
+        ],
+        "condicional": [
+          "ahondaría",
+          "ahondarías",
+          "ahondaría",
+          "ahondaríamos",
+          "ahondaríais",
+          "ahondarían"
+        ],
+        "subjuntivo": [
+          "ahonde",
+          "ahondes",
+          "ahonde",
+          "ahondemos",
+          "ahondéis",
+          "ahonden"
+        ],
+        "imperfecto de subjuntivo": [
+          "ahondara",
+          "ahondaras",
+          "ahondara",
+          "ahondáramos",
+          "ahondarais",
+          "ahondaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera ahondado",
+          "hubieras ahondado",
+          "hubiera ahondado",
+          "hubiéramos ahondado",
+          "hubierais ahondado",
+          "hubieran ahondado"
+        ],
+        "condicional compuesto": [
+          "habría ahondado",
+          "habrías ahondado",
+          "habría ahondado",
+          "habríamos ahondado",
+          "habríais ahondado",
+          "habrían ahondado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.sugerente",
+      "conceptId": "es-c1-sugerente",
+      "word": "sugerente",
+      "vi": "gợi nhiều suy tưởng",
+      "en": "evocative",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un título sugerente.",
+          "vi": "Nhan đề gợi mở.",
+          "en": "An evocative title."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.farragoso",
+      "conceptId": "es-c1-farragoso",
+      "word": "farragoso",
+      "vi": "rối rắm, nặng nề",
+      "en": "cumbersome",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Una prosa farragosa.",
+          "vi": "Văn rối rắm.",
+          "en": "Turgid prose."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.trepidante",
+      "conceptId": "es-c1-trepidante",
+      "word": "trepidante",
+      "vi": "dồn dập",
+      "en": "frantic, fast-paced",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un ritmo trepidante.",
+          "vi": "Nhịp dồn dập.",
+          "en": "A frantic pace."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.entranyable",
+      "conceptId": "es-c1-entranyable",
+      "word": "entrañable",
+      "vi": "thân thương",
+      "en": "endearing",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un personaje entrañable.",
+          "vi": "Nhân vật đáng mến.",
+          "en": "An endearing character."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.magistral",
+      "conceptId": "es-c1-magistral",
+      "word": "magistral",
+      "vi": "bậc thầy",
+      "en": "masterful",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Una lección magistral.",
+          "vi": "Bài giảng bậc thầy.",
+          "en": "A masterful lesson."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.anodino",
+      "conceptId": "es-c1-anodino",
+      "word": "anodino",
+      "vi": "nhạt nhòa",
+      "en": "bland, dull",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El final es anodino.",
+          "vi": "Kết nhạt.",
+          "en": "The ending is bland."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.insolito",
+      "conceptId": "es-c1-insolito",
+      "word": "insólito",
+      "vi": "khác thường",
+      "en": "unusual",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un hecho insólito.",
+          "vi": "Chuyện lạ chưa từng.",
+          "en": "An unheard-of event."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.postumo",
+      "conceptId": "es-c1-postumo",
+      "word": "póstumo",
+      "vi": "sau khi mất",
+      "en": "posthumous",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Una obra póstuma.",
+          "vi": "Tác phẩm in sau khi mất.",
+          "en": "A posthumous work."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c1.g.aposicion",
+      "title": {
+        "vi": "Đồng vị ngữ và mệnh đề chen",
+        "en": "Apposition and inserted clauses"
+      },
+      "pattern": "sustantivo, … , verbo",
+      "explain": {
+        "vi": "Chen thông tin giữa hai dấu phẩy để viết cô đọng.",
+        "en": "Insert information between commas."
+      },
+      "examples": [
+        {
+          "text": "Lorca, poeta y dramaturgo, murió en 1936.",
+          "vi": "Lorca, nhà thơ kiêm viết kịch, mất năm 1936.",
+          "en": "Lorca, poet and playwright, died in 1936."
+        },
+        {
+          "text": "La novela, publicada tarde, fue un éxito.",
+          "vi": "Cuốn truyện, in muộn, đã thành công.",
+          "en": "The novel, published late, was a success."
+        },
+        {
+          "text": "El narrador, quien lo sabe todo, calla.",
+          "vi": "Người kể, kẻ biết hết, lại im.",
+          "en": "The narrator, who knows everything, says nothing."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "La autora,",
+          "after": "vivía exiliada, no volvió.",
+          "answer": "quien",
+          "options": [
+            "quien",
+            "que quien",
+            "cual"
+          ],
+          "vi": "Tác giả, người sống lưu vong, không trở về.",
+          "en": "The author, who was living in exile, never returned."
+        },
+        {
+          "type": "cloze",
+          "before": "El poema,",
+          "after": "en la cárcel, conmueve.",
+          "answer": "escrito",
+          "options": [
+            "escrito",
+            "escribiendo",
+            "escribir"
+          ],
+          "vi": "Bài thơ, viết trong tù, làm xúc động.",
+          "en": "The poem, written in prison, is moving."
+        },
+        {
+          "type": "cloze",
+          "before": "La obra, de la",
+          "after": "se ha hablado mucho, es breve.",
+          "answer": "cual",
+          "options": [
+            "cual",
+            "quien",
+            "cuyo"
+          ],
+          "vi": "Tác phẩm được bàn nhiều ấy rất ngắn.",
+          "en": "The work, much talked about, is short."
+        },
+        {
+          "type": "order",
+          "text": "Cervantes, autor del Quijote, fue también soldado.",
+          "vi": "Cervantes, tác giả Don Quijote, cũng từng là lính.",
+          "en": "Cervantes, author of Don Quixote, was also a soldier."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.adjetivo-posicion",
+      "title": {
+        "vi": "Vị trí tính từ đổi nghĩa",
+        "en": "Adjective position"
+      },
+      "pattern": "un gran hombre / un hombre grande; pobre, viejo, nuevo, cierto",
+      "explain": {
+        "vi": "Đứng trước: nghĩa chủ quan, bóng; đứng sau: nghĩa cụ thể.",
+        "en": "Before the noun is figurative, after is literal."
+      },
+      "examples": [
+        {
+          "text": "Un pobre hombre.",
+          "vi": "Một người đàn ông đáng thương.",
+          "en": "A poor (pitiable) man."
+        },
+        {
+          "text": "Un hombre pobre.",
+          "vi": "Một người nghèo.",
+          "en": "A man without money."
+        },
+        {
+          "text": "Un viejo amigo.",
+          "vi": "Bạn lâu năm.",
+          "en": "A long-standing friend."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Es una",
+          "after": "novela.",
+          "answer": "gran",
+          "options": [
+            "gran",
+            "grande",
+            "grandiosa de"
+          ],
+          "vi": "Một tiểu thuyết lớn.",
+          "en": "It is a great novel."
+        },
+        {
+          "type": "cloze",
+          "before": "Tiene",
+          "after": "encanto.",
+          "answer": "cierto",
+          "options": [
+            "cierto",
+            "seguro",
+            "verdad"
+          ],
+          "vi": "Có nét duyên nào đó.",
+          "en": "It has a certain charm."
+        },
+        {
+          "type": "cloze",
+          "before": "Mi",
+          "after": "profesor ya no enseña.",
+          "answer": "antiguo",
+          "options": [
+            "antiguo",
+            "viejísimo de",
+            "anterior a"
+          ],
+          "vi": "Thầy cũ của tôi không dạy nữa.",
+          "en": "My former teacher no longer teaches."
+        },
+        {
+          "type": "order",
+          "text": "No es un hombre grande, pero es un gran hombre.",
+          "vi": "Không cao lớn nhưng là con người lớn.",
+          "en": "He is not a big man, but he is a great one."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.estilo-indirecto-libre",
+      "title": {
+        "vi": "Lời gián tiếp tự do",
+        "en": "Free indirect style"
+      },
+      "pattern": "imperfecto / condicional không có \"dijo que\"",
+      "explain": {
+        "vi": "Suy nghĩ nhân vật hòa vào lời kể: thì lùi nhưng không có động từ dẫn.",
+        "en": "A character's thought merges with narration, with backshifted tenses."
+      },
+      "examples": [
+        {
+          "text": "Miró el reloj. Llegaría tarde, seguro.",
+          "vi": "Anh xem đồng hồ. Thế nào cũng trễ.",
+          "en": "He looked at his watch. He'd be late, for sure."
+        },
+        {
+          "text": "¿Por qué no había contestado?",
+          "vi": "Sao cô ấy không trả lời nhỉ?",
+          "en": "Why hadn't she answered?"
+        },
+        {
+          "text": "Mañana todo cambiaría.",
+          "vi": "Mai mọi thứ sẽ khác.",
+          "en": "Tomorrow everything would change."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Suspiró. Ya no",
+          "after": "a verla.",
+          "answer": "volvería",
+          "options": [
+            "volverá",
+            "volvería",
+            "vuelve"
+          ],
+          "vi": "Anh thở dài. Sẽ chẳng còn gặp nàng.",
+          "en": "He sighed. He would never see her again."
+        },
+        {
+          "type": "cloze",
+          "before": "Qué tonta",
+          "after": ", pensaba ahora.",
+          "answer": "había sido",
+          "options": [
+            "ha sido",
+            "había sido",
+            "sea"
+          ],
+          "vi": "Mình đã ngốc làm sao.",
+          "en": "How silly she had been, she now thought."
+        },
+        {
+          "type": "cloze",
+          "before": "Aquello no",
+          "after": "estar pasando.",
+          "answer": "podía",
+          "options": [
+            "puede",
+            "podía",
+            "pueda"
+          ],
+          "vi": "Không thể có chuyện đó được.",
+          "en": "This couldn't be happening."
+        },
+        {
+          "type": "order",
+          "text": "Tenía que marcharse de allí cuanto antes.",
+          "vi": "Phải rời khỏi đó ngay.",
+          "en": "She had to get out of there as soon as possible."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c1.r.resena",
+      "title": {
+        "vi": "Điểm một tiểu thuyết đầu tay",
+        "en": "Reviewing a first novel"
+      },
+      "lines": [
+        {
+          "text": "Con una prosa limpia y nada farragosa, esta primera novela evoca la vida en un pueblo que se vacía.",
+          "vi": "Với văn trong sáng không rườm rà, cuốn đầu tay này gợi lại đời sống ở ngôi làng đang vắng dần.",
+          "en": "In clean, uncluttered prose, this debut evokes life in an emptying village."
+        },
+        {
+          "text": "Bajo la anécdota familiar subyace una crítica certera al abandono rural.",
+          "vi": "Dưới câu chuyện gia đình là lời phê phán xác đáng việc bỏ rơi nông thôn.",
+          "en": "Beneath the family story lies a sharp critique of rural neglect."
+        },
+        {
+          "text": "No todo convence: el desenlace, precipitado, resta verosimilitud.",
+          "vi": "Không phải gì cũng thuyết phục: đoạn kết vội làm giảm độ thật.",
+          "en": "Not everything convinces: the rushed ending undermines plausibility."
+        },
+        {
+          "text": "Aun así, estamos ante una voz que merece ser escuchada.",
+          "vi": "Dù vậy, đây là một giọng văn đáng lắng nghe.",
+          "en": "Even so, this is a voice worth hearing."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Người điểm sách chê điều gì?",
+            "en": "What does the reviewer criticise?"
+          },
+          "options": [
+            {
+              "vi": "Đoạn kết vội",
+              "en": "The rushed ending"
+            },
+            {
+              "vi": "Văn rối",
+              "en": "Cluttered prose"
+            },
+            {
+              "vi": "Quá dài",
+              "en": "Its length"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Chủ đề ngầm là gì?",
+            "en": "What underlies the story?"
+          },
+          "options": [
+            {
+              "vi": "Phê phán việc bỏ rơi nông thôn",
+              "en": "A critique of rural neglect"
+            },
+            {
+              "vi": "Chiến tranh",
+              "en": "War"
+            },
+            {
+              "vi": "Tình yêu đô thị",
+              "en": "City romance"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

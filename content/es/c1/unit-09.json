@@ -1,0 +1,1693 @@
+{
+  "id": "es.c1.u09",
+  "lang": "es",
+  "level": "C1",
+  "unit": 9,
+  "title": {
+    "vi": "Sinh thái và bền vững",
+    "en": "Ecology and sustainability"
+  },
+  "words": [
+    {
+      "id": "es.c1.huella-ecologica",
+      "conceptId": "es-c1-huella-ecologica",
+      "word": "huella ecológica",
+      "vi": "dấu chân sinh thái",
+      "en": "ecological footprint",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Reduce tu huella ecológica.",
+          "vi": "Giảm dấu chân sinh thái.",
+          "en": "Reduce your ecological footprint."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.economia-circular",
+      "conceptId": "es-c1-economia-circular",
+      "word": "economía circular",
+      "vi": "kinh tế tuần hoàn",
+      "en": "circular economy",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Apuestan por la economía circular.",
+          "vi": "Họ theo kinh tế tuần hoàn.",
+          "en": "They back the circular economy."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.descarbonizacion",
+      "conceptId": "es-c1-descarbonizacion",
+      "word": "descarbonización",
+      "vi": "khử carbon",
+      "en": "decarbonisation",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La descarbonización exige inversión.",
+          "vi": "Khử carbon cần vốn.",
+          "en": "Decarbonisation requires investment."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.neutralidad-climatica",
+      "conceptId": "es-c1-neutralidad-climatica",
+      "word": "neutralidad climática",
+      "vi": "trung hòa khí hậu",
+      "en": "climate neutrality",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Buscan la neutralidad climática.",
+          "vi": "Họ hướng tới trung hòa khí hậu.",
+          "en": "They aim for climate neutrality."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.desertificacion",
+      "conceptId": "es-c1-desertificacion",
+      "word": "desertificación",
+      "vi": "sa mạc hóa",
+      "en": "desertification",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La desertificación avanza.",
+          "vi": "Sa mạc hóa lan rộng.",
+          "en": "Desertification is advancing."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.erosion",
+      "conceptId": "es-c1-erosion",
+      "word": "erosión",
+      "vi": "xói mòn",
+      "en": "erosion",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La erosión empobrece el suelo.",
+          "vi": "Xói mòn làm đất bạc.",
+          "en": "Erosion impoverishes the soil."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.sobreexplotacion",
+      "conceptId": "es-c1-sobreexplotacion",
+      "word": "sobreexplotación",
+      "vi": "khai thác quá mức",
+      "en": "overexploitation",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La sobreexplotación agota los mares.",
+          "vi": "Khai thác quá mức làm cạn biển.",
+          "en": "Overfishing is draining the seas."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.escorrentia",
+      "conceptId": "es-c1-escorrentia",
+      "word": "escorrentía",
+      "vi": "dòng chảy mặt",
+      "en": "run-off",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La escorrentía arrastra nitratos.",
+          "vi": "Dòng chảy cuốn nitrat.",
+          "en": "Run-off carries nitrates."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.acidificacion",
+      "conceptId": "es-c1-acidificacion",
+      "word": "acidificación",
+      "vi": "axit hóa",
+      "en": "acidification",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La acidificación daña los corales.",
+          "vi": "Axit hóa hại san hô.",
+          "en": "Acidification damages coral."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.arrecife",
+      "conceptId": "es-c1-arrecife",
+      "word": "arrecife",
+      "vi": "rạn đá, san hô",
+      "en": "reef",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El arrecife está blanqueado.",
+          "vi": "Rạn san hô bị tẩy trắng.",
+          "en": "The reef is bleached."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.polinizador",
+      "conceptId": "es-c1-polinizador",
+      "word": "polinizador",
+      "vi": "loài thụ phấn",
+      "en": "pollinator",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Las abejas son polinizadores clave.",
+          "vi": "Ong là loài thụ phấn chủ chốt.",
+          "en": "Bees are key pollinators."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.especie-invasora",
+      "conceptId": "es-c1-especie-invasora",
+      "word": "especie invasora",
+      "vi": "loài xâm lấn",
+      "en": "invasive species",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es una especie invasora.",
+          "vi": "Đó là loài xâm lấn.",
+          "en": "It's an invasive species."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.compensacion",
+      "conceptId": "es-c1-compensacion",
+      "word": "compensación",
+      "vi": "sự bù đắp",
+      "en": "offset, compensation",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La compensación de emisiones.",
+          "vi": "Bù đắp phát thải.",
+          "en": "Emissions offsetting."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.residuos-organicos",
+      "conceptId": "es-c1-residuos-organicos",
+      "word": "residuos orgánicos",
+      "vi": "rác hữu cơ",
+      "en": "organic waste",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Separa los residuos orgánicos.",
+          "vi": "Tách rác hữu cơ.",
+          "en": "Separate organic waste."
+        }
+      ],
+      "needsReview": true,
+      "article": "los",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.compost",
+      "conceptId": "es-c1-compost",
+      "word": "compost",
+      "vi": "phân ủ",
+      "en": "compost",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Hacemos compost en casa.",
+          "vi": "Chúng tôi tự ủ phân.",
+          "en": "We make compost at home."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.microplastico",
+      "conceptId": "es-c1-microplastico",
+      "word": "microplástico",
+      "vi": "vi nhựa",
+      "en": "microplastic",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Hallaron microplásticos en la sal.",
+          "vi": "Tìm thấy vi nhựa trong muối.",
+          "en": "Microplastics were found in salt."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.obsolescencia",
+      "conceptId": "es-c1-obsolescencia",
+      "word": "obsolescencia",
+      "vi": "sự lỗi thời (có chủ ý)",
+      "en": "obsolescence",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La obsolescencia programada.",
+          "vi": "Lỗi thời có chủ đích.",
+          "en": "Planned obsolescence."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.decrecimiento",
+      "conceptId": "es-c1-decrecimiento",
+      "word": "decrecimiento",
+      "vi": "giảm tăng trưởng",
+      "en": "degrowth",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Algunos proponen el decrecimiento.",
+          "vi": "Một số đề xuất giảm tăng trưởng.",
+          "en": "Some propose degrowth."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.resiliencia-climatica",
+      "conceptId": "es-c1-resiliencia-climatica",
+      "word": "resiliencia climática",
+      "vi": "sức chống chịu khí hậu",
+      "en": "climate resilience",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Mejoran la resiliencia climática.",
+          "vi": "Họ tăng khả năng chống chịu.",
+          "en": "They improve climate resilience."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.moratoria",
+      "conceptId": "es-c1-moratoria",
+      "word": "moratoria",
+      "vi": "lệnh tạm hoãn",
+      "en": "moratorium",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Piden una moratoria.",
+          "vi": "Họ xin tạm hoãn.",
+          "en": "They call for a moratorium."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.mitigar",
+      "conceptId": "es-c1-mitigar",
+      "word": "mitigar",
+      "vi": "giảm nhẹ",
+      "en": "to mitigate",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Medidas para mitigar el daño.",
+          "vi": "Biện pháp giảm thiệt hại.",
+          "en": "Measures to mitigate the damage."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "mitigo",
+          "mitigas",
+          "mitiga",
+          "mitigamos",
+          "mitigáis",
+          "mitigan"
+        ],
+        "indefinido": [
+          "mitigué",
+          "mitigaste",
+          "mitigó",
+          "mitigamos",
+          "mitigasteis",
+          "mitigaron"
+        ],
+        "imperfecto": [
+          "mitigaba",
+          "mitigabas",
+          "mitigaba",
+          "mitigábamos",
+          "mitigabais",
+          "mitigaban"
+        ],
+        "perfecto": [
+          "he mitigado",
+          "has mitigado",
+          "ha mitigado",
+          "hemos mitigado",
+          "habéis mitigado",
+          "han mitigado"
+        ],
+        "futuro": [
+          "mitigaré",
+          "mitigarás",
+          "mitigará",
+          "mitigaremos",
+          "mitigaréis",
+          "mitigarán"
+        ],
+        "condicional": [
+          "mitigaría",
+          "mitigarías",
+          "mitigaría",
+          "mitigaríamos",
+          "mitigaríais",
+          "mitigarían"
+        ],
+        "subjuntivo": [
+          "mitigue",
+          "mitigues",
+          "mitigue",
+          "mitiguemos",
+          "mitiguéis",
+          "mitiguen"
+        ],
+        "imperfecto de subjuntivo": [
+          "mitigara",
+          "mitigaras",
+          "mitigara",
+          "mitigáramos",
+          "mitigarais",
+          "mitigaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera mitigado",
+          "hubieras mitigado",
+          "hubiera mitigado",
+          "hubiéramos mitigado",
+          "hubierais mitigado",
+          "hubieran mitigado"
+        ],
+        "condicional compuesto": [
+          "habría mitigado",
+          "habrías mitigado",
+          "habría mitigado",
+          "habríamos mitigado",
+          "habríais mitigado",
+          "habrían mitigado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.revertir",
+      "conceptId": "es-c1-revertir",
+      "word": "revertir",
+      "vi": "đảo ngược",
+      "en": "to reverse",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Aún podemos revertirlo.",
+          "vi": "Vẫn còn đảo ngược được.",
+          "en": "We can still reverse it."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "revierto",
+          "reviertes",
+          "revierte",
+          "revertimos",
+          "revertís",
+          "revierten"
+        ],
+        "indefinido": [
+          "revertí",
+          "revertiste",
+          "revirtió",
+          "revertimos",
+          "revertisteis",
+          "revirtieron"
+        ],
+        "imperfecto": [
+          "revertía",
+          "revertías",
+          "revertía",
+          "revertíamos",
+          "revertíais",
+          "revertían"
+        ],
+        "perfecto": [
+          "he revertido",
+          "has revertido",
+          "ha revertido",
+          "hemos revertido",
+          "habéis revertido",
+          "han revertido"
+        ],
+        "futuro": [
+          "revertiré",
+          "revertirás",
+          "revertirá",
+          "revertiremos",
+          "revertiréis",
+          "revertirán"
+        ],
+        "condicional": [
+          "revertiría",
+          "revertirías",
+          "revertiría",
+          "revertiríamos",
+          "revertiríais",
+          "revertirían"
+        ],
+        "subjuntivo": [
+          "revierta",
+          "reviertas",
+          "revierta",
+          "revirtamos",
+          "revirtáis",
+          "reviertan"
+        ],
+        "imperfecto de subjuntivo": [
+          "revirtiera",
+          "revirtieras",
+          "revirtiera",
+          "revirtiéramos",
+          "revirtierais",
+          "revirtieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera revertido",
+          "hubieras revertido",
+          "hubiera revertido",
+          "hubiéramos revertido",
+          "hubierais revertido",
+          "hubieran revertido"
+        ],
+        "condicional compuesto": [
+          "habría revertido",
+          "habrías revertido",
+          "habría revertido",
+          "habríamos revertido",
+          "habríais revertido",
+          "habrían revertido"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.esquilmar",
+      "conceptId": "es-c1-esquilmar",
+      "word": "esquilmar",
+      "vi": "vắt kiệt tài nguyên",
+      "en": "to deplete",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Esquilmaron los caladeros.",
+          "vi": "Họ vét cạn ngư trường.",
+          "en": "The fishing grounds were stripped."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "esquilmo",
+          "esquilmas",
+          "esquilma",
+          "esquilmamos",
+          "esquilmáis",
+          "esquilman"
+        ],
+        "indefinido": [
+          "esquilmé",
+          "esquilmaste",
+          "esquilmó",
+          "esquilmamos",
+          "esquilmasteis",
+          "esquilmaron"
+        ],
+        "imperfecto": [
+          "esquilmaba",
+          "esquilmabas",
+          "esquilmaba",
+          "esquilmábamos",
+          "esquilmabais",
+          "esquilmaban"
+        ],
+        "perfecto": [
+          "he esquilmado",
+          "has esquilmado",
+          "ha esquilmado",
+          "hemos esquilmado",
+          "habéis esquilmado",
+          "han esquilmado"
+        ],
+        "futuro": [
+          "esquilmaré",
+          "esquilmarás",
+          "esquilmará",
+          "esquilmaremos",
+          "esquilmaréis",
+          "esquilmarán"
+        ],
+        "condicional": [
+          "esquilmaría",
+          "esquilmarías",
+          "esquilmaría",
+          "esquilmaríamos",
+          "esquilmaríais",
+          "esquilmarían"
+        ],
+        "subjuntivo": [
+          "esquilme",
+          "esquilmes",
+          "esquilme",
+          "esquilmemos",
+          "esquilméis",
+          "esquilmen"
+        ],
+        "imperfecto de subjuntivo": [
+          "esquilmara",
+          "esquilmaras",
+          "esquilmara",
+          "esquilmáramos",
+          "esquilmarais",
+          "esquilmaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera esquilmado",
+          "hubieras esquilmado",
+          "hubiera esquilmado",
+          "hubiéramos esquilmado",
+          "hubierais esquilmado",
+          "hubieran esquilmado"
+        ],
+        "condicional compuesto": [
+          "habría esquilmado",
+          "habrías esquilmado",
+          "habría esquilmado",
+          "habríamos esquilmado",
+          "habríais esquilmado",
+          "habrían esquilmado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.anegar",
+      "conceptId": "es-c1-anegar",
+      "word": "anegar",
+      "vi": "làm ngập",
+      "en": "to flood",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El agua anegó los campos.",
+          "vi": "Nước nhấn chìm đồng.",
+          "en": "Water flooded the fields."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "anego",
+          "anegas",
+          "anega",
+          "anegamos",
+          "anegáis",
+          "anegan"
+        ],
+        "indefinido": [
+          "anegué",
+          "anegaste",
+          "anegó",
+          "anegamos",
+          "anegasteis",
+          "anegaron"
+        ],
+        "imperfecto": [
+          "anegaba",
+          "anegabas",
+          "anegaba",
+          "anegábamos",
+          "anegabais",
+          "anegaban"
+        ],
+        "perfecto": [
+          "he anegado",
+          "has anegado",
+          "ha anegado",
+          "hemos anegado",
+          "habéis anegado",
+          "han anegado"
+        ],
+        "futuro": [
+          "anegaré",
+          "anegarás",
+          "anegará",
+          "anegaremos",
+          "anegaréis",
+          "anegarán"
+        ],
+        "condicional": [
+          "anegaría",
+          "anegarías",
+          "anegaría",
+          "anegaríamos",
+          "anegaríais",
+          "anegarían"
+        ],
+        "subjuntivo": [
+          "anegue",
+          "anegues",
+          "anegue",
+          "aneguemos",
+          "aneguéis",
+          "aneguen"
+        ],
+        "imperfecto de subjuntivo": [
+          "anegara",
+          "anegaras",
+          "anegara",
+          "anegáramos",
+          "anegarais",
+          "anegaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera anegado",
+          "hubieras anegado",
+          "hubiera anegado",
+          "hubiéramos anegado",
+          "hubierais anegado",
+          "hubieran anegado"
+        ],
+        "condicional compuesto": [
+          "habría anegado",
+          "habrías anegado",
+          "habría anegado",
+          "habríamos anegado",
+          "habríais anegado",
+          "habrían anegado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.asolar",
+      "conceptId": "es-c1-asolar",
+      "word": "asolar",
+      "vi": "tàn phá",
+      "en": "to devastate",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La sequía asola la región.",
+          "vi": "Hạn tàn phá vùng này.",
+          "en": "Drought is ravaging the region."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "asolo",
+          "asolas",
+          "asola",
+          "asolamos",
+          "asoláis",
+          "asolan"
+        ],
+        "indefinido": [
+          "asolé",
+          "asolaste",
+          "asoló",
+          "asolamos",
+          "asolasteis",
+          "asolaron"
+        ],
+        "imperfecto": [
+          "asolaba",
+          "asolabas",
+          "asolaba",
+          "asolábamos",
+          "asolabais",
+          "asolaban"
+        ],
+        "perfecto": [
+          "he asolado",
+          "has asolado",
+          "ha asolado",
+          "hemos asolado",
+          "habéis asolado",
+          "han asolado"
+        ],
+        "futuro": [
+          "asolaré",
+          "asolarás",
+          "asolará",
+          "asolaremos",
+          "asolaréis",
+          "asolarán"
+        ],
+        "condicional": [
+          "asolaría",
+          "asolarías",
+          "asolaría",
+          "asolaríamos",
+          "asolaríais",
+          "asolarían"
+        ],
+        "subjuntivo": [
+          "asole",
+          "asoles",
+          "asole",
+          "asolemos",
+          "asoléis",
+          "asolen"
+        ],
+        "imperfecto de subjuntivo": [
+          "asolara",
+          "asolaras",
+          "asolara",
+          "asoláramos",
+          "asolarais",
+          "asolaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera asolado",
+          "hubieras asolado",
+          "hubiera asolado",
+          "hubiéramos asolado",
+          "hubierais asolado",
+          "hubieran asolado"
+        ],
+        "condicional compuesto": [
+          "habría asolado",
+          "habrías asolado",
+          "habría asolado",
+          "habríamos asolado",
+          "habríais asolado",
+          "habrían asolado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.reforestar",
+      "conceptId": "es-c1-reforestar",
+      "word": "reforestar",
+      "vi": "trồng lại rừng",
+      "en": "to reforest",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Reforestan la sierra.",
+          "vi": "Họ trồng lại rừng núi.",
+          "en": "They are reforesting the hills."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "reforesto",
+          "reforestas",
+          "reforesta",
+          "reforestamos",
+          "reforestáis",
+          "reforestan"
+        ],
+        "indefinido": [
+          "reforesté",
+          "reforestaste",
+          "reforestó",
+          "reforestamos",
+          "reforestasteis",
+          "reforestaron"
+        ],
+        "imperfecto": [
+          "reforestaba",
+          "reforestabas",
+          "reforestaba",
+          "reforestábamos",
+          "reforestabais",
+          "reforestaban"
+        ],
+        "perfecto": [
+          "he reforestado",
+          "has reforestado",
+          "ha reforestado",
+          "hemos reforestado",
+          "habéis reforestado",
+          "han reforestado"
+        ],
+        "futuro": [
+          "reforestaré",
+          "reforestarás",
+          "reforestará",
+          "reforestaremos",
+          "reforestaréis",
+          "reforestarán"
+        ],
+        "condicional": [
+          "reforestaría",
+          "reforestarías",
+          "reforestaría",
+          "reforestaríamos",
+          "reforestaríais",
+          "reforestarían"
+        ],
+        "subjuntivo": [
+          "reforeste",
+          "reforestes",
+          "reforeste",
+          "reforestemos",
+          "reforestéis",
+          "reforesten"
+        ],
+        "imperfecto de subjuntivo": [
+          "reforestara",
+          "reforestaras",
+          "reforestara",
+          "reforestáramos",
+          "reforestarais",
+          "reforestaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera reforestado",
+          "hubieras reforestado",
+          "hubiera reforestado",
+          "hubiéramos reforestado",
+          "hubierais reforestado",
+          "hubieran reforestado"
+        ],
+        "condicional compuesto": [
+          "habría reforestado",
+          "habrías reforestado",
+          "habría reforestado",
+          "habríamos reforestado",
+          "habríais reforestado",
+          "habrían reforestado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.verdear",
+      "conceptId": "es-c1-verdear",
+      "word": "verdear",
+      "vi": "xanh trở lại",
+      "en": "to turn green",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El campo vuelve a verdear.",
+          "vi": "Đồng lại xanh.",
+          "en": "The countryside is greening again."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "verdeo",
+          "verdeas",
+          "verdea",
+          "verdeamos",
+          "verdeáis",
+          "verdean"
+        ],
+        "indefinido": [
+          "verdeé",
+          "verdeaste",
+          "verdeó",
+          "verdeamos",
+          "verdeasteis",
+          "verdearon"
+        ],
+        "imperfecto": [
+          "verdeaba",
+          "verdeabas",
+          "verdeaba",
+          "verdeábamos",
+          "verdeabais",
+          "verdeaban"
+        ],
+        "perfecto": [
+          "he verdeado",
+          "has verdeado",
+          "ha verdeado",
+          "hemos verdeado",
+          "habéis verdeado",
+          "han verdeado"
+        ],
+        "futuro": [
+          "verdearé",
+          "verdearás",
+          "verdeará",
+          "verdearemos",
+          "verdearéis",
+          "verdearán"
+        ],
+        "condicional": [
+          "verdearía",
+          "verdearías",
+          "verdearía",
+          "verdearíamos",
+          "verdearíais",
+          "verdearían"
+        ],
+        "subjuntivo": [
+          "verdee",
+          "verdees",
+          "verdee",
+          "verdeemos",
+          "verdeéis",
+          "verdeen"
+        ],
+        "imperfecto de subjuntivo": [
+          "verdeara",
+          "verdearas",
+          "verdeara",
+          "verdeáramos",
+          "verdearais",
+          "verdearan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera verdeado",
+          "hubieras verdeado",
+          "hubiera verdeado",
+          "hubiéramos verdeado",
+          "hubierais verdeado",
+          "hubieran verdeado"
+        ],
+        "condicional compuesto": [
+          "habría verdeado",
+          "habrías verdeado",
+          "habría verdeado",
+          "habríamos verdeado",
+          "habríais verdeado",
+          "habrían verdeado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.potabilizar",
+      "conceptId": "es-c1-potabilizar",
+      "word": "potabilizar",
+      "vi": "xử lý thành nước uống",
+      "en": "to make drinkable",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Potabilizan el agua del mar.",
+          "vi": "Họ lọc nước biển thành nước uống.",
+          "en": "They make seawater drinkable."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "potabilizo",
+          "potabilizas",
+          "potabiliza",
+          "potabilizamos",
+          "potabilizáis",
+          "potabilizan"
+        ],
+        "indefinido": [
+          "potabilicé",
+          "potabilizaste",
+          "potabilizó",
+          "potabilizamos",
+          "potabilizasteis",
+          "potabilizaron"
+        ],
+        "imperfecto": [
+          "potabilizaba",
+          "potabilizabas",
+          "potabilizaba",
+          "potabilizábamos",
+          "potabilizabais",
+          "potabilizaban"
+        ],
+        "perfecto": [
+          "he potabilizado",
+          "has potabilizado",
+          "ha potabilizado",
+          "hemos potabilizado",
+          "habéis potabilizado",
+          "han potabilizado"
+        ],
+        "futuro": [
+          "potabilizaré",
+          "potabilizarás",
+          "potabilizará",
+          "potabilizaremos",
+          "potabilizaréis",
+          "potabilizarán"
+        ],
+        "condicional": [
+          "potabilizaría",
+          "potabilizarías",
+          "potabilizaría",
+          "potabilizaríamos",
+          "potabilizaríais",
+          "potabilizarían"
+        ],
+        "subjuntivo": [
+          "potabilice",
+          "potabilices",
+          "potabilice",
+          "potabilicemos",
+          "potabilicéis",
+          "potabilicen"
+        ],
+        "imperfecto de subjuntivo": [
+          "potabilizara",
+          "potabilizaras",
+          "potabilizara",
+          "potabilizáramos",
+          "potabilizarais",
+          "potabilizaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera potabilizado",
+          "hubieras potabilizado",
+          "hubiera potabilizado",
+          "hubiéramos potabilizado",
+          "hubierais potabilizado",
+          "hubieran potabilizado"
+        ],
+        "condicional compuesto": [
+          "habría potabilizado",
+          "habrías potabilizado",
+          "habría potabilizado",
+          "habríamos potabilizado",
+          "habríais potabilizado",
+          "habrían potabilizado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.depurar-aguas",
+      "conceptId": "es-c1-depurar-aguas",
+      "word": "depurar aguas",
+      "vi": "xử lý nước thải",
+      "en": "to treat wastewater",
+      "pos": "phrase",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La planta depura aguas.",
+          "vi": "Nhà máy xử lý nước thải.",
+          "en": "The plant treats wastewater."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.biodegradable",
+      "conceptId": "es-c1-biodegradable",
+      "word": "biodegradable",
+      "vi": "phân hủy sinh học",
+      "en": "biodegradable",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Bolsas biodegradables.",
+          "vi": "Túi tự phân hủy.",
+          "en": "Biodegradable bags."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.autoctono",
+      "conceptId": "es-c1-autoctono",
+      "word": "autóctono",
+      "vi": "bản địa",
+      "en": "native",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Plantan especies autóctonas.",
+          "vi": "Họ trồng loài bản địa.",
+          "en": "They plant native species."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.esquilmado",
+      "conceptId": "es-c1-esquilmado",
+      "word": "esquilmado",
+      "vi": "bị vét kiệt",
+      "en": "depleted",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un suelo esquilmado.",
+          "vi": "Đất kiệt màu.",
+          "en": "Depleted soil."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.irreversible",
+      "conceptId": "es-c1-irreversible",
+      "word": "irreversible",
+      "vi": "không đảo ngược được",
+      "en": "irreversible",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El daño puede ser irreversible.",
+          "vi": "Thiệt hại có thể vĩnh viễn.",
+          "en": "The damage may be irreversible."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.acuciante",
+      "conceptId": "es-c1-acuciante",
+      "word": "acuciante",
+      "vi": "cấp bách",
+      "en": "pressing",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es un problema acuciante.",
+          "vi": "Vấn đề cấp bách.",
+          "en": "It's a pressing problem."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.ineludible",
+      "conceptId": "es-c1-ineludible",
+      "word": "ineludible",
+      "vi": "không thể tránh né",
+      "en": "unavoidable",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es una cita ineludible.",
+          "vi": "Việc không thể né.",
+          "en": "It is unmissable."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.ingente",
+      "conceptId": "es-c1-ingente",
+      "word": "ingente",
+      "vi": "khổng lồ",
+      "en": "enormous",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Requiere una cantidad ingente de agua.",
+          "vi": "Tốn lượng nước khổng lồ.",
+          "en": "It needs a huge amount of water."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.ambientalista",
+      "conceptId": "es-c1-ambientalista",
+      "word": "ambientalista",
+      "vi": "nhà hoạt động môi trường",
+      "en": "environmentalist",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Los ambientalistas protestan.",
+          "vi": "Giới môi trường phản đối.",
+          "en": "Environmentalists are protesting."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.caladero",
+      "conceptId": "es-c1-caladero",
+      "word": "caladero",
+      "vi": "ngư trường",
+      "en": "fishing ground",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El caladero está vedado.",
+          "vi": "Ngư trường bị cấm đánh.",
+          "en": "The fishing ground is closed."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.turbera",
+      "conceptId": "es-c1-turbera",
+      "word": "turbera",
+      "vi": "đầm than bùn",
+      "en": "peat bog",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Las turberas almacenan carbono.",
+          "vi": "Than bùn trữ carbon.",
+          "en": "Peat bogs store carbon."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.dehesa",
+      "conceptId": "es-c1-dehesa",
+      "word": "dehesa",
+      "vi": "rừng đồng cỏ sồi",
+      "en": "wooded pastureland",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La dehesa extremeña.",
+          "vi": "Đồng cỏ sồi Extremadura.",
+          "en": "The Extremadura dehesa."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c1.g.urgencia",
+      "title": {
+        "vi": "Diễn đạt sự cấp bách",
+        "en": "Expressing urgency"
+      },
+      "pattern": "urge que / hace falta que / ya va siendo hora de que + subj.",
+      "explain": {
+        "vi": "\"Đã đến lúc\" (ya es hora de que) đi imperfecto hoặc presente de subjuntivo.",
+        "en": "Urgency expressions take the subjunctive."
+      },
+      "examples": [
+        {
+          "text": "Urge que actuemos.",
+          "vi": "Cần hành động gấp.",
+          "en": "We urgently need to act."
+        },
+        {
+          "text": "Ya es hora de que lo asumamos.",
+          "vi": "Đã đến lúc ta chấp nhận.",
+          "en": "It's time we accepted it."
+        },
+        {
+          "text": "Ya iba siendo hora de que hicieran algo.",
+          "vi": "Đáng lẽ họ phải làm gì từ lâu.",
+          "en": "It was high time they did something."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Urge que se",
+          "after": "medidas.",
+          "answer": "tomen",
+          "options": [
+            "toman",
+            "tomen",
+            "tomarán"
+          ],
+          "vi": "Cần gấp biện pháp.",
+          "en": "Measures are urgently needed."
+        },
+        {
+          "type": "cloze",
+          "before": "Ya es hora de que",
+          "after": ".",
+          "answer": "despertemos",
+          "options": [
+            "despertamos",
+            "despertemos",
+            "despertar"
+          ],
+          "vi": "Đến lúc ta tỉnh ra.",
+          "en": "It's time we woke up."
+        },
+        {
+          "type": "cloze",
+          "before": "Ya va",
+          "after": "hora de actuar.",
+          "answer": "siendo",
+          "options": [
+            "siendo",
+            "sido",
+            "ser"
+          ],
+          "vi": "Đến lúc hành động rồi.",
+          "en": "It's about time to act."
+        },
+        {
+          "type": "order",
+          "text": "Es imprescindible que protejamos los polinizadores.",
+          "vi": "Bắt buộc phải bảo vệ loài thụ phấn.",
+          "en": "It is essential that we protect pollinators."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.en-la-medida",
+      "title": {
+        "vi": "en la medida en que, a medida que, conforme",
+        "en": "Proportion and extent"
+      },
+      "pattern": "a medida que / conforme; en la medida en que",
+      "explain": {
+        "vi": "a medida que: theo đà; en la medida en que: ở chừng mực mà.",
+        "en": "Progression versus extent."
+      },
+      "examples": [
+        {
+          "text": "A medida que sube la temperatura, avanza el desierto.",
+          "vi": "Nhiệt độ càng tăng, sa mạc càng lấn.",
+          "en": "As temperatures rise, the desert advances."
+        },
+        {
+          "text": "En la medida en que podamos, ayudaremos.",
+          "vi": "Ta giúp trong chừng mực có thể.",
+          "en": "We'll help insofar as we can."
+        },
+        {
+          "text": "Conforme pasen los años, se notará más.",
+          "vi": "Càng về sau càng rõ.",
+          "en": "As the years pass, it will show more."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "A",
+          "after": "que crece la ciudad, falta agua.",
+          "answer": "medida",
+          "options": [
+            "medida",
+            "medido",
+            "manera de"
+          ],
+          "vi": "Thành phố càng lớn càng thiếu nước.",
+          "en": "As the city grows, water runs short."
+        },
+        {
+          "type": "cloze",
+          "before": "En la medida",
+          "after": "que sea posible.",
+          "answer": "en",
+          "options": [
+            "en",
+            "de",
+            "a"
+          ],
+          "vi": "Trong chừng mực có thể.",
+          "en": "As far as possible."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "avanza el día, hace más calor.",
+          "answer": "Conforme",
+          "options": [
+            "Conforme",
+            "Según de",
+            "Mientras más"
+          ],
+          "vi": "Càng về trưa càng nóng.",
+          "en": "As the day goes on, it gets hotter."
+        },
+        {
+          "type": "order",
+          "text": "El problema se agrava a medida que lo ignoramos.",
+          "vi": "Càng phớt lờ, vấn đề càng nặng.",
+          "en": "The problem worsens the more we ignore it."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.pronombre-neutro-ello",
+      "title": {
+        "vi": "ello, esto, aquello trong lập luận",
+        "en": "Neuter pronouns in argument"
+      },
+      "pattern": "por ello, con todo, de ello se deduce",
+      "explain": {
+        "vi": "ello thay cho cả ý, văn trang trọng.",
+        "en": "ello refers back to a whole idea."
+      },
+      "examples": [
+        {
+          "text": "Por ello, urge regular.",
+          "vi": "Vì thế cần quản lý gấp.",
+          "en": "For this reason, regulation is urgent."
+        },
+        {
+          "text": "De ello se deduce que no basta.",
+          "vi": "Từ đó suy ra là chưa đủ.",
+          "en": "It follows that it is not enough."
+        },
+        {
+          "text": "Con todo, hay avances.",
+          "vi": "Dù vậy vẫn có tiến bộ.",
+          "en": "Even so, there is progress."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Por",
+          "after": ", pedimos una moratoria.",
+          "answer": "ello",
+          "options": [
+            "ello",
+            "él",
+            "lo cual"
+          ],
+          "vi": "Vì thế chúng tôi xin tạm hoãn.",
+          "en": "We therefore call for a moratorium."
+        },
+        {
+          "type": "cloze",
+          "before": "De ello se",
+          "after": "que hay riesgo.",
+          "answer": "desprende",
+          "options": [
+            "desprende",
+            "desprenda",
+            "desprender"
+          ],
+          "vi": "Từ đó thấy là có rủi ro.",
+          "en": "It is clear from this that there is a risk."
+        },
+        {
+          "type": "cloze",
+          "before": "Con",
+          "after": ", soy optimista.",
+          "answer": "todo",
+          "options": [
+            "todo",
+            "toda",
+            "ello todo"
+          ],
+          "vi": "Dù vậy tôi lạc quan.",
+          "en": "All the same, I am optimistic."
+        },
+        {
+          "type": "order",
+          "text": "Nada de ello exime a los gobiernos.",
+          "vi": "Không điều nào miễn trách cho chính phủ.",
+          "en": "None of this lets governments off the hook."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c1.r.dehesa",
+      "title": {
+        "vi": "Một hệ sinh thái do con người chăm",
+        "en": "A landscape shaped by hand"
+      },
+      "lines": [
+        {
+          "text": "La dehesa no es un bosque virgen, sino un paisaje que el ser humano lleva siglos moldeando.",
+          "vi": "Dehesa không phải rừng nguyên sinh mà là cảnh quan con người gọt giũa hàng thế kỷ.",
+          "en": "The dehesa is not virgin forest but a landscape people have shaped for centuries."
+        },
+        {
+          "text": "Encinas dispersas, pastos y ganado conviven en un equilibrio delicado.",
+          "vi": "Cây sồi thưa, đồng cỏ và gia súc cùng tồn tại trong thế cân bằng mong manh.",
+          "en": "Scattered holm oaks, pasture and livestock coexist in a delicate balance."
+        },
+        {
+          "text": "A medida que se abandonan las labores tradicionales, el matorral avanza y aumenta el riesgo de incendio.",
+          "vi": "Khi nghề truyền thống bị bỏ, bụi rậm lan và nguy cơ cháy tăng.",
+          "en": "As traditional work is abandoned, scrub spreads and the fire risk rises."
+        },
+        {
+          "text": "Conservarla exige, paradójicamente, seguir interviniendo.",
+          "vi": "Muốn giữ nó, nghịch lý thay, phải tiếp tục tác động.",
+          "en": "Preserving it paradoxically requires continued intervention."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Dehesa là gì?",
+            "en": "What is the dehesa?"
+          },
+          "options": [
+            {
+              "vi": "Cảnh quan được con người tạo hình",
+              "en": "A human-shaped landscape"
+            },
+            {
+              "vi": "Rừng nguyên sinh",
+              "en": "Virgin forest"
+            },
+            {
+              "vi": "Sa mạc",
+              "en": "A desert"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Bỏ nghề truyền thống dẫn đến gì?",
+            "en": "What happens when traditional work stops?"
+          },
+          "options": [
+            {
+              "vi": "Nguy cơ cháy tăng",
+              "en": "Higher fire risk"
+            },
+            {
+              "vi": "Nhiều nước hơn",
+              "en": "More water"
+            },
+            {
+              "vi": "Cây sồi nhiều lên nhanh",
+              "en": "Rapid oak growth"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
