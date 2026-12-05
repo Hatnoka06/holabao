@@ -1,0 +1,1274 @@
+{
+  "id": "zh.hsk5.u08",
+  "lang": "zh",
+  "level": 5,
+  "unit": 8,
+  "title": {
+    "vi": "Nhà ở và đồ gia dụng",
+    "en": "Housing and the home"
+  },
+  "words": [
+    {
+      "id": "zh.hsk5.zhufang",
+      "conceptId": "zh-zhufang",
+      "hanzi": "住房",
+      "pinyin": "zhùfáng",
+      "hanViet": "trú phòng",
+      "vi": "nhà ở",
+      "en": "housing",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "大城市的住房很贵。",
+          "pinyin": "Dài chéngshì de zhùfáng hěn guì.",
+          "vi": "Nhà ở thành phố lớn đắt.",
+          "en": "Housing in big cities is expensive."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhuzhi",
+      "conceptId": "zh-zhuzhi",
+      "hanzi": "住址",
+      "pinyin": "zhùzhǐ",
+      "hanViet": "trú chỉ",
+      "vi": "địa chỉ nhà",
+      "en": "home address",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请写上你的住址。",
+          "pinyin": "Qǐng xiě shàng nǐ de zhùzhǐ.",
+          "vi": "Xin ghi địa chỉ nhà.",
+          "en": "Write your home address."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.juzhu",
+      "conceptId": "zh-juzhu",
+      "hanzi": "居住",
+      "pinyin": "jūzhù",
+      "hanViet": "cư trú",
+      "vi": "cư trú",
+      "en": "to reside",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们居住在城市郊区。",
+          "pinyin": "Tāmen jūzhù zài chéngshì jiāoqū.",
+          "vi": "Họ sống ở ngoại ô.",
+          "en": "They live in the suburbs."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jumin",
+      "conceptId": "zh-jumin",
+      "hanzi": "居民",
+      "pinyin": "jūmín",
+      "hanViet": "cư dân",
+      "vi": "cư dân",
+      "en": "resident",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "附近的居民常来这里散步。",
+          "pinyin": "Fùjìn de jūmín cháng lái zhèlǐ sànbù.",
+          "vi": "Dân quanh đây hay đến đi dạo.",
+          "en": "Local residents often walk here."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shequ",
+      "conceptId": "zh-shequ",
+      "hanzi": "社区",
+      "pinyin": "shèqū",
+      "hanViet": "xã khu",
+      "vi": "khu dân cư",
+      "en": "community",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们社区很安静。",
+          "pinyin": "Wǒmen shèqū hěn ānjìng.",
+          "vi": "Khu tôi rất yên tĩnh.",
+          "en": "Our neighbourhood is quiet."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.wuye",
+      "conceptId": "zh-wuye",
+      "hanzi": "物业",
+      "pinyin": "wùyè",
+      "hanViet": "vật nghiệp",
+      "vi": "ban quản lý tòa nhà",
+      "en": "property management",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "灯坏了，可以找物业。",
+          "pinyin": "Dēng huài le, kěyǐ zhǎo wùyè.",
+          "vi": "Đèn hỏng thì gọi ban quản lý.",
+          "en": "Call property management if a light fails."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.gongyu",
+      "conceptId": "zh-gongyu",
+      "hanzi": "公寓",
+      "pinyin": "gōngyù",
+      "hanViet": "công ngụ",
+      "vi": "căn hộ",
+      "en": "flat, apartment",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他租了一套小公寓。",
+          "pinyin": "Tā zū le yí tào xiǎo gōngyù.",
+          "vi": "Anh thuê căn hộ nhỏ.",
+          "en": "He rents a small flat."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.sushe",
+      "conceptId": "zh-sushe",
+      "hanzi": "宿舍",
+      "pinyin": "sùshè",
+      "hanViet": "túc xá",
+      "vi": "ký túc xá",
+      "en": "dormitory",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们宿舍住四个人。",
+          "pinyin": "Wǒmen sùshè zhù sì gè rén.",
+          "vi": "Phòng ký túc có bốn người.",
+          "en": "Four of us share the dorm room."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dasha",
+      "conceptId": "zh-dasha",
+      "hanzi": "大厦",
+      "pinyin": "dàshà",
+      "hanViet": "đại hạ",
+      "vi": "tòa nhà lớn",
+      "en": "high-rise building",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公司在那座大厦里。",
+          "pinyin": "Gōngsī zài nà zuò dàshà lǐ.",
+          "vi": "Công ty ở trong tòa nhà đó.",
+          "en": "The company is in that tower."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jianzhu",
+      "conceptId": "zh-jianzhu",
+      "hanzi": "建筑",
+      "pinyin": "jiànzhù",
+      "hanViet": "kiến trúc",
+      "vi": "công trình kiến trúc",
+      "en": "building, architecture",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个建筑很有特色。",
+          "pinyin": "Zhè ge jiànzhù hěn yǒu tèsè.",
+          "vi": "Công trình này rất đặc sắc.",
+          "en": "This building is distinctive."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jianshe",
+      "conceptId": "zh-jianshe",
+      "hanzi": "建设",
+      "pinyin": "jiànshè",
+      "hanViet": "kiến thiết",
+      "vi": "xây dựng",
+      "en": "to construct, build up",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "大家一起建设美丽的家乡。",
+          "pinyin": "Dàjiā yìqǐ jiànshè měilì de jiāxiāng.",
+          "vi": "Cùng xây quê hương tươi đẹp.",
+          "en": "Let's build a beautiful hometown together."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jianzao",
+      "conceptId": "zh-jianzao",
+      "hanzi": "建造",
+      "pinyin": "jiànzào",
+      "hanViet": "kiến tạo",
+      "vi": "xây",
+      "en": "to build",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这座桥建造了三年。",
+          "pinyin": "Zhè zuò qiáo jiànzào le sān nián.",
+          "vi": "Cây cầu xây ba năm.",
+          "en": "The bridge took three years to build."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xiujian",
+      "conceptId": "zh-xiujian",
+      "hanzi": "修建",
+      "pinyin": "xiūjiàn",
+      "hanViet": "tu kiến",
+      "vi": "xây dựng",
+      "en": "to construct",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "市里正在修建新地铁。",
+          "pinyin": "Shì lǐ zhèngzài xiūjiàn xīn dìtiě.",
+          "vi": "Thành phố đang làm tàu điện ngầm mới.",
+          "en": "The city is building a new metro line."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhuangxiu",
+      "conceptId": "zh-zhuangxiu",
+      "hanzi": "装修",
+      "pinyin": "zhuāngxiū",
+      "hanViet": "trang tu",
+      "vi": "sửa sang nội thất",
+      "en": "to renovate",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们家正在装修。",
+          "pinyin": "Wǒmen jiā zhèngzài zhuāngxiū.",
+          "vi": "Nhà tôi đang sửa.",
+          "en": "We're doing up our home."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhuangshi",
+      "conceptId": "zh-zhuangshi",
+      "hanzi": "装饰",
+      "pinyin": "zhuāngshì",
+      "hanViet": "trang sức",
+      "vi": "trang trí",
+      "en": "decoration",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "墙上的装饰很好看。",
+          "pinyin": "Qiáng shàng de zhuāngshì hěn hǎokàn.",
+          "vi": "Đồ trang trí trên tường đẹp.",
+          "en": "The wall decorations look nice."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.weixiu",
+      "conceptId": "zh-weixiu",
+      "hanzi": "维修",
+      "pinyin": "wéixiū",
+      "hanViet": "duy tu",
+      "vi": "sửa chữa",
+      "en": "to maintain, repair",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "电梯正在维修。",
+          "pinyin": "Diàntī zhèngzài wéixiū.",
+          "vi": "Thang máy đang sửa.",
+          "en": "The lift is under repair."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jiadian",
+      "conceptId": "zh-jiadian",
+      "hanzi": "家电",
+      "pinyin": "jiādiàn",
+      "hanViet": "gia điện",
+      "vi": "đồ điện gia dụng",
+      "en": "home appliances",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "结婚前他们买了很多家电。",
+          "pinyin": "Jiéhūn qián tāmen mǎi le hěn duō jiādiàn.",
+          "vi": "Trước cưới họ mua nhiều đồ điện.",
+          "en": "They bought many appliances before the wedding."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dianqi",
+      "conceptId": "zh-dianqi",
+      "hanzi": "电器",
+      "pinyin": "diànqì",
+      "hanViet": "điện khí",
+      "vi": "thiết bị điện",
+      "en": "electrical appliance",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "离开家要关好电器。",
+          "pinyin": "Líkāi jiā yào guān hǎo diànqì.",
+          "vi": "Ra khỏi nhà phải tắt đồ điện.",
+          "en": "Switch off appliances when you leave."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shebei",
+      "conceptId": "zh-shebei",
+      "hanzi": "设备",
+      "pinyin": "shèbèi",
+      "hanViet": "thiết bị",
+      "vi": "thiết bị",
+      "en": "equipment",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "健身房的设备很新。",
+          "pinyin": "Jiànshēnfáng de shèbèi hěn xīn.",
+          "vi": "Thiết bị phòng tập mới.",
+          "en": "The gym equipment is new."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.sheshi",
+      "conceptId": "zh-sheshi",
+      "hanzi": "设施",
+      "pinyin": "shèshī",
+      "hanViet": "thiết thi",
+      "vi": "cơ sở vật chất",
+      "en": "facilities",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个社区的设施很完善。",
+          "pinyin": "Zhè ge shèqū de shèshī hěn wánshàn.",
+          "vi": "Khu này tiện ích đầy đủ.",
+          "en": "The neighbourhood is well equipped."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shezhi",
+      "conceptId": "zh-shezhi",
+      "hanzi": "设置",
+      "pinyin": "shèzhì",
+      "hanViet": "thiết trí",
+      "vi": "cài đặt, bố trí",
+      "en": "to set up",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请先设置一个密码。",
+          "pinyin": "Qǐng xiān shèzhì yí gè mìmǎ.",
+          "vi": "Hãy đặt mật khẩu trước.",
+          "en": "Set a password first."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.taideng",
+      "conceptId": "zh-taideng",
+      "hanzi": "台灯",
+      "pinyin": "táidēng",
+      "hanViet": "đài đăng",
+      "vi": "đèn bàn",
+      "en": "desk lamp",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "台灯放在床边。",
+          "pinyin": "Táidēng fàng zài chuáng biān.",
+          "vi": "Đèn bàn để cạnh giường.",
+          "en": "The desk lamp is by the bed."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dengguang",
+      "conceptId": "zh-dengguang",
+      "hanzi": "灯光",
+      "pinyin": "dēngguāng",
+      "hanViet": "đăng quang",
+      "vi": "ánh đèn",
+      "en": "lamplight",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "晚上的灯光很美。",
+          "pinyin": "Wǎnshang de dēngguāng hěn měi.",
+          "vi": "Ánh đèn đêm đẹp.",
+          "en": "The lights at night are lovely."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.deng-3",
+      "conceptId": "zh-deng-3",
+      "hanzi": "登",
+      "pinyin": "dēng",
+      "hanViet": "đăng",
+      "vi": "trèo lên; đăng tải",
+      "en": "to climb; to publish",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "报纸上登了这个消息。",
+          "pinyin": "Bàozhǐ shàng dēng le zhè ge xiāoxi.",
+          "vi": "Báo đã đăng tin này.",
+          "en": "The paper carried the news."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chuangtai",
+      "conceptId": "zh-chuangtai",
+      "hanzi": "窗台",
+      "pinyin": "chuāngtái",
+      "hanViet": "song đài",
+      "vi": "bậu cửa sổ",
+      "en": "windowsill",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "窗台上放着几盆花。",
+          "pinyin": "Chuāngtái shàng fàng zhe jǐ pén huā.",
+          "vi": "Bậu cửa đặt mấy chậu hoa.",
+          "en": "There are pots of flowers on the sill."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yangtai",
+      "conceptId": "zh-yangtai",
+      "hanzi": "阳台",
+      "pinyin": "yángtái",
+      "hanViet": "dương đài",
+      "vi": "ban công",
+      "en": "balcony",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "阳台上可以晒衣服。",
+          "pinyin": "Yángtái shàng kěyǐ shài yīfu.",
+          "vi": "Ban công phơi được quần áo.",
+          "en": "You can dry clothes on the balcony."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.taijie",
+      "conceptId": "zh-taijie",
+      "hanzi": "台阶",
+      "pinyin": "táijiē",
+      "hanViet": "đài giai",
+      "vi": "bậc thềm",
+      "en": "step",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "小心台阶！",
+          "pinyin": "Xiǎoxīn táijiē!",
+          "vi": "Coi chừng bậc thềm!",
+          "en": "Mind the step!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.woshi",
+      "conceptId": "zh-woshi",
+      "hanzi": "卧室",
+      "pinyin": "wòshì",
+      "hanViet": "ngọa thất",
+      "vi": "phòng ngủ",
+      "en": "bedroom",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这套房子有两个卧室。",
+          "pinyin": "Zhè tào fángzi yǒu liǎng gè wòshì.",
+          "vi": "Căn này có hai phòng ngủ.",
+          "en": "This flat has two bedrooms."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shufang",
+      "conceptId": "zh-shufang",
+      "hanzi": "书房",
+      "pinyin": "shūfáng",
+      "hanViet": "thư phòng",
+      "vi": "phòng đọc sách",
+      "en": "study",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "爸爸在书房看书。",
+          "pinyin": "Bàba zài shūfáng kàn shū.",
+          "vi": "Bố đọc sách trong phòng làm việc.",
+          "en": "Dad is reading in the study."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shujia-2",
+      "conceptId": "zh-shujia-2",
+      "hanzi": "书架",
+      "pinyin": "shūjià",
+      "hanViet": "thư giá",
+      "vi": "giá sách",
+      "en": "bookshelf",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "书架上都是小说。",
+          "pinyin": "Shūjià shàng dōu shì xiǎoshuō.",
+          "vi": "Giá toàn tiểu thuyết.",
+          "en": "The shelves are full of novels."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.guizi",
+      "conceptId": "zh-guizi",
+      "hanzi": "柜子",
+      "pinyin": "guìzi",
+      "hanViet": "quỹ tử",
+      "vi": "cái tủ",
+      "en": "cabinet",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "衣服放在柜子里。",
+          "pinyin": "Yīfu fàng zài guìzi lǐ.",
+          "vi": "Quần áo để trong tủ.",
+          "en": "The clothes are in the cupboard."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.beizi-2",
+      "conceptId": "zh-beizi-2",
+      "hanzi": "被子",
+      "pinyin": "bèizi",
+      "hanViet": "bị tử",
+      "vi": "chăn",
+      "en": "quilt",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "天冷了，换一条厚被子。",
+          "pinyin": "Tiān lěng le, huàn yì tiáo hòu bèizi.",
+          "vi": "Trời lạnh, đổi chăn dày.",
+          "en": "It's cold; get a thicker quilt."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chuangdan",
+      "conceptId": "zh-chuangdan",
+      "hanzi": "床单",
+      "pinyin": "chuángdān",
+      "hanViet": "sàng đơn",
+      "vi": "ga giường",
+      "en": "bed sheet",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我每周换一次床单。",
+          "pinyin": "Wǒ měi zhōu huàn yí cì chuángdān.",
+          "vi": "Tuần tôi thay ga một lần.",
+          "en": "I change the sheets weekly."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tuoxie",
+      "conceptId": "zh-tuoxie",
+      "hanzi": "拖鞋",
+      "pinyin": "tuōxié",
+      "hanViet": "tha hài",
+      "vi": "dép lê",
+      "en": "slippers",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "进门请换拖鞋。",
+          "pinyin": "Jìn mén qǐng huàn tuōxié.",
+          "vi": "Vào nhà xin đi dép.",
+          "en": "Please put on slippers when you come in."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shanzi",
+      "conceptId": "zh-shanzi",
+      "hanzi": "扇子",
+      "pinyin": "shànzi",
+      "hanViet": "phiến tử",
+      "vi": "cái quạt",
+      "en": "hand fan",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "奶奶拿着一把扇子。",
+          "pinyin": "Nǎinai ná zhe yì bǎ shànzi.",
+          "vi": "Bà cầm cái quạt.",
+          "en": "Grandma is holding a fan."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shan-2",
+      "conceptId": "zh-shan-2",
+      "hanzi": "扇",
+      "pinyin": "shān",
+      "hanViet": "phiến",
+      "vi": "cánh (cửa)",
+      "en": "measure for doors, windows",
+      "pos": "measure",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这扇门坏了。",
+          "pinyin": "Zhè shàn mén huài le.",
+          "vi": "Cánh cửa này hỏng.",
+          "en": "This door is broken."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chizi",
+      "conceptId": "zh-chizi",
+      "hanzi": "尺子",
+      "pinyin": "chǐzi",
+      "hanViet": "xích tử",
+      "vi": "cái thước",
+      "en": "ruler",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "借我用一下尺子。",
+          "pinyin": "Jiè wǒ yòng yí xià chǐzi.",
+          "vi": "Cho mượn thước chút.",
+          "en": "Lend me your ruler."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.gongju",
+      "conceptId": "zh-gongju",
+      "hanzi": "工具",
+      "pinyin": "gōngjù",
+      "hanViet": "công cụ",
+      "vi": "công cụ",
+      "en": "tool",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "修车需要工具。",
+          "pinyin": "Xiūchē xūyào gōngjù.",
+          "vi": "Sửa xe cần đồ nghề.",
+          "en": "You need tools to fix a car."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.dianchi",
+      "conceptId": "zh-dianchi",
+      "hanzi": "电池",
+      "pinyin": "diànchí",
+      "hanViet": "điện trì",
+      "vi": "pin",
+      "en": "battery",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "遥控器没电池了。",
+          "pinyin": "Yáokòng qì méi diànchí le.",
+          "vi": "Điều khiển hết pin.",
+          "en": "The remote needs batteries."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.naozhong",
+      "conceptId": "zh-naozhong",
+      "hanzi": "闹钟",
+      "pinyin": "nàozhōng",
+      "hanViet": "náo chung",
+      "vi": "đồng hồ báo thức",
+      "en": "alarm clock",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "闹钟没响，我起晚了。",
+          "pinyin": "Nàozhōng méi xiǎng, wǒ qǐ wǎn le.",
+          "vi": "Chuông không reo, tôi dậy muộn.",
+          "en": "The alarm didn't go off and I overslept."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.kongjian",
+      "conceptId": "zh-kongjian",
+      "hanzi": "空间",
+      "pinyin": "kōngjiān",
+      "hanViet": "không gian",
+      "vi": "không gian",
+      "en": "space",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个房间的空间很大。",
+          "pinyin": "Zhè ge fángjiān de kōngjiān hěn dà.",
+          "vi": "Phòng này rộng.",
+          "en": "This room is spacious."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.mianji",
+      "conceptId": "zh-mianji",
+      "hanzi": "面积",
+      "pinyin": "miànjī",
+      "hanViet": "diện tích",
+      "vi": "diện tích",
+      "en": "area",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这套房子面积一百平方米。",
+          "pinyin": "Zhè tào fángzi miànjī yì bǎi píngfāngmǐ.",
+          "vi": "Căn nhà rộng một trăm mét vuông.",
+          "en": "The flat is a hundred square metres."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.kuan",
+      "conceptId": "zh-kuan",
+      "hanzi": "宽",
+      "pinyin": "kuān",
+      "hanViet": "khoan",
+      "vi": "rộng",
+      "en": "wide",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这条路很宽。",
+          "pinyin": "Zhè tiáo lù hěn kuān.",
+          "vi": "Con đường này rộng.",
+          "en": "This road is wide."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.kuandu",
+      "conceptId": "zh-kuandu",
+      "hanzi": "宽度",
+      "pinyin": "kuāndù",
+      "hanViet": "khoan độ",
+      "vi": "chiều rộng",
+      "en": "width",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请量一下桌子的宽度。",
+          "pinyin": "Qǐng liáng yí xià zhuōzi de kuāndù.",
+          "vi": "Đo giúp chiều rộng bàn.",
+          "en": "Measure the width of the table."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhai",
+      "conceptId": "zh-zhai",
+      "hanzi": "窄",
+      "pinyin": "zhǎi",
+      "hanViet": "trách",
+      "vi": "hẹp",
+      "en": "narrow",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个楼梯太窄了。",
+          "pinyin": "Zhè ge lóutī tài zhǎi le.",
+          "vi": "Cầu thang này hẹp quá.",
+          "en": "The staircase is too narrow."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shushi",
+      "conceptId": "zh-shushi",
+      "hanzi": "舒适",
+      "pinyin": "shūshì",
+      "hanViet": "thư thích",
+      "vi": "thoải mái",
+      "en": "comfortable",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "新家很舒适。",
+          "pinyin": "Xīn jiā hěn shūshì.",
+          "vi": "Nhà mới thoải mái.",
+          "en": "The new home is comfortable."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhengqi",
+      "conceptId": "zh-zhengqi",
+      "hanzi": "整齐",
+      "pinyin": "zhěngqí",
+      "hanViet": "chỉnh tề",
+      "vi": "ngăn nắp",
+      "en": "tidy",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她的房间总是很整齐。",
+          "pinyin": "Tā de fángjiān zǒngshì hěn zhěngqí.",
+          "vi": "Phòng cô lúc nào cũng gọn.",
+          "en": "Her room is always tidy."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk5.g.ba-dang",
+      "title": {
+        "vi": "把 A 当作/当成 B",
+        "en": "to treat A as B"
+      },
+      "pattern": "把 + A + 当作/当成 + B",
+      "explain": {
+        "vi": "\"Coi A là B\".",
+        "en": "Take A for B."
+      },
+      "examples": [
+        {
+          "text": "我把宿舍当成自己的家。",
+          "pinyin": "Wǒ bǎ sùshè dàngchéng zìjǐ de jiā.",
+          "vi": "Tôi coi ký túc như nhà.",
+          "en": "I treat the dorm as home."
+        },
+        {
+          "text": "他把书房当作办公室。",
+          "pinyin": "Tā bǎ shūfáng dàngzuò bàngōngshì.",
+          "vi": "Anh lấy phòng đọc làm văn phòng.",
+          "en": "He uses the study as an office."
+        },
+        {
+          "text": "别把我当成客人。",
+          "pinyin": "Bié bǎ wǒ dàngchéng kèrén.",
+          "vi": "Đừng coi tôi là khách.",
+          "en": "Don't treat me as a guest."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "她",
+          "after": "阳台当作小花园。",
+          "answer": "把",
+          "options": [
+            "把",
+            "被",
+            "让"
+          ],
+          "vi": "Cô biến ban công thành vườn nhỏ.",
+          "en": "She uses the balcony as a little garden."
+        },
+        {
+          "type": "cloze",
+          "before": "我把他",
+          "after": "好朋友。",
+          "answer": "当成",
+          "options": [
+            "当成",
+            "成长",
+            "当时"
+          ],
+          "vi": "Tôi coi anh là bạn tốt.",
+          "en": "I regard him as a good friend."
+        },
+        {
+          "type": "cloze",
+          "before": "不要把假的当作",
+          "after": "。",
+          "answer": "真的",
+          "options": [
+            "真的",
+            "真地",
+            "认真"
+          ],
+          "vi": "Đừng tưởng giả là thật.",
+          "en": "Don't take the fake for real."
+        },
+        {
+          "type": "order",
+          "text": "大家把这里当成自己的家。",
+          "vi": "Mọi người coi đây là nhà.",
+          "en": "Everyone treats this place as home."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.chufei",
+      "title": {
+        "vi": "除非…否则…",
+        "en": "unless… otherwise"
+      },
+      "pattern": "除非 + 条件，否则 + 结果",
+      "explain": {
+        "vi": "\"Trừ phi… nếu không…\".",
+        "en": "Unless; otherwise."
+      },
+      "examples": [
+        {
+          "text": "除非租金降低，否则我要搬家。",
+          "pinyin": "Chúfēi zūjīn jiàngdī, fǒuzé wǒ yào bānjiā.",
+          "vi": "Trừ khi giảm tiền thuê, không tôi dọn đi.",
+          "en": "Unless the rent drops, I'm moving."
+        },
+        {
+          "text": "除非你帮我，否则我修不好。",
+          "pinyin": "Chúfēi nǐ bāng wǒ, fǒuzé wǒ xiū bù hǎo.",
+          "vi": "Bạn không giúp thì tôi sửa không xong.",
+          "en": "Unless you help, I can't fix it."
+        },
+        {
+          "text": "除非下大雨，否则我们照常装修。",
+          "pinyin": "Chúfēi xià dà yǔ, fǒuzé wǒmen zhàocháng zhuāngxiū.",
+          "vi": "Trừ khi mưa to, vẫn thi công.",
+          "en": "Unless it pours, the work goes on."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "有押金，否则房东不租。",
+          "answer": "除非",
+          "options": [
+            "除非",
+            "除了",
+            "除夕"
+          ],
+          "vi": "Không đặt cọc chủ nhà không cho thuê.",
+          "en": "The landlord will not let it without a deposit."
+        },
+        {
+          "type": "cloze",
+          "before": "除非早点儿出发，",
+          "after": "会迟到。",
+          "answer": "否则",
+          "options": [
+            "否则",
+            "所以",
+            "因此"
+          ],
+          "vi": "Không đi sớm sẽ trễ.",
+          "en": "Unless we leave early, we will be late."
+        },
+        {
+          "type": "cloze",
+          "before": "除非天气好，否则我们",
+          "after": "去。",
+          "answer": "不",
+          "options": [
+            "不",
+            "才",
+            "就是"
+          ],
+          "vi": "Trời không đẹp thì không đi.",
+          "en": "We won't go unless it's fine."
+        },
+        {
+          "type": "order",
+          "text": "除非价格合适，否则我不考虑。",
+          "vi": "Giá không hợp thì tôi không tính.",
+          "en": "Unless the price is right, I won't consider it."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.guanyu-zhi",
+      "title": {
+        "vi": "方便 → 为了方便",
+        "en": "to make things convenient"
+      },
+      "pattern": "为了 + 目的，…",
+      "explain": {
+        "vi": "\"Để…\": nêu mục đích đầu câu.",
+        "en": "Stating purpose first."
+      },
+      "examples": [
+        {
+          "text": "为了上班方便，他租了公寓。",
+          "pinyin": "Wèile shàngbān fāngbiàn, tā zū le gōngyù.",
+          "vi": "Để đi làm tiện, anh thuê căn hộ.",
+          "en": "He rented a flat to make commuting easier."
+        },
+        {
+          "text": "为了安全，请关好电器。",
+          "pinyin": "Wèile ānquán, qǐng guān hǎo diànqì.",
+          "vi": "Để an toàn, hãy tắt đồ điện.",
+          "en": "For safety, switch off appliances."
+        },
+        {
+          "text": "为了省钱，我们自己装修。",
+          "pinyin": "Wèile shěngqián, wǒmen zìjǐ zhuāngxiū.",
+          "vi": "Để tiết kiệm, chúng tôi tự sửa nhà.",
+          "en": "To save money we renovate ourselves."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "孩子上学，他们搬家了。",
+          "answer": "为了",
+          "options": [
+            "为了",
+            "为什么",
+            "因而的"
+          ],
+          "vi": "Vì con đi học, họ chuyển nhà.",
+          "en": "They moved for the child's schooling."
+        },
+        {
+          "type": "cloze",
+          "before": "为了舒适，她换了一张",
+          "after": "。",
+          "answer": "大床",
+          "options": [
+            "大床",
+            "大厦",
+            "大批"
+          ],
+          "vi": "Cho thoải mái, cô đổi giường lớn.",
+          "en": "For comfort she got a bigger bed."
+        },
+        {
+          "type": "cloze",
+          "before": "为了不迟到，我",
+          "after": "两个闹钟。",
+          "answer": "定了",
+          "options": [
+            "定了",
+            "安静",
+            "一定的"
+          ],
+          "vi": "Để khỏi trễ, tôi đặt hai báo thức.",
+          "en": "To avoid being late I set two alarms."
+        },
+        {
+          "type": "order",
+          "text": "为了节约空间，他买了一个小柜子。",
+          "vi": "Để tiết kiệm chỗ, anh mua tủ nhỏ.",
+          "en": "To save space he bought a small cupboard."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk5.r.banjia",
+      "title": {
+        "vi": "搬进新公寓",
+        "en": "Moving into a new flat"
+      },
+      "lines": [
+        {
+          "text": "为了上班方便，我在公司附近租了一套公寓。",
+          "pinyin": "Wèile shàngbān fāngbiàn, wǒ zài gōngsī fùjìn zū le yí tào gōngyù.",
+          "vi": "Để tiện đi làm, tôi thuê căn hộ gần công ty.",
+          "en": "To make commuting easier, I rented a flat near work."
+        },
+        {
+          "text": "房子面积不大，只有一个卧室和一个小阳台。",
+          "pinyin": "Fángzi miànjī búdà, zhǐyǒu yí gè wòshì hé yí gè xiǎo yángtái.",
+          "vi": "Nhà không rộng, chỉ có một phòng ngủ và ban công nhỏ.",
+          "en": "It isn't big: one bedroom and a small balcony."
+        },
+        {
+          "text": "社区的设施很完善，邻居们也很热情。",
+          "pinyin": "Shèqū de shèshī hěn wánshàn, línjū men yě hěn rèqíng.",
+          "vi": "Tiện ích khu đầy đủ, hàng xóm cũng nhiệt tình.",
+          "en": "The facilities are good and the neighbours are warm."
+        },
+        {
+          "text": "我把阳台当作小花园，现在越住越喜欢这里。",
+          "pinyin": "Wǒ bǎ yángtái dàngzuò xiǎo huāyuán, xiànzài yuè zhù yuè xǐhuan zhèlǐ.",
+          "vi": "Tôi biến ban công thành vườn nhỏ, càng ở càng thích.",
+          "en": "I use the balcony as a little garden and like it more every day."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Vì sao thuê ở đó?",
+            "en": "Why rent there?"
+          },
+          "options": [
+            {
+              "vi": "Gần công ty",
+              "en": "Near work"
+            },
+            {
+              "vi": "Rất rộng",
+              "en": "Very big"
+            },
+            {
+              "vi": "Miễn phí",
+              "en": "It is free"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Ban công dùng làm gì?",
+            "en": "What is the balcony used for?"
+          },
+          "options": [
+            {
+              "vi": "Vườn nhỏ",
+              "en": "A little garden"
+            },
+            {
+              "vi": "Phòng ngủ",
+              "en": "A bedroom"
+            },
+            {
+              "vi": "Nhà bếp",
+              "en": "A kitchen"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

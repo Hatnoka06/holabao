@@ -1,0 +1,1214 @@
+{
+  "id": "zh.hsk5.u06",
+  "lang": "zh",
+  "level": 5,
+  "unit": 6,
+  "title": {
+    "vi": "Công ty và kinh tế",
+    "en": "Companies and the economy"
+  },
+  "words": [
+    {
+      "id": "zh.hsk5.qiye",
+      "conceptId": "zh-qiye",
+      "hanzi": "企业",
+      "pinyin": "qǐyè",
+      "hanViet": "xí nghiệp",
+      "vi": "doanh nghiệp",
+      "en": "enterprise",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是一家大企业。",
+          "pinyin": "Zhè shì yì jiā dà qǐyè.",
+          "vi": "Đây là doanh nghiệp lớn.",
+          "en": "This is a large enterprise."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chanye",
+      "conceptId": "zh-chanye",
+      "hanzi": "产业",
+      "pinyin": "chǎnyè",
+      "hanViet": "sản nghiệp",
+      "vi": "ngành công nghiệp",
+      "en": "industry, sector",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "旅游是当地的重要产业。",
+          "pinyin": "Lǚyóu shì dāngdì de zhòngyào chǎnyè.",
+          "vi": "Du lịch là ngành quan trọng ở địa phương.",
+          "en": "Tourism is a key local industry."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.gongye",
+      "conceptId": "zh-gongye",
+      "hanzi": "工业",
+      "pinyin": "gōngyè",
+      "hanViet": "công nghiệp",
+      "vi": "công nghiệp",
+      "en": "industry",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个城市的工业很发达。",
+          "pinyin": "Zhè ge chéngshì de gōngyè hěn fādá.",
+          "vi": "Công nghiệp thành phố này phát triển.",
+          "en": "This city is highly industrialised."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.nongye",
+      "conceptId": "zh-nongye",
+      "hanzi": "农业",
+      "pinyin": "nóngyè",
+      "hanViet": "nông nghiệp",
+      "vi": "nông nghiệp",
+      "en": "agriculture",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个地区以农业为主。",
+          "pinyin": "Zhè ge dìqū yǐ nóngyè wéizhǔ.",
+          "vi": "Vùng này chủ yếu làm nông.",
+          "en": "This area is mainly agricultural."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shangye",
+      "conceptId": "zh-shangye",
+      "hanzi": "商业",
+      "pinyin": "shāngyè",
+      "hanViet": "thương nghiệp",
+      "vi": "thương mại",
+      "en": "commerce",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这条街是商业中心。",
+          "pinyin": "Zhè tiáo jiē shì shāngyè zhōngxīn.",
+          "vi": "Phố này là trung tâm buôn bán.",
+          "en": "This street is a commercial hub."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shangren",
+      "conceptId": "zh-shangren",
+      "hanzi": "商人",
+      "pinyin": "shāngrén",
+      "hanViet": "thương nhân",
+      "vi": "thương nhân",
+      "en": "merchant",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他是一个成功的商人。",
+          "pinyin": "Tā shì yí gè chénggōng de shāngrén.",
+          "vi": "Ông là thương nhân thành đạt.",
+          "en": "He is a successful businessman."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shangwu-2",
+      "conceptId": "zh-shangwu-2",
+      "hanzi": "商务",
+      "pinyin": "shāngwù",
+      "hanViet": "thương vụ",
+      "vi": "thương vụ",
+      "en": "business affairs",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他常常去外地办商务。",
+          "pinyin": "Tā chángcháng qù wàidì bàn shāngwù.",
+          "vi": "Anh hay đi công tác thương mại.",
+          "en": "He often travels on business."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chengben",
+      "conceptId": "zh-chengben",
+      "hanzi": "成本",
+      "pinyin": "chéngběn",
+      "hanViet": "thành bản",
+      "vi": "chi phí sản xuất",
+      "en": "cost",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们要想办法降低成本。",
+          "pinyin": "Wǒmen yào xiǎng bànfǎ jiàngdī chéngběn.",
+          "vi": "Ta phải tìm cách giảm chi phí.",
+          "en": "We must cut costs."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.lirun",
+      "conceptId": "zh-lirun",
+      "hanzi": "利润",
+      "pinyin": "lìrùn",
+      "hanViet": "lợi nhuận",
+      "vi": "lợi nhuận",
+      "en": "profit",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今年公司的利润增加了。",
+          "pinyin": "Jīnnián gōngsī de lìrùn zēngjiā le.",
+          "vi": "Năm nay lợi nhuận công ty tăng.",
+          "en": "Profits rose this year."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.liyi",
+      "conceptId": "zh-liyi",
+      "hanzi": "利益",
+      "pinyin": "lìyì",
+      "hanViet": "lợi ích",
+      "vi": "lợi ích",
+      "en": "interest, benefit",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们要考虑大家的利益。",
+          "pinyin": "Wǒmen yào kǎolǜ dàjiā de lìyì.",
+          "vi": "Phải tính đến lợi ích chung.",
+          "en": "We must consider everyone's interests."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zijin",
+      "conceptId": "zh-zijin",
+      "hanzi": "资金",
+      "pinyin": "zījīn",
+      "hanViet": "tư kim",
+      "vi": "vốn",
+      "en": "funds",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "创业需要资金。",
+          "pinyin": "Chuàngyè xūyào zījīn.",
+          "vi": "Khởi nghiệp cần vốn.",
+          "en": "Starting up takes capital."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tou-2",
+      "conceptId": "zh-tou-2",
+      "hanzi": "投",
+      "pinyin": "tóu",
+      "hanViet": "đầu",
+      "vi": "ném; đầu tư, gửi",
+      "en": "to throw; to put in",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他给报社投了一篇文章。",
+          "pinyin": "Tā gěi bàoshè tóu le yì piān wénzhāng.",
+          "vi": "Anh gửi báo một bài.",
+          "en": "He submitted an article to the paper."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.touru",
+      "conceptId": "zh-touru",
+      "hanzi": "投入",
+      "pinyin": "tóurù",
+      "hanViet": "đầu nhập",
+      "vi": "đầu tư, dồn vào",
+      "en": "to invest; devoted",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公司投入了很多资金。",
+          "pinyin": "Gōngsī tóurù le hěn duō zījīn.",
+          "vi": "Công ty đổ nhiều vốn.",
+          "en": "The company invested heavily."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jiaoyi",
+      "conceptId": "zh-jiaoyi",
+      "hanzi": "交易",
+      "pinyin": "jiāoyì",
+      "hanViet": "giao dịch",
+      "vi": "giao dịch",
+      "en": "transaction",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这笔交易很顺利。",
+          "pinyin": "Zhè bǐ jiāoyì hěn shùnlì.",
+          "vi": "Giao dịch này thuận lợi.",
+          "en": "The deal went smoothly."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.hetong",
+      "conceptId": "zh-hetong",
+      "hanzi": "合同",
+      "pinyin": "hétong",
+      "hanViet": "hợp đồng",
+      "vi": "hợp đồng",
+      "en": "contract",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "签合同以前要看清楚。",
+          "pinyin": "Qiān hétong yǐqián yào kàn qīngchu.",
+          "vi": "Ký hợp đồng phải đọc kỹ.",
+          "en": "Read carefully before signing a contract."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.xieyi",
+      "conceptId": "zh-xieyi",
+      "hanzi": "协议",
+      "pinyin": "xiéyì",
+      "hanViet": "hiệp nghị",
+      "vi": "thỏa thuận",
+      "en": "agreement",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "双方达成了协议。",
+          "pinyin": "Shuāngfāng dáchéng le xiéyì.",
+          "vi": "Hai bên đạt được thỏa thuận.",
+          "en": "The two sides reached agreement."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.qian-4",
+      "conceptId": "zh-qian-4",
+      "hanzi": "签",
+      "pinyin": "qiān",
+      "hanViet": "thiêm",
+      "vi": "ký",
+      "en": "to sign",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请在这里签一下。",
+          "pinyin": "Qǐng zài zhèlǐ qiān yí xià.",
+          "vi": "Xin ký vào đây.",
+          "en": "Please sign here."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.qianding",
+      "conceptId": "zh-qianding",
+      "hanzi": "签订",
+      "pinyin": "qiāndìng",
+      "hanViet": "thiêm đính",
+      "vi": "ký kết",
+      "en": "to sign (a treaty, contract)",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "两家公司签订了合同。",
+          "pinyin": "Liǎng jiā gōngsī qiāndìng le hétong.",
+          "vi": "Hai công ty ký hợp đồng.",
+          "en": "The two firms signed a contract."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.qianming",
+      "conceptId": "zh-qianming",
+      "hanzi": "签名",
+      "pinyin": "qiānmíng",
+      "hanViet": "thiêm danh",
+      "vi": "ký tên",
+      "en": "to sign one's name",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请在文件上签名。",
+          "pinyin": "Qǐng zài wénjiàn shàng qiānmíng.",
+          "vi": "Xin ký tên vào văn bản.",
+          "en": "Please sign the document."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.qianzi",
+      "conceptId": "zh-qianzi",
+      "hanzi": "签字",
+      "pinyin": "qiānzì",
+      "hanViet": "thiêm tự",
+      "vi": "ký",
+      "en": "to sign",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "经理还没签字。",
+          "pinyin": "Jīnglǐ hái méi qiānzì.",
+          "vi": "Giám đốc chưa ký.",
+          "en": "The manager hasn't signed yet."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tanhua",
+      "conceptId": "zh-tanhua",
+      "hanzi": "谈话",
+      "pinyin": "tánhuà",
+      "hanViet": "đàm thoại",
+      "vi": "trò chuyện",
+      "en": "conversation",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "经理找我谈话。",
+          "pinyin": "Jīnglǐ zhǎo wǒ tánhuà.",
+          "vi": "Giám đốc gọi tôi nói chuyện.",
+          "en": "The manager called me in for a talk."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.hezuo",
+      "conceptId": "zh-hezuo",
+      "hanzi": "合作",
+      "pinyin": "hézuò",
+      "hanViet": "hợp tác",
+      "vi": "hợp tác",
+      "en": "to cooperate",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "希望我们有机会合作。",
+          "pinyin": "Xīwàng wǒmen yǒujī huì hézuò.",
+          "vi": "Mong có dịp hợp tác.",
+          "en": "I hope we can work together."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.huo-5",
+      "conceptId": "zh-huo-5",
+      "hanzi": "伙",
+      "pinyin": "huǒ",
+      "hanViet": "hỏa",
+      "vi": "bọn, nhóm",
+      "en": "group (of people)",
+      "pos": "measure",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "门口来了一伙人。",
+          "pinyin": "Ménkǒu lái le yì huǒ rén.",
+          "vi": "Ngoài cửa có một nhóm người.",
+          "en": "A group of people turned up at the door."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.huoban",
+      "conceptId": "zh-huoban",
+      "hanzi": "伙伴",
+      "pinyin": "huǒbàn",
+      "hanViet": "hỏa bạn",
+      "vi": "đối tác, bạn đồng hành",
+      "en": "partner",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他是我们的合作伙伴。",
+          "pinyin": "Tā shì wǒmen de hézuò huǒbàn.",
+          "vi": "Anh ấy là đối tác của chúng tôi.",
+          "en": "He is our business partner."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.kehu",
+      "conceptId": "zh-kehu",
+      "hanzi": "客户",
+      "pinyin": "kèhù",
+      "hanViet": "khách hộ",
+      "vi": "khách hàng",
+      "en": "client",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我下午要见一位客户。",
+          "pinyin": "Wǒ xiàwǔ yào jiàn yí wèi kèhù.",
+          "vi": "Chiều tôi gặp một khách hàng.",
+          "en": "I'm seeing a client this afternoon."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zongbu",
+      "conceptId": "zh-zongbu",
+      "hanzi": "总部",
+      "pinyin": "zǒngbù",
+      "hanViet": "tổng bộ",
+      "vi": "trụ sở chính",
+      "en": "headquarters",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公司总部在上海。",
+          "pinyin": "Gōngsī zǒngbù zài shàng hǎi.",
+          "vi": "Trụ sở công ty ở Thượng Hải.",
+          "en": "The head office is in Shanghai."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.sheli",
+      "conceptId": "zh-sheli",
+      "hanzi": "设立",
+      "pinyin": "shèlì",
+      "hanViet": "thiết lập",
+      "vi": "lập ra",
+      "en": "to set up",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公司在南方设立了新工厂。",
+          "pinyin": "Gōngsī zài nánfāng shèlì le xīn gōngchǎng.",
+          "vi": "Công ty lập nhà máy mới ở miền Nam.",
+          "en": "The firm set up a new plant in the south."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chengli",
+      "conceptId": "zh-chengli",
+      "hanzi": "成立",
+      "pinyin": "chénglì",
+      "hanViet": "thành lập",
+      "vi": "thành lập",
+      "en": "to found",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公司是去年成立的。",
+          "pinyin": "Gōngsī shì qùnián chénglì de.",
+          "vi": "Công ty thành lập năm ngoái.",
+          "en": "The company was founded last year."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.kaiye",
+      "conceptId": "zh-kaiye",
+      "hanzi": "开业",
+      "pinyin": "kāiyè",
+      "hanViet": "khai nghiệp",
+      "vi": "khai trương",
+      "en": "to open for business",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "那家饭店今天开业。",
+          "pinyin": "Nà jiā fàndiàn jīntiān kāiyè.",
+          "vi": "Nhà hàng đó hôm nay khai trương.",
+          "en": "That restaurant opens today."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jingying",
+      "conceptId": "zh-jingying",
+      "hanzi": "经营",
+      "pinyin": "jīngyíng",
+      "hanViet": "kinh doanh",
+      "vi": "kinh doanh",
+      "en": "to run, operate",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们经营一家小书店。",
+          "pinyin": "Tāmen jīngyíng yì jiā xiǎo shūdiàn.",
+          "vi": "Họ kinh doanh một hiệu sách nhỏ.",
+          "en": "They run a small bookshop."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yingye",
+      "conceptId": "zh-yingye",
+      "hanzi": "营业",
+      "pinyin": "yíngyè",
+      "hanViet": "doanh nghiệp",
+      "vi": "mở cửa bán hàng",
+      "en": "to do business",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "超市每天营业到十点。",
+          "pinyin": "Chāoshì měi tiān yíngyè dào shí diǎn.",
+          "vi": "Siêu thị mở đến mười giờ.",
+          "en": "The supermarket is open till ten."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chanpin",
+      "conceptId": "zh-chanpin",
+      "hanzi": "产品",
+      "pinyin": "chǎnpǐn",
+      "hanViet": "sản phẩm",
+      "vi": "sản phẩm",
+      "en": "product",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们的产品质量很好。",
+          "pinyin": "Wǒmen de chǎnpǐn zhìliàng hěn hǎo.",
+          "vi": "Sản phẩm chúng tôi chất lượng tốt.",
+          "en": "Our products are of good quality."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.chanliang",
+      "conceptId": "zh-chanliang",
+      "hanzi": "产量",
+      "pinyin": "chǎnliàng",
+      "hanViet": "sản lượng",
+      "vi": "sản lượng",
+      "en": "output",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今年的粮食产量很高。",
+          "pinyin": "Jīnnián de liángshi chǎnliàng hěn gāo.",
+          "vi": "Năm nay sản lượng lương thực cao.",
+          "en": "This year's grain output is high."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.guimo",
+      "conceptId": "zh-guimo",
+      "hanzi": "规模",
+      "pinyin": "guīmó",
+      "hanViet": "quy mô",
+      "vi": "quy mô",
+      "en": "scale",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "公司的规模越来越大。",
+          "pinyin": "Gōngsī de guīmó yuèláiyuè dà.",
+          "vi": "Quy mô công ty ngày càng lớn.",
+          "en": "The company keeps growing."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.kuoda",
+      "conceptId": "zh-kuoda",
+      "hanzi": "扩大",
+      "pinyin": "kuòdà",
+      "hanViet": "khoách đại",
+      "vi": "mở rộng",
+      "en": "to expand",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他们打算扩大市场。",
+          "pinyin": "Tāmen dǎsuàn kuòdà shìchǎng.",
+          "vi": "Họ định mở rộng thị trường.",
+          "en": "They plan to expand their market."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.lingxian",
+      "conceptId": "zh-lingxian",
+      "hanzi": "领先",
+      "pinyin": "lǐngxiān",
+      "hanViet": "lĩnh tiên",
+      "vi": "dẫn đầu",
+      "en": "to be in the lead",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这家企业的技术很领先。",
+          "pinyin": "Zhè jiā qǐyè de jìshù hěn lǐngxiān.",
+          "vi": "Công nghệ doanh nghiệp này dẫn đầu.",
+          "en": "This firm leads in technology."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jingzhengli",
+      "conceptId": "zh-jingzhengli",
+      "hanzi": "竞争力",
+      "pinyin": "jìngzhēnglì",
+      "hanViet": "cạnh tranh lực",
+      "vi": "sức cạnh tranh",
+      "en": "competitiveness",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "提高产品的竞争力很重要。",
+          "pinyin": "Tígāo chǎnpǐn de jìngzhēnglì hěn zhòngyào.",
+          "vi": "Nâng sức cạnh tranh sản phẩm rất quan trọng.",
+          "en": "Making products more competitive matters."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.gongxian",
+      "conceptId": "zh-gongxian",
+      "hanzi": "贡献",
+      "pinyin": "gòngxiàn",
+      "hanViet": "cống hiến",
+      "vi": "đóng góp",
+      "en": "contribution",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他为公司作出了很大贡献。",
+          "pinyin": "Tā wèi gōngsī zuòchū le hěn dà gòngxiàn.",
+          "vi": "Anh đóng góp lớn cho công ty.",
+          "en": "He made a big contribution to the firm."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.fengxian",
+      "conceptId": "zh-fengxian",
+      "hanzi": "风险",
+      "pinyin": "fēngxiǎn",
+      "hanViet": "phong hiểm",
+      "vi": "rủi ro",
+      "en": "risk",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "做生意总会有风险。",
+          "pinyin": "Zuòshēngyì zǒng huì yǒu fēngxiǎn.",
+          "vi": "Làm ăn luôn có rủi ro.",
+          "en": "Business always carries risk."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.sunshi",
+      "conceptId": "zh-sunshi",
+      "hanzi": "损失",
+      "pinyin": "sǔnshī",
+      "hanViet": "tổn thất",
+      "vi": "tổn thất",
+      "en": "loss",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这次公司的损失很大。",
+          "pinyin": "Zhè cì gōngsī de sǔnshī hěn dà.",
+          "vi": "Lần này công ty thiệt hại lớn.",
+          "en": "The company suffered a big loss."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.kui",
+      "conceptId": "zh-kui",
+      "hanzi": "亏",
+      "pinyin": "kuī",
+      "hanViet": "khuy",
+      "vi": "lỗ, thiệt",
+      "en": "to lose (money)",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这笔生意我们亏了。",
+          "pinyin": "Zhè bǐ shēngyì wǒmen kuī le.",
+          "vi": "Phi vụ này ta lỗ.",
+          "en": "We lost money on this deal."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.huilu",
+      "conceptId": "zh-huilu",
+      "hanzi": "汇率",
+      "pinyin": "huìlǜ",
+      "hanViet": "hối suất",
+      "vi": "tỷ giá",
+      "en": "exchange rate",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "最近汇率变化很大。",
+          "pinyin": "Zuìjìn huìlǜ biànhuà hěn dà.",
+          "vi": "Dạo này tỷ giá biến động mạnh.",
+          "en": "The exchange rate has swung lately."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shui-3",
+      "conceptId": "zh-shui-3",
+      "hanzi": "税",
+      "pinyin": "shuì",
+      "hanViet": "thuế",
+      "vi": "thuế",
+      "en": "tax",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "收入高要多交税。",
+          "pinyin": "Shōurù gāo yào duō jiāo shuì.",
+          "vi": "Thu nhập cao nộp thuế nhiều.",
+          "en": "Higher earners pay more tax."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.fanrong",
+      "conceptId": "zh-fanrong",
+      "hanzi": "繁荣",
+      "pinyin": "fánróng",
+      "hanViet": "phồn vinh",
+      "vi": "phồn vinh",
+      "en": "prosperous",
+      "pos": "adjective",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个城市越来越繁荣。",
+          "pinyin": "Zhè ge chéngshì yuèláiyuè fánróng.",
+          "vi": "Thành phố ngày càng phồn thịnh.",
+          "en": "The city is growing ever more prosperous."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk5.g.zai-xia",
+      "title": {
+        "vi": "在…下",
+        "en": "under"
+      },
+      "pattern": "在 + 名词(帮助/影响/情况) + 下",
+      "explain": {
+        "vi": "\"Dưới sự…, trong điều kiện…\".",
+        "en": "Under, with."
+      },
+      "examples": [
+        {
+          "text": "在大家的帮助下，公司成立了。",
+          "pinyin": "Zài dàjiā de bāngzhù xià, gōngsī chénglì le.",
+          "vi": "Nhờ mọi người giúp, công ty ra đời.",
+          "en": "With everyone's help the company was founded."
+        },
+        {
+          "text": "在这种情况下，我们不能投入太多。",
+          "pinyin": "Zài zhè zhǒng qíngkuàng xià, wǒmen bù néng tóurù tài duō.",
+          "vi": "Trong tình hình này không thể đầu tư nhiều.",
+          "en": "In these circumstances we cannot invest much."
+        },
+        {
+          "text": "在他的影响下，我开始创业。",
+          "pinyin": "Zài tā de yǐngxiǎng xià, wǒ kāishǐ chuàngyè.",
+          "vi": "Chịu ảnh hưởng của anh, tôi khởi nghiệp.",
+          "en": "Under his influence I started a business."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "在老师的帮助",
+          "after": "，我进步很快。",
+          "answer": "下",
+          "options": [
+            "下",
+            "上",
+            "里"
+          ],
+          "vi": "Nhờ thầy giúp tôi tiến bộ nhanh.",
+          "en": "With the teacher's help I improved fast."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "这种情况下，只好放弃。",
+          "answer": "在",
+          "options": [
+            "在",
+            "从",
+            "对"
+          ],
+          "vi": "Tình thế này đành bỏ.",
+          "en": "In this situation we had to give up."
+        },
+        {
+          "type": "cloze",
+          "before": "在经理的",
+          "after": "下，计划通过了。",
+          "answer": "支持",
+          "options": [
+            "支持",
+            "支付",
+            "支配的"
+          ],
+          "vi": "Được giám đốc ủng hộ, kế hoạch thông qua.",
+          "en": "With the manager's backing, the plan passed."
+        },
+        {
+          "type": "order",
+          "text": "在大家的努力下，问题解决了。",
+          "vi": "Nhờ mọi người cố gắng, vấn đề đã xong.",
+          "en": "Through everyone's efforts the problem was solved."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.yi-wei-zhu",
+      "title": {
+        "vi": "以…为主",
+        "en": "mainly"
+      },
+      "pattern": "以 + N + 为主",
+      "explain": {
+        "vi": "\"Lấy… làm chính\".",
+        "en": "With … as the main thing."
+      },
+      "examples": [
+        {
+          "text": "这个地区以农业为主。",
+          "pinyin": "Zhè ge dìqū yǐ nóngyè wéizhǔ.",
+          "vi": "Vùng này chủ yếu làm nông.",
+          "en": "The area is mainly agricultural."
+        },
+        {
+          "text": "公司的客户以年轻人为主。",
+          "pinyin": "Gōngsī de kèhù yǐ niánqīng rénwéi zhǔ.",
+          "vi": "Khách công ty chủ yếu là người trẻ.",
+          "en": "The clients are mostly young."
+        },
+        {
+          "text": "我们的产品以出口为主。",
+          "pinyin": "Wǒmen de chǎnpǐn yǐ chūkǒu wéizhǔ.",
+          "vi": "Sản phẩm chủ yếu xuất khẩu.",
+          "en": "Our products are mainly exported."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "这家饭店",
+          "after": "海鲜为主。",
+          "answer": "以",
+          "options": [
+            "以",
+            "用于",
+            "把"
+          ],
+          "vi": "Nhà hàng này chuyên hải sản.",
+          "en": "This restaurant serves mainly seafood."
+        },
+        {
+          "type": "cloze",
+          "before": "当地经济以旅游",
+          "after": "主。",
+          "answer": "为",
+          "options": [
+            "为",
+            "做了",
+            "当成"
+          ],
+          "vi": "Kinh tế địa phương dựa vào du lịch.",
+          "en": "The local economy rests on tourism."
+        },
+        {
+          "type": "cloze",
+          "before": "会议内容以讨论成本",
+          "after": "。",
+          "answer": "为主",
+          "options": [
+            "为主",
+            "主要的",
+            "作主"
+          ],
+          "vi": "Họp chủ yếu bàn chi phí.",
+          "en": "The meeting was mainly about costs."
+        },
+        {
+          "type": "order",
+          "text": "这个班以外国学生为主。",
+          "vi": "Lớp này chủ yếu là học sinh nước ngoài.",
+          "en": "This class is mostly foreign students."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.cong-er2",
+      "title": {
+        "vi": "从而",
+        "en": "thereby"
+      },
+      "pattern": "方法，从而 + 结果",
+      "explain": {
+        "vi": "\"Từ đó, nhờ vậy\".",
+        "en": "And thus."
+      },
+      "examples": [
+        {
+          "text": "我们改进了技术，从而降低了成本。",
+          "pinyin": "Wǒmen gǎijìn le jìshù, cóng’ér jiàngdī le chéngběn.",
+          "vi": "Cải tiến kỹ thuật, nhờ đó giảm chi phí.",
+          "en": "We improved the technology and thereby cut costs."
+        },
+        {
+          "text": "公司扩大了规模，从而增加了利润。",
+          "pinyin": "Gōngsī kuòdà le guīmó, cóng’ér zēngjiā le lìrùn.",
+          "vi": "Công ty mở rộng, từ đó tăng lãi.",
+          "en": "The firm grew and so raised profits."
+        },
+        {
+          "text": "他每天练习，从而提高了水平。",
+          "pinyin": "Tā měi tiān liànxí, cóng’ér tígāo le shuǐpíng.",
+          "vi": "Anh luyện hằng ngày, nhờ vậy nâng trình độ.",
+          "en": "He practised daily and thus improved."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "他们改进服务，",
+          "after": "吸引了更多客户。",
+          "answer": "从而",
+          "options": [
+            "从而",
+            "反而",
+            "然而"
+          ],
+          "vi": "Họ cải thiện dịch vụ, nhờ đó hút thêm khách.",
+          "en": "They improved service and thereby drew more clients."
+        },
+        {
+          "type": "cloze",
+          "before": "增加投入，从而",
+          "after": "生产。",
+          "answer": "扩大",
+          "options": [
+            "扩大",
+            "广大",
+            "大扩"
+          ],
+          "vi": "Tăng đầu tư để mở rộng sản xuất.",
+          "en": "Invest more and thereby expand production."
+        },
+        {
+          "type": "cloze",
+          "before": "节约时间，从而",
+          "after": "效率。",
+          "answer": "提高",
+          "options": [
+            "提高",
+            "提前",
+            "提出"
+          ],
+          "vi": "Tiết kiệm giờ, nhờ đó tăng hiệu suất.",
+          "en": "Save time and so raise efficiency."
+        },
+        {
+          "type": "order",
+          "text": "大家一起合作，从而完成了任务。",
+          "vi": "Cùng hợp tác, nhờ vậy xong nhiệm vụ.",
+          "en": "By working together they completed the task."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk5.r.shudian",
+      "title": {
+        "vi": "一家小书店",
+        "en": "A small bookshop"
+      },
+      "lines": [
+        {
+          "text": "王明和一个伙伴经营一家小书店。",
+          "pinyin": "Wáng míng hé yí gè huǒbàn jīngyíng yì jiā xiǎo shūdiàn.",
+          "vi": "Vương Minh và một người bạn kinh doanh hiệu sách nhỏ.",
+          "en": "Wang Ming runs a small bookshop with a partner."
+        },
+        {
+          "text": "开业第一年，由于成本高，他们亏了不少钱。",
+          "pinyin": "Kāiyè dìyī nián, yóuyú chéngběn gāo, tāmen kuī le bùshǎo qián.",
+          "vi": "Năm đầu khai trương, do chi phí cao họ lỗ khá nhiều.",
+          "en": "In the first year high costs lost them a lot of money."
+        },
+        {
+          "text": "后来他们在书店里卖咖啡，从而吸引了很多年轻人。",
+          "pinyin": "Hòulái tāmen zài shūdiàn lǐ mài kāfēi, cóng’ér xīyǐn le hěn duōnián qīng rén.",
+          "vi": "Sau họ bán cà phê trong tiệm, nhờ đó thu hút nhiều bạn trẻ.",
+          "en": "Later they sold coffee in the shop and so drew many young people."
+        },
+        {
+          "text": "现在书店的利润越来越高。",
+          "pinyin": "Xiànzài shūdiàn de lìrùn yuèláiyuè gāo.",
+          "vi": "Giờ lãi ngày càng cao.",
+          "en": "Now profits keep rising."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Vì sao năm đầu lỗ?",
+            "en": "Why the first-year loss?"
+          },
+          "options": [
+            {
+              "vi": "Chi phí cao",
+              "en": "High costs"
+            },
+            {
+              "vi": "Không có sách",
+              "en": "No books"
+            },
+            {
+              "vi": "Đóng cửa",
+              "en": "It was closed"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Họ làm gì để thu hút khách?",
+            "en": "What drew customers?"
+          },
+          "options": [
+            {
+              "vi": "Bán cà phê",
+              "en": "Selling coffee"
+            },
+            {
+              "vi": "Giảm một nửa giá sách",
+              "en": "Half-price books"
+            },
+            {
+              "vi": "Chuyển nhà",
+              "en": "Moving"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

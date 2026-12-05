@@ -1,0 +1,1194 @@
+{
+  "id": "zh.hsk5.u03",
+  "lang": "zh",
+  "level": 5,
+  "unit": 3,
+  "title": {
+    "vi": "Sức khỏe và y tế",
+    "en": "Health and medicine"
+  },
+  "words": [
+    {
+      "id": "zh.hsk5.bingfang",
+      "conceptId": "zh-bingfang",
+      "hanzi": "病房",
+      "pinyin": "bìngfáng",
+      "hanViet": "bệnh phòng",
+      "vi": "phòng bệnh",
+      "en": "ward",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "病房里很安静。",
+          "pinyin": "Bìngfáng lǐ hěn ānjìng.",
+          "vi": "Phòng bệnh rất yên tĩnh.",
+          "en": "The ward is quiet."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.bingqing",
+      "conceptId": "zh-bingqing",
+      "hanzi": "病情",
+      "pinyin": "bìngqíng",
+      "hanViet": "bệnh tình",
+      "vi": "bệnh tình",
+      "en": "patient's condition",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的病情好转了。",
+          "pinyin": "Tā de bìngqíng hǎozhuǎn le.",
+          "vi": "Bệnh tình ông ấy đã đỡ.",
+          "en": "His condition has improved."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.haozhuan",
+      "conceptId": "zh-haozhuan",
+      "hanzi": "好转",
+      "pinyin": "hǎozhuǎn",
+      "hanViet": "hảo chuyển",
+      "vi": "chuyển biến tốt",
+      "en": "to take a turn for the better",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "天气开始好转。",
+          "pinyin": "Tiānqì kāishǐ hǎozhuǎn.",
+          "vi": "Thời tiết bắt đầu khá lên.",
+          "en": "The weather is improving."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jizhen",
+      "conceptId": "zh-jizhen",
+      "hanzi": "急诊",
+      "pinyin": "jízhěn",
+      "hanViet": "cấp chẩn",
+      "vi": "cấp cứu",
+      "en": "emergency treatment",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "半夜他去看急诊。",
+          "pinyin": "Bànyè tā qù kàn jízhěn.",
+          "vi": "Nửa đêm anh ấy đi cấp cứu.",
+          "en": "He went to A&E in the middle of the night."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.menzhen",
+      "conceptId": "zh-menzhen",
+      "hanzi": "门诊",
+      "pinyin": "ménzhěn",
+      "hanViet": "môn chẩn",
+      "vi": "khám ngoại trú",
+      "en": "outpatient clinic",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "门诊今天不开。",
+          "pinyin": "Ménzhěn jīntiān bù kāi.",
+          "vi": "Phòng khám hôm nay nghỉ.",
+          "en": "The clinic is closed today."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.guahao",
+      "conceptId": "zh-guahao",
+      "hanzi": "挂号",
+      "pinyin": "guàhào",
+      "hanViet": "quải hiệu",
+      "vi": "đăng ký khám",
+      "en": "to register (at hospital)",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "看病要先挂号。",
+          "pinyin": "Kànbìng yào xiān guàhào.",
+          "vi": "Khám bệnh phải lấy số trước.",
+          "en": "You must register before seeing a doctor."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhenduan",
+      "conceptId": "zh-zhenduan",
+      "hanzi": "诊断",
+      "pinyin": "zhěnduàn",
+      "hanViet": "chẩn đoạn",
+      "vi": "chẩn đoán",
+      "en": "diagnosis",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "医生的诊断很准确。",
+          "pinyin": "Yīshēng de zhěnduàn hěn zhǔnquè.",
+          "vi": "Chẩn đoán của bác sĩ chính xác.",
+          "en": "The doctor's diagnosis was accurate."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhi-5",
+      "conceptId": "zh-zhi-5",
+      "hanzi": "治",
+      "pinyin": "zhì",
+      "hanViet": "trị",
+      "vi": "chữa",
+      "en": "to treat",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这种病能治好。",
+          "pinyin": "Zhè zhǒng bìng néng zhì hǎo.",
+          "vi": "Bệnh này chữa khỏi được.",
+          "en": "This illness can be cured."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhiliao",
+      "conceptId": "zh-zhiliao",
+      "hanzi": "治疗",
+      "pinyin": "zhìliáo",
+      "hanViet": "trị liệu",
+      "vi": "điều trị",
+      "en": "to treat; treatment",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他在医院接受治疗。",
+          "pinyin": "Tā zài yīyuàn jiēshòu zhìliáo.",
+          "vi": "Anh ấy đang điều trị ở viện.",
+          "en": "He's being treated in hospital."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shoushu",
+      "conceptId": "zh-shoushu",
+      "hanzi": "手术",
+      "pinyin": "shǒushù",
+      "hanViet": "thủ thuật",
+      "vi": "phẫu thuật",
+      "en": "operation",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "手术很成功。",
+          "pinyin": "Shǒushù hěn chénggōng.",
+          "vi": "Ca mổ thành công.",
+          "en": "The operation was a success."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yiliao",
+      "conceptId": "zh-yiliao",
+      "hanzi": "医疗",
+      "pinyin": "yīliáo",
+      "hanViet": "y liệu",
+      "vi": "y tế",
+      "en": "medical care",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这里的医疗条件很好。",
+          "pinyin": "Zhèlǐ de yīliáo tiáojiàn hěn hǎo.",
+          "vi": "Điều kiện y tế ở đây tốt.",
+          "en": "Medical care here is good."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yixue",
+      "conceptId": "zh-yixue",
+      "hanzi": "医学",
+      "pinyin": "yīxué",
+      "hanViet": "y học",
+      "vi": "y học",
+      "en": "medicine (science)",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她在大学学医学。",
+          "pinyin": "Tā zài dàxué xué yīxué.",
+          "vi": "Cô học y ở đại học.",
+          "en": "She studies medicine."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhongyi",
+      "conceptId": "zh-zhongyi",
+      "hanzi": "中医",
+      "pinyin": "zhōngyī",
+      "hanViet": "trung y",
+      "vi": "đông y",
+      "en": "Chinese medicine",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "很多老人相信中医。",
+          "pinyin": "Hěn duō lǎorén xiāngxìn zhōngyī.",
+          "vi": "Nhiều người già tin đông y.",
+          "en": "Many old people trust Chinese medicine."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhongyao-2",
+      "conceptId": "zh-zhongyao-2",
+      "hanzi": "中药",
+      "pinyin": "zhōngyào",
+      "hanViet": "trung dược",
+      "vi": "thuốc bắc",
+      "en": "Chinese herbal medicine",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "中药有点儿苦。",
+          "pinyin": "Zhōngyào yǒudiǎn’er kǔ.",
+          "vi": "Thuốc bắc hơi đắng.",
+          "en": "Chinese medicine is rather bitter."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yaopin",
+      "conceptId": "zh-yaopin",
+      "hanzi": "药品",
+      "pinyin": "yàopǐn",
+      "hanViet": "dược phẩm",
+      "vi": "dược phẩm",
+      "en": "medicines",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这些药品要放好。",
+          "pinyin": "Zhèxiē yàopǐn yào fàng hǎo.",
+          "vi": "Thuốc này phải cất kỹ.",
+          "en": "Store these medicines properly."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yaowu",
+      "conceptId": "zh-yaowu",
+      "hanzi": "药物",
+      "pinyin": "yàowù",
+      "hanViet": "dược vật",
+      "vi": "thuốc",
+      "en": "drug",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "不要乱用药物。",
+          "pinyin": "Búyào luàn yòng yàowù.",
+          "vi": "Đừng dùng thuốc bừa.",
+          "en": "Don't misuse drugs."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jixu-2",
+      "conceptId": "zh-jixu-2",
+      "hanzi": "急需",
+      "pinyin": "jíxū",
+      "hanViet": "cấp nhu",
+      "vi": "cần gấp",
+      "en": "to need urgently",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "病人急需用血。",
+          "pinyin": "Bìngrén jíxū yòng xuè.",
+          "vi": "Bệnh nhân cần máu gấp.",
+          "en": "The patient urgently needs blood."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.qiangjiu",
+      "conceptId": "zh-qiangjiu",
+      "hanzi": "抢救",
+      "pinyin": "qiǎngjiù",
+      "hanViet": "thưởng cứu",
+      "vi": "cấp cứu, cứu chữa",
+      "en": "to rescue, give first aid",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "医生正在抢救病人。",
+          "pinyin": "Yīshēng zhèngzài qiǎngjiù bìngrén.",
+          "vi": "Bác sĩ đang cấp cứu bệnh nhân.",
+          "en": "Doctors are trying to save the patient."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jiu-6",
+      "conceptId": "zh-jiu-6",
+      "hanzi": "救",
+      "pinyin": "jiù",
+      "hanViet": "cứu",
+      "vi": "cứu",
+      "en": "to save",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他跳进河里救人。",
+          "pinyin": "Tā tiào jìn hé lǐ jiù rén.",
+          "vi": "Anh nhảy xuống sông cứu người.",
+          "en": "He jumped in to save someone."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jiuhuche",
+      "conceptId": "zh-jiuhuche",
+      "hanzi": "救护车",
+      "pinyin": "jiùhùchē",
+      "hanViet": "cứu hộ xa",
+      "vi": "xe cứu thương",
+      "en": "ambulance",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "快叫救护车！",
+          "pinyin": "Kuài jiào jiùhùchē!",
+          "vi": "Gọi xe cứu thương mau!",
+          "en": "Call an ambulance!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jibing",
+      "conceptId": "zh-jibing",
+      "hanzi": "疾病",
+      "pinyin": "jíbìng",
+      "hanViet": "tật bệnh",
+      "vi": "bệnh tật",
+      "en": "disease",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "运动可以预防很多疾病。",
+          "pinyin": "Yùndòng kěyǐ yùfáng hěn duō jíbìng.",
+          "vi": "Vận động phòng được nhiều bệnh.",
+          "en": "Exercise prevents many diseases."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.liugan",
+      "conceptId": "zh-liugan",
+      "hanzi": "流感",
+      "pinyin": "liúgǎn",
+      "hanViet": "lưu cảm",
+      "vi": "cúm",
+      "en": "flu",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "最近流感很厉害。",
+          "pinyin": "Zuìjìn liúgǎn hěn lìhai.",
+          "vi": "Dạo này cúm hoành hành.",
+          "en": "Flu is bad lately."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.zhaoliang",
+      "conceptId": "zh-zhaoliang",
+      "hanzi": "着凉",
+      "pinyin": "zháoliáng",
+      "hanViet": "trước lương",
+      "vi": "bị cảm lạnh",
+      "en": "to catch a chill",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "多穿点儿，别着凉了。",
+          "pinyin": "Duō chuān diǎn ér, bié zháoliáng le.",
+          "vi": "Mặc thêm vào, kẻo cảm lạnh.",
+          "en": "Wrap up or you'll catch a chill."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.guomin",
+      "conceptId": "zh-guomin",
+      "hanzi": "过敏",
+      "pinyin": "guòmǐn",
+      "hanViet": "quá mẫn",
+      "vi": "dị ứng",
+      "en": "allergy; to be allergic",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我对海鲜过敏。",
+          "pinyin": "Wǒ duì hǎixiān guòmǐn.",
+          "vi": "Tôi dị ứng hải sản.",
+          "en": "I'm allergic to seafood."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shang-2",
+      "conceptId": "zh-shang-2",
+      "hanzi": "伤",
+      "pinyin": "shāng",
+      "hanViet": "thương",
+      "vi": "vết thương; làm bị thương",
+      "en": "injury; to injure",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的腿受伤了。",
+          "pinyin": "Tā de tuǐ shòushāng le.",
+          "vi": "Chân anh ấy bị thương.",
+          "en": "His leg is injured."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shanghai",
+      "conceptId": "zh-shanghai",
+      "hanzi": "伤害",
+      "pinyin": "shānghài",
+      "hanViet": "thương hại",
+      "vi": "làm tổn hại",
+      "en": "to harm",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "抽烟伤害身体。",
+          "pinyin": "Chōuyān shānghài shēntǐ.",
+          "vi": "Hút thuốc hại người.",
+          "en": "Smoking harms your health."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.huxi",
+      "conceptId": "zh-huxi",
+      "hanzi": "呼吸",
+      "pinyin": "hūxī",
+      "hanViet": "hô hấp",
+      "vi": "hít thở",
+      "en": "to breathe",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请深呼吸。",
+          "pinyin": "Qǐng shēn hūxī.",
+          "vi": "Hãy hít sâu.",
+          "en": "Take a deep breath."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shuimian",
+      "conceptId": "zh-shuimian",
+      "hanzi": "睡眠",
+      "pinyin": "shuìmián",
+      "hanViet": "thuỵ miên",
+      "vi": "giấc ngủ",
+      "en": "sleep",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "睡眠不足对身体不好。",
+          "pinyin": "Shuìmián bùzú duì shēntǐ bù hǎo.",
+          "vi": "Thiếu ngủ hại sức khỏe.",
+          "en": "Lack of sleep is bad for you."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shimian",
+      "conceptId": "zh-shimian",
+      "hanzi": "失眠",
+      "pinyin": "shīmián",
+      "hanViet": "thất miên",
+      "vi": "mất ngủ",
+      "en": "insomnia",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我昨晚失眠了。",
+          "pinyin": "Wǒ zuó wǎn shīmián le.",
+          "vi": "Đêm qua tôi mất ngủ.",
+          "en": "I couldn't sleep last night."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.aoye",
+      "conceptId": "zh-aoye",
+      "hanzi": "熬夜",
+      "pinyin": "áoyè",
+      "hanViet": "ngao dạ",
+      "vi": "thức khuya",
+      "en": "to stay up late",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "经常熬夜容易生病。",
+          "pinyin": "Jīngcháng áoyè róngyì shēngbìng.",
+          "vi": "Thức khuya hoài dễ ốm.",
+          "en": "Staying up late makes you ill."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yingyang",
+      "conceptId": "zh-yingyang",
+      "hanzi": "营养",
+      "pinyin": "yíngyǎng",
+      "hanViet": "dinh dưỡng",
+      "vi": "dinh dưỡng",
+      "en": "nutrition",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "牛奶很有营养。",
+          "pinyin": "Niúnǎi hěn yǒu yíngyǎng.",
+          "vi": "Sữa rất bổ.",
+          "en": "Milk is nutritious."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jianfei",
+      "conceptId": "zh-jianfei",
+      "hanzi": "减肥",
+      "pinyin": "jiǎnféi",
+      "hanViet": "giảm phì",
+      "vi": "giảm cân",
+      "en": "to lose weight",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她为了减肥不吃晚饭。",
+          "pinyin": "Tā wèile jiǎnféi bù chī wǎnfàn.",
+          "vi": "Cô ấy bỏ bữa tối để giảm cân.",
+          "en": "She skips dinner to lose weight."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.reliang",
+      "conceptId": "zh-reliang",
+      "hanzi": "热量",
+      "pinyin": "rèliàng",
+      "hanViet": "nhiệt lượng",
+      "vi": "năng lượng, calo",
+      "en": "calories",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "蛋糕的热量很高。",
+          "pinyin": "Dàngāo de rèliàng hěn gāo.",
+          "vi": "Bánh kem nhiều calo.",
+          "en": "Cake is high in calories."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.wei-4",
+      "conceptId": "zh-wei-4",
+      "hanzi": "胃",
+      "pinyin": "wèi",
+      "hanViet": "vị",
+      "vi": "dạ dày",
+      "en": "stomach",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的胃不太好。",
+          "pinyin": "Tā de wèi bútài hǎo.",
+          "vi": "Dạ dày anh ấy yếu.",
+          "en": "He has a weak stomach."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jirou",
+      "conceptId": "zh-jirou",
+      "hanzi": "肌肉",
+      "pinyin": "jīròu",
+      "hanViet": "cơ nhục",
+      "vi": "cơ bắp",
+      "en": "muscle",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "运动以后肌肉很疼。",
+          "pinyin": "Yùndòng yǐhòu jīròu hěn téng.",
+          "vi": "Tập xong đau cơ.",
+          "en": "My muscles ache after exercise."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yao-3",
+      "conceptId": "zh-yao-3",
+      "hanzi": "腰",
+      "pinyin": "yāo",
+      "hanViet": "yêu",
+      "vi": "eo, lưng dưới",
+      "en": "waist, lower back",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "坐久了腰疼。",
+          "pinyin": "Zuò jiǔ le yāo téng.",
+          "vi": "Ngồi lâu đau lưng.",
+          "en": "Sitting too long hurts my back."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.yachi",
+      "conceptId": "zh-yachi",
+      "hanzi": "牙齿",
+      "pinyin": "yáchǐ",
+      "hanViet": "nha xỉ",
+      "vi": "răng",
+      "en": "teeth",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "要好好保护牙齿。",
+          "pinyin": "Yàohǎo hǎo bǎohù yáchǐ.",
+          "vi": "Phải giữ gìn răng.",
+          "en": "Look after your teeth."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shouzhi",
+      "conceptId": "zh-shouzhi",
+      "hanzi": "手指",
+      "pinyin": "shǒuzhǐ",
+      "hanViet": "thủ chỉ",
+      "vi": "ngón tay",
+      "en": "finger",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "切菜时别切到手指。",
+          "pinyin": "Qiè cài shí bié qiè dào shǒuzhǐ.",
+          "vi": "Thái rau đừng phạm vào tay.",
+          "en": "Don't cut your fingers."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.shencai",
+      "conceptId": "zh-shencai",
+      "hanzi": "身材",
+      "pinyin": "shēncái",
+      "hanViet": "thân tài",
+      "vi": "vóc dáng",
+      "en": "figure",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她的身材很好。",
+          "pinyin": "Tā de shēncái hěn hǎo.",
+          "vi": "Cô ấy dáng đẹp.",
+          "en": "She has a good figure."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.tili",
+      "conceptId": "zh-tili",
+      "hanzi": "体力",
+      "pinyin": "tǐlì",
+      "hanViet": "thể lực",
+      "vi": "thể lực",
+      "en": "physical strength",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "爬山需要很多体力。",
+          "pinyin": "Páshān xūyào hěn duō tǐlì.",
+          "vi": "Leo núi tốn sức.",
+          "en": "Climbing takes stamina."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.jingshen",
+      "conceptId": "zh-jingshen",
+      "hanzi": "精神",
+      "pinyin": "jīngshén",
+      "hanViet": "tinh thần",
+      "vi": "tinh thần; sức sống",
+      "en": "spirit; energy",
+      "pos": "noun",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "睡好了，人就有精神。",
+          "pinyin": "Shuì hǎo le, rén jiù yǒu jīngshén.",
+          "vi": "Ngủ đủ thì tỉnh táo.",
+          "en": "Sleep well and you feel lively."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.huifu-2",
+      "conceptId": "zh-huifu-2",
+      "hanzi": "恢复",
+      "pinyin": "huīfù",
+      "hanViet": "khôi phục",
+      "vi": "hồi phục",
+      "en": "to recover",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他的身体恢复得很快。",
+          "pinyin": "Tā de shēntǐ huīfù de hěn kuài.",
+          "vi": "Anh ấy hồi phục nhanh.",
+          "en": "He's recovering fast."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk5.huanjie",
+      "conceptId": "zh-huanjie",
+      "hanzi": "缓解",
+      "pinyin": "huǎnjiě",
+      "hanViet": "hoãn giải",
+      "vi": "làm dịu",
+      "en": "to relieve",
+      "pos": "verb",
+      "level": 5,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "听音乐可以缓解压力。",
+          "pinyin": "Tīng yīnyuè kěyǐ huǎnjiě yālì.",
+          "vi": "Nghe nhạc giảm căng thẳng.",
+          "en": "Music relieves stress."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk5.g.dui-guomin",
+      "title": {
+        "vi": "对…过敏 / 对…有害",
+        "en": "allergic to / harmful to"
+      },
+      "pattern": "对 + N + 过敏 / 有害 / 有益",
+      "explain": {
+        "vi": "对 nêu đối tượng chịu tác động.",
+        "en": "Dui marks what is affected."
+      },
+      "examples": [
+        {
+          "text": "我对花粉过敏。",
+          "pinyin": "Wǒ duì huā fěn guòmǐn.",
+          "vi": "Tôi dị ứng phấn hoa.",
+          "en": "I'm allergic to pollen."
+        },
+        {
+          "text": "熬夜对健康有害。",
+          "pinyin": "Áoyè duì jiànkāng yǒuhài.",
+          "vi": "Thức khuya có hại.",
+          "en": "Late nights harm your health."
+        },
+        {
+          "text": "散步对身体有益。",
+          "pinyin": "Sànbù duì shēntǐ yǒuyì.",
+          "vi": "Đi bộ có lợi cho cơ thể.",
+          "en": "Walking does you good."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "他",
+          "after": "牛奶过敏。",
+          "answer": "对",
+          "options": [
+            "对",
+            "给",
+            "向"
+          ],
+          "vi": "Anh dị ứng sữa.",
+          "en": "He's allergic to milk."
+        },
+        {
+          "type": "cloze",
+          "before": "抽烟对身体",
+          "after": "。",
+          "answer": "有害",
+          "options": [
+            "有害",
+            "伤害了",
+            "害怕"
+          ],
+          "vi": "Hút thuốc có hại.",
+          "en": "Smoking is harmful."
+        },
+        {
+          "type": "cloze",
+          "before": "适当运动对睡眠",
+          "after": "。",
+          "answer": "有益",
+          "options": [
+            "有益",
+            "有害地",
+            "好处"
+          ],
+          "vi": "Vận động vừa phải tốt cho giấc ngủ.",
+          "en": "Moderate exercise helps sleep."
+        },
+        {
+          "type": "order",
+          "text": "这种药对孩子有害。",
+          "vi": "Thuốc này có hại cho trẻ.",
+          "en": "This drug is harmful to children."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.yimian",
+      "title": {
+        "vi": "以免",
+        "en": "so as to avoid"
+      },
+      "pattern": "…，以免…",
+      "explain": {
+        "vi": "\"Để tránh, kẻo\": vế sau là điều không mong muốn.",
+        "en": "Lest; to avoid."
+      },
+      "examples": [
+        {
+          "text": "多穿点儿，以免着凉。",
+          "pinyin": "Duō chuān diǎn ér, yǐmiǎn zháoliáng.",
+          "vi": "Mặc thêm kẻo lạnh.",
+          "en": "Wrap up so you do not catch cold."
+        },
+        {
+          "text": "请早点儿出发，以免迟到。",
+          "pinyin": "Qǐng zǎo diǎn ér chūfā, yǐmiǎn chídào.",
+          "vi": "Đi sớm để khỏi trễ.",
+          "en": "Set off early to avoid being late."
+        },
+        {
+          "text": "药要放高一点儿，以免孩子拿到。",
+          "pinyin": "Yào yào fàng gāo yìdiǎn’ér, yǐmiǎn háizi nádào.",
+          "vi": "Để thuốc trên cao kẻo trẻ lấy.",
+          "en": "Keep medicine high so children cannot reach it."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "请记下来，",
+          "after": "忘记。",
+          "answer": "以免",
+          "options": [
+            "以免",
+            "以便于是",
+            "以及"
+          ],
+          "vi": "Ghi lại kẻo quên.",
+          "en": "Write it down so you do not forget."
+        },
+        {
+          "type": "cloze",
+          "before": "别吃太多，以免胃",
+          "after": "。",
+          "answer": "不舒服",
+          "options": [
+            "不舒服",
+            "很舒服",
+            "舒适"
+          ],
+          "vi": "Đừng ăn nhiều kẻo đau bụng.",
+          "en": "Don't overeat or your stomach will suffer."
+        },
+        {
+          "type": "cloze",
+          "before": "病人要休息，以免病情",
+          "after": "。",
+          "answer": "加重",
+          "options": [
+            "加重",
+            "好转",
+            "恢复"
+          ],
+          "vi": "Phải nghỉ kẻo bệnh nặng thêm.",
+          "en": "Rest so the illness does not get worse."
+        },
+        {
+          "type": "order",
+          "text": "开车慢一点儿，以免出事。",
+          "vi": "Lái chậm kẻo xảy ra chuyện.",
+          "en": "Drive slowly to avoid an accident."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk5.g.buru",
+      "title": {
+        "vi": "与其…不如…",
+        "en": "rather than"
+      },
+      "pattern": "与其 A，不如 B",
+      "explain": {
+        "vi": "\"Thà B còn hơn A\".",
+        "en": "B is better than A."
+      },
+      "examples": [
+        {
+          "text": "与其吃药，不如多锻炼。",
+          "pinyin": "Yǔqí chī yào, bùrú duō duànliàn.",
+          "vi": "Uống thuốc không bằng chăm tập.",
+          "en": "Better to exercise than to take pills."
+        },
+        {
+          "text": "与其在家躺着，不如出去走走。",
+          "pinyin": "Yǔqí zàijiā tǎng zhe, bùrú chūqù zǒu zǒu.",
+          "vi": "Nằm nhà không bằng ra ngoài đi dạo.",
+          "en": "Rather than lie at home, go for a walk."
+        },
+        {
+          "text": "与其担心，不如去检查一下。",
+          "pinyin": "Yǔqí dānxīn, bùrú qù jiǎnchá yí xià.",
+          "vi": "Lo không bằng đi khám.",
+          "en": "Rather than worry, get checked."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "熬夜，不如早点儿起床。",
+          "answer": "与其",
+          "options": [
+            "与其",
+            "因为",
+            "虽然"
+          ],
+          "vi": "Thức khuya không bằng dậy sớm.",
+          "en": "Better to rise early than stay up late."
+        },
+        {
+          "type": "cloze",
+          "before": "与其节食，",
+          "after": "运动。",
+          "answer": "不如",
+          "options": [
+            "不如",
+            "但是",
+            "所以"
+          ],
+          "vi": "Nhịn ăn không bằng vận động.",
+          "en": "Exercise beats dieting."
+        },
+        {
+          "type": "cloze",
+          "before": "与其等他，不如我们自己",
+          "after": "。",
+          "answer": "去",
+          "options": [
+            "去",
+            "去过了",
+            "不去过"
+          ],
+          "vi": "Đợi anh ấy không bằng ta tự đi.",
+          "en": "Rather than wait for him, let's go ourselves."
+        },
+        {
+          "type": "order",
+          "text": "与其生气，不如想想办法。",
+          "vi": "Giận không bằng nghĩ cách.",
+          "en": "Better to find a solution than get angry."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk5.r.aoye",
+      "title": {
+        "vi": "别再熬夜了",
+        "en": "Stop staying up late"
+      },
+      "lines": [
+        {
+          "text": "小李最近经常熬夜工作。",
+          "pinyin": "Xiǎo lǐ zuìjìn jīngcháng áoyè gōngzuò.",
+          "vi": "Dạo này Tiểu Lý hay thức khuya làm việc.",
+          "en": "Xiao Li has been working late into the night."
+        },
+        {
+          "text": "他睡眠不足，白天没有精神，胃也不舒服。",
+          "pinyin": "Tā shuìmián bùzú, báitiān méiyǒu jīngshén, wèi yě bù shūfu.",
+          "vi": "Anh thiếu ngủ, ban ngày uể oải, dạ dày cũng khó chịu.",
+          "en": "Short of sleep, he has no energy and his stomach is upset."
+        },
+        {
+          "text": "医生说，与其吃药，不如改变生活习惯。",
+          "pinyin": "Yīshēng shuō, yǔqí chī yào, bùrú gǎibiàn shēnghuó xíguàn.",
+          "vi": "Bác sĩ bảo uống thuốc không bằng đổi thói quen.",
+          "en": "The doctor said changing habits beats taking medicine."
+        },
+        {
+          "text": "一个月以后，他的身体慢慢恢复了。",
+          "pinyin": "Yí gè yuè yǐhòu, tā de shēntǐ mànmàn huīfù le.",
+          "vi": "Một tháng sau, sức khỏe anh dần hồi phục.",
+          "en": "A month later he had gradually recovered."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Vì sao Tiểu Lý mệt?",
+            "en": "Why was Xiao Li tired?"
+          },
+          "options": [
+            {
+              "vi": "Thức khuya, thiếu ngủ",
+              "en": "Late nights"
+            },
+            {
+              "vi": "Bị cúm",
+              "en": "Flu"
+            },
+            {
+              "vi": "Tập quá sức",
+              "en": "Too much exercise"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Bác sĩ khuyên gì?",
+            "en": "What did the doctor advise?"
+          },
+          "options": [
+            {
+              "vi": "Đổi thói quen",
+              "en": "Change habits"
+            },
+            {
+              "vi": "Mổ",
+              "en": "Surgery"
+            },
+            {
+              "vi": "Uống thật nhiều thuốc",
+              "en": "Take lots of medicine"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
