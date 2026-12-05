@@ -1,0 +1,1385 @@
+{
+  "id": "es.c1.u20",
+  "lang": "es",
+  "level": "C1",
+  "unit": 20,
+  "title": {
+    "vi": "Tổng kết: diễn đạt tinh tế",
+    "en": "Bringing it together"
+  },
+  "words": [
+    {
+      "id": "es.c1.matizacion",
+      "conceptId": "es-c1-matizacion",
+      "word": "matización",
+      "vi": "sự nói rõ sắc thái",
+      "en": "qualification",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Hace falta una matización.",
+          "vi": "Cần nói rõ thêm một ý.",
+          "en": "A qualification is needed."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.salvedad",
+      "conceptId": "es-c1-salvedad",
+      "word": "salvedad",
+      "vi": "ngoại lệ, dè dặt",
+      "en": "proviso",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Con una salvedad.",
+          "vi": "Với một dè dặt.",
+          "en": "With one proviso."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.reticencia",
+      "conceptId": "es-c1-reticencia",
+      "word": "reticencia",
+      "vi": "sự dè dặt không muốn",
+      "en": "reluctance",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Aceptó con reticencia.",
+          "vi": "Nhận một cách ngần ngại.",
+          "en": "He accepted reluctantly."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.asentimiento",
+      "conceptId": "es-c1-asentimiento",
+      "word": "asentimiento",
+      "vi": "sự tán đồng",
+      "en": "assent",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Hizo un gesto de asentimiento.",
+          "vi": "Gật đầu đồng ý.",
+          "en": "He nodded in assent."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.discrepancia",
+      "conceptId": "es-c1-discrepancia",
+      "word": "discrepancia",
+      "vi": "sự bất đồng",
+      "en": "discrepancy, disagreement",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Existen discrepancias.",
+          "vi": "Có bất đồng.",
+          "en": "There are disagreements."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.aquiescencia",
+      "conceptId": "es-c1-aquiescencia",
+      "word": "aquiescencia",
+      "vi": "sự ưng thuận",
+      "en": "acquiescence",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Contó con su aquiescencia.",
+          "vi": "Được ông ngầm ưng.",
+          "en": "It had his acquiescence."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.ecuanimidad",
+      "conceptId": "es-c1-ecuanimidad",
+      "word": "ecuanimidad",
+      "vi": "sự bình tâm công bằng",
+      "en": "even-handedness",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Juzga con ecuanimidad.",
+          "vi": "Xét đoán công tâm.",
+          "en": "He judges even-handedly."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.vehemencia",
+      "conceptId": "es-c1-vehemencia",
+      "word": "vehemencia",
+      "vi": "sự sôi nổi mãnh liệt",
+      "en": "vehemence",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Lo defendió con vehemencia.",
+          "vi": "Bênh vực hăng hái.",
+          "en": "He defended it vehemently."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.entresijos",
+      "conceptId": "es-c1-entresijos",
+      "word": "entresijos",
+      "vi": "ngóc ngách bên trong",
+      "en": "ins and outs",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Conoce los entresijos.",
+          "vi": "Rành mọi ngóc ngách.",
+          "en": "He knows the ins and outs."
+        }
+      ],
+      "needsReview": true,
+      "article": "los",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.quid",
+      "conceptId": "es-c1-quid",
+      "word": "quid",
+      "vi": "mấu chốt",
+      "en": "crux",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Ahí está el quid.",
+          "vi": "Mấu chốt ở đó.",
+          "en": "That's the crux."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.encrucijada",
+      "conceptId": "es-c1-encrucijada",
+      "word": "encrucijada",
+      "vi": "ngã ba đường",
+      "en": "crossroads",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Estamos en una encrucijada.",
+          "vi": "Ta đang ở ngã rẽ.",
+          "en": "We are at a crossroads."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.subterfugio",
+      "conceptId": "es-c1-subterfugio",
+      "word": "subterfugio",
+      "vi": "mánh lảng tránh",
+      "en": "subterfuge",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Sin subterfugios.",
+          "vi": "Không quanh co.",
+          "en": "Without subterfuge."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.apice",
+      "conceptId": "es-c1-apice",
+      "word": "ápice",
+      "vi": "chút xíu; đỉnh",
+      "en": "iota; apex",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "No cedió un ápice.",
+          "vi": "Không nhượng một ly.",
+          "en": "He didn't give an inch."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.ocurrencia",
+      "conceptId": "es-c1-ocurrencia",
+      "word": "ocurrencia",
+      "vi": "ý tưởng bất chợt, câu dí dỏm",
+      "en": "witty or odd idea",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "¡Qué ocurrencia!",
+          "vi": "Ý gì lạ thế!",
+          "en": "What an idea!"
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.disyuntiva",
+      "conceptId": "es-c1-disyuntiva",
+      "word": "disyuntiva",
+      "vi": "thế phải chọn một trong hai",
+      "en": "dilemma, either-or",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Ante esa disyuntiva.",
+          "vi": "Trước thế phải chọn.",
+          "en": "Faced with that choice."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.corolario",
+      "conceptId": "es-c1-corolario",
+      "word": "corolario",
+      "vi": "hệ quả tất yếu",
+      "en": "corollary",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El corolario es claro.",
+          "vi": "Hệ quả rõ ràng.",
+          "en": "The corollary is clear."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.colofon",
+      "conceptId": "es-c1-colofon",
+      "word": "colofón",
+      "vi": "phần kết đẹp",
+      "en": "finishing touch",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El colofón fue un brindis.",
+          "vi": "Kết màn là nâng ly.",
+          "en": "It ended with a toast."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.preambulo",
+      "conceptId": "es-c1-preambulo",
+      "word": "preámbulo",
+      "vi": "lời mở đầu",
+      "en": "preamble",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Sin más preámbulos.",
+          "vi": "Không dài dòng nữa.",
+          "en": "Without further ado."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.acotacion",
+      "conceptId": "es-c1-acotacion",
+      "word": "acotación",
+      "vi": "lời chú thêm",
+      "en": "aside, note",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Una breve acotación.",
+          "vi": "Chú thêm ngắn.",
+          "en": "A brief aside."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.disentimiento",
+      "conceptId": "es-c1-disentimiento",
+      "word": "disentimiento",
+      "vi": "sự không tán thành",
+      "en": "dissent",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Expresó su disentimiento.",
+          "vi": "Bày tỏ không tán thành.",
+          "en": "He expressed dissent."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.avenirse",
+      "conceptId": "es-c1-avenirse",
+      "word": "avenirse",
+      "vi": "chịu đồng ý",
+      "en": "to agree, consent",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Se avino a negociar.",
+          "vi": "Chịu đàm phán.",
+          "en": "He agreed to negotiate."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me aveno",
+          "te avenes",
+          "se avene",
+          "nos avenimos",
+          "os avenís",
+          "se avenen"
+        ],
+        "indefinido": [
+          "me avení",
+          "te aveniste",
+          "se avenió",
+          "nos avenimos",
+          "os avenisteis",
+          "se avenieron"
+        ],
+        "imperfecto": [
+          "me avenía",
+          "te avenías",
+          "se avenía",
+          "nos aveníamos",
+          "os aveníais",
+          "se avenían"
+        ],
+        "perfecto": [
+          "me he avenido",
+          "te has avenido",
+          "se ha avenido",
+          "nos hemos avenido",
+          "os habéis avenido",
+          "se han avenido"
+        ],
+        "futuro": [
+          "me aveniré",
+          "te avenirás",
+          "se avenirá",
+          "nos aveniremos",
+          "os aveniréis",
+          "se avenirán"
+        ],
+        "condicional": [
+          "me aveniría",
+          "te avenirías",
+          "se aveniría",
+          "nos aveniríamos",
+          "os aveniríais",
+          "se avenirían"
+        ],
+        "subjuntivo": [
+          "me avena",
+          "te avenas",
+          "se avena",
+          "nos avenamos",
+          "os avenáis",
+          "se avenan"
+        ],
+        "imperfecto de subjuntivo": [
+          "me aveniera",
+          "te avenieras",
+          "se aveniera",
+          "nos aveniéramos",
+          "os avenierais",
+          "se avenieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera avenido",
+          "te hubieras avenido",
+          "se hubiera avenido",
+          "nos hubiéramos avenido",
+          "os hubierais avenido",
+          "se hubieran avenido"
+        ],
+        "condicional compuesto": [
+          "me habría avenido",
+          "te habrías avenido",
+          "se habría avenido",
+          "nos habríamos avenido",
+          "os habríais avenido",
+          "se habrían avenido"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.desdecirse",
+      "conceptId": "es-c1-desdecirse",
+      "word": "desdecirse",
+      "vi": "nuốt lời, rút lời",
+      "en": "to retract",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Se desdijo al día siguiente.",
+          "vi": "Hôm sau anh rút lời.",
+          "en": "He retracted the next day."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me desdezco",
+          "te desdeces",
+          "se desdece",
+          "nos desdecimos",
+          "os desdecís",
+          "se desdecen"
+        ],
+        "indefinido": [
+          "me desdecí",
+          "te desdeciste",
+          "se desdeció",
+          "nos desdecimos",
+          "os desdecisteis",
+          "se desdecieron"
+        ],
+        "imperfecto": [
+          "me desdecía",
+          "te desdecías",
+          "se desdecía",
+          "nos desdecíamos",
+          "os desdecíais",
+          "se desdecían"
+        ],
+        "perfecto": [
+          "me he desdecido",
+          "te has desdecido",
+          "se ha desdecido",
+          "nos hemos desdecido",
+          "os habéis desdecido",
+          "se han desdecido"
+        ],
+        "futuro": [
+          "me desdeciré",
+          "te desdecirás",
+          "se desdecirá",
+          "nos desdeciremos",
+          "os desdeciréis",
+          "se desdecirán"
+        ],
+        "condicional": [
+          "me desdeciría",
+          "te desdecirías",
+          "se desdeciría",
+          "nos desdeciríamos",
+          "os desdeciríais",
+          "se desdecirían"
+        ],
+        "subjuntivo": [
+          "me desdezca",
+          "te desdezcas",
+          "se desdezca",
+          "nos desdezcamos",
+          "os desdezcáis",
+          "se desdezcan"
+        ],
+        "imperfecto de subjuntivo": [
+          "me desdeciera",
+          "te desdecieras",
+          "se desdeciera",
+          "nos desdeciéramos",
+          "os desdecierais",
+          "se desdecieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera desdecido",
+          "te hubieras desdecido",
+          "se hubiera desdecido",
+          "nos hubiéramos desdecido",
+          "os hubierais desdecido",
+          "se hubieran desdecido"
+        ],
+        "condicional compuesto": [
+          "me habría desdecido",
+          "te habrías desdecido",
+          "se habría desdecido",
+          "nos habríamos desdecido",
+          "os habríais desdecido",
+          "se habrían desdecido"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.obviar",
+      "conceptId": "es-c1-obviar",
+      "word": "obviar",
+      "vi": "bỏ qua",
+      "en": "to disregard, omit",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "No podemos obviar el coste.",
+          "vi": "Không thể bỏ qua chi phí.",
+          "en": "We cannot ignore the cost."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "obvio",
+          "obvias",
+          "obvia",
+          "obviamos",
+          "obviáis",
+          "obvian"
+        ],
+        "indefinido": [
+          "obvié",
+          "obviaste",
+          "obvió",
+          "obviamos",
+          "obviasteis",
+          "obviaron"
+        ],
+        "imperfecto": [
+          "obviaba",
+          "obviabas",
+          "obviaba",
+          "obviábamos",
+          "obviabais",
+          "obviaban"
+        ],
+        "perfecto": [
+          "he obviado",
+          "has obviado",
+          "ha obviado",
+          "hemos obviado",
+          "habéis obviado",
+          "han obviado"
+        ],
+        "futuro": [
+          "obviaré",
+          "obviarás",
+          "obviará",
+          "obviaremos",
+          "obviaréis",
+          "obviarán"
+        ],
+        "condicional": [
+          "obviaría",
+          "obviarías",
+          "obviaría",
+          "obviaríamos",
+          "obviaríais",
+          "obviarían"
+        ],
+        "subjuntivo": [
+          "obvie",
+          "obvies",
+          "obvie",
+          "obviemos",
+          "obviéis",
+          "obvien"
+        ],
+        "imperfecto de subjuntivo": [
+          "obviara",
+          "obviaras",
+          "obviara",
+          "obviáramos",
+          "obviarais",
+          "obviaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera obviado",
+          "hubieras obviado",
+          "hubiera obviado",
+          "hubiéramos obviado",
+          "hubierais obviado",
+          "hubieran obviado"
+        ],
+        "condicional compuesto": [
+          "habría obviado",
+          "habrías obviado",
+          "habría obviado",
+          "habríamos obviado",
+          "habríais obviado",
+          "habrían obviado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.cenyirse",
+      "conceptId": "es-c1-cenyirse",
+      "word": "ceñirse",
+      "vi": "bám sát (đề tài)",
+      "en": "to stick to",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Cíñase a los hechos.",
+          "vi": "Xin bám sát sự việc.",
+          "en": "Stick to the facts."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me ciño",
+          "te ciñes",
+          "se ciñe",
+          "nos ceñimos",
+          "os ceñís",
+          "se ciñen"
+        ],
+        "indefinido": [
+          "me ceñí",
+          "te ceñiste",
+          "se ciñió",
+          "nos ceñimos",
+          "os ceñisteis",
+          "se ciñieron"
+        ],
+        "imperfecto": [
+          "me ceñía",
+          "te ceñías",
+          "se ceñía",
+          "nos ceñíamos",
+          "os ceñíais",
+          "se ceñían"
+        ],
+        "perfecto": [
+          "me he ceñido",
+          "te has ceñido",
+          "se ha ceñido",
+          "nos hemos ceñido",
+          "os habéis ceñido",
+          "se han ceñido"
+        ],
+        "futuro": [
+          "me ceñiré",
+          "te ceñirás",
+          "se ceñirá",
+          "nos ceñiremos",
+          "os ceñiréis",
+          "se ceñirán"
+        ],
+        "condicional": [
+          "me ceñiría",
+          "te ceñirías",
+          "se ceñiría",
+          "nos ceñiríamos",
+          "os ceñiríais",
+          "se ceñirían"
+        ],
+        "subjuntivo": [
+          "me ciña",
+          "te ciñas",
+          "se ciña",
+          "nos ciñamos",
+          "os ciñáis",
+          "se ciñan"
+        ],
+        "imperfecto de subjuntivo": [
+          "me ciñiera",
+          "te ciñieras",
+          "se ciñiera",
+          "nos ciñiéramos",
+          "os ciñierais",
+          "se ciñieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera ceñido",
+          "te hubieras ceñido",
+          "se hubiera ceñido",
+          "nos hubiéramos ceñido",
+          "os hubierais ceñido",
+          "se hubieran ceñido"
+        ],
+        "condicional compuesto": [
+          "me habría ceñido",
+          "te habrías ceñido",
+          "se habría ceñido",
+          "nos habríamos ceñido",
+          "os habríais ceñido",
+          "se habrían ceñido"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.explayarse",
+      "conceptId": "es-c1-explayarse",
+      "word": "explayarse",
+      "vi": "nói cho thỏa",
+      "en": "to expand at length",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Se explayó sobre su viaje.",
+          "vi": "Kể lể dài về chuyến đi.",
+          "en": "He held forth about his trip."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me explayo",
+          "te explayas",
+          "se explaya",
+          "nos explayamos",
+          "os explayáis",
+          "se explayan"
+        ],
+        "indefinido": [
+          "me explayé",
+          "te explayaste",
+          "se explayó",
+          "nos explayamos",
+          "os explayasteis",
+          "se explayaron"
+        ],
+        "imperfecto": [
+          "me explayaba",
+          "te explayabas",
+          "se explayaba",
+          "nos explayábamos",
+          "os explayabais",
+          "se explayaban"
+        ],
+        "perfecto": [
+          "me he explayado",
+          "te has explayado",
+          "se ha explayado",
+          "nos hemos explayado",
+          "os habéis explayado",
+          "se han explayado"
+        ],
+        "futuro": [
+          "me explayaré",
+          "te explayarás",
+          "se explayará",
+          "nos explayaremos",
+          "os explayaréis",
+          "se explayarán"
+        ],
+        "condicional": [
+          "me explayaría",
+          "te explayarías",
+          "se explayaría",
+          "nos explayaríamos",
+          "os explayaríais",
+          "se explayarían"
+        ],
+        "subjuntivo": [
+          "me explaye",
+          "te explayes",
+          "se explaye",
+          "nos explayemos",
+          "os explayéis",
+          "se explayen"
+        ],
+        "imperfecto de subjuntivo": [
+          "me explayara",
+          "te explayaras",
+          "se explayara",
+          "nos explayáramos",
+          "os explayarais",
+          "se explayaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera explayado",
+          "te hubieras explayado",
+          "se hubiera explayado",
+          "nos hubiéramos explayado",
+          "os hubierais explayado",
+          "se hubieran explayado"
+        ],
+        "condicional compuesto": [
+          "me habría explayado",
+          "te habrías explayado",
+          "se habría explayado",
+          "nos habríamos explayado",
+          "os habríais explayado",
+          "se habrían explayado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.disipar",
+      "conceptId": "es-c1-disipar",
+      "word": "disipar",
+      "vi": "xua tan",
+      "en": "to dispel",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Disipó las dudas.",
+          "vi": "Xua tan nghi ngờ.",
+          "en": "It dispelled the doubts."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "disipo",
+          "disipas",
+          "disipa",
+          "disipamos",
+          "disipáis",
+          "disipan"
+        ],
+        "indefinido": [
+          "disipé",
+          "disipaste",
+          "disipó",
+          "disipamos",
+          "disipasteis",
+          "disiparon"
+        ],
+        "imperfecto": [
+          "disipaba",
+          "disipabas",
+          "disipaba",
+          "disipábamos",
+          "disipabais",
+          "disipaban"
+        ],
+        "perfecto": [
+          "he disipado",
+          "has disipado",
+          "ha disipado",
+          "hemos disipado",
+          "habéis disipado",
+          "han disipado"
+        ],
+        "futuro": [
+          "disiparé",
+          "disiparás",
+          "disipará",
+          "disiparemos",
+          "disiparéis",
+          "disiparán"
+        ],
+        "condicional": [
+          "disiparía",
+          "disiparías",
+          "disiparía",
+          "disiparíamos",
+          "disiparíais",
+          "disiparían"
+        ],
+        "subjuntivo": [
+          "disipe",
+          "disipes",
+          "disipe",
+          "disipemos",
+          "disipéis",
+          "disipen"
+        ],
+        "imperfecto de subjuntivo": [
+          "disipara",
+          "disiparas",
+          "disipara",
+          "disipáramos",
+          "disiparais",
+          "disiparan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera disipado",
+          "hubieras disipado",
+          "hubiera disipado",
+          "hubiéramos disipado",
+          "hubierais disipado",
+          "hubieran disipado"
+        ],
+        "condicional compuesto": [
+          "habría disipado",
+          "habrías disipado",
+          "habría disipado",
+          "habríamos disipado",
+          "habríais disipado",
+          "habrían disipado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.recabar-apoyos",
+      "conceptId": "es-c1-recabar-apoyos",
+      "word": "recabar apoyos",
+      "vi": "vận động ủng hộ",
+      "en": "to seek support",
+      "pos": "phrase",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Recaba apoyos para la ley.",
+          "vi": "Vận động ủng hộ luật.",
+          "en": "He is seeking support for the law."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.sutil",
+      "conceptId": "es-c1-sutil",
+      "word": "sutil",
+      "vi": "tinh tế",
+      "en": "subtle",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Hay una diferencia sutil.",
+          "vi": "Khác biệt tinh vi.",
+          "en": "There is a subtle difference."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.nitido",
+      "conceptId": "es-c1-nitido",
+      "word": "nítido",
+      "vi": "rõ nét",
+      "en": "sharp, clear",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Una imagen nítida.",
+          "vi": "Hình rõ nét.",
+          "en": "A sharp image."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.meridiano",
+      "conceptId": "es-c1-meridiano",
+      "word": "meridiano",
+      "vi": "rõ như ban ngày",
+      "en": "crystal clear",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Lo dejó meridiano.",
+          "vi": "Nói rõ như ban ngày.",
+          "en": "He made it crystal clear."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.sucinto",
+      "conceptId": "es-c1-sucinto",
+      "word": "sucinto",
+      "vi": "ngắn gọn súc tích",
+      "en": "succinct",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un informe sucinto.",
+          "vi": "Báo cáo gọn.",
+          "en": "A succinct report."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.soslayable",
+      "conceptId": "es-c1-soslayable",
+      "word": "soslayable",
+      "vi": "có thể bỏ qua",
+      "en": "avoidable",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "No es un detalle soslayable.",
+          "vi": "Không phải chi tiết bỏ qua được.",
+          "en": "It is not a detail one can skip."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c1.g.conceder-matizar",
+      "title": {
+        "vi": "Nhượng một phần rồi phản bác",
+        "en": "Concede then counter"
+      },
+      "pattern": "si bien es cierto que… , no lo es menos que…",
+      "explain": {
+        "vi": "Mẫu tranh luận lịch sự, chặt chẽ.",
+        "en": "A polished concede-and-counter frame."
+      },
+      "examples": [
+        {
+          "text": "Si bien es cierto que es caro, no lo es menos que dura.",
+          "vi": "Đúng là đắt, nhưng cũng đúng là bền.",
+          "en": "While it is true it is dear, it is no less true that it lasts."
+        },
+        {
+          "text": "No le falta razón; sin embargo, olvida algo.",
+          "vi": "Anh không phải không có lý; nhưng quên một điều.",
+          "en": "He has a point; yet he forgets something."
+        },
+        {
+          "text": "Hasta ahí de acuerdo; ahora bien, hay matices.",
+          "vi": "Đến đó thì đồng ý; nhưng còn sắc thái.",
+          "en": "Agreed so far; but there are nuances."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Si bien es cierto que ayuda, no lo es",
+          "after": "que crea dependencia.",
+          "answer": "menos",
+          "options": [
+            "menos",
+            "más que no",
+            "poco"
+          ],
+          "vi": "Nó giúp thật, nhưng cũng gây lệ thuộc.",
+          "en": "It helps, but it also creates dependence."
+        },
+        {
+          "type": "cloze",
+          "before": "No le",
+          "after": "razón.",
+          "answer": "falta",
+          "options": [
+            "falta",
+            "faltan",
+            "hace"
+          ],
+          "vi": "Anh ấy có lý.",
+          "en": "He has a point."
+        },
+        {
+          "type": "cloze",
+          "before": "Aun",
+          "after": "el riesgo, apoyo la medida.",
+          "answer": "admitiendo",
+          "options": [
+            "admitiendo",
+            "admitir",
+            "admitido"
+          ],
+          "vi": "Dù thừa nhận rủi ro, tôi ủng hộ.",
+          "en": "Even granting the risk, I support it."
+        },
+        {
+          "type": "order",
+          "text": "Coincido en lo esencial, aunque con una salvedad.",
+          "vi": "Tôi đồng ý điểm chính, với một dè dặt.",
+          "en": "I agree on the essentials, with one proviso."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.subjuntivo-resumen",
+      "title": {
+        "vi": "Ôn subjuntivo: các thì phối hợp",
+        "en": "Sequence of tenses"
+      },
+      "pattern": "presente/futuro → presente subj.; pasado/condicional → imperfecto subj.",
+      "explain": {
+        "vi": "Chọn thì subjuntivo theo thì câu chính.",
+        "en": "The main clause tense governs the subjunctive."
+      },
+      "examples": [
+        {
+          "text": "Quiero que vengas.",
+          "vi": "Tôi muốn bạn đến.",
+          "en": "I want you to come."
+        },
+        {
+          "text": "Quería que vinieras.",
+          "vi": "Tôi đã muốn bạn đến.",
+          "en": "I wanted you to come."
+        },
+        {
+          "text": "Me gustaría que hubieras venido.",
+          "vi": "Giá bạn đã đến.",
+          "en": "I wish you had come."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Le pediré que",
+          "after": "breve.",
+          "answer": "sea",
+          "options": [
+            "sea",
+            "fuera",
+            "sería"
+          ],
+          "vi": "Tôi sẽ đề nghị ông nói ngắn.",
+          "en": "I will ask him to be brief."
+        },
+        {
+          "type": "cloze",
+          "before": "Sería deseable que",
+          "after": "consenso.",
+          "answer": "hubiera",
+          "options": [
+            "haya",
+            "hubiera",
+            "habrá"
+          ],
+          "vi": "Mong có đồng thuận.",
+          "en": "A consensus would be desirable."
+        },
+        {
+          "type": "cloze",
+          "before": "Lamento que no",
+          "after": "podido asistir.",
+          "answer": "hayan",
+          "options": [
+            "han",
+            "hayan",
+            "habrían"
+          ],
+          "vi": "Tiếc là họ không dự được.",
+          "en": "I'm sorry they couldn't attend."
+        },
+        {
+          "type": "order",
+          "text": "Habría preferido que me lo dijeras a la cara.",
+          "vi": "Giá bạn nói thẳng với tôi.",
+          "en": "I would have preferred you to tell me to my face."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.cierre",
+      "title": {
+        "vi": "Mở đầu và kết thúc bài nói",
+        "en": "Opening and closing"
+      },
+      "pattern": "para empezar, dicho esto, en suma, sin más",
+      "explain": {
+        "vi": "Cụm dùng khi thuyết trình.",
+        "en": "Phrases for presentations."
+      },
+      "examples": [
+        {
+          "text": "Dicho esto, pasemos al segundo punto.",
+          "vi": "Nói vậy rồi, sang điểm hai.",
+          "en": "That said, let's move to the second point."
+        },
+        {
+          "text": "En suma, hay motivos para la esperanza.",
+          "vi": "Tóm lại, có lý do để hy vọng.",
+          "en": "In sum, there are grounds for hope."
+        },
+        {
+          "text": "Y sin más, doy paso a las preguntas.",
+          "vi": "Không dài dòng, xin mời đặt câu hỏi.",
+          "en": "Without further ado, I'll take questions."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "esto, veamos los datos.",
+          "answer": "Dicho",
+          "options": [
+            "Dicho",
+            "Decir",
+            "Diciendo de"
+          ],
+          "vi": "Nói vậy rồi, xem số liệu.",
+          "en": "That said, let's see the figures."
+        },
+        {
+          "type": "cloze",
+          "before": "En",
+          "after": ", el balance es positivo.",
+          "answer": "suma",
+          "options": [
+            "suma",
+            "sumo",
+            "sumar"
+          ],
+          "vi": "Tóm lại, kết quả tích cực.",
+          "en": "In sum, the balance is positive."
+        },
+        {
+          "type": "cloze",
+          "before": "Sin más",
+          "after": ", empecemos.",
+          "answer": "preámbulos",
+          "options": [
+            "preámbulos",
+            "preguntas de",
+            "previos a"
+          ],
+          "vi": "Không dài dòng, bắt đầu.",
+          "en": "Without further ado, let's begin."
+        },
+        {
+          "type": "order",
+          "text": "Permítanme una última acotación.",
+          "vi": "Cho tôi chú thêm một ý cuối.",
+          "en": "Allow me one final remark."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c1.r.despedida",
+      "title": {
+        "vi": "Lời kết một chặng học",
+        "en": "The end of a stage"
+      },
+      "lines": [
+        {
+          "text": "Si has llegado hasta aquí, ya no traduces cada frase antes de decirla.",
+          "vi": "Nếu học đến đây, bạn không còn dịch từng câu trước khi nói.",
+          "en": "If you have come this far, you no longer translate every sentence before saying it."
+        },
+        {
+          "text": "Sabes insinuar, matizar y llevar la contraria sin ofender.",
+          "vi": "Bạn biết nói bóng gió, nói giảm và phản đối mà không làm mất lòng.",
+          "en": "You can hint, qualify and disagree without giving offence."
+        },
+        {
+          "text": "Queda camino, por supuesto: ningún hablante, ni siquiera nativo, termina de aprender su lengua.",
+          "vi": "Tất nhiên còn đường dài: không ai, kể cả người bản xứ, học hết được ngôn ngữ của mình.",
+          "en": "There is still a way to go: no speaker, not even a native, ever finishes learning a language."
+        },
+        {
+          "text": "Lee, escucha y, sobre todo, conversa con quienes no piensen como tú.",
+          "vi": "Hãy đọc, nghe và nhất là trò chuyện với người nghĩ khác mình.",
+          "en": "Read, listen and above all talk with people who do not think like you."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Theo bài, người học giờ biết làm gì?",
+            "en": "What can the learner now do?"
+          },
+          "options": [
+            {
+              "vi": "Phản đối mà không xúc phạm",
+              "en": "Disagree without offence"
+            },
+            {
+              "vi": "Dịch từng câu",
+              "en": "Translate each sentence"
+            },
+            {
+              "vi": "Hết cần học",
+              "en": "Stop learning"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Lời khuyên cuối?",
+            "en": "The final advice?"
+          },
+          "options": [
+            {
+              "vi": "Trò chuyện với người nghĩ khác",
+              "en": "Talk with those who think differently"
+            },
+            {
+              "vi": "Chỉ đọc sách",
+              "en": "Only read"
+            },
+            {
+              "vi": "Nghỉ ngơi",
+              "en": "Rest"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

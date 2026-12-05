@@ -130,12 +130,12 @@
 - [ ] B2 + HSK4
 - [ ] HSK5
 - [ ] HSK6
-- [ ] Spanish C1
+- [x] Spanish C1 (20 Unit, 06/12/2026; needsReview)
 - [ ] Spanish C2
 
 - [x] Tối ưu iPad: dưới 1024px dùng thanh dưới đáy, khung viết vừa màn hình khi xoay (05/12/2026)
 - [x] Lộ trình tăng tốc tối đa (SPEC 10.10); mục tiêu 120 và 180 phút
-- [ ] Giáo trình đủ HSK 1–6 chuẩn mới và A1–C2 (SPEC 10.11): HSK 1 đủ 294/294 từ chuẩn 2026 (Unit 1–15); phiên âm đọc TBN xong; HSK 2 đủ 197/197 (4 Unit); HSK 3 đủ 487/487 (12 Unit); đồng bộ Supabase chạy; HSK 4 đủ 972/972 (20 Unit); tiếng TBN A1 đủ khoảng 600 từ (603, danh sách tự chọn theo chủ đề); A2 đủ 12 Unit (593 từ, cộng A1 là 1.196); B1 đủ 19 Unit (1.248 từ, tích lũy 2.444); tiếp: HSK 5–6 và B2–C2
+- [ ] Giáo trình đủ HSK 1–6 chuẩn mới và A1–C2 (SPEC 10.11): HSK 1 đủ 294/294 từ chuẩn 2026 (Unit 1–15); phiên âm đọc TBN xong; HSK 2 đủ 197/197 (4 Unit); HSK 3 đủ 487/487 (12 Unit); đồng bộ Supabase chạy; HSK 4 đủ 972/972 (20 Unit); tiếng TBN A1 đủ khoảng 600 từ (603, danh sách tự chọn theo chủ đề); A2 đủ 12 Unit (593 từ, cộng A1 là 1.196); B1 đủ 19 Unit (1.248 từ, tích lũy 2.444); B2 đủ 28 Unit (1.398 từ, tích lũy 3.842); C1 đủ 20 Unit (739 từ, tích lũy 4.581); tiếp: HSK 5, HSK 6 và C2
 - [ ] Luyện nói nhại theo (làm trước khi sang cấp 2)
 
 - [x] iPad: sửa nút "Luyện tập" đè nội dung, thanh bên cụt; nhớ chỗ đang học; sai thì hiện đáp án; thu gọn Unit; thanh chuyển mục trong bài; Từ điển xem thêm (06/12/2026). Lỗi thanh bên chưa kiểm lại trên iPad thật.

@@ -42,3 +42,6 @@
    c) Đối chiếu danh sách từ với danh sách chính thức: HSK chuẩn mới (2021, 9 cấp; cấp 1 khoảng 500 từ) và Plan Curricular của Instituto Cervantes cho A1–B2. Cần bạn đặt file danh sách vào `reference/` (không commit). Hiện 12 Unit HSK 1 có khoảng 250 từ: đủ HSK 1 bản cũ (150 từ), chưa đủ HSK 1 bản mới; A1 có khoảng 265 từ, SPEC đặt mục tiêu khoảng 600.
    d) Luyện nói nhại theo (bước 4) và ngày dự kiến đạt từng cấp (bước 5) như đã duyệt.
    Lưu ý: đề thi HSK đang chuyển sang chuẩn mới; khi đăng ký thi cần xem lại cấp và dạng đề đang áp dụng.
+
+
+20. (06/12/2026) Từ vựng tiếng Tây Ban Nha còn thiếu: B2 tích lũy 3.842 (mục tiêu SPEC khoảng 4.000); C1 thêm 739 từ, tích lũy 4.581. SPEC không ghi mục tiêu cho C1, nhưng C1 thật thường cần nhiều hơn đáng kể. Đề xuất: sau khi có danh sách PCIC trong `reference/`, đối chiếu và bổ sung Unit cho B2 và C1. Bạn muốn làm việc này trước hay sau HSK 5–6 và C2?

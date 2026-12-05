@@ -74,3 +74,4 @@
 - Tiếng TBN C1 Unit 5–8 (kinh tế, tư pháp, tâm lý, đô thị): needsReview.
 - Tiếng TBN C1 Unit 9–12 (sinh thái, phê bình văn học, xã hội số, quan hệ quốc tế): needsReview.
 - Tiếng TBN C1 Unit 13–16 (tả người, động từ chính xác, thành ngữ–tục ngữ, văn bản học thuật): needsReview.
+- Tiếng TBN C1 Unit 17–20 (giác quan, đạo đức công nghệ, biến thể tiếng TBN, diễn đạt tinh tế): C1 = 20 Unit, 739 từ, tích lũy A1–C1 = 4.581. Từ vựng C1 còn ít so với trình độ C1 thật; chưa đối chiếu PCIC/DELE, chưa có người bản ngữ kiểm; needsReview.

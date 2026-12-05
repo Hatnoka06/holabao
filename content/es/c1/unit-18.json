@@ -1,0 +1,1285 @@
+{
+  "id": "es.c1.u18",
+  "lang": "es",
+  "level": "C1",
+  "unit": 18,
+  "title": {
+    "vi": "Khoa học và đổi mới đạo đức",
+    "en": "Innovation and its limits"
+  },
+  "words": [
+    {
+      "id": "es.c1.bioetica",
+      "conceptId": "es-c1-bioetica",
+      "word": "bioética",
+      "vi": "đạo đức sinh học",
+      "en": "bioethics",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un comité de bioética.",
+          "vi": "Ủy ban đạo đức sinh học.",
+          "en": "A bioethics committee."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.eutanasia",
+      "conceptId": "es-c1-eutanasia",
+      "word": "eutanasia",
+      "vi": "an tử",
+      "en": "euthanasia",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El debate sobre la eutanasia.",
+          "vi": "Tranh luận về an tử.",
+          "en": "The euthanasia debate."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.manipulacion-genetica",
+      "conceptId": "es-c1-manipulacion-genetica",
+      "word": "manipulación genética",
+      "vi": "can thiệp gen",
+      "en": "genetic manipulation",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La manipulación genética inquieta.",
+          "vi": "Can thiệp gen gây lo.",
+          "en": "Genetic manipulation is worrying."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.transhumanismo",
+      "conceptId": "es-c1-transhumanismo",
+      "word": "transhumanismo",
+      "vi": "chủ nghĩa siêu nhân hóa",
+      "en": "transhumanism",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El transhumanismo divide.",
+          "vi": "Siêu nhân hóa gây chia rẽ.",
+          "en": "Transhumanism is divisive."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.protesis",
+      "conceptId": "es-c1-protesis",
+      "word": "prótesis",
+      "vi": "bộ phận giả",
+      "en": "prosthesis",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Lleva una prótesis.",
+          "vi": "Anh mang chân giả.",
+          "en": "He has a prosthesis."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.implante",
+      "conceptId": "es-c1-implante",
+      "word": "implante",
+      "vi": "bộ phận cấy ghép",
+      "en": "implant",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un implante coclear.",
+          "vi": "Ốc tai điện tử.",
+          "en": "A cochlear implant."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.autonomia",
+      "conceptId": "es-c1-autonomia",
+      "word": "autonomía",
+      "vi": "quyền tự chủ",
+      "en": "autonomy",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Respetan la autonomía del paciente.",
+          "vi": "Tôn trọng quyền tự quyết của bệnh nhân.",
+          "en": "They respect patient autonomy."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.principio-de-precaucion",
+      "conceptId": "es-c1-principio-de-precaucion",
+      "word": "principio de precaución",
+      "vi": "nguyên tắc phòng ngừa",
+      "en": "precautionary principle",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Rige el principio de precaución.",
+          "vi": "Áp dụng nguyên tắc phòng ngừa.",
+          "en": "The precautionary principle applies."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.dilema-etico",
+      "conceptId": "es-c1-dilema-etico",
+      "word": "dilema ético",
+      "vi": "thế khó đạo đức",
+      "en": "ethical dilemma",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Plantea un dilema ético.",
+          "vi": "Đặt ra thế khó đạo đức.",
+          "en": "It poses an ethical dilemma."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.avance-disruptivo",
+      "conceptId": "es-c1-avance-disruptivo",
+      "word": "avance disruptivo",
+      "vi": "đột phá làm thay đổi cuộc chơi",
+      "en": "disruptive breakthrough",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es un avance disruptivo.",
+          "vi": "Một đột phá lật đổ.",
+          "en": "It's a disruptive breakthrough."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.aprendizaje-automatico",
+      "conceptId": "es-c1-aprendizaje-automatico",
+      "word": "aprendizaje automático",
+      "vi": "học máy",
+      "en": "machine learning",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Usan aprendizaje automático.",
+          "vi": "Họ dùng học máy.",
+          "en": "They use machine learning."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.automatizacion",
+      "conceptId": "es-c1-automatizacion",
+      "word": "automatización",
+      "vi": "tự động hóa",
+      "en": "automation",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La automatización destruye tareas.",
+          "vi": "Tự động hóa xóa bớt việc.",
+          "en": "Automation eliminates tasks."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.sesgo-algoritmico",
+      "conceptId": "es-c1-sesgo-algoritmico",
+      "word": "sesgo algorítmico",
+      "vi": "thiên kiến thuật toán",
+      "en": "algorithmic bias",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Denuncian sesgo algorítmico.",
+          "vi": "Họ tố thiên kiến thuật toán.",
+          "en": "They denounce algorithmic bias."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.salvaguarda",
+      "conceptId": "es-c1-salvaguarda",
+      "word": "salvaguarda",
+      "vi": "biện pháp bảo vệ",
+      "en": "safeguard",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Faltan salvaguardas.",
+          "vi": "Thiếu rào bảo vệ.",
+          "en": "Safeguards are lacking."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.resquicio",
+      "conceptId": "es-c1-resquicio",
+      "word": "resquicio",
+      "vi": "kẽ hở",
+      "en": "loophole, gap",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Se cuela por un resquicio legal.",
+          "vi": "Lọt qua kẽ luật.",
+          "en": "It slips through a legal loophole."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.legislador",
+      "conceptId": "es-c1-legislador",
+      "word": "legislador",
+      "vi": "nhà lập pháp",
+      "en": "lawmaker",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El legislador va por detrás.",
+          "vi": "Nhà làm luật đi sau.",
+          "en": "Lawmakers lag behind."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.donacion-de-organos",
+      "conceptId": "es-c1-donacion-de-organos",
+      "word": "donación de órganos",
+      "vi": "hiến tạng",
+      "en": "organ donation",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Fomentan la donación de órganos.",
+          "vi": "Khuyến khích hiến tạng.",
+          "en": "They promote organ donation."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.cuidados-paliativos",
+      "conceptId": "es-c1-cuidados-paliativos",
+      "word": "cuidados paliativos",
+      "vi": "chăm sóc giảm nhẹ",
+      "en": "palliative care",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Reciben cuidados paliativos.",
+          "vi": "Được chăm sóc giảm nhẹ.",
+          "en": "They receive palliative care."
+        }
+      ],
+      "needsReview": true,
+      "article": "los",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.vientre-de-alquiler",
+      "conceptId": "es-c1-vientre-de-alquiler",
+      "word": "vientre de alquiler",
+      "vi": "mang thai hộ",
+      "en": "surrogacy",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El vientre de alquiler es polémico.",
+          "vi": "Mang thai hộ gây tranh cãi.",
+          "en": "Surrogacy is controversial."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.dignificar",
+      "conceptId": "es-c1-dignificar",
+      "word": "dignificar",
+      "vi": "làm cho xứng phẩm giá",
+      "en": "to dignify",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Quieren dignificar el trabajo.",
+          "vi": "Muốn đề cao giá trị lao động.",
+          "en": "They want to dignify work."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "dignifico",
+          "dignificas",
+          "dignifica",
+          "dignificamos",
+          "dignificáis",
+          "dignifican"
+        ],
+        "indefinido": [
+          "dignifiqué",
+          "dignificaste",
+          "dignificó",
+          "dignificamos",
+          "dignificasteis",
+          "dignificaron"
+        ],
+        "imperfecto": [
+          "dignificaba",
+          "dignificabas",
+          "dignificaba",
+          "dignificábamos",
+          "dignificabais",
+          "dignificaban"
+        ],
+        "perfecto": [
+          "he dignificado",
+          "has dignificado",
+          "ha dignificado",
+          "hemos dignificado",
+          "habéis dignificado",
+          "han dignificado"
+        ],
+        "futuro": [
+          "dignificaré",
+          "dignificarás",
+          "dignificará",
+          "dignificaremos",
+          "dignificaréis",
+          "dignificarán"
+        ],
+        "condicional": [
+          "dignificaría",
+          "dignificarías",
+          "dignificaría",
+          "dignificaríamos",
+          "dignificaríais",
+          "dignificarían"
+        ],
+        "subjuntivo": [
+          "dignifique",
+          "dignifiques",
+          "dignifique",
+          "dignifiquemos",
+          "dignifiquéis",
+          "dignifiquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "dignificara",
+          "dignificaras",
+          "dignificara",
+          "dignificáramos",
+          "dignificarais",
+          "dignificaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera dignificado",
+          "hubieras dignificado",
+          "hubiera dignificado",
+          "hubiéramos dignificado",
+          "hubierais dignificado",
+          "hubieran dignificado"
+        ],
+        "condicional compuesto": [
+          "habría dignificado",
+          "habrías dignificado",
+          "habría dignificado",
+          "habríamos dignificado",
+          "habríais dignificado",
+          "habrían dignificado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.vulnerar-la-intimidad",
+      "conceptId": "es-c1-vulnerar-la-intimidad",
+      "word": "vulnerar la intimidad",
+      "vi": "xâm phạm riêng tư",
+      "en": "to invade privacy",
+      "pos": "phrase",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La cámara vulnera la intimidad.",
+          "vi": "Máy quay xâm phạm riêng tư.",
+          "en": "The camera invades privacy."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.legitimar",
+      "conceptId": "es-c1-legitimar",
+      "word": "legitimar",
+      "vi": "hợp pháp hóa",
+      "en": "to legitimise",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "No legitima el abuso.",
+          "vi": "Không biện minh cho lạm dụng.",
+          "en": "It does not legitimise abuse."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "legitimo",
+          "legitimas",
+          "legitima",
+          "legitimamos",
+          "legitimáis",
+          "legitiman"
+        ],
+        "indefinido": [
+          "legitimé",
+          "legitimaste",
+          "legitimó",
+          "legitimamos",
+          "legitimasteis",
+          "legitimaron"
+        ],
+        "imperfecto": [
+          "legitimaba",
+          "legitimabas",
+          "legitimaba",
+          "legitimábamos",
+          "legitimabais",
+          "legitimaban"
+        ],
+        "perfecto": [
+          "he legitimado",
+          "has legitimado",
+          "ha legitimado",
+          "hemos legitimado",
+          "habéis legitimado",
+          "han legitimado"
+        ],
+        "futuro": [
+          "legitimaré",
+          "legitimarás",
+          "legitimará",
+          "legitimaremos",
+          "legitimaréis",
+          "legitimarán"
+        ],
+        "condicional": [
+          "legitimaría",
+          "legitimarías",
+          "legitimaría",
+          "legitimaríamos",
+          "legitimaríais",
+          "legitimarían"
+        ],
+        "subjuntivo": [
+          "legitime",
+          "legitimes",
+          "legitime",
+          "legitimemos",
+          "legitiméis",
+          "legitimen"
+        ],
+        "imperfecto de subjuntivo": [
+          "legitimara",
+          "legitimaras",
+          "legitimara",
+          "legitimáramos",
+          "legitimarais",
+          "legitimaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera legitimado",
+          "hubieras legitimado",
+          "hubiera legitimado",
+          "hubiéramos legitimado",
+          "hubierais legitimado",
+          "hubieran legitimado"
+        ],
+        "condicional compuesto": [
+          "habría legitimado",
+          "habrías legitimado",
+          "habría legitimado",
+          "habríamos legitimado",
+          "habríais legitimado",
+          "habrían legitimado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.supeditar",
+      "conceptId": "es-c1-supeditar",
+      "word": "supeditar",
+      "vi": "đặt lệ thuộc vào",
+      "en": "to subordinate",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Supeditan la ética al beneficio.",
+          "vi": "Đặt đạo đức dưới lợi nhuận.",
+          "en": "They subordinate ethics to profit."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "supedito",
+          "supeditas",
+          "supedita",
+          "supeditamos",
+          "supeditáis",
+          "supeditan"
+        ],
+        "indefinido": [
+          "supedité",
+          "supeditaste",
+          "supeditó",
+          "supeditamos",
+          "supeditasteis",
+          "supeditaron"
+        ],
+        "imperfecto": [
+          "supeditaba",
+          "supeditabas",
+          "supeditaba",
+          "supeditábamos",
+          "supeditabais",
+          "supeditaban"
+        ],
+        "perfecto": [
+          "he supeditado",
+          "has supeditado",
+          "ha supeditado",
+          "hemos supeditado",
+          "habéis supeditado",
+          "han supeditado"
+        ],
+        "futuro": [
+          "supeditaré",
+          "supeditarás",
+          "supeditará",
+          "supeditaremos",
+          "supeditaréis",
+          "supeditarán"
+        ],
+        "condicional": [
+          "supeditaría",
+          "supeditarías",
+          "supeditaría",
+          "supeditaríamos",
+          "supeditaríais",
+          "supeditarían"
+        ],
+        "subjuntivo": [
+          "supedite",
+          "supedites",
+          "supedite",
+          "supeditemos",
+          "supeditéis",
+          "supediten"
+        ],
+        "imperfecto de subjuntivo": [
+          "supeditara",
+          "supeditaras",
+          "supeditara",
+          "supeditáramos",
+          "supeditarais",
+          "supeditaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera supeditado",
+          "hubieras supeditado",
+          "hubiera supeditado",
+          "hubiéramos supeditado",
+          "hubierais supeditado",
+          "hubieran supeditado"
+        ],
+        "condicional compuesto": [
+          "habría supeditado",
+          "habrías supeditado",
+          "habría supeditado",
+          "habríamos supeditado",
+          "habríais supeditado",
+          "habrían supeditado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.anteponer",
+      "conceptId": "es-c1-anteponer",
+      "word": "anteponer",
+      "vi": "đặt lên trước",
+      "en": "to put before",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Antepone la salud al dinero.",
+          "vi": "Đặt sức khỏe trên tiền.",
+          "en": "He puts health before money."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "antepono",
+          "antepones",
+          "antepone",
+          "anteponemos",
+          "anteponéis",
+          "anteponen"
+        ],
+        "indefinido": [
+          "anteponí",
+          "anteponiste",
+          "anteponió",
+          "anteponimos",
+          "anteponisteis",
+          "anteponieron"
+        ],
+        "imperfecto": [
+          "anteponía",
+          "anteponías",
+          "anteponía",
+          "anteponíamos",
+          "anteponíais",
+          "anteponían"
+        ],
+        "perfecto": [
+          "he anteponido",
+          "has anteponido",
+          "ha anteponido",
+          "hemos anteponido",
+          "habéis anteponido",
+          "han anteponido"
+        ],
+        "futuro": [
+          "anteponeré",
+          "anteponerás",
+          "anteponerá",
+          "anteponeremos",
+          "anteponeréis",
+          "anteponerán"
+        ],
+        "condicional": [
+          "anteponería",
+          "anteponerías",
+          "anteponería",
+          "anteponeríamos",
+          "anteponeríais",
+          "anteponerían"
+        ],
+        "subjuntivo": [
+          "antepona",
+          "anteponas",
+          "antepona",
+          "anteponamos",
+          "anteponáis",
+          "anteponan"
+        ],
+        "imperfecto de subjuntivo": [
+          "anteponiera",
+          "anteponieras",
+          "anteponiera",
+          "anteponiéramos",
+          "anteponierais",
+          "anteponieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera anteponido",
+          "hubieras anteponido",
+          "hubiera anteponido",
+          "hubiéramos anteponido",
+          "hubierais anteponido",
+          "hubieran anteponido"
+        ],
+        "condicional compuesto": [
+          "habría anteponido",
+          "habrías anteponido",
+          "habría anteponido",
+          "habríamos anteponido",
+          "habríais anteponido",
+          "habrían anteponido"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.atanyer",
+      "conceptId": "es-c1-atanyer",
+      "word": "atañer",
+      "vi": "liên quan đến",
+      "en": "to concern",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Esto atañe a todos.",
+          "vi": "Việc này liên quan mọi người.",
+          "en": "This concerns everyone."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "ataño",
+          "atañes",
+          "atañe",
+          "atañemos",
+          "atañéis",
+          "atañen"
+        ],
+        "indefinido": [
+          "atañí",
+          "atañiste",
+          "atañió",
+          "atañimos",
+          "atañisteis",
+          "atañieron"
+        ],
+        "imperfecto": [
+          "atañía",
+          "atañías",
+          "atañía",
+          "atañíamos",
+          "atañíais",
+          "atañían"
+        ],
+        "perfecto": [
+          "he atañido",
+          "has atañido",
+          "ha atañido",
+          "hemos atañido",
+          "habéis atañido",
+          "han atañido"
+        ],
+        "futuro": [
+          "atañeré",
+          "atañerás",
+          "atañerá",
+          "atañeremos",
+          "atañeréis",
+          "atañerán"
+        ],
+        "condicional": [
+          "atañería",
+          "atañerías",
+          "atañería",
+          "atañeríamos",
+          "atañeríais",
+          "atañerían"
+        ],
+        "subjuntivo": [
+          "ataña",
+          "atañas",
+          "ataña",
+          "atañamos",
+          "atañáis",
+          "atañan"
+        ],
+        "imperfecto de subjuntivo": [
+          "atañiera",
+          "atañieras",
+          "atañiera",
+          "atañiéramos",
+          "atañierais",
+          "atañieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera atañido",
+          "hubieras atañido",
+          "hubiera atañido",
+          "hubiéramos atañido",
+          "hubierais atañido",
+          "hubieran atañido"
+        ],
+        "condicional compuesto": [
+          "habría atañido",
+          "habrías atañido",
+          "habría atañido",
+          "habríamos atañido",
+          "habríais atañido",
+          "habrían atañido"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.sortear-la-ley",
+      "conceptId": "es-c1-sortear-la-ley",
+      "word": "sortear la ley",
+      "vi": "lách luật",
+      "en": "to get round the law",
+      "pos": "phrase",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Buscan sortear la ley.",
+          "vi": "Tìm cách lách luật.",
+          "en": "They try to get round the law."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.inocuo",
+      "conceptId": "es-c1-inocuo",
+      "word": "inocuo",
+      "vi": "vô hại",
+      "en": "harmless",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La sustancia es inocua.",
+          "vi": "Chất này vô hại.",
+          "en": "The substance is harmless."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.nocivo",
+      "conceptId": "es-c1-nocivo",
+      "word": "nocivo",
+      "vi": "độc hại",
+      "en": "harmful",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Efectos nocivos.",
+          "vi": "Tác hại.",
+          "en": "Harmful effects."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.licito-eticamente",
+      "conceptId": "es-c1-licito-eticamente",
+      "word": "lícito éticamente",
+      "vi": "chính đáng về đạo đức",
+      "en": "ethically permissible",
+      "pos": "phrase",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "¿Es lícito éticamente?",
+          "vi": "Về đạo đức có được không?",
+          "en": "Is it ethically permissible?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.irrenunciable",
+      "conceptId": "es-c1-irrenunciable",
+      "word": "irrenunciable",
+      "vi": "không thể từ bỏ",
+      "en": "inalienable",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un derecho irrenunciable.",
+          "vi": "Quyền không thể từ bỏ.",
+          "en": "An inalienable right."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.controvertido",
+      "conceptId": "es-c1-controvertido",
+      "word": "controvertido",
+      "vi": "gây tranh cãi",
+      "en": "controversial",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un fallo controvertido.",
+          "vi": "Phán quyết gây cãi.",
+          "en": "A controversial ruling."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c1.g.obligacion-debe",
+      "title": {
+        "vi": "deber y deber de, debería haber",
+        "en": "Nuances of deber"
+      },
+      "pattern": "deber + inf (nghĩa vụ); deber de + inf (phỏng đoán)",
+      "explain": {
+        "vi": "Phân biệt nghĩa vụ và phỏng đoán.",
+        "en": "Obligation versus supposition."
+      },
+      "examples": [
+        {
+          "text": "Los médicos deben informar.",
+          "vi": "Bác sĩ phải thông tin.",
+          "en": "Doctors must inform."
+        },
+        {
+          "text": "Debe de tener razón.",
+          "vi": "Chắc anh ấy đúng.",
+          "en": "He must be right."
+        },
+        {
+          "text": "Se debería haber legislado antes.",
+          "vi": "Lẽ ra phải có luật sớm.",
+          "en": "It should have been legislated earlier."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Toda investigación",
+          "after": "respetar la dignidad.",
+          "answer": "debe",
+          "options": [
+            "debe",
+            "debe de",
+            "deberá de que"
+          ],
+          "vi": "Nghiên cứu nào cũng phải tôn trọng phẩm giá.",
+          "en": "All research must respect dignity."
+        },
+        {
+          "type": "cloze",
+          "before": "No contesta;",
+          "after": "estar operando.",
+          "answer": "debe de",
+          "options": [
+            "debe de",
+            "ha de que",
+            "tiene que de"
+          ],
+          "vi": "Không nghe máy; chắc đang mổ.",
+          "en": "No answer; he must be operating."
+        },
+        {
+          "type": "cloze",
+          "before": "Se debería",
+          "after": "consultado al comité.",
+          "answer": "haber",
+          "options": [
+            "haber",
+            "habido",
+            "ha"
+          ],
+          "vi": "Lẽ ra phải hỏi ủy ban.",
+          "en": "The committee should have been consulted."
+        },
+        {
+          "type": "order",
+          "text": "Ningún avance debe anteponerse a los derechos.",
+          "vi": "Không tiến bộ nào được đặt trên quyền con người.",
+          "en": "No advance should come before rights."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.preguntas-retoricas",
+      "title": {
+        "vi": "Câu hỏi tu từ trong lập luận",
+        "en": "Rhetorical questions"
+      },
+      "pattern": "¿acaso…?, ¿quién + condicional?, ¿no será que…?",
+      "explain": {
+        "vi": "Dùng để dẫn dắt hoặc phản bác.",
+        "en": "Used to lead or challenge the reader."
+      },
+      "examples": [
+        {
+          "text": "¿Acaso no tenemos derecho a saberlo?",
+          "vi": "Chẳng lẽ ta không có quyền biết?",
+          "en": "Don't we have a right to know?"
+        },
+        {
+          "text": "¿Quién se opondría a curar?",
+          "vi": "Ai lại phản đối chữa bệnh?",
+          "en": "Who would object to curing?"
+        },
+        {
+          "text": "¿No será que miramos a otro lado?",
+          "vi": "Hay là ta đang ngoảnh mặt?",
+          "en": "Could it be that we are looking away?"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "¿",
+          "after": "es lícito todo lo posible?",
+          "answer": "Acaso",
+          "options": [
+            "Acaso",
+            "Ojalá",
+            "Quizá que"
+          ],
+          "vi": "Chẳng lẽ làm được thì được làm?",
+          "en": "Is everything possible therefore permissible?"
+        },
+        {
+          "type": "cloze",
+          "before": "¿Quién",
+          "after": "vivir doscientos años?",
+          "answer": "querría",
+          "options": [
+            "querría",
+            "quiera",
+            "quisiese de"
+          ],
+          "vi": "Ai muốn sống hai trăm tuổi?",
+          "en": "Who would want to live two hundred years?"
+        },
+        {
+          "type": "cloze",
+          "before": "¿No",
+          "after": "que tememos el cambio?",
+          "answer": "será",
+          "options": [
+            "será",
+            "sea",
+            "fuera"
+          ],
+          "vi": "Hay là ta sợ thay đổi?",
+          "en": "Could it be that we fear change?"
+        },
+        {
+          "type": "order",
+          "text": "¿De qué sirve la técnica si no mejora la vida?",
+          "vi": "Kỹ thuật để làm gì nếu không làm đời tốt hơn?",
+          "en": "What use is technology if it doesn't improve life?"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.concordancia-colectivos",
+      "title": {
+        "vi": "Hợp số với danh từ tập hợp",
+        "en": "Agreement with collectives"
+      },
+      "pattern": "la mayoría de + plural → V số nhiều hoặc ít",
+      "explain": {
+        "vi": "Sau \"la mayoría de los…\" thường chia số nhiều; danh từ tập hợp đơn thì số ít.",
+        "en": "Usage after collective nouns."
+      },
+      "examples": [
+        {
+          "text": "La mayoría de los pacientes aceptan.",
+          "vi": "Phần lớn bệnh nhân chấp nhận.",
+          "en": "Most patients agree."
+        },
+        {
+          "text": "La gente opina de todo.",
+          "vi": "Người ta bàn đủ thứ.",
+          "en": "People have opinions on everything."
+        },
+        {
+          "text": "El comité ha decidido.",
+          "vi": "Ủy ban đã quyết.",
+          "en": "The committee has decided."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "La gente no",
+          "after": "qué pensar.",
+          "answer": "sabe",
+          "options": [
+            "sabe",
+            "saben",
+            "sabemos"
+          ],
+          "vi": "Người ta không biết nghĩ sao.",
+          "en": "People don't know what to think."
+        },
+        {
+          "type": "cloze",
+          "before": "La mayoría de los expertos",
+          "after": ".",
+          "answer": "coinciden",
+          "options": [
+            "coinciden",
+            "coincide ellos",
+            "coincidimos"
+          ],
+          "vi": "Đa số chuyên gia đồng ý.",
+          "en": "Most experts agree."
+        },
+        {
+          "type": "cloze",
+          "before": "El equipo médico",
+          "after": "actuado bien.",
+          "answer": "ha",
+          "options": [
+            "ha",
+            "han",
+            "hemos"
+          ],
+          "vi": "Ê-kíp y tế đã làm đúng.",
+          "en": "The medical team has acted well."
+        },
+        {
+          "type": "order",
+          "text": "Un tercio de los encuestados se muestra en contra.",
+          "vi": "Một phần ba người được hỏi phản đối.",
+          "en": "A third of respondents are against."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c1.r.limites",
+      "title": {
+        "vi": "Làm được không có nghĩa là nên làm",
+        "en": "Can is not should"
+      },
+      "lines": [
+        {
+          "text": "Cada avance disruptivo reabre la misma pregunta: ¿debemos hacer todo lo que podemos hacer?",
+          "vi": "Mỗi đột phá lại mở ra câu hỏi cũ: có nên làm mọi điều ta làm được?",
+          "en": "Every breakthrough reopens the same question: should we do everything we can?"
+        },
+        {
+          "text": "El legislador suele llegar tarde y los resquicios se aprovechan deprisa.",
+          "vi": "Luật thường đến muộn và kẽ hở bị tận dụng nhanh.",
+          "en": "Lawmakers tend to arrive late and loopholes are quickly exploited."
+        },
+        {
+          "text": "Invocar el principio de precaución no significa prohibir, sino exigir pruebas de que algo es inocuo.",
+          "vi": "Viện nguyên tắc phòng ngừa không có nghĩa là cấm, mà đòi chứng cứ rằng nó vô hại.",
+          "en": "Invoking the precautionary principle does not mean banning, but demanding proof of harmlessness."
+        },
+        {
+          "text": "Entre el entusiasmo ciego y el miedo hay un terreno amplio para la deliberación.",
+          "vi": "Giữa hào hứng mù quáng và sợ hãi còn khoảng rộng cho việc cân nhắc.",
+          "en": "Between blind enthusiasm and fear lies ample ground for deliberation."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Nguyên tắc phòng ngừa đòi gì?",
+            "en": "What does the precautionary principle require?"
+          },
+          "options": [
+            {
+              "vi": "Chứng cứ vô hại",
+              "en": "Proof of harmlessness"
+            },
+            {
+              "vi": "Cấm hoàn toàn",
+              "en": "A total ban"
+            },
+            {
+              "vi": "Không cần gì",
+              "en": "Nothing"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Luật thường thế nào?",
+            "en": "How is the law usually?"
+          },
+          "options": [
+            {
+              "vi": "Đến muộn",
+              "en": "It arrives late"
+            },
+            {
+              "vi": "Đi trước công nghệ",
+              "en": "Ahead of technology"
+            },
+            {
+              "vi": "Không tồn tại",
+              "en": "Non-existent"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

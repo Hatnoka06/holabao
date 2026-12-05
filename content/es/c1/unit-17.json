@@ -1,0 +1,1400 @@
+{
+  "id": "es.c1.u17",
+  "lang": "es",
+  "level": "C1",
+  "unit": 17,
+  "title": {
+    "vi": "Văn hóa ẩm thực và giác quan",
+    "en": "Taste and the senses"
+  },
+  "words": [
+    {
+      "id": "es.c1.paladar",
+      "conceptId": "es-c1-paladar",
+      "word": "paladar",
+      "vi": "khẩu vị; vòm miệng",
+      "en": "palate",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Tiene un paladar exigente.",
+          "vi": "Khẩu vị sành.",
+          "en": "He has a discerning palate."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.regusto",
+      "conceptId": "es-c1-regusto",
+      "word": "regusto",
+      "vi": "dư vị",
+      "en": "aftertaste",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Deja un regusto amargo.",
+          "vi": "Để lại dư vị đắng.",
+          "en": "It leaves a bitter aftertaste."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.aroma",
+      "conceptId": "es-c1-aroma",
+      "word": "aroma",
+      "vi": "hương thơm",
+      "en": "aroma",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El aroma del café.",
+          "vi": "Hương cà phê.",
+          "en": "The aroma of coffee."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.efluvio",
+      "conceptId": "es-c1-efluvio",
+      "word": "efluvio",
+      "vi": "mùi tỏa ra",
+      "en": "scent, emanation",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Los efluvios del mar.",
+          "vi": "Hơi biển thoảng.",
+          "en": "The scents of the sea."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.hedor",
+      "conceptId": "es-c1-hedor",
+      "word": "hedor",
+      "vi": "mùi hôi thối",
+      "en": "stench",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El hedor era insoportable.",
+          "vi": "Mùi thối không chịu nổi.",
+          "en": "The stench was unbearable."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.manjar",
+      "conceptId": "es-c1-manjar",
+      "word": "manjar",
+      "vi": "cao lương mỹ vị",
+      "en": "delicacy",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Es un auténtico manjar.",
+          "vi": "Đúng là mỹ vị.",
+          "en": "It's a real delicacy."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.bocado",
+      "conceptId": "es-c1-bocado",
+      "word": "bocado",
+      "vi": "miếng cắn",
+      "en": "mouthful, bite",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Probé un bocado.",
+          "vi": "Tôi thử một miếng.",
+          "en": "I tried a bite."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.sorbo",
+      "conceptId": "es-c1-sorbo",
+      "word": "sorbo",
+      "vi": "ngụm",
+      "en": "sip",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Bebe a pequeños sorbos.",
+          "vi": "Uống từng ngụm nhỏ.",
+          "en": "Drink in small sips."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.atracon",
+      "conceptId": "es-c1-atracon",
+      "word": "atracón",
+      "vi": "bữa ăn no căng",
+      "en": "binge",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Me di un atracón.",
+          "vi": "Tôi chén no căng.",
+          "en": "I stuffed myself."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.comensal",
+      "conceptId": "es-c1-comensal",
+      "word": "comensal",
+      "vi": "thực khách",
+      "en": "diner",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Éramos diez comensales.",
+          "vi": "Bàn mười người.",
+          "en": "There were ten of us at table."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.denominacion-de-origen",
+      "conceptId": "es-c1-denominacion-de-origen",
+      "word": "denominación de origen",
+      "vi": "chỉ dẫn địa lý",
+      "en": "designation of origin",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Vino con denominación de origen.",
+          "vi": "Vang có chỉ dẫn địa lý.",
+          "en": "A wine with designation of origin."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c1.maridaje",
+      "conceptId": "es-c1-maridaje",
+      "word": "maridaje",
+      "vi": "kết hợp rượu–món",
+      "en": "pairing",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El maridaje es perfecto.",
+          "vi": "Kết hợp rượu món hoàn hảo.",
+          "en": "The pairing is perfect."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c1.tacto",
+      "conceptId": "es-c1-tacto",
+      "word": "tacto",
+      "vi": "xúc giác; sự khéo léo",
+      "en": "touch; tact",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Respondió con mucho tacto.",
+          "vi": "Đáp rất khéo.",
+          "en": "She replied very tactfully."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.penumbra",
+      "conceptId": "es-c1-penumbra",
+      "word": "penumbra",
+      "vi": "vùng tranh tối tranh sáng",
+      "en": "half-light",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La sala quedó en penumbra.",
+          "vi": "Phòng chìm trong mờ tối.",
+          "en": "The room was in half-light."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c1.destello",
+      "conceptId": "es-c1-destello",
+      "word": "destello",
+      "vi": "tia lóe",
+      "en": "flash, glint",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Vi un destello.",
+          "vi": "Tôi thấy tia lóe.",
+          "en": "I saw a flash."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.estruendo",
+      "conceptId": "es-c1-estruendo",
+      "word": "estruendo",
+      "vi": "tiếng ầm vang",
+      "en": "din, roar",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un estruendo nos despertó.",
+          "vi": "Tiếng ầm làm chúng tôi thức giấc.",
+          "en": "A crash woke us."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.murmullo",
+      "conceptId": "es-c1-murmullo",
+      "word": "murmullo",
+      "vi": "tiếng rì rầm",
+      "en": "murmur",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Se oía un murmullo.",
+          "vi": "Nghe tiếng rì rầm.",
+          "en": "A murmur could be heard."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.chirrido",
+      "conceptId": "es-c1-chirrido",
+      "word": "chirrido",
+      "vi": "tiếng rít",
+      "en": "screech",
+      "pos": "noun",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El chirrido de los frenos.",
+          "vi": "Tiếng phanh rít.",
+          "en": "The screech of brakes."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c1.degustar",
+      "conceptId": "es-c1-degustar",
+      "word": "degustar",
+      "vi": "nếm thưởng thức",
+      "en": "to taste, savour",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Degustamos quesos.",
+          "vi": "Chúng tôi nếm phô mai.",
+          "en": "We tasted cheeses."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "degusto",
+          "degustas",
+          "degusta",
+          "degustamos",
+          "degustáis",
+          "degustan"
+        ],
+        "indefinido": [
+          "degusté",
+          "degustaste",
+          "degustó",
+          "degustamos",
+          "degustasteis",
+          "degustaron"
+        ],
+        "imperfecto": [
+          "degustaba",
+          "degustabas",
+          "degustaba",
+          "degustábamos",
+          "degustabais",
+          "degustaban"
+        ],
+        "perfecto": [
+          "he degustado",
+          "has degustado",
+          "ha degustado",
+          "hemos degustado",
+          "habéis degustado",
+          "han degustado"
+        ],
+        "futuro": [
+          "degustaré",
+          "degustarás",
+          "degustará",
+          "degustaremos",
+          "degustaréis",
+          "degustarán"
+        ],
+        "condicional": [
+          "degustaría",
+          "degustarías",
+          "degustaría",
+          "degustaríamos",
+          "degustaríais",
+          "degustarían"
+        ],
+        "subjuntivo": [
+          "deguste",
+          "degustes",
+          "deguste",
+          "degustemos",
+          "degustéis",
+          "degusten"
+        ],
+        "imperfecto de subjuntivo": [
+          "degustara",
+          "degustaras",
+          "degustara",
+          "degustáramos",
+          "degustarais",
+          "degustaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera degustado",
+          "hubieras degustado",
+          "hubiera degustado",
+          "hubiéramos degustado",
+          "hubierais degustado",
+          "hubieran degustado"
+        ],
+        "condicional compuesto": [
+          "habría degustado",
+          "habrías degustado",
+          "habría degustado",
+          "habríamos degustado",
+          "habríais degustado",
+          "habrían degustado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.paladear",
+      "conceptId": "es-c1-paladear",
+      "word": "paladear",
+      "vi": "nhấm nháp tận hưởng",
+      "en": "to relish",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Paladea cada sorbo.",
+          "vi": "Nhấm nháp từng ngụm.",
+          "en": "Savour every sip."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "paladeo",
+          "paladeas",
+          "paladea",
+          "paladeamos",
+          "paladeáis",
+          "paladean"
+        ],
+        "indefinido": [
+          "paladeé",
+          "paladeaste",
+          "paladeó",
+          "paladeamos",
+          "paladeasteis",
+          "paladearon"
+        ],
+        "imperfecto": [
+          "paladeaba",
+          "paladeabas",
+          "paladeaba",
+          "paladeábamos",
+          "paladeabais",
+          "paladeaban"
+        ],
+        "perfecto": [
+          "he paladeado",
+          "has paladeado",
+          "ha paladeado",
+          "hemos paladeado",
+          "habéis paladeado",
+          "han paladeado"
+        ],
+        "futuro": [
+          "paladearé",
+          "paladearás",
+          "paladeará",
+          "paladearemos",
+          "paladearéis",
+          "paladearán"
+        ],
+        "condicional": [
+          "paladearía",
+          "paladearías",
+          "paladearía",
+          "paladearíamos",
+          "paladearíais",
+          "paladearían"
+        ],
+        "subjuntivo": [
+          "paladee",
+          "paladees",
+          "paladee",
+          "paladeemos",
+          "paladeéis",
+          "paladeen"
+        ],
+        "imperfecto de subjuntivo": [
+          "paladeara",
+          "paladearas",
+          "paladeara",
+          "paladeáramos",
+          "paladearais",
+          "paladearan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera paladeado",
+          "hubieras paladeado",
+          "hubiera paladeado",
+          "hubiéramos paladeado",
+          "hubierais paladeado",
+          "hubieran paladeado"
+        ],
+        "condicional compuesto": [
+          "habría paladeado",
+          "habrías paladeado",
+          "habría paladeado",
+          "habríamos paladeado",
+          "habríais paladeado",
+          "habrían paladeado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.saciar",
+      "conceptId": "es-c1-saciar",
+      "word": "saciar",
+      "vi": "thỏa (đói, khát)",
+      "en": "to satisfy",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Sació su sed.",
+          "vi": "Đã cơn khát.",
+          "en": "He quenched his thirst."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "sacio",
+          "sacias",
+          "sacia",
+          "saciamos",
+          "saciáis",
+          "sacian"
+        ],
+        "indefinido": [
+          "sacié",
+          "saciaste",
+          "sació",
+          "saciamos",
+          "saciasteis",
+          "saciaron"
+        ],
+        "imperfecto": [
+          "saciaba",
+          "saciabas",
+          "saciaba",
+          "saciábamos",
+          "saciabais",
+          "saciaban"
+        ],
+        "perfecto": [
+          "he saciado",
+          "has saciado",
+          "ha saciado",
+          "hemos saciado",
+          "habéis saciado",
+          "han saciado"
+        ],
+        "futuro": [
+          "saciaré",
+          "saciarás",
+          "saciará",
+          "saciaremos",
+          "saciaréis",
+          "saciarán"
+        ],
+        "condicional": [
+          "saciaría",
+          "saciarías",
+          "saciaría",
+          "saciaríamos",
+          "saciaríais",
+          "saciarían"
+        ],
+        "subjuntivo": [
+          "sacie",
+          "sacies",
+          "sacie",
+          "saciemos",
+          "saciéis",
+          "sacien"
+        ],
+        "imperfecto de subjuntivo": [
+          "saciara",
+          "saciaras",
+          "saciara",
+          "saciáramos",
+          "saciarais",
+          "saciaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera saciado",
+          "hubieras saciado",
+          "hubiera saciado",
+          "hubiéramos saciado",
+          "hubierais saciado",
+          "hubieran saciado"
+        ],
+        "condicional compuesto": [
+          "habría saciado",
+          "habrías saciado",
+          "habría saciado",
+          "habríamos saciado",
+          "habríais saciado",
+          "habrían saciado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.olisquear",
+      "conceptId": "es-c1-olisquear",
+      "word": "olisquear",
+      "vi": "đánh hơi",
+      "en": "to sniff",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "El perro olisquea todo.",
+          "vi": "Chó hít ngửi mọi thứ.",
+          "en": "The dog sniffs everything."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "olisqueo",
+          "olisqueas",
+          "olisquea",
+          "olisqueamos",
+          "olisqueáis",
+          "olisquean"
+        ],
+        "indefinido": [
+          "olisqueé",
+          "olisqueaste",
+          "olisqueó",
+          "olisqueamos",
+          "olisqueasteis",
+          "olisquearon"
+        ],
+        "imperfecto": [
+          "olisqueaba",
+          "olisqueabas",
+          "olisqueaba",
+          "olisqueábamos",
+          "olisqueabais",
+          "olisqueaban"
+        ],
+        "perfecto": [
+          "he olisqueado",
+          "has olisqueado",
+          "ha olisqueado",
+          "hemos olisqueado",
+          "habéis olisqueado",
+          "han olisqueado"
+        ],
+        "futuro": [
+          "olisquearé",
+          "olisquearás",
+          "olisqueará",
+          "olisquearemos",
+          "olisquearéis",
+          "olisquearán"
+        ],
+        "condicional": [
+          "olisquearía",
+          "olisquearías",
+          "olisquearía",
+          "olisquearíamos",
+          "olisquearíais",
+          "olisquearían"
+        ],
+        "subjuntivo": [
+          "olisquee",
+          "olisquees",
+          "olisquee",
+          "olisqueemos",
+          "olisqueéis",
+          "olisqueen"
+        ],
+        "imperfecto de subjuntivo": [
+          "olisqueara",
+          "olisquearas",
+          "olisqueara",
+          "olisqueáramos",
+          "olisquearais",
+          "olisquearan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera olisqueado",
+          "hubieras olisqueado",
+          "hubiera olisqueado",
+          "hubiéramos olisqueado",
+          "hubierais olisqueado",
+          "hubieran olisqueado"
+        ],
+        "condicional compuesto": [
+          "habría olisqueado",
+          "habrías olisqueado",
+          "habría olisqueado",
+          "habríamos olisqueado",
+          "habríais olisqueado",
+          "habrían olisqueado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.atisbar",
+      "conceptId": "es-c1-atisbar",
+      "word": "atisbar",
+      "vi": "thấp thoáng thấy",
+      "en": "to make out",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Atisbó una luz.",
+          "vi": "Thoáng thấy ánh đèn.",
+          "en": "He made out a light."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "atisbo",
+          "atisbas",
+          "atisba",
+          "atisbamos",
+          "atisbáis",
+          "atisban"
+        ],
+        "indefinido": [
+          "atisbé",
+          "atisbaste",
+          "atisbó",
+          "atisbamos",
+          "atisbasteis",
+          "atisbaron"
+        ],
+        "imperfecto": [
+          "atisbaba",
+          "atisbabas",
+          "atisbaba",
+          "atisbábamos",
+          "atisbabais",
+          "atisbaban"
+        ],
+        "perfecto": [
+          "he atisbado",
+          "has atisbado",
+          "ha atisbado",
+          "hemos atisbado",
+          "habéis atisbado",
+          "han atisbado"
+        ],
+        "futuro": [
+          "atisbaré",
+          "atisbarás",
+          "atisbará",
+          "atisbaremos",
+          "atisbaréis",
+          "atisbarán"
+        ],
+        "condicional": [
+          "atisbaría",
+          "atisbarías",
+          "atisbaría",
+          "atisbaríamos",
+          "atisbaríais",
+          "atisbarían"
+        ],
+        "subjuntivo": [
+          "atisbe",
+          "atisbes",
+          "atisbe",
+          "atisbemos",
+          "atisbéis",
+          "atisben"
+        ],
+        "imperfecto de subjuntivo": [
+          "atisbara",
+          "atisbaras",
+          "atisbara",
+          "atisbáramos",
+          "atisbarais",
+          "atisbaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera atisbado",
+          "hubieras atisbado",
+          "hubiera atisbado",
+          "hubiéramos atisbado",
+          "hubierais atisbado",
+          "hubieran atisbado"
+        ],
+        "condicional compuesto": [
+          "habría atisbado",
+          "habrías atisbado",
+          "habría atisbado",
+          "habríamos atisbado",
+          "habríais atisbado",
+          "habrían atisbado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.resonar",
+      "conceptId": "es-c1-resonar",
+      "word": "resonar",
+      "vi": "vang dội",
+      "en": "to resound",
+      "pos": "verb",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Sus pasos resonaban.",
+          "vi": "Bước chân vang vọng.",
+          "en": "His steps echoed."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "resueno",
+          "resuenas",
+          "resuena",
+          "resonamos",
+          "resonáis",
+          "resuenan"
+        ],
+        "indefinido": [
+          "resoné",
+          "resonaste",
+          "resonó",
+          "resonamos",
+          "resonasteis",
+          "resonaron"
+        ],
+        "imperfecto": [
+          "resonaba",
+          "resonabas",
+          "resonaba",
+          "resonábamos",
+          "resonabais",
+          "resonaban"
+        ],
+        "perfecto": [
+          "he resonado",
+          "has resonado",
+          "ha resonado",
+          "hemos resonado",
+          "habéis resonado",
+          "han resonado"
+        ],
+        "futuro": [
+          "resonaré",
+          "resonarás",
+          "resonará",
+          "resonaremos",
+          "resonaréis",
+          "resonarán"
+        ],
+        "condicional": [
+          "resonaría",
+          "resonarías",
+          "resonaría",
+          "resonaríamos",
+          "resonaríais",
+          "resonarían"
+        ],
+        "subjuntivo": [
+          "resuene",
+          "resuenes",
+          "resuene",
+          "resonemos",
+          "resonéis",
+          "resuenen"
+        ],
+        "imperfecto de subjuntivo": [
+          "resonara",
+          "resonaras",
+          "resonara",
+          "resonáramos",
+          "resonarais",
+          "resonaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera resonado",
+          "hubieras resonado",
+          "hubiera resonado",
+          "hubiéramos resonado",
+          "hubierais resonado",
+          "hubieran resonado"
+        ],
+        "condicional compuesto": [
+          "habría resonado",
+          "habrías resonado",
+          "habría resonado",
+          "habríamos resonado",
+          "habríais resonado",
+          "habrían resonado"
+        ]
+      }
+    },
+    {
+      "id": "es.c1.suculento",
+      "conceptId": "es-c1-suculento",
+      "word": "suculento",
+      "vi": "béo bở, ngon lành",
+      "en": "succulent",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un guiso suculento.",
+          "vi": "Món hầm ngon lành.",
+          "en": "A succulent stew."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.insipido",
+      "conceptId": "es-c1-insipido",
+      "word": "insípido",
+      "vi": "nhạt nhẽo",
+      "en": "insipid",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "La sopa está insípida.",
+          "vi": "Súp nhạt.",
+          "en": "The soup is bland."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.empalagoso",
+      "conceptId": "es-c1-empalagoso",
+      "word": "empalagoso",
+      "vi": "ngọt gắt",
+      "en": "cloying",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un postre empalagoso.",
+          "vi": "Món ngọt gắt.",
+          "en": "A sickly sweet dessert."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.agridulce",
+      "conceptId": "es-c1-agridulce",
+      "word": "agridulce",
+      "vi": "chua ngọt; vui buồn lẫn lộn",
+      "en": "bittersweet",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un final agridulce.",
+          "vi": "Kết buồn vui lẫn lộn.",
+          "en": "A bittersweet ending."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.nauseabundo",
+      "conceptId": "es-c1-nauseabundo",
+      "word": "nauseabundo",
+      "vi": "buồn nôn",
+      "en": "nauseating",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un olor nauseabundo.",
+          "vi": "Mùi lợm giọng.",
+          "en": "A nauseating smell."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.tenue",
+      "conceptId": "es-c1-tenue",
+      "word": "tenue",
+      "vi": "mờ nhạt",
+      "en": "faint",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Una luz tenue.",
+          "vi": "Ánh sáng mờ.",
+          "en": "A faint light."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.estridente",
+      "conceptId": "es-c1-estridente",
+      "word": "estridente",
+      "vi": "chói tai",
+      "en": "shrill, strident",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Una voz estridente.",
+          "vi": "Giọng chói.",
+          "en": "A shrill voice."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.atronador",
+      "conceptId": "es-c1-atronador",
+      "word": "atronador",
+      "vi": "inh tai",
+      "en": "deafening",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un aplauso atronador.",
+          "vi": "Tràng vỗ tay như sấm.",
+          "en": "Thunderous applause."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.aterciopelado",
+      "conceptId": "es-c1-aterciopelado",
+      "word": "aterciopelado",
+      "vi": "mượt như nhung",
+      "en": "velvety",
+      "pos": "adjective",
+      "level": "C1",
+      "examples": [
+        {
+          "text": "Un vino aterciopelado.",
+          "vi": "Vang mượt.",
+          "en": "A velvety wine."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c1.g.sinestesia",
+      "title": {
+        "vi": "Tả cảm giác: oler a, saber a, sonar a",
+        "en": "Describing sensations"
+      },
+      "pattern": "oler / saber / sonar + a + sustantivo",
+      "explain": {
+        "vi": "\"Có mùi, vị, nghe như\".",
+        "en": "Smells of, tastes of, sounds like."
+      },
+      "examples": [
+        {
+          "text": "Huele a pan recién hecho.",
+          "vi": "Thơm mùi bánh mới.",
+          "en": "It smells of fresh bread."
+        },
+        {
+          "text": "Sabe a canela.",
+          "vi": "Có vị quế.",
+          "en": "It tastes of cinnamon."
+        },
+        {
+          "text": "Eso me suena a excusa.",
+          "vi": "Nghe như cái cớ.",
+          "en": "That sounds like an excuse."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "El agua sabe",
+          "after": "cloro.",
+          "answer": "a",
+          "options": [
+            "a",
+            "de",
+            "como a de"
+          ],
+          "vi": "Nước có vị clo.",
+          "en": "The water tastes of chlorine."
+        },
+        {
+          "type": "cloze",
+          "before": "Aquí huele",
+          "after": "quemado.",
+          "answer": "a",
+          "options": [
+            "a",
+            "de",
+            "en"
+          ],
+          "vi": "Ở đây có mùi khét.",
+          "en": "There is a smell of burning."
+        },
+        {
+          "type": "cloze",
+          "before": "Su nombre me",
+          "after": ".",
+          "answer": "suena",
+          "options": [
+            "suena",
+            "huele de",
+            "sabe a"
+          ],
+          "vi": "Tên nghe quen.",
+          "en": "The name rings a bell."
+        },
+        {
+          "type": "order",
+          "text": "La casa olía a leña y a café.",
+          "vi": "Nhà thơm mùi củi và cà phê.",
+          "en": "The house smelt of wood smoke and coffee."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.imperfecto-evocacion",
+      "title": {
+        "vi": "Imperfecto gợi ký ức",
+        "en": "The evocative imperfect"
+      },
+      "pattern": "imperfecto en cadena",
+      "explain": {
+        "vi": "Chuỗi imperfecto dựng khung cảnh, cảm giác.",
+        "en": "A run of imperfects paints a scene."
+      },
+      "examples": [
+        {
+          "text": "Los domingos olía a guiso.",
+          "vi": "Chủ nhật thơm mùi hầm.",
+          "en": "On Sundays there was a smell of stew."
+        },
+        {
+          "text": "Mi abuela probaba, fruncía el ceño y añadía sal.",
+          "vi": "Bà nếm, cau mày rồi thêm muối.",
+          "en": "My gran would taste, frown and add salt."
+        },
+        {
+          "text": "Nadie hablaba mientras servían.",
+          "vi": "Không ai nói khi dọn món.",
+          "en": "No one spoke while the food was served."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "De niño",
+          "after": "pan con chocolate.",
+          "answer": "merendaba",
+          "options": [
+            "merendé una vez",
+            "merendaba",
+            "meriende"
+          ],
+          "vi": "Hồi nhỏ tôi hay ăn xế bánh sô-cô-la.",
+          "en": "As a child I used to have bread and chocolate."
+        },
+        {
+          "type": "cloze",
+          "before": "La cocina",
+          "after": "siempre en penumbra.",
+          "answer": "estaba",
+          "options": [
+            "estuvo una vez",
+            "estaba",
+            "esté"
+          ],
+          "vi": "Bếp lúc nào cũng mờ tối.",
+          "en": "The kitchen was always dim."
+        },
+        {
+          "type": "cloze",
+          "before": "Cada tarde",
+          "after": "las campanas.",
+          "answer": "sonaban",
+          "options": [
+            "sonaban",
+            "sonaron una vez",
+            "suenen"
+          ],
+          "vi": "Chiều nào chuông cũng ngân.",
+          "en": "Every evening the bells rang."
+        },
+        {
+          "type": "order",
+          "text": "Todo sabía mejor en aquella mesa.",
+          "vi": "Bàn ấy món gì cũng ngon hơn.",
+          "en": "Everything tasted better at that table."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c1.g.comparacion-como-si",
+      "title": {
+        "vi": "Hình ảnh so sánh",
+        "en": "Similes"
+      },
+      "pattern": "como / cual / como si + imperf. subj.",
+      "explain": {
+        "vi": "So sánh giàu hình ảnh.",
+        "en": "Vivid comparisons."
+      },
+      "examples": [
+        {
+          "text": "Ruge como un león.",
+          "vi": "Gầm như sư tử.",
+          "en": "It roars like a lion."
+        },
+        {
+          "text": "Brillaba como si fuera de oro.",
+          "vi": "Lấp lánh như vàng.",
+          "en": "It shone as if it were gold."
+        },
+        {
+          "text": "Cayó cual hoja seca.",
+          "vi": "Rơi như lá khô.",
+          "en": "It fell like a dry leaf."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Sabía como si",
+          "after": "miel.",
+          "answer": "llevara",
+          "options": [
+            "lleva",
+            "llevara",
+            "lleve"
+          ],
+          "vi": "Vị như có mật.",
+          "en": "It tasted as if it had honey in it."
+        },
+        {
+          "type": "cloze",
+          "before": "Dormía",
+          "after": "un bendito.",
+          "answer": "como",
+          "options": [
+            "como",
+            "cual si de",
+            "que"
+          ],
+          "vi": "Ngủ ngon lành.",
+          "en": "He slept like a baby."
+        },
+        {
+          "type": "cloze",
+          "before": "Gritó como si le",
+          "after": "la vida en ello.",
+          "answer": "fuera",
+          "options": [
+            "va",
+            "fuera",
+            "vaya"
+          ],
+          "vi": "Hét như thể sống còn.",
+          "en": "He shouted as if his life depended on it."
+        },
+        {
+          "type": "order",
+          "text": "El pan crujía como si acabara de salir del horno.",
+          "vi": "Bánh giòn như vừa ra lò.",
+          "en": "The bread crackled as if straight from the oven."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c1.r.cocina-abuela",
+      "title": {
+        "vi": "Căn bếp của bà",
+        "en": "Grandmother's kitchen"
+      },
+      "lines": [
+        {
+          "text": "En casa de mi abuela la comida empezaba mucho antes de sentarse a la mesa.",
+          "vi": "Ở nhà bà, bữa ăn bắt đầu lâu trước khi ngồi vào bàn.",
+          "en": "At my grandmother's, the meal began long before we sat down."
+        },
+        {
+          "text": "Empezaba con el chirrido de la puerta y un aroma a laurel que lo llenaba todo.",
+          "vi": "Nó bắt đầu từ tiếng cửa kẽo kẹt và mùi nguyệt quế tràn ngập.",
+          "en": "It began with the creak of the door and a smell of bay leaf filling everything."
+        },
+        {
+          "text": "Ella cocinaba en penumbra, probaba con la cuchara de madera y no daba nunca una receta.",
+          "vi": "Bà nấu trong ánh mờ, nếm bằng thìa gỗ và chẳng bao giờ đưa công thức.",
+          "en": "She cooked in the half-light, tasted with a wooden spoon and never gave a recipe."
+        },
+        {
+          "text": "Por más que lo intento, a mí el guiso no me sabe igual.",
+          "vi": "Cố mấy món hầm của tôi cũng không ra vị ấy.",
+          "en": "However hard I try, my stew never tastes the same."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Bà dùng gì để nếm?",
+            "en": "What did she taste with?"
+          },
+          "options": [
+            {
+              "vi": "Thìa gỗ",
+              "en": "A wooden spoon"
+            },
+            {
+              "vi": "Nĩa",
+              "en": "A fork"
+            },
+            {
+              "vi": "Ngón tay",
+              "en": "Her finger"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Người viết làm lại món hầm thế nào?",
+            "en": "How is the writer's stew?"
+          },
+          "options": [
+            {
+              "vi": "Không giống vị cũ",
+              "en": "It never tastes the same"
+            },
+            {
+              "vi": "Ngon hơn",
+              "en": "Better"
+            },
+            {
+              "vi": "Chưa từng thử",
+              "en": "Never tried"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
