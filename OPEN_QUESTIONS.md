@@ -29,7 +29,7 @@
     f. Đủ 12 Unit A1 và 12 Unit HSK 1 trước, rồi mới lên cấp sau.
 18. (Đã chốt 05/12/2026) Chế độ tăng tốc: thêm mục tiêu 60 phút (20/16 từ mới) và 90 phút (25/20), ghi vào SPEC 10.9. Số từ do mình đề xuất; bạn muốn đổi thì báo.
 
-## Đề xuất lộ trình kết hợp 2 năm theo chuẩn HSK và DELE (CHỜ DUYỆT, 05/12/2026)
+## Đề xuất lộ trình kết hợp 2 năm theo chuẩn HSK và DELE (THAY BẰNG SPEC 10.10, 05/12/2026)
 19. Ghép lộ trình của bạn với cách app đang làm. 1,5 giờ/ngày. Mục tiêu chắc chắn: HSK 4 và DELE B2 sau 2 năm; mục tiêu cố gắng: HSK 5 và C1.
    - Tháng 1–2: tiếng Trung 60 phút (Pinyin, Hán tự, HSK 1). Tiếng Tây Ban Nha 15–30 phút: phát âm, nghe, chưa học từ mới nhiều (giữ ý "lệch pha" của bạn).
    - Tháng 3–6: mỗi tiếng 45 phút. HSK 2 và A1 → A2. Bắt đầu nhại theo (shadowing) và nói với người thật 1 buổi/tuần từ tháng 4, không đợi tới tháng 11.

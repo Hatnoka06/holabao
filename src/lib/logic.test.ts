@@ -27,6 +27,7 @@ test('giới hạn từ mới theo SPEC 10.7', () => {
   expect(newWordLimits(45)).toEqual({ es: 15, zh: 12 })
   expect(newWordLimits(60)).toEqual({ es: 20, zh: 16 })
   expect(newWordLimits(90)).toEqual({ es: 25, zh: 20 })
+  expect(newWordLimits(180)).toEqual({ es: 40, zh: 30 })
 })
 
 const days = (...list: string[]) => new Set(list)

@@ -10,7 +10,7 @@ export default function Choice<T extends string>({ legend, name, value, options,
   return (
     <fieldset>
       <legend className="mb-2 font-bold">{legend}</legend>
-      <div className="grid auto-cols-fr grid-flow-col gap-2">
+      <div className={`grid gap-2 ${options.length > 6 ? 'grid-cols-4 sm:grid-cols-8' : 'auto-cols-fr grid-flow-col'}`}>
         {options.map((option) => (
           <label
             key={option.value}

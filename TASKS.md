@@ -130,4 +130,6 @@
 - [ ] Spanish C2
 
 - [x] Tối ưu iPad: dưới 1024px dùng thanh dưới đáy, khung viết vừa màn hình khi xoay (05/12/2026)
-- [ ] Chờ duyệt: lộ trình kết hợp 2 năm theo HSK/DELE (OPEN_QUESTIONS 19)
+- [x] Lộ trình tăng tốc tối đa (SPEC 10.10); mục tiêu 120 và 180 phút
+- [ ] Giáo trình đủ HSK 1–6 chuẩn mới và A1–C2 (SPEC 10.11): bổ sung HSK 1 lên 300 từ và A1 lên 600 trước, rồi từng cấp
+- [ ] Luyện nói nhại theo (làm trước khi sang cấp 2)

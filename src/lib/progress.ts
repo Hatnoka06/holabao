@@ -1,9 +1,11 @@
-export const GOALS = [10, 20, 30, 45, 60, 90] as const
+export const GOALS = [10, 20, 30, 45, 60, 90, 120, 180] as const
 /** Từ mức này trở lên là chế độ tăng tốc (SPEC 10.9) */
 export const BOOST = 60
 
-/** SPEC 10.7, 10.9 */
+/** SPEC 10.7, 10.9, 10.10 */
 export function newWordLimits(goal: number): { es: number; zh: number } {
+  if (goal >= 180) return { es: 40, zh: 30 }
+  if (goal >= 120) return { es: 30, zh: 25 }
   if (goal >= 90) return { es: 25, zh: 20 }
   if (goal >= 60) return { es: 20, zh: 16 }
   if (goal >= 45) return { es: 15, zh: 12 }

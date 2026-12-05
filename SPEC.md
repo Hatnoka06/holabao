@@ -281,6 +281,13 @@ Mục này được ưu tiên nếu khác với các mục phía trên.
 10.7 Từ mới mỗi ngày (ES/ZH khi học cả hai): 10 phút 4/3; 20 phút 7/5; 30 phút 10/8; 45 phút 15/12. Ngày chỉ học một tiếng thì dùng số của tiếng đó.
 
 10.9 Chế độ tăng tốc (chủ dự án duyệt 05/12/2026): thêm mục tiêu 60 phút (20/16 từ mới) và 90 phút (25/20). Khi chọn, cài đặt nhắc chia 2 buổi và giữ phần Ôn tập.
+10.10 Lộ trình tăng tốc tối đa (chủ dự án giao Claude chọn, 05/12/2026):
+  - Mục tiêu: sau 4 tháng nói được cả hai thứ tiếng ở mức giao tiếp hằng ngày (A2, chạm B1; HSK 2–3 chuẩn mới). HSK 4 và DELE B2 khoảng tháng 10–12 nếu học 3–4 giờ/ngày; nhanh hơn nếu học nhiều giờ hơn.
+  - HSK theo chuẩn mới (HSK 3.0), số từ cộng dồn: cấp 1 300, cấp 2 500, cấp 3 1.000, cấp 4 2.000. Tiếng Tây Ban Nha theo khung CEFR và Plan Curricular Instituto Cervantes: A1 khoảng 600, A2 1.200, B1 2.500, B2 4.000.
+  - Thêm mục tiêu 120 phút (30/25 từ mới) và 180 phút (40/30).
+  - Không lệch pha: học cả hai ngay từ đầu (phần nhập môn đã có). Mỗi cấp có thi thử theo dạng đề HSK / DELE trước khi lên cấp.
+  - Nội dung các cấp sau làm theo danh sách từ chính thức; thứ tự: bổ sung HSK 1 đủ 300 và A1 đủ 600, rồi HSK 2 + A2, HSK 3 + B1, HSK 4 + B2. Luyện nói nhại theo làm sớm, trước khi sang cấp 2.
+10.11 Phạm vi giáo trình (chủ dự án yêu cầu 05/12/2026): làm đủ HSK 1–6 chuẩn mới (5.400 từ cộng dồn) và A1–C2. Làm lần lượt từng cấp theo thứ tự ở 10.10, mỗi cấp chia Unit theo chủ đề, mỗi Unit một lô, kiểm tra sau mỗi lô. Danh sách từ lấy từ nguồn chính thức hoặc nguồn mở có giấy phép, để trong `reference/` (không commit).
 10.8 Cách học nhanh hai thứ tiếng (duyệt 05/12/2026), làm theo thứ tự:
   (1) Kiểm tra cuối Unit 12 câu (từ vựng, nghe, ngữ pháp, xếp câu); đạt 80% mới mở Unit sau cùng thứ tiếng; thi thử cuối cấp sau.
   (2) Tiếng Trung bắt đầu bằng Pinyin + thanh điệu + Hán tự nhập môn; tiếng Tây Ban Nha vào Unit 1 ngay.
