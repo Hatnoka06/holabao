@@ -63,3 +63,4 @@
 - Tiếng TBN B1 Unit 13–16 (bị động, mệnh lệnh phủ định, cụm động từ, lập luận): needsReview.
 - Tiếng TBN B1 Unit 17–19 (ẩm thực, thiên nhiên, đồ vật trong nhà): B1 = 1.248 từ, tích lũy A1–B1 = 2.444. Danh sách từ tự chọn, chưa đối chiếu PCIC/DELE; bảng chia (thêm futuro, condicional, subjuntivo) sinh tự động; needsReview.
 - Tiếng TBN B2 Unit 1–4 (tính cách, tuyển dụng, giáo dục, sức khỏe): needsReview; bảng chia từ B2 thêm imperfecto/pluscuamperfecto de subjuntivo và condicional compuesto.
+- Tiếng TBN B2 Unit 5–8 (môi trường, khoa học, chính trị, pháp luật; câu điều kiện loại 3, bị động): needsReview.

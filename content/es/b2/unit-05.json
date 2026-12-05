@@ -1,0 +1,2511 @@
+{
+  "id": "es.b2.u05",
+  "lang": "es",
+  "level": "B2",
+  "unit": 5,
+  "title": {
+    "vi": "Môi trường và thiên tai",
+    "en": "Environment and natural disasters"
+  },
+  "words": [
+    {
+      "id": "es.b2.ecosistema",
+      "conceptId": "es-b2-ecosistema",
+      "word": "ecosistema",
+      "vi": "hệ sinh thái",
+      "en": "ecosystem",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El ecosistema es frágil.",
+          "vi": "Hệ sinh thái mong manh.",
+          "en": "The ecosystem is fragile."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.biodiversidad",
+      "conceptId": "es-b2-biodiversidad",
+      "word": "biodiversidad",
+      "vi": "đa dạng sinh học",
+      "en": "biodiversity",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La selva guarda gran biodiversidad.",
+          "vi": "Rừng nhiệt đới rất đa dạng sinh học.",
+          "en": "The jungle holds great biodiversity."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.reciclaje",
+      "conceptId": "es-b2-reciclaje",
+      "word": "reciclaje",
+      "vi": "việc tái chế",
+      "en": "recycling",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El reciclaje reduce la basura.",
+          "vi": "Tái chế giảm rác.",
+          "en": "Recycling cuts waste."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.vertedero",
+      "conceptId": "es-b2-vertedero",
+      "word": "vertedero",
+      "vi": "bãi rác",
+      "en": "landfill",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El vertedero está lleno.",
+          "vi": "Bãi rác đầy rồi.",
+          "en": "The landfill is full."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.contaminante",
+      "conceptId": "es-b2-contaminante",
+      "word": "contaminante",
+      "vi": "gây ô nhiễm",
+      "en": "polluting",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es una industria contaminante.",
+          "vi": "Ngành công nghiệp gây ô nhiễm.",
+          "en": "It is a polluting industry."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.calentamiento-global",
+      "conceptId": "es-b2-calentamiento-global",
+      "word": "calentamiento global",
+      "vi": "nóng lên toàn cầu",
+      "en": "global warming",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El calentamiento global avanza.",
+          "vi": "Trái đất đang nóng lên.",
+          "en": "Global warming is advancing."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.seismo",
+      "conceptId": "es-b2-seismo",
+      "word": "seísmo",
+      "vi": "động đất",
+      "en": "earthquake",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El seísmo duró un minuto.",
+          "vi": "Trận động đất kéo dài một phút.",
+          "en": "The quake lasted a minute."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.tsunami",
+      "conceptId": "es-b2-tsunami",
+      "word": "tsunami",
+      "vi": "sóng thần",
+      "en": "tsunami",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hubo alerta de tsunami.",
+          "vi": "Có cảnh báo sóng thần.",
+          "en": "There was a tsunami warning."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.incendio-forestal",
+      "conceptId": "es-b2-incendio-forestal",
+      "word": "incendio forestal",
+      "vi": "cháy rừng",
+      "en": "forest fire",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El incendio forestal sigue activo.",
+          "vi": "Cháy rừng chưa tắt.",
+          "en": "The forest fire is still burning."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.catastrofe",
+      "conceptId": "es-b2-catastrofe",
+      "word": "catástrofe",
+      "vi": "thảm họa",
+      "en": "catastrophe",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Fue una catástrofe natural.",
+          "vi": "Đó là thiên tai thảm khốc.",
+          "en": "It was a natural catastrophe."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.damnificado",
+      "conceptId": "es-b2-damnificado",
+      "word": "damnificado",
+      "vi": "người bị thiệt hại",
+      "en": "disaster victim",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Ayudan a los damnificados.",
+          "vi": "Họ giúp người bị nạn.",
+          "en": "They are helping the victims."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.rescate",
+      "conceptId": "es-b2-rescate",
+      "word": "rescate",
+      "vi": "cuộc cứu hộ",
+      "en": "rescue",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El rescate fue difícil.",
+          "vi": "Cứu hộ khó khăn.",
+          "en": "The rescue was difficult."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.evacuar",
+      "conceptId": "es-b2-evacuar",
+      "word": "evacuar",
+      "vi": "sơ tán",
+      "en": "to evacuate",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Evacuaron el pueblo.",
+          "vi": "Họ sơ tán làng.",
+          "en": "They evacuated the village."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "evacuo",
+          "evacuas",
+          "evacua",
+          "evacuamos",
+          "evacuáis",
+          "evacuan"
+        ],
+        "indefinido": [
+          "evacué",
+          "evacuaste",
+          "evacuó",
+          "evacuamos",
+          "evacuasteis",
+          "evacuaron"
+        ],
+        "imperfecto": [
+          "evacuaba",
+          "evacuabas",
+          "evacuaba",
+          "evacuábamos",
+          "evacuabais",
+          "evacuaban"
+        ],
+        "perfecto": [
+          "he evacuado",
+          "has evacuado",
+          "ha evacuado",
+          "hemos evacuado",
+          "habéis evacuado",
+          "han evacuado"
+        ],
+        "futuro": [
+          "evacuaré",
+          "evacuarás",
+          "evacuará",
+          "evacuaremos",
+          "evacuaréis",
+          "evacuarán"
+        ],
+        "condicional": [
+          "evacuaría",
+          "evacuarías",
+          "evacuaría",
+          "evacuaríamos",
+          "evacuaríais",
+          "evacuarían"
+        ],
+        "subjuntivo": [
+          "evacue",
+          "evacues",
+          "evacue",
+          "evacuemos",
+          "evacuéis",
+          "evacuen"
+        ],
+        "imperfecto de subjuntivo": [
+          "evacuara",
+          "evacuaras",
+          "evacuara",
+          "evacuáramos",
+          "evacuarais",
+          "evacuaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera evacuado",
+          "hubieras evacuado",
+          "hubiera evacuado",
+          "hubiéramos evacuado",
+          "hubierais evacuado",
+          "hubieran evacuado"
+        ],
+        "condicional compuesto": [
+          "habría evacuado",
+          "habrías evacuado",
+          "habría evacuado",
+          "habríamos evacuado",
+          "habríais evacuado",
+          "habrían evacuado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.arrasar",
+      "conceptId": "es-b2-arrasar",
+      "word": "arrasar",
+      "vi": "tàn phá sạch",
+      "en": "to raze, devastate",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El fuego arrasó el bosque.",
+          "vi": "Lửa thiêu rụi rừng.",
+          "en": "The fire destroyed the forest."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "arraso",
+          "arrasas",
+          "arrasa",
+          "arrasamos",
+          "arrasáis",
+          "arrasan"
+        ],
+        "indefinido": [
+          "arrasé",
+          "arrasaste",
+          "arrasó",
+          "arrasamos",
+          "arrasasteis",
+          "arrasaron"
+        ],
+        "imperfecto": [
+          "arrasaba",
+          "arrasabas",
+          "arrasaba",
+          "arrasábamos",
+          "arrasabais",
+          "arrasaban"
+        ],
+        "perfecto": [
+          "he arrasado",
+          "has arrasado",
+          "ha arrasado",
+          "hemos arrasado",
+          "habéis arrasado",
+          "han arrasado"
+        ],
+        "futuro": [
+          "arrasaré",
+          "arrasarás",
+          "arrasará",
+          "arrasaremos",
+          "arrasaréis",
+          "arrasarán"
+        ],
+        "condicional": [
+          "arrasaría",
+          "arrasarías",
+          "arrasaría",
+          "arrasaríamos",
+          "arrasaríais",
+          "arrasarían"
+        ],
+        "subjuntivo": [
+          "arrase",
+          "arrases",
+          "arrase",
+          "arrasemos",
+          "arraséis",
+          "arrasen"
+        ],
+        "imperfecto de subjuntivo": [
+          "arrasara",
+          "arrasaras",
+          "arrasara",
+          "arrasáramos",
+          "arrasarais",
+          "arrasaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera arrasado",
+          "hubieras arrasado",
+          "hubiera arrasado",
+          "hubiéramos arrasado",
+          "hubierais arrasado",
+          "hubieran arrasado"
+        ],
+        "condicional compuesto": [
+          "habría arrasado",
+          "habrías arrasado",
+          "habría arrasado",
+          "habríamos arrasado",
+          "habríais arrasado",
+          "habrían arrasado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.devastar",
+      "conceptId": "es-b2-devastar",
+      "word": "devastar",
+      "vi": "tàn phá",
+      "en": "to devastate",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El huracán devastó la isla.",
+          "vi": "Bão tàn phá đảo.",
+          "en": "The hurricane devastated the island."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "devasto",
+          "devastas",
+          "devasta",
+          "devastamos",
+          "devastáis",
+          "devastan"
+        ],
+        "indefinido": [
+          "devasté",
+          "devastaste",
+          "devastó",
+          "devastamos",
+          "devastasteis",
+          "devastaron"
+        ],
+        "imperfecto": [
+          "devastaba",
+          "devastabas",
+          "devastaba",
+          "devastábamos",
+          "devastabais",
+          "devastaban"
+        ],
+        "perfecto": [
+          "he devastado",
+          "has devastado",
+          "ha devastado",
+          "hemos devastado",
+          "habéis devastado",
+          "han devastado"
+        ],
+        "futuro": [
+          "devastaré",
+          "devastarás",
+          "devastará",
+          "devastaremos",
+          "devastaréis",
+          "devastarán"
+        ],
+        "condicional": [
+          "devastaría",
+          "devastarías",
+          "devastaría",
+          "devastaríamos",
+          "devastaríais",
+          "devastarían"
+        ],
+        "subjuntivo": [
+          "devaste",
+          "devastes",
+          "devaste",
+          "devastemos",
+          "devastéis",
+          "devasten"
+        ],
+        "imperfecto de subjuntivo": [
+          "devastara",
+          "devastaras",
+          "devastara",
+          "devastáramos",
+          "devastarais",
+          "devastaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera devastado",
+          "hubieras devastado",
+          "hubiera devastado",
+          "hubiéramos devastado",
+          "hubierais devastado",
+          "hubieran devastado"
+        ],
+        "condicional compuesto": [
+          "habría devastado",
+          "habrías devastado",
+          "habría devastado",
+          "habríamos devastado",
+          "habríais devastado",
+          "habrían devastado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.desbordarse",
+      "conceptId": "es-b2-desbordarse",
+      "word": "desbordarse",
+      "vi": "tràn bờ",
+      "en": "to overflow",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El río se desbordó.",
+          "vi": "Sông tràn bờ.",
+          "en": "The river burst its banks."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me desbordo",
+          "te desbordas",
+          "se desborda",
+          "nos desbordamos",
+          "os desbordáis",
+          "se desbordan"
+        ],
+        "indefinido": [
+          "me desbordé",
+          "te desbordaste",
+          "se desbordó",
+          "nos desbordamos",
+          "os desbordasteis",
+          "se desbordaron"
+        ],
+        "imperfecto": [
+          "me desbordaba",
+          "te desbordabas",
+          "se desbordaba",
+          "nos desbordábamos",
+          "os desbordabais",
+          "se desbordaban"
+        ],
+        "perfecto": [
+          "me he desbordado",
+          "te has desbordado",
+          "se ha desbordado",
+          "nos hemos desbordado",
+          "os habéis desbordado",
+          "se han desbordado"
+        ],
+        "futuro": [
+          "me desbordaré",
+          "te desbordarás",
+          "se desbordará",
+          "nos desbordaremos",
+          "os desbordaréis",
+          "se desbordarán"
+        ],
+        "condicional": [
+          "me desbordaría",
+          "te desbordarías",
+          "se desbordaría",
+          "nos desbordaríamos",
+          "os desbordaríais",
+          "se desbordarían"
+        ],
+        "subjuntivo": [
+          "me desborde",
+          "te desbordes",
+          "se desborde",
+          "nos desbordemos",
+          "os desbordéis",
+          "se desborden"
+        ],
+        "imperfecto de subjuntivo": [
+          "me desbordara",
+          "te desbordaras",
+          "se desbordara",
+          "nos desbordáramos",
+          "os desbordarais",
+          "se desbordaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera desbordado",
+          "te hubieras desbordado",
+          "se hubiera desbordado",
+          "nos hubiéramos desbordado",
+          "os hubierais desbordado",
+          "se hubieran desbordado"
+        ],
+        "condicional compuesto": [
+          "me habría desbordado",
+          "te habrías desbordado",
+          "se habría desbordado",
+          "nos habríamos desbordado",
+          "os habríais desbordado",
+          "se habrían desbordado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.temblar",
+      "conceptId": "es-b2-temblar",
+      "word": "temblar",
+      "vi": "rung chuyển; run",
+      "en": "to shake, tremble",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La tierra tembló.",
+          "vi": "Đất rung chuyển.",
+          "en": "The ground shook."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "tiemblo",
+          "tiemblas",
+          "tiembla",
+          "temblamos",
+          "tembláis",
+          "tiemblan"
+        ],
+        "indefinido": [
+          "temblé",
+          "temblaste",
+          "tembló",
+          "temblamos",
+          "temblasteis",
+          "temblaron"
+        ],
+        "imperfecto": [
+          "temblaba",
+          "temblabas",
+          "temblaba",
+          "temblábamos",
+          "temblabais",
+          "temblaban"
+        ],
+        "perfecto": [
+          "he temblado",
+          "has temblado",
+          "ha temblado",
+          "hemos temblado",
+          "habéis temblado",
+          "han temblado"
+        ],
+        "futuro": [
+          "temblaré",
+          "temblarás",
+          "temblará",
+          "temblaremos",
+          "temblaréis",
+          "temblarán"
+        ],
+        "condicional": [
+          "temblaría",
+          "temblarías",
+          "temblaría",
+          "temblaríamos",
+          "temblaríais",
+          "temblarían"
+        ],
+        "subjuntivo": [
+          "tiemble",
+          "tiembles",
+          "tiemble",
+          "temblemos",
+          "tembléis",
+          "tiemblen"
+        ],
+        "imperfecto de subjuntivo": [
+          "temblara",
+          "temblaras",
+          "temblara",
+          "tembláramos",
+          "temblarais",
+          "temblaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera temblado",
+          "hubieras temblado",
+          "hubiera temblado",
+          "hubiéramos temblado",
+          "hubierais temblado",
+          "hubieran temblado"
+        ],
+        "condicional compuesto": [
+          "habría temblado",
+          "habrías temblado",
+          "habría temblado",
+          "habríamos temblado",
+          "habríais temblado",
+          "habrían temblado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.derrumbarse",
+      "conceptId": "es-b2-derrumbarse",
+      "word": "derrumbarse",
+      "vi": "đổ sập",
+      "en": "to collapse",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El puente se derrumbó.",
+          "vi": "Cầu sập.",
+          "en": "The bridge collapsed."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me derrumbo",
+          "te derrumbas",
+          "se derrumba",
+          "nos derrumbamos",
+          "os derrumbáis",
+          "se derrumban"
+        ],
+        "indefinido": [
+          "me derrumbé",
+          "te derrumbaste",
+          "se derrumbó",
+          "nos derrumbamos",
+          "os derrumbasteis",
+          "se derrumbaron"
+        ],
+        "imperfecto": [
+          "me derrumbaba",
+          "te derrumbabas",
+          "se derrumbaba",
+          "nos derrumbábamos",
+          "os derrumbabais",
+          "se derrumbaban"
+        ],
+        "perfecto": [
+          "me he derrumbado",
+          "te has derrumbado",
+          "se ha derrumbado",
+          "nos hemos derrumbado",
+          "os habéis derrumbado",
+          "se han derrumbado"
+        ],
+        "futuro": [
+          "me derrumbaré",
+          "te derrumbarás",
+          "se derrumbará",
+          "nos derrumbaremos",
+          "os derrumbaréis",
+          "se derrumbarán"
+        ],
+        "condicional": [
+          "me derrumbaría",
+          "te derrumbarías",
+          "se derrumbaría",
+          "nos derrumbaríamos",
+          "os derrumbaríais",
+          "se derrumbarían"
+        ],
+        "subjuntivo": [
+          "me derrumbe",
+          "te derrumbes",
+          "se derrumbe",
+          "nos derrumbemos",
+          "os derrumbéis",
+          "se derrumben"
+        ],
+        "imperfecto de subjuntivo": [
+          "me derrumbara",
+          "te derrumbaras",
+          "se derrumbara",
+          "nos derrumbáramos",
+          "os derrumbarais",
+          "se derrumbaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera derrumbado",
+          "te hubieras derrumbado",
+          "se hubiera derrumbado",
+          "nos hubiéramos derrumbado",
+          "os hubierais derrumbado",
+          "se hubieran derrumbado"
+        ],
+        "condicional compuesto": [
+          "me habría derrumbado",
+          "te habrías derrumbado",
+          "se habría derrumbado",
+          "nos habríamos derrumbado",
+          "os habríais derrumbado",
+          "se habrían derrumbado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.abastecimiento",
+      "conceptId": "es-b2-abastecimiento",
+      "word": "abastecimiento",
+      "vi": "nguồn cung cấp",
+      "en": "supply",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Se cortó el abastecimiento de agua.",
+          "vi": "Nguồn nước bị cắt.",
+          "en": "The water supply was cut off."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.sostenibilidad",
+      "conceptId": "es-b2-sostenibilidad",
+      "word": "sostenibilidad",
+      "vi": "tính bền vững",
+      "en": "sustainability",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La sostenibilidad importa.",
+          "vi": "Bền vững là quan trọng.",
+          "en": "Sustainability matters."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.energia-renovable",
+      "conceptId": "es-b2-energia-renovable",
+      "word": "energía renovable",
+      "vi": "năng lượng tái tạo",
+      "en": "renewable energy",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Invierten en energía renovable.",
+          "vi": "Họ đầu tư năng lượng tái tạo.",
+          "en": "They invest in renewable energy."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.panel-solar",
+      "conceptId": "es-b2-panel-solar",
+      "word": "panel solar",
+      "vi": "tấm pin mặt trời",
+      "en": "solar panel",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Instalamos paneles solares.",
+          "vi": "Chúng tôi lắp pin mặt trời.",
+          "en": "We installed solar panels."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.aerogenerador",
+      "conceptId": "es-b2-aerogenerador",
+      "word": "aerogenerador",
+      "vi": "tua-bin gió",
+      "en": "wind turbine",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay aerogeneradores en la colina.",
+          "vi": "Trên đồi có tua-bin gió.",
+          "en": "There are turbines on the hill."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.combustible-fosil",
+      "conceptId": "es-b2-combustible-fosil",
+      "word": "combustible fósil",
+      "vi": "nhiên liệu hóa thạch",
+      "en": "fossil fuel",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay que dejar los combustibles fósiles.",
+          "vi": "Phải bỏ nhiên liệu hóa thạch.",
+          "en": "We must give up fossil fuels."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.gas-natural",
+      "conceptId": "es-b2-gas-natural",
+      "word": "gas natural",
+      "vi": "khí tự nhiên",
+      "en": "natural gas",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La casa usa gas natural.",
+          "vi": "Nhà dùng khí tự nhiên.",
+          "en": "The house uses natural gas."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.central-nuclear",
+      "conceptId": "es-b2-central-nuclear",
+      "word": "central nuclear",
+      "vi": "nhà máy điện hạt nhân",
+      "en": "nuclear power station",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Cerrarán la central nuclear.",
+          "vi": "Họ sẽ đóng nhà máy hạt nhân.",
+          "en": "They will close the nuclear plant."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.pesticida",
+      "conceptId": "es-b2-pesticida",
+      "word": "pesticida",
+      "vi": "thuốc trừ sâu",
+      "en": "pesticide",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No usan pesticidas.",
+          "vi": "Họ không dùng thuốc trừ sâu.",
+          "en": "They use no pesticides."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.fertilizante",
+      "conceptId": "es-b2-fertilizante",
+      "word": "fertilizante",
+      "vi": "phân bón",
+      "en": "fertiliser",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El fertilizante es natural.",
+          "vi": "Phân bón tự nhiên.",
+          "en": "The fertiliser is natural."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.transgenico",
+      "conceptId": "es-b2-transgenico",
+      "word": "transgénico",
+      "vi": "biến đổi gen",
+      "en": "genetically modified",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Evita el maíz transgénico.",
+          "vi": "Cô tránh ngô biến đổi gen.",
+          "en": "She avoids GM maize."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.cultivo",
+      "conceptId": "es-b2-cultivo",
+      "word": "cultivo",
+      "vi": "cây trồng; việc canh tác",
+      "en": "crop, cultivation",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La sequía daña los cultivos.",
+          "vi": "Hạn hán hại mùa màng.",
+          "en": "Drought damages crops."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.regadio",
+      "conceptId": "es-b2-regadio",
+      "word": "regadío",
+      "vi": "đất tưới tiêu",
+      "en": "irrigation",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es una zona de regadío.",
+          "vi": "Đây là vùng tưới tiêu.",
+          "en": "It's an irrigated area."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.embalse",
+      "conceptId": "es-b2-embalse",
+      "word": "embalse",
+      "vi": "hồ chứa",
+      "en": "reservoir",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los embalses están bajos.",
+          "vi": "Hồ chứa cạn.",
+          "en": "Reservoirs are low."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.presa",
+      "conceptId": "es-b2-presa",
+      "word": "presa",
+      "vi": "đập nước; con mồi",
+      "en": "dam; prey",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La presa controla el río.",
+          "vi": "Đập điều tiết sông.",
+          "en": "The dam controls the river."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.acuifero",
+      "conceptId": "es-b2-acuifero",
+      "word": "acuífero",
+      "vi": "tầng nước ngầm",
+      "en": "aquifer",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El acuífero se está secando.",
+          "vi": "Tầng nước ngầm đang cạn.",
+          "en": "The aquifer is drying up."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.vertido",
+      "conceptId": "es-b2-vertido",
+      "word": "vertido",
+      "vi": "sự xả thải, tràn",
+      "en": "spill, discharge",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Denunciaron un vertido tóxico.",
+          "vi": "Họ tố cáo vụ xả độc.",
+          "en": "They reported a toxic spill."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.marea-negra",
+      "conceptId": "es-b2-marea-negra",
+      "word": "marea negra",
+      "vi": "thủy triều đen (tràn dầu)",
+      "en": "oil slick",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La marea negra llegó a la costa.",
+          "vi": "Dầu loang vào bờ.",
+          "en": "The oil slick reached the coast."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.ozono",
+      "conceptId": "es-b2-ozono",
+      "word": "ozono",
+      "vi": "ozon",
+      "en": "ozone",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La capa de ozono se recupera.",
+          "vi": "Tầng ozon đang hồi phục.",
+          "en": "The ozone layer is recovering."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.especie-en-peligro",
+      "conceptId": "es-b2-especie-en-peligro",
+      "word": "especie en peligro",
+      "vi": "loài nguy cấp",
+      "en": "endangered species",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El lince es una especie en peligro.",
+          "vi": "Linh miêu là loài nguy cấp.",
+          "en": "The lynx is an endangered species."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.habitat",
+      "conceptId": "es-b2-habitat",
+      "word": "hábitat",
+      "vi": "môi trường sống",
+      "en": "habitat",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Pierden su hábitat.",
+          "vi": "Chúng mất nơi sống.",
+          "en": "They are losing their habitat."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.preservar",
+      "conceptId": "es-b2-preservar",
+      "word": "preservar",
+      "vi": "gìn giữ",
+      "en": "to preserve",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Preservemos los humedales.",
+          "vi": "Hãy giữ gìn đất ngập nước.",
+          "en": "Let's preserve the wetlands."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "preservo",
+          "preservas",
+          "preserva",
+          "preservamos",
+          "preserváis",
+          "preservan"
+        ],
+        "indefinido": [
+          "preservé",
+          "preservaste",
+          "preservó",
+          "preservamos",
+          "preservasteis",
+          "preservaron"
+        ],
+        "imperfecto": [
+          "preservaba",
+          "preservabas",
+          "preservaba",
+          "preservábamos",
+          "preservabais",
+          "preservaban"
+        ],
+        "perfecto": [
+          "he preservado",
+          "has preservado",
+          "ha preservado",
+          "hemos preservado",
+          "habéis preservado",
+          "han preservado"
+        ],
+        "futuro": [
+          "preservaré",
+          "preservarás",
+          "preservará",
+          "preservaremos",
+          "preservaréis",
+          "preservarán"
+        ],
+        "condicional": [
+          "preservaría",
+          "preservarías",
+          "preservaría",
+          "preservaríamos",
+          "preservaríais",
+          "preservarían"
+        ],
+        "subjuntivo": [
+          "preserve",
+          "preserves",
+          "preserve",
+          "preservemos",
+          "preservéis",
+          "preserven"
+        ],
+        "imperfecto de subjuntivo": [
+          "preservara",
+          "preservaras",
+          "preservara",
+          "preserváramos",
+          "preservarais",
+          "preservaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera preservado",
+          "hubieras preservado",
+          "hubiera preservado",
+          "hubiéramos preservado",
+          "hubierais preservado",
+          "hubieran preservado"
+        ],
+        "condicional compuesto": [
+          "habría preservado",
+          "habrías preservado",
+          "habría preservado",
+          "habríamos preservado",
+          "habríais preservado",
+          "habrían preservado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.agotar",
+      "conceptId": "es-b2-agotar",
+      "word": "agotar",
+      "vi": "làm cạn kiệt",
+      "en": "to use up, exhaust",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Estamos agotando los recursos.",
+          "vi": "Ta đang vắt kiệt tài nguyên.",
+          "en": "We are using up resources."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "agoto",
+          "agotas",
+          "agota",
+          "agotamos",
+          "agotáis",
+          "agotan"
+        ],
+        "indefinido": [
+          "agoté",
+          "agotaste",
+          "agotó",
+          "agotamos",
+          "agotasteis",
+          "agotaron"
+        ],
+        "imperfecto": [
+          "agotaba",
+          "agotabas",
+          "agotaba",
+          "agotábamos",
+          "agotabais",
+          "agotaban"
+        ],
+        "perfecto": [
+          "he agotado",
+          "has agotado",
+          "ha agotado",
+          "hemos agotado",
+          "habéis agotado",
+          "han agotado"
+        ],
+        "futuro": [
+          "agotaré",
+          "agotarás",
+          "agotará",
+          "agotaremos",
+          "agotaréis",
+          "agotarán"
+        ],
+        "condicional": [
+          "agotaría",
+          "agotarías",
+          "agotaría",
+          "agotaríamos",
+          "agotaríais",
+          "agotarían"
+        ],
+        "subjuntivo": [
+          "agote",
+          "agotes",
+          "agote",
+          "agotemos",
+          "agotéis",
+          "agoten"
+        ],
+        "imperfecto de subjuntivo": [
+          "agotara",
+          "agotaras",
+          "agotara",
+          "agotáramos",
+          "agotarais",
+          "agotaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera agotado",
+          "hubieras agotado",
+          "hubiera agotado",
+          "hubiéramos agotado",
+          "hubierais agotado",
+          "hubieran agotado"
+        ],
+        "condicional compuesto": [
+          "habría agotado",
+          "habrías agotado",
+          "habría agotado",
+          "habríamos agotado",
+          "habríais agotado",
+          "habrían agotado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.sensibilizar",
+      "conceptId": "es-b2-sensibilizar",
+      "word": "sensibilizar",
+      "vi": "nâng cao ý thức",
+      "en": "to raise awareness",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Quieren sensibilizar a la gente.",
+          "vi": "Họ muốn nâng ý thức người dân.",
+          "en": "They want to raise awareness."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "sensibilizo",
+          "sensibilizas",
+          "sensibiliza",
+          "sensibilizamos",
+          "sensibilizáis",
+          "sensibilizan"
+        ],
+        "indefinido": [
+          "sensibilicé",
+          "sensibilizaste",
+          "sensibilizó",
+          "sensibilizamos",
+          "sensibilizasteis",
+          "sensibilizaron"
+        ],
+        "imperfecto": [
+          "sensibilizaba",
+          "sensibilizabas",
+          "sensibilizaba",
+          "sensibilizábamos",
+          "sensibilizabais",
+          "sensibilizaban"
+        ],
+        "perfecto": [
+          "he sensibilizado",
+          "has sensibilizado",
+          "ha sensibilizado",
+          "hemos sensibilizado",
+          "habéis sensibilizado",
+          "han sensibilizado"
+        ],
+        "futuro": [
+          "sensibilizaré",
+          "sensibilizarás",
+          "sensibilizará",
+          "sensibilizaremos",
+          "sensibilizaréis",
+          "sensibilizarán"
+        ],
+        "condicional": [
+          "sensibilizaría",
+          "sensibilizarías",
+          "sensibilizaría",
+          "sensibilizaríamos",
+          "sensibilizaríais",
+          "sensibilizarían"
+        ],
+        "subjuntivo": [
+          "sensibilice",
+          "sensibilices",
+          "sensibilice",
+          "sensibilicemos",
+          "sensibilicéis",
+          "sensibilicen"
+        ],
+        "imperfecto de subjuntivo": [
+          "sensibilizara",
+          "sensibilizaras",
+          "sensibilizara",
+          "sensibilizáramos",
+          "sensibilizarais",
+          "sensibilizaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera sensibilizado",
+          "hubieras sensibilizado",
+          "hubiera sensibilizado",
+          "hubiéramos sensibilizado",
+          "hubierais sensibilizado",
+          "hubieran sensibilizado"
+        ],
+        "condicional compuesto": [
+          "habría sensibilizado",
+          "habrías sensibilizado",
+          "habría sensibilizado",
+          "habríamos sensibilizado",
+          "habríais sensibilizado",
+          "habrían sensibilizado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.deteriorar",
+      "conceptId": "es-b2-deteriorar",
+      "word": "deteriorar",
+      "vi": "làm xuống cấp",
+      "en": "to damage, deteriorate",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La lluvia ácida deteriora la piedra.",
+          "vi": "Mưa axit làm hỏng đá.",
+          "en": "Acid rain damages stone."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "deterioro",
+          "deterioras",
+          "deteriora",
+          "deterioramos",
+          "deterioráis",
+          "deterioran"
+        ],
+        "indefinido": [
+          "deterioré",
+          "deterioraste",
+          "deterioró",
+          "deterioramos",
+          "deteriorasteis",
+          "deterioraron"
+        ],
+        "imperfecto": [
+          "deterioraba",
+          "deteriorabas",
+          "deterioraba",
+          "deteriorábamos",
+          "deteriorabais",
+          "deterioraban"
+        ],
+        "perfecto": [
+          "he deteriorado",
+          "has deteriorado",
+          "ha deteriorado",
+          "hemos deteriorado",
+          "habéis deteriorado",
+          "han deteriorado"
+        ],
+        "futuro": [
+          "deterioraré",
+          "deteriorarás",
+          "deteriorará",
+          "deterioraremos",
+          "deterioraréis",
+          "deteriorarán"
+        ],
+        "condicional": [
+          "deterioraría",
+          "deteriorarías",
+          "deterioraría",
+          "deterioraríamos",
+          "deterioraríais",
+          "deteriorarían"
+        ],
+        "subjuntivo": [
+          "deteriore",
+          "deteriores",
+          "deteriore",
+          "deterioremos",
+          "deterioréis",
+          "deterioren"
+        ],
+        "imperfecto de subjuntivo": [
+          "deteriorara",
+          "deterioraras",
+          "deteriorara",
+          "deterioráramos",
+          "deteriorarais",
+          "deterioraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera deteriorado",
+          "hubieras deteriorado",
+          "hubiera deteriorado",
+          "hubiéramos deteriorado",
+          "hubierais deteriorado",
+          "hubieran deteriorado"
+        ],
+        "condicional compuesto": [
+          "habría deteriorado",
+          "habrías deteriorado",
+          "habría deteriorado",
+          "habríamos deteriorado",
+          "habríais deteriorado",
+          "habrían deteriorado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.emitir",
+      "conceptId": "es-b2-emitir",
+      "word": "emitir",
+      "vi": "phát ra, phát thải",
+      "en": "to emit, broadcast",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los coches emiten gases.",
+          "vi": "Xe thải khí.",
+          "en": "Cars emit gases."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "emito",
+          "emites",
+          "emite",
+          "emitimos",
+          "emitís",
+          "emiten"
+        ],
+        "indefinido": [
+          "emití",
+          "emitiste",
+          "emitió",
+          "emitimos",
+          "emitisteis",
+          "emitieron"
+        ],
+        "imperfecto": [
+          "emitía",
+          "emitías",
+          "emitía",
+          "emitíamos",
+          "emitíais",
+          "emitían"
+        ],
+        "perfecto": [
+          "he emitido",
+          "has emitido",
+          "ha emitido",
+          "hemos emitido",
+          "habéis emitido",
+          "han emitido"
+        ],
+        "futuro": [
+          "emitiré",
+          "emitirás",
+          "emitirá",
+          "emitiremos",
+          "emitiréis",
+          "emitirán"
+        ],
+        "condicional": [
+          "emitiría",
+          "emitirías",
+          "emitiría",
+          "emitiríamos",
+          "emitiríais",
+          "emitirían"
+        ],
+        "subjuntivo": [
+          "emita",
+          "emitas",
+          "emita",
+          "emitamos",
+          "emitáis",
+          "emitan"
+        ],
+        "imperfecto de subjuntivo": [
+          "emitiera",
+          "emitieras",
+          "emitiera",
+          "emitiéramos",
+          "emitierais",
+          "emitieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera emitido",
+          "hubieras emitido",
+          "hubiera emitido",
+          "hubiéramos emitido",
+          "hubierais emitido",
+          "hubieran emitido"
+        ],
+        "condicional compuesto": [
+          "habría emitido",
+          "habrías emitido",
+          "habría emitido",
+          "habríamos emitido",
+          "habríais emitido",
+          "habrían emitido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.absorber",
+      "conceptId": "zh-xishou",
+      "word": "absorber",
+      "vi": "hấp thụ",
+      "en": "to absorb",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los árboles absorben CO2.",
+          "vi": "Cây hút CO2.",
+          "en": "Trees absorb CO2."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "absorbo",
+          "absorbes",
+          "absorbe",
+          "absorbemos",
+          "absorbéis",
+          "absorben"
+        ],
+        "indefinido": [
+          "absorbí",
+          "absorbiste",
+          "absorbió",
+          "absorbimos",
+          "absorbisteis",
+          "absorbieron"
+        ],
+        "imperfecto": [
+          "absorbía",
+          "absorbías",
+          "absorbía",
+          "absorbíamos",
+          "absorbíais",
+          "absorbían"
+        ],
+        "perfecto": [
+          "he absorbido",
+          "has absorbido",
+          "ha absorbido",
+          "hemos absorbido",
+          "habéis absorbido",
+          "han absorbido"
+        ],
+        "futuro": [
+          "absorberé",
+          "absorberás",
+          "absorberá",
+          "absorberemos",
+          "absorberéis",
+          "absorberán"
+        ],
+        "condicional": [
+          "absorbería",
+          "absorberías",
+          "absorbería",
+          "absorberíamos",
+          "absorberíais",
+          "absorberían"
+        ],
+        "subjuntivo": [
+          "absorba",
+          "absorbas",
+          "absorba",
+          "absorbamos",
+          "absorbáis",
+          "absorban"
+        ],
+        "imperfecto de subjuntivo": [
+          "absorbiera",
+          "absorbieras",
+          "absorbiera",
+          "absorbiéramos",
+          "absorbierais",
+          "absorbieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera absorbido",
+          "hubieras absorbido",
+          "hubiera absorbido",
+          "hubiéramos absorbido",
+          "hubierais absorbido",
+          "hubieran absorbido"
+        ],
+        "condicional compuesto": [
+          "habría absorbido",
+          "habrías absorbido",
+          "habría absorbido",
+          "habríamos absorbido",
+          "habríais absorbido",
+          "habrían absorbido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.repoblar",
+      "conceptId": "es-b2-repoblar",
+      "word": "repoblar",
+      "vi": "trồng lại rừng, tái thả",
+      "en": "to reforest, repopulate",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Van a repoblar la montaña.",
+          "vi": "Họ sẽ trồng lại rừng núi.",
+          "en": "They are going to reforest the mountain."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "repueblo",
+          "repueblas",
+          "repuebla",
+          "repoblamos",
+          "repobláis",
+          "repueblan"
+        ],
+        "indefinido": [
+          "repoblé",
+          "repoblaste",
+          "repobló",
+          "repoblamos",
+          "repoblasteis",
+          "repoblaron"
+        ],
+        "imperfecto": [
+          "repoblaba",
+          "repoblabas",
+          "repoblaba",
+          "repoblábamos",
+          "repoblabais",
+          "repoblaban"
+        ],
+        "perfecto": [
+          "he repoblado",
+          "has repoblado",
+          "ha repoblado",
+          "hemos repoblado",
+          "habéis repoblado",
+          "han repoblado"
+        ],
+        "futuro": [
+          "repoblaré",
+          "repoblarás",
+          "repoblará",
+          "repoblaremos",
+          "repoblaréis",
+          "repoblarán"
+        ],
+        "condicional": [
+          "repoblaría",
+          "repoblarías",
+          "repoblaría",
+          "repoblaríamos",
+          "repoblaríais",
+          "repoblarían"
+        ],
+        "subjuntivo": [
+          "repueble",
+          "repuebles",
+          "repueble",
+          "repoblemos",
+          "repobléis",
+          "repueblen"
+        ],
+        "imperfecto de subjuntivo": [
+          "repoblara",
+          "repoblaras",
+          "repoblara",
+          "repobláramos",
+          "repoblarais",
+          "repoblaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera repoblado",
+          "hubieras repoblado",
+          "hubiera repoblado",
+          "hubiéramos repoblado",
+          "hubierais repoblado",
+          "hubieran repoblado"
+        ],
+        "condicional compuesto": [
+          "habría repoblado",
+          "habrías repoblado",
+          "habría repoblado",
+          "habríamos repoblado",
+          "habríais repoblado",
+          "habrían repoblado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.caudal",
+      "conceptId": "es-b2-caudal",
+      "word": "caudal",
+      "vi": "lưu lượng nước",
+      "en": "water flow",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El caudal del río ha bajado.",
+          "vi": "Lưu lượng sông giảm.",
+          "en": "The river's flow has dropped."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.ola-de-calor",
+      "conceptId": "es-b2-ola-de-calor",
+      "word": "ola de calor",
+      "vi": "đợt nắng nóng",
+      "en": "heatwave",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La ola de calor duró una semana.",
+          "vi": "Đợt nóng kéo dài một tuần.",
+          "en": "The heatwave lasted a week."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.avalancha",
+      "conceptId": "es-b2-avalancha",
+      "word": "avalancha",
+      "vi": "tuyết lở",
+      "en": "avalanche",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay riesgo de avalancha.",
+          "vi": "Có nguy cơ lở tuyết.",
+          "en": "There is an avalanche risk."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.corrimiento-de-tierras",
+      "conceptId": "es-b2-corrimiento-de-tierras",
+      "word": "corrimiento de tierras",
+      "vi": "sạt lở đất",
+      "en": "landslide",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Un corrimiento de tierras cortó la carretera.",
+          "vi": "Sạt lở cắt đường.",
+          "en": "A landslide cut off the road."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.alerta",
+      "conceptId": "es-b2-alerta",
+      "word": "alerta",
+      "vi": "cảnh báo",
+      "en": "alert",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Declararon la alerta roja.",
+          "vi": "Họ ban bố báo động đỏ.",
+          "en": "A red alert was declared."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.refugiarse",
+      "conceptId": "es-b2-refugiarse",
+      "word": "refugiarse",
+      "vi": "trú ẩn",
+      "en": "to take shelter",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Nos refugiamos en una escuela.",
+          "vi": "Chúng tôi trú trong trường.",
+          "en": "We took shelter in a school."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me refugio",
+          "te refugias",
+          "se refugia",
+          "nos refugiamos",
+          "os refugiáis",
+          "se refugian"
+        ],
+        "indefinido": [
+          "me refugié",
+          "te refugiaste",
+          "se refugió",
+          "nos refugiamos",
+          "os refugiasteis",
+          "se refugiaron"
+        ],
+        "imperfecto": [
+          "me refugiaba",
+          "te refugiabas",
+          "se refugiaba",
+          "nos refugiábamos",
+          "os refugiabais",
+          "se refugiaban"
+        ],
+        "perfecto": [
+          "me he refugiado",
+          "te has refugiado",
+          "se ha refugiado",
+          "nos hemos refugiado",
+          "os habéis refugiado",
+          "se han refugiado"
+        ],
+        "futuro": [
+          "me refugiaré",
+          "te refugiarás",
+          "se refugiará",
+          "nos refugiaremos",
+          "os refugiaréis",
+          "se refugiarán"
+        ],
+        "condicional": [
+          "me refugiaría",
+          "te refugiarías",
+          "se refugiaría",
+          "nos refugiaríamos",
+          "os refugiaríais",
+          "se refugiarían"
+        ],
+        "subjuntivo": [
+          "me refugie",
+          "te refugies",
+          "se refugie",
+          "nos refugiemos",
+          "os refugiéis",
+          "se refugien"
+        ],
+        "imperfecto de subjuntivo": [
+          "me refugiara",
+          "te refugiaras",
+          "se refugiara",
+          "nos refugiáramos",
+          "os refugiarais",
+          "se refugiaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera refugiado",
+          "te hubieras refugiado",
+          "se hubiera refugiado",
+          "nos hubiéramos refugiado",
+          "os hubierais refugiado",
+          "se hubieran refugiado"
+        ],
+        "condicional compuesto": [
+          "me habría refugiado",
+          "te habrías refugiado",
+          "se habría refugiado",
+          "nos habríamos refugiado",
+          "os habríais refugiado",
+          "se habrían refugiado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.paliar",
+      "conceptId": "es-b2-paliar",
+      "word": "paliar",
+      "vi": "giảm nhẹ",
+      "en": "to alleviate",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Medidas para paliar los daños.",
+          "vi": "Biện pháp giảm thiệt hại.",
+          "en": "Measures to alleviate the damage."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "palio",
+          "palias",
+          "palia",
+          "paliamos",
+          "paliáis",
+          "palian"
+        ],
+        "indefinido": [
+          "palié",
+          "paliaste",
+          "palió",
+          "paliamos",
+          "paliasteis",
+          "paliaron"
+        ],
+        "imperfecto": [
+          "paliaba",
+          "paliabas",
+          "paliaba",
+          "paliábamos",
+          "paliabais",
+          "paliaban"
+        ],
+        "perfecto": [
+          "he paliado",
+          "has paliado",
+          "ha paliado",
+          "hemos paliado",
+          "habéis paliado",
+          "han paliado"
+        ],
+        "futuro": [
+          "paliaré",
+          "paliarás",
+          "paliará",
+          "paliaremos",
+          "paliaréis",
+          "paliarán"
+        ],
+        "condicional": [
+          "paliaría",
+          "paliarías",
+          "paliaría",
+          "paliaríamos",
+          "paliaríais",
+          "paliarían"
+        ],
+        "subjuntivo": [
+          "palie",
+          "palies",
+          "palie",
+          "paliemos",
+          "paliéis",
+          "palien"
+        ],
+        "imperfecto de subjuntivo": [
+          "paliara",
+          "paliaras",
+          "paliara",
+          "paliáramos",
+          "paliarais",
+          "paliaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera paliado",
+          "hubieras paliado",
+          "hubiera paliado",
+          "hubiéramos paliado",
+          "hubierais paliado",
+          "hubieran paliado"
+        ],
+        "condicional compuesto": [
+          "habría paliado",
+          "habrías paliado",
+          "habría paliado",
+          "habríamos paliado",
+          "habríais paliado",
+          "habrían paliado"
+        ]
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b2.g.pluscuamperfecto-subjuntivo",
+      "title": {
+        "vi": "Pluscuamperfecto de subjuntivo",
+        "en": "Pluperfect subjunctive"
+      },
+      "pattern": "hubiera / hubieras… + participio",
+      "explain": {
+        "vi": "Chỉ việc đã không xảy ra trong quá khứ, hoặc việc xảy ra trước một mốc quá khứ sau động từ cảm xúc, nghi ngờ.",
+        "en": "For past events that did not happen, or for something earlier than a past emotion or doubt."
+      },
+      "examples": [
+        {
+          "text": "Ojalá hubiera llovido antes.",
+          "vi": "Giá mà mưa sớm hơn.",
+          "en": "If only it had rained sooner."
+        },
+        {
+          "text": "No creía que se hubiera derrumbado.",
+          "vi": "Tôi không nghĩ nó đã sập.",
+          "en": "I didn't think it had collapsed."
+        },
+        {
+          "text": "Me alegré de que hubieran salido a tiempo.",
+          "vi": "Tôi mừng vì họ ra kịp.",
+          "en": "I was glad they had got out in time."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Ojalá no",
+          "after": "talado esos árboles.",
+          "answer": "hubieran",
+          "options": [
+            "habían",
+            "hubieran",
+            "habrían"
+          ],
+          "vi": "Giá họ đừng chặt mấy cây đó.",
+          "en": "If only they hadn't cut those trees down."
+        },
+        {
+          "type": "cloze",
+          "before": "Dudaba que el río se",
+          "after": "desbordado.",
+          "answer": "hubiera",
+          "options": [
+            "haya",
+            "hubiera",
+            "había"
+          ],
+          "vi": "Tôi không tin sông đã tràn.",
+          "en": "I doubted the river had flooded."
+        },
+        {
+          "type": "cloze",
+          "before": "Fue una suerte que nos",
+          "after": "avisado.",
+          "answer": "hubieran",
+          "options": [
+            "hubieran",
+            "habrán",
+            "han"
+          ],
+          "vi": "May mà họ đã báo.",
+          "en": "It was lucky they had warned us."
+        },
+        {
+          "type": "order",
+          "text": "Ojalá hubiéramos actuado antes.",
+          "vi": "Giá mà ta hành động sớm hơn.",
+          "en": "If only we had acted earlier."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.condicional-tipo3",
+      "title": {
+        "vi": "Câu điều kiện loại 3",
+        "en": "Third conditional"
+      },
+      "pattern": "si + pluscuamperfecto de subjuntivo, condicional compuesto",
+      "explain": {
+        "vi": "Giả định trái với quá khứ. Có thể dùng hubiera thay cho habría ở vế chính.",
+        "en": "For unreal past situations; hubiera can replace habría in the main clause."
+      },
+      "examples": [
+        {
+          "text": "Si hubieran evacuado, no habría víctimas.",
+          "vi": "Nếu đã sơ tán, đã không có nạn nhân.",
+          "en": "If they had evacuated, there would be no victims."
+        },
+        {
+          "text": "Si lo hubiera sabido, te habría llamado.",
+          "vi": "Nếu biết, tôi đã gọi bạn.",
+          "en": "If I'd known, I would have called you."
+        },
+        {
+          "text": "Habríamos salvado el bosque si hubiéramos reaccionado.",
+          "vi": "Đã cứu được rừng nếu kịp phản ứng.",
+          "en": "We would have saved the forest if we had reacted."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Si no hubiera llovido, el incendio",
+          "after": "seguido.",
+          "answer": "habría",
+          "options": [
+            "habría",
+            "había",
+            "habrá"
+          ],
+          "vi": "Nếu không mưa, đám cháy đã tiếp diễn.",
+          "en": "If it hadn't rained, the fire would have continued."
+        },
+        {
+          "type": "cloze",
+          "before": "Si",
+          "after": "cuidado la presa, no se habría roto.",
+          "answer": "hubieran",
+          "options": [
+            "habrían",
+            "hubieran",
+            "han"
+          ],
+          "vi": "Nếu họ bảo dưỡng đập, nó đã không vỡ.",
+          "en": "If they had maintained the dam, it wouldn't have broken."
+        },
+        {
+          "type": "cloze",
+          "before": "Habríamos ido si no",
+          "after": "habido alerta.",
+          "answer": "hubiera",
+          "options": [
+            "habría",
+            "hubiera",
+            "había"
+          ],
+          "vi": "Đã đi nếu không có cảnh báo.",
+          "en": "We would have gone if there hadn't been an alert."
+        },
+        {
+          "type": "order",
+          "text": "Si hubiéramos reciclado más, habríamos reducido la basura.",
+          "vi": "Nếu tái chế nhiều hơn, đã bớt được rác.",
+          "en": "If we had recycled more, we'd have cut waste."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.de-infinitivo",
+      "title": {
+        "vi": "de + infinitivo thay cho mệnh đề si",
+        "en": "de + infinitive"
+      },
+      "pattern": "de + (haber) + infinitivo / participio",
+      "explain": {
+        "vi": "Văn viết, trang trọng: \"Nếu (mà)…\". De haberlo sabido = Si lo hubiera sabido.",
+        "en": "A formal way to express a condition."
+      },
+      "examples": [
+        {
+          "text": "De haberlo sabido, no habría venido.",
+          "vi": "Biết thế tôi đã không đến.",
+          "en": "Had I known, I wouldn't have come."
+        },
+        {
+          "text": "De seguir así, habrá restricciones.",
+          "vi": "Cứ đà này sẽ hạn chế nước.",
+          "en": "If this goes on, there will be restrictions."
+        },
+        {
+          "text": "De no ser por los bomberos, todo habría ardido.",
+          "vi": "Không có lính cứu hỏa thì đã cháy hết.",
+          "en": "Had it not been for the firefighters, everything would have burned."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "De",
+          "after": "tenido paneles, habríamos ahorrado.",
+          "answer": "haber",
+          "options": [
+            "haber",
+            "habido",
+            "hubiera"
+          ],
+          "vi": "Nếu đã lắp pin, đã tiết kiệm.",
+          "en": "Had we had panels, we would have saved."
+        },
+        {
+          "type": "cloze",
+          "before": "De",
+          "after": "sin llover, habrá sequía.",
+          "answer": "seguir",
+          "options": [
+            "siguiendo",
+            "seguir",
+            "siga"
+          ],
+          "vi": "Nếu cứ không mưa, sẽ hạn.",
+          "en": "If it stays dry, there will be a drought."
+        },
+        {
+          "type": "cloze",
+          "before": "De no",
+          "after": "por ti, no lo habría logrado.",
+          "answer": "ser",
+          "options": [
+            "ser",
+            "sido",
+            "fuera"
+          ],
+          "vi": "Không có bạn thì tôi không làm được.",
+          "en": "Had it not been for you, I wouldn't have managed."
+        },
+        {
+          "type": "order",
+          "text": "De haber llegado antes, lo habríamos visto.",
+          "vi": "Đến sớm hơn thì đã thấy.",
+          "en": "Had we arrived earlier, we would have seen it."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b2.r.incendio",
+      "title": {
+        "vi": "Sau vụ cháy rừng",
+        "en": "After the forest fire"
+      },
+      "lines": [
+        {
+          "text": "El incendio arrasó dos mil hectáreas en tres días.",
+          "vi": "Đám cháy thiêu hai nghìn hecta trong ba ngày.",
+          "en": "The fire destroyed two thousand hectares in three days."
+        },
+        {
+          "text": "Evacuaron cuatro pueblos y no hubo víctimas.",
+          "vi": "Bốn làng được sơ tán, không ai thương vong.",
+          "en": "Four villages were evacuated and nobody was hurt."
+        },
+        {
+          "text": "Según los expertos, si se hubiera limpiado el monte, el fuego no se habría extendido tan rápido.",
+          "vi": "Theo chuyên gia, nếu rừng được dọn, lửa đã không lan nhanh thế.",
+          "en": "Experts say that if the woodland had been cleared, the fire wouldn't have spread so fast."
+        },
+        {
+          "text": "Los vecinos quieren repoblar la zona con especies autóctonas.",
+          "vi": "Dân muốn trồng lại bằng cây bản địa.",
+          "en": "Locals want to replant the area with native species."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Có nạn nhân không?",
+            "en": "Were there victims?"
+          },
+          "options": [
+            {
+              "vi": "Không",
+              "en": "No"
+            },
+            {
+              "vi": "Có bốn người",
+              "en": "Four people"
+            },
+            {
+              "vi": "Có nhiều",
+              "en": "Many"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Theo chuyên gia, điều gì làm lửa lan nhanh?",
+            "en": "Why did the fire spread so fast?"
+          },
+          "options": [
+            {
+              "vi": "Rừng không được dọn",
+              "en": "The woodland had not been cleared"
+            },
+            {
+              "vi": "Trời mưa",
+              "en": "Rain"
+            },
+            {
+              "vi": "Thiếu lính cứu hỏa",
+              "en": "Too few firefighters"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

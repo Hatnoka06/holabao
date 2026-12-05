@@ -1,0 +1,2150 @@
+{
+  "id": "es.b2.u06",
+  "lang": "es",
+  "level": "B2",
+  "unit": 6,
+  "title": {
+    "vi": "Khoa học và công nghệ",
+    "en": "Science and discovery"
+  },
+  "words": [
+    {
+      "id": "es.b2.laboratorio",
+      "conceptId": "es-b2-laboratorio",
+      "word": "laboratorio",
+      "vi": "phòng thí nghiệm",
+      "en": "laboratory",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Trabaja en un laboratorio.",
+          "vi": "Cô làm ở phòng thí nghiệm.",
+          "en": "She works in a lab."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.experimento",
+      "conceptId": "es-b2-experimento",
+      "word": "experimento",
+      "vi": "thí nghiệm",
+      "en": "experiment",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Repitieron el experimento.",
+          "vi": "Họ làm lại thí nghiệm.",
+          "en": "They repeated the experiment."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.hipotesis",
+      "conceptId": "es-b2-hipotesis",
+      "word": "hipótesis",
+      "vi": "giả thuyết",
+      "en": "hypothesis",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La hipótesis era falsa.",
+          "vi": "Giả thuyết sai.",
+          "en": "The hypothesis was false."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.teoria",
+      "conceptId": "es-b2-teoria",
+      "word": "teoría",
+      "vi": "lý thuyết",
+      "en": "theory",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es solo una teoría.",
+          "vi": "Mới chỉ là lý thuyết.",
+          "en": "It's only a theory."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.hallazgo",
+      "conceptId": "es-b2-hallazgo",
+      "word": "hallazgo",
+      "vi": "phát hiện",
+      "en": "finding",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El hallazgo sorprendió a todos.",
+          "vi": "Phát hiện làm mọi người ngạc nhiên.",
+          "en": "The finding surprised everyone."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.innovacion",
+      "conceptId": "es-b2-innovacion",
+      "word": "innovación",
+      "vi": "sự đổi mới",
+      "en": "innovation",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La innovación crea empleo.",
+          "vi": "Đổi mới tạo việc làm.",
+          "en": "Innovation creates jobs."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.patente",
+      "conceptId": "es-b2-patente",
+      "word": "patente",
+      "vi": "bằng sáng chế",
+      "en": "patent",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Registraron la patente.",
+          "vi": "Họ đăng ký sáng chế.",
+          "en": "They registered the patent."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.celula",
+      "conceptId": "es-b2-celula",
+      "word": "célula",
+      "vi": "tế bào",
+      "en": "cell",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La célula se divide.",
+          "vi": "Tế bào phân chia.",
+          "en": "The cell divides."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.gen",
+      "conceptId": "es-b2-gen",
+      "word": "gen",
+      "vi": "gen",
+      "en": "gene",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Descubrieron un gen.",
+          "vi": "Họ phát hiện một gen.",
+          "en": "They discovered a gene."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.genetica",
+      "conceptId": "es-b2-genetica",
+      "word": "genética",
+      "vi": "di truyền học",
+      "en": "genetics",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La genética avanza rápido.",
+          "vi": "Di truyền học tiến nhanh.",
+          "en": "Genetics is moving fast."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.adn",
+      "conceptId": "es-b2-adn",
+      "word": "ADN",
+      "vi": "ADN",
+      "en": "DNA",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La prueba de ADN lo confirmó.",
+          "vi": "Xét nghiệm ADN xác nhận.",
+          "en": "The DNA test confirmed it."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.bacteria",
+      "conceptId": "es-b2-bacteria",
+      "word": "bacteria",
+      "vi": "vi khuẩn",
+      "en": "bacterium",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Esa bacteria es resistente.",
+          "vi": "Vi khuẩn đó kháng thuốc.",
+          "en": "That bacterium is resistant."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.atomo",
+      "conceptId": "es-b2-atomo",
+      "word": "átomo",
+      "vi": "nguyên tử",
+      "en": "atom",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El átomo tiene núcleo.",
+          "vi": "Nguyên tử có hạt nhân.",
+          "en": "The atom has a nucleus."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.molecula",
+      "conceptId": "es-b2-molecula",
+      "word": "molécula",
+      "vi": "phân tử",
+      "en": "molecule",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El agua es una molécula simple.",
+          "vi": "Nước là phân tử đơn giản.",
+          "en": "Water is a simple molecule."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.particula",
+      "conceptId": "es-b2-particula",
+      "word": "partícula",
+      "vi": "hạt",
+      "en": "particle",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Detectaron una partícula nueva.",
+          "vi": "Họ phát hiện hạt mới.",
+          "en": "They detected a new particle."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.gravedad",
+      "conceptId": "es-b2-gravedad",
+      "word": "gravedad",
+      "vi": "trọng lực; sự nghiêm trọng",
+      "en": "gravity; seriousness",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La gravedad nos atrae.",
+          "vi": "Trọng lực hút ta.",
+          "en": "Gravity pulls us."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.fuerza",
+      "conceptId": "es-b2-fuerza",
+      "word": "fuerza",
+      "vi": "lực, sức mạnh",
+      "en": "force, strength",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Aplica más fuerza.",
+          "vi": "Dùng lực mạnh hơn.",
+          "en": "Apply more force."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.masa",
+      "conceptId": "es-b2-masa",
+      "word": "masa",
+      "vi": "khối lượng; bột nhào",
+      "en": "mass; dough",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La masa no cambia.",
+          "vi": "Khối lượng không đổi.",
+          "en": "The mass doesn't change."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.orbita",
+      "conceptId": "es-b2-orbita",
+      "word": "órbita",
+      "vi": "quỹ đạo",
+      "en": "orbit",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El satélite está en órbita.",
+          "vi": "Vệ tinh đang trên quỹ đạo.",
+          "en": "The satellite is in orbit."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.nave-espacial",
+      "conceptId": "es-b2-nave-espacial",
+      "word": "nave espacial",
+      "vi": "tàu vũ trụ",
+      "en": "spacecraft",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La nave espacial aterrizó.",
+          "vi": "Tàu vũ trụ hạ cánh.",
+          "en": "The spacecraft landed."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.astronauta",
+      "conceptId": "es-b2-astronauta",
+      "word": "astronauta",
+      "vi": "phi hành gia",
+      "en": "astronaut",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El astronauta regresó.",
+          "vi": "Phi hành gia trở về.",
+          "en": "The astronaut returned."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.telescopio",
+      "conceptId": "es-b2-telescopio",
+      "word": "telescopio",
+      "vi": "kính thiên văn",
+      "en": "telescope",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Miramos por el telescopio.",
+          "vi": "Chúng tôi nhìn qua kính thiên văn.",
+          "en": "We looked through the telescope."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.galaxia",
+      "conceptId": "es-b2-galaxia",
+      "word": "galaxia",
+      "vi": "thiên hà",
+      "en": "galaxy",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es una galaxia lejana.",
+          "vi": "Một thiên hà xa xôi.",
+          "en": "It is a distant galaxy."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.meteorito",
+      "conceptId": "es-b2-meteorito",
+      "word": "meteorito",
+      "vi": "thiên thạch",
+      "en": "meteorite",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Cayó un meteorito.",
+          "vi": "Một thiên thạch rơi.",
+          "en": "A meteorite fell."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.agujero-negro",
+      "conceptId": "es-b2-agujero-negro",
+      "word": "agujero negro",
+      "vi": "hố đen",
+      "en": "black hole",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Fotografiaron un agujero negro.",
+          "vi": "Họ chụp được hố đen.",
+          "en": "They photographed a black hole."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.microscopio",
+      "conceptId": "es-b2-microscopio",
+      "word": "microscopio",
+      "vi": "kính hiển vi",
+      "en": "microscope",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Se ve con microscopio.",
+          "vi": "Phải xem bằng kính hiển vi.",
+          "en": "It's visible with a microscope."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.probeta",
+      "conceptId": "es-b2-probeta",
+      "word": "probeta",
+      "vi": "ống đong, ống nghiệm",
+      "en": "test tube",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Llena la probeta.",
+          "vi": "Đổ đầy ống nghiệm.",
+          "en": "Fill the test tube."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.muestra",
+      "conceptId": "es-b2-muestra",
+      "word": "muestra",
+      "vi": "mẫu; sự thể hiện",
+      "en": "sample; sign",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Analizan las muestras.",
+          "vi": "Họ phân tích mẫu.",
+          "en": "They analyse the samples."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.ensayo-clinico",
+      "conceptId": "es-b2-ensayo-clinico",
+      "word": "ensayo clínico",
+      "vi": "thử nghiệm lâm sàng",
+      "en": "clinical trial",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El ensayo clínico fue positivo.",
+          "vi": "Thử nghiệm lâm sàng khả quan.",
+          "en": "The clinical trial was positive."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.metodo",
+      "conceptId": "zh-zuofa",
+      "word": "método",
+      "vi": "phương pháp",
+      "en": "method",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Sigue el método científico.",
+          "vi": "Làm theo phương pháp khoa học.",
+          "en": "Follow the scientific method."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.comprobacion",
+      "conceptId": "es-b2-comprobacion",
+      "word": "comprobación",
+      "vi": "sự kiểm chứng",
+      "en": "check, verification",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Falta una comprobación.",
+          "vi": "Thiếu một bước kiểm chứng.",
+          "en": "One check is missing."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.demostracion",
+      "conceptId": "es-b2-demostracion",
+      "word": "demostración",
+      "vi": "sự chứng minh; trình diễn",
+      "en": "proof, demonstration",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hizo una demostración.",
+          "vi": "Anh trình diễn thử.",
+          "en": "He gave a demonstration."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.estadistica",
+      "conceptId": "es-b2-estadistica",
+      "word": "estadística",
+      "vi": "thống kê",
+      "en": "statistics",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Las estadísticas lo confirman.",
+          "vi": "Thống kê xác nhận.",
+          "en": "The statistics confirm it."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.medicion",
+      "conceptId": "es-b2-medicion",
+      "word": "medición",
+      "vi": "phép đo",
+      "en": "measurement",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La medición no es exacta.",
+          "vi": "Phép đo chưa chính xác.",
+          "en": "The measurement isn't exact."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.formula",
+      "conceptId": "es-b2-formula",
+      "word": "fórmula",
+      "vi": "công thức",
+      "en": "formula",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Memoriza la fórmula.",
+          "vi": "Học thuộc công thức.",
+          "en": "Memorise the formula."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.ecuacion",
+      "conceptId": "es-b2-ecuacion",
+      "word": "ecuación",
+      "vi": "phương trình",
+      "en": "equation",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Resolvió la ecuación.",
+          "vi": "Cậu giải xong phương trình.",
+          "en": "He solved the equation."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.patentar",
+      "conceptId": "es-b2-patentar",
+      "word": "patentar",
+      "vi": "đăng ký sáng chế",
+      "en": "to patent",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Patentó su invento.",
+          "vi": "Ông đăng ký sáng chế.",
+          "en": "He patented his invention."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "patento",
+          "patentas",
+          "patenta",
+          "patentamos",
+          "patentáis",
+          "patentan"
+        ],
+        "indefinido": [
+          "patenté",
+          "patentaste",
+          "patentó",
+          "patentamos",
+          "patentasteis",
+          "patentaron"
+        ],
+        "imperfecto": [
+          "patentaba",
+          "patentabas",
+          "patentaba",
+          "patentábamos",
+          "patentabais",
+          "patentaban"
+        ],
+        "perfecto": [
+          "he patentado",
+          "has patentado",
+          "ha patentado",
+          "hemos patentado",
+          "habéis patentado",
+          "han patentado"
+        ],
+        "futuro": [
+          "patentaré",
+          "patentarás",
+          "patentará",
+          "patentaremos",
+          "patentaréis",
+          "patentarán"
+        ],
+        "condicional": [
+          "patentaría",
+          "patentarías",
+          "patentaría",
+          "patentaríamos",
+          "patentaríais",
+          "patentarían"
+        ],
+        "subjuntivo": [
+          "patente",
+          "patentes",
+          "patente",
+          "patentemos",
+          "patentéis",
+          "patenten"
+        ],
+        "imperfecto de subjuntivo": [
+          "patentara",
+          "patentaras",
+          "patentara",
+          "patentáramos",
+          "patentarais",
+          "patentaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera patentado",
+          "hubieras patentado",
+          "hubiera patentado",
+          "hubiéramos patentado",
+          "hubierais patentado",
+          "hubieran patentado"
+        ],
+        "condicional compuesto": [
+          "habría patentado",
+          "habrías patentado",
+          "habría patentado",
+          "habríamos patentado",
+          "habríais patentado",
+          "habrían patentado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.experimentar",
+      "conceptId": "es-b2-experimentar",
+      "word": "experimentar",
+      "vi": "thí nghiệm; trải qua",
+      "en": "to experiment, experience",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Experimentan con ratones.",
+          "vi": "Họ thí nghiệm trên chuột.",
+          "en": "They experiment on mice."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "experimento",
+          "experimentas",
+          "experimenta",
+          "experimentamos",
+          "experimentáis",
+          "experimentan"
+        ],
+        "indefinido": [
+          "experimenté",
+          "experimentaste",
+          "experimentó",
+          "experimentamos",
+          "experimentasteis",
+          "experimentaron"
+        ],
+        "imperfecto": [
+          "experimentaba",
+          "experimentabas",
+          "experimentaba",
+          "experimentábamos",
+          "experimentabais",
+          "experimentaban"
+        ],
+        "perfecto": [
+          "he experimentado",
+          "has experimentado",
+          "ha experimentado",
+          "hemos experimentado",
+          "habéis experimentado",
+          "han experimentado"
+        ],
+        "futuro": [
+          "experimentaré",
+          "experimentarás",
+          "experimentará",
+          "experimentaremos",
+          "experimentaréis",
+          "experimentarán"
+        ],
+        "condicional": [
+          "experimentaría",
+          "experimentarías",
+          "experimentaría",
+          "experimentaríamos",
+          "experimentaríais",
+          "experimentarían"
+        ],
+        "subjuntivo": [
+          "experimente",
+          "experimentes",
+          "experimente",
+          "experimentemos",
+          "experimentéis",
+          "experimenten"
+        ],
+        "imperfecto de subjuntivo": [
+          "experimentara",
+          "experimentaras",
+          "experimentara",
+          "experimentáramos",
+          "experimentarais",
+          "experimentaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera experimentado",
+          "hubieras experimentado",
+          "hubiera experimentado",
+          "hubiéramos experimentado",
+          "hubierais experimentado",
+          "hubieran experimentado"
+        ],
+        "condicional compuesto": [
+          "habría experimentado",
+          "habrías experimentado",
+          "habría experimentado",
+          "habríamos experimentado",
+          "habríais experimentado",
+          "habrían experimentado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.analizar",
+      "conceptId": "es-b2-analizar",
+      "word": "analizar",
+      "vi": "phân tích",
+      "en": "to analyse",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Analiza los resultados.",
+          "vi": "Phân tích kết quả.",
+          "en": "Analyse the results."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "analizo",
+          "analizas",
+          "analiza",
+          "analizamos",
+          "analizáis",
+          "analizan"
+        ],
+        "indefinido": [
+          "analicé",
+          "analizaste",
+          "analizó",
+          "analizamos",
+          "analizasteis",
+          "analizaron"
+        ],
+        "imperfecto": [
+          "analizaba",
+          "analizabas",
+          "analizaba",
+          "analizábamos",
+          "analizabais",
+          "analizaban"
+        ],
+        "perfecto": [
+          "he analizado",
+          "has analizado",
+          "ha analizado",
+          "hemos analizado",
+          "habéis analizado",
+          "han analizado"
+        ],
+        "futuro": [
+          "analizaré",
+          "analizarás",
+          "analizará",
+          "analizaremos",
+          "analizaréis",
+          "analizarán"
+        ],
+        "condicional": [
+          "analizaría",
+          "analizarías",
+          "analizaría",
+          "analizaríamos",
+          "analizaríais",
+          "analizarían"
+        ],
+        "subjuntivo": [
+          "analice",
+          "analices",
+          "analice",
+          "analicemos",
+          "analicéis",
+          "analicen"
+        ],
+        "imperfecto de subjuntivo": [
+          "analizara",
+          "analizaras",
+          "analizara",
+          "analizáramos",
+          "analizarais",
+          "analizaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera analizado",
+          "hubieras analizado",
+          "hubiera analizado",
+          "hubiéramos analizado",
+          "hubierais analizado",
+          "hubieran analizado"
+        ],
+        "condicional compuesto": [
+          "habría analizado",
+          "habrías analizado",
+          "habría analizado",
+          "habríamos analizado",
+          "habríais analizado",
+          "habrían analizado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.observar",
+      "conceptId": "es-b2-observar",
+      "word": "observar",
+      "vi": "quan sát",
+      "en": "to observe",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Observaron un cambio.",
+          "vi": "Họ quan sát thấy thay đổi.",
+          "en": "They observed a change."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "observo",
+          "observas",
+          "observa",
+          "observamos",
+          "observáis",
+          "observan"
+        ],
+        "indefinido": [
+          "observé",
+          "observaste",
+          "observó",
+          "observamos",
+          "observasteis",
+          "observaron"
+        ],
+        "imperfecto": [
+          "observaba",
+          "observabas",
+          "observaba",
+          "observábamos",
+          "observabais",
+          "observaban"
+        ],
+        "perfecto": [
+          "he observado",
+          "has observado",
+          "ha observado",
+          "hemos observado",
+          "habéis observado",
+          "han observado"
+        ],
+        "futuro": [
+          "observaré",
+          "observarás",
+          "observará",
+          "observaremos",
+          "observaréis",
+          "observarán"
+        ],
+        "condicional": [
+          "observaría",
+          "observarías",
+          "observaría",
+          "observaríamos",
+          "observaríais",
+          "observarían"
+        ],
+        "subjuntivo": [
+          "observe",
+          "observes",
+          "observe",
+          "observemos",
+          "observéis",
+          "observen"
+        ],
+        "imperfecto de subjuntivo": [
+          "observara",
+          "observaras",
+          "observara",
+          "observáramos",
+          "observarais",
+          "observaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera observado",
+          "hubieras observado",
+          "hubiera observado",
+          "hubiéramos observado",
+          "hubierais observado",
+          "hubieran observado"
+        ],
+        "condicional compuesto": [
+          "habría observado",
+          "habrías observado",
+          "habría observado",
+          "habríamos observado",
+          "habríais observado",
+          "habrían observado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.verificar",
+      "conceptId": "es-b2-verificar",
+      "word": "verificar",
+      "vi": "xác minh",
+      "en": "to verify",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay que verificar los datos.",
+          "vi": "Phải xác minh số liệu.",
+          "en": "The data must be verified."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "verifico",
+          "verificas",
+          "verifica",
+          "verificamos",
+          "verificáis",
+          "verifican"
+        ],
+        "indefinido": [
+          "verifiqué",
+          "verificaste",
+          "verificó",
+          "verificamos",
+          "verificasteis",
+          "verificaron"
+        ],
+        "imperfecto": [
+          "verificaba",
+          "verificabas",
+          "verificaba",
+          "verificábamos",
+          "verificabais",
+          "verificaban"
+        ],
+        "perfecto": [
+          "he verificado",
+          "has verificado",
+          "ha verificado",
+          "hemos verificado",
+          "habéis verificado",
+          "han verificado"
+        ],
+        "futuro": [
+          "verificaré",
+          "verificarás",
+          "verificará",
+          "verificaremos",
+          "verificaréis",
+          "verificarán"
+        ],
+        "condicional": [
+          "verificaría",
+          "verificarías",
+          "verificaría",
+          "verificaríamos",
+          "verificaríais",
+          "verificarían"
+        ],
+        "subjuntivo": [
+          "verifique",
+          "verifiques",
+          "verifique",
+          "verifiquemos",
+          "verifiquéis",
+          "verifiquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "verificara",
+          "verificaras",
+          "verificara",
+          "verificáramos",
+          "verificarais",
+          "verificaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera verificado",
+          "hubieras verificado",
+          "hubiera verificado",
+          "hubiéramos verificado",
+          "hubierais verificado",
+          "hubieran verificado"
+        ],
+        "condicional compuesto": [
+          "habría verificado",
+          "habrías verificado",
+          "habría verificado",
+          "habríamos verificado",
+          "habríais verificado",
+          "habrían verificado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.refutar",
+      "conceptId": "es-b2-refutar",
+      "word": "refutar",
+      "vi": "bác bỏ",
+      "en": "to refute",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Refutaron la teoría.",
+          "vi": "Họ bác bỏ lý thuyết.",
+          "en": "They refuted the theory."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "refuto",
+          "refutas",
+          "refuta",
+          "refutamos",
+          "refutáis",
+          "refutan"
+        ],
+        "indefinido": [
+          "refuté",
+          "refutaste",
+          "refutó",
+          "refutamos",
+          "refutasteis",
+          "refutaron"
+        ],
+        "imperfecto": [
+          "refutaba",
+          "refutabas",
+          "refutaba",
+          "refutábamos",
+          "refutabais",
+          "refutaban"
+        ],
+        "perfecto": [
+          "he refutado",
+          "has refutado",
+          "ha refutado",
+          "hemos refutado",
+          "habéis refutado",
+          "han refutado"
+        ],
+        "futuro": [
+          "refutaré",
+          "refutarás",
+          "refutará",
+          "refutaremos",
+          "refutaréis",
+          "refutarán"
+        ],
+        "condicional": [
+          "refutaría",
+          "refutarías",
+          "refutaría",
+          "refutaríamos",
+          "refutaríais",
+          "refutarían"
+        ],
+        "subjuntivo": [
+          "refute",
+          "refutes",
+          "refute",
+          "refutemos",
+          "refutéis",
+          "refuten"
+        ],
+        "imperfecto de subjuntivo": [
+          "refutara",
+          "refutaras",
+          "refutara",
+          "refutáramos",
+          "refutarais",
+          "refutaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera refutado",
+          "hubieras refutado",
+          "hubiera refutado",
+          "hubiéramos refutado",
+          "hubierais refutado",
+          "hubieran refutado"
+        ],
+        "condicional compuesto": [
+          "habría refutado",
+          "habrías refutado",
+          "habría refutado",
+          "habríamos refutado",
+          "habríais refutado",
+          "habrían refutado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.formular",
+      "conceptId": "es-b2-formular",
+      "word": "formular",
+      "vi": "phát biểu, lập",
+      "en": "to formulate",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Formula una pregunta.",
+          "vi": "Đặt một câu hỏi.",
+          "en": "Formulate a question."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "formulo",
+          "formulas",
+          "formula",
+          "formulamos",
+          "formuláis",
+          "formulan"
+        ],
+        "indefinido": [
+          "formulé",
+          "formulaste",
+          "formuló",
+          "formulamos",
+          "formulasteis",
+          "formularon"
+        ],
+        "imperfecto": [
+          "formulaba",
+          "formulabas",
+          "formulaba",
+          "formulábamos",
+          "formulabais",
+          "formulaban"
+        ],
+        "perfecto": [
+          "he formulado",
+          "has formulado",
+          "ha formulado",
+          "hemos formulado",
+          "habéis formulado",
+          "han formulado"
+        ],
+        "futuro": [
+          "formularé",
+          "formularás",
+          "formulará",
+          "formularemos",
+          "formularéis",
+          "formularán"
+        ],
+        "condicional": [
+          "formularía",
+          "formularías",
+          "formularía",
+          "formularíamos",
+          "formularíais",
+          "formularían"
+        ],
+        "subjuntivo": [
+          "formule",
+          "formules",
+          "formule",
+          "formulemos",
+          "formuléis",
+          "formulen"
+        ],
+        "imperfecto de subjuntivo": [
+          "formulara",
+          "formularas",
+          "formulara",
+          "formuláramos",
+          "formularais",
+          "formularan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera formulado",
+          "hubieras formulado",
+          "hubiera formulado",
+          "hubiéramos formulado",
+          "hubierais formulado",
+          "hubieran formulado"
+        ],
+        "condicional compuesto": [
+          "habría formulado",
+          "habrías formulado",
+          "habría formulado",
+          "habríamos formulado",
+          "habríais formulado",
+          "habrían formulado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.calcular",
+      "conceptId": "es-b2-calcular",
+      "word": "calcular",
+      "vi": "tính toán",
+      "en": "to calculate",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Calcula la velocidad.",
+          "vi": "Tính vận tốc.",
+          "en": "Calculate the speed."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "calculo",
+          "calculas",
+          "calcula",
+          "calculamos",
+          "calculáis",
+          "calculan"
+        ],
+        "indefinido": [
+          "calculé",
+          "calculaste",
+          "calculó",
+          "calculamos",
+          "calculasteis",
+          "calcularon"
+        ],
+        "imperfecto": [
+          "calculaba",
+          "calculabas",
+          "calculaba",
+          "calculábamos",
+          "calculabais",
+          "calculaban"
+        ],
+        "perfecto": [
+          "he calculado",
+          "has calculado",
+          "ha calculado",
+          "hemos calculado",
+          "habéis calculado",
+          "han calculado"
+        ],
+        "futuro": [
+          "calcularé",
+          "calcularás",
+          "calculará",
+          "calcularemos",
+          "calcularéis",
+          "calcularán"
+        ],
+        "condicional": [
+          "calcularía",
+          "calcularías",
+          "calcularía",
+          "calcularíamos",
+          "calcularíais",
+          "calcularían"
+        ],
+        "subjuntivo": [
+          "calcule",
+          "calcules",
+          "calcule",
+          "calculemos",
+          "calculéis",
+          "calculen"
+        ],
+        "imperfecto de subjuntivo": [
+          "calculara",
+          "calcularas",
+          "calculara",
+          "calculáramos",
+          "calcularais",
+          "calcularan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera calculado",
+          "hubieras calculado",
+          "hubiera calculado",
+          "hubiéramos calculado",
+          "hubierais calculado",
+          "hubieran calculado"
+        ],
+        "condicional compuesto": [
+          "habría calculado",
+          "habrías calculado",
+          "habría calculado",
+          "habríamos calculado",
+          "habríais calculado",
+          "habrían calculado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.clonar",
+      "conceptId": "es-b2-clonar",
+      "word": "clonar",
+      "vi": "nhân bản",
+      "en": "to clone",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Clonaron una oveja.",
+          "vi": "Họ nhân bản cừu.",
+          "en": "They cloned a sheep."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "clono",
+          "clonas",
+          "clona",
+          "clonamos",
+          "clonáis",
+          "clonan"
+        ],
+        "indefinido": [
+          "cloné",
+          "clonaste",
+          "clonó",
+          "clonamos",
+          "clonasteis",
+          "clonaron"
+        ],
+        "imperfecto": [
+          "clonaba",
+          "clonabas",
+          "clonaba",
+          "clonábamos",
+          "clonabais",
+          "clonaban"
+        ],
+        "perfecto": [
+          "he clonado",
+          "has clonado",
+          "ha clonado",
+          "hemos clonado",
+          "habéis clonado",
+          "han clonado"
+        ],
+        "futuro": [
+          "clonaré",
+          "clonarás",
+          "clonará",
+          "clonaremos",
+          "clonaréis",
+          "clonarán"
+        ],
+        "condicional": [
+          "clonaría",
+          "clonarías",
+          "clonaría",
+          "clonaríamos",
+          "clonaríais",
+          "clonarían"
+        ],
+        "subjuntivo": [
+          "clone",
+          "clones",
+          "clone",
+          "clonemos",
+          "clonéis",
+          "clonen"
+        ],
+        "imperfecto de subjuntivo": [
+          "clonara",
+          "clonaras",
+          "clonara",
+          "clonáramos",
+          "clonarais",
+          "clonaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera clonado",
+          "hubieras clonado",
+          "hubiera clonado",
+          "hubiéramos clonado",
+          "hubierais clonado",
+          "hubieran clonado"
+        ],
+        "condicional compuesto": [
+          "habría clonado",
+          "habrías clonado",
+          "habría clonado",
+          "habríamos clonado",
+          "habríais clonado",
+          "habrían clonado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.empirico",
+      "conceptId": "es-b2-empirico",
+      "word": "empírico",
+      "vi": "thực nghiệm",
+      "en": "empirical",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No hay pruebas empíricas.",
+          "vi": "Không có bằng chứng thực nghiệm.",
+          "en": "There's no empirical evidence."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.riguroso",
+      "conceptId": "es-b2-riguroso",
+      "word": "riguroso",
+      "vi": "chặt chẽ",
+      "en": "rigorous",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un estudio riguroso.",
+          "vi": "Nghiên cứu chặt chẽ.",
+          "en": "It's a rigorous study."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.pionero",
+      "conceptId": "es-b2-pionero",
+      "word": "pionero",
+      "vi": "tiên phong",
+      "en": "pioneering",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Fue una científica pionera.",
+          "vi": "Bà là nhà khoa học tiên phong.",
+          "en": "She was a pioneering scientist."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.artificial",
+      "conceptId": "es-b2-artificial",
+      "word": "artificial",
+      "vi": "nhân tạo",
+      "en": "artificial",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Usan luz artificial.",
+          "vi": "Họ dùng ánh sáng nhân tạo.",
+          "en": "They use artificial light."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.algoritmo",
+      "conceptId": "es-b2-algoritmo",
+      "word": "algoritmo",
+      "vi": "thuật toán",
+      "en": "algorithm",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El algoritmo aprende solo.",
+          "vi": "Thuật toán tự học.",
+          "en": "The algorithm learns by itself."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.nanotecnologia",
+      "conceptId": "es-b2-nanotecnologia",
+      "word": "nanotecnología",
+      "vi": "công nghệ nano",
+      "en": "nanotechnology",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La nanotecnología promete mucho.",
+          "vi": "Công nghệ nano đầy hứa hẹn.",
+          "en": "Nanotechnology is very promising."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.investigador",
+      "conceptId": "es-b2-investigador",
+      "word": "investigador",
+      "vi": "nhà nghiên cứu",
+      "en": "researcher",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La investigadora publicó el estudio.",
+          "vi": "Nhà nghiên cứu công bố công trình.",
+          "en": "The researcher published the study."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.revista-cientifica",
+      "conceptId": "es-b2-revista-cientifica",
+      "word": "revista científica",
+      "vi": "tạp chí khoa học",
+      "en": "scientific journal",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Salió en una revista científica.",
+          "vi": "Đăng trên tạp chí khoa học.",
+          "en": "It appeared in a scientific journal."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.financiacion",
+      "conceptId": "es-b2-financiacion",
+      "word": "financiación",
+      "vi": "kinh phí, tài trợ",
+      "en": "funding",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Falta financiación.",
+          "vi": "Thiếu kinh phí.",
+          "en": "There is a lack of funding."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.subvencion",
+      "conceptId": "es-b2-subvencion",
+      "word": "subvención",
+      "vi": "khoản trợ cấp",
+      "en": "grant",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Recibieron una subvención.",
+          "vi": "Họ nhận trợ cấp.",
+          "en": "They received a grant."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.revolucionar",
+      "conceptId": "es-b2-revolucionar",
+      "word": "revolucionar",
+      "vi": "cách mạng hóa",
+      "en": "to revolutionise",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Internet revolucionó la ciencia.",
+          "vi": "Internet làm khoa học đổi thay.",
+          "en": "The internet revolutionised science."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "revoluciono",
+          "revolucionas",
+          "revoluciona",
+          "revolucionamos",
+          "revolucionáis",
+          "revolucionan"
+        ],
+        "indefinido": [
+          "revolucioné",
+          "revolucionaste",
+          "revolucionó",
+          "revolucionamos",
+          "revolucionasteis",
+          "revolucionaron"
+        ],
+        "imperfecto": [
+          "revolucionaba",
+          "revolucionabas",
+          "revolucionaba",
+          "revolucionábamos",
+          "revolucionabais",
+          "revolucionaban"
+        ],
+        "perfecto": [
+          "he revolucionado",
+          "has revolucionado",
+          "ha revolucionado",
+          "hemos revolucionado",
+          "habéis revolucionado",
+          "han revolucionado"
+        ],
+        "futuro": [
+          "revolucionaré",
+          "revolucionarás",
+          "revolucionará",
+          "revolucionaremos",
+          "revolucionaréis",
+          "revolucionarán"
+        ],
+        "condicional": [
+          "revolucionaría",
+          "revolucionarías",
+          "revolucionaría",
+          "revolucionaríamos",
+          "revolucionaríais",
+          "revolucionarían"
+        ],
+        "subjuntivo": [
+          "revolucione",
+          "revoluciones",
+          "revolucione",
+          "revolucionemos",
+          "revolucionéis",
+          "revolucionen"
+        ],
+        "imperfecto de subjuntivo": [
+          "revolucionara",
+          "revolucionaras",
+          "revolucionara",
+          "revolucionáramos",
+          "revolucionarais",
+          "revolucionaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera revolucionado",
+          "hubieras revolucionado",
+          "hubiera revolucionado",
+          "hubiéramos revolucionado",
+          "hubierais revolucionado",
+          "hubieran revolucionado"
+        ],
+        "condicional compuesto": [
+          "habría revolucionado",
+          "habrías revolucionado",
+          "habría revolucionado",
+          "habríamos revolucionado",
+          "habríais revolucionado",
+          "habrían revolucionado"
+        ]
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b2.g.condicional-mixto",
+      "title": {
+        "vi": "Điều kiện hỗn hợp",
+        "en": "Mixed conditionals"
+      },
+      "pattern": "si + pluscuamp. subj., condicional (hiện tại) / si + imperf. subj., condicional compuesto",
+      "explain": {
+        "vi": "Nguyên nhân quá khứ, kết quả hiện tại; hoặc tính chất lâu dài, kết quả quá khứ.",
+        "en": "A past cause with a present result, or a lasting trait with a past result."
+      },
+      "examples": [
+        {
+          "text": "Si hubiera estudiado Física, ahora trabajaría en el laboratorio.",
+          "vi": "Nếu đã học Lý, giờ tôi làm ở phòng thí nghiệm.",
+          "en": "If I had studied physics, I'd be working in the lab now."
+        },
+        {
+          "text": "Si fuera más curioso, habría leído el artículo.",
+          "vi": "Nếu tò mò hơn, anh ấy đã đọc bài.",
+          "en": "If he were more curious, he would have read the article."
+        },
+        {
+          "text": "Si no se hubiera descubierto la penicilina, hoy moriría mucha gente.",
+          "vi": "Không có penicillin thì nay nhiều người chết.",
+          "en": "Without penicillin's discovery, many would die today."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Si hubiera dormido anoche, ahora no",
+          "after": "tan cansado.",
+          "answer": "estaría",
+          "options": [
+            "estaría",
+            "habría estado",
+            "estuviera"
+          ],
+          "vi": "Đêm qua ngủ thì giờ không mệt.",
+          "en": "If I'd slept last night, I wouldn't be so tired now."
+        },
+        {
+          "type": "cloze",
+          "before": "Si fuera tímida, no",
+          "after": "dado esa conferencia.",
+          "answer": "habría",
+          "options": [
+            "habría",
+            "hubo",
+            "habrá"
+          ],
+          "vi": "Nếu nhút nhát, cô đã không thuyết trình.",
+          "en": "If she were shy, she wouldn't have given that talk."
+        },
+        {
+          "type": "cloze",
+          "before": "Si no",
+          "after": "cortado la financiación, seguiríamos investigando.",
+          "answer": "hubieran",
+          "options": [
+            "habrían",
+            "hubieran",
+            "han"
+          ],
+          "vi": "Nếu không bị cắt kinh phí, ta còn đang nghiên cứu.",
+          "en": "If funding hadn't been cut, we'd still be researching."
+        },
+        {
+          "type": "order",
+          "text": "Si hubiera nacido antes, no conocería internet.",
+          "vi": "Sinh sớm hơn thì đã không biết internet.",
+          "en": "If I had been born earlier, I wouldn't know the internet."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.futuro-perfecto",
+      "title": {
+        "vi": "Futuro perfecto",
+        "en": "Future perfect"
+      },
+      "pattern": "habré / habrás… + participio",
+      "explain": {
+        "vi": "Việc sẽ xong trước một mốc tương lai; hoặc phỏng đoán về quá khứ gần.",
+        "en": "Something that will be done by a future time, or a guess about the recent past."
+      },
+      "examples": [
+        {
+          "text": "Para 2040 habremos llegado a Marte.",
+          "vi": "Đến 2040 ta sẽ lên tới sao Hỏa.",
+          "en": "By 2040 we will have reached Mars."
+        },
+        {
+          "text": "¿Dónde está? Habrá salido.",
+          "vi": "Anh ấy đâu? Chắc ra ngoài rồi.",
+          "en": "Where is he? He'll have gone out."
+        },
+        {
+          "text": "A las diez ya habré terminado el experimento.",
+          "vi": "Mười giờ tôi sẽ xong thí nghiệm.",
+          "en": "By ten I'll have finished the experiment."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "En junio ya",
+          "after": "publicado los resultados.",
+          "answer": "habremos",
+          "options": [
+            "habremos",
+            "hemos",
+            "habríamos"
+          ],
+          "vi": "Đến tháng Sáu ta đã công bố.",
+          "en": "By June we'll have published the results."
+        },
+        {
+          "type": "cloze",
+          "before": "No contesta; se",
+          "after": "dormido.",
+          "answer": "habrá",
+          "options": [
+            "habrá",
+            "habría",
+            "ha"
+          ],
+          "vi": "Không trả lời; chắc ngủ quên.",
+          "en": "No answer; she'll have fallen asleep."
+        },
+        {
+          "type": "cloze",
+          "before": "Cuando llegues, ya",
+          "after": "cenado.",
+          "answer": "habré",
+          "options": [
+            "he",
+            "habré",
+            "había"
+          ],
+          "vi": "Bạn đến thì tôi ăn tối xong.",
+          "en": "By the time you arrive I'll have had dinner."
+        },
+        {
+          "type": "order",
+          "text": "Dentro de un año habrán terminado el ensayo clínico.",
+          "vi": "Một năm nữa họ xong thử nghiệm.",
+          "en": "In a year they'll have finished the trial."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.condicional-compuesto-conjetura",
+      "title": {
+        "vi": "Condicional phỏng đoán quá khứ",
+        "en": "Conditional for past guesses"
+      },
+      "pattern": "serían… / habría + participio",
+      "explain": {
+        "vi": "Condicional đơn đoán về quá khứ (chắc khoảng…); condicional compuesto đoán về việc trước đó.",
+        "en": "The conditional guesses about the past; the compound conditional about an earlier past."
+      },
+      "examples": [
+        {
+          "text": "Serían las diez cuando explotó.",
+          "vi": "Chắc khoảng mười giờ thì nổ.",
+          "en": "It must have been about ten when it exploded."
+        },
+        {
+          "text": "Tendría unos veinte años cuando hizo el descubrimiento.",
+          "vi": "Khi phát hiện, ông chắc cỡ hai mươi.",
+          "en": "He would have been about twenty when he made the discovery."
+        },
+        {
+          "text": "Pensé que ya lo habrían probado.",
+          "vi": "Tôi tưởng họ đã thử rồi.",
+          "en": "I thought they would have tested it already."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "las doce cuando volvió.",
+          "answer": "Serían",
+          "options": [
+            "Serán",
+            "Serían",
+            "Sean"
+          ],
+          "vi": "Chắc mười hai giờ thì anh về.",
+          "en": "It must have been twelve when he got back."
+        },
+        {
+          "type": "cloze",
+          "before": "Creí que ya",
+          "after": "leído el informe.",
+          "answer": "habrías",
+          "options": [
+            "habrás",
+            "habrías",
+            "hayas"
+          ],
+          "vi": "Tôi tưởng bạn đọc báo cáo rồi.",
+          "en": "I thought you'd have read the report."
+        },
+        {
+          "type": "cloze",
+          "before": "No vino; no",
+          "after": "ganas.",
+          "answer": "tendría",
+          "options": [
+            "tiene",
+            "tendría",
+            "tenga"
+          ],
+          "vi": "Không đến; chắc lúc đó không muốn.",
+          "en": "He didn't come; I suppose he didn't feel like it."
+        },
+        {
+          "type": "order",
+          "text": "Habría unas cien personas en la conferencia.",
+          "vi": "Hội thảo chắc có khoảng trăm người.",
+          "en": "There would have been about a hundred people at the talk."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b2.r.descubrimiento",
+      "title": {
+        "vi": "Một phát hiện tình cờ",
+        "en": "An accidental discovery"
+      },
+      "lines": [
+        {
+          "text": "Muchos hallazgos científicos fueron casuales.",
+          "vi": "Nhiều phát hiện khoa học là tình cờ.",
+          "en": "Many scientific findings were accidental."
+        },
+        {
+          "text": "En 1928, un investigador observó que un hongo mataba las bacterias de una placa.",
+          "vi": "Năm 1928, một nhà nghiên cứu thấy nấm mốc diệt vi khuẩn trên đĩa nuôi.",
+          "en": "In 1928 a researcher noticed a mould killing the bacteria on a plate."
+        },
+        {
+          "text": "Si hubiera tirado la muestra sin mirarla, quizá hoy no tendríamos antibióticos.",
+          "vi": "Nếu ông vứt mẫu mà không xem, có lẽ nay ta chưa có kháng sinh.",
+          "en": "If he had thrown the sample away unexamined, we might not have antibiotics today."
+        },
+        {
+          "text": "La curiosidad es parte del método científico.",
+          "vi": "Tò mò là một phần của phương pháp khoa học.",
+          "en": "Curiosity is part of the scientific method."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Phát hiện nói đến là gì?",
+            "en": "What was discovered?"
+          },
+          "options": [
+            {
+              "vi": "Nấm mốc diệt vi khuẩn",
+              "en": "A mould that killed bacteria"
+            },
+            {
+              "vi": "Một hành tinh",
+              "en": "A planet"
+            },
+            {
+              "vi": "Một gen mới",
+              "en": "A new gene"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Bài kết luận điều gì quan trọng?",
+            "en": "What does the text stress?"
+          },
+          "options": [
+            {
+              "vi": "Sự tò mò",
+              "en": "Curiosity"
+            },
+            {
+              "vi": "Tiền bạc",
+              "en": "Money"
+            },
+            {
+              "vi": "Tốc độ",
+              "en": "Speed"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

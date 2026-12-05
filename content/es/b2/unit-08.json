@@ -1,0 +1,2382 @@
+{
+  "id": "es.b2.u08",
+  "lang": "es",
+  "level": "B2",
+  "unit": 8,
+  "title": {
+    "vi": "Luật pháp và tội phạm",
+    "en": "Law and crime"
+  },
+  "words": [
+    {
+      "id": "es.b2.tribunal",
+      "conceptId": "es-b2-tribunal",
+      "word": "tribunal",
+      "vi": "tòa án",
+      "en": "court, tribunal",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El tribunal dictó sentencia.",
+          "vi": "Tòa tuyên án.",
+          "en": "The court gave its verdict."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.jurado",
+      "conceptId": "es-b2-jurado",
+      "word": "jurado",
+      "vi": "bồi thẩm đoàn; ban giám khảo",
+      "en": "jury",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El jurado deliberó.",
+          "vi": "Bồi thẩm đoàn nghị án.",
+          "en": "The jury deliberated."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.fiscal",
+      "conceptId": "es-b2-fiscal",
+      "word": "fiscal",
+      "vi": "công tố viên",
+      "en": "prosecutor",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El fiscal pidió diez años.",
+          "vi": "Công tố đề nghị mười năm.",
+          "en": "The prosecutor asked for ten years."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.abogado-defensor",
+      "conceptId": "es-b2-abogado-defensor",
+      "word": "abogado defensor",
+      "vi": "luật sư bào chữa",
+      "en": "defence lawyer",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El abogado defensor protestó.",
+          "vi": "Luật sư bào chữa phản đối.",
+          "en": "The defence lawyer objected."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.acusado",
+      "conceptId": "es-b2-acusado",
+      "word": "acusado",
+      "vi": "bị cáo",
+      "en": "defendant",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El acusado negó todo.",
+          "vi": "Bị cáo chối hết.",
+          "en": "The defendant denied everything."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.delincuencia",
+      "conceptId": "es-b2-delincuencia",
+      "word": "delincuencia",
+      "vi": "nạn tội phạm",
+      "en": "crime (in general)",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La delincuencia ha bajado.",
+          "vi": "Tội phạm đã giảm.",
+          "en": "Crime has fallen."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.atraco",
+      "conceptId": "es-b2-atraco",
+      "word": "atraco",
+      "vi": "vụ cướp",
+      "en": "hold-up, robbery",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hubo un atraco en el banco.",
+          "vi": "Ngân hàng bị cướp.",
+          "en": "There was a bank robbery."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.hurto",
+      "conceptId": "es-b2-hurto",
+      "word": "hurto",
+      "vi": "trộm vặt",
+      "en": "petty theft",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Denunció un hurto.",
+          "vi": "Cô trình báo mất cắp.",
+          "en": "She reported a theft."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.fraude",
+      "conceptId": "es-b2-fraude",
+      "word": "fraude",
+      "vi": "gian lận",
+      "en": "fraud",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Lo acusan de fraude fiscal.",
+          "vi": "Ông bị buộc gian lận thuế.",
+          "en": "He is accused of tax fraud."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.secuestro",
+      "conceptId": "es-b2-secuestro",
+      "word": "secuestro",
+      "vi": "vụ bắt cóc",
+      "en": "kidnapping",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El secuestro duró una semana.",
+          "vi": "Vụ bắt cóc kéo dài một tuần.",
+          "en": "The kidnapping lasted a week."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.asesinato",
+      "conceptId": "es-b2-asesinato",
+      "word": "asesinato",
+      "vi": "vụ ám sát, giết người",
+      "en": "murder",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Investigan el asesinato.",
+          "vi": "Họ điều tra vụ giết người.",
+          "en": "They are investigating the murder."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.homicidio",
+      "conceptId": "es-b2-homicidio",
+      "word": "homicidio",
+      "vi": "tội giết người",
+      "en": "homicide",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Fue condenado por homicidio.",
+          "vi": "Hắn bị kết tội giết người.",
+          "en": "He was convicted of homicide."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.agresion",
+      "conceptId": "es-b2-agresion",
+      "word": "agresión",
+      "vi": "sự hành hung",
+      "en": "assault",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Sufrió una agresión.",
+          "vi": "Anh bị hành hung.",
+          "en": "He was assaulted."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.violencia",
+      "conceptId": "es-b2-violencia",
+      "word": "violencia",
+      "vi": "bạo lực",
+      "en": "violence",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Condenan la violencia.",
+          "vi": "Họ lên án bạo lực.",
+          "en": "They condemn violence."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.chantaje",
+      "conceptId": "es-b2-chantaje",
+      "word": "chantaje",
+      "vi": "tống tiền",
+      "en": "blackmail",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Fue víctima de chantaje.",
+          "vi": "Cô bị tống tiền.",
+          "en": "She was a victim of blackmail."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.contrabando",
+      "conceptId": "es-b2-contrabando",
+      "word": "contrabando",
+      "vi": "buôn lậu",
+      "en": "smuggling",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Detuvieron una red de contrabando.",
+          "vi": "Họ phá đường dây buôn lậu.",
+          "en": "A smuggling ring was broken up."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.narcotrafico",
+      "conceptId": "es-b2-narcotrafico",
+      "word": "narcotráfico",
+      "vi": "buôn ma túy",
+      "en": "drug trafficking",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Luchan contra el narcotráfico.",
+          "vi": "Họ chống ma túy.",
+          "en": "They fight drug trafficking."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.sentencia",
+      "conceptId": "es-b2-sentencia",
+      "word": "sentencia",
+      "vi": "bản án",
+      "en": "sentence, ruling",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La sentencia es firme.",
+          "vi": "Bản án đã có hiệu lực.",
+          "en": "The ruling is final."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.condena",
+      "conceptId": "es-b2-condena",
+      "word": "condena",
+      "vi": "án phạt",
+      "en": "conviction, sentence",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Cumple una condena de cinco años.",
+          "vi": "Hắn thụ án năm năm.",
+          "en": "He is serving five years."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.prision",
+      "conceptId": "es-b2-prision",
+      "word": "prisión",
+      "vi": "nhà tù",
+      "en": "prison",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Ingresó en prisión.",
+          "vi": "Hắn vào tù.",
+          "en": "He went to prison."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.preso",
+      "conceptId": "es-b2-preso",
+      "word": "preso",
+      "vi": "tù nhân",
+      "en": "prisoner",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los presos pueden estudiar.",
+          "vi": "Tù nhân được học.",
+          "en": "Prisoners can study."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.libertad-condicional",
+      "conceptId": "es-b2-libertad-condicional",
+      "word": "libertad condicional",
+      "vi": "tha tù có điều kiện",
+      "en": "parole",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Salió en libertad condicional.",
+          "vi": "Hắn được tha có điều kiện.",
+          "en": "He was released on parole."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.prueba",
+      "conceptId": "es-b2-prueba",
+      "word": "prueba",
+      "vi": "bằng chứng; bài thử",
+      "en": "evidence, test",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No hay pruebas suficientes.",
+          "vi": "Không đủ bằng chứng.",
+          "en": "There isn't enough evidence."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.indicio",
+      "conceptId": "es-b2-indicio",
+      "word": "indicio",
+      "vi": "dấu hiệu",
+      "en": "clue, indication",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay indicios de robo.",
+          "vi": "Có dấu hiệu trộm.",
+          "en": "There are signs of theft."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.coartada",
+      "conceptId": "es-b2-coartada",
+      "word": "coartada",
+      "vi": "bằng chứng ngoại phạm",
+      "en": "alibi",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tiene una coartada sólida.",
+          "vi": "Anh có ngoại phạm chắc.",
+          "en": "He has a solid alibi."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.pesquisa",
+      "conceptId": "es-b2-pesquisa",
+      "word": "pesquisa",
+      "vi": "cuộc điều tra",
+      "en": "inquiry",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Las pesquisas continúan.",
+          "vi": "Điều tra tiếp tục.",
+          "en": "Inquiries continue."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.detective",
+      "conceptId": "es-b2-detective",
+      "word": "detective",
+      "vi": "thám tử",
+      "en": "detective",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El detective halló una pista.",
+          "vi": "Thám tử tìm được manh mối.",
+          "en": "The detective found a clue."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.acusar",
+      "conceptId": "es-b2-acusar",
+      "word": "acusar",
+      "vi": "buộc tội",
+      "en": "to accuse",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Lo acusan sin pruebas.",
+          "vi": "Họ buộc tội không chứng cứ.",
+          "en": "They accuse him without evidence."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "acuso",
+          "acusas",
+          "acusa",
+          "acusamos",
+          "acusáis",
+          "acusan"
+        ],
+        "indefinido": [
+          "acusé",
+          "acusaste",
+          "acusó",
+          "acusamos",
+          "acusasteis",
+          "acusaron"
+        ],
+        "imperfecto": [
+          "acusaba",
+          "acusabas",
+          "acusaba",
+          "acusábamos",
+          "acusabais",
+          "acusaban"
+        ],
+        "perfecto": [
+          "he acusado",
+          "has acusado",
+          "ha acusado",
+          "hemos acusado",
+          "habéis acusado",
+          "han acusado"
+        ],
+        "futuro": [
+          "acusaré",
+          "acusarás",
+          "acusará",
+          "acusaremos",
+          "acusaréis",
+          "acusarán"
+        ],
+        "condicional": [
+          "acusaría",
+          "acusarías",
+          "acusaría",
+          "acusaríamos",
+          "acusaríais",
+          "acusarían"
+        ],
+        "subjuntivo": [
+          "acuse",
+          "acuses",
+          "acuse",
+          "acusemos",
+          "acuséis",
+          "acusen"
+        ],
+        "imperfecto de subjuntivo": [
+          "acusara",
+          "acusaras",
+          "acusara",
+          "acusáramos",
+          "acusarais",
+          "acusaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera acusado",
+          "hubieras acusado",
+          "hubiera acusado",
+          "hubiéramos acusado",
+          "hubierais acusado",
+          "hubieran acusado"
+        ],
+        "condicional compuesto": [
+          "habría acusado",
+          "habrías acusado",
+          "habría acusado",
+          "habríamos acusado",
+          "habríais acusado",
+          "habrían acusado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.arrestar",
+      "conceptId": "es-b2-arrestar",
+      "word": "arrestar",
+      "vi": "bắt giữ",
+      "en": "to arrest",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Arrestaron al sospechoso.",
+          "vi": "Họ bắt nghi phạm.",
+          "en": "They arrested the suspect."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "arresto",
+          "arrestas",
+          "arresta",
+          "arrestamos",
+          "arrestáis",
+          "arrestan"
+        ],
+        "indefinido": [
+          "arresté",
+          "arrestaste",
+          "arrestó",
+          "arrestamos",
+          "arrestasteis",
+          "arrestaron"
+        ],
+        "imperfecto": [
+          "arrestaba",
+          "arrestabas",
+          "arrestaba",
+          "arrestábamos",
+          "arrestabais",
+          "arrestaban"
+        ],
+        "perfecto": [
+          "he arrestado",
+          "has arrestado",
+          "ha arrestado",
+          "hemos arrestado",
+          "habéis arrestado",
+          "han arrestado"
+        ],
+        "futuro": [
+          "arrestaré",
+          "arrestarás",
+          "arrestará",
+          "arrestaremos",
+          "arrestaréis",
+          "arrestarán"
+        ],
+        "condicional": [
+          "arrestaría",
+          "arrestarías",
+          "arrestaría",
+          "arrestaríamos",
+          "arrestaríais",
+          "arrestarían"
+        ],
+        "subjuntivo": [
+          "arreste",
+          "arrestes",
+          "arreste",
+          "arrestemos",
+          "arrestéis",
+          "arresten"
+        ],
+        "imperfecto de subjuntivo": [
+          "arrestara",
+          "arrestaras",
+          "arrestara",
+          "arrestáramos",
+          "arrestarais",
+          "arrestaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera arrestado",
+          "hubieras arrestado",
+          "hubiera arrestado",
+          "hubiéramos arrestado",
+          "hubierais arrestado",
+          "hubieran arrestado"
+        ],
+        "condicional compuesto": [
+          "habría arrestado",
+          "habrías arrestado",
+          "habría arrestado",
+          "habríamos arrestado",
+          "habríais arrestado",
+          "habrían arrestado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.juzgar",
+      "conceptId": "es-b2-juzgar",
+      "word": "juzgar",
+      "vi": "xét xử; phán xét",
+      "en": "to try, judge",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Lo juzgan en octubre.",
+          "vi": "Tháng Mười hắn ra tòa.",
+          "en": "He will be tried in October."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "juzgo",
+          "juzgas",
+          "juzga",
+          "juzgamos",
+          "juzgáis",
+          "juzgan"
+        ],
+        "indefinido": [
+          "juzgué",
+          "juzgaste",
+          "juzgó",
+          "juzgamos",
+          "juzgasteis",
+          "juzgaron"
+        ],
+        "imperfecto": [
+          "juzgaba",
+          "juzgabas",
+          "juzgaba",
+          "juzgábamos",
+          "juzgabais",
+          "juzgaban"
+        ],
+        "perfecto": [
+          "he juzgado",
+          "has juzgado",
+          "ha juzgado",
+          "hemos juzgado",
+          "habéis juzgado",
+          "han juzgado"
+        ],
+        "futuro": [
+          "juzgaré",
+          "juzgarás",
+          "juzgará",
+          "juzgaremos",
+          "juzgaréis",
+          "juzgarán"
+        ],
+        "condicional": [
+          "juzgaría",
+          "juzgarías",
+          "juzgaría",
+          "juzgaríamos",
+          "juzgaríais",
+          "juzgarían"
+        ],
+        "subjuntivo": [
+          "juzgue",
+          "juzgues",
+          "juzgue",
+          "juzguemos",
+          "juzguéis",
+          "juzguen"
+        ],
+        "imperfecto de subjuntivo": [
+          "juzgara",
+          "juzgaras",
+          "juzgara",
+          "juzgáramos",
+          "juzgarais",
+          "juzgaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera juzgado",
+          "hubieras juzgado",
+          "hubiera juzgado",
+          "hubiéramos juzgado",
+          "hubierais juzgado",
+          "hubieran juzgado"
+        ],
+        "condicional compuesto": [
+          "habría juzgado",
+          "habrías juzgado",
+          "habría juzgado",
+          "habríamos juzgado",
+          "habríais juzgado",
+          "habrían juzgado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.condenar",
+      "conceptId": "es-b2-condenar",
+      "word": "condenar",
+      "vi": "kết án; lên án",
+      "en": "to convict, condemn",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Lo condenaron a tres años.",
+          "vi": "Hắn bị kết án ba năm.",
+          "en": "He was sentenced to three years."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "condeno",
+          "condenas",
+          "condena",
+          "condenamos",
+          "condenáis",
+          "condenan"
+        ],
+        "indefinido": [
+          "condené",
+          "condenaste",
+          "condenó",
+          "condenamos",
+          "condenasteis",
+          "condenaron"
+        ],
+        "imperfecto": [
+          "condenaba",
+          "condenabas",
+          "condenaba",
+          "condenábamos",
+          "condenabais",
+          "condenaban"
+        ],
+        "perfecto": [
+          "he condenado",
+          "has condenado",
+          "ha condenado",
+          "hemos condenado",
+          "habéis condenado",
+          "han condenado"
+        ],
+        "futuro": [
+          "condenaré",
+          "condenarás",
+          "condenará",
+          "condenaremos",
+          "condenaréis",
+          "condenarán"
+        ],
+        "condicional": [
+          "condenaría",
+          "condenarías",
+          "condenaría",
+          "condenaríamos",
+          "condenaríais",
+          "condenarían"
+        ],
+        "subjuntivo": [
+          "condene",
+          "condenes",
+          "condene",
+          "condenemos",
+          "condenéis",
+          "condenen"
+        ],
+        "imperfecto de subjuntivo": [
+          "condenara",
+          "condenaras",
+          "condenara",
+          "condenáramos",
+          "condenarais",
+          "condenaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera condenado",
+          "hubieras condenado",
+          "hubiera condenado",
+          "hubiéramos condenado",
+          "hubierais condenado",
+          "hubieran condenado"
+        ],
+        "condicional compuesto": [
+          "habría condenado",
+          "habrías condenado",
+          "habría condenado",
+          "habríamos condenado",
+          "habríais condenado",
+          "habrían condenado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.absolver",
+      "conceptId": "es-b2-absolver",
+      "word": "absolver",
+      "vi": "tha bổng",
+      "en": "to acquit",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El juez la absolvió.",
+          "vi": "Thẩm phán tha bổng cô.",
+          "en": "The judge acquitted her."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "absuelvo",
+          "absuelves",
+          "absuelve",
+          "absolvemos",
+          "absolvéis",
+          "absuelven"
+        ],
+        "indefinido": [
+          "absolví",
+          "absolviste",
+          "absolvió",
+          "absolvimos",
+          "absolvisteis",
+          "absolvieron"
+        ],
+        "imperfecto": [
+          "absolvía",
+          "absolvías",
+          "absolvía",
+          "absolvíamos",
+          "absolvíais",
+          "absolvían"
+        ],
+        "perfecto": [
+          "he absolvido",
+          "has absolvido",
+          "ha absolvido",
+          "hemos absolvido",
+          "habéis absolvido",
+          "han absolvido"
+        ],
+        "futuro": [
+          "absolveré",
+          "absolverás",
+          "absolverá",
+          "absolveremos",
+          "absolveréis",
+          "absolverán"
+        ],
+        "condicional": [
+          "absolvería",
+          "absolverías",
+          "absolvería",
+          "absolveríamos",
+          "absolveríais",
+          "absolverían"
+        ],
+        "subjuntivo": [
+          "absuelva",
+          "absuelvas",
+          "absuelva",
+          "absolvamos",
+          "absolváis",
+          "absuelvan"
+        ],
+        "imperfecto de subjuntivo": [
+          "absolviera",
+          "absolvieras",
+          "absolviera",
+          "absolviéramos",
+          "absolvierais",
+          "absolvieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera absolvido",
+          "hubieras absolvido",
+          "hubiera absolvido",
+          "hubiéramos absolvido",
+          "hubierais absolvido",
+          "hubieran absolvido"
+        ],
+        "condicional compuesto": [
+          "habría absolvido",
+          "habrías absolvido",
+          "habría absolvido",
+          "habríamos absolvido",
+          "habríais absolvido",
+          "habrían absolvido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.indultar",
+      "conceptId": "es-b2-indultar",
+      "word": "indultar",
+      "vi": "ân xá",
+      "en": "to pardon",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El gobierno lo indultó.",
+          "vi": "Chính phủ ân xá ông.",
+          "en": "The government pardoned him."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "indulto",
+          "indultas",
+          "indulta",
+          "indultamos",
+          "indultáis",
+          "indultan"
+        ],
+        "indefinido": [
+          "indulté",
+          "indultaste",
+          "indultó",
+          "indultamos",
+          "indultasteis",
+          "indultaron"
+        ],
+        "imperfecto": [
+          "indultaba",
+          "indultabas",
+          "indultaba",
+          "indultábamos",
+          "indultabais",
+          "indultaban"
+        ],
+        "perfecto": [
+          "he indultado",
+          "has indultado",
+          "ha indultado",
+          "hemos indultado",
+          "habéis indultado",
+          "han indultado"
+        ],
+        "futuro": [
+          "indultaré",
+          "indultarás",
+          "indultará",
+          "indultaremos",
+          "indultaréis",
+          "indultarán"
+        ],
+        "condicional": [
+          "indultaría",
+          "indultarías",
+          "indultaría",
+          "indultaríamos",
+          "indultaríais",
+          "indultarían"
+        ],
+        "subjuntivo": [
+          "indulte",
+          "indultes",
+          "indulte",
+          "indultemos",
+          "indultéis",
+          "indulten"
+        ],
+        "imperfecto de subjuntivo": [
+          "indultara",
+          "indultaras",
+          "indultara",
+          "indultáramos",
+          "indultarais",
+          "indultaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera indultado",
+          "hubieras indultado",
+          "hubiera indultado",
+          "hubiéramos indultado",
+          "hubierais indultado",
+          "hubieran indultado"
+        ],
+        "condicional compuesto": [
+          "habría indultado",
+          "habrías indultado",
+          "habría indultado",
+          "habríamos indultado",
+          "habríais indultado",
+          "habrían indultado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.encarcelar",
+      "conceptId": "es-b2-encarcelar",
+      "word": "encarcelar",
+      "vi": "bỏ tù",
+      "en": "to imprison",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Encarcelaron al ladrón.",
+          "vi": "Họ tống giam tên trộm.",
+          "en": "They jailed the thief."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "encarcelo",
+          "encarcelas",
+          "encarcela",
+          "encarcelamos",
+          "encarceláis",
+          "encarcelan"
+        ],
+        "indefinido": [
+          "encarcelé",
+          "encarcelaste",
+          "encarceló",
+          "encarcelamos",
+          "encarcelasteis",
+          "encarcelaron"
+        ],
+        "imperfecto": [
+          "encarcelaba",
+          "encarcelabas",
+          "encarcelaba",
+          "encarcelábamos",
+          "encarcelabais",
+          "encarcelaban"
+        ],
+        "perfecto": [
+          "he encarcelado",
+          "has encarcelado",
+          "ha encarcelado",
+          "hemos encarcelado",
+          "habéis encarcelado",
+          "han encarcelado"
+        ],
+        "futuro": [
+          "encarcelaré",
+          "encarcelarás",
+          "encarcelará",
+          "encarcelaremos",
+          "encarcelaréis",
+          "encarcelarán"
+        ],
+        "condicional": [
+          "encarcelaría",
+          "encarcelarías",
+          "encarcelaría",
+          "encarcelaríamos",
+          "encarcelaríais",
+          "encarcelarían"
+        ],
+        "subjuntivo": [
+          "encarcele",
+          "encarceles",
+          "encarcele",
+          "encarcelemos",
+          "encarceléis",
+          "encarcelen"
+        ],
+        "imperfecto de subjuntivo": [
+          "encarcelara",
+          "encarcelaras",
+          "encarcelara",
+          "encarceláramos",
+          "encarcelarais",
+          "encarcelaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera encarcelado",
+          "hubieras encarcelado",
+          "hubiera encarcelado",
+          "hubiéramos encarcelado",
+          "hubierais encarcelado",
+          "hubieran encarcelado"
+        ],
+        "condicional compuesto": [
+          "habría encarcelado",
+          "habrías encarcelado",
+          "habría encarcelado",
+          "habríamos encarcelado",
+          "habríais encarcelado",
+          "habrían encarcelado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.testificar",
+      "conceptId": "es-b2-testificar",
+      "word": "testificar",
+      "vi": "làm chứng",
+      "en": "to testify",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Testificará mañana.",
+          "vi": "Mai anh làm chứng.",
+          "en": "He will testify tomorrow."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "testifico",
+          "testificas",
+          "testifica",
+          "testificamos",
+          "testificáis",
+          "testifican"
+        ],
+        "indefinido": [
+          "testifiqué",
+          "testificaste",
+          "testificó",
+          "testificamos",
+          "testificasteis",
+          "testificaron"
+        ],
+        "imperfecto": [
+          "testificaba",
+          "testificabas",
+          "testificaba",
+          "testificábamos",
+          "testificabais",
+          "testificaban"
+        ],
+        "perfecto": [
+          "he testificado",
+          "has testificado",
+          "ha testificado",
+          "hemos testificado",
+          "habéis testificado",
+          "han testificado"
+        ],
+        "futuro": [
+          "testificaré",
+          "testificarás",
+          "testificará",
+          "testificaremos",
+          "testificaréis",
+          "testificarán"
+        ],
+        "condicional": [
+          "testificaría",
+          "testificarías",
+          "testificaría",
+          "testificaríamos",
+          "testificaríais",
+          "testificarían"
+        ],
+        "subjuntivo": [
+          "testifique",
+          "testifiques",
+          "testifique",
+          "testifiquemos",
+          "testifiquéis",
+          "testifiquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "testificara",
+          "testificaras",
+          "testificara",
+          "testificáramos",
+          "testificarais",
+          "testificaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera testificado",
+          "hubieras testificado",
+          "hubiera testificado",
+          "hubiéramos testificado",
+          "hubierais testificado",
+          "hubieran testificado"
+        ],
+        "condicional compuesto": [
+          "habría testificado",
+          "habrías testificado",
+          "habría testificado",
+          "habríamos testificado",
+          "habríais testificado",
+          "habrían testificado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.cometer",
+      "conceptId": "es-b2-cometer",
+      "word": "cometer",
+      "vi": "phạm (tội, lỗi)",
+      "en": "to commit",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Cometió un grave error.",
+          "vi": "Anh phạm lỗi nặng.",
+          "en": "He made a serious mistake."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "cometo",
+          "cometes",
+          "comete",
+          "cometemos",
+          "cometéis",
+          "cometen"
+        ],
+        "indefinido": [
+          "cometí",
+          "cometiste",
+          "cometió",
+          "cometimos",
+          "cometisteis",
+          "cometieron"
+        ],
+        "imperfecto": [
+          "cometía",
+          "cometías",
+          "cometía",
+          "cometíamos",
+          "cometíais",
+          "cometían"
+        ],
+        "perfecto": [
+          "he cometido",
+          "has cometido",
+          "ha cometido",
+          "hemos cometido",
+          "habéis cometido",
+          "han cometido"
+        ],
+        "futuro": [
+          "cometeré",
+          "cometerás",
+          "cometerá",
+          "cometeremos",
+          "cometeréis",
+          "cometerán"
+        ],
+        "condicional": [
+          "cometería",
+          "cometerías",
+          "cometería",
+          "cometeríamos",
+          "cometeríais",
+          "cometerían"
+        ],
+        "subjuntivo": [
+          "cometa",
+          "cometas",
+          "cometa",
+          "cometamos",
+          "cometáis",
+          "cometan"
+        ],
+        "imperfecto de subjuntivo": [
+          "cometiera",
+          "cometieras",
+          "cometiera",
+          "cometiéramos",
+          "cometierais",
+          "cometieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera cometido",
+          "hubieras cometido",
+          "hubiera cometido",
+          "hubiéramos cometido",
+          "hubierais cometido",
+          "hubieran cometido"
+        ],
+        "condicional compuesto": [
+          "habría cometido",
+          "habrías cometido",
+          "habría cometido",
+          "habríamos cometido",
+          "habríais cometido",
+          "habrían cometido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.infringir",
+      "conceptId": "es-b2-infringir",
+      "word": "infringir",
+      "vi": "vi phạm",
+      "en": "to break (a rule)",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Infringió las normas.",
+          "vi": "Hắn phạm quy.",
+          "en": "He broke the rules."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "infrinjo",
+          "infringes",
+          "infringe",
+          "infringimos",
+          "infringís",
+          "infringen"
+        ],
+        "indefinido": [
+          "infringí",
+          "infringiste",
+          "infringió",
+          "infringimos",
+          "infringisteis",
+          "infringieron"
+        ],
+        "imperfecto": [
+          "infringía",
+          "infringías",
+          "infringía",
+          "infringíamos",
+          "infringíais",
+          "infringían"
+        ],
+        "perfecto": [
+          "he infringido",
+          "has infringido",
+          "ha infringido",
+          "hemos infringido",
+          "habéis infringido",
+          "han infringido"
+        ],
+        "futuro": [
+          "infringiré",
+          "infringirás",
+          "infringirá",
+          "infringiremos",
+          "infringiréis",
+          "infringirán"
+        ],
+        "condicional": [
+          "infringiría",
+          "infringirías",
+          "infringiría",
+          "infringiríamos",
+          "infringiríais",
+          "infringirían"
+        ],
+        "subjuntivo": [
+          "infrinja",
+          "infrinjas",
+          "infrinja",
+          "infrinjamos",
+          "infrinjáis",
+          "infrinjan"
+        ],
+        "imperfecto de subjuntivo": [
+          "infringiera",
+          "infringieras",
+          "infringiera",
+          "infringiéramos",
+          "infringierais",
+          "infringieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera infringido",
+          "hubieras infringido",
+          "hubiera infringido",
+          "hubiéramos infringido",
+          "hubierais infringido",
+          "hubieran infringido"
+        ],
+        "condicional compuesto": [
+          "habría infringido",
+          "habrías infringido",
+          "habría infringido",
+          "habríamos infringido",
+          "habríais infringido",
+          "habrían infringido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.vulnerar",
+      "conceptId": "es-b2-vulnerar",
+      "word": "vulnerar",
+      "vi": "xâm phạm",
+      "en": "to violate (rights)",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Eso vulnera sus derechos.",
+          "vi": "Việc đó xâm phạm quyền của họ.",
+          "en": "That violates their rights."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "vulnero",
+          "vulneras",
+          "vulnera",
+          "vulneramos",
+          "vulneráis",
+          "vulneran"
+        ],
+        "indefinido": [
+          "vulneré",
+          "vulneraste",
+          "vulneró",
+          "vulneramos",
+          "vulnerasteis",
+          "vulneraron"
+        ],
+        "imperfecto": [
+          "vulneraba",
+          "vulnerabas",
+          "vulneraba",
+          "vulnerábamos",
+          "vulnerabais",
+          "vulneraban"
+        ],
+        "perfecto": [
+          "he vulnerado",
+          "has vulnerado",
+          "ha vulnerado",
+          "hemos vulnerado",
+          "habéis vulnerado",
+          "han vulnerado"
+        ],
+        "futuro": [
+          "vulneraré",
+          "vulnerarás",
+          "vulnerará",
+          "vulneraremos",
+          "vulneraréis",
+          "vulnerarán"
+        ],
+        "condicional": [
+          "vulneraría",
+          "vulnerarías",
+          "vulneraría",
+          "vulneraríamos",
+          "vulneraríais",
+          "vulnerarían"
+        ],
+        "subjuntivo": [
+          "vulnere",
+          "vulneres",
+          "vulnere",
+          "vulneremos",
+          "vulneréis",
+          "vulneren"
+        ],
+        "imperfecto de subjuntivo": [
+          "vulnerara",
+          "vulneraras",
+          "vulnerara",
+          "vulneráramos",
+          "vulnerarais",
+          "vulneraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera vulnerado",
+          "hubieras vulnerado",
+          "hubiera vulnerado",
+          "hubiéramos vulnerado",
+          "hubierais vulnerado",
+          "hubieran vulnerado"
+        ],
+        "condicional compuesto": [
+          "habría vulnerado",
+          "habrías vulnerado",
+          "habría vulnerado",
+          "habríamos vulnerado",
+          "habríais vulnerado",
+          "habrían vulnerado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.sancionar",
+      "conceptId": "es-b2-sancionar",
+      "word": "sancionar",
+      "vi": "xử phạt",
+      "en": "to penalise",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Sancionaron a la empresa.",
+          "vi": "Công ty bị phạt.",
+          "en": "The company was penalised."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "sanciono",
+          "sancionas",
+          "sanciona",
+          "sancionamos",
+          "sancionáis",
+          "sancionan"
+        ],
+        "indefinido": [
+          "sancioné",
+          "sancionaste",
+          "sancionó",
+          "sancionamos",
+          "sancionasteis",
+          "sancionaron"
+        ],
+        "imperfecto": [
+          "sancionaba",
+          "sancionabas",
+          "sancionaba",
+          "sancionábamos",
+          "sancionabais",
+          "sancionaban"
+        ],
+        "perfecto": [
+          "he sancionado",
+          "has sancionado",
+          "ha sancionado",
+          "hemos sancionado",
+          "habéis sancionado",
+          "han sancionado"
+        ],
+        "futuro": [
+          "sancionaré",
+          "sancionarás",
+          "sancionará",
+          "sancionaremos",
+          "sancionaréis",
+          "sancionarán"
+        ],
+        "condicional": [
+          "sancionaría",
+          "sancionarías",
+          "sancionaría",
+          "sancionaríamos",
+          "sancionaríais",
+          "sancionarían"
+        ],
+        "subjuntivo": [
+          "sancione",
+          "sanciones",
+          "sancione",
+          "sancionemos",
+          "sancionéis",
+          "sancionen"
+        ],
+        "imperfecto de subjuntivo": [
+          "sancionara",
+          "sancionaras",
+          "sancionara",
+          "sancionáramos",
+          "sancionarais",
+          "sancionaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera sancionado",
+          "hubieras sancionado",
+          "hubiera sancionado",
+          "hubiéramos sancionado",
+          "hubierais sancionado",
+          "hubieran sancionado"
+        ],
+        "condicional compuesto": [
+          "habría sancionado",
+          "habrías sancionado",
+          "habría sancionado",
+          "habríamos sancionado",
+          "habríais sancionado",
+          "habrían sancionado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.legal",
+      "conceptId": "es-b2-legal",
+      "word": "legal",
+      "vi": "hợp pháp",
+      "en": "legal",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es totalmente legal.",
+          "vi": "Hoàn toàn hợp pháp.",
+          "en": "It's perfectly legal."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.ilegal",
+      "conceptId": "es-b2-ilegal",
+      "word": "ilegal",
+      "vi": "phi pháp",
+      "en": "illegal",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La venta es ilegal.",
+          "vi": "Bán là phạm pháp.",
+          "en": "Selling it is illegal."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.impune",
+      "conceptId": "es-b2-impune",
+      "word": "impune",
+      "vi": "không bị trừng phạt",
+      "en": "unpunished",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El delito quedó impune.",
+          "vi": "Tội ác không bị trừng phạt.",
+          "en": "The crime went unpunished."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.impunidad",
+      "conceptId": "es-b2-impunidad",
+      "word": "impunidad",
+      "vi": "sự miễn trừ trừng phạt",
+      "en": "impunity",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Denuncian la impunidad.",
+          "vi": "Họ tố cáo việc bao che.",
+          "en": "They denounce impunity."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.forense",
+      "conceptId": "es-b2-forense",
+      "word": "forense",
+      "vi": "bác sĩ pháp y",
+      "en": "forensic doctor",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El forense examinó el cuerpo.",
+          "vi": "Pháp y khám thi thể.",
+          "en": "The coroner examined the body."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.sospecha",
+      "conceptId": "es-b2-sospecha",
+      "word": "sospecha",
+      "vi": "sự nghi ngờ",
+      "en": "suspicion",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Tengo una sospecha.",
+          "vi": "Tôi có mối ngờ.",
+          "en": "I have a suspicion."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.antecedentes",
+      "conceptId": "es-b2-antecedentes",
+      "word": "antecedentes",
+      "vi": "tiền án, lai lịch",
+      "en": "criminal record, background",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No tiene antecedentes.",
+          "vi": "Anh không có tiền án.",
+          "en": "He has no record."
+        }
+      ],
+      "needsReview": true,
+      "article": "los",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.reincidente",
+      "conceptId": "es-b2-reincidente",
+      "word": "reincidente",
+      "vi": "tái phạm",
+      "en": "repeat (offender)",
+      "pos": "adjective",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Es un delincuente reincidente.",
+          "vi": "Hắn là kẻ tái phạm.",
+          "en": "He is a repeat offender."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.reinsercion",
+      "conceptId": "es-b2-reinsercion",
+      "word": "reinserción",
+      "vi": "tái hòa nhập",
+      "en": "rehabilitation, reintegration",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Apuestan por la reinserción.",
+          "vi": "Họ ủng hộ tái hòa nhập.",
+          "en": "They back reintegration."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.indemnizar",
+      "conceptId": "es-b2-indemnizar",
+      "word": "indemnizar",
+      "vi": "bồi thường",
+      "en": "to compensate",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Deben indemnizar a la víctima.",
+          "vi": "Phải bồi thường nạn nhân.",
+          "en": "They must compensate the victim."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "indemnizo",
+          "indemnizas",
+          "indemniza",
+          "indemnizamos",
+          "indemnizáis",
+          "indemnizan"
+        ],
+        "indefinido": [
+          "indemnicé",
+          "indemnizaste",
+          "indemnizó",
+          "indemnizamos",
+          "indemnizasteis",
+          "indemnizaron"
+        ],
+        "imperfecto": [
+          "indemnizaba",
+          "indemnizabas",
+          "indemnizaba",
+          "indemnizábamos",
+          "indemnizabais",
+          "indemnizaban"
+        ],
+        "perfecto": [
+          "he indemnizado",
+          "has indemnizado",
+          "ha indemnizado",
+          "hemos indemnizado",
+          "habéis indemnizado",
+          "han indemnizado"
+        ],
+        "futuro": [
+          "indemnizaré",
+          "indemnizarás",
+          "indemnizará",
+          "indemnizaremos",
+          "indemnizaréis",
+          "indemnizarán"
+        ],
+        "condicional": [
+          "indemnizaría",
+          "indemnizarías",
+          "indemnizaría",
+          "indemnizaríamos",
+          "indemnizaríais",
+          "indemnizarían"
+        ],
+        "subjuntivo": [
+          "indemnice",
+          "indemnices",
+          "indemnice",
+          "indemnicemos",
+          "indemnicéis",
+          "indemnicen"
+        ],
+        "imperfecto de subjuntivo": [
+          "indemnizara",
+          "indemnizaras",
+          "indemnizara",
+          "indemnizáramos",
+          "indemnizarais",
+          "indemnizaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera indemnizado",
+          "hubieras indemnizado",
+          "hubiera indemnizado",
+          "hubiéramos indemnizado",
+          "hubierais indemnizado",
+          "hubieran indemnizado"
+        ],
+        "condicional compuesto": [
+          "habría indemnizado",
+          "habrías indemnizado",
+          "habría indemnizado",
+          "habríamos indemnizado",
+          "habríais indemnizado",
+          "habrían indemnizado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.recurrir",
+      "conceptId": "es-b2-recurrir",
+      "word": "recurrir",
+      "vi": "kháng cáo; nhờ đến",
+      "en": "to appeal; to resort",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Recurrirán la sentencia.",
+          "vi": "Họ sẽ kháng án.",
+          "en": "They will appeal the ruling."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "recurro",
+          "recurres",
+          "recurre",
+          "recurrimos",
+          "recurrís",
+          "recurren"
+        ],
+        "indefinido": [
+          "recurrí",
+          "recurriste",
+          "recurrió",
+          "recurrimos",
+          "recurristeis",
+          "recurrieron"
+        ],
+        "imperfecto": [
+          "recurría",
+          "recurrías",
+          "recurría",
+          "recurríamos",
+          "recurríais",
+          "recurrían"
+        ],
+        "perfecto": [
+          "he recurrido",
+          "has recurrido",
+          "ha recurrido",
+          "hemos recurrido",
+          "habéis recurrido",
+          "han recurrido"
+        ],
+        "futuro": [
+          "recurriré",
+          "recurrirás",
+          "recurrirá",
+          "recurriremos",
+          "recurriréis",
+          "recurrirán"
+        ],
+        "condicional": [
+          "recurriría",
+          "recurrirías",
+          "recurriría",
+          "recurriríamos",
+          "recurriríais",
+          "recurrirían"
+        ],
+        "subjuntivo": [
+          "recurra",
+          "recurras",
+          "recurra",
+          "recurramos",
+          "recurráis",
+          "recurran"
+        ],
+        "imperfecto de subjuntivo": [
+          "recurriera",
+          "recurrieras",
+          "recurriera",
+          "recurriéramos",
+          "recurrierais",
+          "recurrieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera recurrido",
+          "hubieras recurrido",
+          "hubiera recurrido",
+          "hubiéramos recurrido",
+          "hubierais recurrido",
+          "hubieran recurrido"
+        ],
+        "condicional compuesto": [
+          "habría recurrido",
+          "habrías recurrido",
+          "habría recurrido",
+          "habríamos recurrido",
+          "habríais recurrido",
+          "habrían recurrido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.allanamiento",
+      "conceptId": "es-b2-allanamiento",
+      "word": "allanamiento",
+      "vi": "đột nhập; khám xét",
+      "en": "break-in",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Lo acusan de allanamiento.",
+          "vi": "Hắn bị buộc tội đột nhập.",
+          "en": "He is charged with breaking in."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b2.g.perfecto-subjuntivo",
+      "title": {
+        "vi": "Pretérito perfecto de subjuntivo",
+        "en": "Perfect subjunctive"
+      },
+      "pattern": "haya / hayas / haya… + participio",
+      "explain": {
+        "vi": "Cảm xúc, nghi ngờ về việc đã xảy ra, hoặc việc sẽ xong ở tương lai sau cuando.",
+        "en": "For reactions to completed events, or future completion after cuando."
+      },
+      "examples": [
+        {
+          "text": "No creo que haya mentido.",
+          "vi": "Tôi không nghĩ anh ta nói dối.",
+          "en": "I don't think he has lied."
+        },
+        {
+          "text": "Me alegro de que lo hayan detenido.",
+          "vi": "Mừng vì họ bắt được hắn.",
+          "en": "I'm glad they've arrested him."
+        },
+        {
+          "text": "Cuando hayas leído el informe, hablamos.",
+          "vi": "Đọc xong báo cáo thì ta nói.",
+          "en": "When you've read the report, we'll talk."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Es raro que no",
+          "after": "testigos.",
+          "answer": "haya",
+          "options": [
+            "hay",
+            "haya",
+            "hubo"
+          ],
+          "vi": "Lạ là không có nhân chứng.",
+          "en": "It's strange that there are no witnesses."
+        },
+        {
+          "type": "cloze",
+          "before": "Dudo que",
+          "after": "sido él.",
+          "answer": "haya",
+          "options": [
+            "ha",
+            "haya",
+            "habrá"
+          ],
+          "vi": "Tôi ngờ là hắn.",
+          "en": "I doubt it was him."
+        },
+        {
+          "type": "cloze",
+          "before": "Espero que no te",
+          "after": "robado.",
+          "answer": "hayan",
+          "options": [
+            "han",
+            "hayan",
+            "habrán"
+          ],
+          "vi": "Mong bạn không bị mất cắp.",
+          "en": "I hope they haven't robbed you."
+        },
+        {
+          "type": "order",
+          "text": "Me sorprende que lo hayan absuelto.",
+          "vi": "Tôi ngạc nhiên vì hắn được tha.",
+          "en": "I'm surprised they've acquitted him."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.el-hecho-de-que",
+      "title": {
+        "vi": "el hecho de que và lời đánh giá + subjuntivo",
+        "en": "Evaluations + subjunctive"
+      },
+      "pattern": "es justo / lamentable que… ; el hecho de que + subjuntivo",
+      "explain": {
+        "vi": "Sau lời đánh giá hoặc \"việc mà…\" dùng subjuntivo.",
+        "en": "Value judgements and el hecho de que take the subjunctive."
+      },
+      "examples": [
+        {
+          "text": "Es lamentable que ocurran estas cosas.",
+          "vi": "Thật đáng tiếc những chuyện này xảy ra.",
+          "en": "It's regrettable that these things happen."
+        },
+        {
+          "text": "El hecho de que sea rico no lo hace inocente.",
+          "vi": "Việc hắn giàu không làm hắn vô tội.",
+          "en": "The fact that he's rich doesn't make him innocent."
+        },
+        {
+          "text": "Es justo que la víctima reciba una indemnización.",
+          "vi": "Nạn nhân được bồi thường là công bằng.",
+          "en": "It's fair that the victim is compensated."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Es intolerable que no se",
+          "after": "el fraude.",
+          "answer": "castigue",
+          "options": [
+            "castiga",
+            "castigue",
+            "castigó"
+          ],
+          "vi": "Không thể chấp nhận gian lận không bị phạt.",
+          "en": "It's unacceptable that fraud goes unpunished."
+        },
+        {
+          "type": "cloze",
+          "before": "El hecho de que no",
+          "after": "no significa nada.",
+          "answer": "hable",
+          "options": [
+            "habla",
+            "hable",
+            "hablará"
+          ],
+          "vi": "Việc hắn im lặng không nói lên gì.",
+          "en": "His silence doesn't mean anything."
+        },
+        {
+          "type": "cloze",
+          "before": "Es normal que los vecinos",
+          "after": "preocupados.",
+          "answer": "estén",
+          "options": [
+            "están",
+            "estén",
+            "estar"
+          ],
+          "vi": "Dân lo lắng là bình thường.",
+          "en": "It's normal for neighbours to be worried."
+        },
+        {
+          "type": "order",
+          "text": "Es increíble que haya quedado impune.",
+          "vi": "Khó tin là không bị trừng phạt.",
+          "en": "It's unbelievable that it went unpunished."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.cuyo",
+      "title": {
+        "vi": "cuyo và el cual",
+        "en": "cuyo and el cual"
+      },
+      "pattern": "cuyo/a/os/as + danh từ; el/la cual",
+      "explain": {
+        "vi": "cuyo = \"mà … của người/vật đó\", hợp với danh từ đứng sau. el cual dùng sau giới từ trong văn trang trọng.",
+        "en": "cuyo means \"whose\" and agrees with what follows; el cual is formal, often after a preposition."
+      },
+      "examples": [
+        {
+          "text": "El juez, cuyo nombre no recuerdo, la absolvió.",
+          "vi": "Vị thẩm phán mà tôi quên tên đã tha bổng cô.",
+          "en": "The judge, whose name I forget, acquitted her."
+        },
+        {
+          "text": "La víctima, cuyas heridas son leves, declaró ayer.",
+          "vi": "Nạn nhân, vết thương nhẹ, khai hôm qua.",
+          "en": "The victim, whose injuries are minor, testified yesterday."
+        },
+        {
+          "text": "La ley según la cual se le condenó ha cambiado.",
+          "vi": "Luật dùng để kết án đã đổi.",
+          "en": "The law under which he was convicted has changed."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Es un autor",
+          "after": "novelas son policíacas.",
+          "answer": "cuyas",
+          "options": [
+            "cuyo",
+            "cuyas",
+            "que"
+          ],
+          "vi": "Tác giả viết tiểu thuyết trinh thám.",
+          "en": "He is an author whose novels are detective stories."
+        },
+        {
+          "type": "cloze",
+          "before": "El hombre",
+          "after": "coche robaron es mi vecino.",
+          "answer": "cuyo",
+          "options": [
+            "cuyo",
+            "cuya",
+            "quien"
+          ],
+          "vi": "Người bị trộm xe là hàng xóm tôi.",
+          "en": "The man whose car was stolen is my neighbour."
+        },
+        {
+          "type": "cloze",
+          "before": "Fue un juicio durante el",
+          "after": "nadie habló.",
+          "answer": "cual",
+          "options": [
+            "que",
+            "cual",
+            "cuyo"
+          ],
+          "vi": "Phiên tòa mà không ai lên tiếng.",
+          "en": "It was a trial during which nobody spoke."
+        },
+        {
+          "type": "order",
+          "text": "La mujer cuyo bolso desapareció puso una denuncia.",
+          "vi": "Người phụ nữ mất túi đã trình báo.",
+          "en": "The woman whose bag disappeared filed a report."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b2.r.juicio",
+      "title": {
+        "vi": "Phiên tòa gây chú ý",
+        "en": "A high-profile trial"
+      },
+      "lines": [
+        {
+          "text": "Comienza el juicio contra el antiguo director de una constructora.",
+          "vi": "Bắt đầu xét xử cựu giám đốc một công ty xây dựng.",
+          "en": "The trial of a former construction company director begins."
+        },
+        {
+          "text": "El fiscal le acusa de haber pagado sobornos para obtener contratos públicos.",
+          "vi": "Công tố buộc ông hối lộ để lấy hợp đồng công.",
+          "en": "The prosecutor accuses him of paying bribes for public contracts."
+        },
+        {
+          "text": "El abogado defensor sostiene que no hay pruebas y que los pagos eran legales.",
+          "vi": "Luật sư cho rằng không có chứng cứ và các khoản chi hợp pháp.",
+          "en": "The defence says there is no evidence and the payments were legal."
+        },
+        {
+          "text": "La sentencia podría tardar meses en conocerse.",
+          "vi": "Bản án có thể vài tháng nữa mới có.",
+          "en": "The ruling may take months."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Bị cáo bị buộc tội gì?",
+            "en": "What is he accused of?"
+          },
+          "options": [
+            {
+              "vi": "Hối lộ để lấy hợp đồng",
+              "en": "Paying bribes for contracts"
+            },
+            {
+              "vi": "Cướp ngân hàng",
+              "en": "Bank robbery"
+            },
+            {
+              "vi": "Bắt cóc",
+              "en": "Kidnapping"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Phía bào chữa nói gì?",
+            "en": "What does the defence argue?"
+          },
+          "options": [
+            {
+              "vi": "Không có bằng chứng",
+              "en": "There is no evidence"
+            },
+            {
+              "vi": "Ông đã nhận tội",
+              "en": "He has confessed"
+            },
+            {
+              "vi": "Phiên tòa bị hoãn",
+              "en": "The trial is postponed"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

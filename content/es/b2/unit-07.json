@@ -1,0 +1,2131 @@
+{
+  "id": "es.b2.u07",
+  "lang": "es",
+  "level": "B2",
+  "unit": 7,
+  "title": {
+    "vi": "Chính trị và xã hội",
+    "en": "Politics and society"
+  },
+  "words": [
+    {
+      "id": "es.b2.estado",
+      "conceptId": "es-b2-estado",
+      "word": "estado",
+      "vi": "nhà nước; trạng thái",
+      "en": "state",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El Estado financia la sanidad.",
+          "vi": "Nhà nước tài trợ y tế.",
+          "en": "The state funds healthcare."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.constitucion",
+      "conceptId": "es-b2-constitucion",
+      "word": "constitución",
+      "vi": "hiến pháp",
+      "en": "constitution",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La constitución garantiza derechos.",
+          "vi": "Hiến pháp bảo đảm quyền.",
+          "en": "The constitution guarantees rights."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.parlamento",
+      "conceptId": "es-b2-parlamento",
+      "word": "parlamento",
+      "vi": "nghị viện",
+      "en": "parliament",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El parlamento vota hoy.",
+          "vi": "Nghị viện biểu quyết hôm nay.",
+          "en": "Parliament votes today."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.congreso",
+      "conceptId": "es-b2-congreso",
+      "word": "congreso",
+      "vi": "hạ viện; đại hội",
+      "en": "congress",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El Congreso aprobó la ley.",
+          "vi": "Hạ viện thông qua luật.",
+          "en": "Congress passed the law."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.senado",
+      "conceptId": "es-b2-senado",
+      "word": "senado",
+      "vi": "thượng viện",
+      "en": "senate",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El Senado debate la reforma.",
+          "vi": "Thượng viện bàn cải cách.",
+          "en": "The Senate is debating the reform."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.diputado",
+      "conceptId": "es-b2-diputado",
+      "word": "diputado",
+      "vi": "nghị sĩ hạ viện",
+      "en": "member of parliament",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La diputada intervino.",
+          "vi": "Nữ nghị sĩ phát biểu.",
+          "en": "The MP spoke."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.senador",
+      "conceptId": "es-b2-senador",
+      "word": "senador",
+      "vi": "thượng nghị sĩ",
+      "en": "senator",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El senador dimitió.",
+          "vi": "Thượng nghị sĩ từ chức.",
+          "en": "The senator resigned."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.ministro",
+      "conceptId": "es-b2-ministro",
+      "word": "ministro",
+      "vi": "bộ trưởng",
+      "en": "minister",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El ministro dio una rueda de prensa.",
+          "vi": "Bộ trưởng họp báo.",
+          "en": "The minister gave a press conference."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.ministerio",
+      "conceptId": "es-b2-ministerio",
+      "word": "ministerio",
+      "vi": "bộ (chính phủ)",
+      "en": "ministry",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El Ministerio de Salud informa.",
+          "vi": "Bộ Y tế thông báo.",
+          "en": "The Health Ministry reports."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.presidente",
+      "conceptId": "es-b2-presidente",
+      "word": "presidente",
+      "vi": "tổng thống, chủ tịch",
+      "en": "president",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La presidenta firmó el acuerdo.",
+          "vi": "Nữ tổng thống ký thỏa thuận.",
+          "en": "The president signed the agreement."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.oposicion",
+      "conceptId": "es-b2-oposicion",
+      "word": "oposición",
+      "vi": "phe đối lập",
+      "en": "opposition",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La oposición critica el plan.",
+          "vi": "Phe đối lập phê kế hoạch.",
+          "en": "The opposition criticises the plan."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.coalicion",
+      "conceptId": "es-b2-coalicion",
+      "word": "coalición",
+      "vi": "liên minh",
+      "en": "coalition",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Forman un gobierno de coalición.",
+          "vi": "Họ lập chính phủ liên minh.",
+          "en": "They form a coalition government."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.mayoria",
+      "conceptId": "zh-duoshu",
+      "word": "mayoría",
+      "vi": "đa số",
+      "en": "majority",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Ganó por mayoría absoluta.",
+          "vi": "Thắng đa số tuyệt đối.",
+          "en": "It won an absolute majority."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.minoria",
+      "conceptId": "zh-shaoshu",
+      "word": "minoría",
+      "vi": "thiểu số",
+      "en": "minority",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay que respetar a las minorías.",
+          "vi": "Phải tôn trọng thiểu số.",
+          "en": "Minorities must be respected."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.voto",
+      "conceptId": "es-b2-voto",
+      "word": "voto",
+      "vi": "lá phiếu",
+      "en": "vote",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Cada voto cuenta.",
+          "vi": "Phiếu nào cũng quan trọng.",
+          "en": "Every vote counts."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.urna",
+      "conceptId": "es-b2-urna",
+      "word": "urna",
+      "vi": "thùng phiếu",
+      "en": "ballot box",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Depositó su voto en la urna.",
+          "vi": "Cô bỏ phiếu vào thùng.",
+          "en": "She put her vote in the box."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.mitin",
+      "conceptId": "es-b2-mitin",
+      "word": "mitin",
+      "vi": "buổi mít tinh",
+      "en": "political rally",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El mitin reunió a miles.",
+          "vi": "Mít tinh tụ hàng nghìn người.",
+          "en": "The rally drew thousands."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.escanyo",
+      "conceptId": "es-b2-escanyo",
+      "word": "escaño",
+      "vi": "ghế nghị viện",
+      "en": "seat (parliament)",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El partido perdió diez escaños.",
+          "vi": "Đảng mất mười ghế.",
+          "en": "The party lost ten seats."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.legislatura",
+      "conceptId": "es-b2-legislatura",
+      "word": "legislatura",
+      "vi": "nhiệm kỳ lập pháp",
+      "en": "parliamentary term",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La legislatura dura cuatro años.",
+          "vi": "Nhiệm kỳ bốn năm.",
+          "en": "The term lasts four years."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.decreto",
+      "conceptId": "es-b2-decreto",
+      "word": "decreto",
+      "vi": "sắc lệnh",
+      "en": "decree",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Aprobaron un decreto urgente.",
+          "vi": "Họ ra sắc lệnh khẩn.",
+          "en": "They approved an urgent decree."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.normativa",
+      "conceptId": "es-b2-normativa",
+      "word": "normativa",
+      "vi": "quy định",
+      "en": "regulations",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La normativa cambió.",
+          "vi": "Quy định đã đổi.",
+          "en": "The regulations changed."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.democracia",
+      "conceptId": "es-b2-democracia",
+      "word": "democracia",
+      "vi": "nền dân chủ",
+      "en": "democracy",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La democracia exige participación.",
+          "vi": "Dân chủ cần tham gia.",
+          "en": "Democracy requires participation."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.dictadura",
+      "conceptId": "es-b2-dictadura",
+      "word": "dictadura",
+      "vi": "chế độ độc tài",
+      "en": "dictatorship",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La dictadura terminó en 1975.",
+          "vi": "Độc tài chấm dứt năm 1975.",
+          "en": "The dictatorship ended in 1975."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.monarquia",
+      "conceptId": "es-b2-monarquia",
+      "word": "monarquía",
+      "vi": "chế độ quân chủ",
+      "en": "monarchy",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "España es una monarquía parlamentaria.",
+          "vi": "Tây Ban Nha quân chủ nghị viện.",
+          "en": "Spain is a parliamentary monarchy."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.republica",
+      "conceptId": "es-b2-republica",
+      "word": "república",
+      "vi": "nền cộng hòa",
+      "en": "republic",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Quieren una república.",
+          "vi": "Họ muốn chế độ cộng hòa.",
+          "en": "They want a republic."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.soberania",
+      "conceptId": "es-b2-soberania",
+      "word": "soberanía",
+      "vi": "chủ quyền",
+      "en": "sovereignty",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La soberanía reside en el pueblo.",
+          "vi": "Chủ quyền thuộc về nhân dân.",
+          "en": "Sovereignty lies with the people."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.ciudadania",
+      "conceptId": "es-b2-ciudadania",
+      "word": "ciudadanía",
+      "vi": "quyền công dân; dân chúng",
+      "en": "citizenship",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Solicitó la ciudadanía.",
+          "vi": "Anh xin quốc tịch.",
+          "en": "He applied for citizenship."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.ciudadano",
+      "conceptId": "es-b2-ciudadano",
+      "word": "ciudadano",
+      "vi": "công dân",
+      "en": "citizen",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Los ciudadanos opinan.",
+          "vi": "Công dân nêu ý kiến.",
+          "en": "Citizens give their views."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.contribuyente",
+      "conceptId": "es-b2-contribuyente",
+      "word": "contribuyente",
+      "vi": "người đóng thuế",
+      "en": "taxpayer",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Lo paga el contribuyente.",
+          "vi": "Người đóng thuế chi trả.",
+          "en": "The taxpayer pays for it."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.hacienda",
+      "conceptId": "es-b2-hacienda",
+      "word": "hacienda",
+      "vi": "cơ quan thuế; trang trại",
+      "en": "tax office; estate",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Debo dinero a Hacienda.",
+          "vi": "Tôi nợ thuế.",
+          "en": "I owe the tax office."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.corrupcion",
+      "conceptId": "es-b2-corrupcion",
+      "word": "corrupción",
+      "vi": "tham nhũng",
+      "en": "corruption",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La corrupción indigna.",
+          "vi": "Tham nhũng gây phẫn nộ.",
+          "en": "Corruption causes outrage."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.soborno",
+      "conceptId": "es-b2-soborno",
+      "word": "soborno",
+      "vi": "hối lộ",
+      "en": "bribe",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Aceptó un soborno.",
+          "vi": "Ông ta nhận hối lộ.",
+          "en": "He accepted a bribe."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.escandalo",
+      "conceptId": "es-b2-escandalo",
+      "word": "escándalo",
+      "vi": "vụ bê bối",
+      "en": "scandal",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El escándalo salió a la luz.",
+          "vi": "Bê bối bị phơi bày.",
+          "en": "The scandal came to light."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.manifestacion",
+      "conceptId": "es-b2-manifestacion",
+      "word": "manifestación",
+      "vi": "cuộc biểu tình",
+      "en": "demonstration",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La manifestación fue pacífica.",
+          "vi": "Biểu tình ôn hòa.",
+          "en": "The demonstration was peaceful."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.b2.disturbio",
+      "conceptId": "es-b2-disturbio",
+      "word": "disturbio",
+      "vi": "vụ bạo loạn",
+      "en": "disturbance, riot",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hubo disturbios anoche.",
+          "vi": "Đêm qua có bạo loạn.",
+          "en": "There were riots last night."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.referendum",
+      "conceptId": "es-b2-referendum",
+      "word": "referéndum",
+      "vi": "trưng cầu dân ý",
+      "en": "referendum",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Convocaron un referéndum.",
+          "vi": "Họ tổ chức trưng cầu.",
+          "en": "They called a referendum."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.b2.sondeo",
+      "conceptId": "es-b2-sondeo",
+      "word": "sondeo",
+      "vi": "thăm dò dư luận",
+      "en": "opinion poll",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El sondeo da la victoria a ella.",
+          "vi": "Thăm dò cho thấy bà thắng.",
+          "en": "The poll gives her victory."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.gobernar",
+      "conceptId": "es-b2-gobernar",
+      "word": "gobernar",
+      "vi": "cai quản",
+      "en": "to govern",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Gobierna desde 2019.",
+          "vi": "Cầm quyền từ 2019.",
+          "en": "It has governed since 2019."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "gobierno",
+          "gobiernas",
+          "gobierna",
+          "gobernamos",
+          "gobernáis",
+          "gobiernan"
+        ],
+        "indefinido": [
+          "goberné",
+          "gobernaste",
+          "gobernó",
+          "gobernamos",
+          "gobernasteis",
+          "gobernaron"
+        ],
+        "imperfecto": [
+          "gobernaba",
+          "gobernabas",
+          "gobernaba",
+          "gobernábamos",
+          "gobernabais",
+          "gobernaban"
+        ],
+        "perfecto": [
+          "he gobernado",
+          "has gobernado",
+          "ha gobernado",
+          "hemos gobernado",
+          "habéis gobernado",
+          "han gobernado"
+        ],
+        "futuro": [
+          "gobernaré",
+          "gobernarás",
+          "gobernará",
+          "gobernaremos",
+          "gobernaréis",
+          "gobernarán"
+        ],
+        "condicional": [
+          "gobernaría",
+          "gobernarías",
+          "gobernaría",
+          "gobernaríamos",
+          "gobernaríais",
+          "gobernarían"
+        ],
+        "subjuntivo": [
+          "gobierne",
+          "gobiernes",
+          "gobierne",
+          "gobernemos",
+          "gobernéis",
+          "gobiernen"
+        ],
+        "imperfecto de subjuntivo": [
+          "gobernara",
+          "gobernaras",
+          "gobernara",
+          "gobernáramos",
+          "gobernarais",
+          "gobernaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera gobernado",
+          "hubieras gobernado",
+          "hubiera gobernado",
+          "hubiéramos gobernado",
+          "hubierais gobernado",
+          "hubieran gobernado"
+        ],
+        "condicional compuesto": [
+          "habría gobernado",
+          "habrías gobernado",
+          "habría gobernado",
+          "habríamos gobernado",
+          "habríais gobernado",
+          "habrían gobernado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.legislar",
+      "conceptId": "es-b2-legislar",
+      "word": "legislar",
+      "vi": "lập pháp",
+      "en": "to legislate",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Hay que legislar sobre la IA.",
+          "vi": "Cần ra luật về AI.",
+          "en": "AI needs legislation."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "legislo",
+          "legislas",
+          "legisla",
+          "legislamos",
+          "legisláis",
+          "legislan"
+        ],
+        "indefinido": [
+          "legislé",
+          "legislaste",
+          "legisló",
+          "legislamos",
+          "legislasteis",
+          "legislaron"
+        ],
+        "imperfecto": [
+          "legislaba",
+          "legislabas",
+          "legislaba",
+          "legislábamos",
+          "legislabais",
+          "legislaban"
+        ],
+        "perfecto": [
+          "he legislado",
+          "has legislado",
+          "ha legislado",
+          "hemos legislado",
+          "habéis legislado",
+          "han legislado"
+        ],
+        "futuro": [
+          "legislaré",
+          "legislarás",
+          "legislará",
+          "legislaremos",
+          "legislaréis",
+          "legislarán"
+        ],
+        "condicional": [
+          "legislaría",
+          "legislarías",
+          "legislaría",
+          "legislaríamos",
+          "legislaríais",
+          "legislarían"
+        ],
+        "subjuntivo": [
+          "legisle",
+          "legisles",
+          "legisle",
+          "legislemos",
+          "legisléis",
+          "legislen"
+        ],
+        "imperfecto de subjuntivo": [
+          "legislara",
+          "legislaras",
+          "legislara",
+          "legisláramos",
+          "legislarais",
+          "legislaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera legislado",
+          "hubieras legislado",
+          "hubiera legislado",
+          "hubiéramos legislado",
+          "hubierais legislado",
+          "hubieran legislado"
+        ],
+        "condicional compuesto": [
+          "habría legislado",
+          "habrías legislado",
+          "habría legislado",
+          "habríamos legislado",
+          "habríais legislado",
+          "habrían legislado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.derogar",
+      "conceptId": "es-b2-derogar",
+      "word": "derogar",
+      "vi": "bãi bỏ (luật)",
+      "en": "to repeal",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Prometen derogar la ley.",
+          "vi": "Họ hứa bãi luật.",
+          "en": "They promise to repeal the law."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "derogo",
+          "derogas",
+          "deroga",
+          "derogamos",
+          "derogáis",
+          "derogan"
+        ],
+        "indefinido": [
+          "derogué",
+          "derogaste",
+          "derogó",
+          "derogamos",
+          "derogasteis",
+          "derogaron"
+        ],
+        "imperfecto": [
+          "derogaba",
+          "derogabas",
+          "derogaba",
+          "derogábamos",
+          "derogabais",
+          "derogaban"
+        ],
+        "perfecto": [
+          "he derogado",
+          "has derogado",
+          "ha derogado",
+          "hemos derogado",
+          "habéis derogado",
+          "han derogado"
+        ],
+        "futuro": [
+          "derogaré",
+          "derogarás",
+          "derogará",
+          "derogaremos",
+          "derogaréis",
+          "derogarán"
+        ],
+        "condicional": [
+          "derogaría",
+          "derogarías",
+          "derogaría",
+          "derogaríamos",
+          "derogaríais",
+          "derogarían"
+        ],
+        "subjuntivo": [
+          "derogue",
+          "derogues",
+          "derogue",
+          "deroguemos",
+          "deroguéis",
+          "deroguen"
+        ],
+        "imperfecto de subjuntivo": [
+          "derogara",
+          "derogaras",
+          "derogara",
+          "derogáramos",
+          "derogarais",
+          "derogaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera derogado",
+          "hubieras derogado",
+          "hubiera derogado",
+          "hubiéramos derogado",
+          "hubierais derogado",
+          "hubieran derogado"
+        ],
+        "condicional compuesto": [
+          "habría derogado",
+          "habrías derogado",
+          "habría derogado",
+          "habríamos derogado",
+          "habríais derogado",
+          "habrían derogado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.promulgar",
+      "conceptId": "es-b2-promulgar",
+      "word": "promulgar",
+      "vi": "ban hành",
+      "en": "to enact",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Promulgaron la constitución.",
+          "vi": "Họ ban hành hiến pháp.",
+          "en": "They enacted the constitution."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "promulgo",
+          "promulgas",
+          "promulga",
+          "promulgamos",
+          "promulgáis",
+          "promulgan"
+        ],
+        "indefinido": [
+          "promulgué",
+          "promulgaste",
+          "promulgó",
+          "promulgamos",
+          "promulgasteis",
+          "promulgaron"
+        ],
+        "imperfecto": [
+          "promulgaba",
+          "promulgabas",
+          "promulgaba",
+          "promulgábamos",
+          "promulgabais",
+          "promulgaban"
+        ],
+        "perfecto": [
+          "he promulgado",
+          "has promulgado",
+          "ha promulgado",
+          "hemos promulgado",
+          "habéis promulgado",
+          "han promulgado"
+        ],
+        "futuro": [
+          "promulgaré",
+          "promulgarás",
+          "promulgará",
+          "promulgaremos",
+          "promulgaréis",
+          "promulgarán"
+        ],
+        "condicional": [
+          "promulgaría",
+          "promulgarías",
+          "promulgaría",
+          "promulgaríamos",
+          "promulgaríais",
+          "promulgarían"
+        ],
+        "subjuntivo": [
+          "promulgue",
+          "promulgues",
+          "promulgue",
+          "promulguemos",
+          "promulguéis",
+          "promulguen"
+        ],
+        "imperfecto de subjuntivo": [
+          "promulgara",
+          "promulgaras",
+          "promulgara",
+          "promulgáramos",
+          "promulgarais",
+          "promulgaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera promulgado",
+          "hubieras promulgado",
+          "hubiera promulgado",
+          "hubiéramos promulgado",
+          "hubierais promulgado",
+          "hubieran promulgado"
+        ],
+        "condicional compuesto": [
+          "habría promulgado",
+          "habrías promulgado",
+          "habría promulgado",
+          "habríamos promulgado",
+          "habríais promulgado",
+          "habrían promulgado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.destituir",
+      "conceptId": "es-b2-destituir",
+      "word": "destituir",
+      "vi": "cách chức",
+      "en": "to remove from office",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Destituyeron al director.",
+          "vi": "Họ cách chức giám đốc.",
+          "en": "They removed the director."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "destituyo",
+          "destituyes",
+          "destituye",
+          "destituimos",
+          "destituís",
+          "destituyen"
+        ],
+        "indefinido": [
+          "destituí",
+          "destituiste",
+          "destituyó",
+          "destituimos",
+          "destituisteis",
+          "destituyeron"
+        ],
+        "imperfecto": [
+          "destituía",
+          "destituías",
+          "destituía",
+          "destituíamos",
+          "destituíais",
+          "destituían"
+        ],
+        "perfecto": [
+          "he destituido",
+          "has destituido",
+          "ha destituido",
+          "hemos destituido",
+          "habéis destituido",
+          "han destituido"
+        ],
+        "futuro": [
+          "destituiré",
+          "destituirás",
+          "destituirá",
+          "destituiremos",
+          "destituiréis",
+          "destituirán"
+        ],
+        "condicional": [
+          "destituiría",
+          "destituirías",
+          "destituiría",
+          "destituiríamos",
+          "destituiríais",
+          "destituirían"
+        ],
+        "subjuntivo": [
+          "destituya",
+          "destituyas",
+          "destituya",
+          "destituyamos",
+          "destituyáis",
+          "destituyan"
+        ],
+        "imperfecto de subjuntivo": [
+          "destituyera",
+          "destituyeras",
+          "destituyera",
+          "destituyéramos",
+          "destituyerais",
+          "destituyeran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera destituido",
+          "hubieras destituido",
+          "hubiera destituido",
+          "hubiéramos destituido",
+          "hubierais destituido",
+          "hubieran destituido"
+        ],
+        "condicional compuesto": [
+          "habría destituido",
+          "habrías destituido",
+          "habría destituido",
+          "habríamos destituido",
+          "habríais destituido",
+          "habrían destituido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.abstenerse",
+      "conceptId": "es-b2-abstenerse",
+      "word": "abstenerse",
+      "vi": "không bỏ phiếu, kiêng",
+      "en": "to abstain",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Muchos se abstuvieron.",
+          "vi": "Nhiều người không bỏ phiếu.",
+          "en": "Many abstained."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me absteno",
+          "te abstenes",
+          "se abstene",
+          "nos abstenemos",
+          "os abstenéis",
+          "se abstenen"
+        ],
+        "indefinido": [
+          "me abstení",
+          "te absteniste",
+          "se abstenió",
+          "nos abstenimos",
+          "os abstenisteis",
+          "se abstenieron"
+        ],
+        "imperfecto": [
+          "me abstenía",
+          "te abstenías",
+          "se abstenía",
+          "nos absteníamos",
+          "os absteníais",
+          "se abstenían"
+        ],
+        "perfecto": [
+          "me he abstenido",
+          "te has abstenido",
+          "se ha abstenido",
+          "nos hemos abstenido",
+          "os habéis abstenido",
+          "se han abstenido"
+        ],
+        "futuro": [
+          "me absteneré",
+          "te abstenerás",
+          "se abstenerá",
+          "nos absteneremos",
+          "os absteneréis",
+          "se abstenerán"
+        ],
+        "condicional": [
+          "me abstenería",
+          "te abstenerías",
+          "se abstenería",
+          "nos absteneríamos",
+          "os absteneríais",
+          "se abstenerían"
+        ],
+        "subjuntivo": [
+          "me abstena",
+          "te abstenas",
+          "se abstena",
+          "nos abstenamos",
+          "os abstenáis",
+          "se abstenan"
+        ],
+        "imperfecto de subjuntivo": [
+          "me absteniera",
+          "te abstenieras",
+          "se absteniera",
+          "nos absteniéramos",
+          "os abstenierais",
+          "se abstenieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera abstenido",
+          "te hubieras abstenido",
+          "se hubiera abstenido",
+          "nos hubiéramos abstenido",
+          "os hubierais abstenido",
+          "se hubieran abstenido"
+        ],
+        "condicional compuesto": [
+          "me habría abstenido",
+          "te habrías abstenido",
+          "se habría abstenido",
+          "nos habríamos abstenido",
+          "os habríais abstenido",
+          "se habrían abstenido"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.recaudar",
+      "conceptId": "es-b2-recaudar",
+      "word": "recaudar",
+      "vi": "thu (thuế), quyên",
+      "en": "to collect, raise",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Recaudan impuestos.",
+          "vi": "Họ thu thuế.",
+          "en": "They collect taxes."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "recaudo",
+          "recaudas",
+          "recauda",
+          "recaudamos",
+          "recaudáis",
+          "recaudan"
+        ],
+        "indefinido": [
+          "recaudé",
+          "recaudaste",
+          "recaudó",
+          "recaudamos",
+          "recaudasteis",
+          "recaudaron"
+        ],
+        "imperfecto": [
+          "recaudaba",
+          "recaudabas",
+          "recaudaba",
+          "recaudábamos",
+          "recaudabais",
+          "recaudaban"
+        ],
+        "perfecto": [
+          "he recaudado",
+          "has recaudado",
+          "ha recaudado",
+          "hemos recaudado",
+          "habéis recaudado",
+          "han recaudado"
+        ],
+        "futuro": [
+          "recaudaré",
+          "recaudarás",
+          "recaudará",
+          "recaudaremos",
+          "recaudaréis",
+          "recaudarán"
+        ],
+        "condicional": [
+          "recaudaría",
+          "recaudarías",
+          "recaudaría",
+          "recaudaríamos",
+          "recaudaríais",
+          "recaudarían"
+        ],
+        "subjuntivo": [
+          "recaude",
+          "recaudes",
+          "recaude",
+          "recaudemos",
+          "recaudéis",
+          "recauden"
+        ],
+        "imperfecto de subjuntivo": [
+          "recaudara",
+          "recaudaras",
+          "recaudara",
+          "recaudáramos",
+          "recaudarais",
+          "recaudaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera recaudado",
+          "hubieras recaudado",
+          "hubiera recaudado",
+          "hubiéramos recaudado",
+          "hubierais recaudado",
+          "hubieran recaudado"
+        ],
+        "condicional compuesto": [
+          "habría recaudado",
+          "habrías recaudado",
+          "habría recaudado",
+          "habríamos recaudado",
+          "habríais recaudado",
+          "habrían recaudado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.subvencionar",
+      "conceptId": "es-b2-subvencionar",
+      "word": "subvencionar",
+      "vi": "trợ cấp",
+      "en": "to subsidise",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Subvencionan el transporte.",
+          "vi": "Họ trợ giá giao thông.",
+          "en": "They subsidise transport."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "subvenciono",
+          "subvencionas",
+          "subvenciona",
+          "subvencionamos",
+          "subvencionáis",
+          "subvencionan"
+        ],
+        "indefinido": [
+          "subvencioné",
+          "subvencionaste",
+          "subvencionó",
+          "subvencionamos",
+          "subvencionasteis",
+          "subvencionaron"
+        ],
+        "imperfecto": [
+          "subvencionaba",
+          "subvencionabas",
+          "subvencionaba",
+          "subvencionábamos",
+          "subvencionabais",
+          "subvencionaban"
+        ],
+        "perfecto": [
+          "he subvencionado",
+          "has subvencionado",
+          "ha subvencionado",
+          "hemos subvencionado",
+          "habéis subvencionado",
+          "han subvencionado"
+        ],
+        "futuro": [
+          "subvencionaré",
+          "subvencionarás",
+          "subvencionará",
+          "subvencionaremos",
+          "subvencionaréis",
+          "subvencionarán"
+        ],
+        "condicional": [
+          "subvencionaría",
+          "subvencionarías",
+          "subvencionaría",
+          "subvencionaríamos",
+          "subvencionaríais",
+          "subvencionarían"
+        ],
+        "subjuntivo": [
+          "subvencione",
+          "subvenciones",
+          "subvencione",
+          "subvencionemos",
+          "subvencionéis",
+          "subvencionen"
+        ],
+        "imperfecto de subjuntivo": [
+          "subvencionara",
+          "subvencionaras",
+          "subvencionara",
+          "subvencionáramos",
+          "subvencionarais",
+          "subvencionaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera subvencionado",
+          "hubieras subvencionado",
+          "hubiera subvencionado",
+          "hubiéramos subvencionado",
+          "hubierais subvencionado",
+          "hubieran subvencionado"
+        ],
+        "condicional compuesto": [
+          "habría subvencionado",
+          "habrías subvencionado",
+          "habría subvencionado",
+          "habríamos subvencionado",
+          "habríais subvencionado",
+          "habrían subvencionado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.privatizar",
+      "conceptId": "es-b2-privatizar",
+      "word": "privatizar",
+      "vi": "tư nhân hóa",
+      "en": "to privatise",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "No quieren privatizar el agua.",
+          "vi": "Họ không muốn tư nhân hóa nước.",
+          "en": "They don't want to privatise water."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "privatizo",
+          "privatizas",
+          "privatiza",
+          "privatizamos",
+          "privatizáis",
+          "privatizan"
+        ],
+        "indefinido": [
+          "privaticé",
+          "privatizaste",
+          "privatizó",
+          "privatizamos",
+          "privatizasteis",
+          "privatizaron"
+        ],
+        "imperfecto": [
+          "privatizaba",
+          "privatizabas",
+          "privatizaba",
+          "privatizábamos",
+          "privatizabais",
+          "privatizaban"
+        ],
+        "perfecto": [
+          "he privatizado",
+          "has privatizado",
+          "ha privatizado",
+          "hemos privatizado",
+          "habéis privatizado",
+          "han privatizado"
+        ],
+        "futuro": [
+          "privatizaré",
+          "privatizarás",
+          "privatizará",
+          "privatizaremos",
+          "privatizaréis",
+          "privatizarán"
+        ],
+        "condicional": [
+          "privatizaría",
+          "privatizarías",
+          "privatizaría",
+          "privatizaríamos",
+          "privatizaríais",
+          "privatizarían"
+        ],
+        "subjuntivo": [
+          "privatice",
+          "privatices",
+          "privatice",
+          "privaticemos",
+          "privaticéis",
+          "privaticen"
+        ],
+        "imperfecto de subjuntivo": [
+          "privatizara",
+          "privatizaras",
+          "privatizara",
+          "privatizáramos",
+          "privatizarais",
+          "privatizaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera privatizado",
+          "hubieras privatizado",
+          "hubiera privatizado",
+          "hubiéramos privatizado",
+          "hubierais privatizado",
+          "hubieran privatizado"
+        ],
+        "condicional compuesto": [
+          "habría privatizado",
+          "habrías privatizado",
+          "habría privatizado",
+          "habríamos privatizado",
+          "habríais privatizado",
+          "habrían privatizado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.censurar",
+      "conceptId": "es-b2-censurar",
+      "word": "censurar",
+      "vi": "kiểm duyệt; chỉ trích",
+      "en": "to censor, censure",
+      "pos": "verb",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Censuraron la película.",
+          "vi": "Họ kiểm duyệt phim.",
+          "en": "They censored the film."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "censuro",
+          "censuras",
+          "censura",
+          "censuramos",
+          "censuráis",
+          "censuran"
+        ],
+        "indefinido": [
+          "censuré",
+          "censuraste",
+          "censuró",
+          "censuramos",
+          "censurasteis",
+          "censuraron"
+        ],
+        "imperfecto": [
+          "censuraba",
+          "censurabas",
+          "censuraba",
+          "censurábamos",
+          "censurabais",
+          "censuraban"
+        ],
+        "perfecto": [
+          "he censurado",
+          "has censurado",
+          "ha censurado",
+          "hemos censurado",
+          "habéis censurado",
+          "han censurado"
+        ],
+        "futuro": [
+          "censuraré",
+          "censurarás",
+          "censurará",
+          "censuraremos",
+          "censuraréis",
+          "censurarán"
+        ],
+        "condicional": [
+          "censuraría",
+          "censurarías",
+          "censuraría",
+          "censuraríamos",
+          "censuraríais",
+          "censurarían"
+        ],
+        "subjuntivo": [
+          "censure",
+          "censures",
+          "censure",
+          "censuremos",
+          "censuréis",
+          "censuren"
+        ],
+        "imperfecto de subjuntivo": [
+          "censurara",
+          "censuraras",
+          "censurara",
+          "censuráramos",
+          "censurarais",
+          "censuraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera censurado",
+          "hubieras censurado",
+          "hubiera censurado",
+          "hubiéramos censurado",
+          "hubierais censurado",
+          "hubieran censurado"
+        ],
+        "condicional compuesto": [
+          "habría censurado",
+          "habrías censurado",
+          "habría censurado",
+          "habríamos censurado",
+          "habríais censurado",
+          "habrían censurado"
+        ]
+      }
+    },
+    {
+      "id": "es.b2.consenso",
+      "conceptId": "es-b2-consenso",
+      "word": "consenso",
+      "vi": "sự đồng thuận",
+      "en": "consensus",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Buscan el consenso.",
+          "vi": "Họ tìm đồng thuận.",
+          "en": "They seek consensus."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.pacto",
+      "conceptId": "es-b2-pacto",
+      "word": "pacto",
+      "vi": "hiệp ước, thỏa thuận",
+      "en": "pact",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Firmaron un pacto.",
+          "vi": "Họ ký thỏa ước.",
+          "en": "They signed a pact."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.tratado",
+      "conceptId": "es-b2-tratado",
+      "word": "tratado",
+      "vi": "hiệp định",
+      "en": "treaty",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El tratado entró en vigor.",
+          "vi": "Hiệp định có hiệu lực.",
+          "en": "The treaty came into force."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.diplomacia",
+      "conceptId": "es-b2-diplomacia",
+      "word": "diplomacia",
+      "vi": "ngoại giao",
+      "en": "diplomacy",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "La diplomacia evitó el conflicto.",
+          "vi": "Ngoại giao tránh được xung đột.",
+          "en": "Diplomacy avoided conflict."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.b2.refugiado",
+      "conceptId": "es-b2-refugiado",
+      "word": "refugiado",
+      "vi": "người tị nạn",
+      "en": "refugee",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Acogen a refugiados.",
+          "vi": "Họ đón người tị nạn.",
+          "en": "They take in refugees."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.asilo",
+      "conceptId": "es-b2-asilo",
+      "word": "asilo",
+      "vi": "quyền tị nạn; viện dưỡng lão",
+      "en": "asylum; care home",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Pidió asilo político.",
+          "vi": "Ông xin tị nạn chính trị.",
+          "en": "He sought political asylum."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.electorado",
+      "conceptId": "es-b2-electorado",
+      "word": "electorado",
+      "vi": "cử tri",
+      "en": "electorate",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "El electorado está dividido.",
+          "vi": "Cử tri chia rẽ.",
+          "en": "The electorate is divided."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.b2.alcaldia",
+      "conceptId": "es-b2-alcaldia",
+      "word": "alcaldía",
+      "vi": "chức thị trưởng; tòa thị chính",
+      "en": "mayor's office",
+      "pos": "noun",
+      "level": "B2",
+      "examples": [
+        {
+          "text": "Ganó la alcaldía.",
+          "vi": "Cô thắng ghế thị trưởng.",
+          "en": "She won the mayoralty."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.b2.g.pasiva-ser",
+      "title": {
+        "vi": "Câu bị động với ser",
+        "en": "Passive with ser"
+      },
+      "pattern": "ser + participio (hợp giống số) + por + tác nhân",
+      "explain": {
+        "vi": "Văn trang trọng, báo chí. Phân từ phải hợp với chủ ngữ.",
+        "en": "Formal and journalistic; the participle agrees with the subject."
+      },
+      "examples": [
+        {
+          "text": "La ley fue aprobada por el Congreso.",
+          "vi": "Luật được Hạ viện thông qua.",
+          "en": "The law was passed by Congress."
+        },
+        {
+          "text": "Los resultados serán publicados mañana.",
+          "vi": "Kết quả sẽ được công bố ngày mai.",
+          "en": "The results will be published tomorrow."
+        },
+        {
+          "text": "El alcalde ha sido destituido.",
+          "vi": "Thị trưởng đã bị bãi chức.",
+          "en": "The mayor has been removed."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "La reforma fue",
+          "after": "ayer.",
+          "answer": "presentada",
+          "options": [
+            "presentado",
+            "presentada",
+            "presentando"
+          ],
+          "vi": "Cải cách được trình hôm qua.",
+          "en": "The reform was presented yesterday."
+        },
+        {
+          "type": "cloze",
+          "before": "Los diputados fueron",
+          "after": "en mayo.",
+          "answer": "elegidos",
+          "options": [
+            "elegido",
+            "elegidos",
+            "elegidas"
+          ],
+          "vi": "Nghị sĩ được bầu tháng Năm.",
+          "en": "The MPs were elected in May."
+        },
+        {
+          "type": "cloze",
+          "before": "El tratado será",
+          "after": "por veinte países.",
+          "answer": "firmado",
+          "options": [
+            "firmado",
+            "firmada",
+            "firmar"
+          ],
+          "vi": "Hiệp định sẽ được 20 nước ký.",
+          "en": "The treaty will be signed by twenty countries."
+        },
+        {
+          "type": "order",
+          "text": "La constitución fue aprobada en referéndum.",
+          "vi": "Hiến pháp được thông qua bằng trưng cầu.",
+          "en": "The constitution was approved by referendum."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.se-pasiva-impersonal",
+      "title": {
+        "vi": "se bị động và vô nhân xưng",
+        "en": "Passive and impersonal se"
+      },
+      "pattern": "se + V (hợp với chủ ngữ) / se + V ngôi 3 số ít + a + người",
+      "explain": {
+        "vi": "Bị động với se: động từ hợp số với vật. Vô nhân xưng với người có \"a\": luôn số ít.",
+        "en": "Passive se agrees with the thing; impersonal se with a + person stays singular."
+      },
+      "examples": [
+        {
+          "text": "Se aprobaron dos leyes.",
+          "vi": "Hai luật được thông qua.",
+          "en": "Two laws were passed."
+        },
+        {
+          "text": "Se detuvo a los manifestantes.",
+          "vi": "Người biểu tình bị bắt.",
+          "en": "The demonstrators were arrested."
+        },
+        {
+          "text": "Aquí se vive bien.",
+          "vi": "Ở đây sống dễ chịu.",
+          "en": "Life is good here."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Se",
+          "after": "elecciones.",
+          "answer": "convocaron",
+          "options": [
+            "convocó",
+            "convocaron",
+            "convocado"
+          ],
+          "vi": "Bầu cử được tổ chức.",
+          "en": "Elections were called."
+        },
+        {
+          "type": "cloze",
+          "before": "Se",
+          "after": "a los directivos de corrupción.",
+          "answer": "acusa",
+          "options": [
+            "acusa",
+            "acusan",
+            "acusado"
+          ],
+          "vi": "Giới lãnh đạo bị buộc tội tham nhũng.",
+          "en": "The executives are accused of corruption."
+        },
+        {
+          "type": "cloze",
+          "before": "En este país se",
+          "after": "muchos impuestos.",
+          "answer": "pagan",
+          "options": [
+            "paga",
+            "pagan",
+            "pagado"
+          ],
+          "vi": "Nước này đóng nhiều thuế.",
+          "en": "People pay a lot of tax in this country."
+        },
+        {
+          "type": "order",
+          "text": "Se busca una solución consensuada.",
+          "vi": "Đang tìm giải pháp đồng thuận.",
+          "en": "A consensus solution is being sought."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.b2.g.estar-participio",
+      "title": {
+        "vi": "estar + participio (kết quả)",
+        "en": "Resultant state"
+      },
+      "pattern": "ser (hành động) / estar (kết quả) + participio",
+      "explain": {
+        "vi": "ser + participio nói hành động; estar + participio nói trạng thái còn lại.",
+        "en": "ser describes the action; estar the resulting state."
+      },
+      "examples": [
+        {
+          "text": "La puerta fue cerrada a las diez.",
+          "vi": "Cửa được đóng lúc mười giờ.",
+          "en": "The door was shut at ten."
+        },
+        {
+          "text": "La puerta está cerrada.",
+          "vi": "Cửa đang đóng.",
+          "en": "The door is shut."
+        },
+        {
+          "text": "El país está dividido.",
+          "vi": "Đất nước đang chia rẽ.",
+          "en": "The country is divided."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "El museo",
+          "after": "cerrado hoy.",
+          "answer": "está",
+          "options": [
+            "es",
+            "está",
+            "fue"
+          ],
+          "vi": "Hôm nay bảo tàng đóng cửa.",
+          "en": "The museum is closed today."
+        },
+        {
+          "type": "cloze",
+          "before": "La ley",
+          "after": "derogada por el nuevo gobierno.",
+          "answer": "fue",
+          "options": [
+            "estuvo",
+            "fue",
+            "está"
+          ],
+          "vi": "Luật bị chính phủ mới bãi bỏ.",
+          "en": "The law was repealed by the new government."
+        },
+        {
+          "type": "cloze",
+          "before": "Las urnas ya",
+          "after": "preparadas.",
+          "answer": "están",
+          "options": [
+            "son",
+            "están",
+            "fueron"
+          ],
+          "vi": "Thùng phiếu đã sẵn sàng.",
+          "en": "The ballot boxes are ready."
+        },
+        {
+          "type": "order",
+          "text": "El electorado está muy preocupado.",
+          "vi": "Cử tri rất lo lắng.",
+          "en": "The electorate is very worried."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.b2.r.jornada-electoral",
+      "title": {
+        "vi": "Ngày bầu cử",
+        "en": "Election day"
+      },
+      "lines": [
+        {
+          "text": "Ayer se celebraron elecciones municipales en todo el país.",
+          "vi": "Hôm qua cả nước bầu cử địa phương.",
+          "en": "Local elections were held across the country yesterday."
+        },
+        {
+          "text": "La participación fue más alta de lo previsto.",
+          "vi": "Tỷ lệ đi bầu cao hơn dự kiến.",
+          "en": "Turnout was higher than expected."
+        },
+        {
+          "text": "Ningún partido obtuvo la mayoría absoluta, así que se negocia un gobierno de coalición.",
+          "vi": "Không đảng nào đa số tuyệt đối nên đang đàm phán liên minh.",
+          "en": "No party won an absolute majority, so a coalition is being negotiated."
+        },
+        {
+          "text": "La oposición ha pedido que se revisen algunas actas.",
+          "vi": "Phe đối lập yêu cầu xem lại một số biên bản.",
+          "en": "The opposition has asked for some of the returns to be checked."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Vì sao phải đàm phán liên minh?",
+            "en": "Why is a coalition being negotiated?"
+          },
+          "options": [
+            {
+              "vi": "Không đảng nào đa số tuyệt đối",
+              "en": "No party has an absolute majority"
+            },
+            {
+              "vi": "Ít người đi bầu",
+              "en": "Low turnout"
+            },
+            {
+              "vi": "Bầu cử bị hủy",
+              "en": "The election was cancelled"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Phe đối lập yêu cầu gì?",
+            "en": "What does the opposition want?"
+          },
+          "options": [
+            {
+              "vi": "Xem lại biên bản",
+              "en": "Checking some returns"
+            },
+            {
+              "vi": "Bầu lại ngay",
+              "en": "An immediate rerun"
+            },
+            {
+              "vi": "Bãi bỏ luật",
+              "en": "Repealing a law"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
