@@ -1,0 +1,1186 @@
+{
+  "id": "zh.hsk2.u01",
+  "lang": "zh",
+  "level": 2,
+  "unit": 1,
+  "title": {
+    "vi": "Đi lại và phương hướng",
+    "en": "Getting around and directions"
+  },
+  "words": [
+    {
+      "id": "zh.hsk2.chu",
+      "conceptId": "zh-chu",
+      "hanzi": "出",
+      "pinyin": "chū",
+      "hanViet": "xuất",
+      "vi": "ra",
+      "en": "to go out",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他出门了。",
+          "pinyin": "Tā chūmén le.",
+          "vi": "Anh ấy ra ngoài rồi.",
+          "en": "He has gone out."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.jin-2",
+      "conceptId": "zh-jin-2",
+      "hanzi": "进",
+      "pinyin": "jìn",
+      "hanViet": "tiến",
+      "vi": "vào",
+      "en": "to enter",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请进！",
+          "pinyin": "Qǐng jìn!",
+          "vi": "Mời vào!",
+          "en": "Come in, please!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.chulai",
+      "conceptId": "zh-chulai",
+      "hanzi": "出来",
+      "pinyin": "chūlai",
+      "hanViet": "xuất lai",
+      "vi": "đi ra (về phía người nói)",
+      "en": "to come out",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你出来一下。",
+          "pinyin": "Nǐ chūlai yíxià.",
+          "vi": "Bạn ra đây một chút.",
+          "en": "Come out for a moment."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.chuqu",
+      "conceptId": "zh-chuqu",
+      "hanzi": "出去",
+      "pinyin": "chūqu",
+      "hanViet": "xuất khứ",
+      "vi": "đi ra (xa người nói)",
+      "en": "to go out",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们出去吃饭吧。",
+          "pinyin": "Wǒmen chūqu chī fàn ba.",
+          "vi": "Mình ra ngoài ăn cơm đi.",
+          "en": "Let's go out to eat."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.jinlai",
+      "conceptId": "zh-jinlai",
+      "hanzi": "进来",
+      "pinyin": "jìnlai",
+      "hanViet": "tiến lai",
+      "vi": "đi vào (về phía người nói)",
+      "en": "to come in",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "外面很冷，进来吧！",
+          "pinyin": "Wàimiàn hěn lěng, jìnlai ba!",
+          "vi": "Ngoài trời lạnh, vào đi!",
+          "en": "It's cold outside, come in!"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.jinqu",
+      "conceptId": "zh-jinqu",
+      "hanzi": "进去",
+      "pinyin": "jìnqu",
+      "hanViet": "tiến khứ",
+      "vi": "đi vào (xa người nói)",
+      "en": "to go in",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你先进去，我等一下。",
+          "pinyin": "Nǐ xiān jìnqu, wǒ děng yíxià.",
+          "vi": "Bạn vào trước, tôi đợi chút.",
+          "en": "You go in first, I'll wait."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.huilai",
+      "conceptId": "zh-huilai",
+      "hanzi": "回来",
+      "pinyin": "huílai",
+      "hanViet": "hồi lai",
+      "vi": "quay về (đây)",
+      "en": "to come back",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "爸爸几点回来？",
+          "pinyin": "Bàba jǐ diǎn huílai?",
+          "vi": "Mấy giờ bố về?",
+          "en": "When is Dad coming back?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.huiqu",
+      "conceptId": "zh-huiqu",
+      "hanzi": "回去",
+      "pinyin": "huíqu",
+      "hanViet": "hồi khứ",
+      "vi": "quay về (đó)",
+      "en": "to go back",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "太晚了，我要回去了。",
+          "pinyin": "Tài wǎn le, wǒ yào huíqu le.",
+          "vi": "Muộn quá rồi, tôi phải về đây.",
+          "en": "It's late, I have to go back."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.shanglai",
+      "conceptId": "zh-shanglai",
+      "hanzi": "上来",
+      "pinyin": "shànglai",
+      "hanViet": "thượng lai",
+      "vi": "đi lên (đây)",
+      "en": "to come up",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我在三楼，你上来吧。",
+          "pinyin": "Wǒ zài sān lóu, nǐ shànglai ba.",
+          "vi": "Tôi ở tầng ba, bạn lên đi.",
+          "en": "I'm on the third floor, come up."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.shangqu",
+      "conceptId": "zh-shangqu",
+      "hanzi": "上去",
+      "pinyin": "shàngqu",
+      "hanViet": "thượng khứ",
+      "vi": "đi lên (đó)",
+      "en": "to go up",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你先上去吧。",
+          "pinyin": "Nǐ xiān shàngqu ba.",
+          "vi": "Bạn lên trước đi.",
+          "en": "You go up first."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.xialai",
+      "conceptId": "zh-xialai",
+      "hanzi": "下来",
+      "pinyin": "xiàlai",
+      "hanViet": "hạ lai",
+      "vi": "đi xuống (đây)",
+      "en": "to come down",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你下来吧，我在门口。",
+          "pinyin": "Nǐ xiàlai ba, wǒ zài ménkǒu.",
+          "vi": "Bạn xuống đi, tôi ở cửa.",
+          "en": "Come down, I'm at the door."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.xiaqu",
+      "conceptId": "zh-xiaqu",
+      "hanzi": "下去",
+      "pinyin": "xiàqu",
+      "hanViet": "hạ khứ",
+      "vi": "đi xuống (đó)",
+      "en": "to go down",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我下去买东西。",
+          "pinyin": "Wǒ xiàqu mǎi dōngxi.",
+          "vi": "Tôi xuống mua đồ.",
+          "en": "I'm going down to buy something."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.guolai",
+      "conceptId": "zh-guolai",
+      "hanzi": "过来",
+      "pinyin": "guòlai",
+      "hanViet": "quá lai",
+      "vi": "qua đây",
+      "en": "to come over",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你过来看看。",
+          "pinyin": "Nǐ guòlai kànkan.",
+          "vi": "Bạn qua đây xem này.",
+          "en": "Come over and look."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.guoqu",
+      "conceptId": "zh-guoqu",
+      "hanzi": "过去",
+      "pinyin": "guòqù",
+      "hanViet": "quá khứ",
+      "vi": "qua đó; quá khứ",
+      "en": "to go over; the past",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "过去我不喜欢运动。",
+          "pinyin": "Guòqù wǒ bù xǐhuan yùndòng.",
+          "vi": "Trước đây tôi không thích thể thao.",
+          "en": "In the past I didn't like sport."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"quá khứ\". Làm động từ (đi qua đó) đọc nhẹ: guòqu.",
+        "en": "Also \"to go over\" (guòqu)."
+      }
+    },
+    {
+      "id": "zh.hsk2.zou",
+      "conceptId": "zh-zou",
+      "hanzi": "走",
+      "pinyin": "zǒu",
+      "hanViet": "tẩu",
+      "vi": "đi (bộ); rời đi",
+      "en": "to walk; to leave",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我们走吧！",
+          "pinyin": "Wǒmen zǒu ba!",
+          "vi": "Mình đi thôi!",
+          "en": "Let's go!"
+        }
+      ],
+      "bridge": {
+        "vi": "走 là đi bộ hoặc rời đi, khác 去 (đi đến đâu).",
+        "en": "走 walk/leave; 去 go to."
+      }
+    },
+    {
+      "id": "zh.hsk2.zoulu",
+      "conceptId": "zh-zoulu",
+      "hanzi": "走路",
+      "pinyin": "zǒulù",
+      "hanViet": "tẩu lộ",
+      "vi": "đi bộ",
+      "en": "to walk",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我每天走路去学校。",
+          "pinyin": "Wǒ měi tiān zǒulù qù xuéxiào.",
+          "vi": "Ngày nào tôi cũng đi bộ đến trường.",
+          "en": "I walk to school every day."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.wang",
+      "conceptId": "zh-wang",
+      "hanzi": "往",
+      "pinyin": "wǎng",
+      "hanViet": "vãng",
+      "vi": "về phía, hướng",
+      "en": "towards",
+      "pos": "other",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "往前走。",
+          "pinyin": "Wǎng qián zǒu.",
+          "vi": "Đi thẳng về phía trước.",
+          "en": "Go straight ahead."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.lu",
+      "conceptId": "zh-lu",
+      "hanzi": "路",
+      "pinyin": "lù",
+      "hanViet": "lộ",
+      "vi": "đường",
+      "en": "road",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "去机场的路很长。",
+          "pinyin": "Qù jīchǎng de lù hěn cháng.",
+          "vi": "Đường ra sân bay rất dài.",
+          "en": "The road to the airport is long."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.lushang",
+      "conceptId": "zh-lushang",
+      "hanzi": "路上",
+      "pinyin": "lùshang",
+      "hanViet": "lộ thượng",
+      "vi": "trên đường",
+      "en": "on the way",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "路上车很多。",
+          "pinyin": "Lùshang chē hěn duō.",
+          "vi": "Trên đường rất nhiều xe.",
+          "en": "There is a lot of traffic."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.zhan",
+      "conceptId": "zh-zhan",
+      "hanzi": "站",
+      "pinyin": "zhàn",
+      "hanViet": "trạm",
+      "vi": "trạm, bến; đứng",
+      "en": "station; to stand",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "下一站是北京站。",
+          "pinyin": "Xià yí zhàn shì Běijīng Zhàn.",
+          "vi": "Trạm tiếp theo là ga Bắc Kinh.",
+          "en": "The next stop is Beijing Station."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.chezhan",
+      "conceptId": "zh-chezhan",
+      "hanzi": "车站",
+      "pinyin": "chēzhàn",
+      "hanViet": "xa trạm",
+      "vi": "bến xe, nhà ga",
+      "en": "station",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "车站离这儿不远。",
+          "pinyin": "Chēzhàn lí zhèr bù yuǎn.",
+          "vi": "Bến xe cách đây không xa.",
+          "en": "The station is not far from here."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.ditie",
+      "conceptId": "zh-ditie",
+      "hanzi": "地铁",
+      "pinyin": "dìtiě",
+      "hanViet": "địa thiết",
+      "vi": "tàu điện ngầm",
+      "en": "subway",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我坐地铁去上班。",
+          "pinyin": "Wǒ zuò dìtiě qù shàngbān.",
+          "vi": "Tôi đi tàu điện ngầm đi làm.",
+          "en": "I take the subway to work."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.gongjiaoche",
+      "conceptId": "zh-gongjiaoche",
+      "hanzi": "公交车",
+      "pinyin": "gōngjiāochē",
+      "hanViet": "công giao xa",
+      "vi": "xe buýt",
+      "en": "bus",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "坐公交车很便宜。",
+          "pinyin": "Zuò gōngjiāochē hěn piányi.",
+          "vi": "Đi xe buýt rất rẻ.",
+          "en": "Taking the bus is cheap."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.dache",
+      "conceptId": "zh-dache",
+      "hanzi": "打车",
+      "pinyin": "dǎchē",
+      "hanViet": "đả xa",
+      "vi": "gọi taxi, đi taxi",
+      "en": "to take a taxi",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "太晚了，我们打车回去吧。",
+          "pinyin": "Tài wǎn le, wǒmen dǎchē huíqu ba.",
+          "vi": "Muộn rồi, mình đi taxi về nhé.",
+          "en": "It's late, let's take a taxi back."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.jichang",
+      "conceptId": "zh-jichang",
+      "hanzi": "机场",
+      "pinyin": "jīchǎng",
+      "hanViet": "cơ trường",
+      "vi": "sân bay",
+      "en": "airport",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我和朋友一起去机场。",
+          "pinyin": "Wǒ hé péngyou yìqǐ qù jīchǎng.",
+          "vi": "Tôi cùng bạn ra sân bay.",
+          "en": "I'm going to the airport with a friend."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.jipiao",
+      "conceptId": "zh-jipiao",
+      "hanzi": "机票",
+      "pinyin": "jīpiào",
+      "hanViet": "cơ phiếu",
+      "vi": "vé máy bay",
+      "en": "plane ticket",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "机票多少钱？",
+          "pinyin": "Jīpiào duōshao qián?",
+          "vi": "Vé máy bay bao nhiêu tiền?",
+          "en": "How much is the plane ticket?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.fei",
+      "conceptId": "zh-fei",
+      "hanzi": "飞",
+      "pinyin": "fēi",
+      "hanViet": "phi",
+      "vi": "bay",
+      "en": "to fly",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "飞机飞得很高。",
+          "pinyin": "Fēijī fēi de hěn gāo.",
+          "vi": "Máy bay bay rất cao.",
+          "en": "The plane flies very high."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.chuguo",
+      "conceptId": "zh-chuguo",
+      "hanzi": "出国",
+      "pinyin": "chūguó",
+      "hanViet": "xuất quốc",
+      "vi": "ra nước ngoài",
+      "en": "to go abroad",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她明年想出国学习。",
+          "pinyin": "Tā míngnián xiǎng chūguó xuéxí.",
+          "vi": "Năm sau cô ấy muốn đi du học.",
+          "en": "She wants to study abroad next year."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.waiguo",
+      "conceptId": "zh-waiguo",
+      "hanzi": "外国",
+      "pinyin": "wàiguó",
+      "hanViet": "ngoại quốc",
+      "vi": "nước ngoài",
+      "en": "foreign country",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他是外国人。",
+          "pinyin": "Tā shì wàiguó rén.",
+          "vi": "Anh ấy là người nước ngoài.",
+          "en": "He's a foreigner."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"ngoại quốc\".",
+        "en": "Same as \"ngoại quốc\"."
+      }
+    },
+    {
+      "id": "zh.hsk2.chumen",
+      "conceptId": "zh-chumen",
+      "hanzi": "出门",
+      "pinyin": "chūmén",
+      "hanViet": "xuất môn",
+      "vi": "ra khỏi nhà",
+      "en": "to go out",
+      "pos": "verb",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "下雨了，我不出门了。",
+          "pinyin": "Xià yǔ le, wǒ bù chūmén le.",
+          "vi": "Mưa rồi, tôi không ra ngoài nữa.",
+          "en": "It's raining, I'm staying in."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.men-2",
+      "conceptId": "zh-men-2",
+      "hanzi": "门",
+      "pinyin": "mén",
+      "hanViet": "môn",
+      "vi": "cửa",
+      "en": "door",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "请开门。",
+          "pinyin": "Qǐng kāi mén.",
+          "vi": "Xin mở cửa.",
+          "en": "Please open the door."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.menkou",
+      "conceptId": "zh-menkou",
+      "hanzi": "门口",
+      "pinyin": "ménkǒu",
+      "hanViet": "môn khẩu",
+      "vi": "cửa, trước cửa",
+      "en": "doorway",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我在学校门口等你。",
+          "pinyin": "Wǒ zài xuéxiào ménkǒu děng nǐ.",
+          "vi": "Tôi đợi bạn ở cổng trường.",
+          "en": "I'll wait for you at the school gate."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.lou",
+      "conceptId": "zh-lou",
+      "hanzi": "楼",
+      "pinyin": "lóu",
+      "hanViet": "lâu",
+      "vi": "tòa nhà; tầng",
+      "en": "building; floor",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我家在五楼。",
+          "pinyin": "Wǒ jiā zài wǔ lóu.",
+          "vi": "Nhà tôi ở tầng năm.",
+          "en": "I live on the fifth floor."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.zuo-2",
+      "conceptId": "zh-zuo-2",
+      "hanzi": "左",
+      "pinyin": "zuǒ",
+      "hanViet": "tả",
+      "vi": "trái",
+      "en": "left",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "往左走。",
+          "pinyin": "Wǎng zuǒ zǒu.",
+          "vi": "Rẽ trái.",
+          "en": "Go left."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.you-2",
+      "conceptId": "zh-you-2",
+      "hanzi": "右",
+      "pinyin": "yòu",
+      "hanViet": "hữu",
+      "vi": "phải",
+      "en": "right",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "往右走。",
+          "pinyin": "Wǎng yòu zǒu.",
+          "vi": "Rẽ phải.",
+          "en": "Go right."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.zuobian",
+      "conceptId": "zh-zuobian",
+      "hanzi": "左边",
+      "pinyin": "zuǒbian",
+      "hanViet": "tả biên",
+      "vi": "bên trái",
+      "en": "left side",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "银行在左边。",
+          "pinyin": "Yínháng zài zuǒbian.",
+          "vi": "Ngân hàng ở bên trái.",
+          "en": "The bank is on the left."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.youbian",
+      "conceptId": "zh-youbian",
+      "hanzi": "右边",
+      "pinyin": "yòubian",
+      "hanViet": "hữu biên",
+      "vi": "bên phải",
+      "en": "right side",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "医院在商店右边。",
+          "pinyin": "Yīyuàn zài shāngdiàn yòubian.",
+          "vi": "Bệnh viện ở bên phải cửa hàng.",
+          "en": "The hospital is to the right of the shop."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.limian",
+      "conceptId": "zh-limian",
+      "hanzi": "里面",
+      "pinyin": "lǐmiàn",
+      "hanViet": "lý diện",
+      "vi": "bên trong",
+      "en": "inside",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "里面有人吗？",
+          "pinyin": "Lǐmiàn yǒu rén ma?",
+          "vi": "Bên trong có ai không?",
+          "en": "Is anyone inside?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.shangmian",
+      "conceptId": "zh-shangmian",
+      "hanzi": "上面",
+      "pinyin": "shàngmiàn",
+      "hanViet": "thượng diện",
+      "vi": "bên trên",
+      "en": "on top",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "桌子上面有一本书。",
+          "pinyin": "Zhuōzi shàngmiàn yǒu yì běn shū.",
+          "vi": "Trên bàn có một quyển sách.",
+          "en": "There's a book on the table."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk2.xiamian",
+      "conceptId": "zh-xiamian",
+      "hanzi": "下面",
+      "pinyin": "xiàmiàn",
+      "hanViet": "hạ diện",
+      "vi": "bên dưới",
+      "en": "below",
+      "pos": "noun",
+      "level": 2,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "椅子下面有一只猫。",
+          "pinyin": "Yǐzi xiàmiàn yǒu yì zhī māo.",
+          "vi": "Dưới ghế có một con mèo.",
+          "en": "There's a cat under the chair."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk2.g.lai-qu",
+      "title": {
+        "vi": "Bổ ngữ xu hướng: 来 và 去",
+        "en": "Directional complements 来 / 去"
+      },
+      "pattern": "Động từ (上, 下, 进, 出, 回, 过) + 来 (về phía người nói) / 去 (xa người nói)",
+      "explain": {
+        "vi": "Sau các động từ chỉ hướng, thêm 来 nếu hướng về phía người nói, 去 nếu đi xa người nói. Bạn ở trong nhà gọi bạn ngoài cửa: 进来! Bạn ở ngoài bảo người khác vào: 进去吧. Khi làm bổ ngữ, 来/去 thường đọc nhẹ.",
+        "en": "Add 来 for movement toward the speaker, 去 for movement away."
+      },
+      "examples": [
+        {
+          "text": "你进来吧。",
+          "pinyin": "Nǐ jìnlai ba.",
+          "vi": "Bạn vào đi (tôi đang ở trong).",
+          "en": "Come in (I am inside)."
+        },
+        {
+          "text": "他回家去了。",
+          "pinyin": "Tā huí jiā qù le.",
+          "vi": "Anh ấy về nhà rồi.",
+          "en": "He went back home."
+        },
+        {
+          "text": "妈妈下来了。",
+          "pinyin": "Māma xiàlai le.",
+          "vi": "Mẹ đi xuống rồi (tôi ở dưới).",
+          "en": "Mum came down."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "我在家，你",
+          "after": "吧！",
+          "answer": "回来",
+          "options": [
+            "回来",
+            "回去",
+            "出去"
+          ],
+          "vi": "Tôi ở nhà, bạn về đi!",
+          "en": "I'm home, come back!"
+        },
+        {
+          "type": "cloze",
+          "before": "外面下雨了，我们不",
+          "after": "了。",
+          "answer": "出去",
+          "options": [
+            "出去",
+            "出来",
+            "进来"
+          ],
+          "vi": "Ngoài trời mưa, mình đừng ra ngoài nữa.",
+          "en": "It's raining, let's not go out."
+        },
+        {
+          "type": "order",
+          "text": "你上来看看吧。",
+          "vi": "Bạn lên đây xem đi.",
+          "en": "Come up and have a look."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk2.g.wang",
+      "title": {
+        "vi": "Chỉ đường: 往 + hướng + 走",
+        "en": "Directions with 往"
+      },
+      "pattern": "往 + 前 / 左 / 右 + 走 · A 在 B (的) 左边 / 右边 / 里面 / 上面 / 下面",
+      "explain": {
+        "vi": "往 nghĩa là \"về phía\": 往前走 (đi thẳng), 往左走 (rẽ trái). Muốn nói vị trí: vật + 在 + nơi + 左边/右边/里面/上面/下面.",
+        "en": "往 + direction + 走; position words after a noun."
+      },
+      "examples": [
+        {
+          "text": "往前走，然后往右走。",
+          "pinyin": "Wǎng qián zǒu, ránhòu wǎng yòu zǒu.",
+          "vi": "Đi thẳng, rồi rẽ phải.",
+          "en": "Go straight, then turn right."
+        },
+        {
+          "text": "车站在银行左边。",
+          "pinyin": "Chēzhàn zài yínháng zuǒbian.",
+          "vi": "Bến xe ở bên trái ngân hàng.",
+          "en": "The station is to the left of the bank."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "左走。",
+          "answer": "往",
+          "options": [
+            "往",
+            "在",
+            "到"
+          ],
+          "vi": "Rẽ trái.",
+          "en": "Turn left."
+        },
+        {
+          "type": "cloze",
+          "before": "书在桌子",
+          "after": "。",
+          "answer": "上面",
+          "options": [
+            "上面",
+            "下来",
+            "上去"
+          ],
+          "vi": "Sách ở trên bàn.",
+          "en": "The book is on the table."
+        },
+        {
+          "type": "order",
+          "text": "地铁站在商店右边。",
+          "vi": "Ga tàu điện ngầm ở bên phải cửa hàng.",
+          "en": "The subway station is right of the shop."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk2.g.li",
+      "title": {
+        "vi": "Khoảng cách: A 离 B 远 / 近",
+        "en": "Distance: A 离 B 远 / 近"
+      },
+      "pattern": "A + 离 + B + (很 / 不) + 远 / 近",
+      "explain": {
+        "vi": "离 nghĩa là \"cách\": 我家离学校很近 = nhà tôi cách trường rất gần. Hỏi: 离这儿远吗？ Muốn nói thời gian đi thì thêm câu sau: 走路十分钟.",
+        "en": "A 离 B 远/近 = A is far from / near B."
+      },
+      "examples": [
+        {
+          "text": "机场离这儿很远。",
+          "pinyin": "Jīchǎng lí zhèr hěn yuǎn.",
+          "vi": "Sân bay cách đây rất xa.",
+          "en": "The airport is far from here."
+        },
+        {
+          "text": "我家离地铁站很近，走路五分钟。",
+          "pinyin": "Wǒ jiā lí dìtiě zhàn hěn jìn, zǒulù wǔ fēnzhōng.",
+          "vi": "Nhà tôi gần ga tàu điện ngầm, đi bộ năm phút.",
+          "en": "I live five minutes from the subway."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "学校",
+          "after": "我家不远。",
+          "answer": "离",
+          "options": [
+            "离",
+            "往",
+            "在"
+          ],
+          "vi": "Trường cách nhà tôi không xa.",
+          "en": "School isn't far from my home."
+        },
+        {
+          "type": "order",
+          "text": "车站离这儿远吗？",
+          "vi": "Bến xe có xa đây không?",
+          "en": "Is the station far from here?"
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk2.r.wenlu",
+      "title": {
+        "vi": "Hội thoại: Hỏi đường",
+        "en": "Dialogue: Asking the way"
+      },
+      "lines": [
+        {
+          "text": "请问，地铁站怎么走？",
+          "pinyin": "Qǐngwèn, dìtiě zhàn zěnme zǒu?",
+          "vi": "Xin hỏi, ga tàu điện ngầm đi thế nào?",
+          "en": "Excuse me, how do I get to the subway station?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "往前走，到了银行往左走。",
+          "pinyin": "Wǎng qián zǒu, dào le yínháng wǎng zuǒ zǒu.",
+          "vi": "Đi thẳng, đến ngân hàng thì rẽ trái.",
+          "en": "Go straight and turn left at the bank.",
+          "speaker": "张先生"
+        },
+        {
+          "text": "离这儿远吗？",
+          "pinyin": "Lí zhèr yuǎn ma?",
+          "vi": "Có xa đây không ạ?",
+          "en": "Is it far from here?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "不远，走路十分钟。",
+          "pinyin": "Bù yuǎn, zǒulù shí fēnzhōng.",
+          "vi": "Không xa, đi bộ mười phút.",
+          "en": "Not far, ten minutes on foot.",
+          "speaker": "张先生"
+        },
+        {
+          "text": "我想去机场，坐地铁可以吗？",
+          "pinyin": "Wǒ xiǎng qù jīchǎng, zuò dìtiě kěyǐ ma?",
+          "vi": "Tôi muốn ra sân bay, đi tàu điện ngầm được không?",
+          "en": "I want to go to the airport. Can I take the subway?",
+          "speaker": "Lan"
+        },
+        {
+          "text": "可以，也可以坐公交车，可是公交车上人很多。",
+          "pinyin": "Kěyǐ, yě kěyǐ zuò gōngjiāochē, kěshì gōngjiāochē shang rén hěn duō.",
+          "vi": "Được, cũng có thể đi xe buýt, nhưng xe buýt đông người lắm.",
+          "en": "Yes, or the bus, but the bus is crowded.",
+          "speaker": "张先生"
+        },
+        {
+          "text": "谢谢您！",
+          "pinyin": "Xièxie nín!",
+          "vi": "Cảm ơn ông!",
+          "en": "Thank you!",
+          "speaker": "Lan"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Ga tàu điện ngầm ở đâu?",
+            "en": "Where is the subway station?"
+          },
+          "options": [
+            {
+              "vi": "Đến ngân hàng rẽ trái",
+              "en": "Left at the bank"
+            },
+            {
+              "vi": "Đến ngân hàng rẽ phải",
+              "en": "Right at the bank"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Đi bộ mất bao lâu?",
+            "en": "How long on foot?"
+          },
+          "options": [
+            {
+              "vi": "Mười phút",
+              "en": "Ten minutes"
+            },
+            {
+              "vi": "Một tiếng",
+              "en": "An hour"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Vì sao không nên đi xe buýt?",
+            "en": "Why not take the bus?"
+          },
+          "options": [
+            {
+              "vi": "Đắt",
+              "en": "Expensive"
+            },
+            {
+              "vi": "Đông người",
+              "en": "Crowded"
+            }
+          ],
+          "answer": 1
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk2.r.jia",
+      "title": {
+        "vi": "Nhà tôi",
+        "en": "Where I live"
+      },
+      "lines": [
+        {
+          "text": "我家在一个很大的楼里，在十二楼。",
+          "pinyin": "Wǒ jiā zài yí gè hěn dà de lóu lǐ, zài shí'èr lóu.",
+          "vi": "Nhà tôi ở trong một tòa nhà lớn, tầng mười hai.",
+          "en": "I live on the 12th floor of a big building."
+        },
+        {
+          "text": "楼下面有一个商店，左边是银行。",
+          "pinyin": "Lóu xiàmiàn yǒu yí gè shāngdiàn, zuǒbian shì yínháng.",
+          "vi": "Dưới tòa nhà có một cửa hàng, bên trái là ngân hàng.",
+          "en": "There's a shop downstairs; the bank is on the left."
+        },
+        {
+          "text": "地铁站离我家很近，走路五分钟。",
+          "pinyin": "Dìtiě zhàn lí wǒ jiā hěn jìn, zǒulù wǔ fēnzhōng.",
+          "vi": "Ga tàu điện ngầm rất gần nhà, đi bộ năm phút.",
+          "en": "The subway is five minutes away on foot."
+        },
+        {
+          "text": "每天早上我七点出门，坐地铁去上班。",
+          "pinyin": "Měi tiān zǎoshang wǒ qī diǎn chūmén, zuò dìtiě qù shàngbān.",
+          "vi": "Mỗi sáng tôi ra khỏi nhà lúc bảy giờ, đi tàu điện ngầm đi làm.",
+          "en": "Every morning I leave at seven and take the subway to work."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Nhà người viết ở tầng mấy?",
+            "en": "Which floor?"
+          },
+          "options": [
+            {
+              "vi": "Tầng 12",
+              "en": "12th"
+            },
+            {
+              "vi": "Tầng 2",
+              "en": "2nd"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Người viết đi làm bằng gì?",
+            "en": "How does the writer get to work?"
+          },
+          "options": [
+            {
+              "vi": "Tàu điện ngầm",
+              "en": "Subway"
+            },
+            {
+              "vi": "Taxi",
+              "en": "Taxi"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
