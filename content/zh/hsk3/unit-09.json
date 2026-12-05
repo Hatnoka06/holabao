@@ -1,0 +1,1124 @@
+{
+  "id": "zh.hsk3.u09",
+  "lang": "zh",
+  "level": 3,
+  "unit": 9,
+  "title": {
+    "vi": "Ý kiến, lựa chọn, điều kiện",
+    "en": "Opinions, choices, conditions"
+  },
+  "words": [
+    {
+      "id": "zh.hsk3.renwei",
+      "conceptId": "zh-renwei",
+      "hanzi": "认为",
+      "pinyin": "rènwéi",
+      "hanViet": "nhận vi",
+      "vi": "cho rằng",
+      "en": "to think, to believe",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我认为这个办法很好。",
+          "pinyin": "Wǒ rènwéi zhège bànfǎ hěn hǎo.",
+          "vi": "Tôi cho rằng cách này rất hay.",
+          "en": "I think this is a good way."
+        }
+      ],
+      "bridge": {
+        "vi": "认为 nêu ý kiến; 以为 là tưởng (thường sai).",
+        "en": "认为 = opinion; 以为 = wrongly thought."
+      }
+    },
+    {
+      "id": "zh.hsk3.xiangxin",
+      "conceptId": "zh-xiangxin",
+      "hanzi": "相信",
+      "pinyin": "xiāngxìn",
+      "hanViet": "tương tín",
+      "vi": "tin, tin tưởng",
+      "en": "to believe",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我相信你能考好。",
+          "pinyin": "Wǒ xiāngxìn nǐ néng kǎo hǎo.",
+          "vi": "Tôi tin bạn sẽ thi tốt.",
+          "en": "I believe you'll do well."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.jueding",
+      "conceptId": "zh-jueding",
+      "hanzi": "决定",
+      "pinyin": "juédìng",
+      "hanViet": "quyết định",
+      "vi": "quyết định",
+      "en": "to decide",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我决定明年去中国留学。",
+          "pinyin": "Wǒ juédìng míngnián qù Zhōngguó liúxué.",
+          "vi": "Tôi quyết định năm sau đi du học Trung Quốc.",
+          "en": "I've decided to study in China next year."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"quyết định\".",
+        "en": "Same as \"quyết định\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.xuanze",
+      "conceptId": "zh-xuanze",
+      "hanzi": "选择",
+      "pinyin": "xuǎnzé",
+      "hanViet": "tuyển trạch",
+      "vi": "lựa chọn",
+      "en": "to choose; choice",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这两个大学，你选择哪个？",
+          "pinyin": "Zhè liǎng gè dàxué, nǐ xuǎnzé nǎge?",
+          "vi": "Hai trường đại học này, bạn chọn trường nào?",
+          "en": "Which of these two universities will you choose?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.xuan",
+      "conceptId": "zh-xuan",
+      "hanzi": "选",
+      "pinyin": "xuǎn",
+      "hanViet": "tuyển",
+      "vi": "chọn",
+      "en": "to pick",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你选一个吧。",
+          "pinyin": "Nǐ xuǎn yí gè ba.",
+          "vi": "Bạn chọn một cái đi.",
+          "en": "Pick one."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.tongyi",
+      "conceptId": "zh-tongyi",
+      "hanzi": "同意",
+      "pinyin": "tóngyì",
+      "hanViet": "đồng ý",
+      "vi": "đồng ý",
+      "en": "to agree",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我同意你的办法。",
+          "pinyin": "Wǒ tóngyì nǐ de bànfǎ.",
+          "vi": "Tôi đồng ý với cách của bạn.",
+          "en": "I agree with your idea."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"đồng ý\".",
+        "en": "Same as \"đồng ý\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.yinggai",
+      "conceptId": "zh-yinggai",
+      "hanzi": "应该",
+      "pinyin": "yīnggāi",
+      "hanViet": "ưng cai",
+      "vi": "nên, phải",
+      "en": "should",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你应该早一点儿睡觉。",
+          "pinyin": "Nǐ yīnggāi zǎo yìdiǎnr shuìjiào.",
+          "vi": "Bạn nên ngủ sớm hơn.",
+          "en": "You should go to bed earlier."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.gai",
+      "conceptId": "zh-gai",
+      "hanzi": "该",
+      "pinyin": "gāi",
+      "hanViet": "cai",
+      "vi": "nên, đến lượt",
+      "en": "should; to be one's turn",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "十点了，该睡觉了。",
+          "pinyin": "Shí diǎn le, gāi shuìjiào le.",
+          "vi": "Mười giờ rồi, đến giờ ngủ rồi.",
+          "en": "It's ten, time for bed."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.bixu",
+      "conceptId": "zh-bixu",
+      "hanzi": "必须",
+      "pinyin": "bìxū",
+      "hanViet": "tất tu",
+      "vi": "bắt buộc phải",
+      "en": "must",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "明天你必须来。",
+          "pinyin": "Míngtiān nǐ bìxū lái.",
+          "vi": "Mai bạn bắt buộc phải đến.",
+          "en": "You must come tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.yiding",
+      "conceptId": "zh-yiding",
+      "hanzi": "一定",
+      "pinyin": "yídìng",
+      "hanViet": "nhất định",
+      "vi": "nhất định, chắc chắn",
+      "en": "certainly, must",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我一定会来的。",
+          "pinyin": "Wǒ yídìng huì lái de.",
+          "vi": "Tôi nhất định sẽ đến.",
+          "en": "I'll definitely come."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.dagai",
+      "conceptId": "zh-dagai",
+      "hanzi": "大概",
+      "pinyin": "dàgài",
+      "hanViet": "đại khái",
+      "vi": "khoảng, có lẽ",
+      "en": "probably; about",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他大概八点到。",
+          "pinyin": "Tā dàgài bā diǎn dào.",
+          "vi": "Khoảng tám giờ anh ấy đến.",
+          "en": "He'll probably arrive around eight."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt \"đại khái\".",
+        "en": "Same as \"đại khái\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.haoxiang",
+      "conceptId": "zh-haoxiang",
+      "hanzi": "好像",
+      "pinyin": "hǎoxiàng",
+      "hanViet": "hảo tượng",
+      "vi": "hình như",
+      "en": "to seem",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "他好像不太高兴。",
+          "pinyin": "Tā hǎoxiàng bú tài gāoxìng.",
+          "vi": "Hình như anh ấy không vui lắm.",
+          "en": "He doesn't seem very happy."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.xiang-2",
+      "conceptId": "zh-xiang-2",
+      "hanzi": "像",
+      "pinyin": "xiàng",
+      "hanViet": "tượng",
+      "vi": "giống",
+      "en": "to resemble",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你很像你妈妈。",
+          "pinyin": "Nǐ hěn xiàng nǐ māma.",
+          "vi": "Bạn rất giống mẹ bạn.",
+          "en": "You look like your mother."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.kanlai",
+      "conceptId": "zh-kanlai",
+      "hanzi": "看来",
+      "pinyin": "kànlái",
+      "hanViet": "khán lai",
+      "vi": "xem ra",
+      "en": "it seems",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "看来今天要下雨。",
+          "pinyin": "Kànlái jīntiān yào xià yǔ.",
+          "vi": "Xem ra hôm nay sắp mưa.",
+          "en": "It looks like rain today."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.qishi",
+      "conceptId": "zh-qishi",
+      "hanzi": "其实",
+      "pinyin": "qíshí",
+      "hanViet": "kỳ thực",
+      "vi": "thật ra",
+      "en": "actually",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "其实我不喜欢喝咖啡。",
+          "pinyin": "Qíshí wǒ bù xǐhuan hē kāfēi.",
+          "vi": "Thật ra tôi không thích cà phê.",
+          "en": "Actually, I don't like coffee."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.dangran",
+      "conceptId": "zh-dangran",
+      "hanzi": "当然",
+      "pinyin": "dāngrán",
+      "hanViet": "đương nhiên",
+      "vi": "đương nhiên",
+      "en": "of course",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你能来吗？当然能！",
+          "pinyin": "Nǐ néng lái ma? Dāngrán néng!",
+          "vi": "Bạn đến được không? Tất nhiên rồi!",
+          "en": "Can you come? Of course!"
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"đương nhiên\".",
+        "en": "Same as \"đương nhiên\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.ruguo",
+      "conceptId": "zh-ruguo",
+      "hanzi": "如果",
+      "pinyin": "rúguǒ",
+      "hanViet": "như quả",
+      "vi": "nếu",
+      "en": "if",
+      "pos": "other",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "如果明天下雨，我们就不去了。",
+          "pinyin": "Rúguǒ míngtiān xià yǔ, wǒmen jiù bú qù le.",
+          "vi": "Nếu mai mưa thì chúng ta không đi nữa.",
+          "en": "If it rains tomorrow, we won't go."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.dehua",
+      "conceptId": "zh-dehua",
+      "hanzi": "的话",
+      "pinyin": "dehuà",
+      "hanViet": "đích thoại",
+      "vi": "… thì (cuối mệnh đề điều kiện)",
+      "en": "if (clause-final)",
+      "pos": "other",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你忙的话，就别来了。",
+          "pinyin": "Nǐ máng dehuà, jiù bié lái le.",
+          "vi": "Bạn bận thì đừng đến nữa.",
+          "en": "If you're busy, don't come."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zhiyao",
+      "conceptId": "zh-zhiyao",
+      "hanzi": "只要",
+      "pinyin": "zhǐyào",
+      "hanViet": "chỉ yếu",
+      "vi": "chỉ cần",
+      "en": "as long as",
+      "pos": "other",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "只要你努力，就能学好。",
+          "pinyin": "Zhǐyào nǐ nǔlì, jiù néng xué hǎo.",
+          "vi": "Chỉ cần bạn cố gắng là học tốt được.",
+          "en": "As long as you work hard, you can learn it well."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zhiyou",
+      "conceptId": "zh-zhiyou",
+      "hanzi": "只有",
+      "pinyin": "zhǐyǒu",
+      "hanViet": "chỉ hữu",
+      "vi": "chỉ có (… mới)",
+      "en": "only (if)",
+      "pos": "other",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "只有多练习，才能说得好。",
+          "pinyin": "Zhǐyǒu duō liànxí, cái néng shuō de hǎo.",
+          "vi": "Chỉ có luyện nhiều mới nói giỏi được.",
+          "en": "Only with lots of practice can you speak well."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zhineng",
+      "conceptId": "zh-zhineng",
+      "hanzi": "只能",
+      "pinyin": "zhǐnéng",
+      "hanViet": "chỉ năng",
+      "vi": "chỉ có thể",
+      "en": "can only",
+      "pos": "verb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "没有车了，我们只能走路回去。",
+          "pinyin": "Méiyǒu chē le, wǒmen zhǐ néng zǒulù huíqu.",
+          "vi": "Hết xe rồi, chúng ta chỉ có thể đi bộ về.",
+          "en": "No more buses; we can only walk back."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zhishi",
+      "conceptId": "zh-zhishi",
+      "hanzi": "只是",
+      "pinyin": "zhǐshì",
+      "hanViet": "chỉ thị",
+      "vi": "chỉ là",
+      "en": "merely",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我只是想看看。",
+          "pinyin": "Wǒ zhǐshì xiǎng kànkan.",
+          "vi": "Tôi chỉ muốn xem thôi.",
+          "en": "I'm just looking."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.chule",
+      "conceptId": "zh-chule",
+      "hanzi": "除了",
+      "pinyin": "chúle",
+      "hanViet": "trừ liễu",
+      "vi": "ngoài … ra",
+      "en": "besides, except",
+      "pos": "other",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "除了中文，他还会说两种外语。",
+          "pinyin": "Chúle Zhōngwén, tā hái huì shuō liǎng zhǒng wàiyǔ.",
+          "vi": "Ngoài tiếng Trung, anh ấy còn biết hai ngoại ngữ khác.",
+          "en": "Besides Chinese, he speaks two other languages."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.budan",
+      "conceptId": "zh-budan",
+      "hanzi": "不但",
+      "pinyin": "búdàn",
+      "hanViet": "bất đãn",
+      "vi": "không những",
+      "en": "not only",
+      "pos": "other",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "她不但聪明，而且很努力。",
+          "pinyin": "Tā búdàn cōngming, érqiě hěn nǔlì.",
+          "vi": "Cô ấy không những thông minh mà còn chăm chỉ.",
+          "en": "She is not only clever but also hard-working."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.congming",
+      "conceptId": "zh-congming",
+      "hanzi": "聪明",
+      "pinyin": "cōngming",
+      "hanViet": "thông minh",
+      "vi": "thông minh",
+      "en": "clever",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个孩子很聪明。",
+          "pinyin": "Zhège háizi hěn cōngming.",
+          "vi": "Đứa trẻ này rất thông minh.",
+          "en": "This child is clever."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"thông minh\".",
+        "en": "Same as \"thông minh\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.erqie",
+      "conceptId": "zh-erqie",
+      "hanzi": "而且",
+      "pinyin": "érqiě",
+      "hanViet": "nhi thả",
+      "vi": "mà còn",
+      "en": "but also",
+      "pos": "other",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这儿的菜很好吃，而且不贵。",
+          "pinyin": "Zhèr de cài hěn hǎochī, érqiě bú guì.",
+          "vi": "Món ở đây ngon mà còn không đắt.",
+          "en": "The food here is good and cheap too."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.huozhe",
+      "conceptId": "zh-huozhe",
+      "hanzi": "或者",
+      "pinyin": "huòzhě",
+      "hanViet": "hoặc giả",
+      "vi": "hoặc (câu kể)",
+      "en": "or",
+      "pos": "other",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "你可以坐地铁或者打车。",
+          "pinyin": "Nǐ kěyǐ zuò dìtiě huòzhě dǎchē.",
+          "vi": "Bạn có thể đi tàu điện hoặc taxi.",
+          "en": "You can take the subway or a taxi."
+        }
+      ],
+      "bridge": {
+        "vi": "或者 dùng trong câu kể; câu hỏi lựa chọn dùng 还是.",
+        "en": "或者 statements, 还是 questions."
+      }
+    },
+    {
+      "id": "zh.hsk3.huo",
+      "conceptId": "zh-huo",
+      "hanzi": "或",
+      "pinyin": "huò",
+      "hanViet": "hoặc",
+      "vi": "hoặc",
+      "en": "or",
+      "pos": "other",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "星期六或星期天都可以。",
+          "pinyin": "Xīngqīliù huò xīngqītiān dōu kěyǐ.",
+          "vi": "Thứ bảy hoặc Chủ nhật đều được.",
+          "en": "Saturday or Sunday are both fine."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.weile",
+      "conceptId": "zh-weile",
+      "hanzi": "为了",
+      "pinyin": "wèile",
+      "hanViet": "vị liễu",
+      "vi": "để, vì (mục đích)",
+      "en": "in order to",
+      "pos": "other",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "为了学好中文，我每天听课文。",
+          "pinyin": "Wèile xué hǎo Zhōngwén, wǒ měi tiān tīng kèwén.",
+          "vi": "Để học giỏi tiếng Trung, ngày nào tôi cũng nghe bài khóa.",
+          "en": "To learn Chinese well, I listen to the texts every day."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.guanyu",
+      "conceptId": "zh-guanyu",
+      "hanzi": "关于",
+      "pinyin": "guānyú",
+      "hanViet": "quan vu",
+      "vi": "về (chủ đề)",
+      "en": "about, concerning",
+      "pos": "other",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这是一本关于中国历史的书。",
+          "pinyin": "Zhè shì yì běn guānyú Zhōngguó lìshǐ de shū.",
+          "vi": "Đây là quyển sách về lịch sử Trung Quốc.",
+          "en": "This is a book about Chinese history."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.genju",
+      "conceptId": "zh-genju",
+      "hanzi": "根据",
+      "pinyin": "gēnjù",
+      "hanViet": "căn cứ",
+      "vi": "căn cứ vào, theo",
+      "en": "according to",
+      "pos": "other",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "根据天气，我们决定明天出发。",
+          "pinyin": "Gēnjù tiānqì, wǒmen juédìng míngtiān chūfā.",
+          "vi": "Căn cứ vào thời tiết, chúng tôi quyết định mai xuất phát.",
+          "en": "Based on the weather, we decided to leave tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.biru",
+      "conceptId": "zh-biru",
+      "hanzi": "比如",
+      "pinyin": "bǐrú",
+      "hanViet": "tỉ như",
+      "vi": "ví dụ như",
+      "en": "for example",
+      "pos": "other",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我喜欢运动，比如跑步、游泳。",
+          "pinyin": "Wǒ xǐhuan yùndòng, bǐrú pǎobù, yóuyǒng.",
+          "vi": "Tôi thích thể thao, ví dụ chạy bộ, bơi.",
+          "en": "I like sport, for example running and swimming."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.bijiao",
+      "conceptId": "zh-bijiao",
+      "hanzi": "比较",
+      "pinyin": "bǐjiào",
+      "hanViet": "tỉ giảo",
+      "vi": "tương đối, khá; so sánh",
+      "en": "relatively; to compare",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "今天比较冷。",
+          "pinyin": "Jīntiān bǐjiào lěng.",
+          "vi": "Hôm nay khá lạnh.",
+          "en": "It's fairly cold today."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.tebie",
+      "conceptId": "zh-tebie",
+      "hanzi": "特别",
+      "pinyin": "tèbié",
+      "hanViet": "đặc biệt",
+      "vi": "đặc biệt",
+      "en": "especially; special",
+      "pos": "adverb",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我特别喜欢吃鱼。",
+          "pinyin": "Wǒ tèbié xǐhuan chī yú.",
+          "vi": "Tôi đặc biệt thích ăn cá.",
+          "en": "I especially like fish."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"đặc biệt\".",
+        "en": "Same as \"đặc biệt\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.yiyang",
+      "conceptId": "zh-yiyang",
+      "hanzi": "一样",
+      "pinyin": "yíyàng",
+      "hanViet": "nhất dạng",
+      "vi": "giống nhau",
+      "en": "the same",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我和你的手机一样。",
+          "pinyin": "Wǒ hé nǐ de shǒujī yíyàng.",
+          "vi": "Điện thoại tôi giống của bạn.",
+          "en": "My phone is the same as yours."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.butong",
+      "conceptId": "zh-butong",
+      "hanzi": "不同",
+      "pinyin": "bùtóng",
+      "hanViet": "bất đồng",
+      "vi": "khác nhau",
+      "en": "different",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "南方和北方的天气很不同。",
+          "pinyin": "Nánfāng hé běifāng de tiānqì hěn bù tóng.",
+          "vi": "Thời tiết miền Nam và miền Bắc rất khác nhau.",
+          "en": "The weather in the south and north is very different."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zhongyao",
+      "conceptId": "zh-zhongyao",
+      "hanzi": "重要",
+      "pinyin": "zhòngyào",
+      "hanViet": "trọng yếu",
+      "vi": "quan trọng",
+      "en": "important",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "身体健康最重要。",
+          "pinyin": "Shēntǐ jiànkāng zuì zhòngyào.",
+          "vi": "Sức khỏe là quan trọng nhất.",
+          "en": "Health matters most."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zhuyao",
+      "conceptId": "zh-zhuyao",
+      "hanzi": "主要",
+      "pinyin": "zhǔyào",
+      "hanViet": "chủ yếu",
+      "vi": "chủ yếu",
+      "en": "main, mainly",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "我主要在网上学中文。",
+          "pinyin": "Wǒ zhǔyào zài wǎngshàng xué Zhōngwén.",
+          "vi": "Tôi chủ yếu học tiếng Trung trên mạng.",
+          "en": "I mainly study Chinese online."
+        }
+      ],
+      "bridge": {
+        "vi": "Hán Việt y hệt \"chủ yếu\".",
+        "en": "Same as \"chủ yếu\"."
+      }
+    },
+    {
+      "id": "zh.hsk3.rongyi",
+      "conceptId": "zh-rongyi",
+      "hanzi": "容易",
+      "pinyin": "róngyì",
+      "hanViet": "dung dị",
+      "vi": "dễ",
+      "en": "easy",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个题很容易。",
+          "pinyin": "Zhège tí hěn róngyì.",
+          "vi": "Câu này rất dễ.",
+          "en": "This question is easy."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.jiandan",
+      "conceptId": "zh-jiandan",
+      "hanzi": "简单",
+      "pinyin": "jiǎndān",
+      "hanViet": "giản đơn",
+      "vi": "đơn giản",
+      "en": "simple",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "这个办法很简单。",
+          "pinyin": "Zhège bànfǎ hěn jiǎndān.",
+          "vi": "Cách này rất đơn giản.",
+          "en": "This method is simple."
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.nan-3",
+      "conceptId": "zh-nan-3",
+      "hanzi": "难",
+      "pinyin": "nán",
+      "hanViet": "nan",
+      "vi": "khó",
+      "en": "difficult",
+      "pos": "adjective",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "汉字难不难？",
+          "pinyin": "Hànzì nán bu nán?",
+          "vi": "Chữ Hán có khó không?",
+          "en": "Are Chinese characters hard?"
+        }
+      ]
+    },
+    {
+      "id": "zh.hsk3.zenmeban",
+      "conceptId": "zh-zenmeban",
+      "hanzi": "怎么办",
+      "pinyin": "zěnmebàn",
+      "hanViet": "chẩm ma biện",
+      "vi": "làm sao bây giờ",
+      "en": "what to do",
+      "pos": "phrase",
+      "level": 3,
+      "needsReview": true,
+      "examples": [
+        {
+          "text": "手机丢了，怎么办？",
+          "pinyin": "Shǒujī diū le, zěnme bàn?",
+          "vi": "Mất điện thoại rồi, làm sao bây giờ?",
+          "en": "I've lost my phone, what now?"
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "zh.hsk3.g.ruguo",
+      "title": {
+        "vi": "Nếu … thì: 如果 … (的话)，就 …",
+        "en": "If … then: 如果 … 就"
+      },
+      "pattern": "如果 + điều kiện (+ 的话)，(chủ ngữ) + 就 + kết quả",
+      "explain": {
+        "vi": "Mệnh đề \"nếu\" đứng trước, \"thì\" dùng 就 đặt SAU chủ ngữ vế sau: 如果你累，你就休息. Có thể bỏ 如果 và chỉ giữ 的话 ở cuối vế đầu: 你累的话就休息.",
+        "en": "Condition first; 就 after the subject of the result clause."
+      },
+      "examples": [
+        {
+          "text": "如果你有时间，就来我家玩吧。",
+          "pinyin": "Rúguǒ nǐ yǒu shíjiān, jiù lái wǒ jiā wán ba.",
+          "vi": "Nếu có thời gian thì đến nhà tôi chơi nhé.",
+          "en": "If you're free, come over."
+        },
+        {
+          "text": "明天下雨的话，比赛就不开始了。",
+          "pinyin": "Míngtiān xià yǔ dehuà, bǐsài jiù bù kāishǐ le.",
+          "vi": "Mai mưa thì trận đấu sẽ không bắt đầu.",
+          "en": "If it rains tomorrow, the match won't start."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "你不舒服，就别去了。",
+          "answer": "如果",
+          "options": [
+            "如果",
+            "因为",
+            "虽然"
+          ],
+          "vi": "Nếu bạn khó chịu thì đừng đi nữa.",
+          "en": "If you feel unwell, don't go."
+        },
+        {
+          "type": "order",
+          "text": "你忙的话就别来了。",
+          "vi": "Bạn bận thì đừng đến.",
+          "en": "If you're busy, don't come."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk3.g.zhiyao-zhiyou",
+      "title": {
+        "vi": "Chỉ cần … là / Chỉ có … mới: 只要 … 就, 只有 … 才",
+        "en": "只要…就 vs 只有…才"
+      },
+      "pattern": "只要 + điều kiện đủ，就 + kết quả · 只有 + điều kiện bắt buộc，才 + kết quả",
+      "explain": {
+        "vi": "只要…就: điều kiện đủ, dễ đạt (chỉ cần … là được). 只有…才: điều kiện duy nhất, bắt buộc (phải … mới được). Đừng trộn 只要 với 才.",
+        "en": "只要…就 = sufficient; 只有…才 = the only way."
+      },
+      "examples": [
+        {
+          "text": "只要每天练习，就能说得很好。",
+          "pinyin": "Zhǐyào měi tiān liànxí, jiù néng shuō de hěn hǎo.",
+          "vi": "Chỉ cần luyện mỗi ngày là nói giỏi được.",
+          "en": "Practise daily and you will speak well."
+        },
+        {
+          "text": "只有考试考得好，才能去留学。",
+          "pinyin": "Zhǐyǒu kǎoshì kǎo de hǎo, cái néng qù liúxué.",
+          "vi": "Chỉ có thi tốt mới được đi du học.",
+          "en": "Only with good results can you study abroad."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "只要你来，我",
+          "after": "很高兴。",
+          "answer": "就",
+          "options": [
+            "就",
+            "才",
+            "也"
+          ],
+          "vi": "Chỉ cần bạn đến là tôi vui rồi.",
+          "en": "As long as you come, I'm happy."
+        },
+        {
+          "type": "cloze",
+          "before": "只有多听，",
+          "after": "能听懂。",
+          "answer": "才",
+          "options": [
+            "才",
+            "就",
+            "都"
+          ],
+          "vi": "Chỉ có nghe nhiều mới nghe hiểu được.",
+          "en": "Only by listening a lot can you understand."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "zh.hsk3.g.budan-chule",
+      "title": {
+        "vi": "Không những … mà còn: 不但 … 而且 · Ngoài … ra: 除了 … 还 / 都",
+        "en": "不但…而且; 除了…还/都"
+      },
+      "pattern": "不但 A，而且 B · 除了 A，(chủ ngữ) 还 B (thêm vào) · 除了 A，都 B (loại trừ)",
+      "explain": {
+        "vi": "不但…而且 nối hai điểm cùng chiều. 除了…还 = ngoài A còn có B; 除了…都 = trừ A ra thì tất cả đều B. 或者 = hoặc trong câu kể; câu hỏi dùng 还是.",
+        "en": "Adding and excluding."
+      },
+      "examples": [
+        {
+          "text": "他不但会说中文，而且会写汉字。",
+          "pinyin": "Tā búdàn huì shuō Zhōngwén, érqiě huì xiě Hànzì.",
+          "vi": "Anh ấy không những nói được tiếng Trung mà còn viết được chữ Hán.",
+          "en": "He not only speaks Chinese but also writes characters."
+        },
+        {
+          "text": "除了我，大家都去了。",
+          "pinyin": "Chúle wǒ, dàjiā dōu qù le.",
+          "vi": "Trừ tôi ra, mọi người đều đi rồi.",
+          "en": "Everyone went except me."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "这个饭馆不但便宜，",
+          "after": "很好吃。",
+          "answer": "而且",
+          "options": [
+            "而且",
+            "但是",
+            "所以"
+          ],
+          "vi": "Quán này không những rẻ mà còn ngon.",
+          "en": "This place is cheap and tasty."
+        },
+        {
+          "type": "order",
+          "text": "除了足球，他还喜欢打篮球。",
+          "vi": "Ngoài bóng đá, anh ấy còn thích bóng rổ.",
+          "en": "Besides football he also likes basketball."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "zh.hsk3.r.xuanze",
+      "title": {
+        "vi": "Hội thoại: Chọn trường",
+        "en": "Dialogue: Choosing a university"
+      },
+      "lines": [
+        {
+          "text": "我想去中国留学，可是还没有决定选择哪个城市。",
+          "pinyin": "Wǒ xiǎng qù Zhōngguó liúxué, kěshì hái méiyǒu juédìng xuǎnzé nǎge chéngshì.",
+          "vi": "Mình muốn sang Trung Quốc du học, nhưng chưa quyết định chọn thành phố nào.",
+          "en": "I want to study in China but haven't chosen a city.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "我认为北京比较好。那儿的大学很有名，而且历史文化特别多。",
+          "pinyin": "Wǒ rènwéi Běijīng bǐjiào hǎo. Nàr de dàxué hěn yǒumíng, érqiě lìshǐ wénhuà tèbié duō.",
+          "vi": "Mình cho rằng Bắc Kinh khá tốt. Đại học ở đó nổi tiếng, mà còn có rất nhiều lịch sử văn hóa.",
+          "en": "I think Beijing is better: famous universities and so much history and culture.",
+          "speaker": "Minh"
+        },
+        {
+          "text": "可是北方的冬天很冷，我怕冷。",
+          "pinyin": "Kěshì běifāng de dōngtiān hěn lěng, wǒ pà lěng.",
+          "vi": "Nhưng mùa đông miền Bắc rất lạnh, mình sợ lạnh.",
+          "en": "But northern winters are cold, and I hate the cold.",
+          "speaker": "Lan"
+        },
+        {
+          "text": "如果你怕冷的话，就去南方吧。其实南北的大学都不错。",
+          "pinyin": "Rúguǒ nǐ pà lěng dehuà, jiù qù nánfāng ba. Qíshí nán běi de dàxué dōu búcuò.",
+          "vi": "Nếu bạn sợ lạnh thì đi miền Nam đi. Thật ra đại học cả Nam lẫn Bắc đều tốt.",
+          "en": "If you hate the cold, go south. Actually, universities in both are good.",
+          "speaker": "Minh"
+        },
+        {
+          "text": "好，只要能学好中文，哪儿都可以。",
+          "pinyin": "Hǎo, zhǐyào néng xué hǎo Zhōngwén, nǎr dōu kěyǐ.",
+          "vi": "Được, chỉ cần học giỏi tiếng Trung thì ở đâu cũng được.",
+          "en": "Okay, as long as I learn Chinese well, anywhere is fine.",
+          "speaker": "Lan"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Minh nghĩ thành phố nào tốt?",
+            "en": "Which city does Minh suggest?"
+          },
+          "options": [
+            {
+              "vi": "Bắc Kinh",
+              "en": "Beijing"
+            },
+            {
+              "vi": "Thượng Hải",
+              "en": "Shanghai"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Vì sao Lan ngại miền Bắc?",
+            "en": "Why is Lan hesitant about the north?"
+          },
+          "options": [
+            {
+              "vi": "Sợ lạnh",
+              "en": "She hates the cold"
+            },
+            {
+              "vi": "Đắt",
+              "en": "It is expensive"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
