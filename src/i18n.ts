@@ -2,6 +2,12 @@ export type Lang = 'vi' | 'en'
 
 const vi = {
   updateReload: 'Có bản mới, tải lại',
+  appVersion: 'Phiên bản app',
+  checkUpdate: 'Kiểm tra bản mới',
+  checkingUpdate: 'Đang kiểm tra…',
+  downloadingUpdate: 'Đang tải bản mới, app sẽ tự mở lại…',
+  latestVersion: 'Bạn đang dùng bản mới nhất.',
+  updateOffline: 'Không có mạng, chưa kiểm tra được.',
   badges: 'Huy hiệu',
   days: 'ngày',
   earned: 'Đã đạt',
@@ -296,6 +302,12 @@ export type Key = keyof typeof vi
 
 const en: Record<Key, string> = {
   updateReload: 'New version, reload',
+  appVersion: 'App version',
+  checkUpdate: 'Check for updates',
+  checkingUpdate: 'Checking…',
+  downloadingUpdate: 'Downloading the new version, the app will reopen…',
+  latestVersion: 'You have the latest version.',
+  updateOffline: 'No connection, could not check.',
   badges: 'Badges',
   days: 'days',
   earned: 'Earned',

@@ -6,6 +6,8 @@ import { VitePWA } from 'vite-plugin-pwa'
 import tokens from './brand/tokens.json' with { type: 'json' }
 
 export default defineConfig({
+  // Giờ build, hiện trong Cài đặt để biết máy đang chạy bản nào
+  define: { __BUILD__: JSON.stringify(new Date().toISOString()) },
   plugins: [
     react(),
     tailwindcss(),

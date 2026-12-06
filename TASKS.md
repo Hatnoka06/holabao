@@ -146,3 +146,6 @@
 - [x] Mở tự động 229 Unit x 7 trang (đã mở khóa tạm): không lỗi console, không trang trống
 - [x] Bấm tự động mọi nút trên 29 trang chính và mọi ô trong Cài đặt: không lỗi
 - [x] Ô "Nghĩa tiếng Việt/Anh" cuối cùng giờ bị khóa kèm chú thích (trước đây bấm không phản hồi)
+
+## Cập nhật app (06/12/2026)
+- [x] Cài đặt hiện giờ build của bản đang chạy và nút "Kiểm tra bản mới" (tự tải và mở lại)
