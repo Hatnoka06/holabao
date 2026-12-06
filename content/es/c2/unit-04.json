@@ -1,0 +1,1185 @@
+{
+  "id": "es.c2.u04",
+  "lang": "es",
+  "level": "C2",
+  "unit": 4,
+  "title": {
+    "vi": "Khoa học và nghiên cứu",
+    "en": "Science and research"
+  },
+  "words": [
+    {
+      "id": "es.c2.paradigma",
+      "conceptId": "es-c2-paradigma",
+      "word": "paradigma",
+      "vi": "hệ hình",
+      "en": "paradigm",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Cambió el paradigma.",
+          "vi": "Hệ hình đã đổi.",
+          "en": "The paradigm shifted."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.axioma",
+      "conceptId": "es-c2-axioma",
+      "word": "axioma",
+      "vi": "tiên đề",
+      "en": "axiom",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Se toma como axioma.",
+          "vi": "Coi như tiên đề.",
+          "en": "It is taken as an axiom."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.conjetura",
+      "conceptId": "es-c2-conjetura",
+      "word": "conjetura",
+      "vi": "giả đoán",
+      "en": "conjecture",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Es solo una conjetura.",
+          "vi": "Chỉ là phỏng đoán.",
+          "en": "It is mere conjecture."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.cribado",
+      "conceptId": "es-c2-cribado",
+      "word": "cribado",
+      "vi": "sàng lọc",
+      "en": "screening",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un cribado masivo.",
+          "vi": "Sàng lọc diện rộng.",
+          "en": "Mass screening."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.vestigio",
+      "conceptId": "es-c2-vestigio",
+      "word": "vestigio",
+      "vi": "dấu tích",
+      "en": "vestige",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Quedan vestigios.",
+          "vi": "Còn lại dấu tích.",
+          "en": "Traces remain."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.esclarecimiento",
+      "conceptId": "es-c2-esclarecimiento",
+      "word": "esclarecimiento",
+      "vi": "việc làm sáng tỏ",
+      "en": "clarification",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El esclarecimiento de las causas.",
+          "vi": "Việc làm rõ nguyên nhân.",
+          "en": "Clarifying the causes."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.simbiosis",
+      "conceptId": "es-c2-simbiosis",
+      "word": "simbiosis",
+      "vi": "cộng sinh",
+      "en": "symbiosis",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Viven en simbiosis.",
+          "vi": "Sống cộng sinh.",
+          "en": "They live in symbiosis."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c2.entropia",
+      "conceptId": "es-c2-entropia",
+      "word": "entropía",
+      "vi": "entropi, sự hỗn loạn",
+      "en": "entropy",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La entropía aumenta.",
+          "vi": "Entropi tăng.",
+          "en": "Entropy increases."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.catalizador",
+      "conceptId": "es-c2-catalizador",
+      "word": "catalizador",
+      "vi": "chất xúc tác",
+      "en": "catalyst",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Fue el catalizador del cambio.",
+          "vi": "Là chất xúc tác thay đổi.",
+          "en": "It was the catalyst for change."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.isotopo",
+      "conceptId": "es-c2-isotopo",
+      "word": "isótopo",
+      "vi": "đồng vị",
+      "en": "isotope",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un isótopo radiactivo.",
+          "vi": "Đồng vị phóng xạ.",
+          "en": "A radioactive isotope."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.nebulosa",
+      "conceptId": "es-c2-nebulosa",
+      "word": "nebulosa",
+      "vi": "tinh vân",
+      "en": "nebula",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Fotografiaron la nebulosa.",
+          "vi": "Họ chụp tinh vân.",
+          "en": "They photographed the nebula."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.desentranyar",
+      "conceptId": "es-c2-desentranyar",
+      "word": "desentrañar",
+      "vi": "giải mã tận gốc",
+      "en": "to unravel",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Quieren desentrañar el misterio.",
+          "vi": "Muốn giải mã bí ẩn.",
+          "en": "They want to unravel the mystery."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "desentraño",
+          "desentrañas",
+          "desentraña",
+          "desentrañamos",
+          "desentrañáis",
+          "desentrañan"
+        ],
+        "indefinido": [
+          "desentrañé",
+          "desentrañaste",
+          "desentrañó",
+          "desentrañamos",
+          "desentrañasteis",
+          "desentrañaron"
+        ],
+        "imperfecto": [
+          "desentrañaba",
+          "desentrañabas",
+          "desentrañaba",
+          "desentrañábamos",
+          "desentrañabais",
+          "desentrañaban"
+        ],
+        "perfecto": [
+          "he desentrañado",
+          "has desentrañado",
+          "ha desentrañado",
+          "hemos desentrañado",
+          "habéis desentrañado",
+          "han desentrañado"
+        ],
+        "futuro": [
+          "desentrañaré",
+          "desentrañarás",
+          "desentrañará",
+          "desentrañaremos",
+          "desentrañaréis",
+          "desentrañarán"
+        ],
+        "condicional": [
+          "desentrañaría",
+          "desentrañarías",
+          "desentrañaría",
+          "desentrañaríamos",
+          "desentrañaríais",
+          "desentrañarían"
+        ],
+        "subjuntivo": [
+          "desentrañe",
+          "desentrañes",
+          "desentrañe",
+          "desentrañemos",
+          "desentrañéis",
+          "desentrañen"
+        ],
+        "imperfecto de subjuntivo": [
+          "desentrañara",
+          "desentrañaras",
+          "desentrañara",
+          "desentrañáramos",
+          "desentrañarais",
+          "desentrañaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera desentrañado",
+          "hubieras desentrañado",
+          "hubiera desentrañado",
+          "hubiéramos desentrañado",
+          "hubierais desentrañado",
+          "hubieran desentrañado"
+        ],
+        "condicional compuesto": [
+          "habría desentrañado",
+          "habrías desentrañado",
+          "habría desentrañado",
+          "habríamos desentrañado",
+          "habríais desentrañado",
+          "habrían desentrañado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.incipiente",
+      "conceptId": "es-c2-incipiente",
+      "word": "incipiente",
+      "vi": "mới nhen nhóm",
+      "en": "incipient",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Una industria incipiente.",
+          "vi": "Ngành mới hình thành.",
+          "en": "A fledgling industry."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.fortuito",
+      "conceptId": "es-c2-fortuito",
+      "word": "fortuito",
+      "vi": "tình cờ",
+      "en": "fortuitous",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Fue un hallazgo fortuito.",
+          "vi": "Phát hiện tình cờ.",
+          "en": "It was a chance find."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.acervo",
+      "conceptId": "es-c2-acervo",
+      "word": "acervo",
+      "vi": "kho tàng, vốn tích lũy",
+      "en": "body of heritage",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El acervo científico crece.",
+          "vi": "Kho tri thức khoa học lớn dần.",
+          "en": "The body of knowledge grows."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.precursor",
+      "conceptId": "es-c2-precursor",
+      "word": "precursor",
+      "vi": "người đi trước",
+      "en": "forerunner",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Fue un precursor de la genética.",
+          "vi": "Ông là người mở đường cho di truyền học.",
+          "en": "He was a forerunner of genetics."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.artifice",
+      "conceptId": "es-c2-artifice",
+      "word": "artífice",
+      "vi": "người làm nên",
+      "en": "architect of a success",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Es la artífice del proyecto.",
+          "vi": "Cô là người làm nên dự án.",
+          "en": "She is the architect of the project."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.neofito",
+      "conceptId": "es-c2-neofito",
+      "word": "neófito",
+      "vi": "người mới nhập môn",
+      "en": "novice",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Hasta un neófito lo entiende.",
+          "vi": "Người mới cũng hiểu.",
+          "en": "Even a novice gets it."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.escollo",
+      "conceptId": "es-c2-escollo",
+      "word": "escollo",
+      "vi": "trở ngại ngầm",
+      "en": "stumbling block",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El mayor escollo es el coste.",
+          "vi": "Trở ngại lớn nhất là chi phí.",
+          "en": "The main stumbling block is cost."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.entramado",
+      "conceptId": "es-c2-entramado",
+      "word": "entramado",
+      "vi": "mạng lưới đan xen",
+      "en": "web, framework",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un entramado de causas.",
+          "vi": "Mạng nguyên nhân đan xen.",
+          "en": "A web of causes."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.envergadura",
+      "conceptId": "es-c2-envergadura",
+      "word": "envergadura",
+      "vi": "tầm cỡ",
+      "en": "scale, magnitude",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un estudio de gran envergadura.",
+          "vi": "Nghiên cứu tầm cỡ lớn.",
+          "en": "A large-scale study."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.cumulo",
+      "conceptId": "es-c2-cumulo",
+      "word": "cúmulo",
+      "vi": "chồng chất",
+      "en": "accumulation",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un cúmulo de errores.",
+          "vi": "Một chuỗi lỗi chồng chất.",
+          "en": "A pile-up of errors."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.miriada",
+      "conceptId": "es-c2-miriada",
+      "word": "miríada",
+      "vi": "vô số",
+      "en": "myriad",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Una miríada de partículas.",
+          "vi": "Vô số hạt.",
+          "en": "A myriad of particles."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.indagar",
+      "conceptId": "es-c2-indagar",
+      "word": "indagar",
+      "vi": "dò hỏi, điều tra",
+      "en": "to investigate, probe",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Indagan las causas.",
+          "vi": "Họ đang dò nguyên nhân.",
+          "en": "They are probing the causes."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "indago",
+          "indagas",
+          "indaga",
+          "indagamos",
+          "indagáis",
+          "indagan"
+        ],
+        "indefinido": [
+          "indagué",
+          "indagaste",
+          "indagó",
+          "indagamos",
+          "indagasteis",
+          "indagaron"
+        ],
+        "imperfecto": [
+          "indagaba",
+          "indagabas",
+          "indagaba",
+          "indagábamos",
+          "indagabais",
+          "indagaban"
+        ],
+        "perfecto": [
+          "he indagado",
+          "has indagado",
+          "ha indagado",
+          "hemos indagado",
+          "habéis indagado",
+          "han indagado"
+        ],
+        "futuro": [
+          "indagaré",
+          "indagarás",
+          "indagará",
+          "indagaremos",
+          "indagaréis",
+          "indagarán"
+        ],
+        "condicional": [
+          "indagaría",
+          "indagarías",
+          "indagaría",
+          "indagaríamos",
+          "indagaríais",
+          "indagarían"
+        ],
+        "subjuntivo": [
+          "indague",
+          "indagues",
+          "indague",
+          "indaguemos",
+          "indaguéis",
+          "indaguen"
+        ],
+        "imperfecto de subjuntivo": [
+          "indagara",
+          "indagaras",
+          "indagara",
+          "indagáramos",
+          "indagarais",
+          "indagaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera indagado",
+          "hubieras indagado",
+          "hubiera indagado",
+          "hubiéramos indagado",
+          "hubierais indagado",
+          "hubieran indagado"
+        ],
+        "condicional compuesto": [
+          "habría indagado",
+          "habrías indagado",
+          "habría indagado",
+          "habríamos indagado",
+          "habríais indagado",
+          "habrían indagado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.escudrinyar",
+      "conceptId": "es-c2-escudrinyar",
+      "word": "escudriñar",
+      "vi": "xem xét tỉ mỉ",
+      "en": "to scrutinise",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Escudriñó cada dato.",
+          "vi": "Soi từng số liệu.",
+          "en": "She scrutinised every figure."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "escudriño",
+          "escudriñas",
+          "escudriña",
+          "escudriñamos",
+          "escudriñáis",
+          "escudriñan"
+        ],
+        "indefinido": [
+          "escudriñé",
+          "escudriñaste",
+          "escudriñó",
+          "escudriñamos",
+          "escudriñasteis",
+          "escudriñaron"
+        ],
+        "imperfecto": [
+          "escudriñaba",
+          "escudriñabas",
+          "escudriñaba",
+          "escudriñábamos",
+          "escudriñabais",
+          "escudriñaban"
+        ],
+        "perfecto": [
+          "he escudriñado",
+          "has escudriñado",
+          "ha escudriñado",
+          "hemos escudriñado",
+          "habéis escudriñado",
+          "han escudriñado"
+        ],
+        "futuro": [
+          "escudriñaré",
+          "escudriñarás",
+          "escudriñará",
+          "escudriñaremos",
+          "escudriñaréis",
+          "escudriñarán"
+        ],
+        "condicional": [
+          "escudriñaría",
+          "escudriñarías",
+          "escudriñaría",
+          "escudriñaríamos",
+          "escudriñaríais",
+          "escudriñarían"
+        ],
+        "subjuntivo": [
+          "escudriñe",
+          "escudriñes",
+          "escudriñe",
+          "escudriñemos",
+          "escudriñéis",
+          "escudriñen"
+        ],
+        "imperfecto de subjuntivo": [
+          "escudriñara",
+          "escudriñaras",
+          "escudriñara",
+          "escudriñáramos",
+          "escudriñarais",
+          "escudriñaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera escudriñado",
+          "hubieras escudriñado",
+          "hubiera escudriñado",
+          "hubiéramos escudriñado",
+          "hubierais escudriñado",
+          "hubieran escudriñado"
+        ],
+        "condicional compuesto": [
+          "habría escudriñado",
+          "habrías escudriñado",
+          "habría escudriñado",
+          "habríamos escudriñado",
+          "habríais escudriñado",
+          "habrían escudriñado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.entranyar",
+      "conceptId": "es-c2-entranyar",
+      "word": "entrañar",
+      "vi": "hàm chứa",
+      "en": "to entail",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El ensayo entraña riesgos.",
+          "vi": "Thử nghiệm hàm chứa rủi ro.",
+          "en": "The trial entails risks."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "entraño",
+          "entrañas",
+          "entraña",
+          "entrañamos",
+          "entrañáis",
+          "entrañan"
+        ],
+        "indefinido": [
+          "entrañé",
+          "entrañaste",
+          "entrañó",
+          "entrañamos",
+          "entrañasteis",
+          "entrañaron"
+        ],
+        "imperfecto": [
+          "entrañaba",
+          "entrañabas",
+          "entrañaba",
+          "entrañábamos",
+          "entrañabais",
+          "entrañaban"
+        ],
+        "perfecto": [
+          "he entrañado",
+          "has entrañado",
+          "ha entrañado",
+          "hemos entrañado",
+          "habéis entrañado",
+          "han entrañado"
+        ],
+        "futuro": [
+          "entrañaré",
+          "entrañarás",
+          "entrañará",
+          "entrañaremos",
+          "entrañaréis",
+          "entrañarán"
+        ],
+        "condicional": [
+          "entrañaría",
+          "entrañarías",
+          "entrañaría",
+          "entrañaríamos",
+          "entrañaríais",
+          "entrañarían"
+        ],
+        "subjuntivo": [
+          "entrañe",
+          "entrañes",
+          "entrañe",
+          "entrañemos",
+          "entrañéis",
+          "entrañen"
+        ],
+        "imperfecto de subjuntivo": [
+          "entrañara",
+          "entrañaras",
+          "entrañara",
+          "entrañáramos",
+          "entrañarais",
+          "entrañaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera entrañado",
+          "hubieras entrañado",
+          "hubiera entrañado",
+          "hubiéramos entrañado",
+          "hubierais entrañado",
+          "hubieran entrañado"
+        ],
+        "condicional compuesto": [
+          "habría entrañado",
+          "habrías entrañado",
+          "habría entrañado",
+          "habríamos entrañado",
+          "habríais entrañado",
+          "habrían entrañado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.latente",
+      "conceptId": "es-c2-latente",
+      "word": "latente",
+      "vi": "tiềm ẩn",
+      "en": "latent",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un peligro latente.",
+          "vi": "Mối nguy tiềm ẩn.",
+          "en": "A latent danger."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.palmario",
+      "conceptId": "es-c2-palmario",
+      "word": "palmario",
+      "vi": "rành rành",
+      "en": "glaringly obvious",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Es un error palmario.",
+          "vi": "Lỗi rành rành.",
+          "en": "It is a glaring error."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.certero",
+      "conceptId": "es-c2-certero",
+      "word": "certero",
+      "vi": "chính xác, trúng đích",
+      "en": "accurate, well-aimed",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un diagnóstico certero.",
+          "vi": "Chẩn đoán trúng.",
+          "en": "An accurate diagnosis."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.novedoso",
+      "conceptId": "zh-xinying",
+      "word": "novedoso",
+      "vi": "mới mẻ",
+      "en": "novel",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un método novedoso.",
+          "vi": "Phương pháp mới.",
+          "en": "A novel method."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c2.g.de-infinitivo-cond",
+      "title": {
+        "vi": "Điều kiện: de + infinitivo (trang trọng)",
+        "en": "Conditional de + infinitive"
+      },
+      "pattern": "de + (haber) + inf., condicional",
+      "explain": {
+        "vi": "Thay cho mệnh đề \"si\".",
+        "en": "Replaces a \"si\" clause."
+      },
+      "examples": [
+        {
+          "text": "De confirmarse el hallazgo, cambiaría todo.",
+          "vi": "Nếu phát hiện được xác nhận, mọi thứ sẽ đổi.",
+          "en": "If the finding is confirmed, everything would change."
+        },
+        {
+          "text": "De haberlo sabido, habríamos repetido la prueba.",
+          "vi": "Biết thế đã làm lại thí nghiệm.",
+          "en": "Had we known, we would have rerun the test."
+        },
+        {
+          "text": "De ser cierto, habrá que revisar la teoría.",
+          "vi": "Nếu đúng thì phải xem lại lý thuyết.",
+          "en": "If true, the theory must be revised."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "De",
+          "after": "los datos, publicaríamos.",
+          "answer": "confirmarse",
+          "options": [
+            "confirmarse",
+            "se confirman",
+            "confirmados"
+          ],
+          "vi": "Nếu dữ liệu được xác nhận sẽ công bố.",
+          "en": "If the data hold, we would publish."
+        },
+        {
+          "type": "cloze",
+          "before": "De",
+          "after": "tenido fondos, habríamos seguido.",
+          "answer": "haber",
+          "options": [
+            "haber",
+            "habido",
+            "había"
+          ],
+          "vi": "Có kinh phí thì đã làm tiếp.",
+          "en": "With funds we would have continued."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "no mediar un error, la hipótesis es válida.",
+          "answer": "De",
+          "options": [
+            "De",
+            "Si",
+            "Por"
+          ],
+          "vi": "Nếu không có sai sót, giả thuyết đúng.",
+          "en": "Barring error, the hypothesis holds."
+        },
+        {
+          "type": "order",
+          "text": "De repetirse el resultado habría que investigarlo.",
+          "vi": "Nếu kết quả lặp lại thì phải nghiên cứu.",
+          "en": "Should the result recur, it ought to be studied."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.g.toda-vez-que",
+      "title": {
+        "vi": "Bởi lẽ: toda vez que",
+        "en": "Inasmuch as"
+      },
+      "pattern": "hecho + toda vez que + indicativo",
+      "explain": {
+        "vi": "Nguyên nhân, rất trang trọng.",
+        "en": "A very formal \"since\"."
+      },
+      "examples": [
+        {
+          "text": "Se descartó la muestra, toda vez que estaba contaminada.",
+          "vi": "Mẫu bị loại vì đã nhiễm bẩn.",
+          "en": "The sample was discarded as it was contaminated."
+        },
+        {
+          "text": "No cabe extrapolar, toda vez que el grupo es pequeño.",
+          "vi": "Không thể ngoại suy vì nhóm nhỏ.",
+          "en": "No extrapolation, since the group is small."
+        },
+        {
+          "text": "Conviene repetirlo, toda vez que hay dudas.",
+          "vi": "Nên lặp lại vì còn nghi ngờ.",
+          "en": "It should be repeated, as doubts remain."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Se anuló,",
+          "after": "faltaban datos.",
+          "answer": "toda vez que",
+          "options": [
+            "toda vez que",
+            "cada vez que",
+            "tal vez que"
+          ],
+          "vi": "Bị hủy vì thiếu dữ liệu.",
+          "en": "It was voided as data were missing."
+        },
+        {
+          "type": "cloze",
+          "before": "No es fiable, toda vez que",
+          "after": "sesgo.",
+          "answer": "hay",
+          "options": [
+            "hay",
+            "haya",
+            "hubiera de"
+          ],
+          "vi": "Không đáng tin vì có thiên lệch.",
+          "en": "It is unreliable, there being bias."
+        },
+        {
+          "type": "cloze",
+          "before": "Toda",
+          "after": "que no se probó, sigue siendo conjetura.",
+          "answer": "vez",
+          "options": [
+            "vez",
+            "voz",
+            "veces"
+          ],
+          "vi": "Chưa chứng minh nên vẫn là phỏng đoán.",
+          "en": "Not proven, it remains conjecture."
+        },
+        {
+          "type": "order",
+          "text": "El plan se suspende toda vez que no hay fondos.",
+          "vi": "Hoãn kế hoạch vì không có kinh phí.",
+          "en": "The plan is halted as funds are lacking."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.g.caso-de",
+      "title": {
+        "vi": "Trong trường hợp: en caso de que / caso de",
+        "en": "In the event of"
+      },
+      "pattern": "(en) caso de (que) + subj. / sust.",
+      "explain": {
+        "vi": "Điều kiện giả định.",
+        "en": "Hypothetical condition."
+      },
+      "examples": [
+        {
+          "text": "En caso de que falle, activen el plan.",
+          "vi": "Nếu hỏng, kích hoạt phương án.",
+          "en": "Should it fail, activate the plan."
+        },
+        {
+          "text": "Caso de haber dudas, consulten.",
+          "vi": "Nếu có nghi ngờ, hãy hỏi.",
+          "en": "In case of doubt, ask."
+        },
+        {
+          "text": "En caso de contagio, aíslen la zona.",
+          "vi": "Nếu lây nhiễm, cách ly khu vực.",
+          "en": "In case of contagion, isolate the area."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "En caso de que",
+          "after": "un problema, avise.",
+          "answer": "surja",
+          "options": [
+            "surge",
+            "surja",
+            "surgirá"
+          ],
+          "vi": "Có sự cố thì báo.",
+          "en": "Should a problem arise, tell us."
+        },
+        {
+          "type": "cloze",
+          "before": "En caso",
+          "after": "incendio, no use el ascensor.",
+          "answer": "de",
+          "options": [
+            "de",
+            "a",
+            "que"
+          ],
+          "vi": "Khi cháy đừng dùng thang máy.",
+          "en": "In a fire, do not use the lift."
+        },
+        {
+          "type": "cloze",
+          "before": "Caso de que no",
+          "after": ", cancelaríamos.",
+          "answer": "vinieran",
+          "options": [
+            "vengan a",
+            "vinieran",
+            "vienen"
+          ],
+          "vi": "Nếu họ không đến thì hủy.",
+          "en": "If they did not come, we would cancel."
+        },
+        {
+          "type": "order",
+          "text": "En caso de que haya error se repetirá la prueba.",
+          "vi": "Nếu sai sẽ làm lại.",
+          "en": "If there is an error the test will be repeated."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c2.r.hallazgo",
+      "title": {
+        "vi": "Phát hiện tình cờ",
+        "en": "A chance discovery"
+      },
+      "lines": [
+        {
+          "text": "El hallazgo fue fortuito: una placa olvidada mostró algo que nadie esperaba.",
+          "vi": "Phát hiện tình cờ: một đĩa cấy bị quên cho thấy điều không ai ngờ.",
+          "en": "The find was accidental: a forgotten dish showed something no one expected."
+        },
+        {
+          "text": "Al principio la directora lo tomó por un error, pues los indicios eran débiles.",
+          "vi": "Ban đầu giám đốc tưởng lỗi vì dấu hiệu yếu.",
+          "en": "At first the director took it for an error, the signs being faint."
+        },
+        {
+          "text": "Tras un análisis exhaustivo, dos equipos independientes lo corroboraron.",
+          "vi": "Sau phân tích kỹ, hai nhóm độc lập chứng thực.",
+          "en": "After exhaustive analysis, two independent teams corroborated it."
+        },
+        {
+          "text": "De confirmarse a gran escala, cambiaría el paradigma de toda una disciplina.",
+          "vi": "Nếu đúng ở quy mô lớn, hệ hình cả ngành sẽ đổi.",
+          "en": "If confirmed at scale, it would shift a whole field's paradigm."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Ban đầu người ta nghĩ đó là gì?",
+            "en": "What was it taken for at first?"
+          },
+          "options": [
+            {
+              "vi": "Một lỗi",
+              "en": "An error"
+            },
+            {
+              "vi": "Phát minh lớn",
+              "en": "A breakthrough"
+            },
+            {
+              "vi": "Trò đùa",
+              "en": "A joke"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Ai chứng thực?",
+            "en": "Who corroborated it?"
+          },
+          "options": [
+            {
+              "vi": "Hai nhóm độc lập",
+              "en": "Two independent teams"
+            },
+            {
+              "vi": "Chính giám đốc",
+              "en": "The director alone"
+            },
+            {
+              "vi": "Chưa ai",
+              "en": "No one"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

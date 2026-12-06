@@ -1,0 +1,1544 @@
+{
+  "id": "es.c2.u02",
+  "lang": "es",
+  "level": "C2",
+  "unit": 2,
+  "title": {
+    "vi": "Luật pháp và công chứng",
+    "en": "Law and formal documents"
+  },
+  "words": [
+    {
+      "id": "es.c2.sobreseimiento",
+      "conceptId": "es-c2-sobreseimiento",
+      "word": "sobreseimiento",
+      "vi": "đình chỉ vụ án",
+      "en": "dismissal of a case",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Pidieron el sobreseimiento.",
+          "vi": "Họ xin đình chỉ vụ án.",
+          "en": "They asked for dismissal."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.usufructo",
+      "conceptId": "es-c2-usufructo",
+      "word": "usufructo",
+      "vi": "quyền hưởng dụng",
+      "en": "usufruct",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Conserva el usufructo de la casa.",
+          "vi": "Bà giữ quyền hưởng dụng ngôi nhà.",
+          "en": "She keeps the use of the house."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.albacea",
+      "conceptId": "es-c2-albacea",
+      "word": "albacea",
+      "vi": "người thi hành di chúc",
+      "en": "executor",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Nombró albacea a su sobrino.",
+          "vi": "Cử cháu làm người thi hành di chúc.",
+          "en": "He named his nephew executor."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.causante",
+      "conceptId": "es-c2-causante",
+      "word": "causante",
+      "vi": "người để lại di sản",
+      "en": "deceased testator",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La voluntad del causante.",
+          "vi": "Ý nguyện người để di sản.",
+          "en": "The testator's wishes."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.fedatario",
+      "conceptId": "es-c2-fedatario",
+      "word": "fedatario",
+      "vi": "người chứng thực",
+      "en": "certifying official",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Firmó ante un fedatario.",
+          "vi": "Ký trước người chứng thực.",
+          "en": "He signed before a certifying official."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.exhorto",
+      "conceptId": "es-c2-exhorto",
+      "word": "exhorto",
+      "vi": "ủy thác tư pháp",
+      "en": "letter rogatory",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El juzgado envió un exhorto.",
+          "vi": "Tòa gửi ủy thác tư pháp.",
+          "en": "The court sent letters rogatory."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.cohecho",
+      "conceptId": "es-c2-cohecho",
+      "word": "cohecho",
+      "vi": "tội hối lộ",
+      "en": "bribery",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Lo acusan de cohecho.",
+          "vi": "Ông bị cáo buộc hối lộ.",
+          "en": "He is accused of bribery."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.prevaricacion",
+      "conceptId": "es-c2-prevaricacion",
+      "word": "prevaricación",
+      "vi": "cố ý xử sai, lạm quyền",
+      "en": "abuse of office",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Condenado por prevaricación.",
+          "vi": "Bị kết tội lạm quyền.",
+          "en": "Convicted of abuse of office."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c2.malversacion",
+      "conceptId": "es-c2-malversacion",
+      "word": "malversación",
+      "vi": "biển thủ công quỹ",
+      "en": "embezzlement",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un caso de malversación.",
+          "vi": "Vụ biển thủ công quỹ.",
+          "en": "A case of embezzlement."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c2.dolo",
+      "conceptId": "es-c2-dolo",
+      "word": "dolo",
+      "vi": "sự cố ý phạm lỗi",
+      "en": "malicious intent",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "No hubo dolo.",
+          "vi": "Không có sự cố ý.",
+          "en": "There was no malice."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.eximente",
+      "conceptId": "es-c2-eximente",
+      "word": "eximente",
+      "vi": "tình tiết miễn trách",
+      "en": "exonerating circumstance",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Alegó una eximente.",
+          "vi": "Viện tình tiết miễn trách.",
+          "en": "He pleaded an exonerating circumstance."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c2.laudo",
+      "conceptId": "es-c2-laudo",
+      "word": "laudo",
+      "vi": "phán quyết trọng tài",
+      "en": "arbitration award",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Acataron el laudo.",
+          "vi": "Họ chấp hành phán quyết trọng tài.",
+          "en": "They abided by the award."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.incoar",
+      "conceptId": "es-c2-incoar",
+      "word": "incoar",
+      "vi": "khởi tố, mở thủ tục",
+      "en": "to initiate proceedings",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Van a incoar un expediente.",
+          "vi": "Sẽ mở hồ sơ xử lý.",
+          "en": "They will open proceedings."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "incoo",
+          "incoas",
+          "incoa",
+          "incoamos",
+          "incoáis",
+          "incoan"
+        ],
+        "indefinido": [
+          "incoé",
+          "incoaste",
+          "incoó",
+          "incoamos",
+          "incoasteis",
+          "incoaron"
+        ],
+        "imperfecto": [
+          "incoaba",
+          "incoabas",
+          "incoaba",
+          "incoábamos",
+          "incoabais",
+          "incoaban"
+        ],
+        "perfecto": [
+          "he incoado",
+          "has incoado",
+          "ha incoado",
+          "hemos incoado",
+          "habéis incoado",
+          "han incoado"
+        ],
+        "futuro": [
+          "incoaré",
+          "incoarás",
+          "incoará",
+          "incoaremos",
+          "incoaréis",
+          "incoarán"
+        ],
+        "condicional": [
+          "incoaría",
+          "incoarías",
+          "incoaría",
+          "incoaríamos",
+          "incoaríais",
+          "incoarían"
+        ],
+        "subjuntivo": [
+          "incoe",
+          "incoes",
+          "incoe",
+          "incoemos",
+          "incoéis",
+          "incoen"
+        ],
+        "imperfecto de subjuntivo": [
+          "incoara",
+          "incoaras",
+          "incoara",
+          "incoáramos",
+          "incoarais",
+          "incoaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera incoado",
+          "hubieras incoado",
+          "hubiera incoado",
+          "hubiéramos incoado",
+          "hubierais incoado",
+          "hubieran incoado"
+        ],
+        "condicional compuesto": [
+          "habría incoado",
+          "habrías incoado",
+          "habría incoado",
+          "habríamos incoado",
+          "habríais incoado",
+          "habrían incoado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.impugnar",
+      "conceptId": "es-c2-impugnar",
+      "word": "impugnar",
+      "vi": "khiếu nại, phản đối",
+      "en": "to challenge legally",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Impugnaron el testamento.",
+          "vi": "Họ phản đối di chúc.",
+          "en": "They contested the will."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "impugno",
+          "impugnas",
+          "impugna",
+          "impugnamos",
+          "impugnáis",
+          "impugnan"
+        ],
+        "indefinido": [
+          "impugné",
+          "impugnaste",
+          "impugnó",
+          "impugnamos",
+          "impugnasteis",
+          "impugnaron"
+        ],
+        "imperfecto": [
+          "impugnaba",
+          "impugnabas",
+          "impugnaba",
+          "impugnábamos",
+          "impugnabais",
+          "impugnaban"
+        ],
+        "perfecto": [
+          "he impugnado",
+          "has impugnado",
+          "ha impugnado",
+          "hemos impugnado",
+          "habéis impugnado",
+          "han impugnado"
+        ],
+        "futuro": [
+          "impugnaré",
+          "impugnarás",
+          "impugnará",
+          "impugnaremos",
+          "impugnaréis",
+          "impugnarán"
+        ],
+        "condicional": [
+          "impugnaría",
+          "impugnarías",
+          "impugnaría",
+          "impugnaríamos",
+          "impugnaríais",
+          "impugnarían"
+        ],
+        "subjuntivo": [
+          "impugne",
+          "impugnes",
+          "impugne",
+          "impugnemos",
+          "impugnéis",
+          "impugnen"
+        ],
+        "imperfecto de subjuntivo": [
+          "impugnara",
+          "impugnaras",
+          "impugnara",
+          "impugnáramos",
+          "impugnarais",
+          "impugnaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera impugnado",
+          "hubieras impugnado",
+          "hubiera impugnado",
+          "hubiéramos impugnado",
+          "hubierais impugnado",
+          "hubieran impugnado"
+        ],
+        "condicional compuesto": [
+          "habría impugnado",
+          "habrías impugnado",
+          "habría impugnado",
+          "habríamos impugnado",
+          "habríais impugnado",
+          "habrían impugnado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.prescribir",
+      "conceptId": "es-c2-prescribir",
+      "word": "prescribir",
+      "vi": "hết thời hiệu",
+      "en": "to expire by limitation",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El delito ya ha prescrito.",
+          "vi": "Tội đã hết thời hiệu.",
+          "en": "The offence is now time-barred."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "prescribo",
+          "prescribes",
+          "prescribe",
+          "prescribimos",
+          "prescribís",
+          "prescriben"
+        ],
+        "indefinido": [
+          "prescribí",
+          "prescribiste",
+          "prescribió",
+          "prescribimos",
+          "prescribisteis",
+          "prescribieron"
+        ],
+        "imperfecto": [
+          "prescribía",
+          "prescribías",
+          "prescribía",
+          "prescribíamos",
+          "prescribíais",
+          "prescribían"
+        ],
+        "perfecto": [
+          "he prescribido",
+          "has prescribido",
+          "ha prescribido",
+          "hemos prescribido",
+          "habéis prescribido",
+          "han prescribido"
+        ],
+        "futuro": [
+          "prescribiré",
+          "prescribirás",
+          "prescribirá",
+          "prescribiremos",
+          "prescribiréis",
+          "prescribirán"
+        ],
+        "condicional": [
+          "prescribiría",
+          "prescribirías",
+          "prescribiría",
+          "prescribiríamos",
+          "prescribiríais",
+          "prescribirían"
+        ],
+        "subjuntivo": [
+          "prescriba",
+          "prescribas",
+          "prescriba",
+          "prescribamos",
+          "prescribáis",
+          "prescriban"
+        ],
+        "imperfecto de subjuntivo": [
+          "prescribiera",
+          "prescribieras",
+          "prescribiera",
+          "prescribiéramos",
+          "prescribierais",
+          "prescribieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera prescribido",
+          "hubieras prescribido",
+          "hubiera prescribido",
+          "hubiéramos prescribido",
+          "hubierais prescribido",
+          "hubieran prescribido"
+        ],
+        "condicional compuesto": [
+          "habría prescribido",
+          "habrías prescribido",
+          "habría prescribido",
+          "habríamos prescribido",
+          "habríais prescribido",
+          "habrían prescribido"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.conculcar",
+      "conceptId": "es-c2-conculcar",
+      "word": "conculcar",
+      "vi": "xâm phạm (quyền)",
+      "en": "to infringe rights",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Se conculcaron sus derechos.",
+          "vi": "Quyền của anh bị xâm phạm.",
+          "en": "His rights were infringed."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "conculco",
+          "conculcas",
+          "conculca",
+          "conculcamos",
+          "conculcáis",
+          "conculcan"
+        ],
+        "indefinido": [
+          "conculqué",
+          "conculcaste",
+          "conculcó",
+          "conculcamos",
+          "conculcasteis",
+          "conculcaron"
+        ],
+        "imperfecto": [
+          "conculcaba",
+          "conculcabas",
+          "conculcaba",
+          "conculcábamos",
+          "conculcabais",
+          "conculcaban"
+        ],
+        "perfecto": [
+          "he conculcado",
+          "has conculcado",
+          "ha conculcado",
+          "hemos conculcado",
+          "habéis conculcado",
+          "han conculcado"
+        ],
+        "futuro": [
+          "conculcaré",
+          "conculcarás",
+          "conculcará",
+          "conculcaremos",
+          "conculcaréis",
+          "conculcarán"
+        ],
+        "condicional": [
+          "conculcaría",
+          "conculcarías",
+          "conculcaría",
+          "conculcaríamos",
+          "conculcaríais",
+          "conculcarían"
+        ],
+        "subjuntivo": [
+          "conculque",
+          "conculques",
+          "conculque",
+          "conculquemos",
+          "conculquéis",
+          "conculquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "conculcara",
+          "conculcaras",
+          "conculcara",
+          "conculcáramos",
+          "conculcarais",
+          "conculcaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera conculcado",
+          "hubieras conculcado",
+          "hubiera conculcado",
+          "hubiéramos conculcado",
+          "hubierais conculcado",
+          "hubieran conculcado"
+        ],
+        "condicional compuesto": [
+          "habría conculcado",
+          "habrías conculcado",
+          "habría conculcado",
+          "habríamos conculcado",
+          "habríais conculcado",
+          "habrían conculcado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.resarcir",
+      "conceptId": "zh-peichang",
+      "word": "resarcir",
+      "vi": "bồi hoàn",
+      "en": "to compensate",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Deben resarcir los daños.",
+          "vi": "Phải bồi hoàn thiệt hại.",
+          "en": "They must make good the damage."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "resarzo",
+          "resarces",
+          "resarce",
+          "resarcimos",
+          "resarcís",
+          "resarcen"
+        ],
+        "indefinido": [
+          "resarcí",
+          "resarciste",
+          "resarció",
+          "resarcimos",
+          "resarcisteis",
+          "resarcieron"
+        ],
+        "imperfecto": [
+          "resarcía",
+          "resarcías",
+          "resarcía",
+          "resarcíamos",
+          "resarcíais",
+          "resarcían"
+        ],
+        "perfecto": [
+          "he resarcido",
+          "has resarcido",
+          "ha resarcido",
+          "hemos resarcido",
+          "habéis resarcido",
+          "han resarcido"
+        ],
+        "futuro": [
+          "resarciré",
+          "resarcirás",
+          "resarcirá",
+          "resarciremos",
+          "resarciréis",
+          "resarcirán"
+        ],
+        "condicional": [
+          "resarciría",
+          "resarcirías",
+          "resarciría",
+          "resarciríamos",
+          "resarciríais",
+          "resarcirían"
+        ],
+        "subjuntivo": [
+          "resarza",
+          "resarzas",
+          "resarza",
+          "resarzamos",
+          "resarzáis",
+          "resarzan"
+        ],
+        "imperfecto de subjuntivo": [
+          "resarciera",
+          "resarcieras",
+          "resarciera",
+          "resarciéramos",
+          "resarcierais",
+          "resarcieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera resarcido",
+          "hubieras resarcido",
+          "hubiera resarcido",
+          "hubiéramos resarcido",
+          "hubierais resarcido",
+          "hubieran resarcido"
+        ],
+        "condicional compuesto": [
+          "habría resarcido",
+          "habrías resarcido",
+          "habría resarcido",
+          "habríamos resarcido",
+          "habríais resarcido",
+          "habrían resarcido"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.fallecido",
+      "conceptId": "es-c2-fallecido",
+      "word": "fallecido",
+      "vi": "người đã mất",
+      "en": "deceased",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Los bienes del tío fallecido.",
+          "vi": "Tài sản người chú quá cố.",
+          "en": "The late uncle's property."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.fraudulento",
+      "conceptId": "es-c2-fraudulento",
+      "word": "fraudulento",
+      "vi": "gian lận",
+      "en": "fraudulent",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Una venta fraudulenta.",
+          "vi": "Vụ mua bán gian lận.",
+          "en": "A fraudulent sale."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.inapelable",
+      "conceptId": "es-c2-inapelable",
+      "word": "inapelable",
+      "vi": "không thể kháng cáo",
+      "en": "unappealable",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La decisión es inapelable.",
+          "vi": "Quyết định là chung thẩm.",
+          "en": "The decision is final."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.leonino",
+      "conceptId": "es-c2-leonino",
+      "word": "leonino",
+      "vi": "bất công một chiều",
+      "en": "grossly unfair (contract)",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un contrato leonino.",
+          "vi": "Hợp đồng ép người.",
+          "en": "A grossly unfair contract."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.supletorio",
+      "conceptId": "es-c2-supletorio",
+      "word": "supletorio",
+      "vi": "bổ khuyết, dự phòng",
+      "en": "supplementary",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Se aplica como norma supletoria.",
+          "vi": "Áp dụng như quy định bổ khuyết.",
+          "en": "It applies as a fallback rule."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.apoderado",
+      "conceptId": "es-c2-apoderado",
+      "word": "apoderado",
+      "vi": "người được ủy quyền",
+      "en": "authorised representative",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Firmó su apoderado.",
+          "vi": "Người được ủy quyền ký.",
+          "en": "His representative signed."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.legatario",
+      "conceptId": "es-c2-legatario",
+      "word": "legatario",
+      "vi": "người được tặng theo di chúc",
+      "en": "legatee",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El legatario recibe un cuadro.",
+          "vi": "Người thụ hưởng nhận bức tranh.",
+          "en": "The legatee receives a painting."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.emplazamiento",
+      "conceptId": "es-c2-emplazamiento",
+      "word": "emplazamiento",
+      "vi": "giấy triệu tập; vị trí",
+      "en": "summons; location",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Recibió un emplazamiento judicial.",
+          "vi": "Nhận giấy triệu tập của tòa.",
+          "en": "He received a court summons."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.apercibimiento",
+      "conceptId": "es-c2-apercibimiento",
+      "word": "apercibimiento",
+      "vi": "lời cảnh cáo chính thức",
+      "en": "formal warning",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Se le citó bajo apercibimiento.",
+          "vi": "Bị gọi kèm cảnh cáo.",
+          "en": "He was summoned under warning."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.desacato",
+      "conceptId": "es-c2-desacato",
+      "word": "desacato",
+      "vi": "tội coi thường tòa",
+      "en": "contempt of court",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Fue acusado de desacato.",
+          "vi": "Bị cáo buộc coi thường tòa.",
+          "en": "He was charged with contempt."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.perjurio",
+      "conceptId": "es-c2-perjurio",
+      "word": "perjurio",
+      "vi": "tội khai man",
+      "en": "perjury",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Mentir ahí es perjurio.",
+          "vi": "Nói dối ở đó là khai man.",
+          "en": "Lying there is perjury."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.enajenar",
+      "conceptId": "es-c2-enajenar",
+      "word": "enajenar",
+      "vi": "chuyển nhượng (tài sản)",
+      "en": "to dispose of property",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "No puede enajenar la finca.",
+          "vi": "Không được chuyển nhượng thửa đất.",
+          "en": "He cannot sell off the estate."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "enajeno",
+          "enajenas",
+          "enajena",
+          "enajenamos",
+          "enajenáis",
+          "enajenan"
+        ],
+        "indefinido": [
+          "enajené",
+          "enajenaste",
+          "enajenó",
+          "enajenamos",
+          "enajenasteis",
+          "enajenaron"
+        ],
+        "imperfecto": [
+          "enajenaba",
+          "enajenabas",
+          "enajenaba",
+          "enajenábamos",
+          "enajenabais",
+          "enajenaban"
+        ],
+        "perfecto": [
+          "he enajenado",
+          "has enajenado",
+          "ha enajenado",
+          "hemos enajenado",
+          "habéis enajenado",
+          "han enajenado"
+        ],
+        "futuro": [
+          "enajenaré",
+          "enajenarás",
+          "enajenará",
+          "enajenaremos",
+          "enajenaréis",
+          "enajenarán"
+        ],
+        "condicional": [
+          "enajenaría",
+          "enajenarías",
+          "enajenaría",
+          "enajenaríamos",
+          "enajenaríais",
+          "enajenarían"
+        ],
+        "subjuntivo": [
+          "enajene",
+          "enajenes",
+          "enajene",
+          "enajenemos",
+          "enajenéis",
+          "enajenen"
+        ],
+        "imperfecto de subjuntivo": [
+          "enajenara",
+          "enajenaras",
+          "enajenara",
+          "enajenáramos",
+          "enajenarais",
+          "enajenaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera enajenado",
+          "hubieras enajenado",
+          "hubiera enajenado",
+          "hubiéramos enajenado",
+          "hubierais enajenado",
+          "hubieran enajenado"
+        ],
+        "condicional compuesto": [
+          "habría enajenado",
+          "habrías enajenado",
+          "habría enajenado",
+          "habríamos enajenado",
+          "habríais enajenado",
+          "habrían enajenado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.imputar",
+      "conceptId": "es-c2-imputar",
+      "word": "imputar",
+      "vi": "quy tội",
+      "en": "to charge, impute",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Le imputan un fraude.",
+          "vi": "Bị quy tội gian lận.",
+          "en": "He is charged with fraud."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "imputo",
+          "imputas",
+          "imputa",
+          "imputamos",
+          "imputáis",
+          "imputan"
+        ],
+        "indefinido": [
+          "imputé",
+          "imputaste",
+          "imputó",
+          "imputamos",
+          "imputasteis",
+          "imputaron"
+        ],
+        "imperfecto": [
+          "imputaba",
+          "imputabas",
+          "imputaba",
+          "imputábamos",
+          "imputabais",
+          "imputaban"
+        ],
+        "perfecto": [
+          "he imputado",
+          "has imputado",
+          "ha imputado",
+          "hemos imputado",
+          "habéis imputado",
+          "han imputado"
+        ],
+        "futuro": [
+          "imputaré",
+          "imputarás",
+          "imputará",
+          "imputaremos",
+          "imputaréis",
+          "imputarán"
+        ],
+        "condicional": [
+          "imputaría",
+          "imputarías",
+          "imputaría",
+          "imputaríamos",
+          "imputaríais",
+          "imputarían"
+        ],
+        "subjuntivo": [
+          "impute",
+          "imputes",
+          "impute",
+          "imputemos",
+          "imputéis",
+          "imputen"
+        ],
+        "imperfecto de subjuntivo": [
+          "imputara",
+          "imputaras",
+          "imputara",
+          "imputáramos",
+          "imputarais",
+          "imputaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera imputado",
+          "hubieras imputado",
+          "hubiera imputado",
+          "hubiéramos imputado",
+          "hubierais imputado",
+          "hubieran imputado"
+        ],
+        "condicional compuesto": [
+          "habría imputado",
+          "habrías imputado",
+          "habría imputado",
+          "habríamos imputado",
+          "habríais imputado",
+          "habrían imputado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.desahuciar",
+      "conceptId": "es-c2-desahuciar",
+      "word": "desahuciar",
+      "vi": "trục xuất khỏi nhà thuê",
+      "en": "to evict",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Quieren desahuciar a la familia.",
+          "vi": "Họ muốn đuổi gia đình ra khỏi nhà.",
+          "en": "They want to evict the family."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "desahucio",
+          "desahucias",
+          "desahucia",
+          "desahuciamos",
+          "desahuciáis",
+          "desahucian"
+        ],
+        "indefinido": [
+          "desahucié",
+          "desahuciaste",
+          "desahució",
+          "desahuciamos",
+          "desahuciasteis",
+          "desahuciaron"
+        ],
+        "imperfecto": [
+          "desahuciaba",
+          "desahuciabas",
+          "desahuciaba",
+          "desahuciábamos",
+          "desahuciabais",
+          "desahuciaban"
+        ],
+        "perfecto": [
+          "he desahuciado",
+          "has desahuciado",
+          "ha desahuciado",
+          "hemos desahuciado",
+          "habéis desahuciado",
+          "han desahuciado"
+        ],
+        "futuro": [
+          "desahuciaré",
+          "desahuciarás",
+          "desahuciará",
+          "desahuciaremos",
+          "desahuciaréis",
+          "desahuciarán"
+        ],
+        "condicional": [
+          "desahuciaría",
+          "desahuciarías",
+          "desahuciaría",
+          "desahuciaríamos",
+          "desahuciaríais",
+          "desahuciarían"
+        ],
+        "subjuntivo": [
+          "desahucie",
+          "desahucies",
+          "desahucie",
+          "desahuciemos",
+          "desahuciéis",
+          "desahucien"
+        ],
+        "imperfecto de subjuntivo": [
+          "desahuciara",
+          "desahuciaras",
+          "desahuciara",
+          "desahuciáramos",
+          "desahuciarais",
+          "desahuciaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera desahuciado",
+          "hubieras desahuciado",
+          "hubiera desahuciado",
+          "hubiéramos desahuciado",
+          "hubierais desahuciado",
+          "hubieran desahuciado"
+        ],
+        "condicional compuesto": [
+          "habría desahuciado",
+          "habrías desahuciado",
+          "habría desahuciado",
+          "habríamos desahuciado",
+          "habríais desahuciado",
+          "habrían desahuciado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.preceptivo",
+      "conceptId": "es-c2-preceptivo",
+      "word": "preceptivo",
+      "vi": "bắt buộc theo luật",
+      "en": "mandatory",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El informe es preceptivo.",
+          "vi": "Báo cáo là bắt buộc.",
+          "en": "The report is mandatory."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c2.g.habida-cuenta",
+      "title": {
+        "vi": "Xét rằng: habida cuenta de",
+        "en": "Bearing in mind"
+      },
+      "pattern": "habida cuenta de (que) + sust. / indicativo",
+      "explain": {
+        "vi": "Văn bản trang trọng, nghĩa như \"teniendo en cuenta\".",
+        "en": "Formal for \"bearing in mind\"."
+      },
+      "examples": [
+        {
+          "text": "Habida cuenta de las pruebas, procede archivar.",
+          "vi": "Xét chứng cứ, nên đình chỉ.",
+          "en": "Given the evidence, the case should be shelved."
+        },
+        {
+          "text": "Habida cuenta de que no compareció, se resolvió sin él.",
+          "vi": "Xét rằng ông không ra tòa, đã xử vắng mặt.",
+          "en": "Since he did not appear, it was decided without him."
+        },
+        {
+          "text": "Habida cuenta de su edad, se suspendió la pena.",
+          "vi": "Xét tuổi tác, án được hoãn.",
+          "en": "In view of his age, the sentence was suspended."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Habida",
+          "after": "de los hechos, se desestima.",
+          "answer": "cuenta",
+          "options": [
+            "cuenta",
+            "cuento",
+            "razón"
+          ],
+          "vi": "Xét sự việc, bác đơn.",
+          "en": "Given the facts, it is dismissed."
+        },
+        {
+          "type": "cloze",
+          "before": "Habida cuenta",
+          "after": "no hubo dolo, basta una multa.",
+          "answer": "de que",
+          "options": [
+            "de que",
+            "que",
+            "a que"
+          ],
+          "vi": "Vì không cố ý, phạt tiền là đủ.",
+          "en": "As there was no intent, a fine suffices."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "cuenta del plazo, es tarde.",
+          "answer": "Habida",
+          "options": [
+            "Habida",
+            "Habido",
+            "Habiendo"
+          ],
+          "vi": "Xét thời hạn thì đã muộn.",
+          "en": "Given the deadline, it is too late."
+        },
+        {
+          "type": "order",
+          "text": "Habida cuenta de lo expuesto se acuerda el archivo.",
+          "vi": "Xét nội dung trên, quyết định đình chỉ.",
+          "en": "In view of the above, the case is closed."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.g.sin-perjuicio",
+      "title": {
+        "vi": "Không làm ảnh hưởng: sin perjuicio de",
+        "en": "Without prejudice to"
+      },
+      "pattern": "sin perjuicio de (que) + inf./sust./subj.",
+      "explain": {
+        "vi": "Giữ nguyên quyền hoặc khả năng khác.",
+        "en": "Keeps another right or option open."
+      },
+      "examples": [
+        {
+          "text": "Sin perjuicio de otras acciones, exigimos el pago.",
+          "vi": "Không ảnh hưởng các biện pháp khác, chúng tôi đòi trả.",
+          "en": "Without prejudice to other action, we demand payment."
+        },
+        {
+          "text": "Sin perjuicio de que recurra, debe cumplir.",
+          "vi": "Dù có kháng cáo vẫn phải chấp hành.",
+          "en": "Though he may appeal, he must comply."
+        },
+        {
+          "text": "La ley rige sin perjuicio de los tratados.",
+          "vi": "Luật áp dụng, không ảnh hưởng điều ước.",
+          "en": "The law applies without prejudice to treaties."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Sin perjuicio de que",
+          "after": "reclamar, firme el recibo.",
+          "answer": "pueda",
+          "options": [
+            "puede",
+            "pueda",
+            "podrá"
+          ],
+          "vi": "Anh vẫn khiếu nại được, cứ ký biên nhận.",
+          "en": "You may still claim; sign the receipt."
+        },
+        {
+          "type": "cloze",
+          "before": "Sin",
+          "after": "de lo anterior, se admite la prueba.",
+          "answer": "perjuicio",
+          "options": [
+            "perjuicio",
+            "prejuicio",
+            "juicio"
+          ],
+          "vi": "Không ảnh hưởng điều trên, chấp nhận chứng cứ.",
+          "en": "Without prejudice to the above, the evidence is admitted."
+        },
+        {
+          "type": "cloze",
+          "before": "Sin perjuicio",
+          "after": "recurrir, pagó la multa.",
+          "answer": "de",
+          "options": [
+            "de",
+            "a",
+            "en"
+          ],
+          "vi": "Vẫn định kháng cáo nhưng đã nộp phạt.",
+          "en": "While reserving an appeal, he paid."
+        },
+        {
+          "type": "order",
+          "text": "Todo ello sin perjuicio de otras responsabilidades.",
+          "vi": "Không loại trừ trách nhiệm khác.",
+          "en": "All without prejudice to other liabilities."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.g.so-pena",
+      "title": {
+        "vi": "Nếu không sẽ bị: so pena de",
+        "en": "On pain of"
+      },
+      "pattern": "orden + so pena de + inf./sust.",
+      "explain": {
+        "vi": "Nêu hậu quả nếu không làm.",
+        "en": "States the penalty for non-compliance."
+      },
+      "examples": [
+        {
+          "text": "Pague hoy, so pena de recargo.",
+          "vi": "Trả hôm nay, nếu không bị phạt thêm.",
+          "en": "Pay today on pain of a surcharge."
+        },
+        {
+          "text": "Debe comparecer, so pena de ser detenido.",
+          "vi": "Phải trình diện, nếu không sẽ bị bắt.",
+          "en": "He must appear or be arrested."
+        },
+        {
+          "text": "No firmes sin leer, so pena de arrepentirte.",
+          "vi": "Đừng ký khi chưa đọc kẻo hối hận.",
+          "en": "Don't sign unread, or you'll regret it."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Hay que declarar,",
+          "after": "de multa.",
+          "answer": "so pena",
+          "options": [
+            "so pena",
+            "a pena",
+            "con pena"
+          ],
+          "vi": "Phải khai, nếu không bị phạt.",
+          "en": "You must declare on pain of a fine."
+        },
+        {
+          "type": "cloze",
+          "before": "Actúen ya, so pena de",
+          "after": "todo.",
+          "answer": "perderlo",
+          "options": [
+            "perderlo",
+            "pierden",
+            "perdido"
+          ],
+          "vi": "Làm ngay kẻo mất hết.",
+          "en": "Act now or lose everything."
+        },
+        {
+          "type": "cloze",
+          "before": "So pena",
+          "after": "nulidad, el acta debe firmarse.",
+          "answer": "de",
+          "options": [
+            "de",
+            "a",
+            "por"
+          ],
+          "vi": "Biên bản phải ký, nếu không vô hiệu.",
+          "en": "The record must be signed or it is void."
+        },
+        {
+          "type": "order",
+          "text": "Entregue el informe so pena de sanción.",
+          "vi": "Nộp báo cáo, nếu không bị xử phạt.",
+          "en": "Submit the report on pain of sanction."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c2.r.testamento",
+      "title": {
+        "vi": "Bản di chúc",
+        "en": "The will"
+      },
+      "lines": [
+        {
+          "text": "El causante dejó a su viuda el usufructo de la casa y nombró albacea a un viejo amigo.",
+          "vi": "Người quá cố để vợ quyền hưởng dụng nhà và cử bạn cũ thi hành di chúc.",
+          "en": "The testator left his widow the use of the house and named an old friend executor."
+        },
+        {
+          "text": "Un sobrino impugnó el testamento alegando que su tío no estaba en sus cabales.",
+          "vi": "Một người cháu phản đối, bảo chú không còn minh mẫn.",
+          "en": "A nephew contested it, claiming his uncle was not of sound mind."
+        },
+        {
+          "text": "El litigio duró tres años, habida cuenta de la lentitud de los juzgados.",
+          "vi": "Tranh chấp kéo dài ba năm do tòa chậm.",
+          "en": "The suit lasted three years, given how slow the courts were."
+        },
+        {
+          "text": "Al final, el fallo confirmó la última voluntad y condenó al sobrino a pagar las costas.",
+          "vi": "Cuối cùng tòa giữ di chúc và buộc người cháu trả án phí.",
+          "en": "In the end the ruling upheld the will and ordered the nephew to pay costs."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Ai phản đối di chúc?",
+            "en": "Who contested the will?"
+          },
+          "options": [
+            {
+              "vi": "Người cháu",
+              "en": "A nephew"
+            },
+            {
+              "vi": "Người vợ góa",
+              "en": "The widow"
+            },
+            {
+              "vi": "Người bạn",
+              "en": "The friend"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Tòa quyết định thế nào?",
+            "en": "What did the court rule?"
+          },
+          "options": [
+            {
+              "vi": "Giữ nguyên di chúc",
+              "en": "The will stands"
+            },
+            {
+              "vi": "Hủy di chúc",
+              "en": "The will is void"
+            },
+            {
+              "vi": "Chia đôi",
+              "en": "Split it"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
