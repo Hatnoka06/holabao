@@ -2,6 +2,8 @@
 (thứ tự: yo, tú, él, nosotros, vosotros, ellos).
 Chạy `python3 esconj.py` để tự kiểm tra."""
 
+import re
+
 PRON = ['me', 'te', 'se', 'nos', 'os', 'se']
 HABER = ['he', 'has', 'ha', 'hemos', 'habéis', 'han']
 PRESENT = {'ar': ['o', 'as', 'a', 'amos', 'áis', 'an'], 'er': ['o', 'es', 'e', 'emos', 'éis', 'en'], 'ir': ['o', 'es', 'e', 'imos', 'ís', 'en']}
@@ -39,7 +41,7 @@ IRR_PAST = {
 # Gốc mạnh: thân + e, iste, o, imos, isteis, ieron
 STRONG = {'estar': 'estuv', 'tener': 'tuv', 'poder': 'pud', 'poner': 'pus', 'venir': 'vin', 'querer': 'quis', 'saber': 'sup', 'andar': 'anduv', 'caber': 'cup',
           'decir': 'dij', 'traer': 'traj', 'conducir': 'conduj', 'traducir': 'traduj', 'producir': 'produj', 'reducir': 'reduj', 'introducir': 'introduj'}
-PARTICIPLE = {'hacer': 'hecho', 'decir': 'dicho', 'ver': 'visto', 'poner': 'puesto', 'volver': 'vuelto', 'devolver': 'devuelto', 'escribir': 'escrito',
+PARTICIPLE = {'desenvolver': 'desenvuelto', 'hacer': 'hecho', 'decir': 'dicho', 'ver': 'visto', 'poner': 'puesto', 'volver': 'vuelto', 'devolver': 'devuelto', 'escribir': 'escrito',
               'abrir': 'abierto', 'morir': 'muerto', 'romper': 'roto', 'descubrir': 'descubierto', 'resolver': 'resuelto', 'ir': 'ido',
               'envolver': 'envuelto', 'freír': 'frito',
               'describir': 'descrito', 'cubrir': 'cubierto', 'inscribir': 'inscrito', 'suscribir': 'suscrito', 'revolver': 'revuelto'}
@@ -174,6 +176,9 @@ def conjugate(inf, change=None, advanced=False, upper=False):
         if end == 'ir' and change:
             weak = _last(stem, 'o', 'u') if change == 'ue' else _last(stem, 'e', 'i')
             past[2], past[5] = weak + 'ió', weak + 'ieron'
+
+    if end in ('er', 'ir'):  # sau ñ, ll bỏ chữ i: ciñó, escabulleron
+        past = [re.sub(r'(ñ|ll)i(ó|eron)$', r'\1\2', f) for f in past]
 
     # imperfecto
     special = {'ser': 'era eras era éramos erais eran', 'ir': 'iba ibas iba íbamos ibais iban', 'ver': 'veía veías veía veíamos veíais veían'}

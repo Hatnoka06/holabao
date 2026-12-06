@@ -1,0 +1,1376 @@
+{
+  "id": "es.c2.u16",
+  "lang": "es",
+  "level": "C2",
+  "unit": 16,
+  "title": {
+    "vi": "Tổng kết: sắc thái bậc thầy",
+    "en": "Review: mastery of nuance"
+  },
+  "words": [
+    {
+      "id": "es.c2.soltura",
+      "conceptId": "es-c2-soltura",
+      "word": "soltura",
+      "vi": "sự lưu loát tự nhiên",
+      "en": "fluency, ease",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Habla con soltura.",
+          "vi": "Nói lưu loát.",
+          "en": "He speaks with ease."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.dominio",
+      "conceptId": "es-c2-dominio",
+      "word": "dominio",
+      "vi": "sự thành thạo",
+      "en": "command, mastery",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Su dominio del idioma asombra.",
+          "vi": "Trình độ ngôn ngữ đáng kinh ngạc.",
+          "en": "Her command of the language is astonishing."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.pericia",
+      "conceptId": "es-c2-pericia",
+      "word": "pericia",
+      "vi": "tay nghề",
+      "en": "expertise",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Hace falta mucha pericia.",
+          "vi": "Cần tay nghề cao.",
+          "en": "It takes great expertise."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.maestria",
+      "conceptId": "es-c2-maestria",
+      "word": "maestría",
+      "vi": "sự điêu luyện",
+      "en": "mastery",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Narra con maestría.",
+          "vi": "Kể chuyện điêu luyện.",
+          "en": "He narrates masterfully."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.lexico",
+      "conceptId": "es-c2-lexico",
+      "word": "léxico",
+      "vi": "vốn từ",
+      "en": "lexicon",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Tiene un léxico rico.",
+          "vi": "Vốn từ phong phú.",
+          "en": "She has a rich vocabulary."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.localismo",
+      "conceptId": "es-c2-localismo",
+      "word": "localismo",
+      "vi": "từ địa phương",
+      "en": "regional expression",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Es un localismo.",
+          "vi": "Đó là từ địa phương.",
+          "en": "It is a regionalism."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.cultismo",
+      "conceptId": "es-c2-cultismo",
+      "word": "cultismo",
+      "vi": "từ bác học",
+      "en": "learned word",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "\"Óptimo\" es un cultismo.",
+          "vi": "“Óptimo” là từ bác học.",
+          "en": "\"Óptimo\" is a learned word."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.barbarismo",
+      "conceptId": "es-c2-barbarismo",
+      "word": "barbarismo",
+      "vi": "từ dùng sai, lai căng",
+      "en": "barbarism in language",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Evita los barbarismos.",
+          "vi": "Tránh từ lai căng.",
+          "en": "Avoid barbarisms."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.solecismo",
+      "conceptId": "es-c2-solecismo",
+      "word": "solecismo",
+      "vi": "lỗi cú pháp",
+      "en": "syntactic error",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La frase tiene un solecismo.",
+          "vi": "Câu mắc lỗi cú pháp.",
+          "en": "The sentence contains a solecism."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.muestrario",
+      "conceptId": "es-c2-muestrario",
+      "word": "muestrario",
+      "vi": "bộ mẫu",
+      "en": "sample collection",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un muestrario de estilos.",
+          "vi": "Bộ mẫu các phong cách.",
+          "en": "A sampler of styles."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.pulir",
+      "conceptId": "es-c2-pulir",
+      "word": "pulir",
+      "vi": "trau chuốt",
+      "en": "to polish",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Quiero pulir mi estilo.",
+          "vi": "Tôi muốn trau chuốt văn phong.",
+          "en": "I want to polish my style."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "pulo",
+          "pules",
+          "pule",
+          "pulimos",
+          "pulís",
+          "pulen"
+        ],
+        "indefinido": [
+          "pulí",
+          "puliste",
+          "pulió",
+          "pulimos",
+          "pulisteis",
+          "pulieron"
+        ],
+        "imperfecto": [
+          "pulía",
+          "pulías",
+          "pulía",
+          "pulíamos",
+          "pulíais",
+          "pulían"
+        ],
+        "perfecto": [
+          "he pulido",
+          "has pulido",
+          "ha pulido",
+          "hemos pulido",
+          "habéis pulido",
+          "han pulido"
+        ],
+        "futuro": [
+          "puliré",
+          "pulirás",
+          "pulirá",
+          "puliremos",
+          "puliréis",
+          "pulirán"
+        ],
+        "condicional": [
+          "puliría",
+          "pulirías",
+          "puliría",
+          "puliríamos",
+          "puliríais",
+          "pulirían"
+        ],
+        "subjuntivo": [
+          "pula",
+          "pulas",
+          "pula",
+          "pulamos",
+          "puláis",
+          "pulan"
+        ],
+        "imperfecto de subjuntivo": [
+          "puliera",
+          "pulieras",
+          "puliera",
+          "puliéramos",
+          "pulierais",
+          "pulieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera pulido",
+          "hubieras pulido",
+          "hubiera pulido",
+          "hubiéramos pulido",
+          "hubierais pulido",
+          "hubieran pulido"
+        ],
+        "condicional compuesto": [
+          "habría pulido",
+          "habrías pulido",
+          "habría pulido",
+          "habríamos pulido",
+          "habríais pulido",
+          "habrían pulido"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.atesorar",
+      "conceptId": "es-c2-atesorar",
+      "word": "atesorar",
+      "vi": "tích trữ như báu vật",
+      "en": "to treasure up",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Atesora palabras raras.",
+          "vi": "Cô sưu tầm từ hiếm.",
+          "en": "She treasures rare words."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "atesoro",
+          "atesoras",
+          "atesora",
+          "atesoramos",
+          "atesoráis",
+          "atesoran"
+        ],
+        "indefinido": [
+          "atesoré",
+          "atesoraste",
+          "atesoró",
+          "atesoramos",
+          "atesorasteis",
+          "atesoraron"
+        ],
+        "imperfecto": [
+          "atesoraba",
+          "atesorabas",
+          "atesoraba",
+          "atesorábamos",
+          "atesorabais",
+          "atesoraban"
+        ],
+        "perfecto": [
+          "he atesorado",
+          "has atesorado",
+          "ha atesorado",
+          "hemos atesorado",
+          "habéis atesorado",
+          "han atesorado"
+        ],
+        "futuro": [
+          "atesoraré",
+          "atesorarás",
+          "atesorará",
+          "atesoraremos",
+          "atesoraréis",
+          "atesorarán"
+        ],
+        "condicional": [
+          "atesoraría",
+          "atesorarías",
+          "atesoraría",
+          "atesoraríamos",
+          "atesoraríais",
+          "atesorarían"
+        ],
+        "subjuntivo": [
+          "atesore",
+          "atesores",
+          "atesore",
+          "atesoremos",
+          "atesoréis",
+          "atesoren"
+        ],
+        "imperfecto de subjuntivo": [
+          "atesorara",
+          "atesoraras",
+          "atesorara",
+          "atesoráramos",
+          "atesorarais",
+          "atesoraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera atesorado",
+          "hubieras atesorado",
+          "hubiera atesorado",
+          "hubiéramos atesorado",
+          "hubierais atesorado",
+          "hubieran atesorado"
+        ],
+        "condicional compuesto": [
+          "habría atesorado",
+          "habrías atesorado",
+          "habría atesorado",
+          "habríamos atesorado",
+          "habríais atesorado",
+          "habrían atesorado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.desenvolverse",
+      "conceptId": "es-c2-desenvolverse",
+      "word": "desenvolverse",
+      "vi": "xoay xở thành thạo",
+      "en": "to cope, get along",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Se desenvuelve sin problemas.",
+          "vi": "Xoay xở không khó.",
+          "en": "He manages without difficulty."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me desenvuelvo",
+          "te desenvuelves",
+          "se desenvuelve",
+          "nos desenvolvemos",
+          "os desenvolvéis",
+          "se desenvuelven"
+        ],
+        "indefinido": [
+          "me desenvolví",
+          "te desenvolviste",
+          "se desenvolvió",
+          "nos desenvolvimos",
+          "os desenvolvisteis",
+          "se desenvolvieron"
+        ],
+        "imperfecto": [
+          "me desenvolvía",
+          "te desenvolvías",
+          "se desenvolvía",
+          "nos desenvolvíamos",
+          "os desenvolvíais",
+          "se desenvolvían"
+        ],
+        "perfecto": [
+          "me he desenvuelto",
+          "te has desenvuelto",
+          "se ha desenvuelto",
+          "nos hemos desenvuelto",
+          "os habéis desenvuelto",
+          "se han desenvuelto"
+        ],
+        "futuro": [
+          "me desenvolveré",
+          "te desenvolverás",
+          "se desenvolverá",
+          "nos desenvolveremos",
+          "os desenvolveréis",
+          "se desenvolverán"
+        ],
+        "condicional": [
+          "me desenvolvería",
+          "te desenvolverías",
+          "se desenvolvería",
+          "nos desenvolveríamos",
+          "os desenvolveríais",
+          "se desenvolverían"
+        ],
+        "subjuntivo": [
+          "me desenvuelva",
+          "te desenvuelvas",
+          "se desenvuelva",
+          "nos desenvolvamos",
+          "os desenvolváis",
+          "se desenvuelvan"
+        ],
+        "imperfecto de subjuntivo": [
+          "me desenvolviera",
+          "te desenvolvieras",
+          "se desenvolviera",
+          "nos desenvolviéramos",
+          "os desenvolvierais",
+          "se desenvolvieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera desenvuelto",
+          "te hubieras desenvuelto",
+          "se hubiera desenvuelto",
+          "nos hubiéramos desenvuelto",
+          "os hubierais desenvuelto",
+          "se hubieran desenvuelto"
+        ],
+        "condicional compuesto": [
+          "me habría desenvuelto",
+          "te habrías desenvuelto",
+          "se habría desenvuelto",
+          "nos habríamos desenvuelto",
+          "os habríais desenvuelto",
+          "se habrían desenvuelto"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.trasladar",
+      "conceptId": "es-c2-trasladar",
+      "word": "trasladar",
+      "vi": "chuyển sang",
+      "en": "to convey, transfer",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Es difícil trasladar el humor.",
+          "vi": "Khó chuyển tải sự hài hước.",
+          "en": "Humour is hard to convey."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "traslado",
+          "trasladas",
+          "traslada",
+          "trasladamos",
+          "trasladáis",
+          "trasladan"
+        ],
+        "indefinido": [
+          "trasladé",
+          "trasladaste",
+          "trasladó",
+          "trasladamos",
+          "trasladasteis",
+          "trasladaron"
+        ],
+        "imperfecto": [
+          "trasladaba",
+          "trasladabas",
+          "trasladaba",
+          "trasladábamos",
+          "trasladabais",
+          "trasladaban"
+        ],
+        "perfecto": [
+          "he trasladado",
+          "has trasladado",
+          "ha trasladado",
+          "hemos trasladado",
+          "habéis trasladado",
+          "han trasladado"
+        ],
+        "futuro": [
+          "trasladaré",
+          "trasladarás",
+          "trasladará",
+          "trasladaremos",
+          "trasladaréis",
+          "trasladarán"
+        ],
+        "condicional": [
+          "trasladaría",
+          "trasladarías",
+          "trasladaría",
+          "trasladaríamos",
+          "trasladaríais",
+          "trasladarían"
+        ],
+        "subjuntivo": [
+          "traslade",
+          "traslades",
+          "traslade",
+          "traslademos",
+          "trasladéis",
+          "trasladen"
+        ],
+        "imperfecto de subjuntivo": [
+          "trasladara",
+          "trasladaras",
+          "trasladara",
+          "trasladáramos",
+          "trasladarais",
+          "trasladaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera trasladado",
+          "hubieras trasladado",
+          "hubiera trasladado",
+          "hubiéramos trasladado",
+          "hubierais trasladado",
+          "hubieran trasladado"
+        ],
+        "condicional compuesto": [
+          "habría trasladado",
+          "habrías trasladado",
+          "habría trasladado",
+          "habríamos trasladado",
+          "habríais trasladado",
+          "habrían trasladado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.matizado",
+      "conceptId": "es-c2-matizado",
+      "word": "matizado",
+      "vi": "có sắc thái, cân nhắc",
+      "en": "nuanced",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Una opinión matizada.",
+          "vi": "Ý kiến nhiều sắc thái.",
+          "en": "A nuanced opinion."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.fluido",
+      "conceptId": "es-c2-fluido",
+      "word": "fluido",
+      "vi": "trôi chảy",
+      "en": "fluent, fluid",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un español fluido.",
+          "vi": "Tiếng Tây Ban Nha trôi chảy.",
+          "en": "Fluent Spanish."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.castizo",
+      "conceptId": "es-c2-castizo",
+      "word": "castizo",
+      "vi": "đậm chất bản xứ",
+      "en": "authentically traditional",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un habla castiza.",
+          "vi": "Lời nói đậm chất bản xứ.",
+          "en": "A truly local way of speaking."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.atildado",
+      "conceptId": "es-c2-atildado",
+      "word": "atildado",
+      "vi": "chải chuốt",
+      "en": "polished, fastidious",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Una prosa atildada.",
+          "vi": "Văn chải chuốt.",
+          "en": "Fastidious prose."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.llano",
+      "conceptId": "es-c2-llano",
+      "word": "llano",
+      "vi": "giản dị, bằng phẳng",
+      "en": "plain, down-to-earth",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Usa un lenguaje llano.",
+          "vi": "Dùng lời lẽ giản dị.",
+          "en": "She uses plain language."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.idoneo",
+      "conceptId": "es-c2-idoneo",
+      "word": "idóneo",
+      "vi": "thích hợp nhất",
+      "en": "ideal, suitable",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La palabra idónea.",
+          "vi": "Từ thích hợp nhất.",
+          "en": "The ideal word."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.inagotable",
+      "conceptId": "es-c2-inagotable",
+      "word": "inagotable",
+      "vi": "vô tận",
+      "en": "inexhaustible",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un tema inagotable.",
+          "vi": "Đề tài vô tận.",
+          "en": "An inexhaustible subject."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.desenvoltura",
+      "conceptId": "es-c2-desenvoltura",
+      "word": "desenvoltura",
+      "vi": "sự tự tin trôi chảy",
+      "en": "self-assured ease",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Se expresa con desenvoltura.",
+          "vi": "Diễn đạt tự tin trôi chảy.",
+          "en": "She expresses herself with assurance."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.agudeza",
+      "conceptId": "es-c2-agudeza",
+      "word": "agudeza",
+      "vi": "sự sắc sảo",
+      "en": "sharpness, wit",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Respondió con agudeza.",
+          "vi": "Đáp sắc sảo.",
+          "en": "He replied wittily."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.sutileza",
+      "conceptId": "es-c2-sutileza",
+      "word": "sutileza",
+      "vi": "sự tinh tế",
+      "en": "subtlety",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Aprecia las sutilezas.",
+          "vi": "Trân trọng những điều tinh tế.",
+          "en": "She appreciates subtleties."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.polisemia",
+      "conceptId": "es-c2-polisemia",
+      "word": "polisemia",
+      "vi": "hiện tượng đa nghĩa",
+      "en": "polysemy",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La polisemia crea chistes.",
+          "vi": "Đa nghĩa tạo ra câu đùa.",
+          "en": "Polysemy creates jokes."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.extranjerismo",
+      "conceptId": "es-c2-extranjerismo",
+      "word": "extranjerismo",
+      "vi": "từ ngoại lai",
+      "en": "foreign loanword",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "\"Marketing\" es un extranjerismo.",
+          "vi": "“Marketing” là từ ngoại lai.",
+          "en": "\"Marketing\" is a loanword."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.tecnicismo",
+      "conceptId": "es-c2-tecnicismo",
+      "word": "tecnicismo",
+      "vi": "thuật ngữ chuyên môn",
+      "en": "technical term",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Evita los tecnicismos.",
+          "vi": "Tránh thuật ngữ chuyên môn.",
+          "en": "Avoid jargon terms."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.coletilla",
+      "conceptId": "es-c2-coletilla",
+      "word": "coletilla",
+      "vi": "câu đệm cuối lời",
+      "en": "tag phrase",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Añade siempre la misma coletilla.",
+          "vi": "Luôn thêm một câu đệm.",
+          "en": "He always adds the same tag."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.hondura",
+      "conceptId": "zh-shendu",
+      "word": "hondura",
+      "vi": "chiều sâu",
+      "en": "depth",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un poema de gran hondura.",
+          "vi": "Bài thơ rất sâu.",
+          "en": "A poem of great depth."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.esmero",
+      "conceptId": "es-c2-esmero",
+      "word": "esmero",
+      "vi": "sự chăm chút",
+      "en": "great care",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Escribe con esmero.",
+          "vi": "Viết chăm chút.",
+          "en": "He writes with great care."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.perfeccionar",
+      "conceptId": "zh-wanshan",
+      "word": "perfeccionar",
+      "vi": "hoàn thiện",
+      "en": "to perfect",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Quiere perfeccionar su acento.",
+          "vi": "Muốn hoàn thiện giọng.",
+          "en": "She wants to perfect her accent."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "perfecciono",
+          "perfeccionas",
+          "perfecciona",
+          "perfeccionamos",
+          "perfeccionáis",
+          "perfeccionan"
+        ],
+        "indefinido": [
+          "perfeccioné",
+          "perfeccionaste",
+          "perfeccionó",
+          "perfeccionamos",
+          "perfeccionasteis",
+          "perfeccionaron"
+        ],
+        "imperfecto": [
+          "perfeccionaba",
+          "perfeccionabas",
+          "perfeccionaba",
+          "perfeccionábamos",
+          "perfeccionabais",
+          "perfeccionaban"
+        ],
+        "perfecto": [
+          "he perfeccionado",
+          "has perfeccionado",
+          "ha perfeccionado",
+          "hemos perfeccionado",
+          "habéis perfeccionado",
+          "han perfeccionado"
+        ],
+        "futuro": [
+          "perfeccionaré",
+          "perfeccionarás",
+          "perfeccionará",
+          "perfeccionaremos",
+          "perfeccionaréis",
+          "perfeccionarán"
+        ],
+        "condicional": [
+          "perfeccionaría",
+          "perfeccionarías",
+          "perfeccionaría",
+          "perfeccionaríamos",
+          "perfeccionaríais",
+          "perfeccionarían"
+        ],
+        "subjuntivo": [
+          "perfeccione",
+          "perfecciones",
+          "perfeccione",
+          "perfeccionemos",
+          "perfeccionéis",
+          "perfeccionen"
+        ],
+        "imperfecto de subjuntivo": [
+          "perfeccionara",
+          "perfeccionaras",
+          "perfeccionara",
+          "perfeccionáramos",
+          "perfeccionarais",
+          "perfeccionaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera perfeccionado",
+          "hubieras perfeccionado",
+          "hubiera perfeccionado",
+          "hubiéramos perfeccionado",
+          "hubierais perfeccionado",
+          "hubieran perfeccionado"
+        ],
+        "condicional compuesto": [
+          "habría perfeccionado",
+          "habrías perfeccionado",
+          "habría perfeccionado",
+          "habríamos perfeccionado",
+          "habríais perfeccionado",
+          "habrían perfeccionado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.esmerarse",
+      "conceptId": "es-c2-esmerarse",
+      "word": "esmerarse",
+      "vi": "dốc công chăm chút",
+      "en": "to take great pains",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Se esmeró en la redacción.",
+          "vi": "Dốc công trau chuốt bài viết.",
+          "en": "He took pains over the wording."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me esmero",
+          "te esmeras",
+          "se esmera",
+          "nos esmeramos",
+          "os esmeráis",
+          "se esmeran"
+        ],
+        "indefinido": [
+          "me esmeré",
+          "te esmeraste",
+          "se esmeró",
+          "nos esmeramos",
+          "os esmerasteis",
+          "se esmeraron"
+        ],
+        "imperfecto": [
+          "me esmeraba",
+          "te esmerabas",
+          "se esmeraba",
+          "nos esmerábamos",
+          "os esmerabais",
+          "se esmeraban"
+        ],
+        "perfecto": [
+          "me he esmerado",
+          "te has esmerado",
+          "se ha esmerado",
+          "nos hemos esmerado",
+          "os habéis esmerado",
+          "se han esmerado"
+        ],
+        "futuro": [
+          "me esmeraré",
+          "te esmerarás",
+          "se esmerará",
+          "nos esmeraremos",
+          "os esmeraréis",
+          "se esmerarán"
+        ],
+        "condicional": [
+          "me esmeraría",
+          "te esmerarías",
+          "se esmeraría",
+          "nos esmeraríamos",
+          "os esmeraríais",
+          "se esmerarían"
+        ],
+        "subjuntivo": [
+          "me esmere",
+          "te esmeres",
+          "se esmere",
+          "nos esmeremos",
+          "os esmeréis",
+          "se esmeren"
+        ],
+        "imperfecto de subjuntivo": [
+          "me esmerara",
+          "te esmeraras",
+          "se esmerara",
+          "nos esmeráramos",
+          "os esmerarais",
+          "se esmeraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera esmerado",
+          "te hubieras esmerado",
+          "se hubiera esmerado",
+          "nos hubiéramos esmerado",
+          "os hubierais esmerado",
+          "se hubieran esmerado"
+        ],
+        "condicional compuesto": [
+          "me habría esmerado",
+          "te habrías esmerado",
+          "se habría esmerado",
+          "nos habríamos esmerado",
+          "os habríais esmerado",
+          "se habrían esmerado"
+        ]
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c2.g.lo-que-se-dice",
+      "title": {
+        "vi": "Đúng nghĩa là: lo que se dice",
+        "en": "What you would call"
+      },
+      "pattern": "lo que se dice + adj./sust.",
+      "explain": {
+        "vi": "Nhấn \"đúng nghĩa\".",
+        "en": "\"Truly, what one calls…\"."
+      },
+      "examples": [
+        {
+          "text": "Es lo que se dice un maestro.",
+          "vi": "Đúng là bậc thầy.",
+          "en": "He is what you would call a master."
+        },
+        {
+          "text": "Fácil, lo que se dice fácil, no es.",
+          "vi": "Gọi là dễ thì không.",
+          "en": "Easy, truly easy, it is not."
+        },
+        {
+          "text": "No habla lo que se dice mucho.",
+          "vi": "Anh không nói nhiều cho lắm.",
+          "en": "He is not exactly talkative."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Es",
+          "after": "que se dice una experta.",
+          "answer": "lo",
+          "options": [
+            "lo",
+            "la",
+            "el"
+          ],
+          "vi": "Đúng là chuyên gia.",
+          "en": "She is a real expert."
+        },
+        {
+          "type": "cloze",
+          "before": "No es lo que se",
+          "after": "barato.",
+          "answer": "dice",
+          "options": [
+            "dice",
+            "diga",
+            "dijera de"
+          ],
+          "vi": "Gọi là rẻ thì không.",
+          "en": "It is not exactly cheap."
+        },
+        {
+          "type": "cloze",
+          "before": "Llano, lo que se dice",
+          "after": ", no es.",
+          "answer": "llano",
+          "options": [
+            "llano",
+            "llana",
+            "llanamente de"
+          ],
+          "vi": "Giản dị thì chưa hẳn.",
+          "en": "Plain it is not, exactly."
+        },
+        {
+          "type": "order",
+          "text": "No soy lo que se dice un orador.",
+          "vi": "Tôi không hẳn là diễn giả.",
+          "en": "I am not what you would call a speaker."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.g.de-ahi-a",
+      "title": {
+        "vi": "Từ đó đến… là cả khoảng cách",
+        "en": "It is a far cry from"
+      },
+      "pattern": "de ahí a + inf. / a que + subj. + hay un abismo",
+      "explain": {
+        "vi": "\"Từ A đến B còn xa\".",
+        "en": "\"From that to … is a long way\"."
+      },
+      "examples": [
+        {
+          "text": "Entiende todo; de ahí a hablarlo con soltura hay un trecho.",
+          "vi": "Hiểu hết, nhưng nói lưu loát còn xa.",
+          "en": "She understands it all; speaking fluently is another matter."
+        },
+        {
+          "text": "Criticó el plan, pero de ahí a que dimita hay un abismo.",
+          "vi": "Có chê kế hoạch, nhưng đến mức từ chức thì còn xa.",
+          "en": "He criticised it, but resigning is a far cry."
+        },
+        {
+          "text": "De leer a escribir bien hay mucho camino.",
+          "vi": "Từ đọc đến viết hay còn dài.",
+          "en": "It is a long way from reading to writing well."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Le gusta cantar, pero de ahí a",
+          "after": "de ello hay un trecho.",
+          "answer": "vivir",
+          "options": [
+            "vivir",
+            "vive",
+            "viviendo"
+          ],
+          "vi": "Thích hát nhưng sống bằng nghề thì còn xa.",
+          "en": "Liking singing is far from living off it."
+        },
+        {
+          "type": "cloze",
+          "before": "Dudó, pero de ahí a que",
+          "after": "hay un abismo.",
+          "answer": "mintiera",
+          "options": [
+            "mentía",
+            "mintiera",
+            "mentirá"
+          ],
+          "vi": "Có do dự, nhưng bảo nói dối thì khác xa.",
+          "en": "He hesitated, which is far from lying."
+        },
+        {
+          "type": "cloze",
+          "before": "De",
+          "after": "a la maestría queda mucho.",
+          "answer": "ahí",
+          "options": [
+            "ahí",
+            "hay",
+            "ay"
+          ],
+          "vi": "Từ đó đến điêu luyện còn dài.",
+          "en": "Mastery is still a long way off."
+        },
+        {
+          "type": "order",
+          "text": "De entender a dominar hay un largo trecho.",
+          "vi": "Từ hiểu đến thành thạo là đường dài.",
+          "en": "Understanding is a long way from mastering."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.g.no-queda-sino",
+      "title": {
+        "vi": "Chỉ còn cách: no queda sino / más que",
+        "en": "Nothing for it but"
+      },
+      "pattern": "no (me) queda sino / más que + infinitivo",
+      "explain": {
+        "vi": "\"Chỉ còn nước…\".",
+        "en": "\"There is nothing left but to…\"."
+      },
+      "examples": [
+        {
+          "text": "No queda sino seguir practicando.",
+          "vi": "Chỉ còn cách luyện tiếp.",
+          "en": "There is nothing for it but to keep practising."
+        },
+        {
+          "text": "No me queda más que felicitarte.",
+          "vi": "Tôi chỉ còn biết chúc mừng bạn.",
+          "en": "I can only congratulate you."
+        },
+        {
+          "text": "No quedó sino rendirse a la evidencia.",
+          "vi": "Đành chịu trước sự thật.",
+          "en": "There was nothing but to accept the evidence."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "No queda",
+          "after": "empezar de nuevo.",
+          "answer": "sino",
+          "options": [
+            "sino",
+            "si no que",
+            "pero"
+          ],
+          "vi": "Chỉ còn cách làm lại.",
+          "en": "We can only start over."
+        },
+        {
+          "type": "cloze",
+          "before": "No me queda más",
+          "after": "darte las gracias.",
+          "answer": "que",
+          "options": [
+            "que",
+            "de",
+            "a"
+          ],
+          "vi": "Tôi chỉ còn biết cảm ơn bạn.",
+          "en": "All I can do is thank you."
+        },
+        {
+          "type": "cloze",
+          "before": "No quedaba sino",
+          "after": ".",
+          "answer": "esperar",
+          "options": [
+            "esperar",
+            "esperaba",
+            "esperando"
+          ],
+          "vi": "Chỉ còn nước chờ.",
+          "en": "There was nothing to do but wait."
+        },
+        {
+          "type": "order",
+          "text": "Ya no queda sino disfrutar del idioma.",
+          "vi": "Giờ chỉ việc tận hưởng ngôn ngữ.",
+          "en": "All that remains is to enjoy the language."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c2.r.final",
+      "title": {
+        "vi": "Lá thư cuối khóa",
+        "en": "A closing letter"
+      },
+      "lines": [
+        {
+          "text": "Si has llegado hasta aquí, ya no eres lo que se dice un principiante.",
+          "vi": "Nếu đến được đây, bạn không còn là người mới nữa.",
+          "en": "If you have got this far, you are hardly a beginner now."
+        },
+        {
+          "text": "De reconocer un giro a usarlo con soltura hay un trecho, y solo se recorre hablando.",
+          "vi": "Từ nhận ra lối nói đến dùng trôi chảy còn một chặng, chỉ đi được bằng cách nói.",
+          "en": "From recognising an idiom to using it with ease is a long way, covered only by speaking."
+        },
+        {
+          "text": "Lee despacio, escucha a gente de muchos países y atesora las palabras que te gusten.",
+          "vi": "Đọc chậm, nghe người nhiều nước và giữ những từ bạn thích.",
+          "en": "Read slowly, listen to people from many countries and treasure the words you like."
+        },
+        {
+          "text": "No queda sino desearte buen viaje: el idioma, por fortuna, es inagotable.",
+          "vi": "Chỉ còn chúc bạn đi đường may mắn: ngôn ngữ, may thay, vô tận.",
+          "en": "It only remains to wish you well: the language, happily, is inexhaustible."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Làm sao đi hết chặng đường?",
+            "en": "How is the gap covered?"
+          },
+          "options": [
+            {
+              "vi": "Bằng cách nói",
+              "en": "By speaking"
+            },
+            {
+              "vi": "Chỉ học ngữ pháp",
+              "en": "Grammar alone"
+            },
+            {
+              "vi": "Chờ đợi",
+              "en": "By waiting"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Ngôn ngữ được tả thế nào?",
+            "en": "How is the language described?"
+          },
+          "options": [
+            {
+              "vi": "Vô tận",
+              "en": "Inexhaustible"
+            },
+            {
+              "vi": "Đã học xong",
+              "en": "Finished"
+            },
+            {
+              "vi": "Quá khó",
+              "en": "Too hard"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
