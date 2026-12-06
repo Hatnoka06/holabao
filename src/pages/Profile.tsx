@@ -3,6 +3,7 @@ import { Link } from 'react-router'
 import { outline, primary } from '../components/button'
 import { Icon, Mascot, Scene } from '../components/Art'
 import Loading from '../components/Loading'
+import ReportsList from '../components/ReportsList'
 import { Card, Page } from '../components/Page'
 import { byId } from '../content'
 import { badges } from '../lib/badges'
@@ -93,6 +94,7 @@ export default function Profile() {
           </div>
         </div>
       </Card>
+      <ReportsList />
       <p>{t('localOnly')}</p>
       <button type="button" className={outline} onClick={() => void download()}>{t('exportData')}</button>
       <Link to="/settings" className={primary}><Icon name="settings" size={36} className="mr-2" />{t('settings')}</Link>

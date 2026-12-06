@@ -4,6 +4,7 @@ import { Link } from 'react-router'
 import { entries, units } from '../content'
 import type { Unit } from '../content/schema'
 import { db } from '../lib/db'
+import { levelDates, pace } from '../lib/eta'
 import { dayKey } from '../lib/progress'
 import { useSettings } from '../settings'
 import { Icon } from './Art'
@@ -14,6 +15,13 @@ export default function Roadmap({ detail }: { detail?: boolean }) {
   const { t, study, lang } = useSettings()
   const learned = useLiveQuery(async () => new Set((await db.reviewStates.toArray()).map((s) => s.wordId)))
   const { unlocked, passed, current } = useUnits()
+  // Lần đầu đạt kiểm tra của từng Unit (thứ tiếng đang học), để ước tính tốc độ
+  const firstPass = useLiveQuery(async () => {
+    const first = new Map<string, number>()
+    for (const a of await db.attempts.where('kind').equals('done:test').toArray())
+      if (a.wordId.startsWith(`${study}.`)) first.set(a.wordId, Math.min(first.get(a.wordId) ?? Infinity, a.at))
+    return [...first.values()]
+  }, [study])
   const counts = new Map<string, number>()
   for (const e of entries) if (learned?.has(e.id)) counts.set(e.unitId, (counts.get(e.unitId) ?? 0) + 1)
   const levels = study === 'es' ? ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] : [1, 2, 3, 4, 5, 6].map((n) => `HSK ${n}`)
@@ -28,9 +36,18 @@ export default function Roadmap({ detail }: { detail?: boolean }) {
     ...step,
     own: units.filter((u) => u.lang === study && (u.lang === 'es' ? u.level : `HSK ${u.level}`) === step.level),
   }))
+  const perDay = pace(firstPass ?? [])
+  const dates = levelDates(withUnits.filter((s) => s.level).map((s) => ({ level: s.level, left: s.own.filter((u) => !passed.has(u.id)).length })), perDay)
+  const dateText = (at: number) => new Date(at).toLocaleDateString(lang === 'vi' ? 'vi-VN' : 'en-GB', { day: 'numeric', month: 'numeric', year: 'numeric' })
   // Cấp độ chưa có bài gom thành một dòng "Sắp có" cho gọn
   const later = withUnits.filter((s) => s.level && !s.own.length)
   return (
+    <>
+    {detail && firstPass && (
+      <p className="mb-2 rounded-xl bg-accent/10 px-3 py-2 text-sm">
+        {perDay ? t('etaPace').replace('{n}', String(Math.round(perDay * 7 * 10) / 10)) : t('etaHint')}
+      </p>
+    )}
     <ol className="flex flex-col">
       {withUnits.filter((s) => !s.level || s.own.length).map((step) => (
         <li key={step.label} className="border-b border-line py-2 last:border-b-0">
@@ -46,7 +63,10 @@ export default function Roadmap({ detail }: { detail?: boolean }) {
               <>
                 <Icon name={step.icon} size={36} />
                 <span className="font-bold">{step.label}</span>
-                <span className="num ml-auto text-sm text-text-muted">{step.own.filter((u) => passed.has(u.id)).length}/{step.own.length} {t('units')}</span>
+                <span className="ml-auto flex flex-col items-end text-sm text-text-muted">
+                  <span className="num">{step.own.filter((u) => passed.has(u.id)).length}/{step.own.length} {t('units')}</span>
+                  {dates.get(step.level) && <span className="num text-xs">{t('etaBy')} {dateText(dates.get(step.level)!)}</span>}
+                </span>
               </>
             }>
               {step.own.map((unit) => (
@@ -67,6 +87,7 @@ export default function Roadmap({ detail }: { detail?: boolean }) {
         </li>
       )}
     </ol>
+    </>
   )
 }
 

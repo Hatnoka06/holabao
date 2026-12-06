@@ -13,6 +13,7 @@ import Speaking from './skills/Speaking'
 import Locked from '../components/Locked'
 import Loading from '../components/Loading'
 import UnitNav from '../components/UnitNav'
+import ReportIssue from '../components/ReportIssue'
 import { useUnits } from '../lib/useCurrentUnit'
 
 const SKILLS = { grammar: Grammar, reading: Reading, writing: Writing, listening: Listening, speaking: Speaking, test: Test }
@@ -33,6 +34,7 @@ export default function Skill() {
         <p className="-mt-2 text-text-muted">{unit.title[lang]}</p>
         <UnitNav unitId={unit.id} />
         <View key={`${unit.id}-${skill}`} unit={unit} />
+        <ReportIssue key={`r-${unit.id}-${skill}`} place={`${t(skill === 'test' ? 'unitTest' : (skill as keyof typeof SKILLS))} · ${unit.title[lang]}`} />
       </Page>
     </div>
   )

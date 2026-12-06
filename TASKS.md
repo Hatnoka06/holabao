@@ -56,7 +56,7 @@
 - [x] Chế độ tăng tốc: mục tiêu 60 phút (20/16 từ mới) và 90 phút (25/20), có lời nhắc chia buổi (SPEC 10.9)
 - [x] Đủ 12 Unit A1 và 12 Unit HSK 1, mỗi Unit có hội thoại và bài đọc (xong 12/12 mỗi thứ tiếng; trang Đọc chọn được nhiều bài, hiện tên người nói)
 - [x] Luyện nói kiểu nhại theo (ghi âm, nghe lại), 06/12/2026: mục Nói trong mỗi Unit, nghe mẫu/nghe chậm, ghi âm, nghe lại, máy chấm chỗ chưa rõ nếu trình duyệt hỗ trợ. Cần thử micro trên điện thoại thật
-- [ ] Ngày dự kiến đạt từng cấp trên lộ trình
+- [x] Ngày dự kiến đạt từng cấp trên lộ trình (theo tốc độ đạt kiểm tra Unit 4 tuần gần nhất)
 
 ## Giai đoạn 2: tài khoản, đồng bộ, SRS
 - [x] Tạo Supabase project (chủ dự án), `.env.local`
@@ -94,7 +94,7 @@
 - [ ] Từ điển tam ngữ: tìm kiếm, bộ lọc, 214 bộ thủ, yêu thích, thêm SRS (mới có tìm kiếm, xem chi tiết)
 - [ ] Đọc: popup từ, bật tắt pinyin/bản dịch
 - [ ] Bài giảng ngữ pháp (khối công thức), So sánh cấu trúc, Sổ ngữ pháp
-- [ ] Báo lỗi và trang "Lỗi đã báo"
+- [x] Báo lỗi và trang "Lỗi đã báo" (lưu trong máy, sao chép để gửi; chưa gửi lên Supabase)
 - [ ] Lộ trình dạng con đường
 - [ ] Playwright: luồng làm bài
 
@@ -141,3 +141,8 @@
 
 - [x] iPad: sửa nút "Luyện tập" đè nội dung, thanh bên cụt; nhớ chỗ đang học; sai thì hiện đáp án; thu gọn Unit; thanh chuyển mục trong bài; Từ điển xem thêm (06/12/2026). Lỗi thanh bên chưa kiểm lại trên iPad thật.
 - [x] Làm lại thì ra câu hỏi và đáp án mới; nút "Làm mới" ở mọi bài luyện và bài học từ (06/12/2026)
+
+## Kiểm tra nút và trang (06/12/2026)
+- [x] Mở tự động 229 Unit x 7 trang (đã mở khóa tạm): không lỗi console, không trang trống
+- [x] Bấm tự động mọi nút trên 29 trang chính và mọi ô trong Cài đặt: không lỗi
+- [x] Ô "Nghĩa tiếng Việt/Anh" cuối cùng giờ bị khóa kèm chú thích (trước đây bấm không phản hồi)

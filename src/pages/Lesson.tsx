@@ -1,3 +1,4 @@
+import ReportIssue from '../components/ReportIssue'
 import { useEffect, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router'
 import Locked from '../components/Locked'
@@ -64,6 +65,7 @@ export default function Lesson() {
         <UnitNav unitId={unit.id} />
         {words.practice && <p>{t('limitReached')}</p>}
         <Session key={unit.id} unitId={unit.id} words={words.list} practice={words.practice} />
+        <ReportIssue key={`r-${unit.id}`} place={`${t('vocabulary')} · ${unit.title[ui]}`} />
       </Page>
     </div>
   )

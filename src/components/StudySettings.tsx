@@ -63,13 +63,17 @@ export default function StudySettings() {
         {SHOW.map(([key, label]) => (
           <label key={key} className="flex min-h-11 items-center justify-between gap-3">
             {t(label)}
-            <input type="checkbox" className="size-6 shrink-0 accent-accent" checked={show[key]} onChange={(e) => {
+            <input type="checkbox" className="size-6 shrink-0 accent-accent disabled:opacity-50" checked={show[key]}
+              // Nghĩa còn lại duy nhất thì khóa, để không tắt hết nghĩa
+              disabled={(key === 'vi' && show.vi && !show.en) || (key === 'en' && show.en && !show.vi)}
+              aria-describedby={key === 'vi' || key === 'en' ? 'meaning-note' : undefined} onChange={(e) => {
               const next = { ...show, [key]: e.target.checked }
               // Phải bật ít nhất một ngôn ngữ nghĩa
               if (next.vi || next.en) setShow(next)
             }} />
           </label>
         ))}
+        <p id="meaning-note" className="mt-1 text-sm text-text-muted">{t('meaningNote')}</p>
       </Card>
       <Card>
         <div className="flex flex-col gap-4">
