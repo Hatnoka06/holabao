@@ -1,0 +1,1396 @@
+{
+  "id": "es.c2.u09",
+  "lang": "es",
+  "level": "C2",
+  "unit": 9,
+  "title": {
+    "vi": "Phong cảnh và thời tiết văn chương",
+    "en": "Landscapes and weather in prose"
+  },
+  "words": [
+    {
+      "id": "es.c2.fiordo",
+      "conceptId": "es-c2-fiordo",
+      "word": "fiordo",
+      "vi": "vịnh hẹp băng hà",
+      "en": "fjord",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Navegamos por el fiordo.",
+          "vi": "Chúng tôi đi thuyền trong vịnh hẹp.",
+          "en": "We sailed through the fjord."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.estuario",
+      "conceptId": "es-c2-estuario",
+      "word": "estuario",
+      "vi": "cửa sông",
+      "en": "estuary",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Las aves anidan en el estuario.",
+          "vi": "Chim làm tổ ở cửa sông.",
+          "en": "Birds nest in the estuary."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.meandro",
+      "conceptId": "es-c2-meandro",
+      "word": "meandro",
+      "vi": "khúc sông uốn",
+      "en": "meander",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El río forma un meandro.",
+          "vi": "Sông tạo khúc uốn.",
+          "en": "The river forms a meander."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.cauce",
+      "conceptId": "es-c2-cauce",
+      "word": "cauce",
+      "vi": "lòng sông",
+      "en": "riverbed, channel",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El cauce está seco.",
+          "vi": "Lòng sông khô cạn.",
+          "en": "The riverbed is dry."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.paramo",
+      "conceptId": "es-c2-paramo",
+      "word": "páramo",
+      "vi": "vùng cao hoang vắng",
+      "en": "bleak plateau, moor",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Cruzamos un páramo helado.",
+          "vi": "Chúng tôi băng qua vùng cao giá lạnh.",
+          "en": "We crossed a frozen moor."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.risco",
+      "conceptId": "es-c2-risco",
+      "word": "risco",
+      "vi": "mỏm đá cheo leo",
+      "en": "crag",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El águila vive en el risco.",
+          "vi": "Đại bàng sống trên mỏm đá.",
+          "en": "The eagle lives on the crag."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.barranco",
+      "conceptId": "es-c2-barranco",
+      "word": "barranco",
+      "vi": "khe sâu",
+      "en": "ravine",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El coche cayó al barranco.",
+          "vi": "Xe rơi xuống khe.",
+          "en": "The car fell into the ravine."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.hondonada",
+      "conceptId": "es-c2-hondonada",
+      "word": "hondonada",
+      "vi": "vùng trũng",
+      "en": "hollow, dip",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La niebla llena la hondonada.",
+          "vi": "Sương lấp đầy chỗ trũng.",
+          "en": "Mist fills the hollow."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.ensenada",
+      "conceptId": "es-c2-ensenada",
+      "word": "ensenada",
+      "vi": "vũng biển nhỏ",
+      "en": "cove, inlet",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Anclamos en una ensenada.",
+          "vi": "Chúng tôi thả neo ở vũng nhỏ.",
+          "en": "We anchored in a cove."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.marejada",
+      "conceptId": "es-c2-marejada",
+      "word": "marejada",
+      "vi": "biển động",
+      "en": "swell, heavy sea",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Hay marejada.",
+          "vi": "Biển đang động.",
+          "en": "There is a heavy swell."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.aguacero",
+      "conceptId": "es-c2-aguacero",
+      "word": "aguacero",
+      "vi": "trận mưa rào",
+      "en": "downpour",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Nos pilló un aguacero.",
+          "vi": "Chúng tôi mắc mưa rào.",
+          "en": "We were caught in a downpour."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.ventisca",
+      "conceptId": "es-c2-ventisca",
+      "word": "ventisca",
+      "vi": "bão tuyết",
+      "en": "blizzard",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La ventisca cerró el puerto.",
+          "vi": "Bão tuyết chặn đèo.",
+          "en": "The blizzard closed the pass."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.escarcha",
+      "conceptId": "es-c2-escarcha",
+      "word": "escarcha",
+      "vi": "sương muối",
+      "en": "frost",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Hay escarcha en el cristal.",
+          "vi": "Kính phủ sương muối.",
+          "en": "There is frost on the glass."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.arboleda",
+      "conceptId": "es-c2-arboleda",
+      "word": "arboleda",
+      "vi": "lùm cây",
+      "en": "grove",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Paseamos por la arboleda.",
+          "vi": "Chúng tôi dạo trong lùm cây.",
+          "en": "We strolled in the grove."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.maleza",
+      "conceptId": "es-c2-maleza",
+      "word": "maleza",
+      "vi": "cỏ dại, bụi rậm",
+      "en": "undergrowth, weeds",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La maleza invade el camino.",
+          "vi": "Cỏ dại lấn đường.",
+          "en": "Weeds are overrunning the path."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.follaje",
+      "conceptId": "es-c2-follaje",
+      "word": "follaje",
+      "vi": "tán lá",
+      "en": "foliage",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El follaje es espeso.",
+          "vi": "Tán lá dày.",
+          "en": "The foliage is thick."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.hojarasca",
+      "conceptId": "es-c2-hojarasca",
+      "word": "hojarasca",
+      "vi": "lá khô rụng",
+      "en": "fallen dead leaves",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La hojarasca cruje.",
+          "vi": "Lá khô lạo xạo.",
+          "en": "The dead leaves crunch."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.retonyo",
+      "conceptId": "es-c2-retonyo",
+      "word": "retoño",
+      "vi": "chồi non",
+      "en": "shoot, sprout",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Brotan los primeros retoños.",
+          "vi": "Chồi đầu tiên nhú.",
+          "en": "The first shoots appear."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.savia",
+      "conceptId": "es-c2-savia",
+      "word": "savia",
+      "vi": "nhựa cây",
+      "en": "sap",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La savia sube en primavera.",
+          "vi": "Nhựa cây dâng vào xuân.",
+          "en": "The sap rises in spring."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.guarida",
+      "conceptId": "es-c2-guarida",
+      "word": "guarida",
+      "vi": "hang ổ",
+      "en": "den, lair",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El zorro volvió a su guarida.",
+          "vi": "Cáo về hang.",
+          "en": "The fox returned to its den."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.serpentear",
+      "conceptId": "es-c2-serpentear",
+      "word": "serpentear",
+      "vi": "uốn lượn",
+      "en": "to wind, snake",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El sendero serpentea.",
+          "vi": "Lối mòn uốn lượn.",
+          "en": "The path winds."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "serpenteo",
+          "serpenteas",
+          "serpentea",
+          "serpenteamos",
+          "serpenteáis",
+          "serpentean"
+        ],
+        "indefinido": [
+          "serpenteé",
+          "serpenteaste",
+          "serpenteó",
+          "serpenteamos",
+          "serpenteasteis",
+          "serpentearon"
+        ],
+        "imperfecto": [
+          "serpenteaba",
+          "serpenteabas",
+          "serpenteaba",
+          "serpenteábamos",
+          "serpenteabais",
+          "serpenteaban"
+        ],
+        "perfecto": [
+          "he serpenteado",
+          "has serpenteado",
+          "ha serpenteado",
+          "hemos serpenteado",
+          "habéis serpenteado",
+          "han serpenteado"
+        ],
+        "futuro": [
+          "serpentearé",
+          "serpentearás",
+          "serpenteará",
+          "serpentearemos",
+          "serpentearéis",
+          "serpentearán"
+        ],
+        "condicional": [
+          "serpentearía",
+          "serpentearías",
+          "serpentearía",
+          "serpentearíamos",
+          "serpentearíais",
+          "serpentearían"
+        ],
+        "subjuntivo": [
+          "serpentee",
+          "serpentees",
+          "serpentee",
+          "serpenteemos",
+          "serpenteéis",
+          "serpenteen"
+        ],
+        "imperfecto de subjuntivo": [
+          "serpenteara",
+          "serpentearas",
+          "serpenteara",
+          "serpenteáramos",
+          "serpentearais",
+          "serpentearan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera serpenteado",
+          "hubieras serpenteado",
+          "hubiera serpenteado",
+          "hubiéramos serpenteado",
+          "hubierais serpenteado",
+          "hubieran serpenteado"
+        ],
+        "condicional compuesto": [
+          "habría serpenteado",
+          "habrías serpenteado",
+          "habría serpenteado",
+          "habríamos serpenteado",
+          "habríais serpenteado",
+          "habrían serpenteado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.despuntar",
+      "conceptId": "es-c2-despuntar",
+      "word": "despuntar",
+      "vi": "vừa ló; nổi trội",
+      "en": "to break, to stand out",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Despunta el alba.",
+          "vi": "Bình minh vừa ló.",
+          "en": "Dawn is breaking."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "despunto",
+          "despuntas",
+          "despunta",
+          "despuntamos",
+          "despuntáis",
+          "despuntan"
+        ],
+        "indefinido": [
+          "despunté",
+          "despuntaste",
+          "despuntó",
+          "despuntamos",
+          "despuntasteis",
+          "despuntaron"
+        ],
+        "imperfecto": [
+          "despuntaba",
+          "despuntabas",
+          "despuntaba",
+          "despuntábamos",
+          "despuntabais",
+          "despuntaban"
+        ],
+        "perfecto": [
+          "he despuntado",
+          "has despuntado",
+          "ha despuntado",
+          "hemos despuntado",
+          "habéis despuntado",
+          "han despuntado"
+        ],
+        "futuro": [
+          "despuntaré",
+          "despuntarás",
+          "despuntará",
+          "despuntaremos",
+          "despuntaréis",
+          "despuntarán"
+        ],
+        "condicional": [
+          "despuntaría",
+          "despuntarías",
+          "despuntaría",
+          "despuntaríamos",
+          "despuntaríais",
+          "despuntarían"
+        ],
+        "subjuntivo": [
+          "despunte",
+          "despuntes",
+          "despunte",
+          "despuntemos",
+          "despuntéis",
+          "despunten"
+        ],
+        "imperfecto de subjuntivo": [
+          "despuntara",
+          "despuntaras",
+          "despuntara",
+          "despuntáramos",
+          "despuntarais",
+          "despuntaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera despuntado",
+          "hubieras despuntado",
+          "hubiera despuntado",
+          "hubiéramos despuntado",
+          "hubierais despuntado",
+          "hubieran despuntado"
+        ],
+        "condicional compuesto": [
+          "habría despuntado",
+          "habrías despuntado",
+          "habría despuntado",
+          "habríamos despuntado",
+          "habríais despuntado",
+          "habrían despuntado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.otear",
+      "conceptId": "es-c2-otear",
+      "word": "otear",
+      "vi": "phóng mắt nhìn xa",
+      "en": "to scan the horizon",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Oteaba el horizonte.",
+          "vi": "Phóng mắt nhìn chân trời.",
+          "en": "He scanned the horizon."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "oteo",
+          "oteas",
+          "otea",
+          "oteamos",
+          "oteáis",
+          "otean"
+        ],
+        "indefinido": [
+          "oteé",
+          "oteaste",
+          "oteó",
+          "oteamos",
+          "oteasteis",
+          "otearon"
+        ],
+        "imperfecto": [
+          "oteaba",
+          "oteabas",
+          "oteaba",
+          "oteábamos",
+          "oteabais",
+          "oteaban"
+        ],
+        "perfecto": [
+          "he oteado",
+          "has oteado",
+          "ha oteado",
+          "hemos oteado",
+          "habéis oteado",
+          "han oteado"
+        ],
+        "futuro": [
+          "otearé",
+          "otearás",
+          "oteará",
+          "otearemos",
+          "otearéis",
+          "otearán"
+        ],
+        "condicional": [
+          "otearía",
+          "otearías",
+          "otearía",
+          "otearíamos",
+          "otearíais",
+          "otearían"
+        ],
+        "subjuntivo": [
+          "otee",
+          "otees",
+          "otee",
+          "oteemos",
+          "oteéis",
+          "oteen"
+        ],
+        "imperfecto de subjuntivo": [
+          "oteara",
+          "otearas",
+          "oteara",
+          "oteáramos",
+          "otearais",
+          "otearan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera oteado",
+          "hubieras oteado",
+          "hubiera oteado",
+          "hubiéramos oteado",
+          "hubierais oteado",
+          "hubieran oteado"
+        ],
+        "condicional compuesto": [
+          "habría oteado",
+          "habrías oteado",
+          "habría oteado",
+          "habríamos oteado",
+          "habríais oteado",
+          "habrían oteado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.escampar",
+      "conceptId": "es-c2-escampar",
+      "word": "escampar",
+      "vi": "tạnh mưa",
+      "en": "to stop raining",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Saldremos cuando escampe.",
+          "vi": "Tạnh thì ta đi.",
+          "en": "We'll leave when it stops raining."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "escampo",
+          "escampas",
+          "escampa",
+          "escampamos",
+          "escampáis",
+          "escampan"
+        ],
+        "indefinido": [
+          "escampé",
+          "escampaste",
+          "escampó",
+          "escampamos",
+          "escampasteis",
+          "escamparon"
+        ],
+        "imperfecto": [
+          "escampaba",
+          "escampabas",
+          "escampaba",
+          "escampábamos",
+          "escampabais",
+          "escampaban"
+        ],
+        "perfecto": [
+          "he escampado",
+          "has escampado",
+          "ha escampado",
+          "hemos escampado",
+          "habéis escampado",
+          "han escampado"
+        ],
+        "futuro": [
+          "escamparé",
+          "escamparás",
+          "escampará",
+          "escamparemos",
+          "escamparéis",
+          "escamparán"
+        ],
+        "condicional": [
+          "escamparía",
+          "escamparías",
+          "escamparía",
+          "escamparíamos",
+          "escamparíais",
+          "escamparían"
+        ],
+        "subjuntivo": [
+          "escampe",
+          "escampes",
+          "escampe",
+          "escampemos",
+          "escampéis",
+          "escampen"
+        ],
+        "imperfecto de subjuntivo": [
+          "escampara",
+          "escamparas",
+          "escampara",
+          "escampáramos",
+          "escamparais",
+          "escamparan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera escampado",
+          "hubieras escampado",
+          "hubiera escampado",
+          "hubiéramos escampado",
+          "hubierais escampado",
+          "hubieran escampado"
+        ],
+        "condicional compuesto": [
+          "habría escampado",
+          "habrías escampado",
+          "habría escampado",
+          "habríamos escampado",
+          "habríais escampado",
+          "habrían escampado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.reverdecer",
+      "conceptId": "es-c2-reverdecer",
+      "word": "reverdecer",
+      "vi": "xanh tươi trở lại",
+      "en": "to turn green again",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El valle reverdece.",
+          "vi": "Thung lũng xanh trở lại.",
+          "en": "The valley is turning green again."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "reverdezco",
+          "reverdeces",
+          "reverdece",
+          "reverdecemos",
+          "reverdecéis",
+          "reverdecen"
+        ],
+        "indefinido": [
+          "reverdecí",
+          "reverdeciste",
+          "reverdeció",
+          "reverdecimos",
+          "reverdecisteis",
+          "reverdecieron"
+        ],
+        "imperfecto": [
+          "reverdecía",
+          "reverdecías",
+          "reverdecía",
+          "reverdecíamos",
+          "reverdecíais",
+          "reverdecían"
+        ],
+        "perfecto": [
+          "he reverdecido",
+          "has reverdecido",
+          "ha reverdecido",
+          "hemos reverdecido",
+          "habéis reverdecido",
+          "han reverdecido"
+        ],
+        "futuro": [
+          "reverdeceré",
+          "reverdecerás",
+          "reverdecerá",
+          "reverdeceremos",
+          "reverdeceréis",
+          "reverdecerán"
+        ],
+        "condicional": [
+          "reverdecería",
+          "reverdecerías",
+          "reverdecería",
+          "reverdeceríamos",
+          "reverdeceríais",
+          "reverdecerían"
+        ],
+        "subjuntivo": [
+          "reverdezca",
+          "reverdezcas",
+          "reverdezca",
+          "reverdezcamos",
+          "reverdezcáis",
+          "reverdezcan"
+        ],
+        "imperfecto de subjuntivo": [
+          "reverdeciera",
+          "reverdecieras",
+          "reverdeciera",
+          "reverdeciéramos",
+          "reverdecierais",
+          "reverdecieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera reverdecido",
+          "hubieras reverdecido",
+          "hubiera reverdecido",
+          "hubiéramos reverdecido",
+          "hubierais reverdecido",
+          "hubieran reverdecido"
+        ],
+        "condicional compuesto": [
+          "habría reverdecido",
+          "habrías reverdecido",
+          "habría reverdecido",
+          "habríamos reverdecido",
+          "habríais reverdecido",
+          "habrían reverdecido"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.guarecerse",
+      "conceptId": "es-c2-guarecerse",
+      "word": "guarecerse",
+      "vi": "trú ẩn",
+      "en": "to take shelter",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Nos guarecimos en una cueva.",
+          "vi": "Chúng tôi trú trong hang.",
+          "en": "We sheltered in a cave."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me guarezco",
+          "te guareces",
+          "se guarece",
+          "nos guarecemos",
+          "os guarecéis",
+          "se guarecen"
+        ],
+        "indefinido": [
+          "me guarecí",
+          "te guareciste",
+          "se guareció",
+          "nos guarecimos",
+          "os guarecisteis",
+          "se guarecieron"
+        ],
+        "imperfecto": [
+          "me guarecía",
+          "te guarecías",
+          "se guarecía",
+          "nos guarecíamos",
+          "os guarecíais",
+          "se guarecían"
+        ],
+        "perfecto": [
+          "me he guarecido",
+          "te has guarecido",
+          "se ha guarecido",
+          "nos hemos guarecido",
+          "os habéis guarecido",
+          "se han guarecido"
+        ],
+        "futuro": [
+          "me guareceré",
+          "te guarecerás",
+          "se guarecerá",
+          "nos guareceremos",
+          "os guareceréis",
+          "se guarecerán"
+        ],
+        "condicional": [
+          "me guarecería",
+          "te guarecerías",
+          "se guarecería",
+          "nos guareceríamos",
+          "os guareceríais",
+          "se guarecerían"
+        ],
+        "subjuntivo": [
+          "me guarezca",
+          "te guarezcas",
+          "se guarezca",
+          "nos guarezcamos",
+          "os guarezcáis",
+          "se guarezcan"
+        ],
+        "imperfecto de subjuntivo": [
+          "me guareciera",
+          "te guarecieras",
+          "se guareciera",
+          "nos guareciéramos",
+          "os guarecierais",
+          "se guarecieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera guarecido",
+          "te hubieras guarecido",
+          "se hubiera guarecido",
+          "nos hubiéramos guarecido",
+          "os hubierais guarecido",
+          "se hubieran guarecido"
+        ],
+        "condicional compuesto": [
+          "me habría guarecido",
+          "te habrías guarecido",
+          "se habría guarecido",
+          "nos habríamos guarecido",
+          "os habríais guarecido",
+          "se habrían guarecido"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.frondoso",
+      "conceptId": "es-c2-frondoso",
+      "word": "frondoso",
+      "vi": "um tùm",
+      "en": "leafy, luxuriant",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un bosque frondoso.",
+          "vi": "Rừng um tùm.",
+          "en": "A leafy wood."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.agreste",
+      "conceptId": "es-c2-agreste",
+      "word": "agreste",
+      "vi": "hoang sơ",
+      "en": "rugged, wild",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un paisaje agreste.",
+          "vi": "Cảnh hoang sơ.",
+          "en": "A rugged landscape."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.yermo",
+      "conceptId": "es-c2-yermo",
+      "word": "yermo",
+      "vi": "cằn cỗi",
+      "en": "barren",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Una tierra yerma.",
+          "vi": "Đất cằn.",
+          "en": "Barren land."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.umbrio",
+      "conceptId": "es-c2-umbrio",
+      "word": "umbrío",
+      "vi": "râm mát tối",
+      "en": "shady",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un rincón umbrío.",
+          "vi": "Góc râm mát.",
+          "en": "A shady corner."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.limpido",
+      "conceptId": "es-c2-limpido",
+      "word": "límpido",
+      "vi": "trong vắt",
+      "en": "limpid, crystal clear",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un cielo límpido.",
+          "vi": "Trời trong vắt.",
+          "en": "A limpid sky."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.lozano",
+      "conceptId": "es-c2-lozano",
+      "word": "lozano",
+      "vi": "tươi tốt",
+      "en": "lush, vigorous",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Las plantas están lozanas.",
+          "vi": "Cây cối tươi tốt.",
+          "en": "The plants look lush."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.marchito",
+      "conceptId": "es-c2-marchito",
+      "word": "marchito",
+      "vi": "héo úa",
+      "en": "withered",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Flores marchitas.",
+          "vi": "Hoa héo.",
+          "en": "Withered flowers."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c2.g.conforme",
+      "title": {
+        "vi": "Đến đâu… đến đó: conforme / a medida que",
+        "en": "As: conforme"
+      },
+      "pattern": "conforme + indicativo / subjuntivo (futuro)",
+      "explain": {
+        "vi": "Hai việc tiến triển song song.",
+        "en": "Two things progress together."
+      },
+      "examples": [
+        {
+          "text": "Conforme subíamos, hacía más frío.",
+          "vi": "Càng lên cao càng lạnh.",
+          "en": "As we climbed, it got colder."
+        },
+        {
+          "text": "Conforme avance el día, escampará.",
+          "vi": "Càng về sau trời sẽ tạnh.",
+          "en": "As the day goes on, it will clear."
+        },
+        {
+          "text": "A medida que crece, el río serpentea menos.",
+          "vi": "Sông càng lớn càng ít uốn.",
+          "en": "As it grows, the river winds less."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Conforme",
+          "after": "las horas, subía la marea.",
+          "answer": "pasaban",
+          "options": [
+            "pasaban",
+            "pasen",
+            "pasarían"
+          ],
+          "vi": "Giờ càng trôi, triều càng dâng.",
+          "en": "As the hours passed, the tide rose."
+        },
+        {
+          "type": "cloze",
+          "before": "Conforme",
+          "after": "llegando, que se sienten.",
+          "answer": "vayan",
+          "options": [
+            "van",
+            "vayan",
+            "irán"
+          ],
+          "vi": "Ai đến trước thì ngồi dần vào.",
+          "en": "Let them sit as they arrive."
+        },
+        {
+          "type": "cloze",
+          "before": "A",
+          "after": "que bajábamos, aparecía el valle.",
+          "answer": "medida",
+          "options": [
+            "medida",
+            "mitad",
+            "manera"
+          ],
+          "vi": "Càng xuống, thung lũng càng hiện ra.",
+          "en": "As we descended, the valley appeared."
+        },
+        {
+          "type": "order",
+          "text": "Conforme anochece refresca.",
+          "vi": "Tối dần thì mát dần.",
+          "en": "It cools as night falls."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.g.participio-concertado",
+      "title": {
+        "vi": "Mệnh đề phân từ",
+        "en": "Participle clauses"
+      },
+      "pattern": "participio (concordado) + sustantivo, oración",
+      "explain": {
+        "vi": "\"Sau khi / khi đã…\"; phân từ hòa hợp danh từ.",
+        "en": "\"Once …\"; the participle agrees."
+      },
+      "examples": [
+        {
+          "text": "Pasada la tormenta, salimos.",
+          "vi": "Bão qua, chúng tôi ra ngoài.",
+          "en": "The storm over, we went out."
+        },
+        {
+          "text": "Terminados los trabajos, abrirán el paso.",
+          "vi": "Xong việc sẽ mở đèo.",
+          "en": "Once work is done, the pass will open."
+        },
+        {
+          "text": "Vista la niebla, volvimos.",
+          "vi": "Thấy sương mù, chúng tôi quay về.",
+          "en": "Seeing the fog, we turned back."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "las lluvias, el campo reverdece.",
+          "answer": "Pasadas",
+          "options": [
+            "Pasados",
+            "Pasadas",
+            "Pasando"
+          ],
+          "vi": "Mưa qua, đồng xanh lại.",
+          "en": "After the rains, the fields turn green."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "el invierno, el puerto se cierra.",
+          "answer": "Llegado",
+          "options": [
+            "Llegado",
+            "Llegada",
+            "Llegar"
+          ],
+          "vi": "Đông đến, đèo đóng.",
+          "en": "Come winter, the pass closes."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "las maletas, partimos.",
+          "answer": "Hechas",
+          "options": [
+            "Hechas",
+            "Hechos",
+            "Haciendo de"
+          ],
+          "vi": "Xếp đồ xong, chúng tôi đi.",
+          "en": "Bags packed, we left."
+        },
+        {
+          "type": "order",
+          "text": "Cruzado el río acampamos en la orilla.",
+          "vi": "Qua sông, chúng tôi cắm trại trên bờ.",
+          "en": "Having crossed the river, we camped on the bank."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.g.no-bien",
+      "title": {
+        "vi": "Vừa… đã: no bien / apenas",
+        "en": "No sooner: no bien"
+      },
+      "pattern": "no bien / apenas + verbo, verbo",
+      "explain": {
+        "vi": "Hai việc nối ngay.",
+        "en": "One event right after another."
+      },
+      "examples": [
+        {
+          "text": "No bien salimos, empezó a llover.",
+          "vi": "Vừa ra khỏi thì mưa.",
+          "en": "No sooner had we left than it rained."
+        },
+        {
+          "text": "Apenas escampó, subimos.",
+          "vi": "Vừa tạnh là leo lên.",
+          "en": "As soon as it cleared, we went up."
+        },
+        {
+          "text": "No bien despunte el sol, partiremos.",
+          "vi": "Mặt trời vừa ló ta sẽ đi.",
+          "en": "As soon as the sun rises, we will set off."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "No",
+          "after": "llegó, preguntó por ti.",
+          "answer": "bien",
+          "options": [
+            "bien",
+            "mal",
+            "más"
+          ],
+          "vi": "Vừa đến đã hỏi bạn.",
+          "en": "No sooner had she arrived than she asked for you."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "amaneció, bajó la niebla.",
+          "answer": "Apenas",
+          "options": [
+            "Apenas",
+            "A duras",
+            "Casi que"
+          ],
+          "vi": "Trời vừa sáng, sương xuống.",
+          "en": "Day had barely broken when the fog came down."
+        },
+        {
+          "type": "cloze",
+          "before": "No bien",
+          "after": ", saldremos.",
+          "answer": "escampe",
+          "options": [
+            "escampa",
+            "escampe",
+            "escampará"
+          ],
+          "vi": "Vừa tạnh ta sẽ đi.",
+          "en": "The moment it stops, we will go."
+        },
+        {
+          "type": "order",
+          "text": "Apenas pisamos la cumbre volvió la ventisca.",
+          "vi": "Vừa đặt chân lên đỉnh, bão tuyết trở lại.",
+          "en": "We had barely reached the top when the blizzard returned."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c2.r.travesia",
+      "title": {
+        "vi": "Chuyến băng núi",
+        "en": "The crossing"
+      },
+      "lines": [
+        {
+          "text": "No bien despuntó el alba, salimos hacia el páramo con las mochilas al hombro.",
+          "vi": "Vừa rạng đông, chúng tôi khoác ba lô đi lên vùng cao.",
+          "en": "As soon as dawn broke, we set off for the moor with packs on our backs."
+        },
+        {
+          "text": "El sendero serpenteaba entre riscos y la escarcha crujía bajo las botas.",
+          "vi": "Lối mòn luồn giữa mỏm đá, sương muối lạo xạo dưới ủng.",
+          "en": "The path wound among crags and frost crunched under our boots."
+        },
+        {
+          "text": "A mediodía nos sorprendió un aguacero y hubo que guarecerse en una hondonada.",
+          "vi": "Giữa trưa mưa rào ập đến, phải trú trong chỗ trũng.",
+          "en": "At noon a downpour caught us and we had to shelter in a hollow."
+        },
+        {
+          "text": "Pasada la tormenta, el valle apareció limpio y lozano, como recién estrenado.",
+          "vi": "Bão qua, thung lũng hiện ra sạch tươi như mới.",
+          "en": "The storm over, the valley appeared fresh and lush, as if new."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Giữa trưa chuyện gì xảy ra?",
+            "en": "What happened at noon?"
+          },
+          "options": [
+            {
+              "vi": "Mưa rào",
+              "en": "A downpour"
+            },
+            {
+              "vi": "Bão tuyết",
+              "en": "A blizzard"
+            },
+            {
+              "vi": "Lạc đường",
+              "en": "They got lost"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Sau bão thung lũng thế nào?",
+            "en": "How was the valley afterwards?"
+          },
+          "options": [
+            {
+              "vi": "Tươi sạch",
+              "en": "Fresh and lush"
+            },
+            {
+              "vi": "Cằn cỗi",
+              "en": "Barren"
+            },
+            {
+              "vi": "Ngập sương",
+              "en": "Foggy"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

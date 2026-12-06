@@ -1,0 +1,1386 @@
+{
+  "id": "es.c2.u11",
+  "lang": "es",
+  "level": "C2",
+  "unit": 11,
+  "title": {
+    "vi": "Mỹ thuật và âm nhạc",
+    "en": "Fine art and music"
+  },
+  "words": [
+    {
+      "id": "es.c2.bastidor",
+      "conceptId": "es-c2-bastidor",
+      "word": "bastidor",
+      "vi": "khung căng vải",
+      "en": "stretcher frame",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Tensó el lienzo en el bastidor.",
+          "vi": "Căng vải lên khung.",
+          "en": "He stretched the canvas on the frame."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.pincelada",
+      "conceptId": "es-c2-pincelada",
+      "word": "pincelada",
+      "vi": "nét cọ",
+      "en": "brushstroke",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Bastan unas pinceladas.",
+          "vi": "Chỉ vài nét cọ là đủ.",
+          "en": "A few brushstrokes are enough."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.veladura",
+      "conceptId": "es-c2-veladura",
+      "word": "veladura",
+      "vi": "lớp tráng màu mỏng",
+      "en": "glaze",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Aplicó una veladura azul.",
+          "vi": "Quét lớp màu xanh mỏng.",
+          "en": "She applied a blue glaze."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.claroscuro",
+      "conceptId": "es-c2-claroscuro",
+      "word": "claroscuro",
+      "vi": "tương phản sáng tối",
+      "en": "chiaroscuro",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Domina el claroscuro.",
+          "vi": "Làm chủ sáng tối.",
+          "en": "He masters chiaroscuro."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.retablo",
+      "conceptId": "es-c2-retablo",
+      "word": "retablo",
+      "vi": "bàn thờ trang trí",
+      "en": "altarpiece",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El retablo es del siglo XV.",
+          "vi": "Bàn thờ từ thế kỷ 15.",
+          "en": "The altarpiece is from the 15th century."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.triptico",
+      "conceptId": "es-c2-triptico",
+      "word": "tríptico",
+      "vi": "tranh ba tấm",
+      "en": "triptych",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Admiramos el tríptico.",
+          "vi": "Chúng tôi ngắm bức ba tấm.",
+          "en": "We admired the triptych."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.friso",
+      "conceptId": "es-c2-friso",
+      "word": "friso",
+      "vi": "diềm trang trí",
+      "en": "frieze",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El friso narra una batalla.",
+          "vi": "Diềm kể một trận đánh.",
+          "en": "The frieze depicts a battle."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.capitel",
+      "conceptId": "es-c2-capitel",
+      "word": "capitel",
+      "vi": "đầu cột",
+      "en": "capital of a column",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Cada capitel es distinto.",
+          "vi": "Mỗi đầu cột một khác.",
+          "en": "Each capital is different."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.roseton",
+      "conceptId": "es-c2-roseton",
+      "word": "rosetón",
+      "vi": "cửa sổ hoa hồng",
+      "en": "rose window",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La luz entra por el rosetón.",
+          "vi": "Nắng vào qua cửa hoa hồng.",
+          "en": "Light comes through the rose window."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.marchante",
+      "conceptId": "es-c2-marchante",
+      "word": "marchante",
+      "vi": "người buôn tranh",
+      "en": "art dealer",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El marchante fijó el precio.",
+          "vi": "Người buôn tranh định giá.",
+          "en": "The dealer set the price."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.pinacoteca",
+      "conceptId": "es-c2-pinacoteca",
+      "word": "pinacoteca",
+      "vi": "phòng tranh, bảo tàng hội họa",
+      "en": "picture gallery",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Visitó la pinacoteca.",
+          "vi": "Thăm bảo tàng hội họa.",
+          "en": "He visited the picture gallery."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.tasacion",
+      "conceptId": "es-c2-tasacion",
+      "word": "tasación",
+      "vi": "định giá",
+      "en": "valuation",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La tasación sorprendió.",
+          "vi": "Mức định giá gây bất ngờ.",
+          "en": "The valuation came as a surprise."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c2.acorde",
+      "conceptId": "es-c2-acorde",
+      "word": "acorde",
+      "vi": "hợp âm",
+      "en": "chord",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Sonó el primer acorde.",
+          "vi": "Hợp âm đầu vang lên.",
+          "en": "The first chord sounded."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.arreglo",
+      "conceptId": "es-c2-arreglo",
+      "word": "arreglo",
+      "vi": "bản phối; sự sửa",
+      "en": "arrangement; repair",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un arreglo para cuerda.",
+          "vi": "Bản phối cho đàn dây.",
+          "en": "An arrangement for strings."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.batuta",
+      "conceptId": "es-c2-batuta",
+      "word": "batuta",
+      "vi": "đũa chỉ huy",
+      "en": "conductor's baton",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Tomó la batuta.",
+          "vi": "Cầm đũa chỉ huy.",
+          "en": "She took up the baton."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.escenografia",
+      "conceptId": "es-c2-escenografia",
+      "word": "escenografía",
+      "vi": "thiết kế sân khấu",
+      "en": "stage design",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La escenografía es austera.",
+          "vi": "Sân khấu giản dị.",
+          "en": "The set design is austere."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.bambalinas",
+      "conceptId": "es-c2-bambalinas",
+      "word": "bambalinas",
+      "vi": "hậu trường",
+      "en": "behind the scenes",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Mandaba entre bambalinas.",
+          "vi": "Điều khiển trong hậu trường.",
+          "en": "He ran things behind the scenes."
+        }
+      ],
+      "needsReview": true,
+      "article": "las",
+      "gender": "f"
+    },
+    {
+      "id": "es.c2.tramoya",
+      "conceptId": "es-c2-tramoya",
+      "word": "tramoya",
+      "vi": "máy móc sân khấu; mưu ngầm",
+      "en": "stage machinery",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Se veía la tramoya.",
+          "vi": "Lộ cả máy móc sân khấu.",
+          "en": "The stage machinery showed."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.aforo",
+      "conceptId": "es-c2-aforo",
+      "word": "aforo",
+      "vi": "sức chứa",
+      "en": "seating capacity",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El aforo está completo.",
+          "vi": "Hết chỗ.",
+          "en": "The house is full."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.ovacion",
+      "conceptId": "es-c2-ovacion",
+      "word": "ovación",
+      "vi": "tràng hoan hô",
+      "en": "ovation",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Recibió una larga ovación.",
+          "vi": "Nhận tràng hoan hô dài.",
+          "en": "He got a long ovation."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c2.abucheo",
+      "conceptId": "es-c2-abucheo",
+      "word": "abucheo",
+      "vi": "tiếng la ó",
+      "en": "booing",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Hubo abucheos.",
+          "vi": "Có tiếng la ó.",
+          "en": "There was booing."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.cincelar",
+      "conceptId": "es-c2-cincelar",
+      "word": "cincelar",
+      "vi": "đục chạm",
+      "en": "to chisel",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Cinceló el mármol.",
+          "vi": "Đục cẩm thạch.",
+          "en": "He chiselled the marble."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "cincelo",
+          "cincelas",
+          "cincela",
+          "cincelamos",
+          "cinceláis",
+          "cincelan"
+        ],
+        "indefinido": [
+          "cincelé",
+          "cincelaste",
+          "cinceló",
+          "cincelamos",
+          "cincelasteis",
+          "cincelaron"
+        ],
+        "imperfecto": [
+          "cincelaba",
+          "cincelabas",
+          "cincelaba",
+          "cincelábamos",
+          "cincelabais",
+          "cincelaban"
+        ],
+        "perfecto": [
+          "he cincelado",
+          "has cincelado",
+          "ha cincelado",
+          "hemos cincelado",
+          "habéis cincelado",
+          "han cincelado"
+        ],
+        "futuro": [
+          "cincelaré",
+          "cincelarás",
+          "cincelará",
+          "cincelaremos",
+          "cincelaréis",
+          "cincelarán"
+        ],
+        "condicional": [
+          "cincelaría",
+          "cincelarías",
+          "cincelaría",
+          "cincelaríamos",
+          "cincelaríais",
+          "cincelarían"
+        ],
+        "subjuntivo": [
+          "cincele",
+          "cinceles",
+          "cincele",
+          "cincelemos",
+          "cinceléis",
+          "cincelen"
+        ],
+        "imperfecto de subjuntivo": [
+          "cincelara",
+          "cincelaras",
+          "cincelara",
+          "cinceláramos",
+          "cincelarais",
+          "cincelaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera cincelado",
+          "hubieras cincelado",
+          "hubiera cincelado",
+          "hubiéramos cincelado",
+          "hubierais cincelado",
+          "hubieran cincelado"
+        ],
+        "condicional compuesto": [
+          "habría cincelado",
+          "habrías cincelado",
+          "habría cincelado",
+          "habríamos cincelado",
+          "habríais cincelado",
+          "habrían cincelado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.tallar",
+      "conceptId": "es-c2-tallar",
+      "word": "tallar",
+      "vi": "chạm khắc",
+      "en": "to carve",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Talla figuras de madera.",
+          "vi": "Khắc tượng gỗ.",
+          "en": "She carves wooden figures."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "tallo",
+          "tallas",
+          "talla",
+          "tallamos",
+          "talláis",
+          "tallan"
+        ],
+        "indefinido": [
+          "tallé",
+          "tallaste",
+          "talló",
+          "tallamos",
+          "tallasteis",
+          "tallaron"
+        ],
+        "imperfecto": [
+          "tallaba",
+          "tallabas",
+          "tallaba",
+          "tallábamos",
+          "tallabais",
+          "tallaban"
+        ],
+        "perfecto": [
+          "he tallado",
+          "has tallado",
+          "ha tallado",
+          "hemos tallado",
+          "habéis tallado",
+          "han tallado"
+        ],
+        "futuro": [
+          "tallaré",
+          "tallarás",
+          "tallará",
+          "tallaremos",
+          "tallaréis",
+          "tallarán"
+        ],
+        "condicional": [
+          "tallaría",
+          "tallarías",
+          "tallaría",
+          "tallaríamos",
+          "tallaríais",
+          "tallarían"
+        ],
+        "subjuntivo": [
+          "talle",
+          "talles",
+          "talle",
+          "tallemos",
+          "talléis",
+          "tallen"
+        ],
+        "imperfecto de subjuntivo": [
+          "tallara",
+          "tallaras",
+          "tallara",
+          "talláramos",
+          "tallarais",
+          "tallaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera tallado",
+          "hubieras tallado",
+          "hubiera tallado",
+          "hubiéramos tallado",
+          "hubierais tallado",
+          "hubieran tallado"
+        ],
+        "condicional compuesto": [
+          "habría tallado",
+          "habrías tallado",
+          "habría tallado",
+          "habríamos tallado",
+          "habríais tallado",
+          "habrían tallado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.desafinar",
+      "conceptId": "es-c2-desafinar",
+      "word": "desafinar",
+      "vi": "hát, đàn lạc tông",
+      "en": "to be out of tune",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El violín desafina.",
+          "vi": "Vĩ cầm lạc tông.",
+          "en": "The violin is out of tune."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "desafino",
+          "desafinas",
+          "desafina",
+          "desafinamos",
+          "desafináis",
+          "desafinan"
+        ],
+        "indefinido": [
+          "desafiné",
+          "desafinaste",
+          "desafinó",
+          "desafinamos",
+          "desafinasteis",
+          "desafinaron"
+        ],
+        "imperfecto": [
+          "desafinaba",
+          "desafinabas",
+          "desafinaba",
+          "desafinábamos",
+          "desafinabais",
+          "desafinaban"
+        ],
+        "perfecto": [
+          "he desafinado",
+          "has desafinado",
+          "ha desafinado",
+          "hemos desafinado",
+          "habéis desafinado",
+          "han desafinado"
+        ],
+        "futuro": [
+          "desafinaré",
+          "desafinarás",
+          "desafinará",
+          "desafinaremos",
+          "desafinaréis",
+          "desafinarán"
+        ],
+        "condicional": [
+          "desafinaría",
+          "desafinarías",
+          "desafinaría",
+          "desafinaríamos",
+          "desafinaríais",
+          "desafinarían"
+        ],
+        "subjuntivo": [
+          "desafine",
+          "desafines",
+          "desafine",
+          "desafinemos",
+          "desafinéis",
+          "desafinen"
+        ],
+        "imperfecto de subjuntivo": [
+          "desafinara",
+          "desafinaras",
+          "desafinara",
+          "desafináramos",
+          "desafinarais",
+          "desafinaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera desafinado",
+          "hubieras desafinado",
+          "hubiera desafinado",
+          "hubiéramos desafinado",
+          "hubierais desafinado",
+          "hubieran desafinado"
+        ],
+        "condicional compuesto": [
+          "habría desafinado",
+          "habrías desafinado",
+          "habría desafinado",
+          "habríamos desafinado",
+          "habríais desafinado",
+          "habrían desafinado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.entonar",
+      "conceptId": "es-c2-entonar",
+      "word": "entonar",
+      "vi": "xướng giọng",
+      "en": "to intone, sing in tune",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El coro entonó el himno.",
+          "vi": "Dàn hợp xướng cất bài ca.",
+          "en": "The choir struck up the anthem."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "entono",
+          "entonas",
+          "entona",
+          "entonamos",
+          "entonáis",
+          "entonan"
+        ],
+        "indefinido": [
+          "entoné",
+          "entonaste",
+          "entonó",
+          "entonamos",
+          "entonasteis",
+          "entonaron"
+        ],
+        "imperfecto": [
+          "entonaba",
+          "entonabas",
+          "entonaba",
+          "entonábamos",
+          "entonabais",
+          "entonaban"
+        ],
+        "perfecto": [
+          "he entonado",
+          "has entonado",
+          "ha entonado",
+          "hemos entonado",
+          "habéis entonado",
+          "han entonado"
+        ],
+        "futuro": [
+          "entonaré",
+          "entonarás",
+          "entonará",
+          "entonaremos",
+          "entonaréis",
+          "entonarán"
+        ],
+        "condicional": [
+          "entonaría",
+          "entonarías",
+          "entonaría",
+          "entonaríamos",
+          "entonaríais",
+          "entonarían"
+        ],
+        "subjuntivo": [
+          "entone",
+          "entones",
+          "entone",
+          "entonemos",
+          "entonéis",
+          "entonen"
+        ],
+        "imperfecto de subjuntivo": [
+          "entonara",
+          "entonaras",
+          "entonara",
+          "entonáramos",
+          "entonarais",
+          "entonaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera entonado",
+          "hubieras entonado",
+          "hubiera entonado",
+          "hubiéramos entonado",
+          "hubierais entonado",
+          "hubieran entonado"
+        ],
+        "condicional compuesto": [
+          "habría entonado",
+          "habrías entonado",
+          "habría entonado",
+          "habríamos entonado",
+          "habríais entonado",
+          "habrían entonado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.tararear",
+      "conceptId": "es-c2-tararear",
+      "word": "tararear",
+      "vi": "ngân nga",
+      "en": "to hum",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Tarareaba una melodía.",
+          "vi": "Ngân nga một giai điệu.",
+          "en": "He was humming a tune."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "tarareo",
+          "tarareas",
+          "tararea",
+          "tarareamos",
+          "tarareáis",
+          "tararean"
+        ],
+        "indefinido": [
+          "tarareé",
+          "tarareaste",
+          "tarareó",
+          "tarareamos",
+          "tarareasteis",
+          "tararearon"
+        ],
+        "imperfecto": [
+          "tarareaba",
+          "tarareabas",
+          "tarareaba",
+          "tarareábamos",
+          "tarareabais",
+          "tarareaban"
+        ],
+        "perfecto": [
+          "he tarareado",
+          "has tarareado",
+          "ha tarareado",
+          "hemos tarareado",
+          "habéis tarareado",
+          "han tarareado"
+        ],
+        "futuro": [
+          "tararearé",
+          "tararearás",
+          "tarareará",
+          "tararearemos",
+          "tararearéis",
+          "tararearán"
+        ],
+        "condicional": [
+          "tararearía",
+          "tararearías",
+          "tararearía",
+          "tararearíamos",
+          "tararearíais",
+          "tararearían"
+        ],
+        "subjuntivo": [
+          "tararee",
+          "tararees",
+          "tararee",
+          "tarareemos",
+          "tarareéis",
+          "tarareen"
+        ],
+        "imperfecto de subjuntivo": [
+          "tarareara",
+          "tararearas",
+          "tarareara",
+          "tarareáramos",
+          "tararearais",
+          "tararearan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera tarareado",
+          "hubieras tarareado",
+          "hubiera tarareado",
+          "hubiéramos tarareado",
+          "hubierais tarareado",
+          "hubieran tarareado"
+        ],
+        "condicional compuesto": [
+          "habría tarareado",
+          "habrías tarareado",
+          "habría tarareado",
+          "habríamos tarareado",
+          "habríais tarareado",
+          "habrían tarareado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.ovacionar",
+      "conceptId": "es-c2-ovacionar",
+      "word": "ovacionar",
+      "vi": "hoan hô",
+      "en": "to give an ovation",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El público la ovacionó.",
+          "vi": "Khán giả hoan hô cô.",
+          "en": "The audience gave her an ovation."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "ovaciono",
+          "ovacionas",
+          "ovaciona",
+          "ovacionamos",
+          "ovacionáis",
+          "ovacionan"
+        ],
+        "indefinido": [
+          "ovacioné",
+          "ovacionaste",
+          "ovacionó",
+          "ovacionamos",
+          "ovacionasteis",
+          "ovacionaron"
+        ],
+        "imperfecto": [
+          "ovacionaba",
+          "ovacionabas",
+          "ovacionaba",
+          "ovacionábamos",
+          "ovacionabais",
+          "ovacionaban"
+        ],
+        "perfecto": [
+          "he ovacionado",
+          "has ovacionado",
+          "ha ovacionado",
+          "hemos ovacionado",
+          "habéis ovacionado",
+          "han ovacionado"
+        ],
+        "futuro": [
+          "ovacionaré",
+          "ovacionarás",
+          "ovacionará",
+          "ovacionaremos",
+          "ovacionaréis",
+          "ovacionarán"
+        ],
+        "condicional": [
+          "ovacionaría",
+          "ovacionarías",
+          "ovacionaría",
+          "ovacionaríamos",
+          "ovacionaríais",
+          "ovacionarían"
+        ],
+        "subjuntivo": [
+          "ovacione",
+          "ovaciones",
+          "ovacione",
+          "ovacionemos",
+          "ovacionéis",
+          "ovacionen"
+        ],
+        "imperfecto de subjuntivo": [
+          "ovacionara",
+          "ovacionaras",
+          "ovacionara",
+          "ovacionáramos",
+          "ovacionarais",
+          "ovacionaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera ovacionado",
+          "hubieras ovacionado",
+          "hubiera ovacionado",
+          "hubiéramos ovacionado",
+          "hubierais ovacionado",
+          "hubieran ovacionado"
+        ],
+        "condicional compuesto": [
+          "habría ovacionado",
+          "habrías ovacionado",
+          "habría ovacionado",
+          "habríamos ovacionado",
+          "habríais ovacionado",
+          "habrían ovacionado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.evocador",
+      "conceptId": "es-c2-evocador",
+      "word": "evocador",
+      "vi": "gợi nhớ",
+      "en": "evocative",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Una música evocadora.",
+          "vi": "Âm nhạc gợi nhớ.",
+          "en": "Evocative music."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.sublime",
+      "conceptId": "es-c2-sublime",
+      "word": "sublime",
+      "vi": "tuyệt mỹ",
+      "en": "sublime",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Una interpretación sublime.",
+          "vi": "Màn trình diễn tuyệt mỹ.",
+          "en": "A sublime performance."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.estrafalario",
+      "conceptId": "es-c2-estrafalario",
+      "word": "estrafalario",
+      "vi": "lập dị",
+      "en": "outlandish",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un montaje estrafalario.",
+          "vi": "Dàn dựng lập dị.",
+          "en": "An outlandish production."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.manido",
+      "conceptId": "es-c2-manido",
+      "word": "manido",
+      "vi": "sáo mòn",
+      "en": "hackneyed",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un tema manido.",
+          "vi": "Đề tài sáo mòn.",
+          "en": "A hackneyed theme."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.sobrecogedor",
+      "conceptId": "es-c2-sobrecogedor",
+      "word": "sobrecogedor",
+      "vi": "làm lặng người",
+      "en": "awe-inspiring",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un silencio sobrecogedor.",
+          "vi": "Sự im lặng làm lặng người.",
+          "en": "An awe-inspiring silence."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c2.g.tener-algo-de",
+      "title": {
+        "vi": "Có chút gì đó: tener algo de",
+        "en": "To have something of"
+      },
+      "pattern": "tener algo / mucho / poco / nada de + sust./adj.",
+      "explain": {
+        "vi": "\"Mang dáng dấp\".",
+        "en": "\"There is something … about it\"."
+      },
+      "examples": [
+        {
+          "text": "El cuadro tiene algo de sueño.",
+          "vi": "Bức tranh có gì đó như mơ.",
+          "en": "There is something dreamlike about the painting."
+        },
+        {
+          "text": "No tiene nada de original.",
+          "vi": "Chẳng có gì độc đáo.",
+          "en": "There is nothing original about it."
+        },
+        {
+          "text": "Su gesto tuvo mucho de teatro.",
+          "vi": "Cử chỉ ấy đậm chất kịch.",
+          "en": "His gesture was largely theatre."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "La obra tiene",
+          "after": "de autobiografía.",
+          "answer": "algo",
+          "options": [
+            "algo",
+            "alguien",
+            "alguno"
+          ],
+          "vi": "Tác phẩm có phần tự truyện.",
+          "en": "The work is partly autobiographical."
+        },
+        {
+          "type": "cloze",
+          "before": "El concierto no tuvo",
+          "after": "de improvisado.",
+          "answer": "nada",
+          "options": [
+            "nada",
+            "nadie",
+            "ninguno"
+          ],
+          "vi": "Buổi diễn chẳng hề ngẫu hứng.",
+          "en": "There was nothing improvised about it."
+        },
+        {
+          "type": "cloze",
+          "before": "Ese retablo tiene mucho",
+          "after": "italiano.",
+          "answer": "de",
+          "options": [
+            "de",
+            "a",
+            "como a"
+          ],
+          "vi": "Bàn thờ ấy đậm chất Ý.",
+          "en": "The altarpiece is very Italian."
+        },
+        {
+          "type": "order",
+          "text": "Su música tiene algo de nana.",
+          "vi": "Nhạc của cô có gì như lời ru.",
+          "en": "Her music has something of a lullaby."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.g.diriase",
+      "title": {
+        "vi": "Cứ như là: diríase",
+        "en": "One would say"
+      },
+      "pattern": "diríase + sust./adj. / que + indicativo",
+      "explain": {
+        "vi": "Lối văn: \"người ta bảo là…\".",
+        "en": "Literary \"one would say\"."
+      },
+      "examples": [
+        {
+          "text": "Más que un retrato, diríase una confesión.",
+          "vi": "Hơn là chân dung, cứ như lời thú tội.",
+          "en": "More than a portrait, one would call it a confession."
+        },
+        {
+          "text": "Diríase que las figuras respiran.",
+          "vi": "Cứ như các nhân vật đang thở.",
+          "en": "The figures seem to breathe."
+        },
+        {
+          "text": "Callaba, diríase ausente.",
+          "vi": "Im lặng, như vắng hồn.",
+          "en": "He was silent, absent one might say."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "que el mármol está vivo.",
+          "answer": "Diríase",
+          "options": [
+            "Diríase",
+            "Dígase de",
+            "Decirse"
+          ],
+          "vi": "Cứ như cẩm thạch sống.",
+          "en": "One would say the marble is alive."
+        },
+        {
+          "type": "cloze",
+          "before": "Más que música,",
+          "after": "un lamento.",
+          "answer": "diríase",
+          "options": [
+            "diríase",
+            "diciéndose",
+            "dicho de"
+          ],
+          "vi": "Hơn là nhạc, như tiếng than.",
+          "en": "Less music than lament."
+        },
+        {
+          "type": "cloze",
+          "before": "Diríase que el tiempo se",
+          "after": ".",
+          "answer": "ha detenido",
+          "options": [
+            "ha detenido",
+            "detener",
+            "deteniendo"
+          ],
+          "vi": "Tưởng thời gian dừng lại.",
+          "en": "Time seems to have stopped."
+        },
+        {
+          "type": "order",
+          "text": "Diríase que nadie quería marcharse.",
+          "vi": "Tưởng chừng chẳng ai muốn về.",
+          "en": "No one seemed to want to leave."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.g.todo-un",
+      "title": {
+        "vi": "Quả là một: todo un",
+        "en": "Quite a: todo un"
+      },
+      "pattern": "todo un / toda una + sust.",
+      "explain": {
+        "vi": "Nhấn tầm cỡ.",
+        "en": "Emphasises stature."
+      },
+      "examples": [
+        {
+          "text": "Fue todo un acontecimiento.",
+          "vi": "Quả là một sự kiện.",
+          "en": "It was quite an event."
+        },
+        {
+          "text": "Es toda una artista.",
+          "vi": "Đúng là một nghệ sĩ.",
+          "en": "She is every inch an artist."
+        },
+        {
+          "text": "Entrar ahí es toda una experiencia.",
+          "vi": "Vào đó là cả một trải nghiệm.",
+          "en": "Going in is quite an experience."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "El estreno fue",
+          "after": "éxito.",
+          "answer": "todo un",
+          "options": [
+            "todo un",
+            "todo el de",
+            "un todo"
+          ],
+          "vi": "Buổi ra mắt đại thành công.",
+          "en": "The premiere was quite a success."
+        },
+        {
+          "type": "cloze",
+          "before": "Tocar así es",
+          "after": "hazaña.",
+          "answer": "toda una",
+          "options": [
+            "toda una",
+            "todo un",
+            "toda la de"
+          ],
+          "vi": "Đàn được vậy là kỳ tích.",
+          "en": "Playing like that is quite a feat."
+        },
+        {
+          "type": "cloze",
+          "before": "Se ha convertido en todo",
+          "after": "maestro.",
+          "answer": "un",
+          "options": [
+            "un",
+            "el",
+            "lo"
+          ],
+          "vi": "Đã thành bậc thầy thực thụ.",
+          "en": "He has become a real master."
+        },
+        {
+          "type": "order",
+          "text": "Ver el tríptico fue toda una revelación.",
+          "vi": "Ngắm bức ba tấm là cả một khám phá.",
+          "en": "Seeing the triptych was a revelation."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c2.r.estreno",
+      "title": {
+        "vi": "Đêm công diễn",
+        "en": "Opening night"
+      },
+      "lines": [
+        {
+          "text": "El aforo estaba completo y entre bambalinas reinaba un nerviosismo contenido.",
+          "vi": "Rạp kín chỗ, hậu trường căng mà nén.",
+          "en": "The house was full and there was a restrained nervousness backstage."
+        },
+        {
+          "text": "La joven directora tomó la batuta ante una orquesta que le doblaba la edad.",
+          "vi": "Nữ nhạc trưởng trẻ cầm đũa trước dàn nhạc gấp đôi tuổi mình.",
+          "en": "The young conductor took the baton before players twice her age."
+        },
+        {
+          "text": "Un violín desafinó al principio, pero el último movimiento fue sencillamente sobrecogedor.",
+          "vi": "Một vĩ cầm lạc tông lúc đầu, nhưng chương cuối thật làm lặng người.",
+          "en": "A violin was off at first, but the last movement was simply awe-inspiring."
+        },
+        {
+          "text": "Quienes habían venido a abuchear acabaron ovacionándola de pie.",
+          "vi": "Những người đến để la ó cuối cùng đứng dậy hoan hô.",
+          "en": "Those who had come to boo ended up applauding on their feet."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Lúc đầu có sự cố gì?",
+            "en": "What went wrong early on?"
+          },
+          "options": [
+            {
+              "vi": "Vĩ cầm lạc tông",
+              "en": "A violin was off"
+            },
+            {
+              "vi": "Mất điện",
+              "en": "A power cut"
+            },
+            {
+              "vi": "Nhạc trưởng đến muộn",
+              "en": "The conductor was late"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Kết thúc ra sao?",
+            "en": "How did it end?"
+          },
+          "options": [
+            {
+              "vi": "Khán giả đứng hoan hô",
+              "en": "A standing ovation"
+            },
+            {
+              "vi": "Bị la ó",
+              "en": "Booing"
+            },
+            {
+              "vi": "Bỏ dở",
+              "en": "It stopped"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

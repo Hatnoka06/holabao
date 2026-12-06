@@ -1,0 +1,1400 @@
+{
+  "id": "es.c2.u10",
+  "lang": "es",
+  "level": "C2",
+  "unit": 10,
+  "title": {
+    "vi": "Lịch sử và ký ức",
+    "en": "History and memory"
+  },
+  "words": [
+    {
+      "id": "es.c2.efemeride",
+      "conceptId": "es-c2-efemeride",
+      "word": "efeméride",
+      "vi": "ngày kỷ niệm sự kiện",
+      "en": "anniversary of an event",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Hoy se celebra una efeméride.",
+          "vi": "Hôm nay là ngày kỷ niệm.",
+          "en": "Today marks an anniversary."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c2.estamento",
+      "conceptId": "es-c2-estamento",
+      "word": "estamento",
+      "vi": "đẳng cấp xã hội",
+      "en": "social estate",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El clero era un estamento.",
+          "vi": "Tăng lữ là một đẳng cấp.",
+          "en": "The clergy was an estate."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.vasallo",
+      "conceptId": "es-c2-vasallo",
+      "word": "vasallo",
+      "vi": "chư hầu",
+      "en": "vassal",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El vasallo juraba lealtad.",
+          "vi": "Chư hầu thề trung thành.",
+          "en": "The vassal swore loyalty."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.siervo",
+      "conceptId": "es-c2-siervo",
+      "word": "siervo",
+      "vi": "nông nô",
+      "en": "serf",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El siervo no podía marcharse.",
+          "vi": "Nông nô không được rời đi.",
+          "en": "The serf could not leave."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.yugo",
+      "conceptId": "es-c2-yugo",
+      "word": "yugo",
+      "vi": "ách",
+      "en": "yoke",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Se libraron del yugo.",
+          "vi": "Họ thoát khỏi ách.",
+          "en": "They threw off the yoke."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.exodo",
+      "conceptId": "es-c2-exodo",
+      "word": "éxodo",
+      "vi": "cuộc di tản lớn",
+      "en": "exodus",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El éxodo rural vació los pueblos.",
+          "vi": "Di cư khỏi nông thôn làm làng trống.",
+          "en": "The rural exodus emptied the villages."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.diaspora",
+      "conceptId": "es-c2-diaspora",
+      "word": "diáspora",
+      "vi": "cộng đồng ly hương",
+      "en": "diaspora",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La diáspora conserva la lengua.",
+          "vi": "Cộng đồng ly hương giữ tiếng.",
+          "en": "The diaspora keeps the language."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.expolio",
+      "conceptId": "es-c2-expolio",
+      "word": "expolio",
+      "vi": "sự cướp phá",
+      "en": "plundering",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El expolio del patrimonio.",
+          "vi": "Nạn cướp phá di sản.",
+          "en": "The plundering of heritage."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.asedio",
+      "conceptId": "es-c2-asedio",
+      "word": "asedio",
+      "vi": "cuộc vây hãm",
+      "en": "siege",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El asedio duró un año.",
+          "vi": "Cuộc vây hãm kéo dài một năm.",
+          "en": "The siege lasted a year."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.hambruna",
+      "conceptId": "es-c2-hambruna",
+      "word": "hambruna",
+      "vi": "nạn đói",
+      "en": "famine",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La hambruna causó miles de muertes.",
+          "vi": "Nạn đói làm hàng nghìn người chết.",
+          "en": "The famine killed thousands."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.estirpe",
+      "conceptId": "es-c2-estirpe",
+      "word": "estirpe",
+      "vi": "dòng dõi",
+      "en": "lineage",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Pertenece a una estirpe antigua.",
+          "vi": "Thuộc dòng dõi cổ.",
+          "en": "He belongs to an ancient line."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c2.abolengo",
+      "conceptId": "es-c2-abolengo",
+      "word": "abolengo",
+      "vi": "gốc gác quyền quý",
+      "en": "ancestry",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Una familia de abolengo.",
+          "vi": "Gia đình trâm anh.",
+          "en": "A family of noble ancestry."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.blason",
+      "conceptId": "es-c2-blason",
+      "word": "blasón",
+      "vi": "huy hiệu gia tộc",
+      "en": "coat of arms",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El blasón preside la puerta.",
+          "vi": "Huy hiệu treo trên cửa.",
+          "en": "The coat of arms crowns the door."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.legajo",
+      "conceptId": "es-c2-legajo",
+      "word": "legajo",
+      "vi": "tập hồ sơ cũ",
+      "en": "bundle of old documents",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Halló la carta en un legajo.",
+          "vi": "Tìm thấy thư trong tập hồ sơ cũ.",
+          "en": "He found the letter in a bundle."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.pergamino",
+      "conceptId": "es-c2-pergamino",
+      "word": "pergamino",
+      "vi": "giấy da",
+      "en": "parchment",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un pergamino medieval.",
+          "vi": "Tờ giấy da trung cổ.",
+          "en": "A medieval parchment."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.esplendor",
+      "conceptId": "es-c2-esplendor",
+      "word": "esplendor",
+      "vi": "thời huy hoàng",
+      "en": "splendour",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La ciudad vivió su esplendor.",
+          "vi": "Thành phố từng huy hoàng.",
+          "en": "The city had its heyday."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.decadencia",
+      "conceptId": "es-c2-decadencia",
+      "word": "decadencia",
+      "vi": "suy tàn",
+      "en": "decline, decadence",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Comenzó la decadencia.",
+          "vi": "Thời suy tàn bắt đầu.",
+          "en": "The decline began."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.armisticio",
+      "conceptId": "es-c2-armisticio",
+      "word": "armisticio",
+      "vi": "hiệp định đình chiến",
+      "en": "armistice",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Firmaron el armisticio.",
+          "vi": "Họ ký đình chiến.",
+          "en": "They signed the armistice."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.capitulacion",
+      "conceptId": "es-c2-capitulacion",
+      "word": "capitulación",
+      "vi": "sự đầu hàng có điều kiện",
+      "en": "surrender",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La capitulación fue inevitable.",
+          "vi": "Đầu hàng là không tránh được.",
+          "en": "Surrender was inevitable."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c2.emancipacion",
+      "conceptId": "es-c2-emancipacion",
+      "word": "emancipación",
+      "vi": "sự giải phóng, tự lập",
+      "en": "emancipation",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La emancipación de las colonias.",
+          "vi": "Công cuộc giải phóng thuộc địa.",
+          "en": "The emancipation of the colonies."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c2.expoliar",
+      "conceptId": "es-c2-expoliar",
+      "word": "expoliar",
+      "vi": "cướp bóc",
+      "en": "to plunder",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Expoliaron los templos.",
+          "vi": "Họ cướp phá đền đài.",
+          "en": "They plundered the temples."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "expolio",
+          "expolias",
+          "expolia",
+          "expoliamos",
+          "expoliáis",
+          "expolian"
+        ],
+        "indefinido": [
+          "expolié",
+          "expoliaste",
+          "expolió",
+          "expoliamos",
+          "expoliasteis",
+          "expoliaron"
+        ],
+        "imperfecto": [
+          "expoliaba",
+          "expoliabas",
+          "expoliaba",
+          "expoliábamos",
+          "expoliabais",
+          "expoliaban"
+        ],
+        "perfecto": [
+          "he expoliado",
+          "has expoliado",
+          "ha expoliado",
+          "hemos expoliado",
+          "habéis expoliado",
+          "han expoliado"
+        ],
+        "futuro": [
+          "expoliaré",
+          "expoliarás",
+          "expoliará",
+          "expoliaremos",
+          "expoliaréis",
+          "expoliarán"
+        ],
+        "condicional": [
+          "expoliaría",
+          "expoliarías",
+          "expoliaría",
+          "expoliaríamos",
+          "expoliaríais",
+          "expoliarían"
+        ],
+        "subjuntivo": [
+          "expolie",
+          "expolies",
+          "expolie",
+          "expoliemos",
+          "expoliéis",
+          "expolien"
+        ],
+        "imperfecto de subjuntivo": [
+          "expoliara",
+          "expoliaras",
+          "expoliara",
+          "expoliáramos",
+          "expoliarais",
+          "expoliaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera expoliado",
+          "hubieras expoliado",
+          "hubiera expoliado",
+          "hubiéramos expoliado",
+          "hubierais expoliado",
+          "hubieran expoliado"
+        ],
+        "condicional compuesto": [
+          "habría expoliado",
+          "habrías expoliado",
+          "habría expoliado",
+          "habríamos expoliado",
+          "habríais expoliado",
+          "habrían expoliado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.sitiar",
+      "conceptId": "es-c2-sitiar",
+      "word": "sitiar",
+      "vi": "vây hãm",
+      "en": "to besiege",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Sitiaron la fortaleza.",
+          "vi": "Họ vây pháo đài.",
+          "en": "They besieged the fortress."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "sitio",
+          "sitias",
+          "sitia",
+          "sitiamos",
+          "sitiáis",
+          "sitian"
+        ],
+        "indefinido": [
+          "sitié",
+          "sitiaste",
+          "sitió",
+          "sitiamos",
+          "sitiasteis",
+          "sitiaron"
+        ],
+        "imperfecto": [
+          "sitiaba",
+          "sitiabas",
+          "sitiaba",
+          "sitiábamos",
+          "sitiabais",
+          "sitiaban"
+        ],
+        "perfecto": [
+          "he sitiado",
+          "has sitiado",
+          "ha sitiado",
+          "hemos sitiado",
+          "habéis sitiado",
+          "han sitiado"
+        ],
+        "futuro": [
+          "sitiaré",
+          "sitiarás",
+          "sitiará",
+          "sitiaremos",
+          "sitiaréis",
+          "sitiarán"
+        ],
+        "condicional": [
+          "sitiaría",
+          "sitiarías",
+          "sitiaría",
+          "sitiaríamos",
+          "sitiaríais",
+          "sitiarían"
+        ],
+        "subjuntivo": [
+          "sitie",
+          "sities",
+          "sitie",
+          "sitiemos",
+          "sitiéis",
+          "sitien"
+        ],
+        "imperfecto de subjuntivo": [
+          "sitiara",
+          "sitiaras",
+          "sitiara",
+          "sitiáramos",
+          "sitiarais",
+          "sitiaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera sitiado",
+          "hubieras sitiado",
+          "hubiera sitiado",
+          "hubiéramos sitiado",
+          "hubierais sitiado",
+          "hubieran sitiado"
+        ],
+        "condicional compuesto": [
+          "habría sitiado",
+          "habrías sitiado",
+          "habría sitiado",
+          "habríamos sitiado",
+          "habríais sitiado",
+          "habrían sitiado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.capitular",
+      "conceptId": "es-c2-capitular",
+      "word": "capitular",
+      "vi": "đầu hàng",
+      "en": "to capitulate",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La guarnición capituló.",
+          "vi": "Đồn binh đầu hàng.",
+          "en": "The garrison capitulated."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "capitulo",
+          "capitulas",
+          "capitula",
+          "capitulamos",
+          "capituláis",
+          "capitulan"
+        ],
+        "indefinido": [
+          "capitulé",
+          "capitulaste",
+          "capituló",
+          "capitulamos",
+          "capitulasteis",
+          "capitularon"
+        ],
+        "imperfecto": [
+          "capitulaba",
+          "capitulabas",
+          "capitulaba",
+          "capitulábamos",
+          "capitulabais",
+          "capitulaban"
+        ],
+        "perfecto": [
+          "he capitulado",
+          "has capitulado",
+          "ha capitulado",
+          "hemos capitulado",
+          "habéis capitulado",
+          "han capitulado"
+        ],
+        "futuro": [
+          "capitularé",
+          "capitularás",
+          "capitulará",
+          "capitularemos",
+          "capitularéis",
+          "capitularán"
+        ],
+        "condicional": [
+          "capitularía",
+          "capitularías",
+          "capitularía",
+          "capitularíamos",
+          "capitularíais",
+          "capitularían"
+        ],
+        "subjuntivo": [
+          "capitule",
+          "capitules",
+          "capitule",
+          "capitulemos",
+          "capituléis",
+          "capitulen"
+        ],
+        "imperfecto de subjuntivo": [
+          "capitulara",
+          "capitularas",
+          "capitulara",
+          "capituláramos",
+          "capitularais",
+          "capitularan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera capitulado",
+          "hubieras capitulado",
+          "hubiera capitulado",
+          "hubiéramos capitulado",
+          "hubierais capitulado",
+          "hubieran capitulado"
+        ],
+        "condicional compuesto": [
+          "habría capitulado",
+          "habrías capitulado",
+          "habría capitulado",
+          "habríamos capitulado",
+          "habríais capitulado",
+          "habrían capitulado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.sojuzgar",
+      "conceptId": "es-c2-sojuzgar",
+      "word": "sojuzgar",
+      "vi": "đô hộ",
+      "en": "to subjugate",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Quisieron sojuzgar al pueblo.",
+          "vi": "Muốn đô hộ dân.",
+          "en": "They sought to subjugate the people."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "sojuzgo",
+          "sojuzgas",
+          "sojuzga",
+          "sojuzgamos",
+          "sojuzgáis",
+          "sojuzgan"
+        ],
+        "indefinido": [
+          "sojuzgué",
+          "sojuzgaste",
+          "sojuzgó",
+          "sojuzgamos",
+          "sojuzgasteis",
+          "sojuzgaron"
+        ],
+        "imperfecto": [
+          "sojuzgaba",
+          "sojuzgabas",
+          "sojuzgaba",
+          "sojuzgábamos",
+          "sojuzgabais",
+          "sojuzgaban"
+        ],
+        "perfecto": [
+          "he sojuzgado",
+          "has sojuzgado",
+          "ha sojuzgado",
+          "hemos sojuzgado",
+          "habéis sojuzgado",
+          "han sojuzgado"
+        ],
+        "futuro": [
+          "sojuzgaré",
+          "sojuzgarás",
+          "sojuzgará",
+          "sojuzgaremos",
+          "sojuzgaréis",
+          "sojuzgarán"
+        ],
+        "condicional": [
+          "sojuzgaría",
+          "sojuzgarías",
+          "sojuzgaría",
+          "sojuzgaríamos",
+          "sojuzgaríais",
+          "sojuzgarían"
+        ],
+        "subjuntivo": [
+          "sojuzgue",
+          "sojuzgues",
+          "sojuzgue",
+          "sojuzguemos",
+          "sojuzguéis",
+          "sojuzguen"
+        ],
+        "imperfecto de subjuntivo": [
+          "sojuzgara",
+          "sojuzgaras",
+          "sojuzgara",
+          "sojuzgáramos",
+          "sojuzgarais",
+          "sojuzgaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera sojuzgado",
+          "hubieras sojuzgado",
+          "hubiera sojuzgado",
+          "hubiéramos sojuzgado",
+          "hubierais sojuzgado",
+          "hubieran sojuzgado"
+        ],
+        "condicional compuesto": [
+          "habría sojuzgado",
+          "habrías sojuzgado",
+          "habría sojuzgado",
+          "habríamos sojuzgado",
+          "habríais sojuzgado",
+          "habrían sojuzgado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.fenecer",
+      "conceptId": "es-c2-fenecer",
+      "word": "fenecer",
+      "vi": "tiêu vong",
+      "en": "to perish, expire",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Aquel mundo feneció.",
+          "vi": "Thế giới ấy tiêu vong.",
+          "en": "That world perished."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "fenezco",
+          "feneces",
+          "fenece",
+          "fenecemos",
+          "fenecéis",
+          "fenecen"
+        ],
+        "indefinido": [
+          "fenecí",
+          "feneciste",
+          "feneció",
+          "fenecimos",
+          "fenecisteis",
+          "fenecieron"
+        ],
+        "imperfecto": [
+          "fenecía",
+          "fenecías",
+          "fenecía",
+          "fenecíamos",
+          "fenecíais",
+          "fenecían"
+        ],
+        "perfecto": [
+          "he fenecido",
+          "has fenecido",
+          "ha fenecido",
+          "hemos fenecido",
+          "habéis fenecido",
+          "han fenecido"
+        ],
+        "futuro": [
+          "feneceré",
+          "fenecerás",
+          "fenecerá",
+          "feneceremos",
+          "feneceréis",
+          "fenecerán"
+        ],
+        "condicional": [
+          "fenecería",
+          "fenecerías",
+          "fenecería",
+          "feneceríamos",
+          "feneceríais",
+          "fenecerían"
+        ],
+        "subjuntivo": [
+          "fenezca",
+          "fenezcas",
+          "fenezca",
+          "fenezcamos",
+          "fenezcáis",
+          "fenezcan"
+        ],
+        "imperfecto de subjuntivo": [
+          "feneciera",
+          "fenecieras",
+          "feneciera",
+          "feneciéramos",
+          "fenecierais",
+          "fenecieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera fenecido",
+          "hubieras fenecido",
+          "hubiera fenecido",
+          "hubiéramos fenecido",
+          "hubierais fenecido",
+          "hubieran fenecido"
+        ],
+        "condicional compuesto": [
+          "habría fenecido",
+          "habrías fenecido",
+          "habría fenecido",
+          "habríamos fenecido",
+          "habríais fenecido",
+          "habrían fenecido"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.rememorar",
+      "conceptId": "es-c2-rememorar",
+      "word": "rememorar",
+      "vi": "hồi tưởng",
+      "en": "to recall, commemorate",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Rememoran la batalla.",
+          "vi": "Họ tưởng nhớ trận đánh.",
+          "en": "They commemorate the battle."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "rememoro",
+          "rememoras",
+          "rememora",
+          "rememoramos",
+          "rememoráis",
+          "rememoran"
+        ],
+        "indefinido": [
+          "rememoré",
+          "rememoraste",
+          "rememoró",
+          "rememoramos",
+          "rememorasteis",
+          "rememoraron"
+        ],
+        "imperfecto": [
+          "rememoraba",
+          "rememorabas",
+          "rememoraba",
+          "rememorábamos",
+          "rememorabais",
+          "rememoraban"
+        ],
+        "perfecto": [
+          "he rememorado",
+          "has rememorado",
+          "ha rememorado",
+          "hemos rememorado",
+          "habéis rememorado",
+          "han rememorado"
+        ],
+        "futuro": [
+          "rememoraré",
+          "rememorarás",
+          "rememorará",
+          "rememoraremos",
+          "rememoraréis",
+          "rememorarán"
+        ],
+        "condicional": [
+          "rememoraría",
+          "rememorarías",
+          "rememoraría",
+          "rememoraríamos",
+          "rememoraríais",
+          "rememorarían"
+        ],
+        "subjuntivo": [
+          "rememore",
+          "rememores",
+          "rememore",
+          "rememoremos",
+          "rememoréis",
+          "rememoren"
+        ],
+        "imperfecto de subjuntivo": [
+          "rememorara",
+          "rememoraras",
+          "rememorara",
+          "rememoráramos",
+          "rememorarais",
+          "rememoraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera rememorado",
+          "hubieras rememorado",
+          "hubiera rememorado",
+          "hubiéramos rememorado",
+          "hubierais rememorado",
+          "hubieran rememorado"
+        ],
+        "condicional compuesto": [
+          "habría rememorado",
+          "habrías rememorado",
+          "habría rememorado",
+          "habríamos rememorado",
+          "habríais rememorado",
+          "habrían rememorado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.milenario",
+      "conceptId": "es-c2-milenario",
+      "word": "milenario",
+      "vi": "ngàn năm",
+      "en": "age-old, millennial",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Una cultura milenaria.",
+          "vi": "Nền văn hóa ngàn năm.",
+          "en": "An age-old culture."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.preterito",
+      "conceptId": "es-c2-preterito",
+      "word": "pretérito",
+      "vi": "đã qua, xưa",
+      "en": "past, bygone",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Tiempos pretéritos.",
+          "vi": "Thời đã qua.",
+          "en": "Bygone times."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.vetusto",
+      "conceptId": "es-c2-vetusto",
+      "word": "vetusto",
+      "vi": "cũ kỹ cổ xưa",
+      "en": "ancient, decrepit",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un edificio vetusto.",
+          "vi": "Tòa nhà cũ kỹ.",
+          "en": "A decrepit old building."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.anyejo",
+      "conceptId": "es-c2-anyejo",
+      "word": "añejo",
+      "vi": "lâu năm",
+      "en": "aged, long-standing",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Una disputa añeja.",
+          "vi": "Mối tranh chấp lâu năm.",
+          "en": "A long-standing dispute."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.anacronico",
+      "conceptId": "es-c2-anacronico",
+      "word": "anacrónico",
+      "vi": "lỗi thời, sai niên đại",
+      "en": "anachronistic",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Una costumbre anacrónica.",
+          "vi": "Tục lỗi thời.",
+          "en": "An anachronistic custom."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.coetaneo",
+      "conceptId": "es-c2-coetaneo",
+      "word": "coetáneo",
+      "vi": "cùng thời",
+      "en": "contemporary of the same period",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Fue coetáneo de Cervantes.",
+          "vi": "Cùng thời với Cervantes.",
+          "en": "He was a contemporary of Cervantes."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.imperecedero",
+      "conceptId": "es-c2-imperecedero",
+      "word": "imperecedero",
+      "vi": "bất diệt",
+      "en": "imperishable",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Una fama imperecedera.",
+          "vi": "Danh tiếng bất diệt.",
+          "en": "Imperishable fame."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c2.g.futuro-historico",
+      "title": {
+        "vi": "Tương lai trong kể sử",
+        "en": "The historical future"
+      },
+      "pattern": "futuro / condicional (hecho posterior)",
+      "explain": {
+        "vi": "Kể việc xảy ra sau mốc đang nói.",
+        "en": "Reports what came later in a past narrative."
+      },
+      "examples": [
+        {
+          "text": "Nació en 1547; años después escribirá su gran obra.",
+          "vi": "Sinh 1547; nhiều năm sau sẽ viết kiệt tác.",
+          "en": "Born in 1547, he would later write his great work."
+        },
+        {
+          "text": "Aquel joven acabaría gobernando el país.",
+          "vi": "Chàng trai ấy rồi sẽ cai trị đất nước.",
+          "en": "That young man would end up ruling the country."
+        },
+        {
+          "text": "La ciudad caería un siglo después.",
+          "vi": "Thành phố sẽ thất thủ một thế kỷ sau.",
+          "en": "The city would fall a century later."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "En 1492 partió; nunca",
+          "after": "dónde había llegado.",
+          "answer": "sabría",
+          "options": [
+            "sabría",
+            "sabe",
+            "supiera de"
+          ],
+          "vi": "Ông ra đi và không bao giờ biết mình đến đâu.",
+          "en": "He would never know where he had arrived."
+        },
+        {
+          "type": "cloze",
+          "before": "Aquella derrota",
+          "after": "el inicio de la decadencia.",
+          "answer": "marcaría",
+          "options": [
+            "marcaría",
+            "marque",
+            "marcara que"
+          ],
+          "vi": "Thất bại ấy sẽ mở đầu suy tàn.",
+          "en": "That defeat would mark the start of the decline."
+        },
+        {
+          "type": "cloze",
+          "before": "El niño que entonces jugaba allí",
+          "after": "rey.",
+          "answer": "sería",
+          "options": [
+            "sería",
+            "sea",
+            "fuese de"
+          ],
+          "vi": "Đứa bé chơi ở đó sau này làm vua.",
+          "en": "The child playing there would be king."
+        },
+        {
+          "type": "order",
+          "text": "Años más tarde el imperio se hundiría.",
+          "vi": "Nhiều năm sau đế chế sẽ sụp.",
+          "en": "Years later the empire would collapse."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.g.ir-a-historico",
+      "title": {
+        "vi": "Chính là… mà: ir a + infinitivo (mỉa/nhấn)",
+        "en": "Of all things: ir a"
+      },
+      "pattern": "fue / vino + a + infinitivo",
+      "explain": {
+        "vi": "Nhấn sự trớ trêu: \"lại đi…\".",
+        "en": "Stresses irony: \"of all places\"."
+      },
+      "examples": [
+        {
+          "text": "Fue a morir precisamente allí.",
+          "vi": "Lại chết đúng ở đó.",
+          "en": "Of all places, he died there."
+        },
+        {
+          "text": "Fuimos a llegar el día del asedio.",
+          "vi": "Lại đến đúng ngày bị vây.",
+          "en": "We would arrive on the very day of the siege."
+        },
+        {
+          "text": "El legajo vino a aparecer cuando ya nadie lo buscaba.",
+          "vi": "Tập hồ sơ lại hiện ra khi chẳng ai tìm nữa.",
+          "en": "The file turned up just when no one was looking."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Fue",
+          "after": "caer justo en manos enemigas.",
+          "answer": "a",
+          "options": [
+            "a",
+            "de",
+            "en"
+          ],
+          "vi": "Lại rơi đúng vào tay địch.",
+          "en": "It fell, of all things, into enemy hands."
+        },
+        {
+          "type": "cloze",
+          "before": "El tesoro vino a",
+          "after": "en una cocina.",
+          "answer": "aparecer",
+          "options": [
+            "aparecer",
+            "apareció",
+            "apareciendo"
+          ],
+          "vi": "Kho báu lại hiện ra trong bếp.",
+          "en": "The treasure turned up in a kitchen."
+        },
+        {
+          "type": "cloze",
+          "before": "Fueron a",
+          "after": "al menos indicado.",
+          "answer": "elegir",
+          "options": [
+            "elegir",
+            "eligieron",
+            "elegido"
+          ],
+          "vi": "Lại đi chọn người kém hợp nhất.",
+          "en": "They went and chose the least suitable."
+        },
+        {
+          "type": "order",
+          "text": "Fue a enfermar la víspera de la coronación.",
+          "vi": "Lại ốm đúng đêm trước lễ đăng quang.",
+          "en": "He fell ill on the very eve of the coronation."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.g.mero-hecho",
+      "title": {
+        "vi": "Chỉ riêng việc: el mero hecho de",
+        "en": "The mere fact"
+      },
+      "pattern": "el mero hecho de + inf. / de que + subj.",
+      "explain": {
+        "vi": "Nhấn: \"chỉ nguyên việc…\".",
+        "en": "\"Just the fact that…\"."
+      },
+      "examples": [
+        {
+          "text": "El mero hecho de recordarlo duele.",
+          "vi": "Chỉ nhớ lại thôi đã đau.",
+          "en": "Just remembering it hurts."
+        },
+        {
+          "text": "El mero hecho de que existan esos legajos es un milagro.",
+          "vi": "Việc các hồ sơ ấy còn tồn tại đã là phép màu.",
+          "en": "That those files exist at all is a miracle."
+        },
+        {
+          "text": "Por el mero hecho de disentir lo exiliaron.",
+          "vi": "Chỉ vì bất đồng mà ông bị lưu đày.",
+          "en": "He was exiled for merely dissenting."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "El",
+          "after": "hecho de sobrevivir ya era mucho.",
+          "answer": "mero",
+          "options": [
+            "mero",
+            "puro de",
+            "solo de el"
+          ],
+          "vi": "Sống sót thôi đã là nhiều.",
+          "en": "Merely surviving was a lot."
+        },
+        {
+          "type": "cloze",
+          "before": "El mero hecho de que",
+          "after": "del tema es un avance.",
+          "answer": "hable",
+          "options": [
+            "habla",
+            "hable",
+            "hablará"
+          ],
+          "vi": "Việc ông chịu nói đã là tiến bộ.",
+          "en": "His even talking about it is progress."
+        },
+        {
+          "type": "cloze",
+          "before": "Por el mero hecho",
+          "after": "nacer allí tenían derechos.",
+          "answer": "de",
+          "options": [
+            "de",
+            "a",
+            "que"
+          ],
+          "vi": "Chỉ nhờ sinh ở đó mà có quyền.",
+          "en": "Merely by being born there they had rights."
+        },
+        {
+          "type": "order",
+          "text": "El mero hecho de preguntar era peligroso.",
+          "vi": "Chỉ hỏi thôi đã nguy hiểm.",
+          "en": "Even asking was dangerous."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c2.r.legajo",
+      "title": {
+        "vi": "Tập hồ sơ trên gác",
+        "en": "The bundle in the attic"
+      },
+      "lines": [
+        {
+          "text": "En el desván de un caserón vetusto apareció un legajo atado con una cinta.",
+          "vi": "Trên gác một ngôi nhà cổ lộ ra tập hồ sơ buộc dây.",
+          "en": "In the attic of a decrepit mansion lay a bundle tied with ribbon."
+        },
+        {
+          "text": "Eran cartas de un soldado que había sufrido el asedio y la hambruna.",
+          "vi": "Đó là thư của người lính từng chịu vây hãm và đói.",
+          "en": "They were letters from a soldier who had endured siege and famine."
+        },
+        {
+          "text": "En la última contaba que la guarnición iba a capitular y se despedía de los suyos.",
+          "vi": "Lá cuối kể đồn sắp đầu hàng và từ biệt người thân.",
+          "en": "The last said the garrison was about to surrender and bade his family farewell."
+        },
+        {
+          "text": "Nadie sabría nunca si volvió, pero el mero hecho de leerlo lo trajo de nuevo a casa.",
+          "vi": "Không ai biết ông có về không, nhưng chỉ đọc thư đã đưa ông về nhà.",
+          "en": "No one would ever know whether he returned, but merely reading him brought him home."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Thư của ai?",
+            "en": "Whose letters were they?"
+          },
+          "options": [
+            {
+              "vi": "Một người lính",
+              "en": "A soldier's"
+            },
+            {
+              "vi": "Một ông vua",
+              "en": "A king's"
+            },
+            {
+              "vi": "Một thương nhân",
+              "en": "A merchant's"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Lá cuối nói gì?",
+            "en": "What did the last one say?"
+          },
+          "options": [
+            {
+              "vi": "Đồn sắp đầu hàng",
+              "en": "Surrender was near"
+            },
+            {
+              "vi": "Đã thắng trận",
+              "en": "They had won"
+            },
+            {
+              "vi": "Xin tiền",
+              "en": "He needed money"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
