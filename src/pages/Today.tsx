@@ -86,6 +86,7 @@ export default function Today() {
     { to: unitPath('reading'), icon: 'reading', title: t('readTranslate'), note: t('noteReading'), count: `${ownUnits.reduce((n, u) => n + u.readings.length, 0)} ${t('lessons')}`, tint: 'mint' },
     { to: unitPath('writing'), icon: study === 'zh' ? 'hanzi' : 'writing', title: t('writing'), note: t(study === 'zh' ? 'noteWritingZh' : 'noteWritingEs'), tint: 'pink' },
     { to: unitPath('listening'), icon: 'listening', title: t('listening'), note: t('noteListening'), tint: 'lilac' },
+    { to: unitPath('speaking'), icon: 'listening', title: t('speaking'), note: t('noteSpeaking'), tint: 'mint' },
     { to: '/practice/quiz', icon: 'quiz', title: t('quickQuiz'), note: t('noteQuiz'), tint: 'butter' },
     { to: '/dictionary', icon: 'dictionary', title: t('dictionary'), note: t('noteDictionary'), count: `${entries.length} ${t('words')}`, tint: 'peach' },
     { to: '/path', icon: 'path', title: t('path'), note: t('notePath'), count: study === 'zh' ? 'HSK 1–6' : 'A1–C2', tint: 'sky' },

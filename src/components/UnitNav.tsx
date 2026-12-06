@@ -1,7 +1,7 @@
 import { Link, useLocation } from 'react-router'
 import { useSettings } from '../settings'
 
-const SKILLS = ['vocabulary', 'grammar', 'reading', 'writing', 'listening', 'test'] as const
+const SKILLS = ['vocabulary', 'grammar', 'reading', 'writing', 'listening', 'speaking', 'test'] as const
 
 /** Đổi mục ngay trong bài, khỏi quay lại Lộ trình (máy rộng đã có thanh bên nhưng thanh bên chỉ trỏ Unit đang học) */
 export default function UnitNav({ unitId }: { unitId: string }) {

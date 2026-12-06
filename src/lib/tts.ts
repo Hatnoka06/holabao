@@ -35,7 +35,7 @@ function clearSpeaking() {
 }
 
 /** Trả về false nếu thiết bị không có giọng phù hợp, để giao diện báo rõ */
-export function speak(text: string, lang: VoiceLang): boolean {
+export function speak(text: string, lang: VoiceLang, rate?: number): boolean {
   if (!('speechSynthesis' in globalThis)) return false
   const voices = speechSynthesis.getVoices()
   const voice = pickVoice(voices, lang, read(voiceKey(lang)))
@@ -44,7 +44,7 @@ export function speak(text: string, lang: VoiceLang): boolean {
   const utterance = new SpeechSynthesisUtterance(text)
   utterance.lang = lang
   if (voice) utterance.voice = voice
-  utterance.rate = Number(read('holabao.rate')) || 1
+  utterance.rate = rate ?? (Number(read('holabao.rate')) || 1)
   speechSynthesis.cancel()
   clearSpeaking()
   const el = pressed

@@ -158,7 +158,7 @@ function Progress({ done, total }: { done: number; total: number }) {
 /** Từ vựng, ngữ pháp, đọc, viết, nghe nằm trong từng Unit */
 export function Skills({ unitId }: { unitId: string }) {
   const { t } = useSettings()
-  const skills = ['vocabulary', 'grammar', 'reading', 'writing', 'listening', 'test'] as const
+  const skills = ['vocabulary', 'grammar', 'reading', 'writing', 'listening', 'speaking', 'test'] as const
   // Kỹ năng đã làm xong ít nhất một lần
   const done = useLiveQuery(
     async () => new Set((await db.attempts.where('wordId').equals(unitId).toArray()).map((a) => `${a.kind.slice(5)}|${dayKey(new Date(a.at))}`)),
@@ -166,11 +166,11 @@ export function Skills({ unitId }: { unitId: string }) {
   )
   const finished = (skill: string) => [...(done ?? [])].some((key) => key.startsWith(`${skill}|`))
   return (
-    <ul className="grid grid-cols-3 gap-1 text-center text-xs font-bold sm:grid-cols-6">
+    <ul className="grid grid-cols-4 gap-1 text-center text-xs font-bold sm:grid-cols-7">
       {skills.map((skill) => (
         <li key={skill}>
           <Link to={skill === 'vocabulary' ? `/lesson/${unitId}` : `/unit/${unitId}/${skill}`} className={`flex min-h-16 flex-col items-center gap-1 rounded-2xl border-2 py-1 ${finished(skill) ? 'border-correct' : 'border-transparent'}`}>
-            <Icon name={skill === 'test' ? 'mock-exam' : skill} size={48} />
+            <Icon name={skill === 'test' ? 'mock-exam' : skill === 'speaking' ? 'listening' : skill} size={48} />
             {t(skill)}
             {finished(skill) && <span className="sr-only">{t('statusDone')}</span>}
           </Link>

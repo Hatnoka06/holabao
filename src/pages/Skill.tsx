@@ -9,12 +9,13 @@ import Listening from './skills/Listening'
 import Reading from './skills/Reading'
 import Writing from './skills/Writing'
 import Test from './skills/Test'
+import Speaking from './skills/Speaking'
 import Locked from '../components/Locked'
 import Loading from '../components/Loading'
 import UnitNav from '../components/UnitNav'
 import { useUnits } from '../lib/useCurrentUnit'
 
-const SKILLS = { grammar: Grammar, reading: Reading, writing: Writing, listening: Listening, test: Test }
+const SKILLS = { grammar: Grammar, reading: Reading, writing: Writing, listening: Listening, speaking: Speaking, test: Test }
 
 export default function Skill() {
   const { unitId, skill } = useParams()

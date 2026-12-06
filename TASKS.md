@@ -55,7 +55,7 @@
 - [x] Người mới hoàn toàn: Hôm nay dẫn qua phần nhập môn trước Unit 1
 - [x] Chế độ tăng tốc: mục tiêu 60 phút (20/16 từ mới) và 90 phút (25/20), có lời nhắc chia buổi (SPEC 10.9)
 - [x] Đủ 12 Unit A1 và 12 Unit HSK 1, mỗi Unit có hội thoại và bài đọc (xong 12/12 mỗi thứ tiếng; trang Đọc chọn được nhiều bài, hiện tên người nói)
-- [ ] Luyện nói kiểu nhại theo (ghi âm, nghe lại)
+- [x] Luyện nói kiểu nhại theo (ghi âm, nghe lại), 06/12/2026: mục Nói trong mỗi Unit, nghe mẫu/nghe chậm, ghi âm, nghe lại, máy chấm chỗ chưa rõ nếu trình duyệt hỗ trợ. Cần thử micro trên điện thoại thật
 - [ ] Ngày dự kiến đạt từng cấp trên lộ trình
 
 ## Giai đoạn 2: tài khoản, đồng bộ, SRS
@@ -137,7 +137,7 @@
 - [x] Tối ưu iPad: dưới 1024px dùng thanh dưới đáy, khung viết vừa màn hình khi xoay (05/12/2026)
 - [x] Lộ trình tăng tốc tối đa (SPEC 10.10); mục tiêu 120 và 180 phút
 - [ ] Giáo trình đủ HSK 1–6 chuẩn mới và A1–C2 (SPEC 10.11): HSK 1 đủ 294/294 từ chuẩn 2026 (Unit 1–15); phiên âm đọc TBN xong; HSK 2 đủ 197/197 (4 Unit); HSK 3 đủ 487/487 (12 Unit); đồng bộ Supabase chạy; HSK 4 đủ 972/972 (20 Unit); tiếng TBN A1 đủ khoảng 600 từ (603, danh sách tự chọn theo chủ đề); A2 đủ 12 Unit (593 từ, cộng A1 là 1.196); B1 đủ 19 Unit (1.248 từ, tích lũy 2.444); B2 đủ 28 Unit (1.398 từ, tích lũy 3.842); C1 đủ 20 Unit (739 từ, tích lũy 4.581); HSK 5 đủ 1.530/1.530 từ chuẩn 2026 (34 Unit); HSK 6 đủ 1.684/1.684 từ chuẩn 2026 (37 Unit); C2 đủ 16 Unit (509 từ, tích lũy 5.090). Chưa tick vì nội dung chưa có người biết tiếng kiểm
-- [ ] Luyện nói nhại theo (làm trước khi sang cấp 2)
+- [x] Luyện nói nhại theo (xem dòng trên)
 
 - [x] iPad: sửa nút "Luyện tập" đè nội dung, thanh bên cụt; nhớ chỗ đang học; sai thì hiện đáp án; thu gọn Unit; thanh chuyển mục trong bài; Từ điển xem thêm (06/12/2026). Lỗi thanh bên chưa kiểm lại trên iPad thật.
 - [x] Làm lại thì ra câu hỏi và đáp án mới; nút "Làm mới" ở mọi bài luyện và bài học từ (06/12/2026)

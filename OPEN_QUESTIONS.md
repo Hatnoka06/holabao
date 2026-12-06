@@ -50,3 +50,4 @@
 21. (06/12/2026) Lộ trình đã soạn đủ HSK 1–6 và A1–C2. C2 thêm 509 từ (tích lũy 5.090), còn ít so với C2 thật. Đề xuất bước tiếp: ưu tiên rà soát nội dung (nhờ người biết tiếng) và đề thi thử trước khi thêm từ.
 
 22. (06/12/2026) Thi thử cuối cấp đã có (Luyện tập → Thi thử cấp). Đề tự ghép từ câu trong các Unit của cấp, nên giống dạng HSK/DELE ở mức Nghe/Đọc/Viết trắc nghiệm, chưa có: phần Nói và viết đoạn văn (DELE), câu chọn tranh (HSK). Mức đạt 60% và 30 phút là mình chọn; bạn muốn đổi thì báo.
+23. (06/12/2026) Luyện nói: brand kit chưa có icon "nói/micro", đang dùng tạm icon `listening`. Ghi âm chỉ nằm trong máy, không gửi lên Supabase. Phần máy chấm dùng nhận dạng giọng nói có sẵn của trình duyệt (Chrome, Edge, Safari); trên iPhone có thể phải bật Đọc chính tả (Dictation) trong Cài đặt. Máy có thể ghi số bằng chữ số (30 thay cho 三十) nên điểm câu có số có thể thấp hơn thực tế.
