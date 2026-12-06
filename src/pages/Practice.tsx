@@ -10,6 +10,8 @@ import { byId, units } from '../content'
 import { db } from '../lib/db'
 import { useSettings } from '../settings'
 import { useCurrentUnit } from '../lib/useCurrentUnit'
+import { levelOf, levelSlug } from '../lib/exam'
+import { useExamResults } from './Exam'
 
 /** Mọi cách luyện ở một chỗ: ôn thẻ, kiểm tra nhanh, lỗi sai, rồi từng kỹ năng của từng Unit */
 export default function Practice() {
@@ -19,8 +21,10 @@ export default function Practice() {
     due: (await db.reviewStates.where('due').belowOrEqual(Date.now()).toArray()).filter((s) => byId.get(s.wordId)?.lang === study).length,
     mistakes: (await db.mistakes.toArray()).filter((m) => byId.get(m.wordId)?.lang === study).length,
   }), [study])
+  const exams = useExamResults()
   if (!data) return <Loading />
   const own = units.filter((u) => u.lang === study)
+  const levels = [...new Set(own.map(levelOf))]
   return (
     <div data-study={study}>
       <Page title={t('practice')} aside={<StudySwitch />}>
@@ -28,6 +32,21 @@ export default function Practice() {
           <Tile to="/review" icon="review" title={t('review')} note={t('reviewHelp')} badge={data.due} highlight={data.due > 0} />
           <Tile to="/practice/quiz" icon="quiz" title={t('quickQuiz')} note={t('quickQuizHelp')} highlight={data.due === 0} />
           <Tile to="/practice/quiz?mode=mistakes" icon="mistakes" title={t('mistakesQuiz')} note={t('mistakeBook')} badge={data.mistakes} />
+        </div>
+        <h2 className="mt-2 text-xl font-semibold">{t('exam')}</h2>
+        <p className="-mt-2 text-sm text-text-muted">{t('examHelp')}</p>
+        <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+          {levels.map((level) => {
+            const result = exams?.get(`exam.${study}.${levelSlug(level)}`)
+            return (
+              <Link key={level} to={`/exam/${study}/${levelSlug(level)}`} className="flex min-h-16 items-center justify-between gap-2 rounded-tile border-2 border-line bg-card px-4 py-3 hover:border-accent">
+                <span className="font-extrabold">{level}</span>
+                <span className={`num text-sm font-bold ${result ? '' : 'text-text-muted'}`}>
+                  {result ? `${result.best.total >= 60 ? '✓ ' : ''}${result.best.total}%` : t('examNone')}
+                </span>
+              </Link>
+            )
+          })}
         </div>
         <h2 className="mt-2 text-xl font-semibold">{t('byUnit')}</h2>
         {own.map((unit) => (

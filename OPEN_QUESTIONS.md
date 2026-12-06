@@ -48,3 +48,5 @@
 
 21. (06/12/2026) Mình đã chỉnh `validate:content` cho đúng SPEC mục 8: câu tiếng Trung được dùng từ của cấp hiện tại trở xuống (trước đây chặt hơn: chỉ từ đã học tới Unit đó). Vì vậy một câu ở Unit đầu HSK 5 có thể chứa từ của Unit sau cùng cấp. Ngoài ra cho phép 没, 话, 房, 王, 李, 林 và âm 儿 vì danh sách HSK không có mục riêng. Nếu bạn muốn quy tắc chặt hơn (theo từng Unit) thì báo mình.
 21. (06/12/2026) Lộ trình đã soạn đủ HSK 1–6 và A1–C2. C2 thêm 509 từ (tích lũy 5.090), còn ít so với C2 thật. Đề xuất bước tiếp: ưu tiên rà soát nội dung (nhờ người biết tiếng) và đề thi thử trước khi thêm từ.
+
+22. (06/12/2026) Thi thử cuối cấp đã có (Luyện tập → Thi thử cấp). Đề tự ghép từ câu trong các Unit của cấp, nên giống dạng HSK/DELE ở mức Nghe/Đọc/Viết trắc nghiệm, chưa có: phần Nói và viết đoạn văn (DELE), câu chọn tranh (HSK). Mức đạt 60% và 30 phút là mình chọn; bạn muốn đổi thì báo.

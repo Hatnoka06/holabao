@@ -9,6 +9,7 @@ const Lesson = lazy(() => import('./pages/Lesson'))
 const Practice = lazy(() => import('./pages/Practice'))
 const Intro = lazy(() => import('./pages/Intro'))
 const Quiz = lazy(() => import('./pages/Quiz'))
+const Exam = lazy(() => import('./pages/Exam'))
 const Path = lazy(() => import('./pages/Path'))
 const Profile = lazy(() => import('./pages/Profile'))
 const Review = lazy(() => import('./pages/Review'))
@@ -28,6 +29,7 @@ export default function App() {
           <Route path="intro/:part" element={<Intro />} />
           <Route path="practice" element={<Practice />} />
           <Route path="practice/quiz" element={<Quiz />} />
+          <Route path="exam/:lang/:level" element={<Exam />} />
           <Route path="review" element={<Review />} />
           <Route path="dictionary" element={<Dictionary />} />
           <Route path="profile" element={<Profile />} />

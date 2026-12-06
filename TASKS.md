@@ -120,7 +120,8 @@
 - [ ] A1 Unit 11
 - [ ] A1 Unit 12
 - [ ] Liên kết concept ES–ZH–EN–VI cho A1/HSK1
-- [ ] Thi thử A1 và HSK1, câu hỏi xếp lớp
+- [x] Thi thử cuối cấp mọi cấp HSK 1–6 và A1–C2 (06/12/2026): 30 câu, 30 phút, Nghe/Đọc/Viết, đạt 60%, chỉ ra phần yếu, lưu điểm và đồng bộ. Chưa có phần nói và viết đoạn văn như DELE thật
+- [ ] Câu hỏi xếp lớp
 - [ ] Gói offline theo cấp
 - [ ] Chủ dự án dùng thử, góp ý (DỪNG)
 
