@@ -1,0 +1,1483 @@
+{
+  "id": "es.c2.u05",
+  "lang": "es",
+  "level": "C2",
+  "unit": 5,
+  "title": {
+    "vi": "Chính trị và quyền lực",
+    "en": "Politics and power"
+  },
+  "words": [
+    {
+      "id": "es.c2.comicios",
+      "conceptId": "es-c2-comicios",
+      "word": "comicios",
+      "vi": "cuộc bầu cử",
+      "en": "elections",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Los comicios serán en mayo.",
+          "vi": "Bầu cử diễn ra vào tháng Năm.",
+          "en": "The elections are in May."
+        }
+      ],
+      "needsReview": true,
+      "article": "los",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.sufragio",
+      "conceptId": "es-c2-sufragio",
+      "word": "sufragio",
+      "vi": "quyền bầu cử",
+      "en": "suffrage",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Lucharon por el sufragio.",
+          "vi": "Họ đấu tranh cho quyền bầu cử.",
+          "en": "They fought for suffrage."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.plebiscito",
+      "conceptId": "es-c2-plebiscito",
+      "word": "plebiscito",
+      "vi": "trưng cầu dân ý",
+      "en": "plebiscite",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Convocaron un plebiscito.",
+          "vi": "Họ tổ chức trưng cầu.",
+          "en": "They called a plebiscite."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.hemiciclo",
+      "conceptId": "es-c2-hemiciclo",
+      "word": "hemiciclo",
+      "vi": "phòng họp nghị viện",
+      "en": "parliamentary chamber",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El hemiciclo estaba lleno.",
+          "vi": "Phòng họp chật kín.",
+          "en": "The chamber was packed."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.bancada",
+      "conceptId": "es-c2-bancada",
+      "word": "bancada",
+      "vi": "khối nghị sĩ cùng đảng",
+      "en": "party benches",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La bancada aplaudió.",
+          "vi": "Khối nghị sĩ vỗ tay.",
+          "en": "The party benches applauded."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.edil",
+      "conceptId": "es-c2-edil",
+      "word": "edil",
+      "vi": "ủy viên hội đồng thành phố",
+      "en": "town councillor",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El edil presentó su renuncia.",
+          "vi": "Ủy viên hội đồng xin từ chức.",
+          "en": "The councillor resigned."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.consistorio",
+      "conceptId": "es-c2-consistorio",
+      "word": "consistorio",
+      "vi": "tòa thị chính",
+      "en": "town council",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El consistorio aprobó el plan.",
+          "vi": "Tòa thị chính thông qua kế hoạch.",
+          "en": "The council approved the plan."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.magnate",
+      "conceptId": "es-c2-magnate",
+      "word": "magnate",
+      "vi": "ông trùm tài phiệt",
+      "en": "tycoon",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un magnate de la prensa.",
+          "vi": "Trùm báo chí.",
+          "en": "A press tycoon."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.cacique",
+      "conceptId": "es-c2-cacique",
+      "word": "cacique",
+      "vi": "cường hào địa phương",
+      "en": "local political boss",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El cacique controlaba los votos.",
+          "vi": "Cường hào thao túng phiếu.",
+          "en": "The boss controlled the votes."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.nepotismo",
+      "conceptId": "es-c2-nepotismo",
+      "word": "nepotismo",
+      "vi": "gia đình trị",
+      "en": "nepotism",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Lo acusan de nepotismo.",
+          "vi": "Bị cáo buộc ưu ái người nhà.",
+          "en": "He is accused of nepotism."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.clientelismo",
+      "conceptId": "es-c2-clientelismo",
+      "word": "clientelismo",
+      "vi": "chính trị ban ơn đổi phiếu",
+      "en": "clientelism",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El clientelismo persiste.",
+          "vi": "Nạn ban ơn đổi phiếu vẫn còn.",
+          "en": "Clientelism persists."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.oligarquia",
+      "conceptId": "es-c2-oligarquia",
+      "word": "oligarquía",
+      "vi": "chế độ đầu sỏ",
+      "en": "oligarchy",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Manda una oligarquía.",
+          "vi": "Một nhóm đầu sỏ cầm quyền.",
+          "en": "An oligarchy rules."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.demagogia",
+      "conceptId": "es-c2-demagogia",
+      "word": "demagogia",
+      "vi": "mị dân",
+      "en": "demagoguery",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Eso es pura demagogia.",
+          "vi": "Đó thuần túy là mị dân.",
+          "en": "That is pure demagoguery."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.sedicion",
+      "conceptId": "es-c2-sedicion",
+      "word": "sedición",
+      "vi": "tội nổi loạn",
+      "en": "sedition",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Juzgados por sedición.",
+          "vi": "Bị xử tội nổi loạn.",
+          "en": "Tried for sedition."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c2.asonada",
+      "conceptId": "es-c2-asonada",
+      "word": "asonada",
+      "vi": "cuộc bạo loạn quân sự",
+      "en": "military uprising",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La asonada fracasó.",
+          "vi": "Cuộc bạo loạn thất bại.",
+          "en": "The uprising failed."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.transfuga",
+      "conceptId": "es-c2-transfuga",
+      "word": "tránsfuga",
+      "vi": "kẻ đảo đảng",
+      "en": "party defector",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un tránsfuga cambió la mayoría.",
+          "vi": "Một kẻ đảo đảng làm đổi đa số.",
+          "en": "A defector changed the majority."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.correligionario",
+      "conceptId": "es-c2-correligionario",
+      "word": "correligionario",
+      "vi": "đồng chí cùng phe",
+      "en": "fellow party member",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Lo defendieron sus correligionarios.",
+          "vi": "Người cùng phe bênh ông.",
+          "en": "His party colleagues defended him."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.componenda",
+      "conceptId": "es-c2-componenda",
+      "word": "componenda",
+      "vi": "thỏa hiệp mờ ám",
+      "en": "shady deal",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Todo fue una componenda.",
+          "vi": "Tất cả là thỏa hiệp mờ ám.",
+          "en": "It was all a shady deal."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.mocion",
+      "conceptId": "es-c2-mocion",
+      "word": "moción",
+      "vi": "kiến nghị, đề nghị biểu quyết",
+      "en": "motion",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Presentaron una moción de censura.",
+          "vi": "Họ đệ kiến nghị bất tín nhiệm.",
+          "en": "They tabled a no-confidence motion."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c2.enmienda",
+      "conceptId": "es-c2-enmienda",
+      "word": "enmienda",
+      "vi": "tu chính",
+      "en": "amendment",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La enmienda fue rechazada.",
+          "vi": "Tu chính bị bác.",
+          "en": "The amendment was rejected."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.escrutar",
+      "conceptId": "es-c2-escrutar",
+      "word": "escrutar",
+      "vi": "kiểm phiếu; dò xét",
+      "en": "to count votes",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Aún están escrutando los votos.",
+          "vi": "Vẫn đang kiểm phiếu.",
+          "en": "They are still counting votes."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "escruto",
+          "escrutas",
+          "escruta",
+          "escrutamos",
+          "escrutáis",
+          "escrutan"
+        ],
+        "indefinido": [
+          "escruté",
+          "escrutaste",
+          "escrutó",
+          "escrutamos",
+          "escrutasteis",
+          "escrutaron"
+        ],
+        "imperfecto": [
+          "escrutaba",
+          "escrutabas",
+          "escrutaba",
+          "escrutábamos",
+          "escrutabais",
+          "escrutaban"
+        ],
+        "perfecto": [
+          "he escrutado",
+          "has escrutado",
+          "ha escrutado",
+          "hemos escrutado",
+          "habéis escrutado",
+          "han escrutado"
+        ],
+        "futuro": [
+          "escrutaré",
+          "escrutarás",
+          "escrutará",
+          "escrutaremos",
+          "escrutaréis",
+          "escrutarán"
+        ],
+        "condicional": [
+          "escrutaría",
+          "escrutarías",
+          "escrutaría",
+          "escrutaríamos",
+          "escrutaríais",
+          "escrutarían"
+        ],
+        "subjuntivo": [
+          "escrute",
+          "escrutes",
+          "escrute",
+          "escrutemos",
+          "escrutéis",
+          "escruten"
+        ],
+        "imperfecto de subjuntivo": [
+          "escrutara",
+          "escrutaras",
+          "escrutara",
+          "escrutáramos",
+          "escrutarais",
+          "escrutaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera escrutado",
+          "hubieras escrutado",
+          "hubiera escrutado",
+          "hubiéramos escrutado",
+          "hubierais escrutado",
+          "hubieran escrutado"
+        ],
+        "condicional compuesto": [
+          "habría escrutado",
+          "habrías escrutado",
+          "habría escrutado",
+          "habríamos escrutado",
+          "habríais escrutado",
+          "habrían escrutado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.deponer",
+      "conceptId": "es-c2-deponer",
+      "word": "deponer",
+      "vi": "phế truất",
+      "en": "to depose",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Depusieron al dictador.",
+          "vi": "Họ phế truất nhà độc tài.",
+          "en": "They deposed the dictator."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "depongo",
+          "depones",
+          "depone",
+          "deponemos",
+          "deponéis",
+          "deponen"
+        ],
+        "indefinido": [
+          "depuse",
+          "depusiste",
+          "depuso",
+          "depusimos",
+          "depusisteis",
+          "depusieron"
+        ],
+        "imperfecto": [
+          "deponía",
+          "deponías",
+          "deponía",
+          "deponíamos",
+          "deponíais",
+          "deponían"
+        ],
+        "perfecto": [
+          "he depuesto",
+          "has depuesto",
+          "ha depuesto",
+          "hemos depuesto",
+          "habéis depuesto",
+          "han depuesto"
+        ],
+        "futuro": [
+          "depondré",
+          "depondrás",
+          "depondrá",
+          "depondremos",
+          "depondréis",
+          "depondrán"
+        ],
+        "condicional": [
+          "depondría",
+          "depondrías",
+          "depondría",
+          "depondríamos",
+          "depondríais",
+          "depondrían"
+        ],
+        "subjuntivo": [
+          "deponga",
+          "depongas",
+          "deponga",
+          "depongamos",
+          "depongáis",
+          "depongan"
+        ],
+        "imperfecto de subjuntivo": [
+          "depusiera",
+          "depusieras",
+          "depusiera",
+          "depusiéramos",
+          "depusierais",
+          "depusieran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera depuesto",
+          "hubieras depuesto",
+          "hubiera depuesto",
+          "hubiéramos depuesto",
+          "hubierais depuesto",
+          "hubieran depuesto"
+        ],
+        "condicional compuesto": [
+          "habría depuesto",
+          "habrías depuesto",
+          "habría depuesto",
+          "habríamos depuesto",
+          "habríais depuesto",
+          "habrían depuesto"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.sobornar",
+      "conceptId": "es-c2-sobornar",
+      "word": "sobornar",
+      "vi": "hối lộ",
+      "en": "to bribe",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Intentó sobornar al juez.",
+          "vi": "Định hối lộ thẩm phán.",
+          "en": "He tried to bribe the judge."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "soborno",
+          "sobornas",
+          "soborna",
+          "sobornamos",
+          "sobornáis",
+          "sobornan"
+        ],
+        "indefinido": [
+          "soborné",
+          "sobornaste",
+          "sobornó",
+          "sobornamos",
+          "sobornasteis",
+          "sobornaron"
+        ],
+        "imperfecto": [
+          "sobornaba",
+          "sobornabas",
+          "sobornaba",
+          "sobornábamos",
+          "sobornabais",
+          "sobornaban"
+        ],
+        "perfecto": [
+          "he sobornado",
+          "has sobornado",
+          "ha sobornado",
+          "hemos sobornado",
+          "habéis sobornado",
+          "han sobornado"
+        ],
+        "futuro": [
+          "sobornaré",
+          "sobornarás",
+          "sobornará",
+          "sobornaremos",
+          "sobornaréis",
+          "sobornarán"
+        ],
+        "condicional": [
+          "sobornaría",
+          "sobornarías",
+          "sobornaría",
+          "sobornaríamos",
+          "sobornaríais",
+          "sobornarían"
+        ],
+        "subjuntivo": [
+          "soborne",
+          "sobornes",
+          "soborne",
+          "sobornemos",
+          "sobornéis",
+          "sobornen"
+        ],
+        "imperfecto de subjuntivo": [
+          "sobornara",
+          "sobornaras",
+          "sobornara",
+          "sobornáramos",
+          "sobornarais",
+          "sobornaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera sobornado",
+          "hubieras sobornado",
+          "hubiera sobornado",
+          "hubiéramos sobornado",
+          "hubierais sobornado",
+          "hubieran sobornado"
+        ],
+        "condicional compuesto": [
+          "habría sobornado",
+          "habrías sobornado",
+          "habría sobornado",
+          "habríamos sobornado",
+          "habríais sobornado",
+          "habrían sobornado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.medrar",
+      "conceptId": "es-c2-medrar",
+      "word": "medrar",
+      "vi": "phất lên (bằng luồn lọt)",
+      "en": "to climb socially",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Medró a la sombra del poder.",
+          "vi": "Phất lên nhờ núp bóng quyền lực.",
+          "en": "He rose in the shadow of power."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "medro",
+          "medras",
+          "medra",
+          "medramos",
+          "medráis",
+          "medran"
+        ],
+        "indefinido": [
+          "medré",
+          "medraste",
+          "medró",
+          "medramos",
+          "medrasteis",
+          "medraron"
+        ],
+        "imperfecto": [
+          "medraba",
+          "medrabas",
+          "medraba",
+          "medrábamos",
+          "medrabais",
+          "medraban"
+        ],
+        "perfecto": [
+          "he medrado",
+          "has medrado",
+          "ha medrado",
+          "hemos medrado",
+          "habéis medrado",
+          "han medrado"
+        ],
+        "futuro": [
+          "medraré",
+          "medrarás",
+          "medrará",
+          "medraremos",
+          "medraréis",
+          "medrarán"
+        ],
+        "condicional": [
+          "medraría",
+          "medrarías",
+          "medraría",
+          "medraríamos",
+          "medraríais",
+          "medrarían"
+        ],
+        "subjuntivo": [
+          "medre",
+          "medres",
+          "medre",
+          "medremos",
+          "medréis",
+          "medren"
+        ],
+        "imperfecto de subjuntivo": [
+          "medrara",
+          "medraras",
+          "medrara",
+          "medráramos",
+          "medrarais",
+          "medraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera medrado",
+          "hubieras medrado",
+          "hubiera medrado",
+          "hubiéramos medrado",
+          "hubierais medrado",
+          "hubieran medrado"
+        ],
+        "condicional compuesto": [
+          "habría medrado",
+          "habrías medrado",
+          "habría medrado",
+          "habríamos medrado",
+          "habríais medrado",
+          "habrían medrado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.consensuar",
+      "conceptId": "es-c2-consensuar",
+      "word": "consensuar",
+      "vi": "đạt đồng thuận về",
+      "en": "to agree by consensus",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Consensuaron el texto.",
+          "vi": "Họ thống nhất văn bản.",
+          "en": "They agreed the text."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "consensúo",
+          "consensúas",
+          "consensúa",
+          "consensuamos",
+          "consensuáis",
+          "consensúan"
+        ],
+        "indefinido": [
+          "consensué",
+          "consensuaste",
+          "consensuó",
+          "consensuamos",
+          "consensuasteis",
+          "consensuaron"
+        ],
+        "imperfecto": [
+          "consensuaba",
+          "consensuabas",
+          "consensuaba",
+          "consensuábamos",
+          "consensuabais",
+          "consensuaban"
+        ],
+        "perfecto": [
+          "he consensuado",
+          "has consensuado",
+          "ha consensuado",
+          "hemos consensuado",
+          "habéis consensuado",
+          "han consensuado"
+        ],
+        "futuro": [
+          "consensuaré",
+          "consensuarás",
+          "consensuará",
+          "consensuaremos",
+          "consensuaréis",
+          "consensuarán"
+        ],
+        "condicional": [
+          "consensuaría",
+          "consensuarías",
+          "consensuaría",
+          "consensuaríamos",
+          "consensuaríais",
+          "consensuarían"
+        ],
+        "subjuntivo": [
+          "consensúe",
+          "consensúes",
+          "consensúe",
+          "consensuemos",
+          "consensuéis",
+          "consensúen"
+        ],
+        "imperfecto de subjuntivo": [
+          "consensuara",
+          "consensuaras",
+          "consensuara",
+          "consensuáramos",
+          "consensuarais",
+          "consensuaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera consensuado",
+          "hubieras consensuado",
+          "hubiera consensuado",
+          "hubiéramos consensuado",
+          "hubierais consensuado",
+          "hubieran consensuado"
+        ],
+        "condicional compuesto": [
+          "habría consensuado",
+          "habrías consensuado",
+          "habría consensuado",
+          "habríamos consensuado",
+          "habríais consensuado",
+          "habrían consensuado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.enconar",
+      "conceptId": "es-c2-enconar",
+      "word": "enconar",
+      "vi": "làm gay gắt thêm",
+      "en": "to embitter",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La medida enconó los ánimos.",
+          "vi": "Biện pháp làm lòng người thêm gay gắt.",
+          "en": "The measure embittered feelings."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "encono",
+          "enconas",
+          "encona",
+          "enconamos",
+          "enconáis",
+          "enconan"
+        ],
+        "indefinido": [
+          "enconé",
+          "enconaste",
+          "enconó",
+          "enconamos",
+          "enconasteis",
+          "enconaron"
+        ],
+        "imperfecto": [
+          "enconaba",
+          "enconabas",
+          "enconaba",
+          "enconábamos",
+          "enconabais",
+          "enconaban"
+        ],
+        "perfecto": [
+          "he enconado",
+          "has enconado",
+          "ha enconado",
+          "hemos enconado",
+          "habéis enconado",
+          "han enconado"
+        ],
+        "futuro": [
+          "enconaré",
+          "enconarás",
+          "enconará",
+          "enconaremos",
+          "enconaréis",
+          "enconarán"
+        ],
+        "condicional": [
+          "enconaría",
+          "enconarías",
+          "enconaría",
+          "enconaríamos",
+          "enconaríais",
+          "enconarían"
+        ],
+        "subjuntivo": [
+          "encone",
+          "encones",
+          "encone",
+          "enconemos",
+          "enconéis",
+          "enconen"
+        ],
+        "imperfecto de subjuntivo": [
+          "enconara",
+          "enconaras",
+          "enconara",
+          "enconáramos",
+          "enconarais",
+          "enconaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera enconado",
+          "hubieras enconado",
+          "hubiera enconado",
+          "hubiéramos enconado",
+          "hubierais enconado",
+          "hubieran enconado"
+        ],
+        "condicional compuesto": [
+          "habría enconado",
+          "habrías enconado",
+          "habría enconado",
+          "habríamos enconado",
+          "habríais enconado",
+          "habrían enconado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.arreciar",
+      "conceptId": "zh-jiaju-2",
+      "word": "arreciar",
+      "vi": "dữ dội thêm",
+      "en": "to intensify",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Arrecian las críticas.",
+          "vi": "Chỉ trích ngày càng dữ.",
+          "en": "Criticism is intensifying."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "arrecio",
+          "arrecias",
+          "arrecia",
+          "arreciamos",
+          "arreciáis",
+          "arrecian"
+        ],
+        "indefinido": [
+          "arrecié",
+          "arreciaste",
+          "arreció",
+          "arreciamos",
+          "arreciasteis",
+          "arreciaron"
+        ],
+        "imperfecto": [
+          "arreciaba",
+          "arreciabas",
+          "arreciaba",
+          "arreciábamos",
+          "arreciabais",
+          "arreciaban"
+        ],
+        "perfecto": [
+          "he arreciado",
+          "has arreciado",
+          "ha arreciado",
+          "hemos arreciado",
+          "habéis arreciado",
+          "han arreciado"
+        ],
+        "futuro": [
+          "arreciaré",
+          "arreciarás",
+          "arreciará",
+          "arreciaremos",
+          "arreciaréis",
+          "arreciarán"
+        ],
+        "condicional": [
+          "arreciaría",
+          "arreciarías",
+          "arreciaría",
+          "arreciaríamos",
+          "arreciaríais",
+          "arreciarían"
+        ],
+        "subjuntivo": [
+          "arrecie",
+          "arrecies",
+          "arrecie",
+          "arreciemos",
+          "arreciéis",
+          "arrecien"
+        ],
+        "imperfecto de subjuntivo": [
+          "arreciara",
+          "arreciaras",
+          "arreciara",
+          "arreciáramos",
+          "arreciarais",
+          "arreciaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera arreciado",
+          "hubieras arreciado",
+          "hubiera arreciado",
+          "hubiéramos arreciado",
+          "hubierais arreciado",
+          "hubieran arreciado"
+        ],
+        "condicional compuesto": [
+          "habría arreciado",
+          "habrías arreciado",
+          "habría arreciado",
+          "habríamos arreciado",
+          "habríais arreciado",
+          "habrían arreciado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.acerrimo",
+      "conceptId": "es-c2-acerrimo",
+      "word": "acérrimo",
+      "vi": "trung kiên, kịch liệt",
+      "en": "staunch",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un defensor acérrimo.",
+          "vi": "Người ủng hộ trung kiên.",
+          "en": "A staunch defender."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.recalcitrante",
+      "conceptId": "es-c2-recalcitrante",
+      "word": "recalcitrante",
+      "vi": "ngoan cố",
+      "en": "recalcitrant",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un sector recalcitrante.",
+          "vi": "Nhóm ngoan cố.",
+          "en": "A diehard faction."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.proclive",
+      "conceptId": "es-c2-proclive",
+      "word": "proclive",
+      "vi": "có khuynh hướng",
+      "en": "prone, inclined",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Es proclive a pactar.",
+          "vi": "Ông ta thiên về thỏa hiệp.",
+          "en": "He is inclined to make deals."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.discolo",
+      "conceptId": "es-c2-discolo",
+      "word": "díscolo",
+      "vi": "khó bảo, hay chống",
+      "en": "unruly",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un diputado díscolo.",
+          "vi": "Nghị sĩ hay làm trái đảng.",
+          "en": "A rebellious MP."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.espurio",
+      "conceptId": "es-c2-espurio",
+      "word": "espurio",
+      "vi": "không chính đáng",
+      "en": "spurious",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Hay intereses espurios.",
+          "vi": "Có những lợi ích không chính đáng.",
+          "en": "There are illegitimate interests."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.vitalicio",
+      "conceptId": "zh-zhongshen",
+      "word": "vitalicio",
+      "vi": "trọn đời",
+      "en": "lifelong",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un cargo vitalicio.",
+          "vi": "Chức vụ trọn đời.",
+          "en": "A post for life."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c2.g.si-bien",
+      "title": {
+        "vi": "Tuy rằng: si bien",
+        "en": "Although: si bien"
+      },
+      "pattern": "si bien + indicativo",
+      "explain": {
+        "vi": "Nhượng bộ trang trọng, luôn đi với indicativo.",
+        "en": "Formal concession, always indicative."
+      },
+      "examples": [
+        {
+          "text": "Si bien ganó, no tiene mayoría.",
+          "vi": "Tuy thắng nhưng không có đa số.",
+          "en": "Although he won, he lacks a majority."
+        },
+        {
+          "text": "La ley es útil, si bien llega tarde.",
+          "vi": "Luật hữu ích, tuy đến muộn.",
+          "en": "The law is useful, though late."
+        },
+        {
+          "text": "Si bien hubo protestas, se aprobó.",
+          "vi": "Dù có phản đối vẫn được thông qua.",
+          "en": "Despite protests, it passed."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Si bien",
+          "after": "legal, no es justo.",
+          "answer": "es",
+          "options": [
+            "es",
+            "sea",
+            "fuera"
+          ],
+          "vi": "Hợp pháp nhưng không công bằng.",
+          "en": "Though legal, it is not fair."
+        },
+        {
+          "type": "cloze",
+          "before": "Aceptó,",
+          "after": "con reservas.",
+          "answer": "si bien",
+          "options": [
+            "si bien",
+            "bien si",
+            "si no"
+          ],
+          "vi": "Nhận lời, tuy dè dặt.",
+          "en": "He accepted, albeit with reservations."
+        },
+        {
+          "type": "cloze",
+          "before": "Si bien no",
+          "after": ", apoya el texto.",
+          "answer": "votó",
+          "options": [
+            "votó",
+            "vote",
+            "votara"
+          ],
+          "vi": "Tuy không bỏ phiếu vẫn ủng hộ.",
+          "en": "Though he did not vote, he backs it."
+        },
+        {
+          "type": "order",
+          "text": "Si bien el plan es caro resulta necesario.",
+          "vi": "Kế hoạch tuy tốn nhưng cần.",
+          "en": "Though costly, the plan is needed."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.g.cuando-no",
+      "title": {
+        "vi": "Nếu không muốn nói là: cuando no",
+        "en": "If not: cuando no"
+      },
+      "pattern": "A, cuando no B",
+      "explain": {
+        "vi": "B còn nặng hơn A.",
+        "en": "B is even stronger than A."
+      },
+      "examples": [
+        {
+          "text": "Fue torpe, cuando no ilegal.",
+          "vi": "Vụng về, nếu không muốn nói là phạm luật.",
+          "en": "It was clumsy, if not illegal."
+        },
+        {
+          "text": "Reciben indiferencia, cuando no desprecio.",
+          "vi": "Họ nhận sự thờ ơ, thậm chí khinh rẻ.",
+          "en": "They meet indifference, if not contempt."
+        },
+        {
+          "text": "Es ingenuo, cuando no cínico.",
+          "vi": "Ngây thơ, nếu không phải trơ trẽn.",
+          "en": "It is naive, if not cynical."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "La gestión fue mala,",
+          "after": "desastrosa.",
+          "answer": "cuando no",
+          "options": [
+            "cuando no",
+            "si cuando",
+            "no cuando"
+          ],
+          "vi": "Quản lý tệ, nếu không muốn nói là thảm hại.",
+          "en": "The management was bad, if not disastrous."
+        },
+        {
+          "type": "cloze",
+          "before": "Hay desinterés, cuando no",
+          "after": ".",
+          "answer": "rechazo",
+          "options": [
+            "rechazo",
+            "rechazan",
+            "rechazando"
+          ],
+          "vi": "Có thờ ơ, thậm chí bài bác.",
+          "en": "There is apathy, if not rejection."
+        },
+        {
+          "type": "cloze",
+          "before": "Responden tarde,",
+          "after": "no con evasivas.",
+          "answer": "cuando",
+          "options": [
+            "cuando",
+            "como",
+            "donde"
+          ],
+          "vi": "Trả lời muộn, nếu không thì lảng tránh.",
+          "en": "They reply late, if not evasively."
+        },
+        {
+          "type": "order",
+          "text": "Su propuesta es vaga cuando no contradictoria.",
+          "vi": "Đề xuất mơ hồ, thậm chí mâu thuẫn.",
+          "en": "His proposal is vague, if not contradictory."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.g.el-que-subj",
+      "title": {
+        "vi": "Việc… : el que + subjuntivo",
+        "en": "The fact that: el que"
+      },
+      "pattern": "el (hecho de) que + subjuntivo + verbo principal",
+      "explain": {
+        "vi": "Đưa cả mệnh đề lên làm chủ ngữ.",
+        "en": "Turns a clause into the subject."
+      },
+      "examples": [
+        {
+          "text": "El que dimita no resuelve nada.",
+          "vi": "Việc ông ta từ chức chẳng giải quyết gì.",
+          "en": "His resigning solves nothing."
+        },
+        {
+          "text": "El que no haya quórum es grave.",
+          "vi": "Việc không đủ số đại biểu là nghiêm trọng.",
+          "en": "The lack of a quorum is serious."
+        },
+        {
+          "text": "Me preocupa el que nadie proteste.",
+          "vi": "Tôi lo việc không ai phản đối.",
+          "en": "It worries me that no one protests."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "El que",
+          "after": "no cambia el problema.",
+          "answer": "gane",
+          "options": [
+            "gane",
+            "gana",
+            "ganará"
+          ],
+          "vi": "Ông ta có thắng cũng không đổi vấn đề.",
+          "en": "His winning does not change the problem."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "se abstengan es significativo.",
+          "answer": "El que",
+          "options": [
+            "El que",
+            "Lo cual",
+            "Quien de"
+          ],
+          "vi": "Việc họ bỏ phiếu trắng là đáng chú ý.",
+          "en": "Their abstaining is telling."
+        },
+        {
+          "type": "cloze",
+          "before": "El que lo",
+          "after": "todos agrava el caso.",
+          "answer": "sepan",
+          "options": [
+            "saben",
+            "sepan",
+            "sabrán"
+          ],
+          "vi": "Ai cũng biết làm vụ việc thêm nặng.",
+          "en": "Everyone knowing makes it worse."
+        },
+        {
+          "type": "order",
+          "text": "El que no respondan resulta sospechoso.",
+          "vi": "Họ không trả lời là đáng ngờ.",
+          "en": "Their not replying is suspicious."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c2.r.mocion",
+      "title": {
+        "vi": "Đêm biểu quyết",
+        "en": "The night of the vote"
+      },
+      "lines": [
+        {
+          "text": "La moción de censura llegó al hemiciclo en una atmósfera crispada.",
+          "vi": "Kiến nghị bất tín nhiệm ra nghị viện trong không khí căng thẳng.",
+          "en": "The no-confidence motion reached a tense chamber."
+        },
+        {
+          "text": "El gobierno confiaba en sus correligionarios, si bien había dos diputados díscolos.",
+          "vi": "Chính phủ trông vào người cùng phe, tuy có hai nghị sĩ hay làm trái.",
+          "en": "The government relied on its own, though two members were unruly."
+        },
+        {
+          "text": "Arreciaban los rumores de componendas y hasta de sobornos.",
+          "vi": "Tin đồn thỏa hiệp mờ ám, cả hối lộ, ngày một nhiều.",
+          "en": "Rumours of shady deals, even bribes, intensified."
+        },
+        {
+          "text": "Al escrutar los votos, un solo tránsfuga bastó para derribar al gabinete.",
+          "vi": "Kiểm phiếu xong, một kẻ đảo đảng đủ lật đổ nội các.",
+          "en": "When the votes were counted, a single defector brought the cabinet down."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Điều gì được đồn?",
+            "en": "What was rumoured?"
+          },
+          "options": [
+            {
+              "vi": "Thỏa hiệp và hối lộ",
+              "en": "Deals and bribes"
+            },
+            {
+              "vi": "Đảo chính",
+              "en": "A coup"
+            },
+            {
+              "vi": "Hoãn bầu cử",
+              "en": "A delay"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Ai làm nội các đổ?",
+            "en": "Who brought the cabinet down?"
+          },
+          "options": [
+            {
+              "vi": "Một kẻ đảo đảng",
+              "en": "One defector"
+            },
+            {
+              "vi": "Phe đối lập đông hơn",
+              "en": "A larger opposition"
+            },
+            {
+              "vi": "Tòa án",
+              "en": "A court"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

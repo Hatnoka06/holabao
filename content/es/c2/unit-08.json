@@ -1,0 +1,1711 @@
+{
+  "id": "es.c2.u08",
+  "lang": "es",
+  "level": "C2",
+  "unit": 8,
+  "title": {
+    "vi": "Khẩu ngữ đậm chất",
+    "en": "Colourful everyday Spanish"
+  },
+  "words": [
+    {
+      "id": "es.c2.chiringuito",
+      "conceptId": "es-c2-chiringuito",
+      "word": "chiringuito",
+      "vi": "quán bãi biển",
+      "en": "beach bar",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Comimos en un chiringuito.",
+          "vi": "Chúng tôi ăn ở quán bãi biển.",
+          "en": "We ate at a beach bar."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.curro",
+      "conceptId": "es-c2-curro",
+      "word": "curro",
+      "vi": "việc làm (khẩu ngữ)",
+      "en": "job (slang)",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Salgo tarde del curro.",
+          "vi": "Tôi tan làm muộn.",
+          "en": "I get off work late."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.guiri",
+      "conceptId": "es-c2-guiri",
+      "word": "guiri",
+      "vi": "ông Tây, khách nước ngoài",
+      "en": "foreign tourist (slang)",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La playa está llena de guiris.",
+          "vi": "Bãi đầy khách Tây.",
+          "en": "The beach is full of foreigners."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.follon",
+      "conceptId": "es-c2-follon",
+      "word": "follón",
+      "vi": "vụ lộn xộn",
+      "en": "mess, fuss",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Se armó un follón.",
+          "vi": "Nổ ra một vụ om sòm.",
+          "en": "A right fuss broke out."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.juerga",
+      "conceptId": "es-c2-juerga",
+      "word": "juerga",
+      "vi": "cuộc chơi bời",
+      "en": "night of revelry",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Estuvieron de juerga.",
+          "vi": "Họ đi chơi bời.",
+          "en": "They were out partying."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.cachondeo",
+      "conceptId": "es-c2-cachondeo",
+      "word": "cachondeo",
+      "vi": "trò cười cợt",
+      "en": "messing about",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Esto es un cachondeo.",
+          "vi": "Chuyện này đúng là trò đùa.",
+          "en": "This is a joke."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.guasa",
+      "conceptId": "es-c2-guasa",
+      "word": "guasa",
+      "vi": "giọng bông đùa",
+      "en": "joking tone",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Lo dijo con guasa.",
+          "vi": "Nói giọng đùa.",
+          "en": "He said it jokingly."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.morro",
+      "conceptId": "es-c2-morro",
+      "word": "morro",
+      "vi": "sự trơ tráo (khẩu ngữ); mõm",
+      "en": "cheek, nerve",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "¡Qué morro tienes!",
+          "vi": "Bạn trơ thật!",
+          "en": "You have some nerve!"
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.caradura",
+      "conceptId": "es-c2-caradura",
+      "word": "caradura",
+      "vi": "kẻ mặt dày",
+      "en": "cheeky so-and-so",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Ese tío es un caradura.",
+          "vi": "Gã đó mặt dày.",
+          "en": "That guy has no shame."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.pelmazo",
+      "conceptId": "es-c2-pelmazo",
+      "word": "pelmazo",
+      "vi": "người quấy rầy dai",
+      "en": "bore, pest",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "No seas pelmazo.",
+          "vi": "Đừng lải nhải nữa.",
+          "en": "Don't be a pest."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.cenizo",
+      "conceptId": "es-c2-cenizo",
+      "word": "cenizo",
+      "vi": "người xui xẻo, ám quẻ",
+      "en": "jinx, gloom merchant",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "No seas cenizo.",
+          "vi": "Đừng nói gở.",
+          "en": "Don't be such a jinx."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.chivato",
+      "conceptId": "es-c2-chivato",
+      "word": "chivato",
+      "vi": "kẻ mách lẻo",
+      "en": "snitch",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Alguien fue el chivato.",
+          "vi": "Có kẻ mách lẻo.",
+          "en": "Somebody snitched."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.pardillo",
+      "conceptId": "es-c2-pardillo",
+      "word": "pardillo",
+      "vi": "người ngây ngô dễ lừa",
+      "en": "mug, greenhorn",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Me tomó por un pardillo.",
+          "vi": "Tưởng tôi khờ.",
+          "en": "He took me for a mug."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.lumbrera",
+      "conceptId": "es-c2-lumbrera",
+      "word": "lumbrera",
+      "vi": "bậc thông thái (hay mỉa)",
+      "en": "genius, bright spark",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "No es ninguna lumbrera.",
+          "vi": "Chẳng phải thiên tài gì.",
+          "en": "He is no genius."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.mogollon",
+      "conceptId": "es-c2-mogollon",
+      "word": "mogollón",
+      "vi": "cả đống (khẩu ngữ)",
+      "en": "loads",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Había un mogollón de gente.",
+          "vi": "Người đông cả đống.",
+          "en": "There were loads of people."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.timo",
+      "conceptId": "es-c2-timo",
+      "word": "timo",
+      "vi": "trò lừa tiền",
+      "en": "swindle",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Esa oferta es un timo.",
+          "vi": "Ưu đãi đó là lừa.",
+          "en": "That offer is a con."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.rollo",
+      "conceptId": "es-c2-rollo",
+      "word": "rollo",
+      "vi": "chuyện chán ngắt",
+      "en": "drag, bore",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La charla fue un rollo.",
+          "vi": "Buổi nói chuyện chán ngắt.",
+          "en": "The talk was a drag."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.resaca",
+      "conceptId": "es-c2-resaca",
+      "word": "resaca",
+      "vi": "cơn mệt sau say",
+      "en": "hangover",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Tengo una resaca tremenda.",
+          "vi": "Tôi mệt vì say tối qua.",
+          "en": "I have a terrible hangover."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.molar",
+      "conceptId": "es-c2-molar",
+      "word": "molar",
+      "vi": "thấy hay, khoái (khẩu ngữ)",
+      "en": "to be cool",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Me mola tu chaqueta.",
+          "vi": "Áo bạn ngầu đấy.",
+          "en": "I love your jacket."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "molo",
+          "molas",
+          "mola",
+          "molamos",
+          "moláis",
+          "molan"
+        ],
+        "indefinido": [
+          "molé",
+          "molaste",
+          "moló",
+          "molamos",
+          "molasteis",
+          "molaron"
+        ],
+        "imperfecto": [
+          "molaba",
+          "molabas",
+          "molaba",
+          "molábamos",
+          "molabais",
+          "molaban"
+        ],
+        "perfecto": [
+          "he molado",
+          "has molado",
+          "ha molado",
+          "hemos molado",
+          "habéis molado",
+          "han molado"
+        ],
+        "futuro": [
+          "molaré",
+          "molarás",
+          "molará",
+          "molaremos",
+          "molaréis",
+          "molarán"
+        ],
+        "condicional": [
+          "molaría",
+          "molarías",
+          "molaría",
+          "molaríamos",
+          "molaríais",
+          "molarían"
+        ],
+        "subjuntivo": [
+          "mole",
+          "moles",
+          "mole",
+          "molemos",
+          "moléis",
+          "molen"
+        ],
+        "imperfecto de subjuntivo": [
+          "molara",
+          "molaras",
+          "molara",
+          "moláramos",
+          "molarais",
+          "molaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera molado",
+          "hubieras molado",
+          "hubiera molado",
+          "hubiéramos molado",
+          "hubierais molado",
+          "hubieran molado"
+        ],
+        "condicional compuesto": [
+          "habría molado",
+          "habrías molado",
+          "habría molado",
+          "habríamos molado",
+          "habríais molado",
+          "habrían molado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.flipar",
+      "conceptId": "es-c2-flipar",
+      "word": "flipar",
+      "vi": "sửng sốt, khoái (khẩu ngữ)",
+      "en": "to be amazed (slang)",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Vas a flipar.",
+          "vi": "Bạn sẽ choáng.",
+          "en": "You are going to be amazed."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "flipo",
+          "flipas",
+          "flipa",
+          "flipamos",
+          "flipáis",
+          "flipan"
+        ],
+        "indefinido": [
+          "flipé",
+          "flipaste",
+          "flipó",
+          "flipamos",
+          "flipasteis",
+          "fliparon"
+        ],
+        "imperfecto": [
+          "flipaba",
+          "flipabas",
+          "flipaba",
+          "flipábamos",
+          "flipabais",
+          "flipaban"
+        ],
+        "perfecto": [
+          "he flipado",
+          "has flipado",
+          "ha flipado",
+          "hemos flipado",
+          "habéis flipado",
+          "han flipado"
+        ],
+        "futuro": [
+          "fliparé",
+          "fliparás",
+          "flipará",
+          "fliparemos",
+          "fliparéis",
+          "fliparán"
+        ],
+        "condicional": [
+          "fliparía",
+          "fliparías",
+          "fliparía",
+          "fliparíamos",
+          "fliparíais",
+          "fliparían"
+        ],
+        "subjuntivo": [
+          "flipe",
+          "flipes",
+          "flipe",
+          "flipemos",
+          "flipéis",
+          "flipen"
+        ],
+        "imperfecto de subjuntivo": [
+          "flipara",
+          "fliparas",
+          "flipara",
+          "flipáramos",
+          "fliparais",
+          "fliparan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera flipado",
+          "hubieras flipado",
+          "hubiera flipado",
+          "hubiéramos flipado",
+          "hubierais flipado",
+          "hubieran flipado"
+        ],
+        "condicional compuesto": [
+          "habría flipado",
+          "habrías flipado",
+          "habría flipado",
+          "habríamos flipado",
+          "habríais flipado",
+          "habrían flipado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.currar",
+      "conceptId": "es-c2-currar",
+      "word": "currar",
+      "vi": "làm lụng (khẩu ngữ)",
+      "en": "to work (slang)",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Mañana me toca currar.",
+          "vi": "Mai tôi phải đi làm.",
+          "en": "I have to work tomorrow."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "curro",
+          "curras",
+          "curra",
+          "curramos",
+          "curráis",
+          "curran"
+        ],
+        "indefinido": [
+          "curré",
+          "curraste",
+          "curró",
+          "curramos",
+          "currasteis",
+          "curraron"
+        ],
+        "imperfecto": [
+          "curraba",
+          "currabas",
+          "curraba",
+          "currábamos",
+          "currabais",
+          "curraban"
+        ],
+        "perfecto": [
+          "he currado",
+          "has currado",
+          "ha currado",
+          "hemos currado",
+          "habéis currado",
+          "han currado"
+        ],
+        "futuro": [
+          "curraré",
+          "currarás",
+          "currará",
+          "curraremos",
+          "curraréis",
+          "currarán"
+        ],
+        "condicional": [
+          "curraría",
+          "currarías",
+          "curraría",
+          "curraríamos",
+          "curraríais",
+          "currarían"
+        ],
+        "subjuntivo": [
+          "curre",
+          "curres",
+          "curre",
+          "curremos",
+          "curréis",
+          "curren"
+        ],
+        "imperfecto de subjuntivo": [
+          "currara",
+          "curraras",
+          "currara",
+          "curráramos",
+          "currarais",
+          "curraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera currado",
+          "hubieras currado",
+          "hubiera currado",
+          "hubiéramos currado",
+          "hubierais currado",
+          "hubieran currado"
+        ],
+        "condicional compuesto": [
+          "habría currado",
+          "habrías currado",
+          "habría currado",
+          "habríamos currado",
+          "habríais currado",
+          "habrían currado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.pringar",
+      "conceptId": "es-c2-pringar",
+      "word": "pringar",
+      "vi": "bị dính phần cực",
+      "en": "to get landed with it",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Siempre pringo yo.",
+          "vi": "Lúc nào tôi cũng lãnh đủ.",
+          "en": "I always get landed with it."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "pringo",
+          "pringas",
+          "pringa",
+          "pringamos",
+          "pringáis",
+          "pringan"
+        ],
+        "indefinido": [
+          "pringué",
+          "pringaste",
+          "pringó",
+          "pringamos",
+          "pringasteis",
+          "pringaron"
+        ],
+        "imperfecto": [
+          "pringaba",
+          "pringabas",
+          "pringaba",
+          "pringábamos",
+          "pringabais",
+          "pringaban"
+        ],
+        "perfecto": [
+          "he pringado",
+          "has pringado",
+          "ha pringado",
+          "hemos pringado",
+          "habéis pringado",
+          "han pringado"
+        ],
+        "futuro": [
+          "pringaré",
+          "pringarás",
+          "pringará",
+          "pringaremos",
+          "pringaréis",
+          "pringarán"
+        ],
+        "condicional": [
+          "pringaría",
+          "pringarías",
+          "pringaría",
+          "pringaríamos",
+          "pringaríais",
+          "pringarían"
+        ],
+        "subjuntivo": [
+          "pringue",
+          "pringues",
+          "pringue",
+          "pringuemos",
+          "pringuéis",
+          "pringuen"
+        ],
+        "imperfecto de subjuntivo": [
+          "pringara",
+          "pringaras",
+          "pringara",
+          "pringáramos",
+          "pringarais",
+          "pringaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera pringado",
+          "hubieras pringado",
+          "hubiera pringado",
+          "hubiéramos pringado",
+          "hubierais pringado",
+          "hubieran pringado"
+        ],
+        "condicional compuesto": [
+          "habría pringado",
+          "habrías pringado",
+          "habría pringado",
+          "habríamos pringado",
+          "habríais pringado",
+          "habrían pringado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.escaquearse",
+      "conceptId": "es-c2-escaquearse",
+      "word": "escaquearse",
+      "vi": "trốn việc",
+      "en": "to skive off",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Se escaquea de fregar.",
+          "vi": "Trốn rửa bát.",
+          "en": "He skives off the washing up."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me escaqueo",
+          "te escaqueas",
+          "se escaquea",
+          "nos escaqueamos",
+          "os escaqueáis",
+          "se escaquean"
+        ],
+        "indefinido": [
+          "me escaqueé",
+          "te escaqueaste",
+          "se escaqueó",
+          "nos escaqueamos",
+          "os escaqueasteis",
+          "se escaquearon"
+        ],
+        "imperfecto": [
+          "me escaqueaba",
+          "te escaqueabas",
+          "se escaqueaba",
+          "nos escaqueábamos",
+          "os escaqueabais",
+          "se escaqueaban"
+        ],
+        "perfecto": [
+          "me he escaqueado",
+          "te has escaqueado",
+          "se ha escaqueado",
+          "nos hemos escaqueado",
+          "os habéis escaqueado",
+          "se han escaqueado"
+        ],
+        "futuro": [
+          "me escaquearé",
+          "te escaquearás",
+          "se escaqueará",
+          "nos escaquearemos",
+          "os escaquearéis",
+          "se escaquearán"
+        ],
+        "condicional": [
+          "me escaquearía",
+          "te escaquearías",
+          "se escaquearía",
+          "nos escaquearíamos",
+          "os escaquearíais",
+          "se escaquearían"
+        ],
+        "subjuntivo": [
+          "me escaquee",
+          "te escaquees",
+          "se escaquee",
+          "nos escaqueemos",
+          "os escaqueéis",
+          "se escaqueen"
+        ],
+        "imperfecto de subjuntivo": [
+          "me escaqueara",
+          "te escaquearas",
+          "se escaqueara",
+          "nos escaqueáramos",
+          "os escaquearais",
+          "se escaquearan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera escaqueado",
+          "te hubieras escaqueado",
+          "se hubiera escaqueado",
+          "nos hubiéramos escaqueado",
+          "os hubierais escaqueado",
+          "se hubieran escaqueado"
+        ],
+        "condicional compuesto": [
+          "me habría escaqueado",
+          "te habrías escaqueado",
+          "se habría escaqueado",
+          "nos habríamos escaqueado",
+          "os habríais escaqueado",
+          "se habrían escaqueado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.pirarse",
+      "conceptId": "es-c2-pirarse",
+      "word": "pirarse",
+      "vi": "chuồn",
+      "en": "to clear off",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Me piro ya.",
+          "vi": "Tôi chuồn đây.",
+          "en": "I'm off."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me piro",
+          "te piras",
+          "se pira",
+          "nos piramos",
+          "os piráis",
+          "se piran"
+        ],
+        "indefinido": [
+          "me piré",
+          "te piraste",
+          "se piró",
+          "nos piramos",
+          "os pirasteis",
+          "se piraron"
+        ],
+        "imperfecto": [
+          "me piraba",
+          "te pirabas",
+          "se piraba",
+          "nos pirábamos",
+          "os pirabais",
+          "se piraban"
+        ],
+        "perfecto": [
+          "me he pirado",
+          "te has pirado",
+          "se ha pirado",
+          "nos hemos pirado",
+          "os habéis pirado",
+          "se han pirado"
+        ],
+        "futuro": [
+          "me piraré",
+          "te pirarás",
+          "se pirará",
+          "nos piraremos",
+          "os piraréis",
+          "se pirarán"
+        ],
+        "condicional": [
+          "me piraría",
+          "te pirarías",
+          "se piraría",
+          "nos piraríamos",
+          "os piraríais",
+          "se pirarían"
+        ],
+        "subjuntivo": [
+          "me pire",
+          "te pires",
+          "se pire",
+          "nos piremos",
+          "os piréis",
+          "se piren"
+        ],
+        "imperfecto de subjuntivo": [
+          "me pirara",
+          "te piraras",
+          "se pirara",
+          "nos piráramos",
+          "os pirarais",
+          "se piraran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera pirado",
+          "te hubieras pirado",
+          "se hubiera pirado",
+          "nos hubiéramos pirado",
+          "os hubierais pirado",
+          "se hubieran pirado"
+        ],
+        "condicional compuesto": [
+          "me habría pirado",
+          "te habrías pirado",
+          "se habría pirado",
+          "nos habríamos pirado",
+          "os habríais pirado",
+          "se habrían pirado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.apalancarse",
+      "conceptId": "es-c2-apalancarse",
+      "word": "apalancarse",
+      "vi": "ngồi lì một chỗ",
+      "en": "to settle in and not budge",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Se apalancó en el sofá.",
+          "vi": "Nằm lì trên sô-pha.",
+          "en": "He parked himself on the sofa."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "me apalanco",
+          "te apalancas",
+          "se apalanca",
+          "nos apalancamos",
+          "os apalancáis",
+          "se apalancan"
+        ],
+        "indefinido": [
+          "me apalanqué",
+          "te apalancaste",
+          "se apalancó",
+          "nos apalancamos",
+          "os apalancasteis",
+          "se apalancaron"
+        ],
+        "imperfecto": [
+          "me apalancaba",
+          "te apalancabas",
+          "se apalancaba",
+          "nos apalancábamos",
+          "os apalancabais",
+          "se apalancaban"
+        ],
+        "perfecto": [
+          "me he apalancado",
+          "te has apalancado",
+          "se ha apalancado",
+          "nos hemos apalancado",
+          "os habéis apalancado",
+          "se han apalancado"
+        ],
+        "futuro": [
+          "me apalancaré",
+          "te apalancarás",
+          "se apalancará",
+          "nos apalancaremos",
+          "os apalancaréis",
+          "se apalancarán"
+        ],
+        "condicional": [
+          "me apalancaría",
+          "te apalancarías",
+          "se apalancaría",
+          "nos apalancaríamos",
+          "os apalancaríais",
+          "se apalancarían"
+        ],
+        "subjuntivo": [
+          "me apalanque",
+          "te apalanques",
+          "se apalanque",
+          "nos apalanquemos",
+          "os apalanquéis",
+          "se apalanquen"
+        ],
+        "imperfecto de subjuntivo": [
+          "me apalancara",
+          "te apalancaras",
+          "se apalancara",
+          "nos apalancáramos",
+          "os apalancarais",
+          "se apalancaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "me hubiera apalancado",
+          "te hubieras apalancado",
+          "se hubiera apalancado",
+          "nos hubiéramos apalancado",
+          "os hubierais apalancado",
+          "se hubieran apalancado"
+        ],
+        "condicional compuesto": [
+          "me habría apalancado",
+          "te habrías apalancado",
+          "se habría apalancado",
+          "nos habríamos apalancado",
+          "os habríais apalancado",
+          "se habrían apalancado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.vacilar",
+      "conceptId": "es-c2-vacilar",
+      "word": "vacilar",
+      "vi": "trêu chọc; do dự",
+      "en": "to tease; to hesitate",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "¿Me estás vacilando?",
+          "vi": "Bạn trêu tôi đấy à?",
+          "en": "Are you having me on?"
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "vacilo",
+          "vacilas",
+          "vacila",
+          "vacilamos",
+          "vaciláis",
+          "vacilan"
+        ],
+        "indefinido": [
+          "vacilé",
+          "vacilaste",
+          "vaciló",
+          "vacilamos",
+          "vacilasteis",
+          "vacilaron"
+        ],
+        "imperfecto": [
+          "vacilaba",
+          "vacilabas",
+          "vacilaba",
+          "vacilábamos",
+          "vacilabais",
+          "vacilaban"
+        ],
+        "perfecto": [
+          "he vacilado",
+          "has vacilado",
+          "ha vacilado",
+          "hemos vacilado",
+          "habéis vacilado",
+          "han vacilado"
+        ],
+        "futuro": [
+          "vacilaré",
+          "vacilarás",
+          "vacilará",
+          "vacilaremos",
+          "vacilaréis",
+          "vacilarán"
+        ],
+        "condicional": [
+          "vacilaría",
+          "vacilarías",
+          "vacilaría",
+          "vacilaríamos",
+          "vacilaríais",
+          "vacilarían"
+        ],
+        "subjuntivo": [
+          "vacile",
+          "vaciles",
+          "vacile",
+          "vacilemos",
+          "vaciléis",
+          "vacilen"
+        ],
+        "imperfecto de subjuntivo": [
+          "vacilara",
+          "vacilaras",
+          "vacilara",
+          "vaciláramos",
+          "vacilarais",
+          "vacilaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera vacilado",
+          "hubieras vacilado",
+          "hubiera vacilado",
+          "hubiéramos vacilado",
+          "hubierais vacilado",
+          "hubieran vacilado"
+        ],
+        "condicional compuesto": [
+          "habría vacilado",
+          "habrías vacilado",
+          "habría vacilado",
+          "habríamos vacilado",
+          "habríais vacilado",
+          "habrían vacilado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.gorronear",
+      "conceptId": "es-c2-gorronear",
+      "word": "gorronear",
+      "vi": "ăn chực, xin xỏ",
+      "en": "to sponge off others",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Siempre gorronea tabaco.",
+          "vi": "Lúc nào cũng xin thuốc.",
+          "en": "He's always cadging cigarettes."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "gorroneo",
+          "gorroneas",
+          "gorronea",
+          "gorroneamos",
+          "gorroneáis",
+          "gorronean"
+        ],
+        "indefinido": [
+          "gorroneé",
+          "gorroneaste",
+          "gorroneó",
+          "gorroneamos",
+          "gorroneasteis",
+          "gorronearon"
+        ],
+        "imperfecto": [
+          "gorroneaba",
+          "gorroneabas",
+          "gorroneaba",
+          "gorroneábamos",
+          "gorroneabais",
+          "gorroneaban"
+        ],
+        "perfecto": [
+          "he gorroneado",
+          "has gorroneado",
+          "ha gorroneado",
+          "hemos gorroneado",
+          "habéis gorroneado",
+          "han gorroneado"
+        ],
+        "futuro": [
+          "gorronearé",
+          "gorronearás",
+          "gorroneará",
+          "gorronearemos",
+          "gorronearéis",
+          "gorronearán"
+        ],
+        "condicional": [
+          "gorronearía",
+          "gorronearías",
+          "gorronearía",
+          "gorronearíamos",
+          "gorronearíais",
+          "gorronearían"
+        ],
+        "subjuntivo": [
+          "gorronee",
+          "gorronees",
+          "gorronee",
+          "gorroneemos",
+          "gorroneéis",
+          "gorroneen"
+        ],
+        "imperfecto de subjuntivo": [
+          "gorroneara",
+          "gorronearas",
+          "gorroneara",
+          "gorroneáramos",
+          "gorronearais",
+          "gorronearan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera gorroneado",
+          "hubieras gorroneado",
+          "hubiera gorroneado",
+          "hubiéramos gorroneado",
+          "hubierais gorroneado",
+          "hubieran gorroneado"
+        ],
+        "condicional compuesto": [
+          "habría gorroneado",
+          "habrías gorroneado",
+          "habría gorroneado",
+          "habríamos gorroneado",
+          "habríais gorroneado",
+          "habrían gorroneado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.remolonear",
+      "conceptId": "es-c2-remolonear",
+      "word": "remolonear",
+      "vi": "lề mề trốn việc",
+      "en": "to dawdle",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Deja de remolonear.",
+          "vi": "Đừng lề mề nữa.",
+          "en": "Stop dawdling."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "remoloneo",
+          "remoloneas",
+          "remolonea",
+          "remoloneamos",
+          "remoloneáis",
+          "remolonean"
+        ],
+        "indefinido": [
+          "remoloneé",
+          "remoloneaste",
+          "remoloneó",
+          "remoloneamos",
+          "remoloneasteis",
+          "remolonearon"
+        ],
+        "imperfecto": [
+          "remoloneaba",
+          "remoloneabas",
+          "remoloneaba",
+          "remoloneábamos",
+          "remoloneabais",
+          "remoloneaban"
+        ],
+        "perfecto": [
+          "he remoloneado",
+          "has remoloneado",
+          "ha remoloneado",
+          "hemos remoloneado",
+          "habéis remoloneado",
+          "han remoloneado"
+        ],
+        "futuro": [
+          "remolonearé",
+          "remolonearás",
+          "remoloneará",
+          "remolonearemos",
+          "remolonearéis",
+          "remolonearán"
+        ],
+        "condicional": [
+          "remolonearía",
+          "remolonearías",
+          "remolonearía",
+          "remolonearíamos",
+          "remolonearíais",
+          "remolonearían"
+        ],
+        "subjuntivo": [
+          "remolonee",
+          "remolonees",
+          "remolonee",
+          "remoloneemos",
+          "remoloneéis",
+          "remoloneen"
+        ],
+        "imperfecto de subjuntivo": [
+          "remoloneara",
+          "remolonearas",
+          "remoloneara",
+          "remoloneáramos",
+          "remolonearais",
+          "remolonearan"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera remoloneado",
+          "hubieras remoloneado",
+          "hubiera remoloneado",
+          "hubiéramos remoloneado",
+          "hubierais remoloneado",
+          "hubieran remoloneado"
+        ],
+        "condicional compuesto": [
+          "habría remoloneado",
+          "habrías remoloneado",
+          "habría remoloneado",
+          "habríamos remoloneado",
+          "habríais remoloneado",
+          "habrían remoloneado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.guay",
+      "conceptId": "es-c2-guay",
+      "word": "guay",
+      "vi": "hay, ngầu",
+      "en": "great, cool",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Tu piso está muy guay.",
+          "vi": "Căn hộ của bạn hay quá.",
+          "en": "Your flat is really cool."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.empanado",
+      "conceptId": "es-c2-empanado",
+      "word": "empanado",
+      "vi": "lơ ngơ",
+      "en": "spaced out",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Hoy estoy empanado.",
+          "vi": "Hôm nay tôi lơ ngơ.",
+          "en": "I'm spaced out today."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.forrado",
+      "conceptId": "es-c2-forrado",
+      "word": "forrado",
+      "vi": "giàu sụ; được bọc",
+      "en": "loaded, very rich",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Su tío está forrado.",
+          "vi": "Chú anh ta giàu sụ.",
+          "en": "His uncle is loaded."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.tieso",
+      "conceptId": "es-c2-tieso",
+      "word": "tieso",
+      "vi": "nhẵn túi; cứng đơ",
+      "en": "broke; stiff",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "A fin de mes ando tieso.",
+          "vi": "Cuối tháng tôi nhẵn túi.",
+          "en": "I'm broke at month's end."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c2.g.vaya-si",
+      "title": {
+        "vi": "Khẳng định mạnh: ¡vaya si…!",
+        "en": "Emphatic: you bet"
+      },
+      "pattern": "¡Vaya si + indicativo!",
+      "explain": {
+        "vi": "\"Chứ còn gì nữa\".",
+        "en": "\"I certainly did / it certainly is\"."
+      },
+      "examples": [
+        {
+          "text": "¿Que si me acuerdo? ¡Vaya si me acuerdo!",
+          "vi": "Nhớ không ư? Nhớ quá đi chứ!",
+          "en": "Do I remember? I certainly do!"
+        },
+        {
+          "text": "¡Vaya si molaba!",
+          "vi": "Hay ghê chứ!",
+          "en": "It was cool all right!"
+        },
+        {
+          "text": "¡Vaya si curramos ayer!",
+          "vi": "Hôm qua cày thật lực!",
+          "en": "Did we work yesterday!"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "¡Vaya",
+          "after": "lo sabía!",
+          "answer": "si",
+          "options": [
+            "si",
+            "que no",
+            "como si"
+          ],
+          "vi": "Biết quá đi chứ!",
+          "en": "He knew all right!"
+        },
+        {
+          "type": "cloze",
+          "before": "¡",
+          "after": "si me timaron!",
+          "answer": "Vaya",
+          "options": [
+            "Vaya",
+            "Vete",
+            "Venga a"
+          ],
+          "vi": "Bị lừa thật rồi!",
+          "en": "They conned me good and proper!"
+        },
+        {
+          "type": "cloze",
+          "before": "¡Vaya si",
+          "after": "el guiri!",
+          "answer": "comió",
+          "options": [
+            "comió",
+            "coma",
+            "comiera"
+          ],
+          "vi": "Ông Tây ăn khỏe thật!",
+          "en": "That tourist could eat!"
+        },
+        {
+          "type": "order",
+          "text": "¡Vaya si se armó un buen follón!",
+          "vi": "Om sòm to thật!",
+          "en": "There was quite a row!"
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.g.ya-podria",
+      "title": {
+        "vi": "Lẽ ra có thể: ya + podría",
+        "en": "You might at least"
+      },
+      "pattern": "ya + podrías / podía + infinitivo",
+      "explain": {
+        "vi": "Trách nhẹ.",
+        "en": "A mild reproach."
+      },
+      "examples": [
+        {
+          "text": "Ya podrías echar una mano.",
+          "vi": "Bạn phụ một tay thì có sao.",
+          "en": "You might lend a hand."
+        },
+        {
+          "text": "Ya podían haber avisado.",
+          "vi": "Họ báo trước thì đã sao.",
+          "en": "They could have told us."
+        },
+        {
+          "text": "Ya podría dejar de gorronear.",
+          "vi": "Anh ta thôi ăn chực đi chứ.",
+          "en": "He might stop sponging."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Ya",
+          "after": "llamar de vez en cuando.",
+          "answer": "podrías",
+          "options": [
+            "podrías",
+            "puedas",
+            "pudiste de"
+          ],
+          "vi": "Thỉnh thoảng gọi một cuộc chứ.",
+          "en": "You might ring now and then."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "podían bajar la música.",
+          "answer": "Ya",
+          "options": [
+            "Ya",
+            "Aún no",
+            "Ni"
+          ],
+          "vi": "Họ vặn nhỏ nhạc thì tốt.",
+          "en": "They might turn the music down."
+        },
+        {
+          "type": "cloze",
+          "before": "Ya podrías haberlo",
+          "after": "antes.",
+          "answer": "dicho",
+          "options": [
+            "dicho",
+            "decir",
+            "diciendo"
+          ],
+          "vi": "Nói sớm hơn có phải tốt không.",
+          "en": "You could have said so sooner."
+        },
+        {
+          "type": "order",
+          "text": "Ya podrías fregar tú alguna vez.",
+          "vi": "Thỉnh thoảng bạn rửa bát đi chứ.",
+          "en": "You might wash up once in a while."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.g.a-que",
+      "title": {
+        "vi": "Đố đấy: ¿a que…?",
+        "en": "I bet: a que"
+      },
+      "pattern": "¿A que + indicativo? / ¡A que + indicativo!",
+      "explain": {
+        "vi": "Đánh cược hoặc dọa vui.",
+        "en": "A bet or a playful threat."
+      },
+      "examples": [
+        {
+          "text": "¿A que no lo adivinas?",
+          "vi": "Đố bạn đoán được.",
+          "en": "Bet you can't guess."
+        },
+        {
+          "text": "¿A que mola?",
+          "vi": "Hay đúng không?",
+          "en": "Cool, isn't it?"
+        },
+        {
+          "text": "¡A que me piro!",
+          "vi": "Tôi bỏ đi bây giờ đấy!",
+          "en": "I'll walk out, just you see!"
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "¿A que no",
+          "after": "quién vino?",
+          "answer": "sabes",
+          "options": [
+            "sabes",
+            "sepas",
+            "supieras"
+          ],
+          "vi": "Đố biết ai đến.",
+          "en": "Bet you do not know who came."
+        },
+        {
+          "type": "cloze",
+          "before": "¿",
+          "after": "está bueno?",
+          "answer": "A que",
+          "options": [
+            "A que",
+            "Para que",
+            "De que"
+          ],
+          "vi": "Ngon đúng không?",
+          "en": "Tasty, isn't it?"
+        },
+        {
+          "type": "cloze",
+          "before": "¡A que te",
+          "after": "sin cenar!",
+          "answer": "quedas",
+          "options": [
+            "quedas",
+            "quedes",
+            "quedarías de"
+          ],
+          "vi": "Coi chừng nhịn cơm tối đấy!",
+          "en": "You'll go without supper!"
+        },
+        {
+          "type": "order",
+          "text": "¿A que no te atreves a probarlo?",
+          "vi": "Đố bạn dám thử.",
+          "en": "Bet you daren't try it."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c2.r.piso",
+      "title": {
+        "vi": "Chuyện ở trọ",
+        "en": "Flat share"
+      },
+      "lines": [
+        {
+          "text": "Oye, ya podrías fregar tú alguna vez, que siempre pringo yo.",
+          "vi": "Này, bạn rửa bát một lần đi, lúc nào mình cũng lãnh đủ.",
+          "en": "Hey, you might wash up for once; I always get stuck with it.",
+          "speaker": "Nuria"
+        },
+        {
+          "text": "Es que he currado mogollón y estoy muerto.",
+          "vi": "Mình làm cả đống việc, mệt chết.",
+          "en": "I've worked loads and I'm shattered.",
+          "speaker": "Dani"
+        },
+        {
+          "text": "¿Currado? ¡Vaya morro! Si te has pasado la tarde apalancado en el sofá.",
+          "vi": "Làm á? Trơ thật! Cả chiều bạn nằm lì trên sô-pha.",
+          "en": "Worked? What a nerve! You've been parked on the sofa all afternoon.",
+          "speaker": "Nuria"
+        },
+        {
+          "text": "Vale, vale, no te pongas así. Friego y luego te invito en el chiringuito.",
+          "vi": "Rồi rồi, đừng căng. Mình rửa rồi mời bạn ở quán biển.",
+          "en": "All right, don't be like that. I'll wash up and then treat you at the beach bar.",
+          "speaker": "Dani"
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Nuria phàn nàn gì?",
+            "en": "What is Nuria's complaint?"
+          },
+          "options": [
+            {
+              "vi": "Luôn phải rửa bát",
+              "en": "Always washing up"
+            },
+            {
+              "vi": "Tiền nhà",
+              "en": "The rent"
+            },
+            {
+              "vi": "Tiếng ồn",
+              "en": "Noise"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Dani đề nghị gì?",
+            "en": "What does Dani offer?"
+          },
+          "options": [
+            {
+              "vi": "Rửa bát và mời đi quán",
+              "en": "Wash up and treat her"
+            },
+            {
+              "vi": "Dọn đi",
+              "en": "Move out"
+            },
+            {
+              "vi": "Trả tiền thuê",
+              "en": "Pay rent"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}

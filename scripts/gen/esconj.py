@@ -11,6 +11,7 @@ IMPERFECT = {'ar': ['aba', 'abas', 'aba', 'ábamos', 'abais', 'aban'], 'er': ['�
 IMPERFECT['ir'] = IMPERFECT['er']
 
 IRR_PRESENT = {
+    'consensuar': 'consensúo consensúas consensúa consensuamos consensuáis consensúan',
     'ser': 'soy eres es somos sois son', 'estar': 'estoy estás está estamos estáis están', 'ir': 'voy vas va vamos vais van',
     'tener': 'tengo tienes tiene tenemos tenéis tienen', 'hacer': 'hago haces hace hacemos hacéis hacen', 'poner': 'pongo pones pone ponemos ponéis ponen',
     'salir': 'salgo sales sale salimos salís salen', 'venir': 'vengo vienes viene venimos venís vienen', 'decir': 'digo dices dice decimos decís dicen',
@@ -43,7 +44,7 @@ PARTICIPLE = {'hacer': 'hecho', 'decir': 'dicho', 'ver': 'visto', 'poner': 'pues
               'envolver': 'envuelto', 'freír': 'frito',
               'describir': 'descrito', 'cubrir': 'cubierto', 'inscribir': 'inscrito', 'suscribir': 'suscrito', 'revolver': 'revuelto'}
 # Động từ ghép chia theo động từ gốc
-COMPOUND = {'mantener': 'tener', 'obtener': 'tener', 'contener': 'tener', 'proponer': 'poner', 'suponer': 'poner', 'componer': 'poner',
+COMPOUND = {'deponer': 'poner', 'mantener': 'tener', 'obtener': 'tener', 'contener': 'tener', 'proponer': 'poner', 'suponer': 'poner', 'componer': 'poner',
             'imponer': 'poner', 'exponer': 'poner', 'disponer': 'poner', 'oponer': 'poner', 'detener': 'tener', 'sostener': 'tener',
             'entretener': 'tener', 'convenir': 'venir', 'intervenir': 'venir', 'prevenir': 'venir', 'atraer': 'traer',
             'distraer': 'traer', 'deshacer': 'hacer', 'rehacer': 'hacer'}
@@ -51,6 +52,7 @@ COMPOUND = {'mantener': 'tener', 'obtener': 'tener', 'contener': 'tener', 'propo
 FUTURE = {'tener': 'tendr', 'poner': 'pondr', 'salir': 'saldr', 'venir': 'vendr', 'hacer': 'har', 'decir': 'dir', 'poder': 'podr',
           'querer': 'querr', 'saber': 'sabr', 'caber': 'cabr', 'valer': 'valdr'}
 SUBJUNCTIVE = {
+    'consensuar': 'consensúe consensúes consensúe consensuemos consensuéis consensúen',
     'ser': 'sea seas sea seamos seáis sean', 'estar': 'esté estés esté estemos estéis estén', 'ir': 'vaya vayas vaya vayamos vayáis vayan',
     'saber': 'sepa sepas sepa sepamos sepáis sepan', 'dar': 'dé des dé demos deis den',
     'reír': 'ría rías ría riamos riáis rían', 'sonreír': 'sonría sonrías sonría sonriamos sonriáis sonrían',

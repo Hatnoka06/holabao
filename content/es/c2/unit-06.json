@@ -1,0 +1,1381 @@
+{
+  "id": "es.c2.u06",
+  "lang": "es",
+  "level": "C2",
+  "unit": 6,
+  "title": {
+    "vi": "Văn chương và thủ pháp",
+    "en": "Literature and style"
+  },
+  "words": [
+    {
+      "id": "es.c2.soneto",
+      "conceptId": "es-c2-soneto",
+      "word": "soneto",
+      "vi": "thơ xonê",
+      "en": "sonnet",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Escribió un soneto.",
+          "vi": "Anh viết một bài xonê.",
+          "en": "He wrote a sonnet."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.endecasilabo",
+      "conceptId": "es-c2-endecasilabo",
+      "word": "endecasílabo",
+      "vi": "câu thơ mười một âm tiết",
+      "en": "hendecasyllable",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El verso es un endecasílabo.",
+          "vi": "Câu thơ mười một âm tiết.",
+          "en": "The line is a hendecasyllable."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.hiperbaton",
+      "conceptId": "es-c2-hiperbaton",
+      "word": "hipérbaton",
+      "vi": "phép đảo trật tự từ",
+      "en": "hyperbaton",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El hipérbaton complica la lectura.",
+          "vi": "Phép đảo từ làm khó đọc.",
+          "en": "The inverted word order makes it hard to read."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.oximoron",
+      "conceptId": "es-c2-oximoron",
+      "word": "oxímoron",
+      "vi": "nghịch hợp",
+      "en": "oxymoron",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "\"Silencio atronador\" es un oxímoron.",
+          "vi": "“Im lặng đinh tai” là nghịch hợp.",
+          "en": "\"Deafening silence\" is an oxymoron."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.metonimia",
+      "conceptId": "es-c2-metonimia",
+      "word": "metonimia",
+      "vi": "hoán dụ",
+      "en": "metonymy",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Es una metonimia habitual.",
+          "vi": "Đó là hoán dụ quen thuộc.",
+          "en": "It is a common metonymy."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.anafora",
+      "conceptId": "es-c2-anafora",
+      "word": "anáfora",
+      "vi": "điệp ngữ đầu câu",
+      "en": "anaphora",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La anáfora marca el ritmo.",
+          "vi": "Điệp ngữ tạo nhịp.",
+          "en": "The anaphora sets the rhythm."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.aliteracion",
+      "conceptId": "es-c2-aliteracion",
+      "word": "aliteración",
+      "vi": "điệp phụ âm",
+      "en": "alliteration",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La aliteración imita el viento.",
+          "vi": "Điệp âm mô phỏng tiếng gió.",
+          "en": "The alliteration mimics the wind."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c2.epiteto",
+      "conceptId": "es-c2-epiteto",
+      "word": "epíteto",
+      "vi": "tính ngữ tô điểm",
+      "en": "epithet",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "\"Blanca nieve\" lleva un epíteto.",
+          "vi": "“Tuyết trắng” có tính ngữ tô điểm.",
+          "en": "\"White snow\" carries an epithet."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.peripecia",
+      "conceptId": "es-c2-peripecia",
+      "word": "peripecia",
+      "vi": "biến cố, truân chuyên",
+      "en": "incident, vicissitude",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Cuenta las peripecias del viaje.",
+          "vi": "Kể những truân chuyên chuyến đi.",
+          "en": "It recounts the journey's ups and downs."
+        }
+      ],
+      "needsReview": true,
+      "article": "la"
+    },
+    {
+      "id": "es.c2.andanzas",
+      "conceptId": "es-c2-andanzas",
+      "word": "andanzas",
+      "vi": "những cuộc phiêu bạt",
+      "en": "wanderings, exploits",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Las andanzas de un pícaro.",
+          "vi": "Chuyện phiêu bạt của một tên láu cá.",
+          "en": "The exploits of a rogue."
+        }
+      ],
+      "needsReview": true,
+      "article": "las",
+      "gender": "f"
+    },
+    {
+      "id": "es.c2.urdimbre",
+      "conceptId": "es-c2-urdimbre",
+      "word": "urdimbre",
+      "vi": "sợi dọc; kết cấu ngầm",
+      "en": "warp, underlying structure",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La urdimbre del relato es compleja.",
+          "vi": "Kết cấu ngầm của truyện phức tạp.",
+          "en": "The story's fabric is complex."
+        }
+      ],
+      "needsReview": true,
+      "article": "la",
+      "gender": "f"
+    },
+    {
+      "id": "es.c2.costumbrismo",
+      "conceptId": "es-c2-costumbrismo",
+      "word": "costumbrismo",
+      "vi": "văn phong tục",
+      "en": "literature of local customs",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El costumbrismo retrata la vida diaria.",
+          "vi": "Văn phong tục vẽ đời thường.",
+          "en": "Costumbrismo portrays daily life."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.esperpento",
+      "conceptId": "es-c2-esperpento",
+      "word": "esperpento",
+      "vi": "lối nghịch dị; thứ lố bịch",
+      "en": "grotesque caricature",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "La escena es un esperpento.",
+          "vi": "Cảnh ấy lố bịch đến méo mó.",
+          "en": "The scene is grotesque."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.folletin",
+      "conceptId": "es-c2-folletin",
+      "word": "folletín",
+      "vi": "truyện dài kỳ mùi mẫn",
+      "en": "serial melodrama",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Su vida parece un folletín.",
+          "vi": "Đời anh như truyện dài kỳ.",
+          "en": "His life reads like a melodrama."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.proemio",
+      "conceptId": "es-c2-proemio",
+      "word": "proemio",
+      "vi": "lời mở đầu",
+      "en": "preface, proem",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El proemio anuncia el tema.",
+          "vi": "Lời mở đầu nêu chủ đề.",
+          "en": "The preface announces the theme."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.mamotreto",
+      "conceptId": "es-c2-mamotreto",
+      "word": "mamotreto",
+      "vi": "cuốn sách dày cộp",
+      "en": "doorstop of a book",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Se leyó aquel mamotreto.",
+          "vi": "Đọc hết cuốn dày cộp ấy.",
+          "en": "He got through that doorstop."
+        }
+      ],
+      "needsReview": true,
+      "article": "el"
+    },
+    {
+      "id": "es.c2.juglar",
+      "conceptId": "es-c2-juglar",
+      "word": "juglar",
+      "vi": "nghệ nhân hát rong",
+      "en": "minstrel",
+      "pos": "noun",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Los juglares cantaban gestas.",
+          "vi": "Nghệ nhân hát rong kể chiến công.",
+          "en": "Minstrels sang of heroic deeds."
+        }
+      ],
+      "needsReview": true,
+      "article": "el",
+      "gender": "m"
+    },
+    {
+      "id": "es.c2.hilvanar",
+      "conceptId": "es-c2-hilvanar",
+      "word": "hilvanar",
+      "vi": "khâu lược; xâu chuỗi ý",
+      "en": "to string ideas together",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Hilvana anécdotas con gracia.",
+          "vi": "Xâu chuỗi giai thoại duyên dáng.",
+          "en": "He strings anecdotes together nicely."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "hilvano",
+          "hilvanas",
+          "hilvana",
+          "hilvanamos",
+          "hilvanáis",
+          "hilvanan"
+        ],
+        "indefinido": [
+          "hilvané",
+          "hilvanaste",
+          "hilvanó",
+          "hilvanamos",
+          "hilvanasteis",
+          "hilvanaron"
+        ],
+        "imperfecto": [
+          "hilvanaba",
+          "hilvanabas",
+          "hilvanaba",
+          "hilvanábamos",
+          "hilvanabais",
+          "hilvanaban"
+        ],
+        "perfecto": [
+          "he hilvanado",
+          "has hilvanado",
+          "ha hilvanado",
+          "hemos hilvanado",
+          "habéis hilvanado",
+          "han hilvanado"
+        ],
+        "futuro": [
+          "hilvanaré",
+          "hilvanarás",
+          "hilvanará",
+          "hilvanaremos",
+          "hilvanaréis",
+          "hilvanarán"
+        ],
+        "condicional": [
+          "hilvanaría",
+          "hilvanarías",
+          "hilvanaría",
+          "hilvanaríamos",
+          "hilvanaríais",
+          "hilvanarían"
+        ],
+        "subjuntivo": [
+          "hilvane",
+          "hilvanes",
+          "hilvane",
+          "hilvanemos",
+          "hilvanéis",
+          "hilvanen"
+        ],
+        "imperfecto de subjuntivo": [
+          "hilvanara",
+          "hilvanaras",
+          "hilvanara",
+          "hilvanáramos",
+          "hilvanarais",
+          "hilvanaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera hilvanado",
+          "hubieras hilvanado",
+          "hubiera hilvanado",
+          "hubiéramos hilvanado",
+          "hubierais hilvanado",
+          "hubieran hilvanado"
+        ],
+        "condicional compuesto": [
+          "habría hilvanado",
+          "habrías hilvanado",
+          "habría hilvanado",
+          "habríamos hilvanado",
+          "habríais hilvanado",
+          "habrían hilvanado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.bosquejar",
+      "conceptId": "es-c2-bosquejar",
+      "word": "bosquejar",
+      "vi": "phác thảo",
+      "en": "to sketch out",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Bosquejó la trama.",
+          "vi": "Cô phác cốt truyện.",
+          "en": "She sketched the plot."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "bosquejo",
+          "bosquejas",
+          "bosqueja",
+          "bosquejamos",
+          "bosquejáis",
+          "bosquejan"
+        ],
+        "indefinido": [
+          "bosquejé",
+          "bosquejaste",
+          "bosquejó",
+          "bosquejamos",
+          "bosquejasteis",
+          "bosquejaron"
+        ],
+        "imperfecto": [
+          "bosquejaba",
+          "bosquejabas",
+          "bosquejaba",
+          "bosquejábamos",
+          "bosquejabais",
+          "bosquejaban"
+        ],
+        "perfecto": [
+          "he bosquejado",
+          "has bosquejado",
+          "ha bosquejado",
+          "hemos bosquejado",
+          "habéis bosquejado",
+          "han bosquejado"
+        ],
+        "futuro": [
+          "bosquejaré",
+          "bosquejarás",
+          "bosquejará",
+          "bosquejaremos",
+          "bosquejaréis",
+          "bosquejarán"
+        ],
+        "condicional": [
+          "bosquejaría",
+          "bosquejarías",
+          "bosquejaría",
+          "bosquejaríamos",
+          "bosquejaríais",
+          "bosquejarían"
+        ],
+        "subjuntivo": [
+          "bosqueje",
+          "bosquejes",
+          "bosqueje",
+          "bosquejemos",
+          "bosquejéis",
+          "bosquejen"
+        ],
+        "imperfecto de subjuntivo": [
+          "bosquejara",
+          "bosquejaras",
+          "bosquejara",
+          "bosquejáramos",
+          "bosquejarais",
+          "bosquejaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera bosquejado",
+          "hubieras bosquejado",
+          "hubiera bosquejado",
+          "hubiéramos bosquejado",
+          "hubierais bosquejado",
+          "hubieran bosquejado"
+        ],
+        "condicional compuesto": [
+          "habría bosquejado",
+          "habrías bosquejado",
+          "habría bosquejado",
+          "habríamos bosquejado",
+          "habríais bosquejado",
+          "habrían bosquejado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.destilar",
+      "conceptId": "es-c2-destilar",
+      "word": "destilar",
+      "vi": "chưng cất; toát lên",
+      "en": "to exude",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "El libro destila melancolía.",
+          "vi": "Cuốn sách toát lên u hoài.",
+          "en": "The book exudes melancholy."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "destilo",
+          "destilas",
+          "destila",
+          "destilamos",
+          "destiláis",
+          "destilan"
+        ],
+        "indefinido": [
+          "destilé",
+          "destilaste",
+          "destiló",
+          "destilamos",
+          "destilasteis",
+          "destilaron"
+        ],
+        "imperfecto": [
+          "destilaba",
+          "destilabas",
+          "destilaba",
+          "destilábamos",
+          "destilabais",
+          "destilaban"
+        ],
+        "perfecto": [
+          "he destilado",
+          "has destilado",
+          "ha destilado",
+          "hemos destilado",
+          "habéis destilado",
+          "han destilado"
+        ],
+        "futuro": [
+          "destilaré",
+          "destilarás",
+          "destilará",
+          "destilaremos",
+          "destilaréis",
+          "destilarán"
+        ],
+        "condicional": [
+          "destilaría",
+          "destilarías",
+          "destilaría",
+          "destilaríamos",
+          "destilaríais",
+          "destilarían"
+        ],
+        "subjuntivo": [
+          "destile",
+          "destiles",
+          "destile",
+          "destilemos",
+          "destiléis",
+          "destilen"
+        ],
+        "imperfecto de subjuntivo": [
+          "destilara",
+          "destilaras",
+          "destilara",
+          "destiláramos",
+          "destilarais",
+          "destilaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera destilado",
+          "hubieras destilado",
+          "hubiera destilado",
+          "hubiéramos destilado",
+          "hubierais destilado",
+          "hubieran destilado"
+        ],
+        "condicional compuesto": [
+          "habría destilado",
+          "habrías destilado",
+          "habría destilado",
+          "habríamos destilado",
+          "habríais destilado",
+          "habrían destilado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.pergenyar",
+      "conceptId": "es-c2-pergenyar",
+      "word": "pergeñar",
+      "vi": "viết nháp vội",
+      "en": "to rough out",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Pergeñó unas líneas.",
+          "vi": "Viết vội vài dòng.",
+          "en": "He roughed out a few lines."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "pergeño",
+          "pergeñas",
+          "pergeña",
+          "pergeñamos",
+          "pergeñáis",
+          "pergeñan"
+        ],
+        "indefinido": [
+          "pergeñé",
+          "pergeñaste",
+          "pergeñó",
+          "pergeñamos",
+          "pergeñasteis",
+          "pergeñaron"
+        ],
+        "imperfecto": [
+          "pergeñaba",
+          "pergeñabas",
+          "pergeñaba",
+          "pergeñábamos",
+          "pergeñabais",
+          "pergeñaban"
+        ],
+        "perfecto": [
+          "he pergeñado",
+          "has pergeñado",
+          "ha pergeñado",
+          "hemos pergeñado",
+          "habéis pergeñado",
+          "han pergeñado"
+        ],
+        "futuro": [
+          "pergeñaré",
+          "pergeñarás",
+          "pergeñará",
+          "pergeñaremos",
+          "pergeñaréis",
+          "pergeñarán"
+        ],
+        "condicional": [
+          "pergeñaría",
+          "pergeñarías",
+          "pergeñaría",
+          "pergeñaríamos",
+          "pergeñaríais",
+          "pergeñarían"
+        ],
+        "subjuntivo": [
+          "pergeñe",
+          "pergeñes",
+          "pergeñe",
+          "pergeñemos",
+          "pergeñéis",
+          "pergeñen"
+        ],
+        "imperfecto de subjuntivo": [
+          "pergeñara",
+          "pergeñaras",
+          "pergeñara",
+          "pergeñáramos",
+          "pergeñarais",
+          "pergeñaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera pergeñado",
+          "hubieras pergeñado",
+          "hubiera pergeñado",
+          "hubiéramos pergeñado",
+          "hubierais pergeñado",
+          "hubieran pergeñado"
+        ],
+        "condicional compuesto": [
+          "habría pergeñado",
+          "habrías pergeñado",
+          "habría pergeñado",
+          "habríamos pergeñado",
+          "habríais pergeñado",
+          "habrían pergeñado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.plagiar",
+      "conceptId": "zh-chaoxi",
+      "word": "plagiar",
+      "vi": "đạo văn",
+      "en": "to plagiarise",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Lo acusan de plagiar la novela.",
+          "vi": "Bị tố đạo tiểu thuyết.",
+          "en": "He is accused of plagiarising the novel."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "plagio",
+          "plagias",
+          "plagia",
+          "plagiamos",
+          "plagiáis",
+          "plagian"
+        ],
+        "indefinido": [
+          "plagié",
+          "plagiaste",
+          "plagió",
+          "plagiamos",
+          "plagiasteis",
+          "plagiaron"
+        ],
+        "imperfecto": [
+          "plagiaba",
+          "plagiabas",
+          "plagiaba",
+          "plagiábamos",
+          "plagiabais",
+          "plagiaban"
+        ],
+        "perfecto": [
+          "he plagiado",
+          "has plagiado",
+          "ha plagiado",
+          "hemos plagiado",
+          "habéis plagiado",
+          "han plagiado"
+        ],
+        "futuro": [
+          "plagiaré",
+          "plagiarás",
+          "plagiará",
+          "plagiaremos",
+          "plagiaréis",
+          "plagiarán"
+        ],
+        "condicional": [
+          "plagiaría",
+          "plagiarías",
+          "plagiaría",
+          "plagiaríamos",
+          "plagiaríais",
+          "plagiarían"
+        ],
+        "subjuntivo": [
+          "plagie",
+          "plagies",
+          "plagie",
+          "plagiemos",
+          "plagiéis",
+          "plagien"
+        ],
+        "imperfecto de subjuntivo": [
+          "plagiara",
+          "plagiaras",
+          "plagiara",
+          "plagiáramos",
+          "plagiarais",
+          "plagiaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera plagiado",
+          "hubieras plagiado",
+          "hubiera plagiado",
+          "hubiéramos plagiado",
+          "hubierais plagiado",
+          "hubieran plagiado"
+        ],
+        "condicional compuesto": [
+          "habría plagiado",
+          "habrías plagiado",
+          "habría plagiado",
+          "habríamos plagiado",
+          "habríais plagiado",
+          "habrían plagiado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.glosar",
+      "conceptId": "es-c2-glosar",
+      "word": "glosar",
+      "vi": "chú giải",
+      "en": "to gloss, comment on",
+      "pos": "verb",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Glosa los versos uno a uno.",
+          "vi": "Chú giải từng câu thơ.",
+          "en": "She glosses the lines one by one."
+        }
+      ],
+      "needsReview": true,
+      "conjugation": {
+        "presente": [
+          "gloso",
+          "glosas",
+          "glosa",
+          "glosamos",
+          "glosáis",
+          "glosan"
+        ],
+        "indefinido": [
+          "glosé",
+          "glosaste",
+          "glosó",
+          "glosamos",
+          "glosasteis",
+          "glosaron"
+        ],
+        "imperfecto": [
+          "glosaba",
+          "glosabas",
+          "glosaba",
+          "glosábamos",
+          "glosabais",
+          "glosaban"
+        ],
+        "perfecto": [
+          "he glosado",
+          "has glosado",
+          "ha glosado",
+          "hemos glosado",
+          "habéis glosado",
+          "han glosado"
+        ],
+        "futuro": [
+          "glosaré",
+          "glosarás",
+          "glosará",
+          "glosaremos",
+          "glosaréis",
+          "glosarán"
+        ],
+        "condicional": [
+          "glosaría",
+          "glosarías",
+          "glosaría",
+          "glosaríamos",
+          "glosaríais",
+          "glosarían"
+        ],
+        "subjuntivo": [
+          "glose",
+          "gloses",
+          "glose",
+          "glosemos",
+          "gloséis",
+          "glosen"
+        ],
+        "imperfecto de subjuntivo": [
+          "glosara",
+          "glosaras",
+          "glosara",
+          "glosáramos",
+          "glosarais",
+          "glosaran"
+        ],
+        "pluscuamperfecto de subjuntivo": [
+          "hubiera glosado",
+          "hubieras glosado",
+          "hubiera glosado",
+          "hubiéramos glosado",
+          "hubierais glosado",
+          "hubieran glosado"
+        ],
+        "condicional compuesto": [
+          "habría glosado",
+          "habrías glosado",
+          "habría glosado",
+          "habríamos glosado",
+          "habríais glosado",
+          "habrían glosado"
+        ]
+      }
+    },
+    {
+      "id": "es.c2.bucolico",
+      "conceptId": "es-c2-bucolico",
+      "word": "bucólico",
+      "vi": "điền viên",
+      "en": "pastoral, bucolic",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un paisaje bucólico.",
+          "vi": "Cảnh điền viên.",
+          "en": "A pastoral landscape."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.onirico",
+      "conceptId": "es-c2-onirico",
+      "word": "onírico",
+      "vi": "như trong mơ",
+      "en": "dreamlike",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un ambiente onírico.",
+          "vi": "Không khí như mơ.",
+          "en": "A dreamlike atmosphere."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.criptico",
+      "conceptId": "es-c2-criptico",
+      "word": "críptico",
+      "vi": "khó hiểu, bí hiểm",
+      "en": "cryptic",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un final críptico.",
+          "vi": "Kết thúc bí hiểm.",
+          "en": "A cryptic ending."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.sobrio",
+      "conceptId": "es-c2-sobrio",
+      "word": "sobrio",
+      "vi": "giản dị, tiết chế; tỉnh táo",
+      "en": "sober, restrained",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Una prosa sobria.",
+          "vi": "Văn xuôi tiết chế.",
+          "en": "Restrained prose."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.recargado",
+      "conceptId": "es-c2-recargado",
+      "word": "recargado",
+      "vi": "rườm rà",
+      "en": "overwrought",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un estilo recargado.",
+          "vi": "Văn phong rườm rà.",
+          "en": "An overwrought style."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.inefable",
+      "conceptId": "es-c2-inefable",
+      "word": "inefable",
+      "vi": "không tả nổi",
+      "en": "ineffable",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Sintió una paz inefable.",
+          "vi": "Cảm thấy bình yên khó tả.",
+          "en": "She felt an ineffable peace."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.inverosimil",
+      "conceptId": "es-c2-inverosimil",
+      "word": "inverosímil",
+      "vi": "khó tin",
+      "en": "implausible",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un giro inverosímil.",
+          "vi": "Bước ngoặt khó tin.",
+          "en": "An implausible twist."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.premonitorio",
+      "conceptId": "es-c2-premonitorio",
+      "word": "premonitorio",
+      "vi": "mang tính điềm báo",
+      "en": "premonitory",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un sueño premonitorio.",
+          "vi": "Giấc mơ điềm báo.",
+          "en": "A premonitory dream."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.inedito",
+      "conceptId": "es-c2-inedito",
+      "word": "inédito",
+      "vi": "chưa công bố",
+      "en": "unpublished",
+      "pos": "adjective",
+      "level": "C2",
+      "examples": [
+        {
+          "text": "Un poema inédito.",
+          "vi": "Bài thơ chưa công bố.",
+          "en": "An unpublished poem."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "grammar": [
+    {
+      "id": "es.c2.g.ra-pluscuamperfecto",
+      "title": {
+        "vi": "Dạng -ra thay pluscuamperfecto",
+        "en": "The literary -ra pluperfect"
+      },
+      "pattern": "el/la … que + -ra (= había + participio)",
+      "explain": {
+        "vi": "Chỉ gặp trong văn viết: \"que escribiera\" = \"que había escrito\".",
+        "en": "Literary: \"que escribiera\" = \"que había escrito\"."
+      },
+      "examples": [
+        {
+          "text": "Releyó la carta que escribiera de joven.",
+          "vi": "Ông đọc lại lá thư từng viết thời trẻ.",
+          "en": "He reread the letter he had written when young."
+        },
+        {
+          "text": "Volvió a la casa donde naciera.",
+          "vi": "Bà trở về ngôi nhà nơi mình sinh ra.",
+          "en": "She went back to the house where she had been born."
+        },
+        {
+          "text": "El poeta que fuera célebre murió solo.",
+          "vi": "Nhà thơ từng nổi tiếng chết trong cô độc.",
+          "en": "The once famous poet died alone."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Recordó lo que le",
+          "after": "su padre.",
+          "answer": "dijera",
+          "options": [
+            "dijera",
+            "diga",
+            "dirá"
+          ],
+          "vi": "Nhớ lại lời cha từng dặn.",
+          "en": "He recalled what his father had told him."
+        },
+        {
+          "type": "cloze",
+          "before": "Regresó al pueblo que",
+          "after": "años atrás.",
+          "answer": "abandonara",
+          "options": [
+            "abandonara",
+            "abandone",
+            "abandonaría"
+          ],
+          "vi": "Trở lại ngôi làng đã rời nhiều năm trước.",
+          "en": "He returned to the village he had left years before."
+        },
+        {
+          "type": "cloze",
+          "before": "El amigo que tanto la",
+          "after": "no vino.",
+          "answer": "ayudara",
+          "options": [
+            "ayudara",
+            "ayude",
+            "ayudará"
+          ],
+          "vi": "Người bạn từng giúp cô rất nhiều không đến.",
+          "en": "The friend who had helped her so much did not come."
+        },
+        {
+          "type": "order",
+          "text": "Quemó los versos que escribiera en secreto.",
+          "vi": "Ông đốt những vần thơ từng viết lén.",
+          "en": "He burned the verses he had written in secret."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.g.encliticos",
+      "title": {
+        "vi": "Đại từ gắn sau động từ (văn cổ)",
+        "en": "Literary enclitics"
+      },
+      "pattern": "verbo conjugado + pronombre (díjole, fuese)",
+      "explain": {
+        "vi": "Lối văn cổ: \"díjole\" = \"le dijo\".",
+        "en": "Archaic style: \"díjole\" = \"le dijo\"."
+      },
+      "examples": [
+        {
+          "text": "Acercose el caballero y saludola.",
+          "vi": "Hiệp sĩ tiến lại chào nàng.",
+          "en": "The knight drew near and greeted her."
+        },
+        {
+          "text": "Díjole que no temiera.",
+          "vi": "Bảo nàng đừng sợ.",
+          "en": "He told her not to be afraid."
+        },
+        {
+          "text": "Fuese sin mirar atrás.",
+          "vi": "Đi mà không ngoảnh lại.",
+          "en": "He left without looking back."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "\"Le respondió\" en estilo antiguo es \"",
+          "after": "\".",
+          "answer": "respondiole",
+          "options": [
+            "respondiole",
+            "lerespondió",
+            "respondele"
+          ],
+          "vi": "Viết kiểu cổ.",
+          "en": "Written the old way."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "junto al fuego y calló.",
+          "answer": "Sentose",
+          "options": [
+            "Sentose",
+            "Siéntase",
+            "Sentarse"
+          ],
+          "vi": "Ngồi xuống bên lửa rồi im.",
+          "en": "He sat by the fire and fell silent."
+        },
+        {
+          "type": "cloze",
+          "before": "Mirolos largo rato y",
+          "after": ".",
+          "answer": "marchose",
+          "options": [
+            "marchose",
+            "márchese",
+            "marcharse"
+          ],
+          "vi": "Nhìn họ hồi lâu rồi đi.",
+          "en": "He looked at them long and left."
+        },
+        {
+          "type": "order",
+          "text": "Preguntole el anciano de dónde venía.",
+          "vi": "Cụ già hỏi chàng từ đâu đến.",
+          "en": "The old man asked him where he came from."
+        }
+      ],
+      "needsReview": true
+    },
+    {
+      "id": "es.c2.g.cuanto-todo",
+      "title": {
+        "vi": "Mọi điều: cuanto",
+        "en": "All that: cuanto"
+      },
+      "pattern": "cuanto/a/os/as (+ sust.) = todo lo que",
+      "explain": {
+        "vi": "\"Tất cả những gì\".",
+        "en": "\"All that\"."
+      },
+      "examples": [
+        {
+          "text": "Le conté cuanto sabía.",
+          "vi": "Tôi kể hết những gì biết.",
+          "en": "I told him all I knew."
+        },
+        {
+          "text": "Cuantos lo leyeron lloraron.",
+          "vi": "Ai đọc cũng khóc.",
+          "en": "All who read it wept."
+        },
+        {
+          "text": "Vendió cuanto tenía.",
+          "vi": "Bán hết những gì có.",
+          "en": "He sold all he had."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "cloze",
+          "before": "Haré",
+          "after": "pueda.",
+          "answer": "cuanto",
+          "options": [
+            "cuanto",
+            "cuándo",
+            "cuyo"
+          ],
+          "vi": "Tôi sẽ làm hết sức.",
+          "en": "I will do all I can."
+        },
+        {
+          "type": "cloze",
+          "before": "",
+          "after": "cartas envió quedaron sin respuesta.",
+          "answer": "Cuantas",
+          "options": [
+            "Cuantas",
+            "Cuantos",
+            "Cuanto"
+          ],
+          "vi": "Bao nhiêu thư gửi đi đều không hồi âm.",
+          "en": "All the letters she sent went unanswered."
+        },
+        {
+          "type": "cloze",
+          "before": "Todo",
+          "after": "dijo era cierto.",
+          "answer": "cuanto",
+          "options": [
+            "cuanto",
+            "cual",
+            "cuyo"
+          ],
+          "vi": "Mọi điều anh nói đều đúng.",
+          "en": "All he said was true."
+        },
+        {
+          "type": "order",
+          "text": "Leía cuanto caía en sus manos.",
+          "vi": "Vớ được gì đọc nấy.",
+          "en": "She read whatever came to hand."
+        }
+      ],
+      "needsReview": true
+    }
+  ],
+  "readings": [
+    {
+      "id": "es.c2.r.poema",
+      "title": {
+        "vi": "Bài thơ trong ngăn kéo",
+        "en": "The poem in the drawer"
+      },
+      "lines": [
+        {
+          "text": "Entre los papeles del viejo maestro apareció un soneto inédito.",
+          "vi": "Trong giấy tờ của thầy giáo già lộ ra một bài xonê chưa công bố.",
+          "en": "Among the old teacher's papers an unpublished sonnet turned up."
+        },
+        {
+          "text": "No era un texto recargado; al contrario, su prosa sobria destilaba una melancolía inefable.",
+          "vi": "Không rườm rà; trái lại lời giản dị toát nỗi buồn khó tả.",
+          "en": "It was not overwrought; its restraint exuded an ineffable melancholy."
+        },
+        {
+          "text": "Hablaba de la casa donde naciera y de un amigo que nunca volvió.",
+          "vi": "Bài thơ nói về ngôi nhà nơi ông sinh và người bạn không trở lại.",
+          "en": "It spoke of the house where he had been born and a friend who never returned."
+        },
+        {
+          "text": "Sus alumnos decidieron publicarlo con un breve proemio y sin glosar ni un verso.",
+          "vi": "Học trò quyết định in kèm lời mở ngắn, không chú giải câu nào.",
+          "en": "His pupils published it with a short preface and not a line of commentary."
+        }
+      ],
+      "questions": [
+        {
+          "q": {
+            "vi": "Họ tìm thấy gì?",
+            "en": "What did they find?"
+          },
+          "options": [
+            {
+              "vi": "Bài xonê chưa công bố",
+              "en": "An unpublished sonnet"
+            },
+            {
+              "vi": "Tiểu thuyết đạo văn",
+              "en": "A plagiarised novel"
+            },
+            {
+              "vi": "Lá thư nợ",
+              "en": "A debt letter"
+            }
+          ],
+          "answer": 0
+        },
+        {
+          "q": {
+            "vi": "Học trò in thế nào?",
+            "en": "How was it published?"
+          },
+          "options": [
+            {
+              "vi": "Kèm lời mở ngắn",
+              "en": "With a short preface"
+            },
+            {
+              "vi": "Kèm chú giải dài",
+              "en": "With long notes"
+            },
+            {
+              "vi": "Viết lại",
+              "en": "Rewritten"
+            }
+          ],
+          "answer": 0
+        }
+      ],
+      "needsReview": true
+    }
+  ]
+}
