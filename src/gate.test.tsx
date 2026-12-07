@@ -5,8 +5,13 @@ import { afterEach, beforeEach, expect, test, vi } from 'vitest'
 
 // Giả như app đã có khóa Supabase, để thử cổng đăng nhập
 const cloud = vi.hoisted(() => ({ state: { email: null as string | null, status: 'idle', syncedAt: 0, ready: true, guest: false } }))
-vi.mock('./lib/cloud', () => ({
+const signIn = vi.hoisted(() => vi.fn(async () => {}))
+const signUp = vi.hoisted(() => vi.fn(async () => true))
+vi.mock('./lib/cloud', async (original) => ({
+  ...(await original<typeof import('./lib/cloud')>()),
   cloudReady: true,
+  signInWithPassword: signIn,
+  signUpWithPassword: signUp,
   useCloud: () => cloud.state,
   scheduleSync: () => {},
   syncNow: async () => {},
@@ -31,15 +36,36 @@ const show = () => render(<MemoryRouter><App /></MemoryRouter>)
 test('chưa đăng nhập thì mở màn đăng nhập trước', async () => {
   show()
   expect(screen.getByRole('heading', { name: 'Đăng nhập để tự lưu tiến độ' })).toBeTruthy()
-  expect(screen.getByRole('textbox', { name: 'Email' })).toBeTruthy()
+  expect(screen.getByRole('textbox', { name: 'Tên đăng nhập' })).toBeTruthy()
+  expect(screen.getByLabelText('Mật khẩu')).toBeTruthy()
   expect(screen.queryByRole('navigation')).toBeNull()
 })
 
-test('gửi email xong thì hiện ô nhập mã', async () => {
+const type = (label: string, value: string) => fireEvent.change(screen.getByLabelText(label), { target: { value } })
+
+test('đăng nhập bằng tên và mật khẩu', async () => {
   show()
-  fireEvent.change(screen.getByRole('textbox', { name: 'Email' }), { target: { value: 'a@b.c' } })
-  fireEvent.click(screen.getByRole('button', { name: 'Gửi email đăng nhập' }))
-  expect(await screen.findByRole('textbox', { name: 'Mã trong email' })).toBeTruthy()
+  type('Tên đăng nhập', 'Khanh')
+  type('Mật khẩu', '123456')
+  fireEvent.click(screen.getAllByRole('button', { name: 'Đăng nhập' }).at(-1)!)
+  await vi.waitFor(() => expect(signIn).toHaveBeenCalledWith('Khanh', '123456'))
+})
+
+test('tạo tài khoản: kiểm tra tên, độ dài và gõ lại mật khẩu', async () => {
+  show()
+  fireEvent.click(screen.getByRole('tab', { name: 'Tạo tài khoản' }))
+  type('Tên đăng nhập', 'a b')
+  type('Mật khẩu', '123456')
+  type('Gõ lại mật khẩu', '123456')
+  fireEvent.click(screen.getAllByRole('button', { name: 'Tạo tài khoản' }).at(-1)!)
+  expect((await screen.findByRole('alert')).textContent).toMatch(/3–30 ký tự/)
+  type('Tên đăng nhập', 'khanh')
+  type('Gõ lại mật khẩu', '1234567')
+  fireEvent.click(screen.getAllByRole('button', { name: 'Tạo tài khoản' }).at(-1)!)
+  expect((await screen.findByRole('alert')).textContent).toMatch(/chưa giống/)
+  type('Gõ lại mật khẩu', '123456')
+  fireEvent.click(screen.getAllByRole('button', { name: 'Tạo tài khoản' }).at(-1)!)
+  await vi.waitFor(() => expect(signUp).toHaveBeenCalledWith('khanh', '123456'))
 })
 
 test('đã đăng nhập hoặc chọn học thử thì vào thẳng app', async () => {
@@ -55,6 +81,6 @@ test('đã đăng nhập hoặc chọn học thử thì vào thẳng app', async
 test('chưa biết máy đã đăng nhập chưa thì chờ, không nháy màn đăng nhập', () => {
   cloud.state = { ...cloud.state, ready: false }
   show()
-  expect(screen.queryByRole('textbox', { name: 'Email' })).toBeNull()
+  expect(screen.queryByRole('textbox', { name: 'Tên đăng nhập' })).toBeNull()
   expect(screen.getByRole('status')).toBeTruthy()
 })

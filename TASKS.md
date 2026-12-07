@@ -151,3 +151,4 @@
 - [x] Cài đặt hiện giờ build của bản đang chạy và nút "Kiểm tra bản mới" (tự tải và mở lại)
 - [x] Màn đăng nhập khi mở app (email + mã, có "Học thử"); đăng nhập một lần mỗi máy, tiến độ tự lưu
 - [x] Cài đặt (ngôn ngữ, giao diện, mục tiêu, thứ tiếng, hiển thị) đi theo tài khoản qua hồ sơ Supabase (user_metadata), không cần bảng mới
+- [x] Đăng nhập bằng tên + mật khẩu (tạo tài khoản ngay trong app); email cũ vẫn vào bằng mã và đặt được mật khẩu. Cần tắt "Confirm email" trong Supabase

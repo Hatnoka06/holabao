@@ -20,3 +20,11 @@ test('tài khoản chưa có cài đặt thì đẩy lên, giống nhau thì th�
   expect(mergePrefs(a, null, undefined)).toEqual({ push: a })
   expect(mergePrefs(a, a, a)).toEqual({})
 })
+
+test('tên đăng nhập thành email nội bộ, email thật giữ nguyên', async () => {
+  const { accountEmail, validName } = await import('./cloud')
+  expect(accountEmail(' Khanh ')).toBe('khanh@users.holabao.app')
+  expect(accountEmail('a@b.vn')).toBe('a@b.vn')
+  expect(validName('khanh_06')).toBe(true)
+  expect(validName('khánh')).toBe(false)
+})

@@ -134,6 +134,31 @@ export async function signOut() {
   set({ email: null, status: 'idle', guest: false })
 }
 
+/** Tên đăng nhập đổi thành địa chỉ email nội bộ (Supabase cần email); gõ email thật thì dùng luôn */
+export function accountEmail(name: string) {
+  const clean = name.trim().toLowerCase()
+  return clean.includes('@') ? clean : `${clean}@users.holabao.app`
+}
+export const validName = (name: string) => /^[a-z0-9._-]{3,30}$/.test(name.trim().toLowerCase()) || name.includes('@')
+
+export async function signInWithPassword(name: string, password: string) {
+  const { error } = await (await supabase()).auth.signInWithPassword({ email: accountEmail(name), password })
+  if (error) throw error
+}
+
+/** Tạo tài khoản. Trả về false nếu Supabase còn bật "xác nhận email" (chưa đăng nhập được ngay) */
+export async function signUpWithPassword(name: string, password: string) {
+  const { data, error } = await (await supabase()).auth.signUp({ email: accountEmail(name), password })
+  if (error) throw error
+  return !!data.session
+}
+
+/** Tài khoản cũ (đăng nhập bằng mã email) đặt mật khẩu để lần sau gõ email + mật khẩu */
+export async function setPassword(password: string) {
+  const { error } = await (await supabase()).auth.updateUser({ password })
+  if (error) throw error
+}
+
 /** Học không cần tài khoản: chỉ lưu trên máy này */
 export function continueAsGuest() {
   write('holabao.guest', '1')
