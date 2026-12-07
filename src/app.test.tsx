@@ -81,10 +81,10 @@ test('Hôm nay: một nút Học tiếp, không checkbox, ô hôm nay ghi chữ,
   expect((await screen.findAllByRole('link', { name: 'Học tiếp' })).length).toBe(1)
   expect(screen.queryByRole('checkbox')).toBeNull()
   expect(document.querySelector('[aria-current="date"]')!.textContent).toContain('Hôm nay')
-  expect(document.querySelector('[data-art="mascots/bao-sleep"]')).toBeTruthy()
+  expect(document.querySelector('header [data-art="mascots/bao-sleep"]')).toBeTruthy()
   fireEvent.click(screen.getByRole('button', { name: 'Español' }))
-  expect(document.querySelector('[data-art="mascots/churro-sleep"]')).toBeTruthy()
-  expect(document.querySelector('[data-art="mascots/bao-sleep"]')).toBeNull()
+  expect(document.querySelector('header [data-art="mascots/churro-sleep"]')).toBeTruthy()
+  expect(document.querySelector('header [data-art="mascots/bao-sleep"]')).toBeNull()
 })
 
 test('tắt màu thanh điệu thì được ghi nhớ', async () => {

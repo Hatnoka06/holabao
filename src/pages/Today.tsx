@@ -1,6 +1,7 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router'
 import { Icon, Mascot, Scene } from '../components/Art'
+import Couple from '../components/Couple'
 import { primary } from '../components/button'
 import Loading from '../components/Loading'
 import { Card } from '../components/Page'
@@ -134,6 +135,10 @@ export default function Today() {
         </div>
         <span className="idle hidden lg:block"><Mascot lang={study} mood={checkedIn ? mood : 'sleep'} size={96} /></span>
       </header>
+
+      <section className="rise overflow-hidden rounded-card border border-line bg-card px-2 pt-2" aria-label={t('coupleCorner')}>
+        <Couple sleepy={!checkedIn && (now.getHours() >= 22 || now.getHours() < 5)} />
+      </section>
 
       {checkedIn && MILESTONES.includes(days) && (
         <Card className="flex flex-col items-center gap-2 text-center">

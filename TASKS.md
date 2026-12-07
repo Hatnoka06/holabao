@@ -156,3 +156,4 @@
 - [x] Hệ chuyển động mới: đổi màn mờ-rõ, nút bấm nảy lò xo, linh vật nhún và thở, thanh tiến độ có vệt sáng, báo đúng bung đốm màu, tab trượt
 - [x] Linh vật sống: tự tách mắt/má/tay/thân trong SVG (mascotRig.ts), thở, chớp mắt, mắt nhìn theo ngón tay, vẫy tay, nhún theo tâm trạng, nước mắt/sao/Z/tim cử động; chạm vào thì nhún và bay tim
 - [x] Thanh bên máy tính/iPad: cuộn được tới cuối (dvh thay lvh), nút thu gọn chỉ còn icon, nhớ lựa chọn
+- [x] Sân khấu Bao & Churro (Hôm nay + màn đăng nhập): tính cách đôi yêu nhau (Bao nũng nịu, Churro nóng tính mà thương), 7 cảnh tự diễn, dáng đi riêng (Bao chân sáo, Churro dậm chân), động tác riêng (nhảy, xoay, dậm, hôn gió, tặng tim, ôm, xì khói), chạm để trêu, khuya chưa học thì ngủ cạnh nhau. Lời thoại tự viết, needsReview
