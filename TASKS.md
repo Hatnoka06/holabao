@@ -152,3 +152,5 @@
 - [x] Màn đăng nhập khi mở app (email + mã, có "Học thử"); đăng nhập một lần mỗi máy, tiến độ tự lưu
 - [x] Cài đặt (ngôn ngữ, giao diện, mục tiêu, thứ tiếng, hiển thị) đi theo tài khoản qua hồ sơ Supabase (user_metadata), không cần bảng mới
 - [x] Đăng nhập bằng tên + mật khẩu (tạo tài khoản ngay trong app); email cũ vẫn vào bằng mã và đặt được mật khẩu. Cần tắt "Confirm email" trong Supabase
+- [x] Font mới: Grandstander (tiêu đề, số, nút) + Mali (chữ thường), đủ dấu Việt/TBN/pinyin; bỏ Nunito (thiếu ǐ ǒ ǚ)
+- [x] Hệ chuyển động mới: đổi màn mờ-rõ, nút bấm nảy lò xo, linh vật nhún và thở, thanh tiến độ có vệt sáng, báo đúng bung đốm màu, tab trượt

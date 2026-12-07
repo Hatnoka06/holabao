@@ -13,9 +13,10 @@
     "validate:content": "tsx scripts/validate-content.ts"
   },
   "dependencies": {
+    "@fontsource-variable/grandstander": "^5.3.1",
     "@fontsource-variable/noto-sans-sc": "^5.3.1",
-    "@fontsource-variable/nunito": "^5.3.0",
     "@fontsource/fredoka": "^5.3.0",
+    "@fontsource/mali": "^5.3.1",
     "@fontsource/zcool-kuaile": "^5.3.0",
     "@supabase/supabase-js": "^2.120.0",
     "dexie": "^4.4.7",

@@ -49,14 +49,17 @@ export default function PasswordForm() {
 
   const tab = (value: 'in' | 'up', label: Key) => (
     <button type="button" role="tab" aria-selected={mode === value} onClick={() => { setMode(value); setError('') }}
-      className={`min-h-11 flex-1 rounded-xl font-bold ${mode === value ? 'bg-accent text-on-accent' : 'text-text-muted'}`}>
+      className={`relative z-10 min-h-11 flex-1 rounded-xl font-display font-semibold ${mode === value ? 'text-on-accent' : 'text-text-muted'}`}>
       {t(label)}
     </button>
   )
 
   return (
     <form className="flex flex-col gap-3" onSubmit={(e) => void submit(e)}>
-      <div role="tablist" className="flex gap-1 rounded-2xl border border-line p-1">
+      <div role="tablist" className="relative flex rounded-2xl border border-line p-1">
+        {/* Nền màu trượt sang tab đang chọn */}
+        <span aria-hidden="true" className="absolute inset-y-1 left-1 w-[calc(50%-0.25rem)] rounded-xl bg-accent transition-transform duration-500 ease-[var(--ease-spring)]"
+          style={{ transform: mode === 'up' ? 'translateX(100%)' : 'none' }} />
         {tab('in', 'signIn')}
         {tab('up', 'createAccount')}
       </div>
@@ -72,7 +75,7 @@ export default function PasswordForm() {
           value={password} onChange={(e) => setPassword(e.target.value)} />
       </label>
       {mode === 'up' && (
-        <label className="flex flex-col gap-1 font-bold">
+        <label className="rise flex flex-col gap-1 font-bold">
           {t('passwordAgain')}
           <input required type={show ? 'text' : 'password'} autoComplete="new-password" className={input}
             value={again} onChange={(e) => setAgain(e.target.value)} />

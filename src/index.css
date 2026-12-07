@@ -23,8 +23,9 @@
 }
 
 @theme inline {
-  --font-sans: 'Nunito Variable', 'Noto Sans SC Variable', system-ui, sans-serif;
-  --font-display: 'Fredoka', 'Nunito Variable', sans-serif;
+  /* Cả hai đủ dấu tiếng Việt, dấu Tây Ban Nha và dấu thanh pinyin (ǎ ǐ ǒ ǚ ǜ) */
+  --font-sans: 'Mali', 'Noto Sans SC Variable', system-ui, sans-serif;
+  --font-display: 'Grandstander Variable', 'Mali', sans-serif;
   --font-hanzi: 'LXGW WenKai Screen', 'Noto Sans SC Variable', serif;
   --color-card: var(--c-surface);
   --color-line: var(--line);
@@ -36,21 +37,29 @@ body {
   background: var(--c-bg);
   color: var(--c-text);
   font-family: var(--font-sans);
-  font-size: 1rem;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
 h1,
 h2,
 h3,
-.num {
+.num,
+.display {
   font-family: var(--font-display);
 }
-/* Fredoka thiếu dấu tiếng Việt (U+1EA0-1EF1): để nguyên thì một từ bị hai kiểu chữ */
-h1:lang(vi),
-h2:lang(vi),
-h3:lang(vi) {
-  font-family: var(--font-sans);
-  font-weight: 800;
+/* Dấu tiếng Việt chồng hai tầng (ổ, ầ) cần chỗ phía trên */
+h1,
+h2,
+h3 {
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+p {
+  text-wrap: pretty;
 }
 
 :lang(zh-CN) {
@@ -121,84 +130,224 @@ h3:lang(vi) {
   margin: auto;
 }
 
-/* Animation ngắn dưới 300ms */
+/* Chuyển động: ra nhanh rồi chậm dần (expo); nút bấm nảy nhẹ như lò xo */
+:root {
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: linear(0, 0.009, 0.035 2.1%, 0.141, 0.281 6.7%, 0.723 12.9%, 0.938 16.7%, 1.017, 1.077, 1.121, 1.149 24.3%, 1.159, 1.163, 1.161, 1.154 29.9%, 1.129 32.8%, 1.051 39.6%, 1.017 43.1%, 0.991, 0.977 51%, 0.974 53.8%, 0.975 57.1%, 0.997 69.8%, 1.003 76.9%, 1);
+}
+
+/* Đổi màn: chữ hiện rõ dần từ hơi nhòe, trượt lên một chút */
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+    filter: blur(4px);
+  }
+}
+.page-in {
+  animation: page-in 0.42s var(--ease-out) both;
+}
+
+/* Thẻ hiện lần lượt */
 @keyframes rise {
   from {
     opacity: 0;
-    transform: translateY(8px);
-  }
-}
-@keyframes pop {
-  50% {
-    transform: scale(1.08);
+    transform: translateY(14px) scale(0.985);
   }
 }
 .rise {
-  animation: rise 0.26s ease-out both;
+  animation: rise 0.5s var(--ease-out) both;
 }
-.pop {
-  animation: pop 0.28s ease-out;
-}
-/* Thẻ hiện lần lượt */
 .rise:nth-of-type(2) {
-  animation-delay: 0.05s;
+  animation-delay: 40ms;
 }
 .rise:nth-of-type(3) {
-  animation-delay: 0.1s;
+  animation-delay: 80ms;
 }
-.rise:nth-of-type(n + 4) {
-  animation-delay: 0.14s;
+.rise:nth-of-type(4) {
+  animation-delay: 120ms;
+}
+.rise:nth-of-type(n + 5) {
+  animation-delay: 160ms;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0.85);
+  }
+}
+.pop {
+  animation: pop 0.6s var(--ease-spring) both;
 }
 @keyframes fade {
   from {
     opacity: 0;
   }
 }
-.page-in {
-  animation: fade 0.2s ease-out;
+
+/* Linh vật xuất hiện: nhún xuống rồi bật lên */
+@keyframes hop {
+  0% {
+    transform: translateY(6px) scale(1.06, 0.9);
+  }
+  35% {
+    transform: translateY(-8px) scale(0.96, 1.05);
+  }
+  65% {
+    transform: translateY(0) scale(1.03, 0.97);
+  }
 }
+[data-art^='mascots/'],
+[data-art^='scenes/'] {
+  animation: hop 0.7s var(--ease-out) both;
+  transform-origin: 50% 100%;
+}
+/* Linh vật ở màn chào: thở nhẹ */
+@keyframes breathe {
+  50% {
+    transform: translateY(-4px) scale(1.015, 0.99);
+  }
+}
+.idle [data-art^='mascots/'] {
+  animation:
+    hop 0.7s var(--ease-out) both,
+    breathe 3.6s ease-in-out 0.7s infinite;
+}
+
+/* Bấm: lún nhanh, thả ra bật lại như lò xo */
+a,
+button,
+label {
+  transition:
+    transform 0.5s var(--ease-spring),
+    box-shadow 0.25s var(--ease-out),
+    background-color 0.2s var(--ease-out),
+    border-color 0.2s var(--ease-out),
+    color 0.2s var(--ease-out),
+    opacity 0.2s var(--ease-out);
+}
+a:active,
+button:active:not(:disabled),
+label:has(input[type='radio']):active {
+  transform: scale(0.95);
+  transition-duration: 0.08s;
+}
+button:disabled {
+  cursor: not-allowed;
+}
+
 /* Máy tính: ô bấm được nhấc nhẹ khi rê chuột */
 @media (hover: hover) {
   a.rounded-tile:hover,
   .chip-lift:hover,
   .feature:hover {
-    transform: translateY(-2px);
+    transform: translateY(-3px);
   }
   .feature:hover {
-    box-shadow: 0 10px 24px -14px color-mix(in srgb, var(--c-outline) 45%, transparent);
+    box-shadow: 0 14px 28px -16px color-mix(in srgb, var(--c-outline) 50%, transparent);
   }
-  .feature:hover .chip {
-    transform: rotate(-6deg) scale(1.06);
+  .feature:hover .chip,
+  .navlink:hover .chip {
+    transform: rotate(-8deg) scale(1.08);
   }
 }
-/* Linh vật nảy một cái khi xuất hiện */
-[data-art^='mascots/'],
-[data-art^='scenes/'] {
-  animation: pop 0.28s ease-out;
+.chip {
+  transition: transform 0.5s var(--ease-spring);
 }
-a,
-button {
+/* Mục menu vừa chọn: icon nảy một cái */
+.navlink[aria-current='page'] .chip {
+  animation: pop 0.6s var(--ease-spring);
+}
+.navlink {
   transition:
-    transform 0.15s,
-    box-shadow 0.2s,
-    background-color 0.15s,
-    border-color 0.15s;
-}
-a:active,
-button:active:not(:disabled) {
-  transform: scale(0.97);
+    background-color 0.25s var(--ease-out),
+    transform 0.5s var(--ease-spring);
 }
 
-@keyframes shake {
-  25% {
-    transform: translateX(-6px);
+/* Lựa chọn vừa bấm: nảy nhẹ */
+.selected {
+  animation: pop 0.45s var(--ease-spring);
+}
+
+/* Thanh tiến độ chạy mượt, có vệt sáng lướt qua */
+.transition-\[width\] {
+  position: relative;
+  overflow: hidden;
+  transition: width 0.7s var(--ease-out) !important;
+}
+@keyframes shine {
+  from {
+    transform: translateX(-100%);
   }
-  75% {
+  to {
+    transform: translateX(250%);
+  }
+}
+.transition-\[width\]::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 40%;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, white 45%, transparent), transparent);
+  animation: shine 2.4s var(--ease-out) 0.4s infinite;
+}
+
+/* Báo đúng: khung bật lên từ dưới; báo sai: lắc nhẹ */
+@keyframes verdict-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.97);
+  }
+}
+.verdict {
+  animation: verdict-in 0.55s var(--ease-spring) both;
+}
+@keyframes shake {
+  20% {
+    transform: translateX(-7px);
+  }
+  40% {
     transform: translateX(6px);
+  }
+  60% {
+    transform: translateX(-4px);
+  }
+  80% {
+    transform: translateX(2px);
   }
 }
 .shake {
-  animation: shake 0.28s ease-in-out;
+  animation: shake 0.42s var(--ease-out);
+}
+/* Đúng: vài đốm màu bung ra quanh linh vật */
+@keyframes burst {
+  from {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(0.2);
+  }
+  to {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(1.6);
+  }
+}
+.burst {
+  position: relative;
+}
+.burst::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 120%;
+  aspect-ratio: 1;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 50% 6%, var(--c-churro) 0 5%, transparent 6%),
+    radial-gradient(circle at 92% 30%, var(--c-chinese) 0 5%, transparent 6%),
+    radial-gradient(circle at 85% 80%, var(--c-primary) 0 4%, transparent 5%),
+    radial-gradient(circle at 18% 86%, var(--c-blush) 0 5%, transparent 6%),
+    radial-gradient(circle at 6% 36%, var(--c-correct) 0 4%, transparent 5%);
+  animation: burst 0.7s var(--ease-out) 0.1s both;
 }
 
 /* Từ / nút đang được đọc: viền và nền nổi bật (tắt khi đọc xong) */

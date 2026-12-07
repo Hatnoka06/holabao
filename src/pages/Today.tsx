@@ -98,7 +98,7 @@ export default function Today() {
         <div className="flex min-w-0 flex-1 flex-col gap-3">
           <div className="flex items-start justify-between gap-3">
             <h1 className="text-2xl font-semibold md:text-3xl">{t(greeting(now.getHours()))}</h1>
-            <span className="lg:hidden"><Mascot lang={study} mood={checkedIn ? mood : 'sleep'} size={72} /></span>
+            <span className="idle lg:hidden"><Mascot lang={study} mood={checkedIn ? mood : 'sleep'} size={72} /></span>
           </div>
           {mood === 'worried' && <p role="status" className="font-bold">{t('keepStreak')}</p>}
           <div className="flex flex-wrap items-center gap-3">
@@ -132,7 +132,7 @@ export default function Today() {
           <StudySwitch />
           <Link to={next.to} className={`${primary} w-full lg:w-auto`}>{t('continueLearning')}</Link>
         </div>
-        <span className="hidden lg:block"><Mascot lang={study} mood={checkedIn ? mood : 'sleep'} size={96} /></span>
+        <span className="idle hidden lg:block"><Mascot lang={study} mood={checkedIn ? mood : 'sleep'} size={96} /></span>
       </header>
 
       {checkedIn && MILESTONES.includes(days) && (

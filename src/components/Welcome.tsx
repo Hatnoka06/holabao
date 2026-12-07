@@ -12,7 +12,7 @@ export default function Welcome() {
       <div className="page-in flex w-full max-w-sm flex-col gap-5">
         <div className="flex flex-col items-center gap-3 text-center">
           <Art name="logo/holabao-lockup" size={200} />
-          <Mascot lang={study} mood="hello" size={80} />
+          <span className="idle"><Mascot lang={study} mood="hello" size={80} /></span>
           <h1 className="text-2xl font-extrabold">{t('welcomeTitle')}</h1>
           <p className="text-text-muted">{t('welcomeHelp')}</p>
         </div>
