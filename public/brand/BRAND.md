@@ -42,6 +42,6 @@ Tiếng Trung dùng Bao, tiếng Tây Ban Nha dùng Churro. Màn chung (trang ch
 ## Quy tắc
 - Viền minh họa luôn #5A3E36, nét 3 đến 4px, đầu nét bo tròn. Không dùng icon nét mảnh kiểu Lucide/Heroicons ở bất kỳ đâu.
 - Không vẽ thêm hình bằng AI, không dùng ảnh stock. Cần hình mới: ghi vào OPEN_QUESTIONS.md để chủ dự án đặt vẽ theo cùng phong cách.
-- Linh vật không bao giờ cắt xén, kéo méo, đổi màu. Trên nền tối giữ nguyên màu thân.
+- Linh vật không bao giờ cắt xén, kéo méo, đổi màu. Ngoại lệ: chuyển động nhún/thở co giãn tạm thời (dưới 15%) trong app, do src/lib/mascotRig.ts gắn. Trên nền tối giữ nguyên màu thân.
 - Font: Grandstander cho tiêu đề, số và nút; Mali cho chữ thường (cả hai đủ dấu tiếng Việt và dấu thanh pinyin). Fredoka chỉ còn dùng cho chữ vẽ sẵn trong hình SVG; ZCOOL KuaiLe chỉ để trang trí chữ Hán lớn; chữ Hán để học dùng LXGW WenKai hoặc Noto Sans SC.
 - Icon có chữ (vocabulary, pinyin, hanzi, mistakes) cần nạp Fredoka và ZCOOL KuaiLe trước khi hiển thị.

@@ -1,10 +1,11 @@
 import { useLiveQuery } from 'dexie-react-hooks'
-import { Suspense } from 'react'
+import { Suspense, useEffect, useState } from 'react'
 import { Link, Outlet, useLocation } from 'react-router'
 import { db } from '../lib/db'
 import { dayKey, streak } from '../lib/progress'
 import { useCurrentUnit } from '../lib/useCurrentUnit'
 import { useSettings } from '../settings'
+import { read, write } from '../storage'
 import Art, { Icon, Mascot } from './Art'
 import Loading from './Loading'
 
@@ -50,9 +51,12 @@ export default function Layout() {
     ],
   ]
   const active = (item: Item) => (item.match ? item.match(pathname) : here === item.to)
+  // Thanh bên thu gọn chỉ còn icon, nhường chỗ cho bài học (nhớ lựa chọn)
+  const [mini, setMini] = useState(() => read('holabao.navMini') === '1')
+  useEffect(() => write('holabao.navMini', mini ? '1' : '0'), [mini])
   return (
     <div className="min-h-dvh">
-      <main className="min-w-0 px-4 pt-4 pb-32 lg:ml-64 md:px-8 md:pt-6 lg:pb-10">
+      <main className={`min-w-0 px-4 pt-4 pb-32 transition-[margin] duration-500 ease-[var(--ease-out)] md:px-8 md:pt-6 lg:pb-10 ${mini ? 'lg:ml-20' : 'lg:ml-64'}`}>
         {/* Đổi màn thì hiện nhẹ vào */}
         <div key={pathname} className="page-in mx-auto max-w-[1600px]">
           <Suspense fallback={<Loading />}>
@@ -71,23 +75,31 @@ export default function Layout() {
             </li>
           ))}
         </ul>
-        <div className="fixed top-0 left-0 z-10 hidden h-lvh w-64 flex-col gap-1 overflow-y-auto border-r border-line bg-card px-3 py-4 lg:flex">
-          <Link to="/" className="mb-3 block px-2 pt-1" aria-label="Holabao">
-            <Art name="logo/holabao-lockup" size={170} />
-          </Link>
+        {/* dvh: trên iPad thanh địa chỉ che bớt màn hình, lvh làm phần cuối bị khuất không cuộn tới được */}
+        <div className={`fixed top-0 left-0 z-10 hidden h-dvh flex-col gap-1 overflow-x-hidden overflow-y-auto overscroll-contain border-r border-line bg-card py-4 pb-[max(1rem,env(safe-area-inset-bottom))] transition-[width] duration-500 ease-[var(--ease-out)] lg:flex ${mini ? 'w-20 px-2' : 'w-64 px-3'}`}>
+          <div className={`mb-3 flex items-center ${mini ? 'flex-col gap-2' : 'justify-between gap-2 pl-2'}`}>
+            <Link to="/" className="block pt-1" aria-label="Holabao">
+              <Art name={mini ? 'logo/holabao-mark' : 'logo/holabao-lockup'} size={mini ? 52 : 150} />
+            </Link>
+            <button type="button" aria-label={t(mini ? 'navExpand' : 'navCollapse')} title={t(mini ? 'navExpand' : 'navCollapse')} aria-expanded={!mini}
+              onClick={() => setMini(!mini)} className="flex size-11 shrink-0 items-center justify-center rounded-2xl text-text-muted hover:bg-line">
+              <svg viewBox="0 0 24 24" className={`size-6 transition-transform duration-500 ${mini ? 'rotate-180' : ''}`} fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6" /></svg>
+            </button>
+          </div>
           {desk.map((group, i) => (
             <ul key={i} className={`flex flex-col gap-0.5 ${i ? 'mt-2 border-t border-line pt-2' : ''}`}>
               {group.map((item) => (
                 <li key={item.key}>
-                  <Link to={item.to} aria-current={active(item) ? 'page' : undefined} className="navlink flex min-h-10 items-center gap-3 rounded-2xl px-2 text-[0.95rem] font-bold">
+                  <Link to={item.to} aria-current={active(item) ? 'page' : undefined} title={mini ? t(item.key as 'today') : undefined}
+                    className={`navlink flex min-h-11 items-center gap-3 rounded-2xl text-[0.95rem] font-bold ${mini ? 'justify-center px-0' : 'px-2'}`}>
                     <Icon name={item.icon} size={32} />
-                    {t(item.key as 'today')}
+                    <span className={mini ? 'sr-only' : 'truncate'}>{t(item.key as 'today')}</span>
                   </Link>
                 </li>
               ))}
             </ul>
           ))}
-          <Me />
+          <Me mini={mini} />
         </div>
       </nav>
     </div>
@@ -95,16 +107,16 @@ export default function Layout() {
 }
 
 /** Dòng nhỏ cuối thanh bên: chuỗi ngày, XP, Cài đặt (gọn để không phải cuộn trên iPad) */
-function Me() {
+function Me({ mini }: { mini: boolean }) {
   const { t, study } = useSettings()
   const logs = useLiveQuery(() => db.dailyLog.toArray())
   const today = dayKey(new Date())
   const days = streak(new Set((logs ?? []).filter((l) => l.checkedIn).map((l) => l.date)), today)
   const xp = (logs ?? []).reduce((sum, l) => sum + l.xp, 0)
   return (
-    <div className="mt-auto flex shrink-0 items-center gap-2 rounded-tile border border-line p-1.5">
+    <div className={`mt-auto flex shrink-0 items-center gap-2 rounded-tile border border-line p-1.5 ${mini ? 'flex-col' : ''}`}>
       <Mascot lang={study} mood="happy" size={36} />
-      <dl className="grid min-w-0 flex-1 grid-cols-2 gap-1 text-center">
+      <dl className={`grid min-w-0 flex-1 gap-1 text-center ${mini ? 'w-full grid-cols-1' : 'grid-cols-2'}`}>
         <div className="flex flex-col-reverse rounded-xl bg-tint-peach py-0.5 text-[var(--c-text-light)] dark:bg-tint-peach/15 dark:text-text">
           <dt className="text-[0.65rem] leading-tight">{t('dayStreak')}</dt>
           <dd className="num leading-tight font-bold">{days}</dd>

@@ -1,3 +1,4 @@
+import { useState } from 'react'
 // Mọi hình trong giao diện lấy từ brand kit, không tự vẽ. Nhúng inline để SVG dùng được font của app.
 const files = import.meta.glob<string>('/public/brand/{icons,mascots,scenes,logo}/*.svg', {
   query: '?raw',
@@ -5,23 +6,31 @@ const files = import.meta.glob<string>('/public/brand/{icons,mascots,scenes,logo
   eager: true,
 })
 
+import { rigMascot } from '../lib/mascotRig'
+
 const art = new Map(
   Object.entries(files).map(([path, svg]) => [
     path.replace('/public/brand/', '').replace('.svg', ''),
     // Bỏ <title> (hình chỉ để trang trí) và cho hình ngoài cùng co theo khung, giữ đúng tỷ lệ
-    svg.trim().replace(/>\s+</g, '><').replace(/<title>.*?<\/title>/g, '').replace('<svg ', '<svg width="100%" aria-hidden="true" focusable="false" '),
+    rig(path, svg.trim().replace(/>\s+</g, '><').replace(/<title>.*?<\/title>/g, '')).replace('<svg ', '<svg width="100%" aria-hidden="true" focusable="false" '),
   ]),
 )
+function rig(path: string, svg: string) {
+  return path.includes('/mascots/') ? rigMascot(svg, path.split('/').pop()!.replace('.svg', '')) : svg
+}
+// Mỗi linh vật chớp mắt một nhịp riêng cho tự nhiên
+const blink = () => ({ '--blink': `${(3.2 + Math.random() * 2.6).toFixed(2)}s`, '--blink-delay': `${(-Math.random() * 4).toFixed(2)}s` })
 
 export type Mood =
   | 'hello' | 'happy' | 'sad' | 'shy' | 'celebrate' | 'sleep' | 'surprised'
   | 'thinking' | 'wink' | 'love' | 'proud' | 'determined' | 'worried'
 
 export default function Art({ name, size, className = '' }: { name: string; size: number; className?: string }) {
+  const [life] = useState(() => (name.startsWith('mascots/') ? blink() : {}))
   const svg = art.get(name)
   if (!svg) throw new Error(`Brand kit không có hình "${name}"`)
   return (
-    <span data-art={name} className={`inline-block shrink-0 leading-none ${className}`} style={{ width: size }} dangerouslySetInnerHTML={{ __html: svg }} />
+    <span data-art={name} className={`relative inline-block shrink-0 leading-none ${className}`} style={{ width: size, ...life }} dangerouslySetInnerHTML={{ __html: svg }} />
   )
 }
 

@@ -13,8 +13,10 @@ import { BrowserRouter } from 'react-router'
 import App from './App'
 import './index.css'
 import { startCloud } from './lib/cloud'
+import { startMascotLife } from './lib/mascotLife'
 
 void startCloud()
+startMascotLife()
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
