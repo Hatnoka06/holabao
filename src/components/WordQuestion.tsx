@@ -13,7 +13,7 @@ export default function WordQuestion({ item, answer, next }: { item: QuizItem; a
   const showTerm = kind === 'term'
   return (
     <ChoiceQuestion lang={entry.lang} options={item.options.map((o) => (showTerm ? o.display : meaning(o)))} correct={showTerm ? entry.display : meaning(entry)}
-      optionLang={showTerm ? htmlLang(entry.lang) : undefined} answer={answer} next={next}
+      optionLang={showTerm ? htmlLang(entry.lang) : undefined} answer={answer} next={next} word={{ vi: entry.word.vi, display: entry.display }}
       prompt={
         <>
           <h2 className="text-lg font-bold">{t(kind === 'meaning' ? 'whatMeans' : kind === 'term' ? 'whichWord' : 'hearWord')}</h2>

@@ -2,6 +2,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router'
 import { Icon, Mascot, Scene } from '../components/Art'
 import Couple from '../components/Couple'
+import { streakScene } from '../lib/coupleScript'
 import { primary } from '../components/button'
 import Loading from '../components/Loading'
 import { Card } from '../components/Page'
@@ -142,7 +143,7 @@ export default function Today() {
 
       {checkedIn && MILESTONES.includes(days) && (
         <Card className="flex flex-col items-center gap-2 text-center">
-          <Scene name="high-five" />
+          <div className="w-full"><Couple size={84} scene={streakScene(days)} /></div>
           <p className="font-extrabold">{t('milestone')}</p>
         </Card>
       )}

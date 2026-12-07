@@ -2,13 +2,14 @@ import { useState, type ReactNode } from 'react'
 import { shuffle } from '../lib/exercises'
 import Options from './Options'
 import OrderTiles from './OrderTiles'
+import type { Word } from '../lib/coupleScript'
 import Verdict from './Verdict'
 import { htmlLang } from './WordCard'
 
 type Base = { lang: 'es' | 'zh'; answer: (correct: boolean) => void; next: () => void }
 
 /** Một câu trắc nghiệm; lựa chọn được xáo trộn một lần */
-export function ChoiceQuestion({ lang, prompt, options, correct, optionLang, answer, next, children }: Base & { prompt: ReactNode; options: string[]; correct: string; optionLang?: string; children?: ReactNode }) {
+export function ChoiceQuestion({ lang, prompt, options, correct, optionLang, answer, next, word, children }: Base & { prompt: ReactNode; options: string[]; correct: string; optionLang?: string; word?: Word; children?: ReactNode }) {
   const [mixed] = useState(() => shuffle(options))
   const [result, setResult] = useState<boolean>()
   return (
@@ -19,7 +20,7 @@ export function ChoiceQuestion({ lang, prompt, options, correct, optionLang, ans
         answer(ok)
       }} />
       {result !== undefined && (
-        <Verdict lang={lang} correct={result} onNext={next}>
+        <Verdict lang={lang} correct={result} onNext={next} word={word}>
           {!result && <p lang={optionLang} className="rounded-xl bg-correct/20 px-3 py-2 text-xl font-bold">{correct}</p>}
           {children}
         </Verdict>

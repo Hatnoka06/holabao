@@ -3,7 +3,8 @@ import { Link } from 'react-router'
 import { addStudyTime, finishSkill } from '../lib/db'
 import { loadResume, useResumable } from '../lib/resume'
 import { useSettings } from '../settings'
-import { Mascot, Scene } from './Art'
+import Couple from './Couple'
+import { doneScene } from '../lib/coupleScript'
 import { outline, primary } from './button'
 import { Card } from './Page'
 
@@ -70,7 +71,7 @@ export default function Series<T>({ unitId, lang, skill, make, save, exit = '/pa
     return (
       <Card>
         <div className="flex flex-col items-center gap-3 text-center">
-          {!passed ? <Scene name="comfort" size={240} /> : score.total === 0 || score.right / score.total >= 0.9 ? <Scene name="celebrate-together" size={240} /> : <Mascot lang={lang} mood="celebrate" size={128} />}
+          <Couple size={92} scene={doneScene(score.total ? score.right / score.total : 1, passed)} />
           <p className="text-xl font-extrabold">{t(pass === undefined ? 'lessonDone' : passed ? 'testPassed' : 'testFailed')}</p>
           {score.total > 0 && <p className="num text-2xl font-bold">{score.right}/{score.total}</p>}
           <button type="button" className={outline} onClick={restart}>{t('redo')}</button>

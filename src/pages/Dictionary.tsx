@@ -1,6 +1,8 @@
 import { useLiveQuery } from 'dexie-react-hooks'
-import { useState } from 'react'
-import { Mascot, Scene } from '../components/Art'
+import { useEffect, useRef, useState } from 'react'
+import { Scene } from '../components/Art'
+import Couple, { WordActs } from '../components/Couple'
+import { favoriteScene } from '../lib/coupleScript'
 import { outline } from '../components/button'
 import { Empty, Page } from '../components/Page'
 import Pinyin from '../components/Pinyin'
@@ -79,6 +81,7 @@ export default function Dictionary() {
                 </summary>
                 <div className="px-4 pb-4">
                   <WordCard entry={entry} />
+                  <OpenActs entry={entry} />
                   <Favorite entry={entry} on={!!favorites?.has(entry.id)} />
                 </div>
               </details>
@@ -101,7 +104,21 @@ function Favorite({ entry, on }: { entry: Entry; on: boolean }) {
       <button type="button" aria-pressed={on} className={`${outline} ${on ? 'selected' : ''}`} onClick={() => void toggleFavorite(entry.id).then(setJustAdded)}>
         {t(on ? 'removeFavorite' : 'addFavorite')}
       </button>
-      {on && justAdded && <span className="pop"><Mascot lang={entry.lang} mood="love" size={56} /></span>}
+      {on && justAdded && <div className="w-full"><Couple size={56} scene={favoriteScene(entry.display)} /></div>}
     </div>
   )
+}
+
+/** Chỉ diễn khi mục từ đang mở (danh sách có hàng trăm mục) */
+function OpenActs({ entry }: { entry: Entry }) {
+  const ref = useRef<HTMLDivElement>(null)
+  const [open, setOpen] = useState(false)
+  useEffect(() => {
+    const details = ref.current?.closest('details')
+    if (!details) return
+    const sync = () => setOpen(details.open)
+    details.addEventListener('toggle', sync)
+    return () => details.removeEventListener('toggle', sync)
+  }, [])
+  return <div ref={ref}>{open && <WordActs word={{ vi: entry.word.vi, display: entry.display }} />}</div>
 }

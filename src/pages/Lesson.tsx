@@ -4,7 +4,9 @@ import { Link, useParams } from 'react-router'
 import Locked from '../components/Locked'
 import { useUnits } from '../lib/useCurrentUnit'
 import { outline, primary } from '../components/button'
-import { Mascot, Scene } from '../components/Art'
+import { Mascot } from '../components/Art'
+import Couple, { WordActs } from '../components/Couple'
+import { answerScene, doneScene } from '../lib/coupleScript'
 import EsInput from '../components/EsInput'
 import Loading from '../components/Loading'
 import { Card, Page } from '../components/Page'
@@ -121,11 +123,7 @@ function Session({ unitId, words, practice }: { unitId: string; words: Entry[]; 
     return (
       <Card>
         <div className="flex flex-col items-center gap-3 text-center">
-          {(words.length - missed.size) / words.length >= 0.9 ? (
-            <Scene name="celebrate-together" size={240} />
-          ) : (
-            <Mascot lang={words[0].lang} mood="celebrate" size={128} />
-          )}
+          <Couple size={92} scene={doneScene((words.length - missed.size) / words.length)} />
           <p className="text-xl font-extrabold">{t('lessonDone')}</p>
           <p>{t('score')}: {words.length - missed.size}/{words.length}</p>
           <button type="button" className={outline} onClick={restart}>{t('redo')}</button>
@@ -147,6 +145,7 @@ function Session({ unitId, words, practice }: { unitId: string; words: Entry[]; 
         {step.kind === 'intro' && (
           <div className="flex flex-col gap-4">
             <WordCard entry={step.entry} />
+            <WordActs word={{ vi: step.entry.word.vi, display: step.entry.display }} />
             <button type="button" data-enter className={primary} onClick={advance}>{t('next')}</button>
           </div>
         )}
@@ -162,19 +161,14 @@ function Session({ unitId, words, practice }: { unitId: string; words: Entry[]; 
 
 type Reaction = { shy: boolean; comfort: boolean }
 
-function Feedback({ entry, correct, onNext, reaction }: { entry: Entry; correct: boolean; onNext: () => void; reaction: Reaction }) {
+function Feedback({ entry, correct, onNext }: { entry: Entry; correct: boolean; onNext: () => void; reaction: Reaction }) {
   const { t, lang, show } = useSettings()
   const meaning = useMeaning()
+  const [scene] = useState(() => answerScene(correct, { vi: entry.word.vi, display: entry.display }))
   return (
-    <div role="status" className={`flex flex-col gap-2 rounded-2xl border-4 p-3 ${correct ? 'border-correct' : 'border-wrong'}`}>
-      <div className="flex items-center gap-3">
-        {!correct && reaction.comfort ? (
-          <Scene name="comfort" size={120} />
-        ) : (
-          <Mascot lang={entry.lang} mood={correct ? 'happy' : reaction.shy ? 'shy' : 'sad'} size={72} />
-        )}
-        <p className="font-bold">{t(correct ? 'correct' : 'wrong')}</p>
-      </div>
+    <div role="status" className={`verdict flex flex-col gap-2 rounded-2xl border-4 p-3 ${correct ? 'border-correct' : 'border-wrong'}`}>
+      <Couple size={60} scene={scene} />
+      <p className={`display text-xl font-bold ${correct ? '' : 'shake'}`}>{t(correct ? 'correct' : 'wrong')}</p>
       {!correct && <p className="text-sm font-bold text-text-muted">{t('rightAnswer')}:</p>}
       <p className={correct ? '' : 'rounded-xl bg-correct/20 px-3 py-2'}>
         <Term entry={entry} small /> {'pinyin' in entry.word && <Pinyin text={entry.word.pinyin} />}: {meaning(entry)}

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { SCENES, SLEEP, TAPS, type Act, type Beat, type Who } from '../lib/coupleScript'
+import { SCENES, SLEEP, TAPS, wordScene, type Act, type Beat, type Who, type Word } from '../lib/coupleScript'
 import { shuffle } from '../lib/exercises'
 import { useSettings } from '../settings'
 import { Mascot, type Mood } from './Art'
@@ -13,20 +13,50 @@ const START: Cast = {
 }
 // Bao bước nhỏ nhảy chân sáo; Churro bước dậm chân, nhanh hơn khi đang cáu
 const SPEED: Record<Who, number> = { bao: 90, churro: 110 }
-const ACT_MS: Record<Act, number> = { hop: 900, spin: 900, stomp: 900, kiss: 1300, shiver: 800, gift: 1500, hug: 1600, steam: 1400 }
+const ACT_MS: Record<Act, number> = { hop: 900, spin: 900, stomp: 900, kiss: 1300, shiver: 800, gift: 1500, hug: 1600, steam: 1400, eat: 1500, sing: 1600, bow: 1100, sweat: 1300 }
 
 const quiet = () => typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches
 
 /** Sân khấu nhỏ: Bao và Churro tự đi lại, nói chuyện, làm trò; chạm vào để trêu */
-export default function Couple({ sleepy = false, size = 88 }: { sleepy?: boolean; size?: number }) {
+/** `scene`: diễn đúng một cảnh (phản ứng theo bài học) rồi đứng chờ; không có thì tự diễn ngẫu nhiên mãi */
+export default function Couple({ sleepy = false, size = 88, scene: given }: { sleepy?: boolean; size?: number; scene?: Beat[] }) {
   const { lang } = useSettings()
+  // Giữ cảnh đầu tiên: trang vẽ lại không làm cảnh diễn lại từ đầu
+  const [scene] = useState(given)
   const [cast, setCast] = useState<Cast>(() =>
     sleepy
       ? { bao: { ...START.bao, x: 0.34, mood: 'sleep', say: SLEEP.bao[lang] }, churro: { ...START.churro, x: 0.54, left: true, mood: 'sleep' } }
-      : START,
+      : scene
+        ? { bao: { ...START.bao, x: 0.22, left: false }, churro: { ...START.churro, x: 0.64, left: true } }
+        : START,
   )
   const [walkMs, setWalkMs] = useState<Record<Who, number>>({ bao: 0, churro: 0 })
   const stage = useRef<HTMLDivElement>(null)
+  const [width, setWidth] = useState(320)
+  useEffect(() => {
+    const el = stage.current
+    if (!el || typeof ResizeObserver === 'undefined') return
+    const watch = new ResizeObserver(() => setWidth(el.clientWidth))
+    watch.observe(el)
+    return () => watch.disconnect()
+  }, [])
+  // Bong bóng mở về phía xa bạn kia; sát mép không đủ chỗ thì mở vào trong và nâng cao lên cho khỏi đè
+  const BUBBLE = 210
+  const bubbleSide = (who: Who) => {
+    const me = cast[who]
+    const other = cast[who === 'bao' ? 'churro' : 'bao']
+    const left = me.x * (width - size)
+    const roomRight = width - left - size * 0.2
+    const roomLeft = left + size * 0.8
+    let opensRight = other.x < me.x || (other.x === me.x && who === 'churro')
+    let flipped = false
+    if (opensRight && roomRight < BUBBLE && roomLeft > roomRight) [opensRight, flipped] = [false, true]
+    else if (!opensRight && roomLeft < BUBBLE && roomRight > roomLeft) [opensRight, flipped] = [true, true]
+    const raise = flipped && !!other.say
+    // Không cho bong bóng tràn khỏi sân khấu
+    const room = (opensRight ? roomRight : roomLeft) - 6
+    return { className: `${opensRight ? 'bubble-l' : 'bubble-r'}${raise ? ' bubble-up' : ''}`, maxWidth: Math.max(110, Math.min(BUBBLE, room)) }
+  }
   const live = useRef(true)
   const castRef = useRef(cast)
   castRef.current = cast
@@ -58,7 +88,7 @@ export default function Couple({ sleepy = false, size = 88 }: { sleepy?: boolean
       }
       const me = castRef.current[beat.walk]
       const width = stage.current?.clientWidth ?? 320
-      const ms = quiet() ? 0 : (Math.abs(beat.to - me.x) * (width - size) * 1000) / SPEED[beat.walk]
+      const ms = quiet() ? 0 : (Math.abs(beat.to - me.x) * (width - size) * 1000) / (SPEED[beat.walk] * (beat.fast ? 2.2 : 1))
       patch(beat.walk, { x: beat.to, left: beat.to < me.x, walking: ms > 0, ...(beat.mood ? { mood: beat.mood } : {}) })
       setWalkMs((m) => ({ ...m, [beat.walk]: ms }))
       await sleep(ms)
@@ -73,7 +103,12 @@ export default function Couple({ sleepy = false, size = 88 }: { sleepy?: boolean
     const ticket = { on: true }
     live.current = true
     if (sleepy) return () => void (live.current = false)
-    void (async () => {
+    if (scene)
+      void (async () => {
+        await sleep(250)
+        for (const beat of scene) if (ticket.on) await run(beat)
+      })()
+    else void (async () => {
       await sleep(900)
       while (ticket.on) {
         for (const scene of shuffle(SCENES)) {
@@ -87,7 +122,7 @@ export default function Couple({ sleepy = false, size = 88 }: { sleepy?: boolean
       ticket.on = false
       live.current = false
     }
-  }, [run, sleepy])
+  }, [run, sleepy, scene])
 
   const tap = (who: Who) => {
     if (sleepy) return patch(who, { say: SLEEP[who][lang], act: 'shiver', actKey: Date.now() })
@@ -97,7 +132,7 @@ export default function Couple({ sleepy = false, size = 88 }: { sleepy?: boolean
   }
 
   return (
-    <div ref={stage} className="couple relative h-[200px] w-full select-none" aria-hidden="true">
+    <div ref={stage} className="couple relative w-full select-none" style={{ height: size * 1.3 + (size < 70 ? 86 : 112) }} aria-hidden="true">
       <div className="couple-ground" />
       {(['bao', 'churro'] as const).map((who) => {
         const a = cast[who]
@@ -105,7 +140,10 @@ export default function Couple({ sleepy = false, size = 88 }: { sleepy?: boolean
           <div key={who} className="walker absolute bottom-3" data-who={who} data-walking={a.walking || undefined}
             style={{ left: `calc(${a.x} * (100% - ${size}px))`, width: size, transitionDuration: `${walkMs[who]}ms` }}>
             {a.say && (
-              <p className={`bubble ${a.x > 0.55 ? 'bubble-r' : 'bubble-l'}`} data-who={who}>{a.say}</p>
+              (() => {
+                const b = bubbleSide(who)
+                return <p className={`bubble ${b.className}`} style={{ maxWidth: b.maxWidth }} data-who={who}>{a.say}</p>
+              })()
             )}
             <button type="button" tabIndex={-1} className="block w-full" onPointerDown={() => tap(who)}>
               <span key={a.actKey} className={`act block ${a.act ? `act-${a.act}` : ''}`}>
@@ -118,6 +156,9 @@ export default function Couple({ sleepy = false, size = 88 }: { sleepy?: boolean
                 {a.act === 'gift' && <Hearts n={1} big />}
                 {a.act === 'hug' && <Hearts n={2} big />}
                 {a.act === 'steam' && <Steam />}
+                {a.act === 'eat' && <Crumbs />}
+                {a.act === 'sing' && <Notes />}
+                {a.act === 'sweat' && <Sweat />}
               </span>
             </button>
           </div>
@@ -149,4 +190,44 @@ function Steam() {
       ))}
     </>
   )
+}
+
+function Crumbs() {
+  return (
+    <>
+      {[0, 1, 2, 3].map((i) => (
+        <svg key={i} viewBox="0 0 10 10" className="fx-crumb" style={{ ['--i' as string]: i }}>
+          <circle cx="5" cy="5" r="4" fill="var(--c-churro)" stroke="var(--c-outline)" strokeWidth="1.5" />
+        </svg>
+      ))}
+    </>
+  )
+}
+
+function Notes() {
+  return (
+    <>
+      {[0, 1, 2].map((i) => (
+        <svg key={i} viewBox="0 0 20 24" className="fx-note" style={{ ['--i' as string]: i }}>
+          <path d="M8 18V4l9-2v14" fill="none" stroke="var(--c-outline)" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+          <ellipse cx="5" cy="18" rx="4" ry="3.2" fill="var(--c-chinese)" stroke="var(--c-outline)" strokeWidth="2" />
+          <ellipse cx="14" cy="16" rx="4" ry="3.2" fill="var(--c-spanish)" stroke="var(--c-outline)" strokeWidth="2" />
+        </svg>
+      ))}
+    </>
+  )
+}
+
+function Sweat() {
+  return (
+    <svg viewBox="0 0 12 16" className="fx-sweat">
+      <path d="M6 1C4 6 1 8 1 11a5 5 0 0 0 10 0c0-3-3-5-5-10Z" fill="var(--c-tint-sky)" stroke="var(--c-outline)" strokeWidth="1.6" strokeLinejoin="round" />
+    </svg>
+  )
+}
+
+/** Từ có hành động riêng (ăn, ngủ, yêu…) thì Bao và Churro diễn cho xem; không có thì thôi */
+export function WordActs({ word, size = 60 }: { word: Word; size?: number }) {
+  const [scene] = useState(() => wordScene(word))
+  return scene ? <Couple size={size} scene={scene} /> : null
 }

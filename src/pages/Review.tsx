@@ -1,6 +1,8 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useRef, useState } from 'react'
-import { Icon, Mascot, Scene } from '../components/Art'
+import { Icon } from '../components/Art'
+import Couple, { WordActs } from '../components/Couple'
+import { reviewDoneScene } from '../lib/coupleScript'
 import { primary } from '../components/button'
 import Loading from '../components/Loading'
 import { Card, Empty, Page } from '../components/Page'
@@ -34,7 +36,7 @@ export default function Review() {
           <Flashcard key={`${current.id}-${current.updated_at}`} state={current} />
         </>
       ) : (
-        <Empty art={evening ? <Scene name="sleep-together" size={240} /> : <Mascot lang={study} mood="hello" size={112} />} text={t('noDue')} />
+        <Empty art={<div className="w-full"><Couple size={84} sleepy={evening} scene={evening ? undefined : reviewDoneScene} /></div>} text={t('noDue')} />
       )}
       {mistakes.length > 0 && (
         <Card>
@@ -70,6 +72,7 @@ function Flashcard({ state }: { state: ReviewState }) {
         {flipped ? (
           <>
             <WordCard entry={entry} />
+            <div className="w-full"><WordActs word={{ vi: entry.word.vi, display: entry.display }} /></div>
             <div className="grid w-full grid-cols-4 gap-2">
               {ANSWERS.map((answer, i) => (
                 <button key={answer} type="button" data-key={i + 1} className={`${primary} px-1`} onClick={() => {

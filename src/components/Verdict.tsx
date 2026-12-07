@@ -1,17 +1,17 @@
-import type { ReactNode } from 'react'
+import { useState, type ReactNode } from 'react'
+import { answerScene, type Word } from '../lib/coupleScript'
 import { useSettings } from '../settings'
-import { Mascot } from './Art'
 import { primary } from './button'
+import Couple from './Couple'
 
-/** Phản hồi sau mỗi câu: linh vật, đáp án, nút tiếp */
-export default function Verdict({ lang, correct, onNext, children }: { lang: 'es' | 'zh'; correct: boolean; onNext: () => void; children?: ReactNode }) {
+/** Phản hồi sau mỗi câu: Bao và Churro diễn theo kết quả (và theo nghĩa của từ), đáp án, nút tiếp */
+export default function Verdict({ correct, onNext, word, children }: { lang: 'es' | 'zh'; correct: boolean; onNext: () => void; word?: Word; children?: ReactNode }) {
   const { t } = useSettings()
+  const [scene] = useState(() => answerScene(correct, word))
   return (
     <div role="status" className={`verdict flex flex-col gap-2 rounded-2xl border-4 p-3 ${correct ? 'border-correct' : 'border-wrong'}`}>
-      <div className={`flex items-center gap-3 ${correct ? '' : 'shake'}`}>
-        <span className={correct ? 'burst' : ''}><Mascot lang={lang} mood={correct ? 'happy' : 'sad'} size={64} /></span>
-        <p className="display text-xl font-bold">{t(correct ? 'correct' : 'wrong')}</p>
-      </div>
+      <Couple size={60} scene={scene} />
+      <p className={`display text-xl font-bold ${correct ? '' : 'shake'}`}>{t(correct ? 'correct' : 'wrong')}</p>
       {!correct && children && <p className="text-sm font-bold text-text-muted">{t('rightAnswer')}:</p>}
       {children}
       <button type="button" data-enter autoFocus className={primary} onClick={onNext}>{t('next')}</button>
