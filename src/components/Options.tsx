@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { PinyinUnder } from './PinyinHint'
 
 /** Trắc nghiệm: bấm một lần, tô đúng/sai. Phím 1 đến 4 trên máy tính */
 export default function Options({ options, answer, onPick, lang }: { options: string[]; answer: number; onPick: (correct: boolean) => void; lang?: string }) {
@@ -21,6 +22,7 @@ export default function Options({ options, answer, onPick, lang }: { options: st
           }`}
         >
           {option}
+          {lang === 'zh-CN' && <PinyinUnder text={option} small />}
         </button>
       ))}
     </div>

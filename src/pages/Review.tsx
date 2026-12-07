@@ -2,6 +2,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { useRef, useState } from 'react'
 import { Icon } from '../components/Art'
 import Couple, { WordActs } from '../components/Couple'
+import { PinyinScope, PinyinToggle, PinyinUnder } from '../components/PinyinHint'
 import { reviewDoneScene } from '../lib/coupleScript'
 import { primary } from '../components/button'
 import Loading from '../components/Loading'
@@ -67,6 +68,7 @@ function Flashcard({ state }: { state: ReviewState }) {
   const since = useRef(Date.now())
   const entry = byId.get(state.wordId)!
   return (
+    <PinyinScope>
     <Card>
       <div className="flex flex-col items-center gap-4 text-center">
         {flipped ? (
@@ -86,11 +88,13 @@ function Flashcard({ state }: { state: ReviewState }) {
           </>
         ) : (
           <>
-            {state.direction === 'recognize' ? <Term entry={entry} /> : <p className="text-3xl font-extrabold">{meaning(entry)}</p>}
+            {state.direction === 'recognize' ? <p><Term entry={entry} /><PinyinUnder text={entry.display} /></p> : <p className="text-3xl font-extrabold">{meaning(entry)}</p>}
+            {state.direction === 'recognize' && <PinyinToggle texts={[entry.display]} />}
             <button type="button" data-flip className={primary} onClick={() => setFlipped(true)}>{t('showAnswer')}</button>
           </>
         )}
       </div>
     </Card>
+    </PinyinScope>
   )
 }

@@ -33,7 +33,16 @@
   --color-on-accent: var(--on-accent);
 }
 
+/* Khung đứng yên: không nảy khi kéo quá mép, không phóng to khi chạm hai lần, thanh cuộn giữ chỗ */
+html {
+  overscroll-behavior: none;
+  scrollbar-gutter: stable;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
 body {
+  overscroll-behavior: none;
+  touch-action: manipulation;
   background: var(--c-bg);
   color: var(--c-text);
   font-family: var(--font-sans);
@@ -137,22 +146,21 @@ p {
 }
 
 /* Đổi màn: chữ hiện rõ dần từ hơi nhòe, trượt lên một chút */
+/* Đổi màn: chỉ hiện dần tại chỗ, không trượt để khung đứng yên */
 @keyframes page-in {
   from {
     opacity: 0;
-    transform: translateY(10px);
-    filter: blur(4px);
   }
 }
 .page-in {
-  animation: page-in 0.42s var(--ease-out) both;
+  animation: page-in 0.25s var(--ease-out) both;
 }
 
 /* Thẻ hiện lần lượt */
 @keyframes rise {
   from {
     opacity: 0;
-    transform: translateY(14px) scale(0.985);
+    transform: translateY(4px);
   }
 }
 .rise {

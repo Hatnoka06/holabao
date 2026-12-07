@@ -20,11 +20,20 @@ type Settings = {
   setGoal: (goal: number) => void
   show: Show
   setShow: (show: Show) => void
+  pinyinHelp: PinyinHelp
+  setPinyinHelp: (mode: PinyinHelp) => void
   t: (key: Key) => string
 }
 
 /** Thứ tiếng đang học: quyết định màu nhấn và linh vật */
 export type Study = 'es' | 'zh'
+
+/** Pinyin trong bài luyện: tự động (HSK 1–2 luôn hiện, cấp sau chạm để hiện), luôn hiện, chạm để hiện, ẩn */
+export type PinyinHelp = 'auto' | 'always' | 'tap' | 'off'
+const readPinyinHelp = (): PinyinHelp => {
+  const v = read('holabao.pinyinHelp')
+  return v === 'always' || v === 'tap' || v === 'off' ? v : 'auto'
+}
 
 /** "Ngôn ngữ hiển thị" (SPEC 4.4) */
 export type Show = { vi: boolean; en: boolean; pinyin: boolean; hanViet: boolean; twin: boolean; bridge: boolean; esPron: boolean }
@@ -47,6 +56,8 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
 
   const [goal, setGoal] = useState(() => Number(read('holabao.goal')) || 10)
   const [show, setShow] = useState(readShow)
+  const [pinyinHelp, setPinyinHelp] = useState(readPinyinHelp)
+  useEffect(() => write('holabao.pinyinHelp', pinyinHelp), [pinyinHelp])
   const [study, setStudy] = useState<Study>(() => (read('holabao.study') === 'es' ? 'es' : 'zh'))
   useEffect(() => write('holabao.study', study), [study])
 
@@ -72,19 +83,20 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
       setGoal(Number(read('holabao.goal')) || 10)
       setShow(readShow())
       setStudy(read('holabao.study') === 'es' ? 'es' : 'zh')
+      setPinyinHelp(readPinyinHelp())
     }
     window.addEventListener(PREFS_EVENT, reload)
     return () => window.removeEventListener(PREFS_EVENT, reload)
   }, [setTheme])
 
   // Đổi cài đặt thì vài giây sau tự lưu lên tài khoản
-  const prefs = JSON.stringify([lang, theme, toneColors, goal, show, study])
+  const prefs = JSON.stringify([lang, theme, toneColors, goal, show, study, pinyinHelp])
   useEffect(() => scheduleSync(), [prefs])
 
   const t = (key: Key) => dictionaries[lang][key]
 
   return (
-    <Context value={{ lang, setLang, theme, setTheme, toneColors, setToneColors, study, setStudy, goal, setGoal, show, setShow, t }}>
+    <Context value={{ lang, setLang, theme, setTheme, toneColors, setToneColors, study, setStudy, goal, setGoal, show, setShow, pinyinHelp, setPinyinHelp, t }}>
       {children}
     </Context>
   )

@@ -46,7 +46,7 @@ test('ngữ pháp: xem bài giảng rồi trả lời câu điền chỗ trống
     const sentence = document.querySelector('p.text-2xl')?.textContent?.replace(/\u00a0/g, '')
     const found = items.find((e) => e.type === 'cloze' && e.before + e.after === sentence)
     if (found?.type === 'cloze') {
-      fireEvent.click(screen.getByRole('button', { name: found.answer }))
+      fireEvent.click(screen.getByRole('button', { name: new RegExp(`^${found.answer}(?!\\p{Script=Han})`, 'u') }))
       expect(screen.getByText('Đúng rồi!')).toBeTruthy()
       return
     }

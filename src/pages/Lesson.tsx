@@ -6,6 +6,9 @@ import { useUnits } from '../lib/useCurrentUnit'
 import { outline, primary } from '../components/button'
 import { Mascot } from '../components/Art'
 import Couple, { WordActs } from '../components/Couple'
+import { LearnToolsButton, LearnToolsPanel, useLearnTools } from '../components/LearnTools'
+import { useKeepTop } from '../lib/useKeepTop'
+import { PinyinScope, PinyinToggle, PinyinUnder } from '../components/PinyinHint'
 import { answerScene, doneScene } from '../lib/coupleScript'
 import EsInput from '../components/EsInput'
 import Loading from '../components/Loading'
@@ -119,6 +122,10 @@ function Session({ unitId, words, practice }: { unitId: string; words: Entry[]; 
     if (steps.filter((s) => s.kind === step.kind && 'entry' in s && s.entry.id === entry.id).length < 2) setSaved((s) => ({ ...s, steps: [...s.steps, reask(step, entries)] }))
   }
 
+  const tools = useLearnTools()
+  // Sang câu mới: nếu đã cuộn xuống phần đáp án thì đưa về đầu câu, khung đứng yên
+  const top = useKeepTop(index)
+
   if (!step)
     return (
       <Card>
@@ -138,9 +145,12 @@ function Session({ unitId, words, practice }: { unitId: string; words: Entry[]; 
         <div role="progressbar" aria-valuenow={index} aria-valuemin={0} aria-valuemax={steps.length} className="h-3 flex-1 overflow-hidden rounded-full bg-line">
           <div className="h-full bg-accent transition-[width]" style={{ width: `${(100 * index) / steps.length}%` }} />
         </div>
+        <LearnToolsButton open={tools.open} onToggle={tools.toggle} />
         <button type="button" className={outline} onClick={restart}>{t('reset')}</button>
         <Link to="/path" className={outline}>{t('close')}</Link>
       </div>
+      {tools.open && <LearnToolsPanel lang={words[0].lang} />}
+      <div ref={top} className="scroll-mt-4" />
       <Card key={`${saved.round ?? 0}-${index}`}>
         {step.kind === 'intro' && (
           <div className="flex flex-col gap-4">
@@ -189,9 +199,11 @@ function Choose({ step, onAnswer, onNext, reaction }: Answering & { step: Extrac
   const [picked, setPicked] = useState<Entry>()
   const { entry } = step
   return (
+    <PinyinScope>
     <div className="flex flex-col gap-4 text-center">
       <h2 className="text-lg font-bold">{t(step.kind === 'listen' ? 'listenChoose' : 'chooseMeaning')}</h2>
-      {step.kind === 'listen' ? <Speak text={entry.display} lang={entry.lang} big /> : <Term entry={entry} />}
+      {step.kind === 'listen' ? <Speak text={entry.display} lang={entry.lang} big /> : <p><Term entry={entry} /><PinyinUnder text={entry.display} /></p>}
+      {step.kind !== 'listen' && <PinyinToggle texts={[entry.display]} />}
       <div className="grid gap-2 sm:grid-cols-2">
         {step.options.map((option, i) => (
           <button
@@ -213,6 +225,7 @@ function Choose({ step, onAnswer, onNext, reaction }: Answering & { step: Extrac
       </div>
       {picked && <Feedback entry={entry} correct={picked.id === entry.id} onNext={onNext} reaction={reaction} />}
     </div>
+    </PinyinScope>
   )
 }
 

@@ -4,6 +4,8 @@ import { addStudyTime, finishSkill } from '../lib/db'
 import { loadResume, useResumable } from '../lib/resume'
 import { useSettings } from '../settings'
 import Couple from './Couple'
+import { LearnToolsButton, LearnToolsPanel, useLearnTools } from './LearnTools'
+import { useKeepTop } from '../lib/useKeepTop'
 import { doneScene } from '../lib/coupleScript'
 import { outline, primary } from './button'
 import { Card } from './Page'
@@ -67,6 +69,9 @@ export default function Series<T>({ unitId, lang, skill, make, save, exit = '/pa
   }
   const answer = (correct: boolean) => setRun((r) => ({ ...r, right: r.right + Number(correct), total: r.total + 1 }))
 
+  const tools = useLearnTools()
+  const top = useKeepTop(index)
+
   if (finished)
     return (
       <Card>
@@ -86,6 +91,7 @@ export default function Series<T>({ unitId, lang, skill, make, save, exit = '/pa
         <div role="progressbar" aria-valuenow={index} aria-valuemin={0} aria-valuemax={items.length} className="h-3 flex-1 overflow-hidden rounded-full bg-line">
           <div className="h-full bg-accent transition-[width] duration-300" style={{ width: `${(100 * index) / items.length}%` }} />
         </div>
+        <LearnToolsButton open={tools.open} onToggle={tools.toggle} />
         <button type="button" className={outline} onClick={restart}>{t('reset')}</button>
         {onClose ? (
           <button type="button" className={outline} onClick={onClose}>{t('close')}</button>
@@ -93,6 +99,8 @@ export default function Series<T>({ unitId, lang, skill, make, save, exit = '/pa
           <Link to={exit} className={outline}>{t('close')}</Link>
         )}
       </div>
+      {tools.open && <LearnToolsPanel lang={lang} />}
+      <div ref={top} className="scroll-mt-4" />
       <Card key={`${run.round ?? 0}-${index}`}>{children(items[index], answer, next)}</Card>
     </>
   )

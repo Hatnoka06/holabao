@@ -1,6 +1,7 @@
 import type { QuizItem } from '../lib/exercises'
 import { useSettings } from '../settings'
 import Pinyin from './Pinyin'
+import { PinyinUnder } from './PinyinHint'
 import { ChoiceQuestion } from './Question'
 import Speak from './Speak'
 import { htmlLang, Term, useMeaning } from './WordCard'
@@ -13,11 +14,11 @@ export default function WordQuestion({ item, answer, next }: { item: QuizItem; a
   const showTerm = kind === 'term'
   return (
     <ChoiceQuestion lang={entry.lang} options={item.options.map((o) => (showTerm ? o.display : meaning(o)))} correct={showTerm ? entry.display : meaning(entry)}
-      optionLang={showTerm ? htmlLang(entry.lang) : undefined} answer={answer} next={next} word={{ vi: entry.word.vi, display: entry.display }}
+      optionLang={showTerm ? htmlLang(entry.lang) : undefined} answer={answer} next={next} hanzi={kind === 'meaning' ? entry.display : undefined} word={{ vi: entry.word.vi, display: entry.display }}
       prompt={
         <>
           <h2 className="text-lg font-bold">{t(kind === 'meaning' ? 'whatMeans' : kind === 'term' ? 'whichWord' : 'hearWord')}</h2>
-          {kind === 'meaning' && <p><Term entry={entry} /></p>}
+          {kind === 'meaning' && <p><Term entry={entry} /><PinyinUnder text={entry.display} /></p>}
           {kind === 'term' && <p className="text-3xl font-extrabold">{meaning(entry)}</p>}
           {kind === 'listen' && <Speak text={entry.display} lang={entry.lang} big />}
         </>
