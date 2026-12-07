@@ -1,6 +1,9 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react'
 import { dictionaries, type Key, type Lang } from './i18n'
+import { scheduleSync } from './lib/cloud'
+import { PREFS_EVENT } from './lib/prefs'
 import { read, write } from './storage'
+import { readMode } from './theme'
 import type { ThemeMode } from './theme'
 import { useTheme } from './useTheme'
 
@@ -59,6 +62,24 @@ export function SettingsProvider({ children }: { children: ReactNode }) {
     document.documentElement.classList.toggle('no-tone-colors', !toneColors)
     write('holabao.toneColors', toneColors ? 'on' : 'off')
   }, [toneColors])
+
+  // Đăng nhập trên máy mới: nhận cài đặt của tài khoản
+  useEffect(() => {
+    const reload = () => {
+      setLang(read('holabao.lang') === 'en' ? 'en' : 'vi')
+      setTheme(readMode())
+      setToneColors(read('holabao.toneColors') !== 'off')
+      setGoal(Number(read('holabao.goal')) || 10)
+      setShow(readShow())
+      setStudy(read('holabao.study') === 'es' ? 'es' : 'zh')
+    }
+    window.addEventListener(PREFS_EVENT, reload)
+    return () => window.removeEventListener(PREFS_EVENT, reload)
+  }, [setTheme])
+
+  // Đổi cài đặt thì vài giây sau tự lưu lên tài khoản
+  const prefs = JSON.stringify([lang, theme, toneColors, goal, show, study])
+  useEffect(() => scheduleSync(), [prefs])
 
   const t = (key: Key) => dictionaries[lang][key]
 

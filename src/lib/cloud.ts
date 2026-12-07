@@ -3,6 +3,7 @@ import type { SupabaseClient } from '@supabase/supabase-js'
 import { useSyncExternalStore } from 'react'
 import { read, write } from '../storage'
 import { db } from './db'
+import { applyPrefs, lastPrefs, localPrefs, mergePrefs, rememberPrefs, type Prefs } from './prefs'
 import { syncAll, type Remote, type Row } from './sync'
 
 const url = import.meta.env.VITE_SUPABASE_URL as string | undefined
@@ -13,8 +14,12 @@ export type CloudState = {
   email: string | null
   status: 'idle' | 'syncing' | 'done' | 'error' | 'otherUser'
   syncedAt: number
+  /** Đã biết máy này đăng nhập hay chưa (để không nháy màn đăng nhập) */
+  ready: boolean
+  /** Người dùng chọn học không cần tài khoản */
+  guest: boolean
 }
-let state: CloudState = { email: null, status: 'idle', syncedAt: Number(read('holabao.syncedAt')) || 0 }
+let state: CloudState = { email: null, status: 'idle', syncedAt: Number(read('holabao.syncedAt')) || 0, ready: false, guest: read('holabao.guest') === '1' }
 const listeners = new Set<() => void>()
 function set(change: Partial<CloudState>) {
   state = { ...state, ...change }
@@ -72,6 +77,13 @@ export async function syncNow() {
     write('holabao.uid', user.id)
     set({ status: 'syncing' })
     await syncAll(remoteOf(sb), user.id)
+    // Cài đặt (ngôn ngữ, màu, mục tiêu…) đi theo tài khoản; lấy hồ sơ mới nhất từ máy chủ
+    const fresh = (await sb.auth.getUser()).data.user ?? user
+    const local = localPrefs()
+    const { push, apply } = mergePrefs(local, lastPrefs(), fresh.user_metadata?.prefs as Prefs | undefined)
+    if (push) await sb.auth.updateUser({ data: { prefs: push } })
+    if (apply) applyPrefs(apply)
+    rememberPrefs(apply ?? local)
     const syncedAt = Date.now()
     write('holabao.syncedAt', String(syncedAt))
     set({ status: 'done', syncedAt })
@@ -86,10 +98,12 @@ export async function syncNow() {
 export async function startCloud() {
   if (!cloudReady) return
   const sb = await supabase()
-  sb.auth.onAuthStateChange((_event, session) => {
-    set({ email: session?.user.email ?? null })
+  // Mạng chậm cũng không bắt chờ mãi
+  setTimeout(() => set({ ready: true }), 3000)
+  sb.auth.onAuthStateChange((event, session) => {
+    set({ email: session?.user.email ?? null, ready: true })
     // Không gọi Supabase ngay trong callback này (sẽ kẹt khóa auth)
-    if (session) setTimeout(() => void syncNow(), 0)
+    if (session && (event === 'INITIAL_SESSION' || event === 'SIGNED_IN')) setTimeout(() => void syncNow(), 0)
   })
   window.addEventListener('online', () => void syncNow())
   document.addEventListener('visibilitychange', () => void syncNow())
@@ -116,5 +130,12 @@ export async function confirmCode(email: string, token: string) {
 
 export async function signOut() {
   await (await supabase()).auth.signOut()
-  set({ email: null, status: 'idle' })
+  write('holabao.guest', '0')
+  set({ email: null, status: 'idle', guest: false })
+}
+
+/** Học không cần tài khoản: chỉ lưu trên máy này */
+export function continueAsGuest() {
+  write('holabao.guest', '1')
+  set({ guest: true })
 }

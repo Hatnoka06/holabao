@@ -1,7 +1,10 @@
-import { lazy } from 'react'
+import { lazy, type ReactNode } from 'react'
 import { Navigate, Route, Routes } from 'react-router'
 import Layout from './components/Layout'
 import UpdatePrompt from './components/UpdatePrompt'
+import Welcome from './components/Welcome'
+import Loading from './components/Loading'
+import { cloudReady, useCloud } from './lib/cloud'
 import Today from './pages/Today'
 // Hôm nay tải ngay; các màn khác tải khi mở để app mở nhanh hơn
 const Dictionary = lazy(() => import('./pages/Dictionary'))
@@ -20,6 +23,7 @@ import { SettingsProvider } from './settings'
 export default function App() {
   return (
     <SettingsProvider>
+      <Gate>
       <Routes>
         <Route element={<Layout />}>
           <Route index element={<Today />} />
@@ -37,7 +41,15 @@ export default function App() {
           <Route path="*" element={<Navigate to="/" replace />} />
         </Route>
       </Routes>
+      </Gate>
       <UpdatePrompt />
     </SettingsProvider>
   )
+}
+
+/** Chưa đăng nhập (và chưa chọn học thử) thì mở màn đăng nhập trước */
+function Gate({ children }: { children: ReactNode }) {
+  const { email, ready, guest } = useCloud()
+  if (!cloudReady || guest || email) return children
+  return ready ? <Welcome /> : <Loading />
 }
