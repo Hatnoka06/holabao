@@ -6,7 +6,7 @@
 import type { Mood } from '../components/Art'
 
 export type Who = 'bao' | 'churro'
-export type Act = 'hop' | 'spin' | 'stomp' | 'kiss' | 'shiver' | 'gift' | 'hug' | 'steam' | 'eat' | 'sing' | 'bow' | 'sweat'
+export type Act = 'hop' | 'spin' | 'stomp' | 'kiss' | 'shiver' | 'gift' | 'hug' | 'steam' | 'eat' | 'sing' | 'bow' | 'sweat' | 'rain' | 'snow' | 'sun' | 'swim' | 'bloom' | 'coin' | 'fly' | 'point' | 'ring'
 export type Beat =
   | { walk: Who; to: number; mood?: Mood; fast?: boolean }
   | { say: Who; line: Line; mood?: Mood; ms?: number }
@@ -106,7 +106,7 @@ export const SLEEP: Record<Who, Line> = {
 
 /* ===== Phản ứng theo bài học ===== */
 
-export type Word = { vi: string; display: string }
+export type Word = { vi: string; display: string; pos?: string }
 type Make = (w: Word) => Beat[]
 const face: Beat = { both: [{ face: 'bao', to: 'churro' }, { face: 'churro', to: 'bao' }] }
 
@@ -161,12 +161,12 @@ const WORD_ACTS: [RegExp, Make][] = [
     { both: [{ act: 'churro', do: 'hug' }, { say: 'churro', line: l('Có anh đây. Không sao hết.', 'I\u2019m here. It\u2019s okay.') }] },
     { mood: 'bao', is: 'love' },
   ]],
-  [kw('nóng|hè|nắng|mặt trời|lửa|giận|tức'), (w) => [
+  [kw('nóng|lửa|giận|tức'), (w) => [
     { both: [{ act: 'churro', do: 'steam' }, { say: 'churro', mood: 'determined', line: l(`${w.display}! Nóng muốn xì khói!`, `${w.display}! I\u2019m steaming!`) }] },
     { say: 'bao', mood: 'wink', line: l('Để em quạt cho anh nè~', 'Let me fan you~') },
     { act: 'bao', do: 'hop' },
   ]],
-  [kw('lạnh|đông|tuyết|gió|mưa'), (w) => [
+  [kw('lạnh|gió|rét'), (w) => [
     { both: [{ act: 'bao', do: 'shiver' }, { say: 'bao', mood: 'worried', line: l(`${w.display}… lạnh quá anh ơi…`, `${w.display}… so cold…`) }] },
     { walk: 'churro', to: 0.4 },
     face,
@@ -185,7 +185,7 @@ const WORD_ACTS: [RegExp, Make][] = [
     { say: 'churro', mood: 'determined', line: l(`${w.display}. Tập trung vào!`, `${w.display}. Focus!`) },
     { both: [{ mood: 'bao', is: 'thinking' }, { say: 'bao', line: l('Em đang nghĩ mà… đừng giục~', 'I\u2019m thinking… don\u2019t rush~') }] },
   ]],
-  [kw('mẹ|bố|cha|ba|gia đình|ông|bà|con|nhà'), (w) => [
+  [kw('mẹ|bố|cha|ba|gia đình|ông|bà|con trai|con gái|nhà'), (w) => [
     { say: 'bao', mood: 'love', line: l(`${w.display}… nhớ nhà ghê~`, `${w.display}… I miss home~`) },
     { both: [{ act: 'bao', do: 'hug' }, { act: 'churro', do: 'hug' }] },
   ]],
@@ -195,6 +195,88 @@ const WORD_ACTS: [RegExp, Make][] = [
     { act: 'churro', do: 'gift' },
     { mood: 'bao', is: 'love' },
   ]],
+  [kw('mèo|chó|con vật|động vật|chim|cá|gà|bò|lợn|heo|ngựa|thỏ|gấu|khỉ|hổ|sư tử|voi|vịt|chuột'), (w) => [
+    { both: [{ act: 'bao', do: 'hop' }, { say: 'bao', mood: 'happy', line: l(`${w.display}! Dễ thương quá, em muốn nuôi~`, `${w.display}! So cute, can we keep one?~`) }] },
+    { both: [{ act: 'churro', do: 'sweat' }, { say: 'churro', mood: 'worried', line: l('Nuôi rồi ai dọn? …Anh dọn chứ ai.', 'Who\u2019ll clean up? …Me, obviously.') }] },
+  ]],
+  [kw('đỏ|hồng|cam|vàng|xanh|xanh lá|xanh dương|tím|trắng|đen|nâu|xám|màu|màu sắc'), (w) => [
+    { both: [{ act: 'bao', do: 'bloom' }, { say: 'bao', mood: 'wink', line: l(`${w.display}! Màu này hợp với em không anh?`, `${w.display}! Does this color suit me?`) }] },
+    { say: 'churro', mood: 'shy', line: l('Màu nào em mặc cũng… được. Đẹp. Rồi đó!', 'Any color looks… fine. Pretty. There!') },
+  ]],
+  [kw('mưa|ô|dù|ướt'), (w) => [
+    { both: [{ act: 'bao', do: 'rain' }, { say: 'bao', mood: 'worried', line: l(`${w.display}… mưa rồi anh ơi!`, `${w.display}… it\u2019s raining!`) }] },
+    { walk: 'churro', to: 0.4, fast: true },
+    { both: [{ face: 'churro', to: 'bao' }, { act: 'churro', do: 'hug' }, { say: 'churro', line: l('Đứng sát vào anh. Đừng để ướt.', 'Stay close. Don\u2019t get wet.') }] },
+  ]],
+  [kw('tuyết|băng|đá|mùa đông|đông'), (w) => [
+    { both: [{ act: 'bao', do: 'snow' }, { act: 'churro', do: 'shiver' }, { say: 'bao', mood: 'celebrate', line: l(`${w.display}! Mình ra nặn người tuyết đi~`, `${w.display}! Let\u2019s build a snowman~`) }] },
+    { say: 'churro', mood: 'worried', line: l('Brrr… Churro mà lạnh là cứng đơ đó!', 'Brrr… cold churros go stiff!') },
+  ]],
+  [kw('nắng|mặt trời|trời|thời tiết|mùa hè|hè|ấm|nhiều mây|mây|độ'), (w) => [
+    { both: [{ act: 'churro', do: 'sun' }, { say: 'churro', mood: 'proud', line: l(`${w.display}. Trời này đi biển là chuẩn.`, `${w.display}. Perfect beach weather.`) }] },
+    { say: 'bao', mood: 'happy', line: l('Nhớ bôi kem chống nắng cho em nha~', 'Put sunscreen on me~') },
+  ]],
+  [kw('bơi|biển|sông|hồ|bể bơi|nước|tắm|bờ'), (w) => [
+    { both: [{ act: 'bao', do: 'swim' }, { act: 'churro', do: 'swim' }] },
+    { say: 'bao', mood: 'happy', line: l(`${w.display}! Bì bõm bì bõm~`, `${w.display}! Splish splash~`) },
+    { say: 'churro', mood: 'worried', line: l('Churro gặp nước là mềm nhũn đó…', 'Churros go soggy in water…') },
+  ]],
+  [kw('hoa|cây|lá|vườn|công viên|núi|rừng|cỏ|mùa xuân|xuân|mùa thu|thu'), (w) => [
+    { both: [{ act: 'bao', do: 'bloom' }, { say: 'bao', mood: 'love', line: l(`${w.display}… đẹp quá à~`, `${w.display}… so pretty~`) }] },
+    { both: [{ act: 'churro', do: 'gift' }, { say: 'churro', mood: 'shy', line: l('Hái cho em một bông. Đừng hỏi.', 'Picked one for you. Don\u2019t ask.') }] },
+  ]],
+  [kw('máy bay|bay|sân bay|chim|bầu trời|nước ngoài'), (w) => [
+    { both: [{ act: 'bao', do: 'fly' }, { say: 'bao', mood: 'celebrate', line: l(`${w.display}! Vù vù~ Em bay nè!`, `${w.display}! Whoosh~ I\u2019m flying!`) }] },
+    { say: 'churro', mood: 'worried', line: l('Xuống đây! Té bây giờ!', 'Get down! You\u2019ll fall!') },
+  ]],
+  [kw('xe|ô tô|xe buýt|xe đạp|taxi|tàu|tàu hỏa|tàu điện|lái|lái xe|vé|nhà ga|giao thông'), (w) => [
+    { say: 'churro', mood: 'determined', line: l(`${w.display}! Lên xe, anh chở!`, `${w.display}! Hop in, I\u2019ll drive!`) },
+    { both: [{ walk: 'churro', to: 0.9, fast: true }, { walk: 'bao', to: 0.72, fast: true, mood: 'celebrate' }] },
+    { both: [{ walk: 'churro', to: 0.45, fast: true }, { walk: 'bao', to: 0.27, fast: true }] },
+    { say: 'bao', mood: 'happy', line: l('Bin bin~ Anh lái giỏi ghê!', 'Beep beep~ Great driving!') },
+  ]],
+  [kw('điện thoại|gọi|nhắn tin|tin nhắn|máy tính|internet|ti vi'), (w) => [
+    { both: [{ act: 'churro', do: 'ring' }, { say: 'churro', mood: 'surprised', line: l(`${w.display}! Reng reng… Bao gọi.`, `${w.display}! Ring ring… it\u2019s Bao.`) }] },
+    { say: 'bao', mood: 'wink', line: l('Alo~ Nhớ anh nên gọi thôi~', 'Hello~ Just missed you~') },
+    { say: 'churro', mood: 'shy', line: l('…Mình đứng cạnh nhau mà.', '…We\u2019re standing right here.') },
+  ]],
+  [kw('mắt|tai|mũi|miệng|tay|chân|đầu|tóc|mặt|răng|bụng|lưng|cơ thể|tim'), (w) => [
+    { both: [{ act: 'bao', do: 'point' }, { say: 'bao', mood: 'happy', line: l(`${w.display}! Đây nè~`, `${w.display}! Right here~`) }] },
+    { both: [{ act: 'churro', do: 'point' }, { say: 'churro', line: l(`${w.display}. Chỉ đúng chỗ mới tính nha.`, `${w.display}. Point to the right spot.`) }] },
+  ]],
+  [kw('áo|quần|quần áo|váy|mũ|giày|tất|khăn|kính|mặc|túi'), (w) => [
+    { both: [{ act: 'bao', do: 'spin' }, { say: 'bao', mood: 'wink', line: l(`${w.display} mới nè, em đẹp không?`, `New ${w.display}, do I look cute?`) }] },
+    { say: 'churro', mood: 'shy', line: l('Đẹp. …Đẹp lắm. Được chưa?', 'Cute. …Very. Happy now?') },
+  ]],
+  [kw('bác sĩ|y tá|giáo viên|thầy|cô giáo|công nhân|kỹ sư|nhân viên|đầu bếp|cảnh sát|nghề|công việc|làm việc|công ty|đồng nghiệp|sinh viên|học sinh'), (w) => [
+    { both: [{ mood: 'churro', is: 'proud' }, { say: 'churro', line: l(`${w.display}. Lớn lên anh làm cái này.`, `${w.display}. That\u2019s my dream job.`) }] },
+    { say: 'bao', mood: 'love', line: l('Còn em làm vợ anh~', 'And I\u2019ll be your wife~') },
+    { act: 'churro', do: 'shiver' },
+  ]],
+  [kw('bệnh viện|ngân hàng|siêu thị|chợ|nhà hàng|khách sạn|trường|trường học|thư viện|nhà ga|thành phố|làng|nơi|quán|cà phê|phòng|nhà vệ sinh|hiệu thuốc'), (w) => [
+    { say: 'bao', line: l(`Mình đi ${w.display} nha~`, `Let\u2019s go to the ${w.display}~`) },
+    { both: [{ walk: 'bao', to: 0.75, mood: 'happy' }, { walk: 'churro', to: 0.55 }] },
+    { say: 'churro', mood: 'proud', line: l('Đi theo anh, anh biết đường.', 'Follow me, I know the way.') },
+    { both: [{ walk: 'bao', to: 0.25 }, { walk: 'churro', to: 0.05 }] },
+  ]],
+  [kw('giờ|phút|giây|đồng hồ|sáng|trưa|chiều|tối|hôm nay|ngày mai|hôm qua|tuần|tháng|năm|thứ|chủ nhật|cuối tuần|bây giờ|sớm|muộn|trễ'), (w) => [
+    { both: [{ act: 'churro', do: 'ring' }, { say: 'churro', mood: 'determined', line: l(`${w.display}! Đúng giờ học rồi!`, `${w.display}! Study time!`) }] },
+    { say: 'bao', mood: 'sleep', line: l('Năm phút nữa thôi mà anh~', 'Five more minutes~') },
+    { act: 'churro', do: 'stomp' },
+  ]],
+  [kw('sinh nhật|quà|bánh kem|chúc mừng|lễ|tết|giáng sinh'), (w) => [
+    { both: [{ act: 'bao', do: 'spin' }, { act: 'churro', do: 'gift' }, { mood: 'bao', is: 'celebrate' }] },
+    { say: 'churro', mood: 'shy', line: l(`${w.display}… Anh chuẩn bị lâu lắm đó.`, `${w.display}… I prepared this for ages.`) },
+    { act: 'bao', do: 'kiss' },
+  ]],
+  [kw('mạnh|khỏe|cao|to|lớn|nhanh|giỏi|dũng cảm'), (w) => [
+    { both: [{ act: 'churro', do: 'stomp' }, { say: 'churro', mood: 'proud', line: l(`${w.display}? Giống anh đó.`, `${w.display}? Like me.`) }] },
+    { say: 'bao', mood: 'wink', line: l('Ừm ừm, anh giỏi nhất~', 'Mhm, you\u2019re the best~') },
+  ]],
+  [kw('nhỏ|bé|thấp|xinh|dễ thương|ngoan|đáng yêu|nhẹ'), (w) => [
+    { both: [{ act: 'bao', do: 'hop' }, { say: 'bao', mood: 'love', line: l(`${w.display}… giống em nè~`, `${w.display}… like me~`) }] },
+    { say: 'churro', mood: 'shy', line: l('…Ừ. Không cãi được.', '…Yeah. Can\u2019t argue.') },
+  ]],
   [kw('đi|đến|về|xe|đường|du lịch'), (w) => [
     { say: 'bao', line: l(`${w.display}! Đi cùng em nha~`, `${w.display}! Come with me~`) },
     { both: [{ walk: 'bao', to: 0.7, mood: 'happy' }, { walk: 'churro', to: 0.9 }] },
@@ -202,11 +284,64 @@ const WORD_ACTS: [RegExp, Make][] = [
   ]],
 ]
 
-/** Có hành động riêng cho từ này không, và đó là gì */
-export function wordScene(word: Word): Beat[] | null {
+const NUMBERS = ['không', 'một', 'hai', 'ba', 'bốn', 'năm', 'sáu', 'bảy', 'tám', 'chín', 'mười']
+
+/** Số đếm: nhảy đúng số lần (tối đa 10), Bao đếm to */
+function countScene(word: Word): Beat[] | null {
+  const vi = word.vi.toLowerCase().replace(/^số\s+/, '').trim()
+  const n = NUMBERS.indexOf(vi)
+  if (n < 0 || (word.pos && word.pos !== 'number')) return null
+  const hops: Beat[] = Array.from({ length: Math.min(n, 10) }, (_, i) => ({
+    both: [{ act: i % 2 ? 'churro' : 'bao', do: 'hop' }, { say: 'bao', ms: 650, line: l(NUMBERS[i + 1], String(i + 1)) }],
+  }) as Beat)
+  return n === 0
+    ? [{ say: 'bao', mood: 'thinking', line: l(`${word.display}… là không có gì hết á?`, `${word.display}… means nothing at all?`) }, { say: 'churro', line: l('Đúng. Không. Số không.', 'Right. Zero. Nothing.') }]
+    : [...hops, { say: 'churro', mood: 'proud', line: l(`${word.display}! Đếm đúng rồi.`, `${word.display}! Counted right.`) }]
+}
+
+/** Từ không thuộc nhóm nào: diễn theo loại từ */
+function posScene(w: Word): Beat[] {
+  switch (w.pos) {
+    case 'verb':
+      return [
+        { both: [{ act: 'bao', do: 'hop' }, { say: 'bao', mood: 'determined', line: l(`Làm thử nào: ${w.display}!`, `Let\u2019s try it: ${w.display}!`) }] },
+        { both: [{ act: 'churro', do: 'hop' }, { say: 'churro', line: l(`¡Vamos! ${w.display}!`, `¡Vamos! ${w.display}!`) }] },
+      ]
+    case 'adjective':
+      return [
+        { say: 'churro', mood: 'thinking', line: l(`${w.display}… ai ${w.vi} hơn, em hay anh?`, `${w.display}… who\u2019s more ${w.vi}, you or me?`) },
+        { both: [{ act: 'bao', do: 'point' }, { say: 'bao', mood: 'wink', line: l('Anh chứ ai~', 'You, of course~') }] },
+      ]
+    case 'noun':
+      return [
+        { both: [{ act: 'bao', do: 'point' }, { say: 'bao', mood: 'happy', line: l(`Cái này là ${w.display} nè~`, `This is ${w.display}~`) }] },
+        { say: 'churro', line: l(`${w.display}. Nhắc lại ba lần cho nhớ.`, `${w.display}. Say it three times.`) },
+      ]
+    case 'phrase':
+      return [
+        { say: 'bao', mood: 'happy', line: l(`${w.display}~`, `${w.display}~`) },
+        { say: 'churro', mood: 'proud', line: l('Câu này dùng hoài. Nhớ kỹ nha.', 'You\u2019ll use this a lot. Remember it.') },
+      ]
+    default:
+      return [
+        { say: 'churro', line: l(`${w.display}: ${w.vi}.`, `${w.display}: ${w.vi}.`) },
+        { both: [{ act: 'bao', do: 'hop' }, { say: 'bao', mood: 'happy', line: l('Nhớ rồi~', 'Got it~') }] },
+      ]
+  }
+}
+
+/** Hành động riêng cho nhóm nghĩa (hoặc số đếm); không có thì null */
+export function groupScene(word: Word): Beat[] | null {
+  const counted = countScene(word)
+  if (counted) return counted
   const vi = word.vi.toLowerCase()
   const hit = WORD_ACTS.find(([re]) => re.test(vi))
   return hit ? hit[1](word) : null
+}
+
+/** Mọi từ đều có cảnh diễn: theo nhóm nghĩa, không thì theo loại từ */
+export function wordScene(word: Word): Beat[] {
+  return groupScene(word) ?? posScene(word)
 }
 
 let rightRow = 0
@@ -217,7 +352,7 @@ export function answerScene(correct: boolean, word?: Word): Beat[] {
   if (correct) {
     rightRow++
     wrongRow = 0
-    const acted = word && wordScene(word)
+    const acted = word && groupScene(word)
     if (acted) return acted
     if (rightRow >= 5)
       return [

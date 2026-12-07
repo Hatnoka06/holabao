@@ -13,7 +13,7 @@ const START: Cast = {
 }
 // Bao bước nhỏ nhảy chân sáo; Churro bước dậm chân, nhanh hơn khi đang cáu
 const SPEED: Record<Who, number> = { bao: 90, churro: 110 }
-const ACT_MS: Record<Act, number> = { hop: 900, spin: 900, stomp: 900, kiss: 1300, shiver: 800, gift: 1500, hug: 1600, steam: 1400, eat: 1500, sing: 1600, bow: 1100, sweat: 1300 }
+const ACT_MS: Record<Act, number> = { hop: 900, spin: 900, stomp: 900, kiss: 1300, shiver: 800, gift: 1500, hug: 1600, steam: 1400, eat: 1500, sing: 1600, bow: 1100, sweat: 1300, rain: 2000, snow: 2000, sun: 1800, swim: 1800, bloom: 1600, coin: 1400, fly: 1800, point: 1100, ring: 1200 }
 
 const quiet = () => typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches
 
@@ -159,6 +159,10 @@ export default function Couple({ sleepy = false, size = 88, scene: given }: { sl
                 {a.act === 'eat' && <Crumbs />}
                 {a.act === 'sing' && <Notes />}
                 {a.act === 'sweat' && <Sweat />}
+                {(a.act === 'rain' || a.act === 'snow' || a.act === 'bloom' || a.act === 'coin') && <Fall kind={a.act} />}
+                {a.act === 'sun' && <Sun />}
+                {a.act === 'swim' && <Bubbles />}
+                {a.act === 'ring' && <Ring />}
               </span>
             </button>
           </div>
@@ -226,8 +230,55 @@ function Sweat() {
   )
 }
 
-/** Từ có hành động riêng (ăn, ngủ, yêu…) thì Bao và Churro diễn cho xem; không có thì thôi */
+/** Bao và Churro diễn từ đang xem: theo nhóm nghĩa (ăn, ngủ, mưa…), số đếm, hoặc theo loại từ */
 export function WordActs({ word, size = 60 }: { word: Word; size?: number }) {
   const [scene] = useState(() => wordScene(word))
-  return scene ? <Couple size={size} scene={scene} /> : null
+  return <Couple size={size} scene={scene} />
+}
+
+/** Thứ rơi từ trên xuống quanh linh vật: mưa, tuyết, cánh hoa, tiền xu */
+function Fall({ kind }: { kind: 'rain' | 'snow' | 'bloom' | 'coin' }) {
+  const shape = {
+    rain: <path d="M6 1C4 5 2 7 2 9a4 4 0 0 0 8 0c0-2-2-4-4-8Z" fill="var(--c-tint-sky)" stroke="var(--c-outline)" strokeWidth="1.5" strokeLinejoin="round" />,
+    snow: <path d="M6 1v10M1.7 3.5l8.6 5M1.7 8.5l8.6-5" stroke="var(--c-outline)" strokeWidth="1.6" strokeLinecap="round" />,
+    bloom: <g stroke="var(--c-outline)" strokeWidth="1.2"><circle cx="6" cy="3" r="2.6" fill="var(--c-blush)" /><circle cx="9" cy="6" r="2.6" fill="var(--c-blush)" /><circle cx="6" cy="9" r="2.6" fill="var(--c-blush)" /><circle cx="3" cy="6" r="2.6" fill="var(--c-blush)" /><circle cx="6" cy="6" r="2" fill="var(--c-churro)" /></g>,
+    coin: <g><circle cx="6" cy="6" r="5" fill="var(--c-churro)" stroke="var(--c-outline)" strokeWidth="1.5" /><path d="M6 3.5v5" stroke="var(--c-outline)" strokeWidth="1.4" strokeLinecap="round" /></g>,
+  }[kind]
+  return (
+    <>
+      {[0, 1, 2, 3, 4].map((i) => (
+        <svg key={i} viewBox="0 0 12 12" className={`fx-fall fx-${kind}`} style={{ ['--i' as string]: i }}>{shape}</svg>
+      ))}
+    </>
+  )
+}
+
+function Sun() {
+  return (
+    <svg viewBox="0 0 40 40" className="fx-sun">
+      <g stroke="var(--c-outline)" strokeWidth="2.4" strokeLinecap="round">
+        {[0, 45, 90, 135, 180, 225, 270, 315].map((deg) => <path key={deg} d="M20 3v5" transform={`rotate(${deg} 20 20)`} />)}
+      </g>
+      <circle cx="20" cy="20" r="9" fill="var(--c-churro)" stroke="var(--c-outline)" strokeWidth="2.4" />
+    </svg>
+  )
+}
+
+function Bubbles() {
+  return (
+    <>
+      <svg viewBox="0 0 100 20" className="fx-wave"><path d="M0 12 Q12 4 25 12 T50 12 T75 12 T100 12 V20 H0Z" fill="var(--c-tint-sky)" stroke="var(--c-outline)" strokeWidth="2" /></svg>
+      {[0, 1, 2].map((i) => (
+        <svg key={i} viewBox="0 0 10 10" className="fx-bubble" style={{ ['--i' as string]: i }}><circle cx="5" cy="5" r="4" fill="none" stroke="var(--c-outline)" strokeWidth="1.4" /></svg>
+      ))}
+    </>
+  )
+}
+
+function Ring() {
+  return (
+    <svg viewBox="0 0 30 20" className="fx-ring">
+      <path d="M4 4 Q1 10 4 16 M9 6 Q7 10 9 14 M26 4 Q29 10 26 16 M21 6 Q23 10 21 14" fill="none" stroke="var(--c-outline)" strokeWidth="2" strokeLinecap="round" />
+    </svg>
+  )
 }
