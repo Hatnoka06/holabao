@@ -1169,7 +1169,107 @@
           "en": "We get up late."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Động từ phản thân là gì",
+            "en": "What a reflexive verb is"
+          },
+          "body": {
+            "vi": "Động từ có -se ở cuối nguyên mẫu (levantarse, ducharse, acostarse) nói việc mình làm cho chính mình. Tiếng Việt có \"tự\": levantarse = (tự) dậy, lavarse = tự rửa.",
+            "en": "Verbs with -se on the infinitive describe actions done to oneself: levantarse, ducharse, acostarse."
+          }
+        },
+        {
+          "heading": {
+            "vi": "Cách chia",
+            "en": "How to conjugate"
+          },
+          "body": {
+            "vi": "Bỏ -se, chia động từ như thường, rồi đặt đại từ phản thân lên trước.",
+            "en": "Drop -se, conjugate normally, then put the reflexive pronoun in front."
+          },
+          "table": {
+            "head": [
+              "Ngôi",
+              "Đại từ",
+              "levantarse",
+              "ducharse"
+            ],
+            "rows": [
+              [
+                "yo",
+                "me",
+                "me levanto",
+                "me ducho"
+              ],
+              [
+                "tú",
+                "te",
+                "te levantas",
+                "te duchas"
+              ],
+              [
+                "él / ella / usted",
+                "se",
+                "se levanta",
+                "se ducha"
+              ],
+              [
+                "nosotros",
+                "nos",
+                "nos levantamos",
+                "nos duchamos"
+              ],
+              [
+                "vosotros",
+                "os",
+                "os levantáis",
+                "os ducháis"
+              ],
+              [
+                "ellos / ustedes",
+                "se",
+                "se levantan",
+                "se duchan"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Có -se và không có -se",
+            "en": "With and without -se"
+          },
+          "body": {
+            "vi": "Cùng động từ, có -se là làm cho mình, không có là làm cho người/vật khác:\nMe lavo (tôi tự rửa) · Lavo el coche (tôi rửa xe).\nMe llamo Lan (tôi tên Lan) · Llamo a Lan (tôi gọi Lan).",
+            "en": "With -se you do it to yourself; without, to something else: Me lavo / Lavo el coche."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Levanto a las siete.",
+          "right": "Me levanto a las siete.",
+          "why": {
+            "vi": "Thiếu me thì thành \"tôi nhấc (cái gì đó) lên\".",
+            "en": "Without me it means \"I lift (something)\"."
+          }
+        },
+        {
+          "wrong": "Yo se ducho.",
+          "right": "Yo me ducho.",
+          "why": {
+            "vi": "Đại từ phải hợp với ngôi: yo → me.",
+            "en": "The pronoun matches the person: yo → me."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Đại từ và đuôi động từ luôn \"nói cùng một người\": me…-o, te…-s, nos…-mos.",
+        "en": "Pronoun and ending always point to the same person: me…-o, te…-s, nos…-mos."
+      }
     },
     {
       "id": "es.a1.g.o-ue",
@@ -1231,7 +1331,97 @@
           "en": "My father comes back late."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Quy tắc đổi gốc o → ue",
+            "en": "The o → ue stem change"
+          },
+          "body": {
+            "vi": "Một số động từ có chữ o ở gốc. Khi âm đó được nhấn (ở yo, tú, él, ellos), o biến thành ue. Ở nosotros và vosotros trọng âm rơi vào đuôi nên o giữ nguyên. Đuôi vẫn chia bình thường.",
+            "en": "Some verbs have o in the stem. When that syllable is stressed (yo, tú, él, ellos) it becomes ue. In nosotros and vosotros the stress is on the ending, so o stays."
+          },
+          "table": {
+            "head": [
+              "Ngôi",
+              "volver (trở về)",
+              "dormir (ngủ)",
+              "acostarse (đi ngủ)"
+            ],
+            "rows": [
+              [
+                "yo",
+                "vuelvo",
+                "duermo",
+                "me acuesto"
+              ],
+              [
+                "tú",
+                "vuelves",
+                "duermes",
+                "te acuestas"
+              ],
+              [
+                "él / ella",
+                "vuelve",
+                "duerme",
+                "se acuesta"
+              ],
+              [
+                "nosotros",
+                "volvemos",
+                "dormimos",
+                "nos acostamos"
+              ],
+              [
+                "vosotros",
+                "volvéis",
+                "dormís",
+                "os acostáis"
+              ],
+              [
+                "ellos",
+                "vuelven",
+                "duermen",
+                "se acuestan"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Động từ hay gặp",
+            "en": "Common verbs"
+          },
+          "body": {
+            "vi": "volver, dormir, acostarse, poder (có thể: puedo), costar (giá: cuesta), encontrar (tìm thấy: encuentro), jugar (chơi: u → ue, juego).",
+            "en": "volver, dormir, acostarse, poder (puedo), costar (cuesta), encontrar (encuentro), jugar (u → ue: juego)."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Yo dormo ocho horas.",
+          "right": "Yo duermo ocho horas.",
+          "why": {
+            "vi": "dormir đổi o → ue ở yo.",
+            "en": "dormir changes o → ue for yo."
+          }
+        },
+        {
+          "wrong": "Nosotros vuelvemos.",
+          "right": "Nosotros volvemos.",
+          "why": {
+            "vi": "nosotros không đổi gốc.",
+            "en": "nosotros keeps the stem."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Bảng chia trông như chiếc ủng: bốn ô đổi (yo, tú, él, ellos) tạo hình chiếc ủng, hai ô nosotros, vosotros ở giữa không đổi.",
+        "en": "The \"boot\": the four changing forms make a boot shape; nosotros and vosotros stay outside."
+      }
     },
     {
       "id": "es.a1.g.frecuencia",
@@ -1293,7 +1483,105 @@
           "en": "Sometimes I have lunch at home."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Thang tần suất",
+            "en": "Frequency scale"
+          },
+          "body": {
+            "vi": "Từ thường xuyên nhất đến không bao giờ:",
+            "en": "From most to least often:"
+          },
+          "table": {
+            "head": [
+              "Từ",
+              "Nghĩa",
+              "Ví dụ"
+            ],
+            "rows": [
+              [
+                "siempre",
+                "luôn luôn",
+                "Siempre desayuno café."
+              ],
+              [
+                "todos los días",
+                "mỗi ngày",
+                "Estudio todos los días."
+              ],
+              [
+                "normalmente",
+                "thường thì",
+                "Normalmente como en casa."
+              ],
+              [
+                "a menudo",
+                "hay, thường",
+                "Voy al cine a menudo."
+              ],
+              [
+                "a veces",
+                "thỉnh thoảng",
+                "A veces ceno fuera."
+              ],
+              [
+                "casi nunca",
+                "hầu như không",
+                "Casi nunca veo la tele."
+              ],
+              [
+                "nunca",
+                "không bao giờ",
+                "Nunca bebo cerveza."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "nunca và no",
+            "en": "nunca and no"
+          },
+          "body": {
+            "vi": "nunca đứng trước động từ thì không cần no: Nunca bebo café. Nếu nunca đứng sau động từ thì phải có no phía trước: No bebo nunca café. (Tiếng Tây Ban Nha dùng phủ định kép.)",
+            "en": "nunca before the verb needs no no: Nunca bebo café. After the verb, add no: No bebo nunca café."
+          }
+        },
+        {
+          "heading": {
+            "vi": "Kể thứ tự việc làm",
+            "en": "Sequencing"
+          },
+          "body": {
+            "vi": "primero (trước tiên) → luego / después (sau đó) → por último / al final (cuối cùng).\nPrimero me ducho, después desayuno y luego voy a clase.",
+            "en": "primero → luego / después → por último."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "No nunca como carne.",
+          "right": "Nunca como carne.",
+          "why": {
+            "vi": "nunca đứng trước động từ thì bỏ no.",
+            "en": "nunca before the verb: drop no."
+          }
+        },
+        {
+          "wrong": "Todos los día",
+          "right": "Todos los días",
+          "why": {
+            "vi": "todos los đi với số nhiều: días.",
+            "en": "todos los needs a plural: días."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "\"Mỗi\" + ngày, tuần, tháng = todos los días, todas las semanas, todos los meses (đổi theo giống của danh từ).",
+        "en": "\"Every\" = todos los días, todas las semanas (agrees with the noun)."
+      }
     }
   ],
   "readings": [

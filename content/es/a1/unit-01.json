@@ -262,7 +262,8 @@
       "bridge": {
         "vi": "Giống \"student\". Nữ thì dùng la estudiante.",
         "en": "Cognate of student; la estudiante for women."
-      }
+      },
+      "otherForm": "la estudiante"
     },
     {
       "id": "es.a1.profesor",
@@ -285,7 +286,8 @@
       "bridge": {
         "vi": "Giống \"professor\" nhưng dùng cho mọi giáo viên.",
         "en": "Used for any teacher, not only professors."
-      }
+      },
+      "otherForm": "la profesora"
     },
     {
       "id": "es.a1.amigo",
@@ -307,7 +309,8 @@
       "bridge": {
         "vi": "Nữ: la amiga.",
         "en": "Female: la amiga."
-      }
+      },
+      "otherForm": "la amiga"
     },
     {
       "id": "es.a1.persona",
@@ -697,7 +700,8 @@
       ],
       "needsReview": true,
       "article": "el",
-      "gender": "m"
+      "gender": "m",
+      "otherForm": "la señora"
     },
     {
       "id": "es.a1.senyora",
@@ -715,7 +719,8 @@
         }
       ],
       "needsReview": true,
-      "article": "la"
+      "article": "la",
+      "otherForm": "el señor"
     },
     {
       "id": "es.a1.chico",
@@ -733,7 +738,8 @@
         }
       ],
       "needsReview": true,
-      "article": "el"
+      "article": "el",
+      "otherForm": "la chica"
     },
     {
       "id": "es.a1.chica",
@@ -751,7 +757,8 @@
         }
       ],
       "needsReview": true,
-      "article": "la"
+      "article": "la",
+      "otherForm": "el chico"
     },
     {
       "id": "es.a1.apellido",
@@ -996,7 +1003,8 @@
         }
       ],
       "needsReview": true,
-      "article": "el"
+      "article": "el",
+      "otherForm": "la compañera"
     }
   ],
   "grammar": [
@@ -1062,7 +1070,117 @@
           "en": "You are my friend."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Bảng chia ser",
+            "en": "The forms of ser"
+          },
+          "body": {
+            "vi": "ser là động từ bất quy tắc: không theo đuôi -ar, -er, -ir nào cả, nên phải học thuộc cả sáu dạng. Đây là động từ dùng nhiều nhất trong tiếng Tây Ban Nha.",
+            "en": "ser is irregular: it follows no -ar, -er or -ir pattern, so learn all six forms by heart. It is the most used verb in Spanish."
+          },
+          "table": {
+            "head": [
+              "Ngôi / Person",
+              "ser",
+              "Nghĩa / Meaning"
+            ],
+            "rows": [
+              [
+                "yo",
+                "soy",
+                "tôi là"
+              ],
+              [
+                "tú",
+                "eres",
+                "bạn là (thân mật)"
+              ],
+              [
+                "él / ella / usted",
+                "es",
+                "anh ấy, cô ấy, ngài là"
+              ],
+              [
+                "nosotros / nosotras",
+                "somos",
+                "chúng tôi là"
+              ],
+              [
+                "vosotros / vosotras",
+                "sois",
+                "các bạn là (Tây Ban Nha)"
+              ],
+              [
+                "ellos / ellas / ustedes",
+                "son",
+                "họ, các ngài là"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Khi nào dùng ser",
+            "en": "When to use ser"
+          },
+          "body": {
+            "vi": "Dùng ser để nói những điều gần như cố định về một người hay vật:\n• Tên, danh tính: Soy Lan.\n• Nghề nghiệp: Es médico.\n• Quê quán, quốc tịch: Somos de Vietnam. / Soy vietnamita.\n• Tính cách, ngoại hình (sẽ học ở Unit 4): Es simpática.",
+            "en": "Use ser for things that are more or less fixed about someone or something:\n• Identity: Soy Lan.\n• Job: Es médico.\n• Origin, nationality: Somos de Vietnam. / Soy vietnamita.\n• Personality, looks (Unit 4): Es simpática."
+          }
+        },
+        {
+          "heading": {
+            "vi": "Bỏ chủ ngữ",
+            "en": "Dropping the subject"
+          },
+          "body": {
+            "vi": "Vì mỗi ngôi có một dạng riêng, nghe soy là biết \"tôi\", nghe somos là biết \"chúng tôi\". Người Tây Ban Nha thường bỏ yo, tú, nosotros: chỉ nói Soy estudiante. Giữ chủ ngữ khi muốn nhấn mạnh hoặc so sánh: Yo soy de Hanói y él es de Madrid.",
+            "en": "Each person has its own form, so soy already means \"I\". Speakers usually drop yo, tú, nosotros: Soy estudiante. Keep the subject for emphasis or contrast: Yo soy de Hanói y él es de Madrid."
+          }
+        },
+        {
+          "heading": {
+            "vi": "Nghề nghiệp không có mạo từ",
+            "en": "No article before a job"
+          },
+          "body": {
+            "vi": "Tiếng Việt nói \"tôi là MỘT sinh viên\" cũng được, nhưng tiếng Tây Ban Nha bỏ un, una trước nghề: Soy profesora, không nói Soy una profesora. Chỉ thêm un, una khi có tính từ đi kèm: Es un médico muy bueno.",
+            "en": "Spanish drops un, una before a bare job: Soy profesora, not Soy una profesora. Add it only with an adjective: Es un médico muy bueno."
+          },
+          "examples": [
+            {
+              "text": "Mi madre es enfermera.",
+              "vi": "Mẹ tôi là y tá.",
+              "en": "My mother is a nurse."
+            }
+          ]
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Yo es estudiante.",
+          "right": "Yo soy estudiante.",
+          "why": {
+            "vi": "Mỗi ngôi một dạng: yo đi với soy, không phải es.",
+            "en": "Each person has its own form: yo goes with soy."
+          }
+        },
+        {
+          "wrong": "Soy un ingeniero.",
+          "right": "Soy ingeniero.",
+          "why": {
+            "vi": "Nói nghề sau ser thì không dùng un, una.",
+            "en": "No un, una before a job after ser."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Thuộc nhanh theo nhịp: soy, eres, es · somos, sois, son. Ba dạng đầu ngắn, ba dạng sau đều bắt đầu bằng s.",
+        "en": "Chant it: soy, eres, es · somos, sois, son. The last three all start with s."
+      }
     },
     {
       "id": "es.a1.g.llamarse",
@@ -1126,7 +1244,97 @@
           "en": "Her name is Ana."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Bảng chia llamarse",
+            "en": "The forms of llamarse"
+          },
+          "body": {
+            "vi": "llamarse nghĩa đen là \"tự gọi mình là\". Phần llamar chia như mọi động từ -ar, còn -se biến thành đại từ đứng trước động từ và đổi theo người.",
+            "en": "llamarse literally means \"to call oneself\". llamar is a regular -ar verb; -se becomes a pronoun before the verb that changes with the person."
+          },
+          "table": {
+            "head": [
+              "Ngôi",
+              "Đại từ",
+              "Động từ",
+              "Câu"
+            ],
+            "rows": [
+              [
+                "yo",
+                "me",
+                "llamo",
+                "Me llamo Lan."
+              ],
+              [
+                "tú",
+                "te",
+                "llamas",
+                "¿Cómo te llamas?"
+              ],
+              [
+                "él / ella / usted",
+                "se",
+                "llama",
+                "Se llama Pablo."
+              ],
+              [
+                "nosotros",
+                "nos",
+                "llamamos",
+                "Nos llamamos Ana y Luis."
+              ],
+              [
+                "vosotros",
+                "os",
+                "llamáis",
+                "¿Cómo os llamáis?"
+              ],
+              [
+                "ellos / ustedes",
+                "se",
+                "llaman",
+                "Se llaman Mai y Hoa."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Hỏi tên lịch sự và thân mật",
+            "en": "Asking names, polite and casual"
+          },
+          "body": {
+            "vi": "Với bạn bè, người trẻ: ¿Cómo te llamas? Với người lớn tuổi, khách hàng: ¿Cómo se llama usted? Câu trả lời ngắn nhất chỉ cần tên: Lan. Hoặc đủ câu: Me llamo Lan.\nCách khác: Mi nombre es Lan (trang trọng hơn) và Soy Lan (khi tự giới thiệu).",
+            "en": "With friends: ¿Cómo te llamas? With older people or customers: ¿Cómo se llama usted? Answer with just the name, or Me llamo Lan.\nAlso: Mi nombre es Lan (more formal) and Soy Lan (introducing yourself)."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Yo llamo Lan.",
+          "right": "Me llamo Lan.",
+          "why": {
+            "vi": "Thiếu me thì câu thành \"tôi gọi Lan\" (gọi người khác).",
+            "en": "Without me it means \"I call Lan\" (someone else)."
+          }
+        },
+        {
+          "wrong": "Me llamo es Lan.",
+          "right": "Me llamo Lan.",
+          "why": {
+            "vi": "llamo đã là động từ, không thêm es.",
+            "en": "llamo is already the verb; don't add es."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "me đi với yo, te đi với tú, se đi với người thứ ba. Ba cặp này sẽ lặp lại ở mọi động từ phản thân (Unit 6).",
+        "en": "me with yo, te with tú, se with third persons: the same pairs come back with every reflexive verb (Unit 6)."
+      }
     },
     {
       "id": "es.a1.g.no",
@@ -1177,7 +1385,75 @@
           "en": "She is not my teacher."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Vị trí của no",
+            "en": "Where no goes"
+          },
+          "body": {
+            "vi": "Tiếng Việt thêm \"không\" trước động từ, tiếng Tây Ban Nha cũng vậy: no + động từ. Nếu trước động từ có me, te, se thì no đứng trước cả cụm đó.",
+            "en": "Like Vietnamese, put no before the verb. If me, te or se comes before the verb, no goes before all of it."
+          },
+          "table": {
+            "head": [
+              "Khẳng định",
+              "Phủ định"
+            ],
+            "rows": [
+              [
+                "Soy profesor.",
+                "No soy profesor."
+              ],
+              [
+                "Ella es de China.",
+                "Ella no es de China."
+              ],
+              [
+                "Me llamo Ana.",
+                "No me llamo Ana."
+              ],
+              [
+                "Hablo inglés.",
+                "No hablo inglés."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Trả lời có, không",
+            "en": "Answering yes or no"
+          },
+          "body": {
+            "vi": "Trả lời \"không\" đầy đủ thường có hai chữ no: chữ đầu là câu trả lời, chữ sau phủ định động từ. Giữa hai chữ có dấu phẩy.\n¿Eres de Madrid? → No, no soy de Madrid. Soy de Sevilla.\nTrả lời \"có\": Sí, soy de Madrid.",
+            "en": "A full \"no\" answer often has two no: the first answers, the second negates the verb, with a comma between.\n¿Eres de Madrid? → No, no soy de Madrid. Soy de Sevilla.\nYes: Sí, soy de Madrid."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Soy no profesor.",
+          "right": "No soy profesor.",
+          "why": {
+            "vi": "no luôn đứng TRƯỚC động từ.",
+            "en": "no always comes BEFORE the verb."
+          }
+        },
+        {
+          "wrong": "Me no llamo Ana.",
+          "right": "No me llamo Ana.",
+          "why": {
+            "vi": "no đứng trước cả me + động từ.",
+            "en": "no goes before me + verb."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Không bao giờ tách me, te, se khỏi động từ: no chỉ được đứng phía trước cả khối.",
+        "en": "Never split me, te, se from the verb: no goes in front of the whole block."
+      }
     },
     {
       "id": "es.a1.g.genero",
@@ -1187,8 +1463,8 @@
       },
       "pattern": "el / un + giống đực · la / una + giống cái",
       "explain": {
-        "vi": "Danh từ có giống. Thường -o là đực, -a là cái, nhưng có ngoại lệ: el idioma. Từ đuôi -dad là giống cái: la universidad.",
-        "en": "Nouns have gender. -o is usually masculine and -a feminine, with exceptions such as el idioma. Words in -dad are feminine."
+        "vi": "Mọi danh từ tiếng Tây Ban Nha đều có giống: giống đực (masculino) hoặc giống cái (femenino), kể cả đồ vật như cái bàn, quyển sách. Giống quyết định mạo từ (el/la, un/una) và đuôi của tính từ đi kèm. Bài này chỉ cách đoán giống qua đuôi từ, các ngoại lệ hay gặp, và cách nói về người nam, người nữ.",
+        "en": "Every Spanish noun has a gender, masculine or feminine, even objects like a table or a book. Gender decides the article (el/la, un/una) and the ending of adjectives. This lesson shows how to guess gender from the ending, the common exceptions, and how to talk about men and women."
       },
       "examples": [
         {
@@ -1241,7 +1517,263 @@
           "en": "That is a very good person."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Bốn mạo từ cần nhớ",
+            "en": "The four articles to know"
+          },
+          "body": {
+            "vi": "Mạo từ là chữ nhỏ đứng trước danh từ. el, la giống \"cái… đó\" (vật đã biết); un, una giống \"một cái\" (vật nói lần đầu). Số nhiều: los, las và unos, unas (vài).",
+            "en": "Articles are the small words before a noun. el, la = \"the\" (known thing); un, una = \"a\" (first mention). Plural: los, las and unos, unas (some)."
+          },
+          "table": {
+            "head": [
+              "",
+              "Giống đực / Masc.",
+              "Giống cái / Fem."
+            ],
+            "rows": [
+              [
+                "xác định, số ít (the)",
+                "el libro",
+                "la mesa"
+              ],
+              [
+                "xác định, số nhiều",
+                "los libros",
+                "las mesas"
+              ],
+              [
+                "không xác định (a)",
+                "un libro",
+                "una mesa"
+              ],
+              [
+                "không xác định, số nhiều (some)",
+                "unos libros",
+                "unas mesas"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Quy tắc 1: đuôi -o và -a",
+            "en": "Rule 1: -o and -a"
+          },
+          "body": {
+            "vi": "Khoảng chín phần mười danh từ theo quy tắc này:\n• Tận cùng -o → giống đực: el libro, el teléfono, el vaso.\n• Tận cùng -a → giống cái: la casa, la mesa, la ventana.",
+            "en": "About nine nouns in ten follow this:\n• Ending in -o → masculine: el libro, el teléfono, el vaso.\n• Ending in -a → feminine: la casa, la mesa, la ventana."
+          },
+          "examples": [
+            {
+              "text": "El libro está en la mesa.",
+              "vi": "Quyển sách ở trên bàn.",
+              "en": "The book is on the table."
+            }
+          ]
+        },
+        {
+          "heading": {
+            "vi": "Quy tắc 2: các đuôi khác cho biết giống",
+            "en": "Rule 2: other telling endings"
+          },
+          "body": {
+            "vi": "Một số đuôi gần như luôn cho biết giống. Gặp các đuôi này là đoán được ngay:",
+            "en": "Some endings almost always tell the gender:"
+          },
+          "table": {
+            "head": [
+              "Đuôi / Ending",
+              "Giống / Gender",
+              "Ví dụ / Examples"
+            ],
+            "rows": [
+              [
+                "-ción, -sión",
+                "cái / fem.",
+                "la canción, la habitación, la televisión"
+              ],
+              [
+                "-dad, -tad, -tud",
+                "cái / fem.",
+                "la ciudad, la universidad, la libertad"
+              ],
+              [
+                "-umbre",
+                "cái / fem.",
+                "la costumbre"
+              ],
+              [
+                "-sis, -itis",
+                "cái / fem.",
+                "la crisis"
+              ],
+              [
+                "-aje",
+                "đực / masc.",
+                "el viaje, el equipaje"
+              ],
+              [
+                "-or",
+                "đực / masc.",
+                "el ordenador, el color"
+              ],
+              [
+                "-ón, -án, -ín (không phải -ción)",
+                "đực / masc.",
+                "el salón, el jardín"
+              ],
+              [
+                "-ma (gốc Hy Lạp)",
+                "đực / masc.",
+                "el problema, el idioma, el clima"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Ngoại lệ hay gặp: phải học thuộc",
+            "en": "Common exceptions to learn by heart"
+          },
+          "body": {
+            "vi": "Vài từ rất thông dụng đi ngược quy tắc. Mẹo: luôn học danh từ KÈM mạo từ, đừng học riêng chữ.\n• Đuôi -a nhưng giống đực: el día (ngày), el mapa (bản đồ), el sofá, el planeta, và các từ -ma gốc Hy Lạp: el problema, el idioma, el tema, el clima, el programa.\n• Đuôi -o nhưng giống cái: la mano (bàn tay), la radio, la foto (viết tắt của la fotografía), la moto (của la motocicleta).",
+            "en": "A few very common words break the rule. Always learn nouns WITH their article.\n• -a but masculine: el día, el mapa, el sofá, el planeta, and Greek -ma words: el problema, el idioma, el tema, el clima, el programa.\n• -o but feminine: la mano, la radio, la foto (short for la fotografía), la moto (la motocicleta)."
+          },
+          "examples": [
+            {
+              "text": "Buenos días. ¿Hablas otro idioma?",
+              "vi": "Chào buổi sáng. Bạn có nói ngôn ngữ khác không?",
+              "en": "Good morning. Do you speak another language?"
+            },
+            {
+              "text": "Tengo la mano fría.",
+              "vi": "Tay tôi lạnh.",
+              "en": "My hand is cold."
+            }
+          ]
+        },
+        {
+          "heading": {
+            "vi": "Đuôi -e và phụ âm: không đoán được",
+            "en": "-e and consonants: no clue"
+          },
+          "body": {
+            "vi": "Từ tận cùng -e hoặc phụ âm (-l, -r, -z, -s…) có thể đực hoặc cái. Không có mẹo, phải nhớ kèm mạo từ:\n• giống đực: el coche, el parque, el hotel, el pan, el lápiz\n• giống cái: la clase, la noche, la calle, la flor, la nariz, la sal",
+            "en": "Words ending in -e or a consonant can be either. No trick: learn them with the article.\n• masculine: el coche, el parque, el hotel, el pan, el lápiz\n• feminine: la clase, la noche, la calle, la flor, la nariz, la sal"
+          }
+        },
+        {
+          "heading": {
+            "vi": "Danh từ chỉ người: nam và nữ",
+            "en": "People: male and female"
+          },
+          "body": {
+            "vi": "Với người, giống đi theo giới tính thật. Có ba kiểu:\n1. Đổi -o thành -a: el amigo → la amiga, el hijo → la hija, el médico → la médica.\n2. Thêm -a sau phụ âm: el profesor → la profesora, el señor → la señora.\n3. Không đổi chữ, chỉ đổi mạo từ (thường là -ante, -ente, -ista): el estudiante → la estudiante, el artista → la artista.\nMột số cặp là từ khác hẳn: el padre → la madre, el hombre → la mujer.",
+            "en": "For people, gender follows sex. Three patterns:\n1. Change -o to -a: el amigo → la amiga, el hijo → la hija.\n2. Add -a after a consonant: el profesor → la profesora.\n3. Same word, only the article changes (often -ante, -ente, -ista): el estudiante → la estudiante.\nSome pairs are different words: el padre → la madre, el hombre → la mujer."
+          },
+          "table": {
+            "head": [
+              "Nam / Male",
+              "Nữ / Female",
+              "Kiểu"
+            ],
+            "rows": [
+              [
+                "el amigo",
+                "la amiga",
+                "-o → -a"
+              ],
+              [
+                "el profesor",
+                "la profesora",
+                "+ -a"
+              ],
+              [
+                "el estudiante",
+                "la estudiante",
+                "chỉ đổi mạo từ"
+              ],
+              [
+                "el padre",
+                "la madre",
+                "từ khác"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Nhóm có cả nam lẫn nữ",
+            "en": "Mixed groups"
+          },
+          "body": {
+            "vi": "Khi nói nhiều người có cả nam và nữ, dùng dạng giống đực số nhiều: los amigos (các bạn, cả nam lẫn nữ), los padres (bố mẹ), los hermanos (anh chị em). Chỉ khi cả nhóm đều là nữ mới dùng las amigas.",
+            "en": "A group with both men and women takes the masculine plural: los amigos, los padres (parents), los hermanos (siblings). Only an all-female group is las amigas."
+          }
+        },
+        {
+          "heading": {
+            "vi": "Trường hợp đặc biệt: el agua",
+            "en": "Special case: el agua"
+          },
+          "body": {
+            "vi": "Một số từ giống cái bắt đầu bằng âm \"a\" được nhấn (agua, hambre, aula) dùng el ở số ít cho dễ đọc, vì \"la agua\" bị dính hai âm a. Nhưng từ vẫn là giống cái: số nhiều là las aguas, tính từ vẫn ở dạng cái: el agua fría, tengo mucha hambre.",
+            "en": "Some feminine words starting with a stressed \"a\" (agua, hambre, aula) take el in the singular so it sounds smoother. They stay feminine: las aguas, el agua fría, tengo mucha hambre."
+          }
+        },
+        {
+          "heading": {
+            "vi": "Vì sao giống quan trọng",
+            "en": "Why gender matters"
+          },
+          "body": {
+            "vi": "Giống không chỉ đổi mạo từ mà còn đổi tính từ và từ chỉ định đi kèm (Unit 4 và 8): el coche nuevo nhưng la casa nueva; este libro nhưng esta mesa. Chọn sai giống thì người nghe vẫn hiểu, nhưng nghe rất lạ, giống người nước ngoài nói \"một con bàn\" trong tiếng Việt.",
+            "en": "Gender changes adjectives and demonstratives too (Units 4 and 8): el coche nuevo but la casa nueva; este libro but esta mesa. A wrong gender is understood but sounds odd."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "la problema",
+          "right": "el problema",
+          "why": {
+            "vi": "Từ -ma gốc Hy Lạp là giống đực dù tận cùng -a.",
+            "en": "Greek-origin -ma words are masculine."
+          }
+        },
+        {
+          "wrong": "el mano",
+          "right": "la mano",
+          "why": {
+            "vi": "mano là ngoại lệ giống cái dù tận cùng -o.",
+            "en": "mano is a feminine exception."
+          }
+        },
+        {
+          "wrong": "la agua",
+          "right": "el agua (nhưng: las aguas, el agua fría)",
+          "why": {
+            "vi": "Âm a nhấn ở đầu nên số ít dùng el; từ vẫn là giống cái.",
+            "en": "Stressed initial a takes el in the singular; it stays feminine."
+          }
+        },
+        {
+          "wrong": "Mis amigas son Pablo y Lan.",
+          "right": "Mis amigos son Pablo y Lan.",
+          "why": {
+            "vi": "Nhóm có nam thì dùng dạng giống đực.",
+            "en": "Any man in the group → masculine plural."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Học mỗi danh từ như một cụm hai chữ: không học \"mesa\" mà học \"la mesa\". Trong app, thẻ từ có nhãn xanh là giống đực, hồng là giống cái, kèm lý do; bài luyện \"el hay la?\" ở mỗi Unit giúp nhớ giống của từng từ.",
+        "en": "Learn every noun as a two-word chunk: not \"mesa\" but \"la mesa\". In the app, word cards show blue for masculine and pink for feminine with the reason; each unit's \"el or la?\" drill fixes them in memory."
+      }
     }
   ],
   "readings": [

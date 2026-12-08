@@ -391,7 +391,8 @@
           "en": "The waiter is very nice."
         }
       ],
-      "article": "el"
+      "article": "el",
+      "otherForm": "la camarera"
     },
     {
       "id": "es.a1.menu",
@@ -1084,7 +1085,90 @@
           "en": "What do you want to drink?"
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "querer đổi e → ie",
+            "en": "querer: e → ie"
+          },
+          "body": {
+            "vi": "Giống kiểu chiếc ủng của volver nhưng e đổi thành ie.",
+            "en": "Same boot pattern as volver, but e → ie."
+          },
+          "table": {
+            "head": [
+              "Ngôi",
+              "querer",
+              "preferir"
+            ],
+            "rows": [
+              [
+                "yo",
+                "quiero",
+                "prefiero"
+              ],
+              [
+                "tú",
+                "quieres",
+                "prefieres"
+              ],
+              [
+                "él / ella",
+                "quiere",
+                "prefiere"
+              ],
+              [
+                "nosotros",
+                "queremos",
+                "preferimos"
+              ],
+              [
+                "vosotros",
+                "queréis",
+                "preferís"
+              ],
+              [
+                "ellos",
+                "quieren",
+                "prefieren"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Hai cách dùng",
+            "en": "Two uses"
+          },
+          "body": {
+            "vi": "querer + danh từ = muốn có cái gì: Quiero un café.\nquerer + động từ nguyên mẫu = muốn làm gì: Quiero comer paella. Động từ thứ hai KHÔNG chia.\nquerer + a + người = yêu, thương: Te quiero (anh yêu em / con thương mẹ).",
+            "en": "querer + noun = want something; + infinitive = want to do; + a + person = love: Te quiero."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Quiero como.",
+          "right": "Quiero comer.",
+          "why": {
+            "vi": "Động từ thứ hai giữ nguyên mẫu.",
+            "en": "The second verb stays in the infinitive."
+          }
+        },
+        {
+          "wrong": "Yo quero agua.",
+          "right": "Yo quiero agua.",
+          "why": {
+            "vi": "querer đổi e → ie ở yo.",
+            "en": "querer changes e → ie for yo."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Hai động từ liền nhau: chỉ chia động từ đầu, động từ sau giữ nguyên -ar/-er/-ir.",
+        "en": "Two verbs together: conjugate only the first."
+      }
     },
     {
       "id": "es.a1.g.pedir",
@@ -1146,7 +1230,85 @@
           "en": "I'd like a soup, please."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Các câu gọi món",
+            "en": "Ordering phrases"
+          },
+          "table": {
+            "head": [
+              "Câu",
+              "Nghĩa",
+              "Mức lịch sự"
+            ],
+            "rows": [
+              [
+                "Quisiera un café.",
+                "Tôi muốn một cốc cà phê.",
+                "rất lịch sự"
+              ],
+              [
+                "¿Me pone un té?",
+                "Cho tôi một cốc trà nhé?",
+                "thân thiện, rất hay dùng ở Tây Ban Nha"
+              ],
+              [
+                "Para mí, la sopa.",
+                "Phần tôi là món súp.",
+                "khi cả bàn cùng gọi"
+              ],
+              [
+                "Quiero el pollo.",
+                "Tôi muốn món gà.",
+                "trung tính"
+              ],
+              [
+                "La cuenta, por favor.",
+                "Cho tôi hóa đơn.",
+                "lịch sự"
+              ]
+            ]
+          },
+          "body": {
+            "vi": "Thêm por favor ở cuối và gracias khi nhận món là đủ lịch sự.",
+            "en": "Adding por favor and gracias is polite enough."
+          }
+        },
+        {
+          "heading": {
+            "vi": "Bữa trưa thực đơn (menú del día)",
+            "en": "The set lunch"
+          },
+          "body": {
+            "vi": "Nhiều nhà hàng có menú del día: de primero (món đầu: súp, salad), de segundo (món chính: thịt, cá), de postre (tráng miệng), kèm đồ uống. Người phục vụ hỏi: ¿Qué va a tomar de primero? Bạn đáp: De primero, ensalada.",
+            "en": "Many restaurants offer a menú del día: de primero, de segundo, de postre. ¿Qué va a tomar de primero? → De primero, ensalada."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "¿Me pone una café?",
+          "right": "¿Me pone un café?",
+          "why": {
+            "vi": "café là giống đực → un.",
+            "en": "café is masculine → un."
+          }
+        },
+        {
+          "wrong": "Para yo, el pollo.",
+          "right": "Para mí, el pollo.",
+          "why": {
+            "vi": "Sau giới từ dùng mí, không dùng yo.",
+            "en": "After a preposition use mí, not yo."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Sau para, a, de dùng mí, ti (para mí, para ti), riêng con dùng con-migo, con-tigo.",
+        "en": "After prepositions: mí, ti (para mí); with con: conmigo, contigo."
+      }
     },
     {
       "id": "es.a1.g.un-una",
@@ -1208,7 +1370,80 @@
           "en": "The fish is delicious."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "un / una: \"một\", nói lần đầu",
+            "en": "un / una: \"a\", first mention"
+          },
+          "body": {
+            "vi": "un đi với danh từ giống đực, una đi với giống cái. Dùng khi nói lần đầu hoặc nói chung chung một cái bất kỳ.\nQuiero un café y una manzana.",
+            "en": "un with masculine, una with feminine. For first mention or any one."
+          },
+          "table": {
+            "head": [
+              "",
+              "giống đực",
+              "giống cái"
+            ],
+            "rows": [
+              [
+                "số ít (một)",
+                "un plato",
+                "una taza"
+              ],
+              [
+                "số nhiều (vài)",
+                "unos platos",
+                "unas tazas"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Lần sau dùng el / la",
+            "en": "Next time: el / la"
+          },
+          "body": {
+            "vi": "Khi vật đã được nhắc, hoặc cả hai bên đều biết là cái nào, đổi sang el, la:\nPido un café. El café está muy rico.\nTiếng Việt cũng vậy: \"Tôi gọi một cốc cà phê. Cốc cà phê (đó) rất ngon.\"",
+            "en": "Once mentioned, switch to el, la: Pido un café. El café está muy rico."
+          }
+        },
+        {
+          "heading": {
+            "vi": "Khi không cần mạo từ",
+            "en": "When no article is needed"
+          },
+          "body": {
+            "vi": "Nói về chất, lượng không đếm (bánh mì, nước) sau động từ như comer, beber, querer thường bỏ mạo từ: Bebo agua. Como pan. ¿Hay leche?",
+            "en": "Mass nouns after comer, beber, querer often have no article: Bebo agua. Como pan."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Quiero uno café.",
+          "right": "Quiero un café.",
+          "why": {
+            "vi": "Trước danh từ giống đực, uno rút thành un.",
+            "en": "uno shortens to un before a masculine noun."
+          }
+        },
+        {
+          "wrong": "Bebo un agua todos los días.",
+          "right": "Bebo agua todos los días.",
+          "why": {
+            "vi": "Nước nói chung không cần mạo từ.",
+            "en": "Water in general takes no article."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "uno chỉ đứng một mình khi trả lời con số: ¿Cuántos? — Uno.",
+        "en": "uno stands alone only as an answer: ¿Cuántos? — Uno."
+      }
     }
   ],
   "readings": [

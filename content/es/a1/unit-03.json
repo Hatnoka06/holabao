@@ -47,7 +47,8 @@
       "bridge": {
         "vi": "Nói thân mật: papá. Los padres = bố mẹ.",
         "en": "Informal: papá. Los padres = parents."
-      }
+      },
+      "otherForm": "la madre"
     },
     {
       "id": "es.a1.madre",
@@ -70,7 +71,8 @@
       "bridge": {
         "vi": "Nói thân mật: mamá.",
         "en": "Informal: mamá."
-      }
+      },
+      "otherForm": "el padre"
     },
     {
       "id": "es.a1.hermano",
@@ -92,7 +94,8 @@
       "bridge": {
         "vi": "Tiếng Tây Ban Nha không phân anh hay em: hermano mayor (anh), hermano menor (em).",
         "en": "Older: mayor, younger: menor."
-      }
+      },
+      "otherForm": "la hermana"
     },
     {
       "id": "es.a1.hermana",
@@ -110,7 +113,8 @@
           "en": "My sister lives in China."
         }
       ],
-      "article": "la"
+      "article": "la",
+      "otherForm": "el hermano"
     },
     {
       "id": "es.a1.hijo",
@@ -132,7 +136,8 @@
       "bridge": {
         "vi": "Los hijos = các con (cả trai lẫn gái).",
         "en": "Los hijos = children."
-      }
+      },
+      "otherForm": "la hija"
     },
     {
       "id": "es.a1.hija",
@@ -150,7 +155,8 @@
           "en": "I have two daughters."
         }
       ],
-      "article": "la"
+      "article": "la",
+      "otherForm": "el hijo"
     },
     {
       "id": "es.a1.abuelo",
@@ -168,7 +174,8 @@
           "en": "My grandfather is seventy."
         }
       ],
-      "article": "el"
+      "article": "el",
+      "otherForm": "la abuela"
     },
     {
       "id": "es.a1.abuela",
@@ -186,7 +193,8 @@
           "en": "My grandmother lives with us."
         }
       ],
-      "article": "la"
+      "article": "la",
+      "otherForm": "el abuelo"
     },
     {
       "id": "es.a1.marido",
@@ -204,7 +212,8 @@
           "en": "Her husband is Chinese."
         }
       ],
-      "article": "el"
+      "article": "el",
+      "otherForm": "la mujer"
     },
     {
       "id": "es.a1.mujer",
@@ -473,7 +482,8 @@
         }
       ],
       "needsReview": true,
-      "article": "el"
+      "article": "el",
+      "otherForm": "la tía"
     },
     {
       "id": "es.a1.tia",
@@ -491,7 +501,8 @@
         }
       ],
       "needsReview": true,
-      "article": "la"
+      "article": "la",
+      "otherForm": "el tío"
     },
     {
       "id": "es.a1.primo",
@@ -509,7 +520,8 @@
         }
       ],
       "needsReview": true,
-      "article": "el"
+      "article": "el",
+      "otherForm": "la prima"
     },
     {
       "id": "es.a1.prima",
@@ -527,7 +539,8 @@
         }
       ],
       "needsReview": true,
-      "article": "la"
+      "article": "la",
+      "otherForm": "el primo"
     },
     {
       "id": "es.a1.nieto",
@@ -545,7 +558,8 @@
         }
       ],
       "needsReview": true,
-      "article": "el"
+      "article": "el",
+      "otherForm": "la nieta"
     },
     {
       "id": "es.a1.sobrino",
@@ -563,7 +577,8 @@
         }
       ],
       "needsReview": true,
-      "article": "el"
+      "article": "el",
+      "otherForm": "la sobrina"
     },
     {
       "id": "es.a1.novio",
@@ -581,7 +596,8 @@
         }
       ],
       "needsReview": true,
-      "article": "el"
+      "article": "el",
+      "otherForm": "la novia"
     },
     {
       "id": "es.a1.novia",
@@ -599,7 +615,8 @@
         }
       ],
       "needsReview": true,
-      "article": "la"
+      "article": "la",
+      "otherForm": "el novio"
     },
     {
       "id": "es.a1.soltero",
@@ -652,7 +669,8 @@
       ],
       "needsReview": true,
       "article": "el",
-      "gender": "m"
+      "gender": "m",
+      "otherForm": "la bebé"
     },
     {
       "id": "es.a1.ninyo",
@@ -670,7 +688,8 @@
         }
       ],
       "needsReview": true,
-      "article": "el"
+      "article": "el",
+      "otherForm": "la niña"
     },
     {
       "id": "es.a1.adulto",
@@ -688,7 +707,8 @@
         }
       ],
       "needsReview": true,
-      "article": "el"
+      "article": "el",
+      "otherForm": "la adulta"
     },
     {
       "id": "es.a1.mascota",
@@ -972,7 +992,115 @@
           "en": "My brother is a doctor."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Bảng tính từ sở hữu",
+            "en": "The possessive adjectives"
+          },
+          "body": {
+            "vi": "Tính từ sở hữu đứng TRƯỚC danh từ và đổi theo số của vật được sở hữu (không theo người sở hữu).",
+            "en": "Possessives go BEFORE the noun and agree with the thing owned, not the owner."
+          },
+          "table": {
+            "head": [
+              "Người sở hữu",
+              "1 vật",
+              "nhiều vật",
+              "Ví dụ"
+            ],
+            "rows": [
+              [
+                "yo (của tôi)",
+                "mi",
+                "mis",
+                "mi madre, mis padres"
+              ],
+              [
+                "tú (của bạn)",
+                "tu",
+                "tus",
+                "tu hermano, tus hermanos"
+              ],
+              [
+                "él, ella, usted",
+                "su",
+                "sus",
+                "su casa, sus hijos"
+              ],
+              [
+                "nosotros",
+                "nuestro / nuestra",
+                "nuestros / nuestras",
+                "nuestra familia"
+              ],
+              [
+                "vosotros",
+                "vuestro / vuestra",
+                "vuestros / vuestras",
+                "vuestro perro"
+              ],
+              [
+                "ellos, ustedes",
+                "su",
+                "sus",
+                "su abuela"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Chỉ nuestro, vuestro đổi giống",
+            "en": "Only nuestro and vuestro show gender"
+          },
+          "body": {
+            "vi": "mi, tu, su không đổi giống: mi padre và mi madre. Riêng nuestro và vuestro đổi theo giống của vật: nuestro hijo (con trai chúng tôi), nuestra hija (con gái chúng tôi).",
+            "en": "mi, tu, su never change for gender: mi padre, mi madre. nuestro and vuestro do: nuestro hijo, nuestra hija."
+          }
+        },
+        {
+          "heading": {
+            "vi": "su có nhiều nghĩa",
+            "en": "su has many meanings"
+          },
+          "body": {
+            "vi": "su có thể là của anh ấy, của cô ấy, của ngài, của họ. Thường ngữ cảnh đã rõ. Nếu chưa rõ, dùng de + người: la casa de Ana (nhà của Ana).",
+            "en": "su can mean his, her, your (usted) or their. If unclear, use de + person: la casa de Ana."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "madre mi",
+          "right": "mi madre",
+          "why": {
+            "vi": "Khác tiếng Việt: sở hữu đứng trước danh từ.",
+            "en": "Possessive goes before the noun."
+          }
+        },
+        {
+          "wrong": "mi padres",
+          "right": "mis padres",
+          "why": {
+            "vi": "Vật sở hữu số nhiều thì thêm -s.",
+            "en": "Plural thing owned → add -s."
+          }
+        },
+        {
+          "wrong": "tú casa",
+          "right": "tu casa",
+          "why": {
+            "vi": "tu (của bạn) không có dấu; tú có dấu là \"bạn\".",
+            "en": "tu (your) has no accent; tú means \"you\"."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Nhìn vật chứ không nhìn người: \"các con của tôi\" là mis hijos vì có nhiều con, dù chỉ có một \"tôi\".",
+        "en": "Look at the thing, not the owner: mis hijos because there are many children."
+      }
     },
     {
       "id": "es.a1.g.hay",
@@ -1035,7 +1163,61 @@
           "en": "There are three people in my family."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "hay: \"có\" kiểu tồn tại",
+            "en": "hay: \"there is / there are\""
+          },
+          "body": {
+            "vi": "hay nói ở đâu đó có gì, không nói ai sở hữu. Chỉ có một dạng hay cho cả số ít và số nhiều.\nEn mi familia hay cinco personas. (Nhà tôi có năm người.)\nEn la clase hay un estudiante chino. (Trong lớp có một sinh viên Trung Quốc.)",
+            "en": "hay says something exists somewhere, not who owns it. One form for singular and plural."
+          }
+        },
+        {
+          "heading": {
+            "vi": "Sau hay dùng gì",
+            "en": "What follows hay"
+          },
+          "body": {
+            "vi": "Sau hay là un, una, số đếm, mucho, nhiều từ chỉ lượng hoặc danh từ không mạo từ. KHÔNG dùng el, la sau hay.\nhay un perro · hay dos gatos · hay mucha gente · ¿Hay leche?",
+            "en": "After hay: un, una, numbers, quantity words or a bare noun. NOT el, la."
+          }
+        },
+        {
+          "heading": {
+            "vi": "hay khác tener",
+            "en": "hay vs tener"
+          },
+          "body": {
+            "vi": "tener là \"có\" kiểu sở hữu, có người làm chủ: Tengo dos hermanos (tôi có hai anh em). hay chỉ nói sự tồn tại: Hay dos hermanos en la foto (trong ảnh có hai anh em).",
+            "en": "tener = to own: Tengo dos hermanos. hay = existence: Hay dos hermanos en la foto."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Hay el banco aquí.",
+          "right": "Hay un banco aquí.",
+          "why": {
+            "vi": "Sau hay không dùng el, la.",
+            "en": "No el, la after hay."
+          }
+        },
+        {
+          "wrong": "Hayn tres sillas.",
+          "right": "Hay tres sillas.",
+          "why": {
+            "vi": "hay không đổi ở số nhiều.",
+            "en": "hay never changes for plural."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "hay đọc giống chữ \"ai\" (chữ h câm).",
+        "en": "hay sounds like \"eye\" (silent h)."
+      }
     },
     {
       "id": "es.a1.g.plural",
@@ -1097,7 +1279,95 @@
           "en": "My grandparents live with us."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Ba quy tắc số nhiều",
+            "en": "Three plural rules"
+          },
+          "body": {
+            "vi": "Danh từ số nhiều đổi đuôi, mạo từ cũng đổi theo: el → los, la → las.",
+            "en": "Plural nouns change their ending, and the article follows: el → los, la → las."
+          },
+          "table": {
+            "head": [
+              "Danh từ kết thúc bằng",
+              "Cách làm",
+              "Ví dụ"
+            ],
+            "rows": [
+              [
+                "nguyên âm (a, e, i, o, u)",
+                "+ s",
+                "el hermano → los hermanos, la clase → las clases"
+              ],
+              [
+                "phụ âm (l, r, n, d…)",
+                "+ es",
+                "el profesor → los profesores, la ciudad → las ciudades"
+              ],
+              [
+                "-z",
+                "z → c + es",
+                "el lápiz → los lápices, la nariz → las narices"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Dấu thêm và bớt",
+            "en": "Accents added or dropped"
+          },
+          "body": {
+            "vi": "Từ có dấu ở âm cuối (-ón, -án, -és) mất dấu khi thêm -es: la habitación → las habitaciones, el inglés → los ingleses. Ngược lại, một vài từ phải thêm dấu: el joven → los jóvenes. Đây là để trọng âm vẫn ở đúng âm tiết cũ.",
+            "en": "Final-stress accents drop when adding -es: habitación → habitaciones. A few gain one: joven → jóvenes. Stress stays on the same syllable."
+          }
+        },
+        {
+          "heading": {
+            "vi": "Từ không đổi",
+            "en": "Words that don't change"
+          },
+          "body": {
+            "vi": "Từ nhiều âm tiết tận cùng -s mà âm cuối không nhấn giữ nguyên, chỉ đổi mạo từ: el lunes → los lunes, el paraguas → los paraguas, la crisis → las crisis.",
+            "en": "Multi-syllable words ending in unstressed -s stay the same: el lunes → los lunes, el paraguas → los paraguas."
+          }
+        },
+        {
+          "heading": {
+            "vi": "Dạng giống đực cho nhóm hỗn hợp",
+            "en": "Masculine for mixed groups"
+          },
+          "body": {
+            "vi": "los padres = bố và mẹ; los hermanos = anh chị em; los hijos = các con (cả trai lẫn gái); los abuelos = ông bà.",
+            "en": "los padres = parents; los hermanos = siblings; los hijos = children; los abuelos = grandparents."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "los profesors",
+          "right": "los profesores",
+          "why": {
+            "vi": "Sau phụ âm thêm -es.",
+            "en": "Add -es after a consonant."
+          }
+        },
+        {
+          "wrong": "las habitacións",
+          "right": "las habitaciones",
+          "why": {
+            "vi": "-ción → -ciones, bỏ dấu.",
+            "en": "-ción → -ciones, accent drops."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Đọc to dạng số nhiều: nếu khó đọc thì có lẽ thiếu e. profesors khó đọc, profesores dễ đọc.",
+        "en": "Say it aloud: if it's hard to pronounce, you probably need -es."
+      }
     }
   ],
   "readings": [

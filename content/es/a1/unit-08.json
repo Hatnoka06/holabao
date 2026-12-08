@@ -1080,7 +1080,71 @@
           "en": "How much is this shirt?"
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "cuesta hay cuestan",
+            "en": "cuesta or cuestan"
+          },
+          "body": {
+            "vi": "costar (có giá) đổi o → ue. Động từ hợp với MÓN HÀNG (không phải người hỏi): một món → cuesta, nhiều món → cuestan.",
+            "en": "costar (o → ue) agrees with the ITEM: one item → cuesta, several → cuestan."
+          },
+          "table": {
+            "head": [
+              "Hỏi",
+              "Đáp"
+            ],
+            "rows": [
+              [
+                "¿Cuánto cuesta esta camisa?",
+                "Cuesta veinte euros."
+              ],
+              [
+                "¿Cuánto cuestan estos zapatos?",
+                "Cuestan cincuenta euros."
+              ],
+              [
+                "¿Cuánto es? (tổng tiền)",
+                "Son treinta euros."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Một số từ số nhiều sẵn",
+            "en": "Words that are always plural"
+          },
+          "body": {
+            "vi": "Một số món tiếng Tây Ban Nha hay nói ở số nhiều: los pantalones, las gafas, los vaqueros. Vì vậy hỏi ¿Cuánto cuestan las gafas?",
+            "en": "Some items are usually plural: los pantalones, las gafas → ¿Cuánto cuestan las gafas?"
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "¿Cuánto cuesta los zapatos?",
+          "right": "¿Cuánto cuestan los zapatos?",
+          "why": {
+            "vi": "zapatos số nhiều → cuestan.",
+            "en": "zapatos is plural → cuestan."
+          }
+        },
+        {
+          "wrong": "¿Cuánto costa?",
+          "right": "¿Cuánto cuesta?",
+          "why": {
+            "vi": "costar đổi o → ue.",
+            "en": "costar changes o → ue."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Giá dùng số đếm: 1 euro → un euro, 21 euros → veintiún euros (uno rút thành un trước danh từ).",
+        "en": "1 euro → un euro; 21 → veintiún euros."
+      }
     },
     {
       "id": "es.a1.g.demostrativos",
@@ -1143,7 +1207,83 @@
           "en": "I want to buy this shoe."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Này, đó, kia",
+            "en": "This, that, that over there"
+          },
+          "body": {
+            "vi": "Tiếng Tây Ban Nha có ba mức khoảng cách, và mỗi từ đổi theo giống, số của danh từ.",
+            "en": "Three distances, each agreeing in gender and number."
+          },
+          "table": {
+            "head": [
+              "",
+              "đực ít",
+              "cái ít",
+              "đực nhiều",
+              "cái nhiều"
+            ],
+            "rows": [
+              [
+                "này (gần tôi)",
+                "este",
+                "esta",
+                "estos",
+                "estas"
+              ],
+              [
+                "đó (gần bạn)",
+                "ese",
+                "esa",
+                "esos",
+                "esas"
+              ],
+              [
+                "kia (xa cả hai)",
+                "aquel",
+                "aquella",
+                "aquellos",
+                "aquellas"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Đứng một mình",
+            "en": "Standing alone"
+          },
+          "body": {
+            "vi": "Khi đã rõ đang nói về món gì, có thể bỏ danh từ: ¿Qué camisa quieres? — Esta. (Cái này.)\nKhi chưa biết là gì thì dùng dạng trung tính esto, eso, aquello: ¿Qué es esto?",
+            "en": "Drop the noun when clear: ¿Qué camisa quieres? — Esta. Unknown thing: esto, eso, aquello: ¿Qué es esto?"
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "esto libro",
+          "right": "este libro",
+          "why": {
+            "vi": "Trước danh từ giống đực dùng este; esto chỉ đứng một mình.",
+            "en": "este before a masculine noun; esto stands alone."
+          }
+        },
+        {
+          "wrong": "este camisa",
+          "right": "esta camisa",
+          "why": {
+            "vi": "camisa giống cái → esta.",
+            "en": "camisa is feminine → esta."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Mẹo khoảng cách: este – aquí (đây), ese – ahí (đó), aquel – allí (kia).",
+        "en": "este – aquí, ese – ahí, aquel – allí."
+      }
     },
     {
       "id": "es.a1.g.colores",
@@ -1205,7 +1345,85 @@
           "en": "The white trousers are cheap."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Màu là tính từ",
+            "en": "Colours are adjectives"
+          },
+          "body": {
+            "vi": "Màu đứng sau danh từ và đổi theo giống, số giống mọi tính từ.",
+            "en": "Colours follow the noun and agree like any adjective."
+          },
+          "table": {
+            "head": [
+              "Kiểu",
+              "đực",
+              "cái",
+              "số nhiều"
+            ],
+            "rows": [
+              [
+                "-o",
+                "rojo, blanco, negro, amarillo",
+                "roja, blanca, negra, amarilla",
+                "rojos, rojas…"
+              ],
+              [
+                "-e",
+                "verde",
+                "verde",
+                "verdes"
+              ],
+              [
+                "phụ âm",
+                "azul, gris, marrón",
+                "azul, gris, marrón",
+                "azules, grises, marrones"
+              ],
+              [
+                "từ gốc danh từ (không đổi)",
+                "rosa, naranja",
+                "rosa, naranja",
+                "rosa (thường giữ nguyên)"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Số từ 20 đến 100",
+            "en": "Numbers 20–100"
+          },
+          "body": {
+            "vi": "21–29 viết liền: veintiuno, veintidós, veintitrés. Từ 31 trở đi viết rời với y: treinta y uno, cuarenta y cinco. Chục: treinta (30), cuarenta (40), cincuenta (50), sesenta (60), setenta (70), ochenta (80), noventa (90), cien (100).",
+            "en": "21–29 in one word: veintiuno… From 31, separate with y: treinta y uno. Tens: treinta… noventa, cien."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "una camisa rojo",
+          "right": "una camisa roja",
+          "why": {
+            "vi": "camisa giống cái → roja.",
+            "en": "camisa is feminine → roja."
+          }
+        },
+        {
+          "wrong": "treintaiuno",
+          "right": "treinta y uno",
+          "why": {
+            "vi": "Từ 31 viết rời bằng y.",
+            "en": "From 31, write the numbers separately with y."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Hỏi màu: ¿De qué color es? — Es azul.",
+        "en": "Ask: ¿De qué color es? — Es azul."
+      }
     }
   ],
   "readings": [

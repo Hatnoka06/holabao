@@ -1066,7 +1066,87 @@
           "en": "It's very sunny in summer."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "hace + danh từ thời tiết",
+            "en": "hace + weather noun"
+          },
+          "body": {
+            "vi": "hace là dạng của hacer (làm). Thời tiết được nói như \"trời làm nóng\":",
+            "en": "hace (from hacer) + noun:"
+          },
+          "table": {
+            "head": [
+              "Câu",
+              "Nghĩa"
+            ],
+            "rows": [
+              [
+                "Hace calor.",
+                "Trời nóng."
+              ],
+              [
+                "Hace frío.",
+                "Trời lạnh."
+              ],
+              [
+                "Hace sol.",
+                "Trời nắng."
+              ],
+              [
+                "Hace viento.",
+                "Trời có gió."
+              ],
+              [
+                "Hace buen tiempo.",
+                "Thời tiết đẹp."
+              ],
+              [
+                "Hace mal tiempo.",
+                "Thời tiết xấu."
+              ],
+              [
+                "¿Qué tiempo hace?",
+                "Thời tiết thế nào?"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "mucho, không dùng muy",
+            "en": "mucho, not muy"
+          },
+          "body": {
+            "vi": "calor, frío là danh từ, nên \"rất nóng\" là mucho calor (nhiều cái nóng), không nói muy calor. Ít: un poco de frío.\nVới người thì dùng tener: Tengo frío (tôi thấy lạnh). Với đồ vật dùng estar: La sopa está fría.",
+            "en": "calor, frío are nouns: mucho calor, not muy calor. People: Tengo frío. Things: La sopa está fría."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Hace muy calor.",
+          "right": "Hace mucho calor.",
+          "why": {
+            "vi": "calor là danh từ → mucho.",
+            "en": "calor is a noun → mucho."
+          }
+        },
+        {
+          "wrong": "Estoy frío.",
+          "right": "Tengo frío.",
+          "why": {
+            "vi": "Người thấy lạnh dùng tener.",
+            "en": "Feeling cold uses tener."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Ba cách cho chữ \"lạnh\": trời → hace frío; người → tengo frío; đồ vật → está frío/fría.",
+        "en": "Weather: hace frío; person: tengo frío; object: está frío."
+      }
     },
     {
       "id": "es.a1.g.llueve-esta",
@@ -1129,7 +1209,80 @@
           "en": "It snows in Madrid in winter."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Động từ thời tiết riêng",
+            "en": "Weather verbs"
+          },
+          "body": {
+            "vi": "Mưa, tuyết có động từ riêng, chỉ dùng ngôi \"nó\" (ngôi ba số ít):\nllover → llueve (trời mưa), nevar → nieva (có tuyết). Không có chủ ngữ, không dùng hace.",
+            "en": "Rain and snow have their own verbs, only in the third person singular: llueve, nieva. No subject, no hace."
+          }
+        },
+        {
+          "heading": {
+            "vi": "estar, hay và nhiệt độ",
+            "en": "estar, hay and temperature"
+          },
+          "table": {
+            "head": [
+              "Mẫu",
+              "Ví dụ",
+              "Nghĩa"
+            ],
+            "rows": [
+              [
+                "está + tính từ",
+                "Está nublado.",
+                "Trời nhiều mây."
+              ],
+              [
+                "hay + danh từ",
+                "Hay niebla. Hay tormenta.",
+                "Có sương mù. Có bão."
+              ],
+              [
+                "estamos a + số + grados",
+                "Estamos a 30 grados.",
+                "Đang 30 độ."
+              ],
+              [
+                "la temperatura es de…",
+                "La temperatura es de 15 grados.",
+                "Nhiệt độ là 15 độ."
+              ]
+            ]
+          },
+          "body": {
+            "vi": "Đang mưa ngay lúc này: Está lloviendo (sẽ học thì tiếp diễn ở A2).",
+            "en": "Raining right now: Está lloviendo (A2)."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Hace lluvia.",
+          "right": "Llueve.",
+          "why": {
+            "vi": "Mưa dùng động từ llover.",
+            "en": "Rain uses the verb llover."
+          }
+        },
+        {
+          "wrong": "Es nublado.",
+          "right": "Está nublado.",
+          "why": {
+            "vi": "Trạng thái trời lúc này → estar.",
+            "en": "Current sky state → estar."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "llueve, nieva đều đổi gốc (o → ue, e → ie) giống volver, querer.",
+        "en": "llueve, nieva follow the o → ue and e → ie changes."
+      }
     },
     {
       "id": "es.a1.g.estaciones",
@@ -1191,7 +1344,51 @@
           "en": "My favourite season is autumn."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Bốn mùa",
+            "en": "The four seasons"
+          },
+          "body": {
+            "vi": "la primavera (xuân), el verano (hạ), el otoño (thu), el invierno (đông). Vào mùa nào: en + mùa, không cần mạo từ: En verano hace calor.",
+            "en": "la primavera, el verano, el otoño, el invierno. In a season: en + season, no article."
+          }
+        },
+        {
+          "heading": {
+            "vi": "Nêu lý do và ý kiến",
+            "en": "Reasons and opinions"
+          },
+          "body": {
+            "vi": "porque + câu = vì…: Me gusta el invierno porque hay nieve.\nCreo que + câu = tôi nghĩ rằng…: Creo que el otoño es la mejor estación.\nChú ý: porque viết liền, không dấu (khác ¿por qué? dùng để hỏi).",
+            "en": "porque + clause = because. Creo que + clause = I think that. porque is one word without accent (unlike ¿por qué?)."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Me gusta verano.",
+          "right": "Me gusta el verano.",
+          "why": {
+            "vi": "Sau gustar, danh từ chỉ thứ được thích cần mạo từ.",
+            "en": "After gustar the thing liked needs an article."
+          }
+        },
+        {
+          "wrong": "Me gusta porqué hace sol.",
+          "right": "Me gusta porque hace sol.",
+          "why": {
+            "vi": "\"Vì\" viết porque, không dấu.",
+            "en": "\"Because\" is porque, no accent."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Ở Nam bán cầu (Argentina, Chile) mùa ngược lại: tháng Mười Hai là mùa hè.",
+        "en": "In the southern hemisphere seasons are reversed."
+      }
     }
   ],
   "readings": [

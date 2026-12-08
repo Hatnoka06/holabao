@@ -1179,7 +1179,108 @@
           "en": "I don't like football."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "gustar hoạt động ngược",
+            "en": "gustar works backwards"
+          },
+          "body": {
+            "vi": "Tiếng Việt: \"Tôi thích âm nhạc\" (tôi là chủ ngữ). Tiếng Tây Ban Nha: Me gusta la música = \"Âm nhạc làm tôi thích\". Thứ được thích là chủ ngữ, nên động từ hợp với THỨ ĐÓ:\n• một thứ hoặc động từ → gusta\n• nhiều thứ → gustan",
+            "en": "Me gusta la música = \"music pleases me\". The thing liked is the subject, so the verb agrees with it: gusta (one thing / verbs), gustan (several things)."
+          }
+        },
+        {
+          "heading": {
+            "vi": "Ai thích: đại từ phía trước",
+            "en": "Who likes: the pronoun in front"
+          },
+          "table": {
+            "head": [
+              "Ai thích",
+              "Đại từ",
+              "Ví dụ"
+            ],
+            "rows": [
+              [
+                "(a mí) tôi",
+                "me",
+                "Me gusta bailar."
+              ],
+              [
+                "(a ti) bạn",
+                "te",
+                "¿Te gustan los gatos?"
+              ],
+              [
+                "(a él / ella / usted)",
+                "le",
+                "A Ana le gusta el té."
+              ],
+              [
+                "(a nosotros)",
+                "nos",
+                "Nos gusta el fútbol."
+              ],
+              [
+                "(a vosotros)",
+                "os",
+                "¿Os gusta Madrid?"
+              ],
+              [
+                "(a ellos / ustedes)",
+                "les",
+                "Les gustan las películas."
+              ]
+            ]
+          },
+          "body": {
+            "vi": "Phần a mí, a ti, a Ana trong ngoặc dùng để nhấn mạnh hoặc nói rõ là ai; đại từ me, te, le thì bắt buộc.",
+            "en": "a mí, a ti, a Ana add emphasis or clarity; the pronoun me, te, le is required."
+          }
+        },
+        {
+          "heading": {
+            "vi": "Phủ định và mức độ",
+            "en": "Negative and degrees"
+          },
+          "body": {
+            "vi": "No đứng trước đại từ: No me gusta el café.\nThích lắm: Me gusta mucho. Rất rất thích: Me encanta (encantar chia giống gustar: me encantan los perros).",
+            "en": "No goes before the pronoun: No me gusta. Love it: Me encanta / me encantan."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Yo gusto la música.",
+          "right": "Me gusta la música.",
+          "why": {
+            "vi": "gustar không dùng kiểu \"tôi thích\" trực tiếp.",
+            "en": "gustar doesn't take \"I\" as the subject."
+          }
+        },
+        {
+          "wrong": "Me gusta los perros.",
+          "right": "Me gustan los perros.",
+          "why": {
+            "vi": "perros số nhiều → gustan.",
+            "en": "perros is plural → gustan."
+          }
+        },
+        {
+          "wrong": "A Ana gusta bailar.",
+          "right": "A Ana le gusta bailar.",
+          "why": {
+            "vi": "Phải có le dù đã có a Ana.",
+            "en": "le is required even with a Ana."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Đếm thứ được thích chứ không đếm người thích: Me gustan las fresas (nhiều quả dâu), dù chỉ có một \"tôi\".",
+        "en": "Count the things liked, not the people who like them."
+      }
     },
     {
       "id": "es.a1.g.tambien-tampoco",
@@ -1241,7 +1342,80 @@
           "en": "I like travelling too."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Đồng ý và không đồng ý",
+            "en": "Agreeing and disagreeing"
+          },
+          "body": {
+            "vi": "Chọn câu trả lời theo câu người kia nói là khẳng định hay phủ định.",
+            "en": "Choose by whether the other person spoke positively or negatively."
+          },
+          "table": {
+            "head": [
+              "Người kia nói",
+              "Bạn cũng vậy",
+              "Bạn khác"
+            ],
+            "rows": [
+              [
+                "Me gusta el té. (+)",
+                "A mí también.",
+                "A mí no."
+              ],
+              [
+                "No me gusta el té. (−)",
+                "A mí tampoco.",
+                "A mí sí."
+              ],
+              [
+                "Tengo un perro. (+)",
+                "Yo también.",
+                "Yo no."
+              ],
+              [
+                "No tengo coche. (−)",
+                "Yo tampoco.",
+                "Yo sí."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "A mí hay Yo?",
+            "en": "A mí or Yo?"
+          },
+          "body": {
+            "vi": "Với gustar, encantar (động từ \"ngược\") đáp bằng a mí, a ti. Với động từ thường (tener, ir, hablar) đáp bằng yo, tú.",
+            "en": "With gustar-type verbs answer a mí; with normal verbs answer yo."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "No me gusta. — A mí también no.",
+          "right": "A mí tampoco.",
+          "why": {
+            "vi": "Đồng ý với câu phủ định dùng tampoco.",
+            "en": "Agreeing with a negative uses tampoco."
+          }
+        },
+        {
+          "wrong": "Me gusta bailar. — Yo también.",
+          "right": "A mí también.",
+          "why": {
+            "vi": "gustar đáp bằng a mí.",
+            "en": "gustar takes a mí."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "también = \"cũng vậy\" cho câu có; tampoco = \"cũng không\" cho câu không.",
+        "en": "también for positives, tampoco for negatives."
+      }
     },
     {
       "id": "es.a1.g.jugar-hacer",
@@ -1305,7 +1479,80 @@
           "en": "What do you do at the weekend?"
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "jugar, hacer, tocar",
+            "en": "jugar, hacer, tocar"
+          },
+          "body": {
+            "vi": "Tiếng Việt chỉ có \"chơi\", tiếng Tây Ban Nha có ba động từ:",
+            "en": "Spanish splits \"play\" into three verbs:"
+          },
+          "table": {
+            "head": [
+              "Động từ",
+              "Dùng cho",
+              "Ví dụ"
+            ],
+            "rows": [
+              [
+                "jugar a",
+                "trò chơi, môn có đối thủ, bóng",
+                "Juego al fútbol. Juegan a los videojuegos."
+              ],
+              [
+                "hacer",
+                "thể thao nói chung, tập luyện",
+                "Hago deporte. Hago yoga."
+              ],
+              [
+                "tocar",
+                "nhạc cụ",
+                "Toco la guitarra."
+              ],
+              [
+                "practicar",
+                "luyện một môn",
+                "Practico natación."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "jugar đổi u → ue, hacer có yo bất quy tắc",
+            "en": "jugar u → ue; hacer irregular yo"
+          },
+          "body": {
+            "vi": "jugar: juego, juegas, juega, jugamos, jugáis, juegan.\nhacer: hago, haces, hace, hacemos, hacéis, hacen. Hỏi ai đó làm gì: ¿Qué haces los fines de semana?",
+            "en": "jugar: juego… jugamos. hacer: hago, haces… ¿Qué haces los fines de semana?"
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Juego el fútbol.",
+          "right": "Juego al fútbol.",
+          "why": {
+            "vi": "jugar a + el = al fútbol (ở Tây Ban Nha).",
+            "en": "In Spain: jugar a + el = al fútbol."
+          }
+        },
+        {
+          "wrong": "Juego la guitarra.",
+          "right": "Toco la guitarra.",
+          "why": {
+            "vi": "Nhạc cụ dùng tocar.",
+            "en": "Instruments take tocar."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Ở Mỹ Latinh nhiều người nói juego fútbol (bỏ al); cả hai đều hiểu được, app dùng cách của Tây Ban Nha.",
+        "en": "Latin America often says juego fútbol; both are understood."
+      }
     }
   ],
   "readings": [

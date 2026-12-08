@@ -66,7 +66,7 @@ const exercise = z.discriminatedUnion('type', [
 const grammarSection = z.object({
   heading: both,
   body: both,
-  table: z.object({ head: z.array(text).min(2), rows: z.array(z.array(z.string())).min(1) }).optional(),
+  table: z.object({ head: z.array(z.string()).min(2), rows: z.array(z.array(z.string())).min(1) }).optional(),
   examples: z.array(sentence).optional(),
 })
 export const grammarPoint = z.object({

@@ -78,3 +78,10 @@
 - HSK 5 Unit 1–34 (06/12/2026): đủ 1.530/1.530 từ cấp 5 chuẩn 2026 (1.566 mục, gồm một số từ ngoài danh sách), mỗi Unit 3 điểm ngữ pháp + 1 bài đọc, needsReview. Pinyin câu ví dụ sinh tự động (pinyin-pro + danh sách HSK), chưa rà từng câu; pinyin từ nhiều âm đọc đã rà. Cảnh báo pinyin còn lại phần lớn là thanh nhẹ.
 - HSK 6 Unit 1–37 (06/12/2026): đủ 1684/1684 từ cấp 6 chuẩn 2026 (1686 mục trong HSK 6), mỗi Unit 3 điểm ngữ pháp + 1 bài đọc, needsReview. Câu ví dụ, bài đọc, bài tập tự viết. Pinyin câu sinh tự động, chưa rà từng câu; pinyin từ nhiều âm đọc đã rà. Cùng đợt sửa pinyin âm "nhi" ở HSK 5 (哪儿 → nǎr) và trợ từ 地 → de. Chưa có người biết tiếng Trung kiểm; HSK 7–9 chưa soạn.
 - Tiếng TBN C2 Unit 1–16 (06/12/2026): 509 từ, tích lũy A1–C2 = 5.090; mỗi Unit 3 điểm ngữ pháp + 1 bài đọc, needsReview. Danh sách từ tự chọn, chưa đối chiếu PCIC/DELE, chưa có người bản ngữ kiểm. Vốn từ C2 ít so với trình độ C2 thật. Cùng đợt sửa chia động từ sau ñ/ll (ciñó, destiñó, escabulló) ở nội dung cũ.
+
+## 2026-12-08: Ngữ pháp
+- ES A1: 38/38 bài có mục chi tiết, lỗi hay gặp, mẹo (needsReview vẫn true, chờ người bản ngữ xem).
+- Sửa giống: agua, hambre (A1), acta, asma (B2) là giống cái dùng "el".
+- A1 thêm otherForm cho 35 danh từ chỉ người.
+- Cần xem: tháng trong A1 Unit 9 đang ghi kèm "el" (el enero); tiếng TBN thường nói "en enero" không mạo từ.
+- Còn lại chưa viết chi tiết: ES A2–C2 (285 bài), ZH HSK1–6 (369 bài).

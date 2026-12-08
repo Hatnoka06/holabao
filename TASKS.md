@@ -165,3 +165,12 @@
 
 - [x] Sửa chấm sai khi gõ danh từ kèm mạo từ ("la clase" giờ đúng như "clase"); test trong logic.test.ts
 - [x] Tiếng đúng/sai (Web Audio tự tổng hợp, mở khóa âm thanh iOS ở lần chạm đầu); bật/tắt trong Cài đặt → giọng đọc; đi theo tài khoản (holabao.sound)
+
+## Ngữ pháp xem lại được (2026-12-08)
+- [x] Sổ tay ngữ pháp (`/grammar`, ô trong Luyện tập): mọi bài theo cấp → Unit, tìm kiếm, mục lục, nút Unit trước/sau
+- [x] Bài ngữ pháp có đề mục đánh số, bảng, ví dụ từng mục, Lỗi hay gặp (✗/✓), Mẹo nhớ (schema: sections, mistakes, tip — tùy chọn)
+- [x] Giống đực/cái cho từng danh từ (`src/lib/gender.ts`): lý do theo đuôi, ngoại lệ, số nhiều, el agua, dạng nam/nữ cho từ chỉ người (`otherForm`)
+- [x] Luyện "el hay la?" tự sinh từ danh từ mỗi Unit (trong luyện Ngữ pháp), phản hồi kèm lý do
+- [x] Viết chi tiết 38 bài ngữ pháp ES A1
+- [x] Rà soát 692 bài lý thuyết: sửa 4 lời giải thích, đổi công thức HSK5–6 sang tiếng Việt
+- [ ] Viết chi tiết ES A2 → C2 và ZH HSK1 → HSK6 (cùng khuôn sections / mistakes / tip)

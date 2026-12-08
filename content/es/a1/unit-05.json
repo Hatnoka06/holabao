@@ -1039,7 +1039,75 @@
           "en": "The bank is next to the hospital."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "hay: hỏi có hay không",
+            "en": "hay: does it exist?"
+          },
+          "body": {
+            "vi": "Khi chưa biết có hay không, hoặc nói lần đầu: hay + un / una / số / danh từ trơn.\n¿Hay un banco por aquí? (Quanh đây có ngân hàng không?)\nEn mi barrio hay dos parques.",
+            "en": "When you don't know whether it exists, or mention it for the first time: hay + un / una / number / bare noun."
+          }
+        },
+        {
+          "heading": {
+            "vi": "estar: hỏi một nơi cụ thể ở đâu",
+            "en": "estar: where is a known place?"
+          },
+          "body": {
+            "vi": "Khi đã biết chỗ đó tồn tại và muốn biết vị trí: el / la / tên riêng + está (số ít), están (số nhiều).\n¿Dónde está el banco? (Ngân hàng (cái mà ta đều biết) ở đâu?)\nEl museo está en la plaza. Las tiendas están cerca.",
+            "en": "When the place is known and you want its location: el / la / name + está / están."
+          },
+          "table": {
+            "head": [
+              "",
+              "hay",
+              "estar"
+            ],
+            "rows": [
+              [
+                "Đi với",
+                "un, una, số, mucho, danh từ trơn",
+                "el, la, los, las, mi, tên riêng"
+              ],
+              [
+                "Hỏi",
+                "Có không? Có bao nhiêu?",
+                "Ở đâu?"
+              ],
+              [
+                "Ví dụ",
+                "Hay una farmacia en la calle Mayor.",
+                "La farmacia está en la calle Mayor."
+              ]
+            ]
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "¿Dónde hay el museo?",
+          "right": "¿Dónde está el museo?",
+          "why": {
+            "vi": "Nơi cụ thể (el museo) → estar.",
+            "en": "A specific place (el museo) → estar."
+          }
+        },
+        {
+          "wrong": "Está un supermercado cerca.",
+          "right": "Hay un supermercado cerca.",
+          "why": {
+            "vi": "un + danh từ → hay.",
+            "en": "un + noun → hay."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Nhìn chữ đứng trước danh từ: un / una / số → hay; el / la → está.",
+        "en": "Look at the word before the noun: un/una/number → hay; el/la → está."
+      }
     },
     {
       "id": "es.a1.g.ir-a",
@@ -1116,7 +1184,100 @@
           "en": "I'm going to the university."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Bảng chia ir (đi)",
+            "en": "The forms of ir"
+          },
+          "body": {
+            "vi": "ir rất bất quy tắc, không giống nguyên mẫu chút nào.",
+            "en": "ir is very irregular."
+          },
+          "table": {
+            "head": [
+              "Ngôi",
+              "ir",
+              "Ví dụ"
+            ],
+            "rows": [
+              [
+                "yo",
+                "voy",
+                "Voy a la escuela."
+              ],
+              [
+                "tú",
+                "vas",
+                "¿Adónde vas?"
+              ],
+              [
+                "él / ella / usted",
+                "va",
+                "Va al parque."
+              ],
+              [
+                "nosotros",
+                "vamos",
+                "Vamos al cine."
+              ],
+              [
+                "vosotros",
+                "vais",
+                "¿Vais a la playa?"
+              ],
+              [
+                "ellos / ustedes",
+                "van",
+                "Van al mercado."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "a + el = al, de + el = del",
+            "en": "a + el = al, de + el = del"
+          },
+          "body": {
+            "vi": "Tiếng Tây Ban Nha bắt buộc gộp hai chữ khi a hoặc de gặp el. Chỉ el mới gộp; la, los, las không gộp.\nvoy a + el parque → voy al parque\nsoy de + el norte → soy del norte\nvoy a la plaza · vengo de los Estados Unidos",
+            "en": "a and de must merge with el. Only el merges: voy al parque, soy del norte, but voy a la plaza."
+          }
+        },
+        {
+          "heading": {
+            "vi": "Hỏi đi đâu",
+            "en": "Asking where to"
+          },
+          "body": {
+            "vi": "¿Adónde vas? (Bạn đi đâu?) = a + dónde viết liền. Trả lời: Voy a casa (về nhà: không cần mạo từ).",
+            "en": "¿Adónde vas? (a + dónde together). Voy a casa (home: no article)."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Voy a el cine.",
+          "right": "Voy al cine.",
+          "why": {
+            "vi": "a + el bắt buộc viết thành al.",
+            "en": "a + el must become al."
+          }
+        },
+        {
+          "wrong": "Voy al plaza.",
+          "right": "Voy a la plaza.",
+          "why": {
+            "vi": "plaza giống cái nên dùng a la, không gộp.",
+            "en": "plaza is feminine: a la, no merging."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Tên riêng có El (El Salvador) không gộp: voy a El Salvador.",
+        "en": "Names with a capital El don't merge: voy a El Salvador."
+      }
     },
     {
       "id": "es.a1.g.lugar",
@@ -1178,7 +1339,110 @@
           "en": "I live near the school."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Các cụm chỉ vị trí",
+            "en": "Location phrases"
+          },
+          "body": {
+            "vi": "Hầu hết đều kết thúc bằng de. Dùng sau estar: El banco está al lado del hotel.",
+            "en": "Most end in de. Use them after estar."
+          },
+          "table": {
+            "head": [
+              "Cụm",
+              "Nghĩa",
+              "Ví dụ"
+            ],
+            "rows": [
+              [
+                "cerca de",
+                "gần",
+                "Vivo cerca de la playa."
+              ],
+              [
+                "lejos de",
+                "xa",
+                "El aeropuerto está lejos del centro."
+              ],
+              [
+                "al lado de",
+                "bên cạnh",
+                "La farmacia está al lado del banco."
+              ],
+              [
+                "enfrente de",
+                "đối diện",
+                "El museo está enfrente de la iglesia."
+              ],
+              [
+                "detrás de",
+                "đằng sau",
+                "El jardín está detrás de la casa."
+              ],
+              [
+                "delante de",
+                "đằng trước",
+                "Hay un árbol delante de la puerta."
+              ],
+              [
+                "encima de / sobre",
+                "trên",
+                "El libro está encima de la mesa."
+              ],
+              [
+                "debajo de",
+                "dưới",
+                "El gato está debajo de la cama."
+              ],
+              [
+                "entre … y …",
+                "giữa",
+                "La tienda está entre el bar y el banco."
+              ],
+              [
+                "en",
+                "trong, ở",
+                "Las llaves están en el bolso."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Nhớ de + el = del",
+            "en": "Remember de + el = del"
+          },
+          "body": {
+            "vi": "al lado de + el hotel → al lado del hotel. Với la thì giữ nguyên: al lado de la farmacia.",
+            "en": "al lado de + el hotel → al lado del hotel; al lado de la farmacia stays."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Está cerca el parque.",
+          "right": "Está cerca del parque.",
+          "why": {
+            "vi": "cerca cần de, và de + el = del.",
+            "en": "cerca needs de, and de + el = del."
+          }
+        },
+        {
+          "wrong": "El gato es debajo de la mesa.",
+          "right": "El gato está debajo de la mesa.",
+          "why": {
+            "vi": "Vị trí dùng estar.",
+            "en": "Location uses estar."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Có hai cụm không cần de: en (trong, ở) và entre (giữa).",
+        "en": "Only en and entre need no de."
+      }
     }
   ],
   "readings": [

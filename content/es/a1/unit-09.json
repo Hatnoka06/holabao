@@ -1066,7 +1066,87 @@
           "en": "It's quarter past eight."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "es la una, son las…",
+            "en": "es la una, son las…"
+          },
+          "body": {
+            "vi": "Giờ dùng mạo từ giống cái (vì ngầm hiểu là la hora). Một giờ là số ít nên dùng es la una; từ hai giờ là số nhiều nên son las.",
+            "en": "Hours use a feminine article (la hora is implied). One o'clock is singular: es la una; from two: son las."
+          },
+          "table": {
+            "head": [
+              "Giờ",
+              "Cách nói"
+            ],
+            "rows": [
+              [
+                "1:00",
+                "Es la una."
+              ],
+              [
+                "2:00",
+                "Son las dos."
+              ],
+              [
+                "3:15",
+                "Son las tres y cuarto."
+              ],
+              [
+                "4:30",
+                "Son las cuatro y media."
+              ],
+              [
+                "5:45",
+                "Son las seis menos cuarto."
+              ],
+              [
+                "7:50",
+                "Son las ocho menos diez."
+              ],
+              [
+                "12:00 trưa",
+                "Es mediodía / Son las doce."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "y và menos",
+            "en": "y and menos"
+          },
+          "body": {
+            "vi": "Đến phút 30: giờ + y + phút (y cuarto = 15, y media = 30).\nSau phút 30: giờ SAU + menos + số phút còn thiếu (giống tiếng Việt \"kém\"): 5:45 = las seis menos cuarto (sáu giờ kém mười lăm).\nBuổi: de la mañana (sáng), de la tarde (chiều), de la noche (tối).",
+            "en": "Up to :30 → hour + y + minutes. After :30 → next hour + menos + minutes left. Add de la mañana / tarde / noche."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Son la una.",
+          "right": "Es la una.",
+          "why": {
+            "vi": "Một giờ là số ít.",
+            "en": "One o'clock is singular."
+          }
+        },
+        {
+          "wrong": "Es las tres.",
+          "right": "Son las tres.",
+          "why": {
+            "vi": "Từ hai giờ dùng son las.",
+            "en": "From two o'clock, son las."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Hỏi giờ: ¿Qué hora es? (luôn dùng es, dù trả lời là son).",
+        "en": "Ask ¿Qué hora es? (always es in the question)."
+      }
     },
     {
       "id": "es.a1.g.a-las",
@@ -1129,7 +1209,75 @@
           "en": "Class starts at nine."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Lúc mấy giờ: thêm a",
+            "en": "At what time: add a"
+          },
+          "body": {
+            "vi": "Nói một việc xảy ra lúc mấy giờ: động từ + a la una / a las + số.\nLa clase empieza a las nueve. Como a la una y media.",
+            "en": "When something happens: verb + a la una / a las + number."
+          },
+          "table": {
+            "head": [
+              "Câu",
+              "Nghĩa"
+            ],
+            "rows": [
+              [
+                "Son las ocho.",
+                "Bây giờ là 8 giờ."
+              ],
+              [
+                "Desayuno a las ocho.",
+                "Tôi ăn sáng lúc 8 giờ."
+              ],
+              [
+                "¿Qué hora es?",
+                "Mấy giờ rồi?"
+              ],
+              [
+                "¿A qué hora cenas?",
+                "Bạn ăn tối lúc mấy giờ?"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Từ… đến…",
+            "en": "From… to…"
+          },
+          "body": {
+            "vi": "de … a …: Trabajo de nueve a cinco. Hoặc desde las … hasta las …: La tienda abre desde las diez hasta las ocho.",
+            "en": "de … a …: Trabajo de nueve a cinco; or desde las … hasta las …"
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Me levanto las siete.",
+          "right": "Me levanto a las siete.",
+          "why": {
+            "vi": "Thiếu a thì không có nghĩa \"lúc\".",
+            "en": "Without a, there is no \"at\"."
+          }
+        },
+        {
+          "wrong": "¿Qué hora cenas?",
+          "right": "¿A qué hora cenas?",
+          "why": {
+            "vi": "Hỏi lúc mấy giờ cần A ở đầu.",
+            "en": "\"At what time\" needs A at the start."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "a = \"lúc\". Thấy chữ \"lúc\" trong tiếng Việt thì nhớ thêm a.",
+        "en": "a = \"at\"."
+      }
     },
     {
       "id": "es.a1.g.dias",
@@ -1192,7 +1340,87 @@
           "en": "I start work on Monday."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "el lunes và los lunes",
+            "en": "el lunes vs los lunes"
+          },
+          "body": {
+            "vi": "Không dùng giới từ trước thứ (không nói en lunes).\nel + thứ = một ngày cụ thể (thường là ngày gần nhất): El lunes tengo examen (thứ Hai này tôi có bài thi).\nlos + thứ = mọi thứ… trong tuần: Los lunes tengo clase de inglés (thứ Hai nào tôi cũng học tiếng Anh).",
+            "en": "No preposition before days. el lunes = one specific Monday; los lunes = every Monday."
+          },
+          "table": {
+            "head": [
+              "Thứ",
+              "Tiếng Tây Ban Nha"
+            ],
+            "rows": [
+              [
+                "Thứ Hai",
+                "lunes"
+              ],
+              [
+                "Thứ Ba",
+                "martes"
+              ],
+              [
+                "Thứ Tư",
+                "miércoles"
+              ],
+              [
+                "Thứ Năm",
+                "jueves"
+              ],
+              [
+                "Thứ Sáu",
+                "viernes"
+              ],
+              [
+                "Thứ Bảy",
+                "sábado"
+              ],
+              [
+                "Chủ nhật",
+                "domingo"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Hôm nay là thứ mấy",
+            "en": "What day is it"
+          },
+          "body": {
+            "vi": "Hoy es martes (không có mạo từ). Hỏi: ¿Qué día es hoy? Thứ và tháng viết thường. Thứ Hai đến thứ Sáu số nhiều giống số ít (los martes); sábados, domingos thêm -s.",
+            "en": "Hoy es martes (no article). Days and months are lowercase. Monday–Friday don't change in the plural; sábados, domingos add -s."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "En el lunes voy al cine.",
+          "right": "El lunes voy al cine.",
+          "why": {
+            "vi": "Không dùng en trước thứ.",
+            "en": "No en before days."
+          }
+        },
+        {
+          "wrong": "Hoy es el viernes.",
+          "right": "Hoy es viernes.",
+          "why": {
+            "vi": "Sau hoy es không cần mạo từ.",
+            "en": "No article after hoy es."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "el lunes = một lần; los lunes = lặp lại hằng tuần (số nhiều = nhiều lần).",
+        "en": "Singular = once; plural = every week."
+      }
     }
   ],
   "readings": [

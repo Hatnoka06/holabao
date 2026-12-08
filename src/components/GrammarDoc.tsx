@@ -29,10 +29,10 @@ export default function GrammarDoc({ point, lang, number }: { point: GrammarPoin
             <span className="num mr-2 text-text-muted">{number !== undefined ? `${number}.${i + 1}` : i + 1}</span>
             {section.heading[ui]}
           </h3>
-          {section.body[ui].split('\n').map((para, k) => <p key={k}>{para}</p>)}
+          <Body text={section.body[ui]} />
           {section.table && (
             <div className="-mx-1 overflow-x-auto px-1">
-              <table className="w-full min-w-max border-collapse text-left text-sm">
+              <table className="w-full border-collapse text-left text-sm [overflow-wrap:break-word]">
                 <thead>
                   <tr>{section.table.head.map((h) => <th key={h} className="border-b-2 border-line px-2 py-1.5 font-bold">{h}</th>)}</tr>
                 </thead>
@@ -98,5 +98,30 @@ export function GrammarToc({ points }: { points: GrammarPoint[] }) {
         ))}
       </ol>
     </nav>
+  )
+}
+
+/** Lời giảng: mỗi dòng một đoạn; các dòng bắt đầu bằng "•" hoặc "1." gom thành danh sách */
+function Body({ text }: { text: string }) {
+  const blocks: { list?: 'ul' | 'ol'; lines: string[] }[] = []
+  for (const line of text.split('\n')) {
+    const bullet = /^•\s*/.test(line) ? 'ul' : /^\d+\.\s/.test(line) ? 'ol' : undefined
+    const clean = line.replace(/^•\s*/, '').replace(/^\d+\.\s/, '')
+    const last = blocks[blocks.length - 1]
+    if (bullet && last?.list === bullet) last.lines.push(clean)
+    else blocks.push({ list: bullet, lines: [clean] })
+  }
+  return (
+    <>
+      {blocks.map((b, i) =>
+        b.list === 'ul' ? (
+          <ul key={i} className="flex list-disc flex-col gap-1 pl-6 marker:text-accent">{b.lines.map((l, k) => <li key={k}>{l}</li>)}</ul>
+        ) : b.list === 'ol' ? (
+          <ol key={i} className="flex list-decimal flex-col gap-1 pl-6 marker:font-bold marker:text-accent">{b.lines.map((l, k) => <li key={k}>{l}</li>)}</ol>
+        ) : (
+          <p key={i}>{b.lines[0]}</p>
+        ),
+      )}
+    </>
   )
 }

@@ -1108,7 +1108,90 @@
           "en": "I'm going to book a hotel."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Công thức tương lai gần",
+            "en": "The near future"
+          },
+          "body": {
+            "vi": "ir (chia) + a + động từ nguyên mẫu. Chỉ chia ir, động từ sau giữ nguyên.\nVoy a estudiar. (Tôi sẽ học.)\n¿Qué vas a hacer mañana? (Mai bạn định làm gì?)",
+            "en": "ir (conjugated) + a + infinitive. Only ir changes."
+          },
+          "table": {
+            "head": [
+              "Ngôi",
+              "ir + a",
+              "Ví dụ"
+            ],
+            "rows": [
+              [
+                "yo",
+                "voy a",
+                "Voy a viajar a Perú."
+              ],
+              [
+                "tú",
+                "vas a",
+                "¿Vas a venir?"
+              ],
+              [
+                "él / ella",
+                "va a",
+                "Va a llover."
+              ],
+              [
+                "nosotros",
+                "vamos a",
+                "Vamos a comer fuera."
+              ],
+              [
+                "vosotros",
+                "vais a",
+                "¿Vais a estudiar?"
+              ],
+              [
+                "ellos",
+                "van a",
+                "Van a comprar un coche."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Mốc thời gian đi kèm",
+            "en": "Time words"
+          },
+          "body": {
+            "vi": "mañana (ngày mai), esta tarde (chiều nay), esta noche (tối nay), el fin de semana (cuối tuần), la semana que viene (tuần sau). Phủ định: No voy a salir esta noche.",
+            "en": "mañana, esta tarde, esta noche, el fin de semana, la semana que viene. Negative: No voy a salir."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Voy a viajo.",
+          "right": "Voy a viajar.",
+          "why": {
+            "vi": "Sau a dùng động từ nguyên mẫu.",
+            "en": "After a, use the infinitive."
+          }
+        },
+        {
+          "wrong": "Voy viajar.",
+          "right": "Voy a viajar.",
+          "why": {
+            "vi": "Không được bỏ a.",
+            "en": "Don't drop the a."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Vamos a + động từ còn có nghĩa \"Chúng ta cùng… nhé!\": ¡Vamos a bailar!",
+        "en": "Vamos a + verb also means \"Let's…!\""
+      }
     },
     {
       "id": "es.a1.g.planes",
@@ -1170,7 +1253,83 @@
           "en": "I want to travel by plane."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "pensar và querer + động từ",
+            "en": "pensar and querer + verb"
+          },
+          "body": {
+            "vi": "pensar + nguyên mẫu = định làm (đã có kế hoạch): Pienso estudiar en España.\nquerer + nguyên mẫu = muốn làm (mong muốn): Quiero aprender chino.\nCả hai đổi e → ie: pienso, piensas, piensa, pensamos, pensáis, piensan.",
+            "en": "pensar + infinitive = plan to; querer + infinitive = want to. Both e → ie."
+          }
+        },
+        {
+          "heading": {
+            "vi": "Mốc thời gian tương lai",
+            "en": "Future time markers"
+          },
+          "table": {
+            "head": [
+              "Cụm",
+              "Nghĩa"
+            ],
+            "rows": [
+              [
+                "mañana",
+                "ngày mai"
+              ],
+              [
+                "pasado mañana",
+                "ngày kia"
+              ],
+              [
+                "el próximo mes / año",
+                "tháng sau / năm sau"
+              ],
+              [
+                "el mes que viene",
+                "tháng tới"
+              ],
+              [
+                "el año que viene",
+                "năm tới"
+              ],
+              [
+                "dentro de dos semanas",
+                "hai tuần nữa"
+              ]
+            ]
+          },
+          "body": {
+            "vi": "próximo đổi giống theo danh từ: la próxima semana.",
+            "en": "próximo agrees: la próxima semana."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Penso viajar.",
+          "right": "Pienso viajar.",
+          "why": {
+            "vi": "pensar đổi e → ie.",
+            "en": "pensar changes e → ie."
+          }
+        },
+        {
+          "wrong": "el próximo semana",
+          "right": "la próxima semana",
+          "why": {
+            "vi": "semana giống cái.",
+            "en": "semana is feminine."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Ba mức chắc chắn: quiero (muốn) < pienso (định) < voy a (sẽ).",
+        "en": "quiero < pienso < voy a, from wish to plan."
+      }
     },
     {
       "id": "es.a1.g.por-que",
@@ -1233,7 +1392,75 @@
           "en": "I'm going by train because it's cheap."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Bốn chữ dễ nhầm",
+            "en": "Four look-alikes"
+          },
+          "table": {
+            "head": [
+              "Dạng",
+              "Nghĩa",
+              "Ví dụ"
+            ],
+            "rows": [
+              [
+                "¿por qué?",
+                "tại sao (hỏi)",
+                "¿Por qué estudias español?"
+              ],
+              [
+                "porque",
+                "vì (trả lời)",
+                "Porque quiero viajar."
+              ],
+              [
+                "el porqué",
+                "lý do (danh từ)",
+                "No sé el porqué."
+              ]
+            ]
+          },
+          "body": {
+            "vi": "Câu hỏi: hai chữ, có dấu. Câu trả lời: một chữ, không dấu.",
+            "en": "Question: two words with accent. Answer: one word, no accent."
+          }
+        },
+        {
+          "heading": {
+            "vi": "Đi bằng phương tiện gì",
+            "en": "Means of transport"
+          },
+          "body": {
+            "vi": "en + phương tiện, không có mạo từ: en avión, en tren, en coche, en autobús, en bicicleta. Riêng đi bộ: a pie (hoặc andando).",
+            "en": "en + transport, no article: en avión, en tren. On foot: a pie."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "¿Porque vas a Madrid?",
+          "right": "¿Por qué vas a Madrid?",
+          "why": {
+            "vi": "Câu hỏi tại sao viết tách và có dấu.",
+            "en": "\"Why\" is two words with accent."
+          }
+        },
+        {
+          "wrong": "Voy en pie.",
+          "right": "Voy a pie.",
+          "why": {
+            "vi": "Đi bộ là a pie.",
+            "en": "On foot is a pie."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "¿por qué? có dấu chấm hỏi thì cũng có dấu sắc; porque không có dấu chấm hỏi thì cũng không có dấu sắc.",
+        "en": "Question mark → accent; no question mark → no accent."
+      }
     }
   ],
   "readings": [

@@ -128,7 +128,8 @@
       "bridge": {
         "vi": "Nữ bác sĩ: la médica. Nói nghề sau ser thì không cần mạo từ.",
         "en": "Female: la médica. No article after ser."
-      }
+      },
+      "otherForm": "la médica"
     },
     {
       "id": "es.a1.vietnamita",
@@ -627,7 +628,8 @@
         }
       ],
       "needsReview": true,
-      "article": "el"
+      "article": "el",
+      "otherForm": "la enfermera"
     },
     {
       "id": "es.a1.ingeniero",
@@ -645,7 +647,8 @@
         }
       ],
       "needsReview": true,
-      "article": "el"
+      "article": "el",
+      "otherForm": "la ingeniera"
     },
     {
       "id": "es.a1.abogado",
@@ -663,7 +666,8 @@
         }
       ],
       "needsReview": true,
-      "article": "el"
+      "article": "el",
+      "otherForm": "la abogada"
     },
     {
       "id": "es.a1.cocinero",
@@ -681,7 +685,8 @@
         }
       ],
       "needsReview": true,
-      "article": "el"
+      "article": "el",
+      "otherForm": "la cocinera"
     },
     {
       "id": "es.a1.dependiente",
@@ -700,7 +705,8 @@
       ],
       "needsReview": true,
       "article": "el",
-      "gender": "m"
+      "gender": "m",
+      "otherForm": "la dependienta"
     },
     {
       "id": "es.a1.empresa",
@@ -1051,7 +1057,107 @@
           "en": "Lan is Vietnamese."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Quốc tịch là tính từ",
+            "en": "Nationalities are adjectives"
+          },
+          "body": {
+            "vi": "Tiếng Việt nói \"người Tây Ban Nha\" cho cả nam lẫn nữ. Tiếng Tây Ban Nha dùng tính từ, nên phải đổi theo giới tính và số lượng của người được nói tới.",
+            "en": "Vietnamese says \"người Tây Ban Nha\" for everyone. Spanish uses an adjective that agrees with the person's sex and number."
+          },
+          "table": {
+            "head": [
+              "Kiểu",
+              "Nam",
+              "Nữ",
+              "Số nhiều"
+            ],
+            "rows": [
+              [
+                "-o → -a",
+                "chino",
+                "china",
+                "chinos / chinas"
+              ],
+              [
+                "phụ âm → + -a",
+                "español",
+                "española",
+                "españoles / españolas"
+              ],
+              [
+                "-és → -esa",
+                "inglés",
+                "inglesa",
+                "ingleses / inglesas"
+              ],
+              [
+                "-a, -e, -í: không đổi",
+                "vietnamita",
+                "vietnamita",
+                "vietnamitas"
+              ],
+              [
+                "",
+                "canadiense",
+                "canadiense",
+                "canadienses"
+              ],
+              [
+                "",
+                "marroquí",
+                "marroquí",
+                "marroquíes"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Chú ý dấu và chữ viết thường",
+            "en": "Accents and lowercase"
+          },
+          "body": {
+            "vi": "inglés, francés, japonés có dấu ở dạng nam, nhưng dạng nữ và số nhiều bỏ dấu: inglesa, ingleses (vì trọng âm tự rơi đúng chỗ). Quốc tịch và tên ngôn ngữ viết thường: soy vietnamita, hablo español. Tên nước vẫn viết hoa: Vietnam, España.",
+            "en": "inglés, francés, japonés lose the accent in other forms: inglesa, ingleses. Nationalities and languages are lowercase: soy vietnamita, hablo español. Countries are capitalised: Vietnam, España."
+          }
+        },
+        {
+          "heading": {
+            "vi": "Hai cách nói quê quán",
+            "en": "Two ways to say where you're from"
+          },
+          "body": {
+            "vi": "Soy vietnamita (tôi là người Việt, dùng tính từ) và Soy de Vietnam (tôi đến từ Việt Nam, dùng de + tên nước). Cả hai đều đúng. Hỏi: ¿De dónde eres?",
+            "en": "Soy vietnamita (adjective) and Soy de Vietnam (de + country) are both correct. Ask: ¿De dónde eres?"
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Ella es español.",
+          "right": "Ella es española.",
+          "why": {
+            "vi": "Người nữ dùng dạng giống cái.",
+            "en": "A woman takes the feminine form."
+          }
+        },
+        {
+          "wrong": "Soy Vietnamita.",
+          "right": "Soy vietnamita.",
+          "why": {
+            "vi": "Quốc tịch viết thường.",
+            "en": "Nationalities are lowercase."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Quốc tịch tận cùng -a hay -e (vietnamita, belga, estadounidense) dùng chung cho nam và nữ, chỉ cần thêm -s khi số nhiều.",
+        "en": "Nationalities in -a or -e are the same for both sexes; just add -s for plural."
+      }
     },
     {
       "id": "es.a1.g.presente",
@@ -1115,7 +1221,107 @@
           "en": "Pablo lives in Spain."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Ba bước chia động từ",
+            "en": "Three steps to conjugate"
+          },
+          "body": {
+            "vi": "1. Lấy động từ nguyên mẫu: trabajar.\n2. Bỏ đuôi -ar / -er / -ir để có gốc: trabaj-.\n3. Gắn đuôi theo người làm: trabajo (tôi làm), trabajas (bạn làm).",
+            "en": "1. Take the infinitive: trabajar.\n2. Remove -ar / -er / -ir to get the stem: trabaj-.\n3. Add the ending for the person: trabajo, trabajas."
+          }
+        },
+        {
+          "heading": {
+            "vi": "Bảng đuôi ba nhóm",
+            "en": "Endings for the three groups"
+          },
+          "body": {
+            "vi": "-er và -ir giống nhau, chỉ khác ở nosotros và vosotros.",
+            "en": "-er and -ir match except nosotros and vosotros."
+          },
+          "table": {
+            "head": [
+              "Ngôi",
+              "-ar: hablar",
+              "-er: comer",
+              "-ir: vivir"
+            ],
+            "rows": [
+              [
+                "yo",
+                "hablo",
+                "como",
+                "vivo"
+              ],
+              [
+                "tú",
+                "hablas",
+                "comes",
+                "vives"
+              ],
+              [
+                "él / ella / usted",
+                "habla",
+                "come",
+                "vive"
+              ],
+              [
+                "nosotros",
+                "hablamos",
+                "comemos",
+                "vivimos"
+              ],
+              [
+                "vosotros",
+                "habláis",
+                "coméis",
+                "vivís"
+              ],
+              [
+                "ellos / ustedes",
+                "hablan",
+                "comen",
+                "viven"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Thì hiện tại dùng khi nào",
+            "en": "What the present tense covers"
+          },
+          "body": {
+            "vi": "Một thì hiện tại dùng cho cả \"tôi làm việc ở…\" (sự thật), \"tôi thường…\" (thói quen) và nhiều khi \"tôi đang…\": Trabajo en un banco. Vivo en Hanói.",
+            "en": "One present tense covers facts, habits and often \"I'm doing\": Trabajo en un banco. Vivo en Hanói."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Yo trabajar en una oficina.",
+          "right": "(Yo) trabajo en una oficina.",
+          "why": {
+            "vi": "Phải chia động từ, không để nguyên mẫu.",
+            "en": "Conjugate the verb; don't leave the infinitive."
+          }
+        },
+        {
+          "wrong": "Nosotros vivemos aquí.",
+          "right": "Nosotros vivimos aquí.",
+          "why": {
+            "vi": "Động từ -ir: nosotros đuôi -imos.",
+            "en": "-ir verbs: nosotros ends in -imos."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Đuôi của tôi gần như luôn là -o; đuôi của bạn luôn có -s; đuôi của họ luôn có -n. Ba chữ cái này giúp nhận ra ai đang làm.",
+        "en": "yo ends in -o, tú has -s, ellos has -n: three letters tell you who acts."
+      }
     },
     {
       "id": "es.a1.g.edad",
@@ -1179,7 +1385,90 @@
           "en": "I have five friends."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Nói tuổi bằng tener",
+            "en": "Age with tener"
+          },
+          "body": {
+            "vi": "Người Tây Ban Nha \"có\" tuổi: Tengo veinte años = tôi có hai mươi năm (tôi 20 tuổi). tener là động từ bất quy tắc, cần thuộc lòng.",
+            "en": "In Spanish you \"have\" years: Tengo veinte años. tener is irregular."
+          },
+          "table": {
+            "head": [
+              "Ngôi",
+              "tener",
+              "Ví dụ"
+            ],
+            "rows": [
+              [
+                "yo",
+                "tengo",
+                "Tengo 19 años."
+              ],
+              [
+                "tú",
+                "tienes",
+                "¿Cuántos años tienes?"
+              ],
+              [
+                "él / ella / usted",
+                "tiene",
+                "Mi hermana tiene 12 años."
+              ],
+              [
+                "nosotros",
+                "tenemos",
+                "Tenemos la misma edad."
+              ],
+              [
+                "vosotros",
+                "tenéis",
+                "¿Cuántos años tenéis?"
+              ],
+              [
+                "ellos / ustedes",
+                "tienen",
+                "Mis abuelos tienen 80 años."
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Câu hỏi về tuổi",
+            "en": "Asking someone's age"
+          },
+          "body": {
+            "vi": "¿Cuántos años tienes? nghĩa đen \"bạn có bao nhiêu năm?\". cuántos đổi theo años (giống đực số nhiều). Lịch sự với người lớn: ¿Cuántos años tiene usted? (nhưng hỏi tuổi người lạ có thể bị coi là bất lịch sự).\nMột tuổi: Tengo un año (uno đổi thành un trước danh từ giống đực).",
+            "en": "¿Cuántos años tienes? literally \"how many years do you have?\". Polite: ¿Cuántos años tiene usted? One year: Tengo un año (uno → un before a masculine noun)."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Soy 20 años.",
+          "right": "Tengo 20 años.",
+          "why": {
+            "vi": "Tuổi dùng tener, không dùng ser.",
+            "en": "Age uses tener, not ser."
+          }
+        },
+        {
+          "wrong": "Tengo 20.",
+          "right": "Tengo 20 años.",
+          "why": {
+            "vi": "Văn nói đôi khi bỏ años, nhưng câu đầy đủ nên có.",
+            "en": "Speech may drop años, but the full sentence keeps it."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Nhớ câu: \"Tôi có hai mươi cái năm\" = Tengo veinte años.",
+        "en": "Think \"I have twenty years\" = Tengo veinte años."
+      }
     },
     {
       "id": "es.a1.g.preguntas",
@@ -1230,7 +1519,105 @@
           "en": "Which languages do you speak?"
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Các từ để hỏi",
+            "en": "Question words"
+          },
+          "body": {
+            "vi": "Từ để hỏi luôn có dấu sắc khi dùng để hỏi.",
+            "en": "Question words always carry an accent when asking."
+          },
+          "table": {
+            "head": [
+              "Từ",
+              "Nghĩa",
+              "Ví dụ"
+            ],
+            "rows": [
+              [
+                "¿Qué?",
+                "gì, cái gì",
+                "¿Qué idiomas hablas?"
+              ],
+              [
+                "¿Quién? / ¿Quiénes?",
+                "ai",
+                "¿Quién es ella?"
+              ],
+              [
+                "¿Dónde?",
+                "ở đâu",
+                "¿Dónde vives?"
+              ],
+              [
+                "¿De dónde?",
+                "từ đâu",
+                "¿De dónde eres?"
+              ],
+              [
+                "¿Cómo?",
+                "như thế nào",
+                "¿Cómo te llamas?"
+              ],
+              [
+                "¿Cuántos / Cuántas?",
+                "bao nhiêu",
+                "¿Cuántos años tienes?"
+              ],
+              [
+                "¿Cuál?",
+                "cái nào",
+                "¿Cuál es tu teléfono?"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Cách đặt câu hỏi",
+            "en": "How to build a question"
+          },
+          "body": {
+            "vi": "Từ để hỏi đứng đầu, động từ ngay sau, chủ ngữ (nếu có) đứng sau động từ: ¿Dónde vive tu hermano?\nCâu hỏi có hai dấu: ¿ mở đầu (ngược) và ? kết thúc. Dấu ¿ giúp người đọc biết sớm đây là câu hỏi để lên giọng.\nCâu hỏi có/không không cần từ để hỏi, chỉ lên giọng cuối câu: ¿Eres estudiante?",
+            "en": "Question word first, verb next, subject (if any) after: ¿Dónde vive tu hermano?\nTwo marks: ¿ at the start, ? at the end.\nYes/no questions need no question word, only rising intonation: ¿Eres estudiante?"
+          }
+        },
+        {
+          "heading": {
+            "vi": "Giới từ đi trước từ để hỏi",
+            "en": "Prepositions go first"
+          },
+          "body": {
+            "vi": "Tiếng Việt nói \"bạn từ đâu đến?\", tiếng Tây Ban Nha đưa giới từ lên đầu cùng từ để hỏi: ¿De dónde eres? (không để de ở cuối câu như tiếng Anh).",
+            "en": "The preposition moves to the front with the question word: ¿De dónde eres?, never with de at the end."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "¿Donde vives?",
+          "right": "¿Dónde vives?",
+          "why": {
+            "vi": "Từ để hỏi phải có dấu.",
+            "en": "Question words take an accent."
+          }
+        },
+        {
+          "wrong": "Eres de dónde?",
+          "right": "¿De dónde eres?",
+          "why": {
+            "vi": "Từ để hỏi và giới từ đứng đầu câu; nhớ dấu ¿.",
+            "en": "Question word + preposition go first; add ¿."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Không có dấu thì dónde thành donde (nơi mà), qué thành que (rằng). Dấu là thứ biến chúng thành câu hỏi.",
+        "en": "Without the accent, dónde becomes donde (where, relative) and qué becomes que (that)."
+      }
     }
   ],
   "readings": [

@@ -1009,7 +1009,100 @@
           "en": "My brother has short hair."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Tính từ đứng sau danh từ",
+            "en": "Adjectives follow the noun"
+          },
+          "body": {
+            "vi": "Giống tiếng Việt: un chico alto (một chàng trai cao), una casa grande (một ngôi nhà lớn). Một số tính từ ngắn hay đứng trước (buen, mal, gran) sẽ học sau.",
+            "en": "As in Vietnamese: un chico alto, una casa grande. A few short ones go before (buen, mal, gran) — later."
+          }
+        },
+        {
+          "heading": {
+            "vi": "Tính từ đổi theo danh từ",
+            "en": "Adjectives agree"
+          },
+          "body": {
+            "vi": "Tính từ lấy giống và số của danh từ nó đi kèm.",
+            "en": "The adjective takes the noun's gender and number."
+          },
+          "table": {
+            "head": [
+              "Kiểu tính từ",
+              "đực ít",
+              "cái ít",
+              "đực nhiều",
+              "cái nhiều"
+            ],
+            "rows": [
+              [
+                "-o",
+                "alto",
+                "alta",
+                "altos",
+                "altas"
+              ],
+              [
+                "-e",
+                "inteligente",
+                "inteligente",
+                "inteligentes",
+                "inteligentes"
+              ],
+              [
+                "phụ âm",
+                "joven",
+                "joven",
+                "jóvenes",
+                "jóvenes"
+              ],
+              [
+                "-or (người)",
+                "trabajador",
+                "trabajadora",
+                "trabajadores",
+                "trabajadoras"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "Một tính từ cho nhiều danh từ",
+            "en": "One adjective, several nouns"
+          },
+          "body": {
+            "vi": "Nếu các danh từ có cả đực và cái, tính từ dùng dạng đực số nhiều: El padre y la madre son altos.",
+            "en": "Mixed genders → masculine plural: El padre y la madre son altos."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "una chica alto",
+          "right": "una chica alta",
+          "why": {
+            "vi": "chica giống cái nên tính từ cũng -a.",
+            "en": "chica is feminine, so -a."
+          }
+        },
+        {
+          "wrong": "los ojos azul",
+          "right": "los ojos azules",
+          "why": {
+            "vi": "Danh từ số nhiều thì tính từ cũng số nhiều.",
+            "en": "Plural noun → plural adjective."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Kiểm tra từng cặp: nhìn đuôi danh từ rồi cho tính từ \"mặc cùng bộ đồng phục\".",
+        "en": "Make the adjective wear the noun's uniform: same gender, same number."
+      }
     },
     {
       "id": "es.a1.g.ser-estar",
@@ -1083,7 +1176,110 @@
           "en": "My sister is busy."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Bảng chia estar",
+            "en": "The forms of estar"
+          },
+          "body": {
+            "vi": "estar cũng là \"là, thì, ở\". Chú ý dấu ở các dạng: estás, está, están.",
+            "en": "estar also means \"to be\". Note the accents: estás, está, están."
+          },
+          "table": {
+            "head": [
+              "Ngôi",
+              "ser",
+              "estar"
+            ],
+            "rows": [
+              [
+                "yo",
+                "soy",
+                "estoy"
+              ],
+              [
+                "tú",
+                "eres",
+                "estás"
+              ],
+              [
+                "él / ella / usted",
+                "es",
+                "está"
+              ],
+              [
+                "nosotros",
+                "somos",
+                "estamos"
+              ],
+              [
+                "vosotros",
+                "sois",
+                "estáis"
+              ],
+              [
+                "ellos / ustedes",
+                "son",
+                "están"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": {
+            "vi": "ser: con người, bản chất",
+            "en": "ser: what something is"
+          },
+          "body": {
+            "vi": "Dùng ser cho đặc điểm gắn với người, vật, khó thay đổi: ngoại hình (Es alto), tính cách (Es simpática), quốc tịch, nghề nghiệp, chất liệu, màu sắc của vật.",
+            "en": "ser for lasting characteristics: looks (Es alto), personality, nationality, job, material, colour of things."
+          }
+        },
+        {
+          "heading": {
+            "vi": "estar: trạng thái lúc này và vị trí",
+            "en": "estar: current state and location"
+          },
+          "body": {
+            "vi": "Dùng estar cho cảm giác, sức khỏe, tâm trạng lúc này (Estoy cansado, Está enferma, Estamos contentos) và cho VỊ TRÍ (Madrid está en España, ¿Dónde estás?).",
+            "en": "estar for feelings, health, mood now (Estoy cansado) and for LOCATION (Madrid está en España)."
+          }
+        },
+        {
+          "heading": {
+            "vi": "Cùng tính từ, khác nghĩa",
+            "en": "Same adjective, different meaning"
+          },
+          "body": {
+            "vi": "Một số tính từ đổi nghĩa: Es aburrido (anh ấy là người nhàm chán) / Está aburrido (lúc này anh ấy đang chán). Es guapa (cô ấy xinh) / Está guapa (hôm nay cô ấy trông xinh).",
+            "en": "Some adjectives shift meaning: Es aburrido (boring person) / Está aburrido (bored now)."
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Soy cansado.",
+          "right": "Estoy cansado.",
+          "why": {
+            "vi": "Mệt là trạng thái lúc này → estar.",
+            "en": "Tired is a current state → estar."
+          }
+        },
+        {
+          "wrong": "Hanói es en Vietnam.",
+          "right": "Hanói está en Vietnam.",
+          "why": {
+            "vi": "Vị trí luôn dùng estar.",
+            "en": "Location always uses estar."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "Tự hỏi: \"Ngày mai có thể khác không?\". Có thể khác (mệt, vui, ở đâu) → estar. Khó khác (cao, người Việt, bác sĩ) → ser.",
+        "en": "Ask: \"Could it be different tomorrow?\" Yes → estar. No → ser."
+      }
     },
     {
       "id": "es.a1.g.como-es",
@@ -1147,7 +1343,75 @@
           "en": "My teacher is young and nice."
         }
       ],
-      "needsReview": true
+      "needsReview": true,
+      "sections": [
+        {
+          "heading": {
+            "vi": "Hai câu hỏi dễ nhầm",
+            "en": "Two easily confused questions"
+          },
+          "body": {
+            "vi": "¿Cómo es tu hermano? = Anh trai bạn là người thế nào? (ngoại hình, tính cách) → Es alto y muy simpático.\n¿Cómo está tu hermano? = Anh trai bạn dạo này thế nào? (sức khỏe, tâm trạng) → Está bien, gracias.",
+            "en": "¿Cómo es tu hermano? = What is your brother like? → Es alto y muy simpático.\n¿Cómo está tu hermano? = How is your brother? → Está bien."
+          }
+        },
+        {
+          "heading": {
+            "vi": "Tả tóc và mắt bằng tener",
+            "en": "Hair and eyes with tener"
+          },
+          "body": {
+            "vi": "Tả tóc, mắt dùng tener + el / los + bộ phận + tính từ:\nTiene el pelo largo (tóc dài). Tiene los ojos negros (mắt đen). Tiene barba (có râu; không cần mạo từ).\nTính từ hợp với bộ phận: el pelo rubio, los ojos azules.",
+            "en": "Describe hair and eyes with tener + el / los + part + adjective: Tiene el pelo largo, Tiene los ojos negros. Tiene barba (no article)."
+          },
+          "table": {
+            "head": [
+              "Cấu trúc",
+              "Ví dụ"
+            ],
+            "rows": [
+              [
+                "ser + tính từ",
+                "Es alta. Es delgado. Es simpática."
+              ],
+              [
+                "tener + el pelo + tính từ",
+                "Tiene el pelo corto / rizado / rubio."
+              ],
+              [
+                "tener + los ojos + màu",
+                "Tiene los ojos verdes."
+              ],
+              [
+                "llevar + đồ đeo",
+                "Lleva gafas."
+              ]
+            ]
+          }
+        }
+      ],
+      "mistakes": [
+        {
+          "wrong": "Es pelo largo.",
+          "right": "Tiene el pelo largo.",
+          "why": {
+            "vi": "Tả tóc dùng tener + el pelo, không dùng ser.",
+            "en": "Hair uses tener + el pelo, not ser."
+          }
+        },
+        {
+          "wrong": "Tiene los ojos azul.",
+          "right": "Tiene los ojos azules.",
+          "why": {
+            "vi": "ojos số nhiều nên màu cũng số nhiều.",
+            "en": "ojos is plural, so the colour is too."
+          }
+        }
+      ],
+      "tip": {
+        "vi": "es → \"là người thế nào\", está → \"đang thế nào\". Chữ \"đang\" là gợi ý để chọn estar.",
+        "en": "es = what someone is like; está = how they are right now."
+      }
     }
   ],
   "readings": [
