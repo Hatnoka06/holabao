@@ -17,6 +17,34 @@
         if (m === 'dark' || (m !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches))
           document.documentElement.classList.add('dark')
       } catch (e) {}
+      // Tự cứu khi bản cũ trong bộ nhớ ngoại tuyến gọi tới tệp đã bị bản mới xoá (trang trắng):
+      // tệp JS/CSS tải hỏng, hoặc 8 giây sau vẫn chưa vẽ gì thì tải lại trang một lần
+      ;(function () {
+        var KEY = 'holabao.rescued'
+        function rescue() {
+          try {
+            if (sessionStorage.getItem(KEY)) return
+            sessionStorage.setItem(KEY, String(Date.now()))
+          } catch (e) {}
+          location.reload()
+        }
+        addEventListener(
+          'error',
+          function (e) {
+            var t = e.target
+            if (t && (t.tagName === 'SCRIPT' || (t.tagName === 'LINK' && t.rel === 'stylesheet'))) rescue()
+          },
+          true,
+        )
+        addEventListener('vite:preloadError', function (e) {
+          e.preventDefault()
+          rescue()
+        })
+        setTimeout(function () {
+          var root = document.getElementById('root')
+          if (root && !root.firstChild) rescue()
+        }, 8000)
+      })()
     </script>
   </head>
   <body>

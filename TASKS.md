@@ -196,3 +196,4 @@
 - [x] Tải giáo trình hai phần: phần nhẹ (từ, nghĩa, tên bài) tải ngay, ~0,46 MB nén thay vì ~1,7 MB; phần nặng (câu ví dụ, chia động từ, ngữ pháp, bài đọc) tải ngầm theo cấp sau khi màn đầu hiện (src/content/split.ts, ContentGate cho các trang cần).
 - [x] Ba phông chữ Hán (~300 KB CSS) không còn chặn màn đầu; CSS chặn màn đầu từ 183 KB xuống 27 KB nén.
 - [x] Từ của ngày: thêm loại từ, giống đực/cái, pinyin cho câu ví dụ.
+- [x] Sửa trang trắng sau khi có bản mới: bản cũ trong bộ nhớ ngoại tuyến gọi tệp đã bị xoá. Giờ tệp tải hỏng hoặc 8 giây chưa vẽ gì thì tự tải lại một lần (index.html); lỗi khi đang chạy thì hiện thông báo kèm nút Tải lại (src/components/Crash.tsx).
