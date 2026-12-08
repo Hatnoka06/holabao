@@ -38,12 +38,16 @@ export const esWord = z
     falseFriend: both.optional(),
     // yo, tú, él, nosotros, vosotros, ellos
     conjugation: z.record(z.string(), forms).optional(),
+    // Danh từ chỉ người: dạng cho giới còn lại, vd. "la amiga" (cặp -o/-a) hay "la estudiante" (chỉ đổi mạo từ)
+    otherForm: text.optional(),
   })
   .superRefine((word, ctx) => {
     if (word.pos === 'noun') {
       const gender = word.gender ?? (word.word.endsWith('o') ? 'm' : word.word.endsWith('a') ? 'f' : undefined)
       if (!word.article) ctx.addIssue({ code: 'custom', path: ['article'], message: 'danh từ thiếu mạo từ' })
       else if (!gender) ctx.addIssue({ code: 'custom', path: ['gender'], message: 'cần ghi giống để kiểm tra mạo từ' })
+      // el agua, el hambre: từ giống cái bắt đầu bằng "a" nhấn dùng el cho dễ đọc
+      else if (word.article === 'el' && gender === 'f' && /^h?[aá]/i.test(word.word)) return
       else if ((['el', 'los'].includes(word.article) ? 'm' : 'f') !== gender)
         ctx.addIssue({ code: 'custom', path: ['article'], message: `mạo từ "${word.article}" không khớp giống` })
     }
@@ -58,9 +62,20 @@ const exercise = z.discriminatedUnion('type', [
     .refine((e) => e.options.includes(e.answer), { message: 'đáp án không nằm trong lựa chọn', path: ['options'] }),
   z.object({ type: z.literal('order'), text, vi: text, en: text }),
 ])
+// Một mục trong bài ngữ pháp: tiêu đề, lời giảng, bảng (nếu cần), ví dụ riêng của mục
+const grammarSection = z.object({
+  heading: both,
+  body: both,
+  table: z.object({ head: z.array(text).min(2), rows: z.array(z.array(z.string())).min(1) }).optional(),
+  examples: z.array(sentence).optional(),
+})
 export const grammarPoint = z.object({
   id: z.string().regex(/^[a-z0-9.-]+$/), title: both, pattern: text, explain: both,
   examples: z.array(sentence).min(1), exercises: z.array(exercise).min(1), needsReview: z.boolean(),
+  sections: z.array(grammarSection).optional(),
+  // Lỗi hay gặp: câu sai, câu đúng, vì sao
+  mistakes: z.array(z.object({ wrong: text, right: text, why: both })).optional(),
+  tip: both.optional(),
 })
 export const reading = z.object({
   id: z.string().regex(/^[a-z0-9.-]+$/), title: both, lines: z.array(sentence).min(2), needsReview: z.boolean(),
@@ -84,4 +99,5 @@ export type Unit = z.infer<typeof unitFile>
 export type Sentence = z.infer<typeof sentence>
 export type Exercise = z.infer<typeof exercise>
 export type GrammarPoint = z.infer<typeof grammarPoint>
+export type GrammarSection = z.infer<typeof grammarSection>
 export type Reading = z.infer<typeof reading>

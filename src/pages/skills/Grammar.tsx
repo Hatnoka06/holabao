@@ -2,9 +2,11 @@ import { useState } from 'react'
 import { primary } from '../../components/button'
 import { ChoiceQuestion, OrderQuestion } from '../../components/Question'
 import { Card } from '../../components/Page'
-import Sentence, { usePick } from '../../components/Sentence'
+import { usePick } from '../../components/Sentence'
+import GrammarDoc, { GrammarToc } from '../../components/GrammarDoc'
+import { Link } from 'react-router'
 import Series, { seriesKey, seriesPlace } from '../../components/Series'
-import { htmlLang } from '../../components/WordCard'
+import { GenderNote, htmlLang } from '../../components/WordCard'
 import { zhWords } from '../../content'
 import type { Unit } from '../../content/schema'
 import { recordPractice } from '../../lib/db'
@@ -42,6 +44,10 @@ export default function Grammar({ unit }: { unit: Unit }) {
               }>
               <p lang={htmlLang(unit.lang)} className="text-lg font-bold">{exercise.before + exercise.answer + exercise.after}</p>
               <p>{point.title[ui]}</p>
+              {point.id.endsWith('.auto-genero') && unit.lang === 'es' && (() => {
+                const word = unit.words.find((w) => w.word === exercise.after.trim())
+                return word ? <GenderNote word={word} /> : null
+              })()}
             </ChoiceQuestion>
           )
         }}
@@ -51,17 +57,11 @@ export default function Grammar({ unit }: { unit: Unit }) {
   return (
     <>
       <button type="button" className={`${primary} self-start`} onClick={start}>{place ? `${t('resume')} ${place}` : t('practise')}</button>
-      {unit.grammar.map((point) => (
-        <Card key={point.id}>
-          <div className="flex flex-col gap-3">
-            <h2 className="text-xl font-semibold">{point.title[ui]}</h2>
-            <p className="rounded-2xl bg-accent/15 px-4 py-3 font-bold">{point.pattern}</p>
-            <p>{point.explain[ui]}</p>
-            {point.examples.map((line) => <Sentence key={line.text} line={line} lang={unit.lang} />)}
-            {point.needsReview && <p className="text-sm text-text-muted">{t('draft')}</p>}
-          </div>
-        </Card>
+      <GrammarToc points={unit.grammar} />
+      {unit.grammar.map((point, i) => (
+        <Card key={point.id}><GrammarDoc point={point} lang={unit.lang} number={i + 1} /></Card>
       ))}
+      <Link to="/grammar" className="self-center font-bold underline">{t('gHandbookAll')}</Link>
       <button type="button" className={primary} onClick={start}>{place ? `${t('resume')} ${place}` : t('practise')}</button>
     </>
   )

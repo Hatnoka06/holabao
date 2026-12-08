@@ -18,6 +18,7 @@ const Profile = lazy(() => import('./pages/Profile'))
 const Review = lazy(() => import('./pages/Review'))
 const Settings = lazy(() => import('./pages/Settings'))
 const Skill = lazy(() => import('./pages/Skill'))
+const Handbook = lazy(() => import('./pages/Handbook'))
 import { SettingsProvider } from './settings'
 
 export default function App() {
@@ -35,6 +36,7 @@ export default function App() {
           <Route path="practice/quiz" element={<Quiz />} />
           <Route path="exam/:lang/:level" element={<Exam />} />
           <Route path="review" element={<Review />} />
+          <Route path="grammar" element={<Handbook />} />
           <Route path="dictionary" element={<Dictionary />} />
           <Route path="profile" element={<Profile />} />
           <Route path="settings" element={<Settings />} />

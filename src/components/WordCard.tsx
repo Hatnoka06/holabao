@@ -2,6 +2,7 @@ import { twin, type Entry } from '../content'
 import { useSettings } from '../settings'
 import { Mascot } from './Art'
 import { esReading } from '../lib/esPron'
+import { genderInfo } from '../lib/gender'
 import Pinyin from './Pinyin'
 import Speak from './Speak'
 
@@ -73,6 +74,7 @@ export default function WordCard({ entry }: { entry: Entry }) {
       {entry.lang === 'es' && show.esPron && <EsPron text={entry.display} />}
       <Speak text={entry.display} lang={entry.lang} />
       <p className="text-xl font-bold">{meaning(entry)}</p>
+      {'word' in word && <GenderNote word={word} />}
       {'hanViet' in word && show.hanViet && <p>Hán Việt: {word.hanViet}</p>}
       {'conjugation' in word && word.conjugation && <Conjugation tenses={word.conjugation} />}
       {word.examples.slice(0, 1).map((example) => (
@@ -100,6 +102,25 @@ export default function WordCard({ entry }: { entry: Entry }) {
           {t('draft')}
         </p>
       )}
+    </div>
+  )
+}
+
+/** Giống đực/cái của danh từ: nhãn màu, số nhiều, vì sao, và ghi chú cho từ chỉ người hay el agua */
+export function GenderNote({ word, compact }: { word: import('../content/schema').EsWord; compact?: boolean }) {
+  const { t, lang } = useSettings()
+  const info = genderInfo(word)
+  if (!info) return null
+  const male = info.gender === 'm'
+  return (
+    <div className={`flex w-full flex-col gap-1 rounded-2xl border-2 p-3 text-left ${male ? 'border-english/50 bg-english/10' : 'border-chinese/50 bg-chinese/10'}`}>
+      <p className="flex flex-wrap items-center gap-2">
+        <span className={`rounded-full border-2 px-3 py-0.5 text-sm font-bold ${male ? 'border-english bg-english/25' : 'border-chinese bg-chinese/25'}`}>{t(male ? 'masculine' : 'feminine')}</span>
+        {info.exception && <span className="rounded-full border-2 border-wrong px-2 text-xs font-bold">{t('exception')}</span>}
+        <span className="text-sm">{t('plural')}: <b lang="es">{info.plural}</b></span>
+      </p>
+      {!compact && <p className="text-sm">{info.reason[lang]}</p>}
+      {!compact && info.extra && <p className="text-sm">{info.extra[lang]}</p>}
     </div>
   )
 }

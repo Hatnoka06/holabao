@@ -28,10 +28,11 @@ export default function Practice() {
   return (
     <div data-study={study}>
       <Page title={t('practice')} aside={<StudySwitch />}>
-        <div className="grid gap-3 sm:grid-cols-3">
+        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           <Tile to="/review" icon="review" title={t('review')} note={t('reviewHelp')} badge={data.due} highlight={data.due > 0} />
           <Tile to="/practice/quiz" icon="quiz" title={t('quickQuiz')} note={t('quickQuizHelp')} highlight={data.due === 0} />
           <Tile to="/practice/quiz?mode=mistakes" icon="mistakes" title={t('mistakesQuiz')} note={t('mistakeBook')} badge={data.mistakes} />
+          <Tile to="/grammar" icon="grammar" title={t('gHandbook')} note={t('gHandbookNote')} />
         </div>
         <h2 className="mt-2 text-xl font-semibold">{t('exam')}</h2>
         <p className="-mt-2 text-sm text-text-muted">{t('examHelp')}</p>

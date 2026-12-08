@@ -1,6 +1,7 @@
 import type { Entry } from '../content'
 import type { Exercise, Unit } from '../content/schema'
 import { tokens } from './sentences'
+import { genderInfo } from './gender'
 
 export type Step =
   | { kind: 'intro'; entry: Entry }
@@ -64,10 +65,33 @@ type GrammarPoint = Unit['grammar'][number]
 export type GrammarItem = { point: GrammarPoint; exercise: Exercise }
 
 /** Bài tập ngữ pháp trộn thứ tự; câu xếp ô lấy ngẫu nhiên từ bài tập hoặc câu ví dụ của điểm đó */
+/**
+ * Câu "el hay la?" tự sinh từ danh từ của Unit, để luyện giống của từng từ.
+ * Ưu tiên từ chưa hỏi ở lượt trước; giải thích vì sao nằm trong bài Giống đực/cái của Sổ tay.
+ */
+export function genderItems(unit: Unit, previous: GrammarItem[] = [], count = 4): GrammarItem[] {
+  if (unit.lang !== 'es') return []
+  const nouns = unit.words.filter((w) => w.pos === 'noun' && w.article && genderInfo(w) && !w.word.includes(' '))
+  if (nouns.length < 2) return []
+  const asked = new Set(previous.flatMap((p) => (p.point.id.endsWith('.auto-genero') && p.exercise.type === 'cloze' ? [p.exercise.after.trim()] : [])))
+  const point: GrammarPoint = {
+    id: `${unit.id}.g.auto-genero`,
+    title: { vi: 'Giống đực hay giống cái? (el / la)', en: 'Masculine or feminine? (el / la)' },
+    pattern: 'el + giống đực · la + giống cái',
+    explain: { vi: 'Chọn mạo từ đúng cho từng danh từ của Unit.', en: 'Pick the right article for each noun in this unit.' },
+    examples: [{ text: 'el libro · la mesa', vi: 'quyển sách · cái bàn', en: 'the book · the table' }],
+    exercises: [],
+    needsReview: false,
+  }
+  return fresh(nouns, [...asked], (w) => w.word)
+    .slice(0, count)
+    .map((w) => ({ point, exercise: { type: 'cloze' as const, before: '', after: ` ${w.word}`, answer: w.article!, options: ['el', 'la'], vi: w.vi, en: w.en } }))
+}
+
 export function grammarItems(unit: Unit, zhWords: Set<string>, previous: GrammarItem[] = []): GrammarItem[] {
   const used = previous.flatMap((p) => (p.exercise.type === 'order' ? [p.exercise.text] : []))
   return shuffle(
-    unit.grammar.flatMap((point) => {
+    [...genderItems(unit, previous), ...unit.grammar.flatMap((point) => {
       const own = point.exercises.flatMap((e) => (e.type === 'order' ? [{ text: e.text, vi: e.vi, en: e.en }] : []))
       const pool = fresh(
         [...own, ...point.examples.map((l) => ({ text: l.text, vi: l.vi, en: l.en }))].filter((l) => tokens(unit.lang, l.text, zhWords).length > 2),
@@ -79,6 +103,6 @@ export function grammarItems(unit: Unit, zhWords: Set<string>, previous: Grammar
         const line = exercise.type === 'order' ? pool[next++] : undefined
         return { point, exercise: line ? { type: 'order' as const, ...line } : exercise }
       })
-    }),
+    })],
   )
 }

@@ -1,0 +1,102 @@
+import type { GrammarPoint } from '../content/schema'
+import { useSettings } from '../settings'
+import Sentence from './Sentence'
+import { htmlLang } from './WordCard'
+
+/**
+ * Một bài ngữ pháp đọc như trang sách: công thức, tóm tắt, các mục có tiêu đề
+ * (kèm bảng và ví dụ), lỗi hay gặp, mẹo nhớ, rồi ví dụ tổng hợp.
+ */
+export default function GrammarDoc({ point, lang, number }: { point: GrammarPoint; lang: 'es' | 'zh'; number?: number }) {
+  const { t, lang: ui } = useSettings()
+  return (
+    <article id={point.id} className="flex scroll-mt-24 flex-col gap-4">
+      <header className="flex flex-col gap-2">
+        <h2 className="text-2xl font-semibold">
+          {number !== undefined && <span className="num mr-2 text-accent">{number}.</span>}
+          {point.title[ui]}
+        </h2>
+        <div className="rounded-2xl border-2 border-accent/60 bg-accent/10 px-4 py-3">
+          <p className="text-xs font-bold tracking-wide text-text-muted uppercase">{t('gFormula')}</p>
+          <p lang={htmlLang(lang)} className="font-bold">{point.pattern}</p>
+        </div>
+        <p>{point.explain[ui]}</p>
+      </header>
+
+      {point.sections?.map((section, i) => (
+        <section key={i} className="flex flex-col gap-2">
+          <h3 className="text-lg font-semibold">
+            <span className="num mr-2 text-text-muted">{number !== undefined ? `${number}.${i + 1}` : i + 1}</span>
+            {section.heading[ui]}
+          </h3>
+          {section.body[ui].split('\n').map((para, k) => <p key={k}>{para}</p>)}
+          {section.table && (
+            <div className="-mx-1 overflow-x-auto px-1">
+              <table className="w-full min-w-max border-collapse text-left text-sm">
+                <thead>
+                  <tr>{section.table.head.map((h) => <th key={h} className="border-b-2 border-line px-2 py-1.5 font-bold">{h}</th>)}</tr>
+                </thead>
+                <tbody>
+                  {section.table.rows.map((row, r) => (
+                    <tr key={r} className="odd:bg-accent/5">
+                      {row.map((cell, c) => <td key={c} className="border-b border-line px-2 py-1.5">{cell}</td>)}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
+          {section.examples?.map((line) => <Sentence key={line.text} line={line} lang={lang} />)}
+        </section>
+      ))}
+
+      {point.mistakes && point.mistakes.length > 0 && (
+        <section className="flex flex-col gap-2">
+          <h3 className="text-lg font-semibold">{t('gMistakes')}</h3>
+          {point.mistakes.map((m) => (
+            <div key={m.wrong} className="flex flex-col gap-1 rounded-2xl border-2 border-line p-3">
+              <p lang={htmlLang(lang)}><span aria-hidden="true" className="mr-2 font-bold text-wrong">✗</span><s className="decoration-wrong decoration-2">{m.wrong}</s></p>
+              <p lang={htmlLang(lang)}><span aria-hidden="true" className="mr-2 font-bold text-correct">✓</span><b>{m.right}</b></p>
+              <p className="text-sm text-text-muted">{m.why[ui]}</p>
+            </div>
+          ))}
+        </section>
+      )}
+
+      {point.tip && (
+        <p className="rounded-2xl bg-tint-butter px-4 py-3 text-outline">
+          <b>{t('gTip')}: </b>{point.tip[ui]}
+        </p>
+      )}
+
+      <section className="flex flex-col gap-2">
+        <h3 className="text-lg font-semibold">{t('gExamples')}</h3>
+        {point.examples.map((line) => <Sentence key={line.text} line={line} lang={lang} />)}
+      </section>
+      {point.needsReview && <p className="text-sm text-text-muted">{t('draft')}</p>}
+    </article>
+  )
+}
+
+/** Mục lục: bấm để nhảy tới bài */
+export function GrammarToc({ points }: { points: GrammarPoint[] }) {
+  const { t, lang: ui } = useSettings()
+  if (points.length < 2) return null
+  return (
+    <nav aria-label={t('gContents')} className="flex flex-col gap-2 rounded-2xl border-2 border-line p-3">
+      <p className="font-bold">{t('gContents')}</p>
+      <ol className="flex flex-col gap-1">
+        {points.map((p, i) => (
+          <li key={p.id}>
+            <a href={`#${p.id}`} className="flex min-h-10 items-center gap-2 rounded-xl px-2 hover:bg-accent/10" onClick={(e) => {
+              e.preventDefault()
+              document.getElementById(p.id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+            }}>
+              <span className="num text-accent">{i + 1}.</span> {p.title[ui]}
+            </a>
+          </li>
+        ))}
+      </ol>
+    </nav>
+  )
+}
