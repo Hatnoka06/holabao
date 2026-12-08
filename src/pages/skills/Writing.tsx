@@ -1,3 +1,5 @@
+import { gradeTyped, type Graded } from '../../lib/feedback'
+import { NoteWhy } from '../../components/Why'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useState } from 'react'
 import { Mascot } from '../../components/Art'
@@ -124,24 +126,28 @@ function Dictate({ item, answer, next }: { item: { id: string; text: string; vi:
   const { t, goal } = useSettings()
   const [value, setValue] = useState('')
   const [result, setResult] = useState<boolean>()
+  const [graded, setGraded] = useState<Graded>()
   return (
     <form className="flex flex-col gap-3 text-center" onSubmit={(event) => {
       event.preventDefault()
       if (!value.trim() || result !== undefined) return
-      const correct = checkTyped('es', value, item.text)
+      const grade = gradeTyped('es', value, [item.text])
+      const correct = grade.verdict !== 'wrong'
+      setGraded(grade)
       setResult(correct)
       answer(correct)
       void recordPractice('dictation', item.id, correct, goal)
     }}>
       <label htmlFor="dictation" className="text-lg font-bold">{t('dictation')}</label>
-      <Speak text={item.text} lang="es" big />
+      <Speak text={item.text} lang="es" big autoPlay />
       <EsInput id="dictation" value={value} onChange={setValue} locked={result !== undefined} />
       {result === undefined ? (
         <button type="submit" className={primary} disabled={!value.trim()}>{t('check')}</button>
       ) : (
-        <Verdict lang="es" correct={result} onNext={next}>
+        <Verdict lang="es" correct={result} almost={graded?.verdict === 'almost'} onNext={next}>
           <p lang="es" className="text-lg font-bold">{item.text}</p>
           <p>{item.vi}</p>
+          <NoteWhy note={graded?.verdict === 'right' ? { vi: 'Bạn nghe và viết chính xác từng chữ, kể cả dấu.', en: 'You heard and wrote every word exactly, accents included.' } : graded?.note} />
         </Verdict>
       )}
     </form>

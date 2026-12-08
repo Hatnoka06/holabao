@@ -7,6 +7,7 @@ import GrammarDoc, { GrammarToc } from '../../components/GrammarDoc'
 import { Link } from 'react-router'
 import Series, { seriesKey, seriesPlace } from '../../components/Series'
 import { GenderNote, htmlLang } from '../../components/WordCard'
+import { ClozeWhy, OrderWhy } from '../../components/Why'
 import { zhWords } from '../../content'
 import type { Unit } from '../../content/schema'
 import { recordPractice } from '../../lib/db'
@@ -32,23 +33,29 @@ export default function Grammar({ unit }: { unit: Unit }) {
           }
           return exercise.type === 'order' ? (
             <OrderQuestion lang={unit.lang} text={exercise.text} words={zhWords} answer={record} next={next}
+              explain={(ok, built) => <OrderWhy lang={unit.lang} text={exercise.text} built={ok ? undefined : built} translation={pick(exercise)} point={point.id.endsWith('.auto-genero') ? undefined : point} />}
               prompt={<><h2 className="text-lg font-bold">{t('orderSentence')}</h2><p className="text-xl">{pick(exercise)}</p></>} />
           ) : (
             <ChoiceQuestion lang={unit.lang} options={exercise.options} correct={exercise.answer} optionLang={htmlLang(unit.lang)} answer={record} next={next}
+              explain={(picked) => {
+                const isArticle = /^(el|la|los|las|un|una|unos|unas)$/i.test(exercise.answer)
+                const next = exercise.after.trim().split(/\s+/)[0]?.toLowerCase()
+                const gender = unit.lang === 'es' && (point.id.endsWith('.auto-genero') || isArticle) ? unit.words.find((w) => w.pos === 'noun' && (w.word === exercise.after.trim() || w.word === next)) : undefined
+                const auto = point.id.endsWith('.auto-genero')
+                return (
+                  <>
+                    <ClozeWhy point={auto ? undefined : point} lang={unit.lang} before={exercise.before} after={exercise.after} answer={exercise.answer} picked={picked} translation={pick(exercise)} />
+                    {gender && <GenderNote word={gender} />}
+                  </>
+                )
+              }}
               prompt={
                 <>
                   <h2 className="text-lg font-bold">{t('fillBlank')}</h2>
                   <p lang={htmlLang(unit.lang)} className="text-2xl font-bold">{exercise.before}<span className="mx-1 inline-block min-w-14 border-b-4 border-accent">&nbsp;</span>{exercise.after}</p>
                   <p className="text-text-muted">{pick(exercise)}</p>
                 </>
-              }>
-              <p lang={htmlLang(unit.lang)} className="text-lg font-bold">{exercise.before + exercise.answer + exercise.after}</p>
-              <p>{point.title[ui]}</p>
-              {point.id.endsWith('.auto-genero') && unit.lang === 'es' && (() => {
-                const word = unit.words.find((w) => w.word === exercise.after.trim())
-                return word ? <GenderNote word={word} /> : null
-              })()}
-            </ChoiceQuestion>
+              } />
           )
         }}
       </Series>

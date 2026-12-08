@@ -175,3 +175,5 @@
 - [x] Rà soát 692 bài lý thuyết: sửa 4 lời giải thích, đổi công thức HSK5–6 sang tiếng Việt
 - [ ] Viết chi tiết ES A2 → C2 và ZH HSK1 → HSK6 (cùng khuôn sections / mistakes / tip)
 - [x] Câu luyện nghe tự đọc một lần khi hiện ra (bài học, câu hỏi từ, kỹ năng Nghe, thi thử); bấm loa để nghe lại
+- [x] Giải thích sau mỗi câu ("Vì sao?"): chọn nghĩa, gõ từ, ngữ pháp, xếp câu, nghe, đọc, chính tả, thi thử
+- [x] Chấm "Gần đúng" cho câu gõ (`src/lib/feedback.ts`): sai dấu, gõ nhầm 1–2 chữ, pinyin thiếu thanh → vẫn tính điểm; sai mạo từ, sai thanh → sai kèm lý do

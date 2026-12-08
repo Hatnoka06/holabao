@@ -1,6 +1,7 @@
 import { ChoiceQuestion } from '../../components/Question'
 import { usePick } from '../../components/Sentence'
 import Series from '../../components/Series'
+import { LineWhy } from '../../components/Why'
 import Speak from '../../components/Speak'
 import { htmlLang } from '../../components/WordCard'
 import type { Sentence, Unit } from '../../content/schema'
@@ -27,9 +28,8 @@ export default function Listening({ unit }: { unit: Unit }) {
             answer(ok)
             void recordPractice('listening', unit.id, ok, goal)
           }}
-          prompt={<><h2 className="text-lg font-bold">{t('listenMeaning')}</h2><Speak text={line.text} lang={unit.lang} big autoPlay /></>}>
-          <p lang={htmlLang(unit.lang)} className="text-lg font-bold">{line.text}</p>
-        </ChoiceQuestion>
+          explain={(picked, ok) => <LineWhy lang={unit.lang} text={line.text} pinyin={line.pinyin} translation={pick(line)} picked={picked} right={ok} />}
+          prompt={<><h2 className="text-lg font-bold">{t('listenMeaning')}</h2><Speak text={line.text} lang={unit.lang} big autoPlay /></>} />
       )}
     </Series>
   )

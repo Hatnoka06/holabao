@@ -4,6 +4,7 @@ import Pinyin from './Pinyin'
 import { PinyinUnder } from './PinyinHint'
 import { ChoiceQuestion } from './Question'
 import Speak from './Speak'
+import { WordWhy } from './Why'
 import { htmlLang, Term, useMeaning } from './WordCard'
 
 /** Một câu từ vựng: nhìn từ chọn nghĩa, nhìn nghĩa chọn từ, hoặc nghe chọn nghĩa */
@@ -14,7 +15,8 @@ export default function WordQuestion({ item, answer, next }: { item: QuizItem; a
   const showTerm = kind === 'term'
   return (
     <ChoiceQuestion lang={entry.lang} options={item.options.map((o) => (showTerm ? o.display : meaning(o)))} correct={showTerm ? entry.display : meaning(entry)}
-      optionLang={showTerm ? htmlLang(entry.lang) : undefined} answer={answer} next={next} hanzi={kind === 'meaning' ? entry.display : undefined} word={{ vi: entry.word.vi, display: entry.display }}
+      optionLang={showTerm ? htmlLang(entry.lang) : undefined} answer={answer} next={next}
+      explain={(picked) => <WordWhy entry={entry} picked={item.options.find((o) => (showTerm ? o.display : meaning(o)) === picked)} mode={kind === 'term' ? 'term' : kind === 'listen' ? 'listen' : 'meaning'} />} hanzi={kind === 'meaning' ? entry.display : undefined} word={{ vi: entry.word.vi, display: entry.display }}
       prompt={
         <>
           <h2 className="text-lg font-bold">{t(kind === 'meaning' ? 'whatMeans' : kind === 'term' ? 'whichWord' : 'hearWord')}</h2>

@@ -1,3 +1,4 @@
+import { ClozeWhy, LineWhy, OrderWhy, Why } from '../components/Why'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useEffect, useRef, useState } from 'react'
 import { Link, Navigate, useParams } from 'react-router'
@@ -166,14 +167,18 @@ function Question({ lang, item, answer, next }: { lang: 'es' | 'zh'; item: ExamI
   if (item.kind === 'sentence')
     return (
       <ChoiceQuestion lang={lang} options={[item.line, ...item.others].map(pick)} correct={pick(item.line)} answer={answer} next={next}
-        prompt={<><h2 className="text-lg font-bold">{t('listenMeaning')}</h2><Speak text={item.line.text} lang={lang} big autoPlay /></>}>
-        <p lang={hl} className="text-lg font-bold">{item.line.text}</p>
-      </ChoiceQuestion>
+        explain={(picked, ok) => <LineWhy lang={lang} text={item.line.text} pinyin={item.line.pinyin} translation={pick(item.line)} picked={picked} right={ok} />}
+        prompt={<><h2 className="text-lg font-bold">{t('listenMeaning')}</h2><Speak text={item.line.text} lang={lang} big autoPlay /></>} />
     )
   if (item.kind === 'question') {
     const options = item.question.options.map((o) => o[ui])
     return (
       <ChoiceQuestion lang={lang} options={options} correct={options[item.question.answer]} answer={answer} next={next}
+        explain={() => (
+          <Why>
+            {item.lines.map((l) => <p key={l.text} className="text-sm"><span lang={hl} className="font-bold">{l.speaker && `${l.speaker}: `}{l.text}</span> · {pick(l)}</p>)}
+          </Why>
+        )}
         prompt={
           <>
             <div lang={hl} className="rounded-2xl bg-accent/15 p-3 text-left text-lg">{item.lines.map((l) => <p key={l.text}>{l.speaker && <b>{l.speaker}: </b>}{l.text}</p>)}</div>
@@ -185,20 +190,20 @@ function Question({ lang, item, answer, next }: { lang: 'es' | 'zh'; item: ExamI
   if (item.kind === 'order')
     return (
       <OrderQuestion lang={lang} text={item.text} words={zhWords} answer={answer} next={next}
+        explain={(ok, built) => <OrderWhy lang={lang} text={item.text} built={ok ? undefined : built} translation={pick(item)} />}
         prompt={<><h2 className="text-lg font-bold">{t('orderSentence')}</h2><p className="text-xl">{pick(item)}</p></>} />
     )
   const { exercise } = item
   return (
     <ChoiceQuestion lang={lang} options={exercise.options} correct={exercise.answer} optionLang={hl} answer={answer} next={next}
+      explain={(picked) => <ClozeWhy lang={lang} before={exercise.before} after={exercise.after} answer={exercise.answer} picked={picked} translation={pick(exercise)} />}
       prompt={
         <>
           <h2 className="text-lg font-bold">{t('fillBlank')}</h2>
           <p lang={hl} className="text-2xl font-bold">{exercise.before}<span className="mx-1 inline-block min-w-14 border-b-4 border-accent">&nbsp;</span>{exercise.after}</p>
           <p className="text-text-muted">{pick(exercise)}</p>
         </>
-      }>
-      <p lang={hl} className="text-lg font-bold">{exercise.before + exercise.answer + exercise.after}</p>
-    </ChoiceQuestion>
+      } />
   )
 }
 

@@ -1,3 +1,4 @@
+import { OrderWhy, Why } from '../../components/Why'
 import { useState } from 'react'
 import { primary } from '../../components/button'
 import { Card } from '../../components/Page'
@@ -54,11 +55,21 @@ export default function Reading({ unit }: { unit: Unit }) {
           if (item.kind === 'translate')
             return (
               <OrderQuestion lang={unit.lang} text={item.line.text} words={zhWords} answer={record} next={next}
+                explain={(ok, built) => <OrderWhy lang={unit.lang} text={item.line.text} built={ok ? undefined : built} translation={pick(item.line)} />}
                 prompt={<><h2 className="text-lg font-bold">{t('translate')}</h2><p className="text-xl">{pick(item.line)}</p></>} />
             )
           const options = item.question.options.map((o) => o[ui])
           return (
             <ChoiceQuestion lang={unit.lang} options={options} correct={options[item.question.answer]} answer={record} next={next}
+              explain={(picked, ok) => (
+                <Why>
+                  <p>{ok ? (ui === 'en' ? 'Right: the passage says so.' : 'Đúng: đoạn văn có nói điều này.') : ui === 'en' ? `You chose “${picked}”, but the passage says “${options[item.question.answer]}”.` : `Bạn chọn “${picked}”, nhưng đoạn văn nói “${options[item.question.answer]}”.`}</p>
+                  <p className="text-sm font-bold text-text-muted">{ui === 'en' ? 'The passage, line by line:' : 'Đoạn văn, dịch từng câu:'}</p>
+                  {reading.lines.map((l) => (
+                    <p key={l.text} className="text-sm"><span lang={htmlLang(unit.lang)} className="font-bold">{l.speaker && `${l.speaker}: `}{l.text}</span> · {pick(l)}</p>
+                  ))}
+                </Why>
+              )}
               prompt={
                 <>
                   <div lang={htmlLang(unit.lang)} className="rounded-2xl bg-accent/15 p-3 text-left text-lg">{reading.lines.map((l) => <p key={l.text}>{l.speaker && <b>{l.speaker}: </b>}{l.text}</p>)}</div>

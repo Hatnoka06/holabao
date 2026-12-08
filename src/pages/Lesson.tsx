@@ -1,5 +1,5 @@
 import ReportIssue from '../components/ReportIssue'
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, useParams } from 'react-router'
 import Locked from '../components/Locked'
 import { useUnits } from '../lib/useCurrentUnit'
@@ -22,7 +22,9 @@ import { addStudyTime, db, learnWord, recordAttempt } from '../lib/db'
 import { buildSteps, reask, shuffle, type Step } from '../lib/exercises'
 import { dayKey, newWordLimits } from '../lib/progress'
 import { loadResume, useResumable } from '../lib/resume'
-import { checkTyped, numberedToMarks } from '../lib/text'
+import { numberedToMarks } from '../lib/text'
+import { gradeTyped, type Graded } from '../lib/feedback'
+import { WordWhy } from '../components/Why'
 import { useAnswerSound } from '../lib/useAnswerSound'
 import { playAnswer } from '../lib/sfx'
 import { useShortcuts } from '../lib/useShortcuts'
@@ -173,19 +175,20 @@ function Session({ unitId, words, practice }: { unitId: string; words: Entry[]; 
 
 type Reaction = { shy: boolean; comfort: boolean }
 
-function Feedback({ entry, correct, onNext }: { entry: Entry; correct: boolean; onNext: () => void; reaction: Reaction }) {
+function Feedback({ entry, correct, almost, why, onNext }: { entry: Entry; correct: boolean; almost?: boolean; why?: ReactNode; onNext: () => void; reaction: Reaction }) {
   const { t, lang, show } = useSettings()
   const meaning = useMeaning()
   const [scene] = useState(() => answerScene(correct, { vi: entry.word.vi, display: entry.display }))
   useAnswerSound(correct)
   return (
-    <div role="status" className={`verdict flex flex-col gap-2 rounded-2xl border-4 p-3 ${correct ? 'border-correct' : 'border-wrong'}`}>
+    <div role="status" className={`verdict flex flex-col gap-2 rounded-2xl border-4 p-3 ${almost ? 'border-churro' : correct ? 'border-correct' : 'border-wrong'}`}>
       <Couple size={60} scene={scene} />
-      <p className={`display text-xl font-bold ${correct ? '' : 'shake'}`}>{t(correct ? 'correct' : 'wrong')}</p>
+      <p className={`display text-xl font-bold ${correct ? '' : 'shake'}`}>{t(almost ? 'almost' : correct ? 'correct' : 'wrong')}</p>
       {!correct && <p className="text-sm font-bold text-text-muted">{t('rightAnswer')}:</p>}
       <p className={correct ? '' : 'rounded-xl bg-correct/20 px-3 py-2'}>
         <Term entry={entry} small /> {'pinyin' in entry.word && <Pinyin text={entry.word.pinyin} />}: {meaning(entry)}
       </p>
+      {why}
       {show.bridge && entry.word.bridge?.[lang] && (
         <p className="flex items-center gap-2"><Mascot lang={entry.lang} mood="wink" size={44} /> {t('bridge')}: {entry.word.bridge[lang]}</p>
       )}
@@ -226,7 +229,7 @@ function Choose({ step, onAnswer, onNext, reaction }: Answering & { step: Extrac
           </button>
         ))}
       </div>
-      {picked && <Feedback entry={entry} correct={picked.id === entry.id} onNext={onNext} reaction={reaction} />}
+      {picked && <Feedback entry={entry} correct={picked.id === entry.id} onNext={onNext} reaction={reaction} why={<WordWhy entry={entry} picked={picked} mode={step.kind === 'listen' ? 'listen' : 'meaning'} />} />}
     </div>
     </PinyinScope>
   )
@@ -237,6 +240,7 @@ function Typing({ entry, onAnswer, onNext, reaction }: Answering & { entry: Entr
   const meaning = useMeaning()
   const [value, setValue] = useState('')
   const [result, setResult] = useState<boolean>()
+  const [graded, setGraded] = useState<Graded>()
   const zh = 'pinyin' in entry.word
   const answer = 'pinyin' in entry.word ? entry.word.pinyin : entry.word.word
   return (
@@ -245,8 +249,10 @@ function Typing({ entry, onAnswer, onNext, reaction }: Answering & { entry: Entr
       onSubmit={(event) => {
         event.preventDefault()
         if (!value.trim() || result !== undefined) return
-        const accepted = 'article' in entry.word && entry.word.article ? [answer, `${entry.word.article} ${answer}`] : answer
-        const correct = checkTyped(entry.lang, value, accepted)
+        const article = 'article' in entry.word ? entry.word.article : undefined
+        const grade = gradeTyped(entry.lang, value, article ? [answer, `${article} ${answer}`] : [answer], article)
+        const correct = grade.verdict !== 'wrong'
+        setGraded(grade)
         setResult(correct)
         onAnswer(entry, correct)
       }}
@@ -275,14 +281,14 @@ function Typing({ entry, onAnswer, onNext, reaction }: Answering & { entry: Entr
       {result === undefined ? (
         <button type="submit" className={primary} disabled={!value.trim()}>{t('check')}</button>
       ) : (
-        <Feedback entry={entry} correct={result} onNext={onNext} reaction={reaction} />
+        <Feedback entry={entry} correct={result} almost={graded?.verdict === 'almost'} onNext={onNext} reaction={reaction} why={<WordWhy entry={entry} mode="term" note={graded?.note} />} />
       )}
     </form>
   )
 }
 
 function Match({ words, onNext }: { words: Entry[]; onNext: () => void }) {
-  const { t } = useSettings()
+  const { t, lang } = useSettings()
   const meaning = useMeaning()
   const [right] = useState(() => shuffle(words))
   const [picked, setPicked] = useState<string>()
@@ -326,6 +332,7 @@ function Match({ words, onNext }: { words: Entry[]; onNext: () => void }) {
       {wrong && picked && (
         <p role="status" className="rounded-xl bg-correct/20 px-3 py-2">
           {t('wrong')} {t('rightAnswer')}: <b lang={htmlLang(words[0].lang)}>{words.find((e) => e.id === picked)!.display}</b> = {meaning(words.find((e) => e.id === picked)!)}
+          <span className="block text-sm">{lang === 'en' ? `“${meaning(words.find((e) => e.id === wrong)!)}” is the meaning of ` : `“${meaning(words.find((e) => e.id === wrong)!)}” là nghĩa của `}<b lang={htmlLang(words[0].lang)}>{words.find((e) => e.id === wrong)!.display}</b>.</span>
         </p>
       )}
       <button type="button" data-enter className={primary} disabled={done.size < words.length} onClick={onNext}>{t('next')}</button>

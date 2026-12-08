@@ -1,3 +1,4 @@
+import { ClozeWhy, OrderWhy } from '../../components/Why'
 import { useState } from 'react'
 import { Scene } from '../../components/Art'
 import { primary } from '../../components/button'
@@ -50,20 +51,20 @@ export default function Test({ unit }: { unit: Unit }) {
         if (item.kind === 'order')
           return (
             <OrderQuestion lang={unit.lang} text={item.text} words={zhWords} answer={practice} next={next}
+              explain={(ok, built) => <OrderWhy lang={unit.lang} text={item.text} built={ok ? undefined : built} translation={pick(item)} />}
               prompt={<><h2 className="text-lg font-bold">{t('orderSentence')}</h2><p className="text-xl">{pick(item)}</p></>} />
           )
         const { exercise } = item
         return (
           <ChoiceQuestion lang={unit.lang} options={exercise.options} correct={exercise.answer} optionLang={htmlLang(unit.lang)} answer={practice} next={next}
+            explain={(picked) => <ClozeWhy point={unit.grammar.find((g) => g.exercises.includes(exercise))} lang={unit.lang} before={exercise.before} after={exercise.after} answer={exercise.answer} picked={picked} translation={pick(exercise)} />}
             prompt={
               <>
                 <h2 className="text-lg font-bold">{t('fillBlank')}</h2>
                 <p lang={htmlLang(unit.lang)} className="text-2xl font-bold">{exercise.before}<span className="mx-1 inline-block min-w-14 border-b-4 border-accent">&nbsp;</span>{exercise.after}</p>
                 <p className="text-text-muted">{pick(exercise)}</p>
               </>
-            }>
-            <p lang={htmlLang(unit.lang)} className="text-lg font-bold">{exercise.before + exercise.answer + exercise.after}</p>
-          </ChoiceQuestion>
+            } />
         )
       }}
     </Series>

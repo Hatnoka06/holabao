@@ -7,7 +7,7 @@ import { primary } from './button'
 import { htmlLang } from './WordCard'
 
 /** Xếp ô chữ thành câu (sắp xếp câu, dịch VI → ES/ZH) */
-export default function OrderTiles({ lang, text, words, locked, onCheck }: { lang: 'es' | 'zh'; text: string; words: Set<string>; locked: boolean; onCheck: (correct: boolean) => void }) {
+export default function OrderTiles({ lang, text, words, locked, onCheck }: { lang: 'es' | 'zh'; text: string; words: Set<string>; locked: boolean; onCheck: (correct: boolean, built: string) => void }) {
   const { t } = useSettings()
   const [bank] = useState(() => shuffle(tokens(lang, text, words).map((word, id) => ({ word, id }))))
   const [chosen, setChosen] = useState<number[]>([])
@@ -32,7 +32,7 @@ export default function OrderTiles({ lang, text, words, locked, onCheck }: { lan
         ))}
       </div>
       {!locked && (
-        <button type="button" data-enter className={primary} disabled={chosen.length < bank.length} onClick={() => onCheck(sameSentence(lang, chosen.map(word), text))}>
+        <button type="button" data-enter className={primary} disabled={chosen.length < bank.length} onClick={() => onCheck(sameSentence(lang, chosen.map(word), text), chosen.map(word).join(lang === 'zh' ? '' : ' '))}>
           {t('check')}
         </button>
       )}
