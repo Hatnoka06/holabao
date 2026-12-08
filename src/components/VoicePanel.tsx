@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { SOUND_KEY, playAnswer, soundOn } from '../lib/sfx'
 import { PITCHES, RATES, pickVoice, regionOf, setVoice, speak, voiceKey, voicesFor, type VoiceLang } from '../lib/tts'
 import { useSettings, type PinyinHelp } from '../settings'
 import { read, write } from '../storage'
@@ -25,6 +26,7 @@ export default function VoicePanel({ only }: { only?: 'es' | 'zh' }) {
   const voices = useVoices()
   const [speed, setSpeed] = useState(() => read('holabao.rate') ?? '1')
   const [pitch, setPitch] = useState(() => read('holabao.pitch') ?? '1')
+  const [sound, setSound] = useState(() => (soundOn() ? 'on' : 'off'))
   const [, refresh] = useState(0)
   const langs: [VoiceLang, string][] = [['es-ES', t('spanish')], ['zh-CN', t('chinese')]]
 
@@ -66,6 +68,11 @@ export default function VoicePanel({ only }: { only?: 'es' | 'zh' }) {
         write('holabao.pitch', v)
         speak(SAMPLE[sampleLang], sampleLang)
       }} options={PITCHES.map((p) => ({ value: String(p), label: t(p > 1 ? 'pitchHigh' : p < 1 ? 'pitchLow' : 'pitchNormal') }))} />
+      <Choice legend={t('answerSound')} name="answerSound" value={sound} onChange={(v) => {
+        setSound(v)
+        write(SOUND_KEY, v)
+        if (v === 'on') playAnswer(true, true)
+      }} options={[{ value: 'on', label: t('soundOn') }, { value: 'off', label: t('soundOff') }]} />
       {only !== 'es' && (
         <div className="flex flex-col gap-1">
           <Choice wide legend={t('pinyinHelp')} name="pinyinHelp" value={pinyinHelp} onChange={(v) => setPinyinHelp(v as PinyinHelp)}

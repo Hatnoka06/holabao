@@ -162,3 +162,6 @@
 - [x] Giọng đọc: nhận mọi giọng cùng thứ tiếng (es-MX, zh-TW…), ghi vùng, đổi là nghe thử; thêm tốc độ 1.25× và độ cao giọng; nút loa trên thanh bài học mở chỉnh nhanh
 - [x] Pinyin khi luyện tập: Tự động (HSK 1–2 luôn hiện, từ HSK 3 chạm để hiện) / Luôn hiện / Chạm để hiện / Ẩn; dưới đề, đáp án, ô xếp chữ, thẻ ôn; tra pinyin bằng từ điển trong app
 - [x] Khung đứng yên: không nảy khi kéo quá mép, không phóng to khi chạm hai lần, thanh cuộn giữ chỗ, đổi màn chỉ mờ dần, sang câu mới tự về đầu câu
+
+- [x] Sửa chấm sai khi gõ danh từ kèm mạo từ ("la clase" giờ đúng như "clase"); test trong logic.test.ts
+- [x] Tiếng đúng/sai (Web Audio tự tổng hợp, mở khóa âm thanh iOS ở lần chạm đầu); bật/tắt trong Cài đặt → giọng đọc; đi theo tài khoản (holabao.sound)

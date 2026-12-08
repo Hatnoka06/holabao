@@ -23,6 +23,8 @@ import { buildSteps, reask, shuffle, type Step } from '../lib/exercises'
 import { dayKey, newWordLimits } from '../lib/progress'
 import { loadResume, useResumable } from '../lib/resume'
 import { checkTyped, numberedToMarks } from '../lib/text'
+import { useAnswerSound } from '../lib/useAnswerSound'
+import { playAnswer } from '../lib/sfx'
 import { useShortcuts } from '../lib/useShortcuts'
 import { useSettings } from '../settings'
 
@@ -175,6 +177,7 @@ function Feedback({ entry, correct, onNext }: { entry: Entry; correct: boolean; 
   const { t, lang, show } = useSettings()
   const meaning = useMeaning()
   const [scene] = useState(() => answerScene(correct, { vi: entry.word.vi, display: entry.display }))
+  useAnswerSound(correct)
   return (
     <div role="status" className={`verdict flex flex-col gap-2 rounded-2xl border-4 p-3 ${correct ? 'border-correct' : 'border-wrong'}`}>
       <Couple size={60} scene={scene} />
@@ -242,7 +245,8 @@ function Typing({ entry, onAnswer, onNext, reaction }: Answering & { entry: Entr
       onSubmit={(event) => {
         event.preventDefault()
         if (!value.trim() || result !== undefined) return
-        const correct = checkTyped(entry.lang, value, answer)
+        const accepted = 'article' in entry.word && entry.word.article ? [answer, `${entry.word.article} ${answer}`] : answer
+        const correct = checkTyped(entry.lang, value, accepted)
         setResult(correct)
         onAnswer(entry, correct)
       }}
@@ -308,7 +312,11 @@ function Match({ words, onNext }: { words: Entry[]; onNext: () => void }) {
               if (picked === e.id) {
                 setDone(new Set(done).add(e.id))
                 setPicked(undefined)
-              } else setWrong(e.id)
+                playAnswer(true)
+              } else {
+                setWrong(e.id)
+                playAnswer(false)
+              }
             }}>
               {meaning(e)}
             </button>

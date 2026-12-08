@@ -56,3 +56,9 @@ test('chọn giọng: đúng vùng, ưu tiên Natural rồi Google', () => {
   expect(pickVoice(list.slice(0, 1), 'zh-CN')).toBeUndefined()
   expect(pickVoice(list, 'zh-CN', 'Tingting')?.name).toBe('Tingting')
 })
+
+test('gõ kèm mạo từ vẫn đúng', () => {
+  expect(checkTyped('es', 'la clase', ['clase', 'la clase'])).toBe(true)
+  expect(checkTyped('es', 'clase ', ['clase', 'la clase'])).toBe(true)
+  expect(checkTyped('es', 'el clase', ['clase', 'la clase'])).toBe(false)
+})

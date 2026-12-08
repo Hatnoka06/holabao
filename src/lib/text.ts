@@ -19,7 +19,9 @@ export function numberedToMarks(input: string): string {
 
 const tidy = (s: string) => s.normalize('NFC').toLowerCase().replace(/[¿?¡!.,'’]/g, '').trim().replace(/\s+/g, ' ')
 
-export function checkTyped(lang: 'es' | 'zh', typed: string, answer: string): boolean {
+/** answer có thể là nhiều cách viết đúng (vd. "clase" và "la clase") */
+export function checkTyped(lang: 'es' | 'zh', typed: string, answer: string | string[]): boolean {
+  if (Array.isArray(answer)) return answer.some((one) => checkTyped(lang, typed, one))
   if (lang === 'es') return tidy(typed) === tidy(answer)
   const compact = (s: string) => tidy(numberedToMarks(s)).replace(/\s/g, '')
   return compact(typed) === compact(answer)
