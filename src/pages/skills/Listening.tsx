@@ -27,7 +27,7 @@ export default function Listening({ unit }: { unit: Unit }) {
             answer(ok)
             void recordPractice('listening', unit.id, ok, goal)
           }}
-          prompt={<><h2 className="text-lg font-bold">{t('listenMeaning')}</h2><Speak text={line.text} lang={unit.lang} big /></>}>
+          prompt={<><h2 className="text-lg font-bold">{t('listenMeaning')}</h2><Speak text={line.text} lang={unit.lang} big autoPlay /></>}>
           <p lang={htmlLang(unit.lang)} className="text-lg font-bold">{line.text}</p>
         </ChoiceQuestion>
       )}

@@ -174,3 +174,4 @@
 - [x] Viết chi tiết 38 bài ngữ pháp ES A1
 - [x] Rà soát 692 bài lý thuyết: sửa 4 lời giải thích, đổi công thức HSK5–6 sang tiếng Việt
 - [ ] Viết chi tiết ES A2 → C2 và ZH HSK1 → HSK6 (cùng khuôn sections / mistakes / tip)
+- [x] Câu luyện nghe tự đọc một lần khi hiện ra (bài học, câu hỏi từ, kỹ năng Nghe, thi thử); bấm loa để nghe lại

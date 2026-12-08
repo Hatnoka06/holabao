@@ -166,7 +166,7 @@ function Question({ lang, item, answer, next }: { lang: 'es' | 'zh'; item: ExamI
   if (item.kind === 'sentence')
     return (
       <ChoiceQuestion lang={lang} options={[item.line, ...item.others].map(pick)} correct={pick(item.line)} answer={answer} next={next}
-        prompt={<><h2 className="text-lg font-bold">{t('listenMeaning')}</h2><Speak text={item.line.text} lang={lang} big /></>}>
+        prompt={<><h2 className="text-lg font-bold">{t('listenMeaning')}</h2><Speak text={item.line.text} lang={lang} big autoPlay /></>}>
         <p lang={hl} className="text-lg font-bold">{item.line.text}</p>
       </ChoiceQuestion>
     )

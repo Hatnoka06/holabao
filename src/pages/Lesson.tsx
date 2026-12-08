@@ -205,7 +205,7 @@ function Choose({ step, onAnswer, onNext, reaction }: Answering & { step: Extrac
     <PinyinScope>
     <div className="flex flex-col gap-4 text-center">
       <h2 className="text-lg font-bold">{t(step.kind === 'listen' ? 'listenChoose' : 'chooseMeaning')}</h2>
-      {step.kind === 'listen' ? <Speak text={entry.display} lang={entry.lang} big /> : <p><Term entry={entry} /><PinyinUnder text={entry.display} /></p>}
+      {step.kind === 'listen' ? <Speak text={entry.display} lang={entry.lang} big autoPlay /> : <p><Term entry={entry} /><PinyinUnder text={entry.display} /></p>}
       {step.kind !== 'listen' && <PinyinToggle texts={[entry.display]} />}
       <div className="grid gap-2 sm:grid-cols-2">
         {step.options.map((option, i) => (

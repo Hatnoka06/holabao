@@ -20,7 +20,7 @@ export default function WordQuestion({ item, answer, next }: { item: QuizItem; a
           <h2 className="text-lg font-bold">{t(kind === 'meaning' ? 'whatMeans' : kind === 'term' ? 'whichWord' : 'hearWord')}</h2>
           {kind === 'meaning' && <p><Term entry={entry} /><PinyinUnder text={entry.display} /></p>}
           {kind === 'term' && <p className="text-3xl font-extrabold">{meaning(entry)}</p>}
-          {kind === 'listen' && <Speak text={entry.display} lang={entry.lang} big />}
+          {kind === 'listen' && <Speak text={entry.display} lang={entry.lang} big autoPlay />}
         </>
       }>
       <p><span lang={htmlLang(entry.lang)} className="text-xl font-bold">{entry.display}</span> {'pinyin' in entry.word && <Pinyin text={entry.word.pinyin} />} · {meaning(entry)}</p>
