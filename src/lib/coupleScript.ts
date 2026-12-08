@@ -643,11 +643,13 @@ export const TOO_MUCH: Record<Who, Beat[]> = {
 
 /* ===== Chào theo giờ, theo chuỗi ngày, khi bạn vắng lâu ===== */
 
-export function greetScene({ hour, days, checkedIn, away }: { hour: number; days: number; checkedIn: boolean; away: boolean }): Beat[] {
+export function greetScene({ hour, days, checkedIn, away, name = '' }: { hour: number; days: number; checkedIn: boolean; away: boolean; name?: string }): Beat[] {
+  const You = name || 'Bạn'
+  const YouEn = name || 'You'
   if (away)
     return [
       { both: [{ walk: 'bao', to: 0.34, fast: true, mood: 'surprised' }, { walk: 'churro', to: 0.6 }] },
-      { both: [{ act: 'bao', do: 'cry' }, { say: 'bao', mood: 'sad', line: l('Bạn đi đâu mất tiêu vậy! Bao nhớ bạn lắm đó!', 'Where did you go?! I missed you so much!') }] },
+      { both: [{ act: 'bao', do: 'cry' }, { say: 'bao', mood: 'sad', line: l(`${You} đi đâu mất tiêu vậy! Bao nhớ ${name || 'bạn'} lắm đó!`, `Where did you go, ${name || 'you'}?! I missed you so much!`) }] },
       { say: 'churro', mood: 'shy', line: l('…Anh cũng nhớ. Một chút thôi. Học lại nhẹ nhàng nha.', '…I missed you too. A little. Ease back in.') },
       { both: [{ act: 'bao', do: 'hug' }, { act: 'churro', do: 'nod' }, { mood: 'bao', is: 'love' }] },
     ]
@@ -659,20 +661,20 @@ export function greetScene({ hour, days, checkedIn, away }: { hour: number; days
         ]
       : hour < 10
         ? [
-            { both: [{ act: 'bao', do: 'yawn' }, { say: 'bao', mood: 'hello', line: l('Chào buổi sáng~ 早上好 zǎoshang hǎo!', 'Morning~ 早上好 zǎoshang hǎo!') }] },
+            { both: [{ act: 'bao', do: 'yawn' }, { say: 'bao', mood: 'hello', line: l(`Chào buổi sáng${name ? ' ' + name : ''}~ 早上好 zǎoshang hǎo!`, `Morning${name ? ' ' + name : ''}~ 早上好 zǎoshang hǎo!`) }] },
             { both: [{ act: 'churro', do: 'wave' }, { say: 'churro', mood: 'hello', line: l('¡Buenos días! Uống nước rồi học nha.', '¡Buenos días! Drink some water, then study.') }] },
           ]
         : hour < 17
           ? [
-              { both: [{ act: 'bao', do: 'wave' }, { say: 'bao', mood: 'hello', line: l('Bạn tới rồi~ 你好 nǐ hǎo!', 'You’re here~ 你好 nǐ hǎo!') }] },
+              { both: [{ act: 'bao', do: 'wave' }, { say: 'bao', mood: 'hello', line: l(`${You} tới rồi~ 你好 nǐ hǎo!`, `${YouEn}${name ? ' is' : '’re'} here~ 你好 nǐ hǎo!`) }] },
               { both: [{ act: 'churro', do: 'wave' }, { say: 'churro', mood: 'hello', line: l('¡Hola! Hôm nay học gì đây?', '¡Hola! What are we learning today?') }] },
             ]
           : [
-              { both: [{ act: 'bao', do: 'wave' }, { say: 'bao', mood: 'hello', line: l('Chiều rồi nè~ 晚上好 wǎnshang hǎo!', 'Evening~ 晚上好 wǎnshang hǎo!') }] },
+              { both: [{ act: 'bao', do: 'wave' }, { say: 'bao', mood: 'hello', line: l(`Chiều rồi nè${name ? ' ' + name : ''}~ 晚上好 wǎnshang hǎo!`, `Evening${name ? ' ' + name : ''}~ 晚上好 wǎnshang hǎo!`) }] },
               { both: [{ act: 'churro', do: 'wave' }, { say: 'churro', mood: 'hello', line: l('¡Buenas tardes! Học chút rồi nghỉ.', '¡Buenas tardes! A bit of study, then rest.') }] },
             ]
   const after: Beat[] = checkedIn
-    ? [{ both: [{ act: 'churro', do: 'nod' }, { say: 'churro', mood: 'proud', line: l('Hôm nay bạn học rồi. Giỏi đó.', 'You studied today. Nice.') }] }]
+    ? [{ both: [{ act: 'churro', do: 'nod' }, { say: 'churro', mood: 'proud', line: l(`Hôm nay ${name || 'bạn'} học rồi. Giỏi đó.`, 'You studied today. Nice.') }] }]
     : days >= 3
       ? [{ both: [{ act: 'bao', do: 'clap' }, { say: 'bao', mood: 'celebrate', line: l(`${days} ngày liền rồi đó! Hôm nay đừng để đứt nha~`, `${days} days in a row! Don’t break it today~`) }] }]
       : []

@@ -158,6 +158,7 @@ export default function Couple({ sleepy = false, size = 88, scene: given, intro,
           opened.current = true
           await play(opening)
           await sleep(2200)
+          tidy()
         }
       }
       while (ticket.on) {

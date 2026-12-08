@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { saveName, savedName } from '../lib/coupleLore'
 import { BACKDROPS, lookSvg, pickLook, saveChoice, savedChoice, WARDROBE, type Choice, type Who } from '../lib/wardrobe'
 import { useSettings } from '../settings'
 import Art from './Art'
@@ -14,6 +15,7 @@ export default function Wardrobe({ days }: { days: number }) {
     saveChoice(next)
   }
   const who: Who[] = ['bao', 'churro']
+  const [name, setName] = useState(savedName)
   const tile = (on: boolean, locked = false) =>
     `flex min-h-11 flex-col items-center justify-center gap-1 rounded-2xl border-2 px-2 py-2 text-center text-xs font-bold ${on ? 'border-accent bg-accent/15' : 'border-line'} ${locked ? 'opacity-45' : ''}`
 
@@ -23,6 +25,12 @@ export default function Wardrobe({ days }: { days: number }) {
         <h2 id="wardrobe-title" className="text-xl font-extrabold">{t('wardrobe')}</h2>
         <p className="text-sm text-text-muted">{t('wardrobeHelp')}</p>
       </div>
+      <label className="flex flex-col gap-1">
+        <span className="font-bold">{t('yourName')}</span>
+        <input value={name} maxLength={20} autoComplete="nickname" className="min-h-11 rounded-2xl border-2 border-line bg-bg px-3"
+          onChange={(e) => setName(e.target.value)} onBlur={() => saveName(name)} />
+        <span className="text-xs text-text-muted">{t('yourNameHelp')}</span>
+      </label>
       {who.map((w) => {
         const look = pickLook(w, { mood: 'happy', choice, days })
         return (

@@ -5,6 +5,7 @@ import { Icon, Mascot, Scene } from '../components/Art'
 import Loading from '../components/Loading'
 import ReportsList from '../components/ReportsList'
 import Wardrobe from '../components/Wardrobe'
+import Characters from '../components/Characters'
 import { Card, Page } from '../components/Page'
 import { byId } from '../content'
 import { badges } from '../lib/badges'
@@ -84,6 +85,9 @@ export default function Profile() {
             </li>
           ))}
         </ul>
+      </Card>
+      <Card>
+        <Characters />
       </Card>
       <Card>
         <Wardrobe days={checked.size} />

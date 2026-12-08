@@ -1,7 +1,7 @@
 /** Cài đặt đi theo tài khoản: lưu trong hồ sơ người dùng của Supabase, không cần thêm bảng */
 import { read, write } from '../storage'
 
-export const PREF_KEYS = ['holabao.lang', 'holabao.theme', 'holabao.toneColors', 'holabao.goal', 'holabao.show', 'holabao.study', 'holabao.pinyinHelp', 'holabao.rate', 'holabao.pitch', 'holabao.sound', 'holabao.wardrobe', 'holabao.voice.es-ES', 'holabao.voice.zh-CN'] as const
+export const PREF_KEYS = ['holabao.lang', 'holabao.theme', 'holabao.toneColors', 'holabao.goal', 'holabao.show', 'holabao.study', 'holabao.pinyinHelp', 'holabao.rate', 'holabao.pitch', 'holabao.sound', 'holabao.wardrobe', 'holabao.nickname', 'holabao.bond', 'holabao.voice.es-ES', 'holabao.voice.zh-CN'] as const
 const LAST = 'holabao.prefsSynced'
 export const PREFS_EVENT = 'holabao:prefs'
 

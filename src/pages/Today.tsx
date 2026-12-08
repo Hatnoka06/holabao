@@ -2,9 +2,8 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router'
 import { Icon, Mascot, Scene } from '../components/Art'
 import Couple from '../components/Couple'
-import { useState } from 'react'
-import { CHATS, chatScene, greetScene, streakScene } from '../lib/coupleScript'
-import type { Cue } from '../components/Couple'
+import { streakScene } from '../lib/coupleScript'
+import CoupleCorner from '../components/CoupleCorner'
 import { rememberDays } from '../lib/wardrobe'
 import { primary } from '../components/button'
 import Loading from '../components/Loading'
@@ -27,7 +26,6 @@ const MILESTONES = [7, 30, 100]
 export default function Today() {
   const { t, goal, study, lang } = useSettings()
   const { current, passed, unlocked } = useUnits()
-  const [cue, setCue] = useState<Cue>()
   const data = useLiveQuery(async () => {
     const now = new Date()
     const start = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime()
@@ -144,19 +142,7 @@ export default function Today() {
         <span className="idle hidden lg:block"><Mascot lang={study} mood={checkedIn ? mood : 'sleep'} size={96} /></span>
       </header>
 
-      <section className="rise overflow-hidden rounded-card border border-line bg-card px-2 pt-2" aria-label={t('coupleCorner')}>
-        <Couple sleepy={!checkedIn && !cue && (now.getHours() >= 22 || now.getHours() < 5)} stage="auto" cue={cue}
-          intro={greetScene({ hour: now.getHours(), days, checkedIn, away })} />
-        <div className="flex flex-wrap items-center gap-2 px-2 pt-1 pb-3">
-          <span className="text-sm font-bold text-text-muted">{t('chatWith')}</span>
-          {CHATS.map((c) => (
-            <button key={c.id} type="button" className="chat-chip min-h-9 rounded-button border-2 border-line bg-bg px-3 text-sm font-bold"
-              onClick={() => setCue({ key: Date.now(), beats: chatScene(c.id, study) })}>
-              {c.label[lang]}
-            </button>
-          ))}
-        </div>
-      </section>
+      <CoupleCorner now={now} days={days} checkedIn={checkedIn} away={away} studyDays={checked.size} />
 
       {checkedIn && MILESTONES.includes(days) && (
         <Card className="flex flex-col items-center gap-2 text-center">
