@@ -6,9 +6,9 @@ import Couple from './Couple'
 import { useAnswerSound } from '../lib/useAnswerSound'
 
 /** Phản hồi sau mỗi câu: Bao và Churro diễn theo kết quả (và theo nghĩa của từ), đáp án, nút tiếp */
-export default function Verdict({ correct, almost, onNext, word, children, noAnswerLabel }: { lang: 'es' | 'zh'; correct: boolean; almost?: boolean; onNext: () => void; word?: Word; children?: ReactNode; noAnswerLabel?: boolean }) {
+export default function Verdict({ lang, correct, almost, onNext, word, children, noAnswerLabel }: { lang: 'es' | 'zh'; correct: boolean; almost?: boolean; onNext: () => void; word?: Word; children?: ReactNode; noAnswerLabel?: boolean }) {
   const { t } = useSettings()
-  const [scene] = useState(() => answerScene(correct, word))
+  const [scene] = useState(() => answerScene(correct, word, { almost, lang }))
   useAnswerSound(correct)
   return (
     <div role="status" className={`verdict flex flex-col gap-2 rounded-2xl border-4 p-3 ${almost ? 'border-churro' : correct ? 'border-correct' : 'border-wrong'}`}>

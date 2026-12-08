@@ -1,10 +1,12 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { SCENES, SLEEP, TAPS, wordScene, type Act, type Beat, type Who, type Word } from '../lib/coupleScript'
+import { SCENES, SLEEP, TAPS, TEASE, TOO_MUCH, wordScene, type Act, type Beat, type Who, type Word } from '../lib/coupleScript'
 import { shuffle } from '../lib/exercises'
+import { pickBackdrop, savedChoice, type Backdrop as Stage, type Look, type Prop, type Situation } from '../lib/wardrobe'
 import { useSettings } from '../settings'
-import { Mascot, type Mood } from './Art'
+import { Mascot, useLook, type Mood } from './Art'
+import Backdrop from './Backdrop'
 
-type Actor = { x: number; left: boolean; mood: Mood; walking: boolean; say: string; act: Act | ''; actKey: number }
+type Actor = { x: number; left: boolean; mood: Mood; walking: boolean; say: string; act: Act | ''; actKey: number; prop?: Prop; dress?: Look }
 type Cast = Record<Who, Actor>
 
 const START: Cast = {
@@ -13,16 +15,28 @@ const START: Cast = {
 }
 // Bao bước nhỏ nhảy chân sáo; Churro bước dậm chân, nhanh hơn khi đang cáu
 const SPEED: Record<Who, number> = { bao: 90, churro: 110 }
-const ACT_MS: Record<Act, number> = { hop: 900, spin: 900, stomp: 900, kiss: 1300, shiver: 800, gift: 1500, hug: 1600, steam: 1400, eat: 1500, sing: 1600, bow: 1100, sweat: 1300, rain: 2000, snow: 2000, sun: 1800, swim: 1800, bloom: 1600, coin: 1400, fly: 1800, point: 1100, ring: 1200 }
+const ACT_MS: Record<Act, number> = {
+  hop: 900, spin: 900, stomp: 900, kiss: 1300, shiver: 800, gift: 1500, hug: 1600, steam: 1400, eat: 1500, sing: 1600, bow: 1100, sweat: 1300, rain: 2000, snow: 2000, sun: 1800, swim: 1800, bloom: 1600, coin: 1400, fly: 1800, point: 1100, ring: 1200,
+  wave: 1200, dance: 1800, clap: 1200, facepalm: 1400, flex: 1300, confused: 1400, idea: 1300, cry: 1600, yawn: 1500, highfive: 1100, nod: 900, strum: 1800, photo: 1000,
+}
 
 const quiet = () => typeof matchMedia !== 'undefined' && matchMedia('(prefers-reduced-motion: reduce)').matches
 
-/** Sân khấu nhỏ: Bao và Churro tự đi lại, nói chuyện, làm trò; chạm vào để trêu */
-/** `scene`: diễn đúng một cảnh (phản ứng theo bài học) rồi đứng chờ; không có thì tự diễn ngẫu nhiên mãi */
-export default function Couple({ sleepy = false, size = 88, scene: given }: { sleepy?: boolean; size?: number; scene?: Beat[] }) {
+/** Câu bạn nói với hai đứa: đổi `key` là diễn ngay cảnh mới, xong thì quay về tự diễn */
+export type Cue = { key: number; beats: Beat[] }
+
+/**
+ * Sân khấu nhỏ: Bao và Churro tự đi lại, nói chuyện, làm trò, cầm đồ, thay đồ; chạm vào để trêu.
+ * `scene`: diễn đúng một cảnh rồi đứng chờ; không có thì tự diễn ngẫu nhiên mãi (mở đầu bằng `intro` nếu có).
+ * `stage`: phông nền ('auto' theo giờ và tủ đồ; mặc định không có).
+ */
+export default function Couple({ sleepy = false, size = 88, scene: given, intro, cue, stage: wanted, situation }: {
+  sleepy?: boolean; size?: number; scene?: Beat[]; intro?: Beat[]; cue?: Cue; stage?: Stage | 'auto'; situation?: Situation
+}) {
   const { lang } = useSettings()
   // Giữ cảnh đầu tiên: trang vẽ lại không làm cảnh diễn lại từ đầu
   const [scene] = useState(given)
+  const [opening] = useState(intro)
   const [cast, setCast] = useState<Cast>(() =>
     sleepy
       ? { bao: { ...START.bao, x: 0.34, mood: 'sleep', say: SLEEP.bao[lang] }, churro: { ...START.churro, x: 0.54, left: true, mood: 'sleep' } }
@@ -30,6 +44,10 @@ export default function Couple({ sleepy = false, size = 88, scene: given }: { sl
         ? { bao: { ...START.bao, x: 0.22, left: false }, churro: { ...START.churro, x: 0.64, left: true } }
         : START,
   )
+  const [bg, setBg] = useState<Stage | undefined>(() => (wanted === 'auto' ? pickBackdrop(new Date(), savedChoice()) : wanted))
+  const baseBg = useRef(bg)
+  const lookBao = useLook('bao', cast.bao.mood, sleepy ? 'sleep' : situation)
+  const lookChurro = useLook('churro', cast.churro.mood, sleepy ? 'sleep' : situation)
   const [walkMs, setWalkMs] = useState<Record<Who, number>>({ bao: 0, churro: 0 })
   const stage = useRef<HTMLDivElement>(null)
   const [width, setWidth] = useState(320)
@@ -65,10 +83,13 @@ export default function Couple({ sleepy = false, size = 88, scene: given }: { sl
   const sleep = (ms: number) => new Promise<void>((done) => setTimeout(done, ms))
 
   const run = useCallback(
-    async (beat: Beat): Promise<void> => {
-      if (!live.current) return
-      if ('both' in beat) return void (await Promise.all(beat.both.map(run)))
+    async (beat: Beat, ticket: { on: boolean }): Promise<void> => {
+      if (!live.current || !ticket.on) return
+      if ('both' in beat) return void (await Promise.all(beat.both.map((b) => run(b, ticket))))
       if ('wait' in beat) return sleep(beat.wait)
+      if ('hold' in beat) return patch(beat.hold, { prop: beat.prop })
+      if ('dress' in beat) return patch(beat.dress, { dress: beat.look })
+      if ('bg' in beat) return void (baseBg.current !== undefined && setBg(beat.bg))
       if ('is' in beat) return patch(beat.mood, { mood: beat.is })
       if ('face' in beat) {
         const me = castRef.current[beat.face]
@@ -79,12 +100,13 @@ export default function Couple({ sleepy = false, size = 88, scene: given }: { sl
         const text = beat.line[lang]
         patch(beat.say, { say: text, ...(beat.mood ? { mood: beat.mood } : {}) })
         await sleep(beat.ms ?? Math.max(1800, text.length * 70))
-        return patch(beat.say, { say: '' })
+        // Cảnh cũ bị ngắt giữa chừng thì không xoá lời của cảnh mới
+        return void (ticket.on && patch(beat.say, { say: '' }))
       }
       if ('act' in beat) {
-        patch(beat.act, { act: beat.do, actKey: Date.now() })
+        patch(beat.act, { act: beat.do, actKey: Date.now() + Math.random() })
         await sleep(ACT_MS[beat.do])
-        return patch(beat.act, { act: '' })
+        return void (ticket.on && patch(beat.act, { act: '' }))
       }
       const me = castRef.current[beat.walk]
       const width = stage.current?.clientWidth ?? 320
@@ -92,28 +114,59 @@ export default function Couple({ sleepy = false, size = 88, scene: given }: { sl
       patch(beat.walk, { x: beat.to, left: beat.to < me.x, walking: ms > 0, ...(beat.mood ? { mood: beat.mood } : {}) })
       setWalkMs((m) => ({ ...m, [beat.walk]: ms }))
       await sleep(ms)
-      patch(beat.walk, { walking: false })
+      if (ticket.on) patch(beat.walk, { walking: false })
     },
     [lang, patch, size],
   )
 
+  /** Hết một cảnh: bỏ đồ đang cầm, mặc lại đồ thường, về phông cũ */
+  const tidy = useCallback(() => {
+    for (const who of ['bao', 'churro'] as const) patch(who, { say: '', act: '', prop: undefined, dress: undefined })
+    if (baseBg.current) setBg(baseBg.current)
+  }, [patch])
+
+  const opened = useRef(false)
+  const [teasing, setTeasing] = useState<{ key: number; beats: Beat[] }>()
+  const live2 = cue && cue.key ? cue : teasing
   // Diễn lần lượt các cảnh, nghỉ một chút giữa hai cảnh
   useEffect(() => {
-    // Mỗi lần gắn một vé riêng: lần chạy cũ (StrictMode, đổi ngôn ngữ) tự dừng, không diễn chồng
+    // Mỗi lần gắn một vé riêng: lần chạy cũ (StrictMode, đổi ngôn ngữ, câu bạn vừa bấm) tự dừng, không diễn chồng
     const ticket = { on: true }
     live.current = true
     if (sleepy) return () => void (live.current = false)
-    if (scene)
-      void (async () => {
+    const play = async (beats: Beat[]) => {
+      for (const beat of beats) if (ticket.on) await run(beat, ticket)
+    }
+    void (async () => {
+      if (live2) {
+        tidy()
+        // Đang ngủ mà bạn gọi thì thức dậy
+        for (const who of ['bao', 'churro'] as const) if (castRef.current[who].mood === 'sleep') patch(who, { mood: 'hello' })
+        await sleep(120)
+        await play(live2.beats)
+        if (!ticket.on) return
+        await sleep(1400)
+        if (!ticket.on) return
+        tidy()
+        if (scene) return
+      } else if (scene) {
         await sleep(250)
-        for (const beat of scene) if (ticket.on) await run(beat)
-      })()
-    else void (async () => {
-      await sleep(900)
+        return play(scene)
+      } else {
+        await sleep(900)
+        if (opening && !opened.current) {
+          opened.current = true
+          await play(opening)
+          await sleep(2200)
+        }
+      }
       while (ticket.on) {
-        for (const scene of shuffle(SCENES)) {
-          for (const beat of scene) if (ticket.on) await run(beat)
-          await sleep(2600)
+        for (const next of shuffle(SCENES)) {
+          await play(next)
+          if (!ticket.on) return
+          await sleep(1200)
+          tidy()
+          await sleep(1400)
           if (!ticket.on) return
         }
       }
@@ -122,20 +175,35 @@ export default function Couple({ sleepy = false, size = 88, scene: given }: { sl
       ticket.on = false
       live.current = false
     }
-  }, [run, sleepy, scene])
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [run, sleepy, scene, live2?.key])
 
+  // Chọc liên tục trong 4 giây: lần 1–2 bình thường, 3–4 cáu dần, lần 5 bạn kia nhảy vào
+  const taps = useRef<Record<Who, { n: number; at: number }>>({ bao: { n: 0, at: 0 }, churro: { n: 0, at: 0 } })
   const tap = (who: Who) => {
     if (sleepy) return patch(who, { say: SLEEP[who][lang], act: 'shiver', actKey: Date.now() })
-    const pick = TAPS[who][Math.floor(Math.random() * TAPS[who].length)]
-    patch(who, { say: pick.line[lang], mood: pick.mood, act: pick.act, actKey: Date.now() })
+    const now = Date.now()
+    const t = taps.current[who]
+    t.n = now - t.at < 4000 ? t.n + 1 : 1
+    t.at = now
+    if (t.n >= 5) {
+      t.n = 0
+      return setTeasing({ key: now, beats: TOO_MUCH[who] })
+    }
+    const pool = t.n >= 3 ? TEASE[who] : TAPS[who]
+    const pick = pool[Math.floor(Math.random() * pool.length)]
+    patch(who, { say: pick.line[lang], mood: pick.mood, act: pick.act, actKey: now })
     setTimeout(() => live.current && patch(who, { say: '', act: '' }), 2400)
   }
 
+  const looks: Record<Who, Look> = { bao: lookBao, churro: lookChurro }
   return (
-    <div ref={stage} className="couple relative w-full select-none" style={{ height: size * 1.3 + (size < 70 ? 86 : 112) }} aria-hidden="true">
+    <div ref={stage} className="couple relative w-full select-none" data-stage={bg} style={{ height: size * 1.3 + (size < 70 ? 86 : 112) }} aria-hidden="true">
+      {bg && <Backdrop kind={bg} />}
       <div className="couple-ground" />
       {(['bao', 'churro'] as const).map((who) => {
         const a = cast[who]
+        const look = { ...(a.dress ?? looks[who]), prop: a.prop }
         return (
           <div key={who} className="walker absolute bottom-3" data-who={who} data-walking={a.walking || undefined}
             style={{ left: `calc(${a.x} * (100% - ${size}px))`, width: size, transitionDuration: `${walkMs[who]}ms` }}>
@@ -149,7 +217,7 @@ export default function Couple({ sleepy = false, size = 88, scene: given }: { sl
               <span key={a.actKey} className={`act block ${a.act ? `act-${a.act}` : ''}`}>
                 <span className={`face block ${a.left ? 'face-left' : ''}`}>
                   <span className="gait block">
-                    <Mascot lang={who === 'bao' ? 'zh' : 'es'} mood={a.mood} size={size} />
+                    <Mascot lang={who === 'bao' ? 'zh' : 'es'} mood={a.mood} size={size} look={look} />
                   </span>
                 </span>
                 {a.act === 'kiss' && <Hearts n={3} />}
@@ -157,12 +225,19 @@ export default function Couple({ sleepy = false, size = 88, scene: given }: { sl
                 {a.act === 'hug' && <Hearts n={2} big />}
                 {a.act === 'steam' && <Steam />}
                 {a.act === 'eat' && <Crumbs />}
-                {a.act === 'sing' && <Notes />}
+                {(a.act === 'sing' || a.act === 'strum') && <Notes />}
                 {a.act === 'sweat' && <Sweat />}
                 {(a.act === 'rain' || a.act === 'snow' || a.act === 'bloom' || a.act === 'coin') && <Fall kind={a.act} />}
                 {a.act === 'sun' && <Sun />}
                 {a.act === 'swim' && <Bubbles />}
                 {a.act === 'ring' && <Ring />}
+                {(a.act === 'clap' || a.act === 'flex' || a.act === 'highfive' || a.act === 'dance') && <Sparks />}
+                {a.act === 'confused' && <Marks text="?" />}
+                {a.act === 'facepalm' && <Marks text="…" />}
+                {a.act === 'yawn' && <Marks text="z" />}
+                {a.act === 'idea' && <Bulb />}
+                {a.act === 'cry' && <Tears />}
+                {a.act === 'photo' && <Flash />}
               </span>
             </button>
           </div>
@@ -170,6 +245,56 @@ export default function Couple({ sleepy = false, size = 88, scene: given }: { sl
       })}
     </div>
   )
+}
+
+/** Lấp lánh: vỗ tay, khoe cơ, đập tay, nhảy */
+function Sparks() {
+  return (
+    <>
+      {[0, 1, 2].map((i) => (
+        <svg key={i} viewBox="0 0 20 20" className="fx-spark" style={{ ['--i' as string]: i }}>
+          <path d="M10 1 L12 8 L19 10 L12 12 L10 19 L8 12 L1 10 L8 8 Z" fill="var(--c-churro)" stroke="var(--c-outline)" strokeWidth="1.6" strokeLinejoin="round" />
+        </svg>
+      ))}
+    </>
+  )
+}
+
+/** Dấu hỏi (bối rối), ba chấm (cạn lời), chữ z (ngáp) bay trên đầu */
+function Marks({ text }: { text: string }) {
+  return (
+    <>
+      {[0, 1].map((i) => (
+        <span key={i} className="fx-mark" style={{ ['--i' as string]: i }}>{text}</span>
+      ))}
+    </>
+  )
+}
+
+function Bulb() {
+  return (
+    <svg viewBox="0 0 24 30" className="fx-bulb">
+      <path d="M12 2a9 9 0 0 0-5 16.5V22h10v-3.5A9 9 0 0 0 12 2Z" fill="var(--c-churro)" stroke="var(--c-outline)" strokeWidth="2" strokeLinejoin="round" />
+      <path d="M8 25h8M9 28h6" stroke="var(--c-outline)" strokeWidth="2" strokeLinecap="round" />
+      <path d="M12 8v6M9.5 11h5" stroke="var(--c-bao)" strokeWidth="1.8" strokeLinecap="round" />
+    </svg>
+  )
+}
+
+function Tears() {
+  return (
+    <>
+      {[0, 1, 2, 3].map((i) => (
+        <svg key={i} viewBox="0 0 12 16" className="fx-tear" style={{ ['--i' as string]: i, ['--s' as string]: i % 2 ? 1 : -1 }}>
+          <path d="M6 1C4 6 1 8 1 11a5 5 0 0 0 10 0c0-3-3-5-5-10Z" fill="var(--c-tint-sky)" stroke="var(--c-outline)" strokeWidth="1.6" strokeLinejoin="round" />
+        </svg>
+      ))}
+    </>
+  )
+}
+
+function Flash() {
+  return <span className="fx-flash" />
 }
 
 function Hearts({ n, big = false }: { n: number; big?: boolean }) {

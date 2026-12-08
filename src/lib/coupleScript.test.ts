@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { answerScene, doneScene, groupScene, wordScene } from './coupleScript'
+import { answerScene, CHATS, chatScene, doneScene, greetScene, groupScene, TEASE, TOO_MUCH, wordScene } from './coupleScript'
 
 const said = (beats: unknown) => JSON.stringify(beats)
 
@@ -41,8 +41,34 @@ test('đúng liên tiếp thì khen to dần, sai nhiều thì ôm dỗ', () => 
   expect(said(answerScene(true, plain))).toContain('Không tệ')
   answerScene(true, plain)
   expect(said(answerScene(true, plain))).toContain('Increíble')
-  expect(said(answerScene(false))).toContain('Sai rồi')
+  expect(said(answerScene(false))).toMatch(/Sai rồi|không phải rồi|Suýt nữa/)
   expect(said(answerScene(false))).toContain('Không sao đâu')
   expect(said(answerScene(false))).toContain('"hug"')
   expect(said(doneScene(0.4, false))).toContain('làm lại')
+})
+
+const lines = (beats: unknown) => JSON.stringify(beats).match(/"vi":"[^"]*","en":"[^"]*"/g) ?? []
+
+test('mỗi câu bạn bấm đều có lời đáp đủ hai thứ tiếng; Bao dạy tiếng Trung, Churro dạy tiếng Tây Ban Nha', () => {
+  for (const c of CHATS)
+    for (const study of ['es', 'zh'] as const) {
+      const beats = chatScene(c.id, study)
+      expect(beats.length).toBeGreaterThan(0)
+      expect(lines(beats).length).toBeGreaterThan(0)
+    }
+  expect(JSON.stringify(chatScene('teach', 'zh'))).toContain('"say":"bao","mood":"proud"')
+  expect(JSON.stringify(chatScene('teach', 'es'))).toContain('"say":"churro","mood":"proud"')
+})
+
+test('chào theo giờ; vắng lâu thì Bao khóc vì nhớ', () => {
+  expect(JSON.stringify(greetScene({ hour: 8, days: 0, checkedIn: false, away: false }))).toContain('早上好')
+  expect(JSON.stringify(greetScene({ hour: 23, days: 0, checkedIn: false, away: false }))).toContain('Buenas noches')
+  expect(JSON.stringify(greetScene({ hour: 14, days: 5, checkedIn: false, away: false }))).toContain('5 ngày liền')
+  expect(JSON.stringify(greetScene({ hour: 14, days: 0, checkedIn: false, away: true }))).toContain('"do":"cry"')
+})
+
+test('chọc nhiều có lời riêng, chọc quá thì bạn kia bênh', () => {
+  expect(TEASE.bao.length).toBeGreaterThan(1)
+  expect(JSON.stringify(TOO_MUCH.bao)).toContain('Đừng bắt nạt Bao')
+  expect(JSON.stringify(TOO_MUCH.churro)).toContain('Basta')
 })

@@ -134,7 +134,7 @@ function Session({ unitId, words, practice }: { unitId: string; words: Entry[]; 
     return (
       <Card>
         <div className="flex flex-col items-center gap-3 text-center">
-          <Couple size={92} scene={doneScene((words.length - missed.size) / words.length)} />
+          <Couple size={92} scene={doneScene((words.length - missed.size) / words.length)} {...((words.length - missed.size) / words.length >= 0.9 ? { stage: 'party', situation: 'win' } : { stage: 'auto' })} />
           <p className="text-xl font-extrabold">{t('lessonDone')}</p>
           <p>{t('score')}: {words.length - missed.size}/{words.length}</p>
           <button type="button" className={outline} onClick={restart}>{t('redo')}</button>
@@ -178,7 +178,7 @@ type Reaction = { shy: boolean; comfort: boolean }
 function Feedback({ entry, correct, almost, why, onNext }: { entry: Entry; correct: boolean; almost?: boolean; why?: ReactNode; onNext: () => void; reaction: Reaction }) {
   const { t, lang, show } = useSettings()
   const meaning = useMeaning()
-  const [scene] = useState(() => answerScene(correct, { vi: entry.word.vi, display: entry.display }))
+  const [scene] = useState(() => answerScene(correct, { vi: entry.word.vi, display: entry.display }, { almost, lang: entry.lang }))
   useAnswerSound(correct)
   return (
     <div role="status" className={`verdict flex flex-col gap-2 rounded-2xl border-4 p-3 ${almost ? 'border-churro' : correct ? 'border-correct' : 'border-wrong'}`}>

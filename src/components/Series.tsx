@@ -76,7 +76,7 @@ export default function Series<T>({ unitId, lang, skill, make, save, exit = '/pa
     return (
       <Card>
         <div className="flex flex-col items-center gap-3 text-center">
-          <Couple size={92} scene={doneScene(score.total ? score.right / score.total : 1, passed)} />
+          <Couple size={92} scene={doneScene(score.total ? score.right / score.total : 1, passed)} {...(pass !== undefined && passed ? { stage: 'party', situation: 'pass' } : { stage: 'auto' })} />
           <p className="text-xl font-extrabold">{t(pass === undefined ? 'lessonDone' : passed ? 'testPassed' : 'testFailed')}</p>
           {score.total > 0 && <p className="num text-2xl font-bold">{score.right}/{score.total}</p>}
           <button type="button" className={outline} onClick={restart}>{t('redo')}</button>

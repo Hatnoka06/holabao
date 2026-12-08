@@ -11,7 +11,7 @@ export default function Welcome() {
   return (
     <main className="flex min-h-dvh items-center justify-center px-4 py-8">
       <div className="page-in flex w-full max-w-sm flex-col gap-5">
-        <div className="-mb-2 -mx-2"><Couple size={76} /></div>
+        <div className="-mb-2 -mx-2"><Couple size={76} stage="auto" /></div>
         <div className="flex flex-col items-center gap-3 text-center">
           <Art name="logo/holabao-lockup" size={200} />
           <h1 className="text-2xl font-extrabold">{t('welcomeTitle')}</h1>

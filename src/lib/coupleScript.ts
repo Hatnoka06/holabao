@@ -1,13 +1,21 @@
 /**
  * Kịch bản đôi Bao và Churro.
- * Bao: dễ thương, hay nũng nịu, giận dỗi 5 phút. Churro: nóng tính, nói thẳng, ngoài cứng trong mềm, rất thương Bao.
+ * Bao là con gái: dễ thương, hay nũng nịu, giận dỗi 5 phút, xưng "em"/"Bao".
+ * Churro là con trai: nóng tính, nói thẳng, ngoài cứng trong mềm, rất thương Bao, xưng "anh".
+ * Với người học, cả hai gọi là "bạn".
  * Lời thoại tự viết. Vị trí x tính từ 0 (trái) đến 1 (phải) của sân khấu.
  */
 import type { Mood } from '../components/Art'
+import type { Backdrop, Look, Prop } from './wardrobe'
 
 export type Who = 'bao' | 'churro'
-export type Act = 'hop' | 'spin' | 'stomp' | 'kiss' | 'shiver' | 'gift' | 'hug' | 'steam' | 'eat' | 'sing' | 'bow' | 'sweat' | 'rain' | 'snow' | 'sun' | 'swim' | 'bloom' | 'coin' | 'fly' | 'point' | 'ring'
+export type Act =
+  | 'hop' | 'spin' | 'stomp' | 'kiss' | 'shiver' | 'gift' | 'hug' | 'steam' | 'eat' | 'sing' | 'bow' | 'sweat' | 'rain' | 'snow' | 'sun' | 'swim' | 'bloom' | 'coin' | 'fly' | 'point' | 'ring'
+  | 'wave' | 'dance' | 'clap' | 'facepalm' | 'flex' | 'confused' | 'idea' | 'cry' | 'yawn' | 'highfive' | 'nod' | 'strum' | 'photo'
 export type Beat =
+  | { hold: Who; prop?: Prop }
+  | { dress: Who; look?: Look }
+  | { bg: Backdrop }
   | { walk: Who; to: number; mood?: Mood; fast?: boolean }
   | { say: Who; line: Line; mood?: Mood; ms?: number }
   | { mood: Who; is: Mood }
@@ -120,7 +128,7 @@ const WORD_ACTS: [RegExp, Make][] = [
     { both: [{ act: 'churro', do: 'sweat' }, { say: 'churro', mood: 'worried', line: l('Ăn gì thì ăn, đừng ăn anh nha!', 'Eat anything, just not me!') }] },
   ]],
   [kw('uống|nước|trà|cà phê|sữa|bia|rượu'), (w) => [
-    { act: 'churro', do: 'eat' },
+    { both: [{ hold: 'churro', prop: 'tea' }, { act: 'churro', do: 'eat' }] },
     { say: 'churro', mood: 'proud', line: l(`${w.display}. Ực ực. Sảng khoái!`, `${w.display}. Gulp. Refreshing!`) },
     { say: 'bao', mood: 'love', line: l('Cho em một ngụm với~', 'Give me a sip~') },
   ]],
@@ -141,8 +149,8 @@ const WORD_ACTS: [RegExp, Make][] = [
     { both: [{ act: 'bao', do: 'hop' }, { act: 'churro', do: 'spin' }] },
   ]],
   [kw('hát|nhạc|bài hát|nghe|âm nhạc|đàn'), (w) => [
-    { both: [{ act: 'bao', do: 'sing' }, { say: 'bao', mood: 'happy', line: l(`La la ${w.display}~`, `La la ${w.display}~`) }] },
-    { both: [{ act: 'churro', do: 'sing' }, { say: 'churro', mood: 'shy', line: l('…Anh hát hay hơn đó.', '…I sing better.') }] },
+    { both: [{ hold: 'bao', prop: 'mic' }, { act: 'bao', do: 'sing' }, { say: 'bao', mood: 'happy', line: l(`La la ${w.display}~`, `La la ${w.display}~`) }] },
+    { both: [{ hold: 'churro', prop: 'guitar' }, { act: 'churro', do: 'strum' }, { say: 'churro', mood: 'shy', line: l('…Anh hát hay hơn đó.', '…I sing better.') }] },
   ]],
   [kw('yêu|thích|thương|người yêu|hôn|tim|đẹp'), (w) => [
     face,
@@ -182,8 +190,10 @@ const WORD_ACTS: [RegExp, Make][] = [
     { say: 'bao', mood: 'shy', line: l(`${w.display} nha~`, `${w.display}~`) },
   ]],
   [kw('học|đọc|sách|viết|bài|thi|trường|giáo viên|chữ'), (w) => [
+    { both: [{ hold: 'bao', prop: 'book' }, { hold: 'churro', prop: 'pencil' }] },
     { say: 'churro', mood: 'determined', line: l(`${w.display}. Tập trung vào!`, `${w.display}. Focus!`) },
-    { both: [{ mood: 'bao', is: 'thinking' }, { say: 'bao', line: l('Em đang nghĩ mà… đừng giục~', 'I\u2019m thinking… don\u2019t rush~') }] },
+    { both: [{ act: 'bao', do: 'confused' }, { mood: 'bao', is: 'thinking' }, { say: 'bao', line: l('Em đang nghĩ mà… đừng giục~', 'I\u2019m thinking… don\u2019t rush~') }] },
+    { both: [{ act: 'bao', do: 'idea' }, { mood: 'bao', is: 'happy' }] },
   ]],
   [kw('mẹ|bố|cha|ba|gia đình|ông|bà|con trai|con gái|nhà'), (w) => [
     { say: 'bao', mood: 'love', line: l(`${w.display}… nhớ nhà ghê~`, `${w.display}… I miss home~`) },
@@ -205,8 +215,9 @@ const WORD_ACTS: [RegExp, Make][] = [
   ]],
   [kw('mưa|ô|dù|ướt'), (w) => [
     { both: [{ act: 'bao', do: 'rain' }, { say: 'bao', mood: 'worried', line: l(`${w.display}… mưa rồi anh ơi!`, `${w.display}… it\u2019s raining!`) }] },
-    { walk: 'churro', to: 0.4, fast: true },
-    { both: [{ face: 'churro', to: 'bao' }, { act: 'churro', do: 'hug' }, { say: 'churro', line: l('Đứng sát vào anh. Đừng để ướt.', 'Stay close. Don\u2019t get wet.') }] },
+    { both: [{ hold: 'churro', prop: 'umbrella' }, { walk: 'churro', to: 0.4, fast: true }] },
+    { both: [{ face: 'churro', to: 'bao' }, { say: 'churro', line: l('Đứng sát vào anh. Đừng để ướt.', 'Stay close. Don\u2019t get wet.') }] },
+    { mood: 'bao', is: 'love' },
   ]],
   [kw('tuyết|băng|đá|mùa đông|đông'), (w) => [
     { both: [{ act: 'bao', do: 'snow' }, { act: 'churro', do: 'shiver' }, { say: 'bao', mood: 'celebrate', line: l(`${w.display}! Mình ra nặn người tuyết đi~`, `${w.display}! Let\u2019s build a snowman~`) }] },
@@ -348,12 +359,24 @@ let rightRow = 0
 let wrongRow = 0
 
 /** Sau mỗi câu: đúng thì làm theo từ (hoặc khen theo chuỗi đúng), sai thì dỗ dành theo số lần sai */
-export function answerScene(correct: boolean, word?: Word): Beat[] {
+export function answerScene(correct: boolean, word?: Word, opts: { almost?: boolean; lang?: 'es' | 'zh' } = {}): Beat[] {
   if (correct) {
     rightRow++
     wrongRow = 0
+    if (opts.almost) return almostScene
+    if (rightRow === 10)
+      return [
+        { both: [{ hold: 'churro', prop: 'trophy' }, { hold: 'bao', prop: 'balloon' }, { dress: 'bao', look: { hat: 'party' } }, { dress: 'churro', look: { hat: 'party' } }] },
+        { both: [{ act: 'bao', do: 'dance' }, { act: 'churro', do: 'dance' }, { mood: 'bao', is: 'celebrate' }, { mood: 'churro', is: 'celebrate' }] },
+        { say: 'churro', mood: 'proud', line: l('¡Diez! Mười câu đúng liền. Cúp này của bạn!', '¡Diez! Ten in a row. This trophy is yours!') },
+        { both: [{ hold: 'bao' }, { hold: 'churro' }, { dress: 'bao' }, { dress: 'churro' }] },
+      ]
     const acted = word && groupScene(word)
     if (acted) return acted
+    if (rightRow < 3 && opts.lang)
+      return opts.lang === 'zh'
+        ? [{ both: [{ act: 'bao', do: 'clap' }, { say: 'bao', mood: 'happy', line: pick(ZH_PRAISE) }] }]
+        : [{ both: [{ act: 'churro', do: 'nod' }, { say: 'churro', mood: 'proud', line: pick(ES_PRAISE) }] }]
     if (rightRow >= 5)
       return [
         { say: 'churro', mood: 'surprised', line: l(`¡Increíble! ${rightRow} câu đúng liền!`, `¡Increíble! ${rightRow} in a row!`) },
@@ -376,11 +399,23 @@ export function answerScene(correct: boolean, word?: Word): Beat[] {
     ]
   if (wrongRow === 2)
     return [{ say: 'bao', mood: 'shy', line: l('Không sao đâu, em cũng hay sai mà~', 'It\u2019s okay, I get it wrong too~') }]
-  return [
-    { both: [{ act: 'churro', do: 'stomp' }, { say: 'churro', mood: 'determined', line: l('Sai rồi! …Lần sau cẩn thận nha.', 'Wrong! …Be careful next time.') }] },
-    { mood: 'bao', is: 'sad' },
-  ]
+  return pick([
+    [
+      { both: [{ act: 'churro', do: 'stomp' }, { say: 'churro', mood: 'determined', line: l('Sai rồi! …Lần sau cẩn thận nha.', 'Wrong! …Be careful next time.') }] },
+      { mood: 'bao', is: 'sad' },
+    ],
+    [
+      { both: [{ act: 'bao', do: 'confused' }, { say: 'bao', mood: 'worried', line: l('Ơ, không phải rồi… Đọc phần “Vì sao?” nha~', 'Oops, not that one… Read the “Why?” box~') }] },
+      { act: 'churro', do: 'nod' },
+    ],
+    [
+      { both: [{ act: 'churro', do: 'facepalm' }, { say: 'churro', mood: 'worried', line: l('¡Ay! Suýt nữa thì đúng. Nhìn kỹ đáp án nè.', '¡Ay! Nearly. Look at the answer closely.') }] },
+      { both: [{ act: 'bao', do: 'wave' }, { mood: 'bao', is: 'shy' }] },
+    ],
+  ])
 }
+const ZH_PRAISE = [l('好棒 hǎo bàng! Giỏi quá~', '好棒 hǎo bàng! So good~'), l('对了 duì le! Đúng rồi nè~', '对了 duì le! That\u2019s right~'), l('太好了 tài hǎo le~ Thêm câu nữa nha!', '太好了 tài hǎo le~ One more!')]
+const ES_PRAISE = [l('¡Muy bien! Chuẩn luôn.', '¡Muy bien! Spot on.'), l('¡Correcto! Không tệ đâu.', '¡Correcto! Not bad at all.'), l('¡Eso es! Tiếp đi.', '¡Eso es! Keep going.')]
 const PRAISE = [l('Đúng rồi! Giỏi quá~', 'Right! So smart~'), l('Hihi, chuẩn luôn~', 'Hehe, perfect~'), l('Yeah~ Thêm câu nữa nha!', 'Yay~ One more!')]
 
 /** Xong bài: điểm cao thì ăn mừng, đạt thì tự hào, chưa đạt thì ôm nhau động viên */
@@ -427,4 +462,337 @@ export const streakScene = (days: number): Beat[] => [
   { both: [{ act: 'bao', do: 'hug' }, { act: 'churro', do: 'hug' }] },
   { say: 'churro', mood: 'proud', line: l(`¡${days} ngày liền! Anh tự hào về em.`, `¡${days} days straight! I\u2019m proud of you.`) },
   { both: [{ act: 'bao', do: 'spin' }, { say: 'bao', line: l('Mình ăn mừng đi~', 'Let\u2019s celebrate~') }] },
+]
+
+/* ===== Thêm cảnh đời thường: thử đồ, đàn hát, uống trà, học cùng, chụp hình… ===== */
+
+const lookAgain = (who: Who): Beat => ({ dress: who })
+const putDown: Beat = { both: [{ hold: 'bao' }, { hold: 'churro' }] }
+
+const MORE_SCENES: Beat[][] = [
+  // Bao thử đồ, Churro chấm điểm
+  [
+    { both: [{ walk: 'bao', to: 0.3, mood: 'wink' }, { face: 'churro', to: 'bao' }] },
+    { both: [{ dress: 'bao', look: { hat: 'chef' } }, { act: 'bao', do: 'spin' }] },
+    { say: 'bao', mood: 'proud', line: l('Hôm nay Bao làm đầu bếp nè! Món đặc biệt: bánh bao nhân… Bao~', 'Chef Bao today! Special of the day: Bao buns… filled with Bao~') },
+    { both: [{ act: 'churro', do: 'confused' }, { say: 'churro', mood: 'surprised', line: l('¿Qué? Vậy là em tự ăn mình hả?', '¿Qué? So you eat yourself?') }] },
+    { both: [{ dress: 'bao', look: { hat: 'crown' } }, { act: 'bao', do: 'spin' }] },
+    { say: 'bao', mood: 'love', line: l('Thế làm công chúa vậy. Đẹp không anh?', 'Princess then. Pretty?') },
+    { both: [{ act: 'churro', do: 'shiver' }, { say: 'churro', mood: 'shy', line: l('…Đẹp. Được chưa? Đừng hỏi nữa!', '…Pretty. Happy? Stop asking!') }] },
+    lookAgain('bao'),
+  ],
+  // Churro đàn tặng Bao
+  [
+    { both: [{ hold: 'churro', prop: 'guitar' }, { face: 'churro', to: 'bao' }] },
+    { say: 'churro', mood: 'shy', line: l('Esta canción es para ti. …Bài này tặng em. Nghe một lần thôi đó.', 'Esta canción es para ti. …Just this once.') },
+    { both: [{ act: 'churro', do: 'strum' }, { act: 'bao', do: 'dance' }, { mood: 'bao', is: 'love' }] },
+    { both: [{ hold: 'bao', prop: 'bouquet' }, { say: 'bao', mood: 'love', line: l('Hoa tặng anh nè~ Hát nữa đi mà~', 'Flowers for you~ Sing again~') }] },
+    { both: [{ act: 'churro', do: 'steam' }, { say: 'churro', mood: 'determined', line: l('Đã bảo một lần thôi! …Thôi được, thêm một lần.', 'I said once! …Okay, one more.') }] },
+    { act: 'churro', do: 'strum' },
+    putDown,
+  ],
+  // Uống trà
+  [
+    { both: [{ hold: 'bao', prop: 'tea' }, { hold: 'churro', prop: 'tea' }, { bg: 'cafe' }] },
+    { say: 'bao', mood: 'happy', line: l('喝茶吧 hē chá ba~ Uống trà với Bao nha!', '喝茶吧 hē chá ba~ Tea time with Bao!') },
+    { say: 'churro', mood: 'thinking', line: l('Anh thích chocolate con churros hơn… Mà thôi, uống cùng em cũng được.', 'I prefer chocolate con churros… but fine, with you.') },
+    { both: [{ act: 'bao', do: 'eat' }, { act: 'churro', do: 'eat' }] },
+    { both: [{ act: 'churro', do: 'nod' }, { say: 'churro', mood: 'proud', line: l('Bạn cũng nghỉ uống nước đi. Học tiếp cho tỉnh.', 'You take a sip too. Then back to it.') }] },
+    putDown,
+  ],
+  // Học cùng nhau, Bao quên bài
+  [
+    { both: [{ hold: 'bao', prop: 'book' }, { hold: 'churro', prop: 'book' }, { bg: 'classroom' }] },
+    { say: 'churro', mood: 'determined', line: l('Bạn ơi, học cùng tụi mình nè. Ai thuộc từ trước thì thắng!', 'Hey, study with us. First to remember wins!') },
+    { both: [{ act: 'bao', do: 'confused' }, { say: 'bao', mood: 'thinking', line: l('Ơ… chữ này đọc sao ta…', 'Uh… how do you read this one…') }] },
+    { both: [{ act: 'churro', do: 'facepalm' }, { say: 'churro', mood: 'worried', line: l('¡Ay, Bao! Mới học hôm qua mà!', '¡Ay, Bao! We did it yesterday!') }] },
+    { both: [{ act: 'bao', do: 'idea' }, { say: 'bao', mood: 'celebrate', line: l('À nhớ rồi! 记住了 jìzhù le~', 'Got it! 记住了 jìzhù le~') }] },
+    { both: [{ act: 'bao', do: 'clap' }, { act: 'churro', do: 'nod' }, { mood: 'churro', is: 'proud' }] },
+    putDown,
+  ],
+  // Chụp hình chung với bạn
+  [
+    { both: [{ walk: 'bao', to: 0.34, mood: 'wink' }, { walk: 'churro', to: 0.6 }] },
+    { both: [{ hold: 'bao', prop: 'camera' }, { say: 'bao', mood: 'happy', line: l('Chụp hình chung với bạn nè! Cười lên nào~', 'Group photo with you! Smile~') }] },
+    { both: [{ dress: 'churro', look: { extra: 'sunglasses' } }, { say: 'churro', mood: 'proud', line: l('Khoan! Để anh đeo kính cho ngầu đã.', 'Wait! Sunglasses first. For the cool factor.') }] },
+    { say: 'bao', mood: 'celebrate', line: l('一、二、三~ ¡Patata!', '一、二、三~ ¡Patata!'), ms: 1600 },
+    { both: [{ act: 'bao', do: 'photo' }, { mood: 'churro', is: 'wink' }] },
+    { say: 'churro', mood: 'happy', line: l('Tấm này đẹp. Ba đứa mình đẹp.', 'Nice one. All three of us.') },
+    { both: [lookAgain('churro'), { hold: 'bao' }] },
+  ],
+  // Đèn lồng và quạt flamenco: mỗi bạn khoe văn hoá của mình
+  [
+    { both: [{ hold: 'bao', prop: 'lantern' }, { bg: 'night' }] },
+    { say: 'bao', mood: 'love', line: l('Trung thu ở Trung Quốc ai cũng rước đèn lồng nè. 中秋快乐~', 'Mid-Autumn in China: everyone carries lanterns. 中秋快乐~') },
+    { both: [{ hold: 'churro', prop: 'fan' }, { say: 'churro', mood: 'proud', line: l('Ở Tây Ban Nha thì có quạt flamenco. Xem anh nè.', 'In Spain we have flamenco fans. Watch this.') }] },
+    { both: [{ act: 'churro', do: 'dance' }, { act: 'bao', do: 'dance' }] },
+    { both: [{ act: 'bao', do: 'clap' }, { say: 'bao', mood: 'celebrate', line: l('¡Olé! Bao cũng biết nói ¡Olé! nè~', '¡Olé! Bao can say ¡Olé! too~') }] },
+    putDown,
+  ],
+  // Churro khoe cơ bắp
+  [
+    { both: [{ act: 'churro', do: 'flex' }, { say: 'churro', mood: 'proud', line: l('Nhìn cơ bắp anh nè. Toàn bột chiên giòn rụm!', 'Check these muscles. Pure crispy dough!') }] },
+    { say: 'bao', mood: 'wink', line: l('Bột thì mềm mà anh~', 'Dough is soft though~') },
+    { both: [{ act: 'churro', do: 'steam' }, { say: 'churro', mood: 'determined', line: l('Giòn! Anh GIÒN!', 'Crispy! I am CRISPY!') }] },
+    { both: [{ act: 'bao', do: 'hop' }, { say: 'bao', mood: 'happy', line: l('Giòn mà dễ thương~', 'Crispy and cute~') }] },
+  ],
+  // Bao buồn ngủ, Churro kéo dậy
+  [
+    { both: [{ act: 'bao', do: 'yawn' }, { say: 'bao', mood: 'sleep', line: l('Oaaa… buồn ngủ quá… học năm phút nữa thôi nha…', 'Yawn… so sleepy… five more minutes…') }] },
+    { both: [{ hold: 'churro', prop: 'pencil' }, { say: 'churro', mood: 'determined', line: l('Năm phút của em là năm mươi phút. ¡Venga, arriba!', 'Your five minutes is fifty. ¡Venga, arriba!') }] },
+    { both: [{ act: 'bao', do: 'shiver' }, { mood: 'bao', is: 'surprised' }] },
+    { say: 'bao', mood: 'determined', line: l('Dậy rồi dậy rồi! 加油 jiāyóu!', 'Up, I’m up! 加油 jiāyóu!') },
+    { hold: 'churro' },
+  ],
+  // Hỏi nhanh bạn một từ
+  [
+    { both: [{ hold: 'churro', prop: 'cards' }, { face: 'churro', to: 'left' }] },
+    { say: 'churro', mood: 'thinking', line: l('Hỏi nhanh nè bạn: “gracias” nghĩa là gì?', 'Quick quiz: what does “gracias” mean?'), ms: 2600 },
+    { wait: 1200 },
+    { both: [{ act: 'bao', do: 'wave' }, { say: 'bao', mood: 'happy', line: l('Là cảm ơn! Tiếng Trung là 谢谢 xièxie đó~', 'Thank you! In Chinese it’s 谢谢 xièxie~') }] },
+    { both: [{ act: 'churro', do: 'clap' }, { say: 'churro', mood: 'proud', line: l('Bạn trả lời đúng chưa? Đúng thì tự thưởng một tràng vỗ tay.', 'Did you get it? Then give yourself a round of applause.') }] },
+    { hold: 'churro' },
+  ],
+  // Bao hát, Churro chê rồi dỗ
+  [
+    { both: [{ hold: 'bao', prop: 'mic' }, { act: 'bao', do: 'sing' }, { say: 'bao', mood: 'happy', line: l('Bao hát tặng bạn nè~ 啦啦啦~', 'A song for you~ 啦啦啦~') }] },
+    { both: [{ act: 'churro', do: 'facepalm' }, { say: 'churro', mood: 'worried', line: l('Lạc tông từ Bắc Kinh tới Madrid luôn.', 'Off-key from Beijing to Madrid.') }] },
+    { both: [{ act: 'bao', do: 'cry' }, { mood: 'bao', is: 'sad' }] },
+    { walk: 'churro', to: 0.4, fast: true },
+    face,
+    { both: [{ act: 'churro', do: 'hug' }, { act: 'bao', do: 'hug' }, { say: 'churro', mood: 'shy', line: l('…Anh đùa thôi. Em hát hay nhất.', '…Kidding. You sing the best.') }] },
+    { both: [{ hold: 'bao' }, { mood: 'bao', is: 'love' }] },
+  ],
+  // Tô mì: Bao ăn hết phần
+  [
+    { both: [{ hold: 'bao', prop: 'bowl' }, { act: 'bao', do: 'eat' }, { say: 'bao', mood: 'happy', line: l('Mì nè! 面条 miàntiáo~ Xì xụp~', 'Noodles! 面条 miàntiáo~ Slurp~') }] },
+    { say: 'churro', mood: 'thinking', line: l('¿Y para mí? Phần anh đâu?', '¿Y para mí? Where’s mine?') },
+    { both: [{ act: 'bao', do: 'wave' }, { say: 'bao', mood: 'wink', line: l('Hết rồi, hihi~', 'All gone, hehe~') }] },
+    { both: [{ act: 'churro', do: 'facepalm' }, { say: 'churro', mood: 'worried', line: l('Lần nào cũng vậy…', 'Every single time…') }] },
+    { hold: 'bao' },
+  ],
+  // Bóng bay
+  [
+    { both: [{ hold: 'bao', prop: 'balloon' }, { say: 'bao', mood: 'celebrate', line: l('Bóng bay ơi, đưa Bao lên trời~', 'Balloon, take me up~') }] },
+    { act: 'bao', do: 'fly' },
+    { both: [{ walk: 'churro', to: 0.26, fast: true, mood: 'surprised' }, { say: 'churro', line: l('¡Espera! Đừng bay đi mất!', '¡Espera! Don’t float away!') }] },
+    face,
+    { both: [{ act: 'churro', do: 'hug' }, { act: 'bao', do: 'hug' }, { mood: 'bao', is: 'love' }] },
+    { hold: 'bao' },
+  ],
+  // Đập tay
+  [
+    { both: [{ walk: 'bao', to: 0.38 }, { walk: 'churro', to: 0.58 }] },
+    face,
+    { say: 'bao', mood: 'determined', line: l('Hôm nay học chăm nè. Đập tay nào!', 'We studied hard today. High five!') },
+    { both: [{ act: 'bao', do: 'highfive' }, { act: 'churro', do: 'highfive' }, { mood: 'churro', is: 'happy' }] },
+    { say: 'churro', mood: 'proud', line: l('Bạn cũng đập tay với tụi mình đi. Chạm vào màn hình nè.', 'You too. Tap the screen.') },
+  ],
+  // Cúp dành cho bạn
+  [
+    { both: [{ hold: 'churro', prop: 'trophy' }, { act: 'churro', do: 'flex' }] },
+    { say: 'churro', mood: 'proud', line: l('Cúp này anh giữ cho bạn. Học xong Unit là của bạn.', 'I’m holding this trophy for you. Finish the unit and it’s yours.') },
+    { both: [{ act: 'bao', do: 'clap' }, { say: 'bao', mood: 'celebrate', line: l('Bạn làm được mà~ Bao tin bạn!', 'You can do it~ I believe in you!') }] },
+    { hold: 'churro' },
+  ],
+  // Ra biển
+  [
+    { bg: 'beach' },
+    { both: [{ dress: 'churro', look: { extra: 'sunglasses' } }, { dress: 'bao', look: { hat: 'bow' } }] },
+    { say: 'churro', mood: 'proud', line: l('¡A la playa! Ra biển thôi!', '¡A la playa! Beach time!') },
+    { act: 'bao', do: 'swim' },
+    { say: 'bao', mood: 'happy', line: l('Nước mát quá~ 海 hǎi là biển đó bạn!', 'So refreshing~ 海 hǎi means sea!') },
+    { both: [lookAgain('churro'), lookAgain('bao')] },
+  ],
+]
+SCENES.push(...MORE_SCENES)
+
+/* ===== Chọc nhiều lần: càng chọc càng phản ứng mạnh ===== */
+
+export const TEASE: Record<Who, { line: Line; mood: Mood; act: Act }[]> = {
+  bao: [
+    { line: l('Chọc hoài vậy, bạn thích Bao lắm hả~', 'You keep poking… you like me, huh~'), mood: 'shy', act: 'spin' },
+    { line: l('Hứ! Nhột chết mất!', 'Hmph! Too ticklish!'), mood: 'surprised', act: 'shiver' },
+    { line: l('Bao giận rồi đó nha! …Giận 5 phút thôi.', 'I’m mad now! …For five minutes.'), mood: 'sad', act: 'stomp' },
+  ],
+  churro: [
+    { line: l('Lần nữa là anh giận thật đó.', 'One more and I’m really mad.'), mood: 'determined', act: 'steam' },
+    { line: l('¿Otra vez? …Thôi được, chạm nhẹ thôi.', '¿Otra vez? …Fine, gently.'), mood: 'shy', act: 'shiver' },
+    { line: l('Đếm nha: uno, dos… ¡tres! Thôi đi học!', 'Counting: uno, dos… ¡tres! Go study!'), mood: 'determined', act: 'stomp' },
+  ],
+}
+
+/** Chọc tới lần thứ 5: bạn kia nhảy vào bênh */
+export const TOO_MUCH: Record<Who, Beat[]> = {
+  bao: [
+    { both: [{ act: 'bao', do: 'cry' }, { say: 'bao', mood: 'sad', line: l('Huhu, bạn bắt nạt Bao!', 'Waah, you’re bullying me!') }] },
+    { both: [{ walk: 'churro', to: 0.44, fast: true, mood: 'determined' }, { act: 'churro', do: 'steam' }] },
+    { face: 'churro', to: 'left' },
+    { say: 'churro', mood: 'determined', line: l('¡Oye! Đừng bắt nạt Bao của anh!', '¡Oye! Leave my Bao alone!') },
+    face,
+    { both: [{ act: 'churro', do: 'hug' }, { act: 'bao', do: 'hug' }, { mood: 'bao', is: 'love' }] },
+    { say: 'bao', mood: 'wink', line: l('Hì, có anh Churro bảo vệ rồi~', 'Hehe, Churro protects me~') },
+  ],
+  churro: [
+    { both: [{ act: 'churro', do: 'stomp' }, { act: 'churro', do: 'steam' }, { say: 'churro', mood: 'determined', line: l('¡Basta ya! Đủ rồi đó!', '¡Basta ya! That’s enough!') }] },
+    { walk: 'bao', to: 0.36, mood: 'worried' },
+    { say: 'bao', mood: 'worried', line: l('Anh Churro xì khói rồi kìa. Bạn xin lỗi đi~', 'Churro’s steaming. Say sorry~') },
+    { both: [{ act: 'churro', do: 'nod' }, { say: 'churro', mood: 'shy', line: l('…Thôi, tha cho bạn. Đi học đi.', '…Fine, forgiven. Go study.') }] },
+  ],
+}
+
+/* ===== Chào theo giờ, theo chuỗi ngày, khi bạn vắng lâu ===== */
+
+export function greetScene({ hour, days, checkedIn, away }: { hour: number; days: number; checkedIn: boolean; away: boolean }): Beat[] {
+  if (away)
+    return [
+      { both: [{ walk: 'bao', to: 0.34, fast: true, mood: 'surprised' }, { walk: 'churro', to: 0.6 }] },
+      { both: [{ act: 'bao', do: 'cry' }, { say: 'bao', mood: 'sad', line: l('Bạn đi đâu mất tiêu vậy! Bao nhớ bạn lắm đó!', 'Where did you go?! I missed you so much!') }] },
+      { say: 'churro', mood: 'shy', line: l('…Anh cũng nhớ. Một chút thôi. Học lại nhẹ nhàng nha.', '…I missed you too. A little. Ease back in.') },
+      { both: [{ act: 'bao', do: 'hug' }, { act: 'churro', do: 'nod' }, { mood: 'bao', is: 'love' }] },
+    ]
+  const greet: Beat[] =
+    hour < 5 || hour >= 22
+      ? [
+          { both: [{ act: 'bao', do: 'yawn' }, { say: 'bao', mood: 'sleep', line: l('Khuya rồi mà bạn vẫn học hả… 晚安 wǎn’ān~', 'So late and still studying… 晚安 wǎn’ān~') }] },
+          { say: 'churro', mood: 'worried', line: l('Học nhanh rồi đi ngủ. ¡Buenas noches!', 'Quick session, then bed. ¡Buenas noches!') },
+        ]
+      : hour < 10
+        ? [
+            { both: [{ act: 'bao', do: 'yawn' }, { say: 'bao', mood: 'hello', line: l('Chào buổi sáng~ 早上好 zǎoshang hǎo!', 'Morning~ 早上好 zǎoshang hǎo!') }] },
+            { both: [{ act: 'churro', do: 'wave' }, { say: 'churro', mood: 'hello', line: l('¡Buenos días! Uống nước rồi học nha.', '¡Buenos días! Drink some water, then study.') }] },
+          ]
+        : hour < 17
+          ? [
+              { both: [{ act: 'bao', do: 'wave' }, { say: 'bao', mood: 'hello', line: l('Bạn tới rồi~ 你好 nǐ hǎo!', 'You’re here~ 你好 nǐ hǎo!') }] },
+              { both: [{ act: 'churro', do: 'wave' }, { say: 'churro', mood: 'hello', line: l('¡Hola! Hôm nay học gì đây?', '¡Hola! What are we learning today?') }] },
+            ]
+          : [
+              { both: [{ act: 'bao', do: 'wave' }, { say: 'bao', mood: 'hello', line: l('Chiều rồi nè~ 晚上好 wǎnshang hǎo!', 'Evening~ 晚上好 wǎnshang hǎo!') }] },
+              { both: [{ act: 'churro', do: 'wave' }, { say: 'churro', mood: 'hello', line: l('¡Buenas tardes! Học chút rồi nghỉ.', '¡Buenas tardes! A bit of study, then rest.') }] },
+            ]
+  const after: Beat[] = checkedIn
+    ? [{ both: [{ act: 'churro', do: 'nod' }, { say: 'churro', mood: 'proud', line: l('Hôm nay bạn học rồi. Giỏi đó.', 'You studied today. Nice.') }] }]
+    : days >= 3
+      ? [{ both: [{ act: 'bao', do: 'clap' }, { say: 'bao', mood: 'celebrate', line: l(`${days} ngày liền rồi đó! Hôm nay đừng để đứt nha~`, `${days} days in a row! Don’t break it today~`) }] }]
+      : []
+  return [...greet, ...after]
+}
+
+/* ===== Bạn nói chuyện với hai đứa ===== */
+
+type Phrase = { text: string; say: string; vi: string; en: string }
+export const PHRASES: Record<'es' | 'zh', Phrase[]> = {
+  zh: [
+    { text: '加油', say: 'jiāyóu', vi: 'cố lên', en: 'you can do it' },
+    { text: '没关系', say: 'méi guānxi', vi: 'không sao đâu', en: 'it’s okay' },
+    { text: '慢慢来', say: 'mànman lái', vi: 'từ từ thôi', en: 'take it slow' },
+    { text: '你真棒', say: 'nǐ zhēn bàng', vi: 'bạn giỏi thật', en: 'you’re great' },
+    { text: '太好了', say: 'tài hǎo le', vi: 'tuyệt quá', en: 'awesome' },
+    { text: '好久不见', say: 'hǎojiǔ bú jiàn', vi: 'lâu rồi không gặp', en: 'long time no see' },
+    { text: '我饿了', say: 'wǒ è le', vi: 'mình đói rồi', en: 'I’m hungry' },
+    { text: '一起学习吧', say: 'yìqǐ xuéxí ba', vi: 'cùng học nhé', en: 'let’s study together' },
+    { text: '明天见', say: 'míngtiān jiàn', vi: 'mai gặp nhé', en: 'see you tomorrow' },
+    { text: '我想你', say: 'wǒ xiǎng nǐ', vi: 'mình nhớ bạn', en: 'I miss you' },
+  ],
+  es: [
+    { text: '¡Ánimo!', say: 'A-ni-mo', vi: 'cố lên', en: 'keep going' },
+    { text: 'No pasa nada', say: 'no pa-sa na-da', vi: 'không sao đâu', en: 'it’s fine' },
+    { text: 'Poco a poco', say: 'po-co a po-co', vi: 'từ từ thôi', en: 'little by little' },
+    { text: '¡Eres genial!', say: 'e-res he-nial', vi: 'bạn tuyệt lắm', en: 'you’re awesome' },
+    { text: '¡Qué bien!', say: 'que bien', vi: 'hay quá', en: 'how nice' },
+    { text: '¿Qué tal?', say: 'que tal', vi: 'dạo này sao rồi', en: 'how’s it going' },
+    { text: '¡Buen provecho!', say: 'buen pro-ve-cho', vi: 'chúc ngon miệng', en: 'enjoy your meal' },
+    { text: 'Tengo sueño', say: 'ten-go sue-ño', vi: 'mình buồn ngủ', en: 'I’m sleepy' },
+    { text: 'Hasta mañana', say: 'as-ta ma-ña-na', vi: 'mai gặp nhé', en: 'see you tomorrow' },
+    { text: 'Me encanta', say: 'me en-can-ta', vi: 'mình rất thích', en: 'I love it' },
+  ],
+}
+
+const pick = <T,>(list: T[]) => list[Math.floor(Math.random() * list.length)]
+
+export type ChatId = 'hello' | 'tired' | 'teach' | 'praise' | 'joke' | 'doing'
+export const CHATS: { id: ChatId; label: Line }[] = [
+  { id: 'hello', label: l('Chào hai bạn!', 'Hi you two!') },
+  { id: 'teach', label: l('Dạy mình một câu', 'Teach me a phrase') },
+  { id: 'tired', label: l('Mình mệt quá', 'I’m tired') },
+  { id: 'praise', label: l('Khen mình đi', 'Praise me') },
+  { id: 'joke', label: l('Kể chuyện cười', 'Tell a joke') },
+  { id: 'doing', label: l('Hai bạn đang làm gì?', 'What are you doing?') },
+]
+
+/** Lời đáp khi bạn bấm một câu. `study`: ngôn ngữ đang học, người dạy là bạn nói thứ tiếng đó */
+export function chatScene(id: ChatId, study: 'es' | 'zh'): Beat[] {
+  switch (id) {
+    case 'hello':
+      return pick([
+        [
+          { both: [{ act: 'bao', do: 'wave' }, { act: 'churro', do: 'wave' }, { mood: 'bao', is: 'hello' }, { mood: 'churro', is: 'hello' }] },
+          { say: 'bao', mood: 'happy', line: l('你好呀~ Bao chờ bạn nãy giờ đó!', '你好呀~ I’ve been waiting for you!') },
+          { say: 'churro', mood: 'hello', line: l('¡Hola! Tới trễ rồi. …Nhưng tới là tốt.', '¡Hola! You’re late. …But you came.') },
+        ],
+        [
+          { both: [{ act: 'bao', do: 'hop' }, { say: 'bao', mood: 'love', line: l('A, bạn đây rồi! Ôm một cái nào~', 'There you are! Hug~') }] },
+          { both: [{ act: 'churro', do: 'nod' }, { say: 'churro', mood: 'shy', line: l('Chào. Anh không có mừng đâu nha. …Có một chút.', 'Hi. I’m not excited. …A little.') }] },
+        ],
+      ])
+    case 'tired':
+      return [
+        { both: [{ walk: 'bao', to: 0.36, mood: 'worried' }, { walk: 'churro', to: 0.58, mood: 'worried' }] },
+        { both: [{ hold: 'bao', prop: 'tea' }, { say: 'bao', mood: 'worried', line: l('Uống ly trà nóng nè. Nghỉ năm phút rồi học tiếp nha~', 'Have some hot tea. Rest five minutes~') }] },
+        { say: 'churro', mood: 'thinking', line: l('Mệt thì học ít thôi. Ôn vài thẻ là đủ giữ chuỗi.', 'Tired? Do a little. A few cards keeps your streak.') },
+        { both: [{ act: 'churro', do: 'hug' }, { act: 'bao', do: 'hug' }, { say: 'bao', mood: 'love', line: l(study === 'zh' ? '慢慢来 mànman lái: từ từ thôi~' : 'Poco a poco: từ từ thôi~', study === 'zh' ? '慢慢来 mànman lái: take it slow~' : 'Poco a poco: little by little~') }] },
+        { hold: 'bao' },
+      ]
+    case 'teach': {
+      const p = pick(PHRASES[study])
+      const teacher: Who = study === 'zh' ? 'bao' : 'churro'
+      const other: Who = teacher === 'bao' ? 'churro' : 'bao'
+      return [
+        { both: [{ hold: teacher, prop: 'cards' }, { act: teacher, do: 'idea' }] },
+        { say: teacher, mood: 'proud', line: l(`Câu này nè: “${p.text}” (${p.say})`, `Here: “${p.text}” (${p.say})`), ms: 2800 },
+        { say: teacher, mood: 'happy', line: l(`Nghĩa là “${p.vi}”. Đọc to theo ${teacher === 'bao' ? 'Bao' : 'anh'} nha!`, `It means “${p.en}”. Say it out loud!`) },
+        { both: [{ act: other, do: 'clap' }, { say: other, mood: 'celebrate', line: other === 'bao' ? l(`${p.text}! Bao nói được rồi nè~`, `${p.text}! I can say it~`) : l(`${p.text}. Dễ mà. Nói lại lần nữa.`, `${p.text}. Easy. Again.`) }] },
+        { hold: teacher },
+      ]
+    }
+    case 'praise':
+      return pick([
+        [
+          { both: [{ act: 'bao', do: 'clap' }, { say: 'bao', mood: 'love', line: l('Bạn giỏi nhất! 你真棒 nǐ zhēn bàng~', 'You’re the best! 你真棒 nǐ zhēn bàng~') }] },
+          { both: [{ act: 'churro', do: 'nod' }, { say: 'churro', mood: 'proud', line: l('¡Eres genial! …Đừng có kiêu nha.', '¡Eres genial! …Don’t get cocky.') }] },
+        ],
+        [
+          { both: [{ hold: 'churro', prop: 'trophy' }, { say: 'churro', mood: 'proud', line: l('Ngày nào cũng mở app học là giỏi hơn khối người rồi.', 'Showing up every day already beats most people.') }] },
+          { both: [{ act: 'bao', do: 'dance' }, { say: 'bao', mood: 'celebrate', line: l('Bao tự hào về bạn lắm~', 'I’m so proud of you~') }] },
+          { hold: 'churro' },
+        ],
+      ])
+    case 'joke':
+      return pick([
+        [
+          { say: 'bao', mood: 'wink', line: l('Vì sao bánh bao không sợ thi? …Vì Bao luôn “hấp” dẫn~', 'Why isn’t Bao scared of exams? …Because I’m always well-steamed~') },
+          { both: [{ act: 'churro', do: 'facepalm' }, { say: 'churro', mood: 'worried', line: l('¡Ay, madre mía! Dở tệ.', '¡Ay, madre mía! Terrible.') }] },
+          { both: [{ act: 'bao', do: 'hop' }, { mood: 'churro', is: 'happy' }] },
+        ],
+        [
+          { say: 'churro', mood: 'proud', line: l('Biết vì sao anh nóng tính không? Vì anh vừa ra lò.', 'Know why I’m hot-headed? Fresh out of the fryer.') },
+          { both: [{ act: 'bao', do: 'clap' }, { say: 'bao', mood: 'happy', line: l('Hihi, nóng giòn~', 'Hehe, hot and crispy~') }] },
+        ],
+        [
+          { say: 'bao', mood: 'proud', line: l('Bao học tiếng Tây Ban Nha rồi: Bao-nito!', 'I learned Spanish: Bao-nito!') },
+          { both: [{ act: 'churro', do: 'confused' }, { say: 'churro', mood: 'thinking', line: l('Là “bonito” (đẹp). Không có Bao-nito.', 'It’s “bonito” (pretty). No Bao-nito.') }] },
+          { say: 'churro', mood: 'shy', line: l('…Nhưng em bonito thật.', '…But you are bonito.') },
+          { act: 'bao', do: 'kiss' },
+        ],
+      ])
+    case 'doing':
+      return pick(MORE_SCENES)
+  }
+}
+
+/** Câu "gần đúng": cả hai suýt reo lên */
+export const almostScene: Beat[] = [
+  { both: [{ act: 'bao', do: 'sweat' }, { say: 'bao', mood: 'surprised', line: l('Suýt nữa thôi! Chỉ sai một chút xíu~', 'So close! Just a tiny slip~') }] },
+  { both: [{ act: 'churro', do: 'nod' }, { say: 'churro', mood: 'thinking', line: l('Tính là đúng. Nhưng nhớ sửa chỗ đó nha.', 'Counts as right. But fix that bit.') }] },
 ]

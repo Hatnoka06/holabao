@@ -1283,3 +1283,372 @@ button:disabled {
     opacity: 0;
   }
 }
+
+/* ===== Đồ mặc, đạo cụ (wardrobe.ts) ===== */
+/* Đồ vẽ bằng toạ độ của cả hình, nên xoay/thu theo khung hình chứ không theo từng nét */
+.mascot .m-wear,
+.mascot .m-wear * {
+  transform-box: view-box;
+  transform-origin: 0 0;
+}
+.mascot .m-wear {
+  animation: wear-in 0.35s var(--ease-spring) both;
+}
+@keyframes wear-in {
+  from {
+    opacity: 0;
+  }
+}
+/* Đèn lồng, bóng bay khẽ đung đưa */
+.m-prop-lantern,
+.m-prop-balloon {
+  animation: prop-sway 2.4s ease-in-out infinite alternate;
+}
+@keyframes prop-sway {
+  to {
+    translate: 0 -2px;
+  }
+}
+
+/* ===== Phông nền sân khấu ===== */
+.couple[data-stage] {
+  overflow: hidden;
+  border-radius: 20px;
+}
+.couple[data-stage] .couple-ground {
+  display: none;
+}
+.backdrop {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.backdrop * {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+/* Nền tối: phông chìm xuống để hai bạn vẫn nổi */
+.dark .couple .backdrop {
+  filter: brightness(0.5) saturate(1.15);
+}
+.dark .couple .backdrop[data-backdrop='night'] {
+  filter: brightness(0.62) saturate(1.2);
+}
+.bd-cloud {
+  animation: bd-drift 9s ease-in-out infinite alternate;
+}
+@keyframes bd-drift {
+  to {
+    translate: 14px 0;
+  }
+}
+.bd-sun {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: bd-glow 4s ease-in-out infinite alternate;
+}
+@keyframes bd-glow {
+  to {
+    scale: 1.06;
+  }
+}
+.bd-star {
+  animation: bd-twinkle 2.2s ease-in-out calc(var(--i) * 0.37s) infinite alternate;
+}
+@keyframes bd-twinkle {
+  from {
+    opacity: 0.35;
+    scale: 0.7;
+  }
+}
+.bd-petal {
+  animation: bd-petal 6s linear calc(var(--i) * -1.2s) infinite;
+}
+@keyframes bd-petal {
+  from {
+    translate: 0 -40px;
+    rotate: 0deg;
+  }
+  to {
+    translate: -30px 140px;
+    rotate: 280deg;
+  }
+}
+.bd-wave {
+  animation: bd-wave 4s ease-in-out infinite alternate;
+}
+@keyframes bd-wave {
+  to {
+    translate: -30px 2px;
+  }
+}
+.bd-lantern {
+  animation: bd-lantern 2.6s ease-in-out infinite alternate;
+}
+@keyframes bd-lantern {
+  from {
+    rotate: -6deg;
+  }
+  to {
+    rotate: 6deg;
+  }
+}
+.bd-confetti {
+  animation: bd-petal 5s linear calc(var(--i) * -0.9s) infinite;
+}
+
+/* ===== Hành động mới ===== */
+.act-wave .gait {
+  animation: act-wave 0.4s ease-in-out 3 alternate;
+}
+@keyframes act-wave {
+  from {
+    transform: rotate(-5deg);
+  }
+  to {
+    transform: rotate(5deg);
+  }
+}
+.act-dance .gait {
+  animation: act-dance 0.45s ease-in-out 4 alternate;
+}
+@keyframes act-dance {
+  0% {
+    transform: translateX(-8%) rotate(-10deg) scale(1, 1);
+  }
+  50% {
+    transform: translateY(-14%) scale(0.95, 1.06);
+  }
+  100% {
+    transform: translateX(8%) rotate(10deg) scale(1.04, 0.96);
+  }
+}
+.act-clap .gait {
+  animation: act-clap 0.2s ease-in-out 6 alternate;
+}
+@keyframes act-clap {
+  to {
+    transform: scale(1.06, 0.94);
+  }
+}
+.act-facepalm .gait {
+  animation: act-facepalm 1.4s var(--ease-out);
+}
+@keyframes act-facepalm {
+  20%,
+  80% {
+    transform: rotate(-12deg) translateY(6%) scale(1.02, 0.95);
+  }
+}
+.act-flex .gait {
+  animation: act-flex 1.3s var(--ease-spring);
+}
+@keyframes act-flex {
+  25%,
+  75% {
+    transform: scale(1.16, 1.12);
+  }
+  50% {
+    transform: scale(1.2, 1.1) rotate(4deg);
+  }
+}
+.act-confused .gait {
+  animation: act-confused 1.4s ease-in-out;
+}
+@keyframes act-confused {
+  25% {
+    transform: rotate(-12deg);
+  }
+  60% {
+    transform: rotate(10deg);
+  }
+}
+.act-idea .gait {
+  animation: act-idea 1.3s var(--ease-spring);
+}
+@keyframes act-idea {
+  20% {
+    transform: translateY(-16%) scale(0.95, 1.08);
+  }
+  40% {
+    transform: scale(1.05, 0.95);
+  }
+}
+.act-cry .gait {
+  animation: act-cry 0.2s linear 8 alternate;
+}
+@keyframes act-cry {
+  to {
+    transform: translateY(3%) scale(1.02, 0.97);
+  }
+}
+.act-yawn .gait {
+  animation: act-yawn 1.5s ease-in-out;
+}
+@keyframes act-yawn {
+  40%,
+  60% {
+    transform: scale(0.94, 1.12);
+  }
+}
+.act-highfive .gait {
+  animation: act-highfive 1.1s var(--ease-spring);
+}
+@keyframes act-highfive {
+  40% {
+    transform: translateX(14%) translateY(-12%) rotate(10deg);
+  }
+  55% {
+    transform: translateX(10%) scale(1.06, 0.94);
+  }
+}
+.act-nod .gait {
+  animation: act-nod 0.3s ease-in-out 3 alternate;
+}
+@keyframes act-nod {
+  to {
+    transform: rotate(6deg) translateY(3%);
+  }
+}
+.act-strum .gait {
+  animation: act-strum 0.3s ease-in-out 6 alternate;
+}
+@keyframes act-strum {
+  to {
+    transform: rotate(-5deg) scale(1.02, 0.98);
+  }
+}
+.act-photo .gait {
+  animation: act-clap 0.15s ease-in-out 2 alternate;
+}
+
+/* Lấp lánh, dấu hỏi, bóng đèn, nước mắt, đèn flash */
+.fx-spark {
+  position: absolute;
+  top: calc(5% + var(--i) * 12%);
+  left: calc(-8% + var(--i) * 48%);
+  width: 14px;
+  pointer-events: none;
+  animation: fx-spark 0.9s var(--ease-out) calc(var(--i) * 0.15s) both;
+}
+@keyframes fx-spark {
+  0% {
+    transform: scale(0) rotate(0);
+    opacity: 0;
+  }
+  40% {
+    transform: scale(1.2) rotate(45deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.6) rotate(90deg) translateY(-10px);
+    opacity: 0;
+  }
+}
+.fx-mark {
+  position: absolute;
+  top: -12%;
+  left: calc(52% + var(--i) * 20%);
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--c-outline);
+  -webkit-text-stroke: 0;
+  text-shadow: 0 0 3px var(--c-bao);
+  pointer-events: none;
+  animation: fx-mark 1.2s var(--ease-out) calc(var(--i) * 0.25s) both;
+}
+.dark .fx-mark {
+  color: var(--c-text);
+  text-shadow: none;
+}
+@keyframes fx-mark {
+  0% {
+    transform: translateY(8px) scale(0.4);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(-8deg);
+  }
+  100% {
+    transform: translateY(-14px) rotate(10deg);
+    opacity: 0;
+  }
+}
+.fx-bulb {
+  position: absolute;
+  top: -34%;
+  left: 38%;
+  width: 20px;
+  pointer-events: none;
+  animation: fx-bulb 1.2s var(--ease-spring) both;
+}
+@keyframes fx-bulb {
+  0% {
+    transform: translateY(10px) scale(0);
+  }
+  35%,
+  80% {
+    transform: none;
+    filter: drop-shadow(0 0 6px var(--c-churro));
+  }
+  100% {
+    opacity: 0;
+  }
+}
+.fx-tear {
+  position: absolute;
+  top: 42%;
+  left: calc(47% + var(--s) * 21%);
+  width: 8px;
+  pointer-events: none;
+  animation: fx-tear 0.8s ease-in calc(var(--i) * 0.3s) both;
+}
+@keyframes fx-tear {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  20% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(calc(var(--s) * 12px), 26px);
+    opacity: 0;
+  }
+}
+.fx-flash {
+  position: absolute;
+  inset: -20%;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--c-bao) 0 30%, transparent 65%);
+  pointer-events: none;
+  animation: fx-flash 0.6s ease-out 0.25s both;
+}
+@keyframes fx-flash {
+  0% {
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* Hàng câu nói chuyện với hai đứa */
+.chat-chip {
+  transition: transform 0.15s var(--ease-spring), border-color 0.15s;
+}
+.chat-chip:hover {
+  border-color: var(--accent);
+}
+.chat-chip:active {
+  transform: scale(0.95);
+}

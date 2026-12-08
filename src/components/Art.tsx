@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 // Mọi hình trong giao diện lấy từ brand kit, không tự vẽ. Nhúng inline để SVG dùng được font của app.
 const files = import.meta.glob<string>('/public/brand/{icons,mascots,scenes,logo}/*.svg', {
   query: '?raw',
@@ -7,6 +7,8 @@ const files = import.meta.glob<string>('/public/brand/{icons,mascots,scenes,logo
 })
 
 import { rigMascot } from '../lib/mascotRig'
+import { lookSvg, pickLook, savedChoice, savedDays, WARDROBE_EVENT, type Look, type Situation } from '../lib/wardrobe'
+import { PREFS_EVENT } from '../lib/prefs'
 
 const art = new Map(
   Object.entries(files).map(([path, svg]) => [
@@ -25,10 +27,12 @@ export type Mood =
   | 'hello' | 'happy' | 'sad' | 'shy' | 'celebrate' | 'sleep' | 'surprised'
   | 'thinking' | 'wink' | 'love' | 'proud' | 'determined' | 'worried'
 
-export default function Art({ name, size, className = '' }: { name: string; size: number; className?: string }) {
+/** `wear`: SVG đồ mặc/đạo cụ chèn vào trong thân linh vật (cùng thở, nhảy với nhân vật) */
+export default function Art({ name, size, className = '', wear = '' }: { name: string; size: number; className?: string; wear?: string }) {
   const [life] = useState(() => (name.startsWith('mascots/') ? blink() : {}))
-  const svg = art.get(name)
-  if (!svg) throw new Error(`Brand kit không có hình "${name}"`)
+  const raw = art.get(name)
+  if (!raw) throw new Error(`Brand kit không có hình "${name}"`)
+  const svg = wear ? raw.replace(/<\/g><\/svg>$/, `${wear}</g></svg>`) : raw
   return (
     <span data-art={name} className={`relative inline-block shrink-0 leading-none ${className}`} style={{ width: size, ...life }} dangerouslySetInnerHTML={{ __html: svg }} />
   )
@@ -41,10 +45,28 @@ export const Icon = ({ name, size = 40, className = '' }: { name: string; size?:
   </span>
 )
 
-/** Tiếng Trung dùng Bao, tiếng Tây Ban Nha dùng Churro */
-export const Mascot = ({ lang, mood, size = 80 }: { lang: 'es' | 'zh'; mood: Mood; size?: number }) => (
-  <Art name={`mascots/${lang === 'zh' ? 'bao' : 'churro'}-${mood}`} size={size} />
-)
+/** Đồ đang mặc theo tủ đồ của bạn; đổi trong Hồ sơ là mọi linh vật đổi theo */
+export function useLook(who: 'bao' | 'churro', mood: Mood, situation?: Situation): Look {
+  const [tick, setTick] = useState(0)
+  useEffect(() => {
+    const again = () => setTick((n) => n + 1)
+    window.addEventListener(WARDROBE_EVENT, again)
+    window.addEventListener(PREFS_EVENT, again)
+    return () => {
+      window.removeEventListener(WARDROBE_EVENT, again)
+      window.removeEventListener(PREFS_EVENT, again)
+    }
+  }, [])
+  void tick
+  return pickLook(who, { mood, situation, choice: savedChoice(), days: savedDays() })
+}
+
+/** Tiếng Trung dùng Bao, tiếng Tây Ban Nha dùng Churro. `look` đặt sẵn thì dùng, không thì theo tủ đồ */
+export function Mascot({ lang, mood, size = 80, look, situation }: { lang: 'es' | 'zh'; mood: Mood; size?: number; look?: Look; situation?: Situation }) {
+  const who = lang === 'zh' ? 'bao' : 'churro'
+  const auto = useLook(who, mood, situation)
+  return <Art name={`mascots/${who}-${mood}`} size={size} wear={lookSvg(who, look ?? auto, mood)} />
+}
 
 export const Scene = ({ name, size = 200 }: { name: string; size?: number }) => (
   <Art name={`scenes/${name}`} size={size} />

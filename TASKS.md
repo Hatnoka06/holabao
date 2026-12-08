@@ -177,3 +177,11 @@
 - [x] Câu luyện nghe tự đọc một lần khi hiện ra (bài học, câu hỏi từ, kỹ năng Nghe, thi thử); bấm loa để nghe lại
 - [x] Giải thích sau mỗi câu ("Vì sao?"): chọn nghĩa, gõ từ, ngữ pháp, xếp câu, nghe, đọc, chính tả, thi thử
 - [x] Chấm "Gần đúng" cho câu gõ (`src/lib/feedback.ts`): sai dấu, gõ nhầm 1–2 chữ, pinyin thiếu thanh → vẫn tính điểm; sai mạo từ, sai thanh → sai kèm lý do
+
+## Bao và Churro có hồn hơn (2026-12-08)
+- [x] Tủ đồ: 15 món (nơ, hoa cài tóc, mũ len, mũ đầu bếp, kính, kính râm, khăn, băng đô 加油/¡Olé!, mũ tiệc, mũ tốt nghiệp, vương miện, nơ cổ…), mở dần theo số ngày học; tự đổi mỗi ngày, Noel đội mũ đỏ, ngủ đội mũ ngủ, thi đeo băng đô, đỗ đội mũ tốt nghiệp. Chọn trong Hồ sơ, đồng bộ theo tài khoản.
+- [x] Đạo cụ cầm tay: sách, bút, trà, quạt, đèn lồng, đàn guitar, ô, bóng bay, micro, thẻ từ, cúp, hoa, tô mì, máy ảnh, cờ.
+- [x] Phông nền: sáng, công viên, vườn hoa đào, biển, quán cà phê, lớp học, hoàng hôn, đêm sao, tiệc; tự theo giờ hoặc tự chọn; chế độ tối làm dịu.
+- [x] 13 hành động mới (vẫy, nhảy, vỗ tay, cạn lời, khoe cơ, bối rối, nảy ý, khóc, ngáp, đập tay, gật đầu, gảy đàn, chụp hình) và 15 cảnh đời thường mới.
+- [x] Nói chuyện với hai đứa ở trang Hôm nay (chào, dạy một câu, mệt, khen, kể chuyện cười, đang làm gì); chào theo giờ, nhớ bạn khi vắng; chọc nhiều lần thì cáu, chọc quá thì bạn kia bênh; khen bằng tiếng của ngôn ngữ đang học; gần đúng có cảnh riêng; 10 câu đúng liền được cúp.
+- [x] Bao là con gái (xưng em), Churro là con trai (xưng anh); ghi ở đầu coupleScript.ts.

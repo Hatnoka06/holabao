@@ -37,7 +37,7 @@ export default function Review() {
           <Flashcard key={`${current.id}-${current.updated_at}`} state={current} />
         </>
       ) : (
-        <Empty art={<div className="w-full"><Couple size={84} sleepy={evening} scene={evening ? undefined : reviewDoneScene} /></div>} text={t('noDue')} />
+        <Empty art={<div className="w-full"><Couple size={84} sleepy={evening} scene={evening ? undefined : reviewDoneScene} stage={evening ? 'night' : 'auto'} /></div>} text={t('noDue')} />
       )}
       {mistakes.length > 0 && (
         <Card>
