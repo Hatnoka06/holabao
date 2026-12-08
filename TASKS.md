@@ -186,3 +186,11 @@
 - [x] Nói chuyện với hai đứa ở trang Hôm nay (chào, dạy một câu, mệt, khen, kể chuyện cười, đang làm gì); chào theo giờ, nhớ bạn khi vắng; chọc nhiều lần thì cáu, chọc quá thì bạn kia bênh; khen bằng tiếng của ngôn ngữ đang học; gần đúng có cảnh riêng; 10 câu đúng liền được cúp.
 - [x] Bao là con gái (xưng em), Churro là con trai (xưng anh); ghi ở đầu coupleScript.ts.
 - [x] Chi tiết hơn (2026-12-09): hồ sơ nhân vật trong Hồ sơ (quê, sinh nhật, tính cách, thích/ghét, sở trường, tật xấu, câu cửa miệng); "Hỏi chuyện Bao/Churro" (6 cảnh mỗi bạn); độ thân thiết 5 mức mở 5 chương chuyện tình (gặp nhau ở Madrid, buổi hẹn đầu, cãi nhau to, Bao bị ốm, lời hứa); hai đứa gọi tên bạn; chào theo ngày lễ (Tết, Trung thu, Giáng sinh, Năm mới, Ba Vua, Valentine, 8/3, 20/10, Día del Libro, sinh nhật Bao 12/3 và Churro 8/8) và theo thứ trong tuần; phông nền có chim, bướm, diều, thuyền, hơi trà, đom đóm, sao băng, kim đồng hồ chạy.
+
+## Cải tiến web (2026-12-09)
+- [x] Mở app nhanh hơn: giáo trình nhúng dạng JSON.parse (plugin fastJson trong vite.config.ts).
+- [x] Lần cài đầu nhẹ hơn: nét viết chữ Hán (8 MB, ~1900 tệp) chỉ tải khi dùng rồi giữ lại; precache từ 12 MB xuống ~7 MB.
+- [x] Lộ trình: tên bài không bị bẻ dòng, nhãn "Đã đạt" nằm dưới tên, nút "Các mục của bài" nằm dưới thẻ.
+- [x] Trang Hôm nay: thẻ "Từ của ngày" (lấy từ Unit đang học, nghe được, có câu ví dụ).
+- [x] Test kiểm tra cuối Unit duyệt ~230 Unit, đôi khi quá 5 giây khi chạy song song: nới lên 30 giây (logic đã kiểm 60 lượt, không lỗi).
+- [ ] Còn lại: tải giáo trình theo cấp khi cần (hiện vẫn tải hết lúc mở app, ~1,7 MB nén).

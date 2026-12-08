@@ -116,14 +116,15 @@ function UnitRow({ unit, done, detail, current, open, passed }: { unit: Unit; do
       <span className={`num flex size-11 shrink-0 items-center justify-center rounded-2xl text-lg font-bold ${open ? 'bg-accent text-on-accent' : 'bg-line'}`}>{unit.unit}</span>
       <span className="min-w-0 flex-1">
         <span className="block leading-tight font-extrabold">{unit.title[lang]}</span>
+        {passed && <span className="mt-1 inline-block rounded-button bg-correct/25 px-2 py-0.5 text-xs font-bold">{t('testDone')}</span>}
         {open ? <Progress done={done} total={unit.words.length} /> : <span className="text-xs">{t(first ? (unit.lang === 'zh' ? 'introNeeded' : 'introNeededEs') : 'lockedHelp')}</span>}
       </span>
-      {passed ? <span className="rounded-button bg-correct/25 px-2 py-0.5 text-xs font-bold">{t('testDone')}</span> : open ? <Chevron /> : <Lock />}
+      {open ? <Chevron /> : <Lock />}
     </>
   )
   return (
     <div className="mt-2 mb-1 flex flex-col gap-2">
-      <div className="flex items-stretch gap-2">
+      <div className="flex flex-col">
         {open ? (
           <Link to={`/lesson/${unit.id}`} className="flex min-w-0 flex-1 items-center gap-3 rounded-tile border-2 border-accent bg-accent/10 p-3">{body}</Link>
         ) : first ? (
@@ -132,7 +133,8 @@ function UnitRow({ unit, done, detail, current, open, passed }: { unit: Unit; do
           <div aria-label={`${t('unitLocked')}: ${unit.title[lang]}`} className="flex min-w-0 flex-1 items-center gap-3 rounded-tile border-2 border-dashed border-line p-3 text-text-muted">{body}</div>
         )}
         {detail && open && (
-          <button type="button" aria-expanded={skills} aria-label={`${t('showSkills')}: ${unit.title[lang]}`} className="flex w-11 shrink-0 items-center justify-center rounded-tile border-2 border-line" onClick={() => setMore(!skills)}>
+          <button type="button" aria-expanded={skills} aria-label={`${t('showSkills')}: ${unit.title[lang]}`} className="flex min-h-11 items-center justify-center gap-1.5 self-center px-4 text-sm font-bold text-text-muted" onClick={() => setMore(!skills)}>
+            {t('showSkills')}
             <span className={`transition-transform ${skills ? '-rotate-90' : 'rotate-90'}`}><Chevron /></span>
           </button>
         )}

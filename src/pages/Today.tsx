@@ -4,6 +4,7 @@ import { Icon, Mascot, Scene } from '../components/Art'
 import Couple from '../components/Couple'
 import { streakScene } from '../lib/coupleScript'
 import CoupleCorner from '../components/CoupleCorner'
+import WordOfDay, { pickWordOfDay } from '../components/WordOfDay'
 import { rememberDays } from '../lib/wardrobe'
 import { primary } from '../components/button'
 import Loading from '../components/Loading'
@@ -142,6 +143,10 @@ export default function Today() {
         <span className="idle hidden lg:block"><Mascot lang={study} mood={checkedIn ? mood : 'sleep'} size={96} /></span>
       </header>
 
+      {(() => {
+        const word = pickWordOfDay(wordsOf(unit.id), now)
+        return word && <WordOfDay entry={word} />
+      })()}
       <CoupleCorner now={now} days={days} checkedIn={checkedIn} away={away} studyDays={checked.size} />
 
       {checkedIn && MILESTONES.includes(days) && (

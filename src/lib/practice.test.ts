@@ -30,7 +30,8 @@ test('kiểm tra cuối Unit: 12 câu gồm từ vựng, điền ngữ pháp, x�
     expect(items).toHaveLength(TEST_SIZE)
     expect(new Set(items.map((i) => i.kind))).toEqual(new Set(['word', 'cloze', 'order']))
   }
-})
+  // Duyệt cả ~230 Unit; chạy song song với các test khác có thể quá 5 giây mặc định
+}, 30_000)
 
 test('chưa học từ nào thì lấy từ của Unit đang học; chế độ lỗi sai chỉ lấy từ sai', () => {
   const words = quizWords(entries, 'zh', { mode: 'all', learned: new Set(), mistakes: new Set(), unitId: 'zh.hsk1.u01' })

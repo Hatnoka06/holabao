@@ -1,14 +1,27 @@
 /// <reference types="vitest/config" />
 import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
-import { defineConfig } from 'vite'
+import { readFileSync } from 'node:fs'
+import { defineConfig, type Plugin } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 import tokens from './brand/tokens.json' with { type: 'json' }
+
+/** Giáo trình là JSON lớn: nhúng dạng JSON.parse('…') thì trình duyệt đọc nhanh hơn object literal nhiều lần */
+const fastJson = (): Plugin => ({
+  name: 'holabao-fast-json',
+  enforce: 'pre',
+  load(id) {
+    if (!/\/content\/(es|zh)\/.+\.json$/.test(id)) return null
+    const text = JSON.stringify(JSON.parse(readFileSync(id, 'utf8')))
+    return { code: `export default JSON.parse(${JSON.stringify(text)})`, map: null, moduleType: 'js' }
+  },
+})
 
 export default defineConfig({
   // Giờ build, hiện trong Cài đặt để biết máy đang chạy bản nào
   define: { __BUILD__: JSON.stringify(new Date().toISOString()) },
   plugins: [
+    fastJson(),
     react(),
     tailwindcss(),
     VitePWA({
@@ -37,8 +50,14 @@ export default defineConfig({
         clientsClaim: true,
         // Lưu sẵn vỏ app; font chữ Hán nhiều mảnh nên chỉ lưu khi dùng tới
         globIgnores: ['brand/{icons,mascots,scenes}/**'],
-        globPatterns: ['**/*.{js,css,html,svg,png}', 'hanzi/*.json', '**/nunito-{latin,latin-ext,vietnamese}-*.woff2', '**/fredoka-latin*.woff2'],
+        globPatterns: ['**/*.{js,css,html,svg,png}', '**/nunito-{latin,latin-ext,vietnamese}-*.woff2', '**/fredoka-latin*.woff2'],
         runtimeCaching: [
+          {
+            // Nét viết chữ Hán (~1900 tệp, 8 MB): chỉ tải khi mở chữ đó, rồi giữ lại để dùng ngoại tuyến
+            urlPattern: ({ url }) => url.pathname.startsWith('/hanzi/'),
+            handler: 'CacheFirst',
+            options: { cacheName: 'hanzi', expiration: { maxEntries: 2500 } },
+          },
           {
             urlPattern: ({ request }) => request.destination === 'font',
             handler: 'CacheFirst',
