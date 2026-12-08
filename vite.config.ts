@@ -5,15 +5,19 @@ import { readFileSync } from 'node:fs'
 import { defineConfig, type Plugin } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 import tokens from './brand/tokens.json' with { type: 'json' }
+import { splitUnit } from './src/content/split'
 
 /** Giáo trình là JSON lớn: nhúng dạng JSON.parse('…') thì trình duyệt đọc nhanh hơn object literal nhiều lần */
+/** `?core` / `?detail` tách Unit thành phần nhẹ (tải ngay) và phần nặng (tải sau, theo cấp): xem src/content/split.ts */
 const fastJson = (): Plugin => ({
   name: 'holabao-fast-json',
   enforce: 'pre',
   load(id) {
-    if (!/\/content\/(es|zh)\/.+\.json$/.test(id)) return null
-    const text = JSON.stringify(JSON.parse(readFileSync(id, 'utf8')))
-    return { code: `export default JSON.parse(${JSON.stringify(text)})`, map: null, moduleType: 'js' }
+    const m = /^(.*\/content\/(?:es|zh)\/.+\.json)(?:\?(core|detail))?$/.exec(id)
+    if (!m) return null
+    const unit = JSON.parse(readFileSync(m[1], 'utf8'))
+    const part = m[2] ? splitUnit(unit)[m[2] as 'core' | 'detail'] : unit
+    return { code: `export default JSON.parse(${JSON.stringify(JSON.stringify(part))})`, map: null, moduleType: 'js' }
   },
 })
 
@@ -72,11 +76,13 @@ export default defineConfig({
       output: {
         // Mỗi cấp một gói riêng: giáo trình lớn dần, gói quá 2 MB sẽ không được lưu để học ngoại tuyến
         manualChunks: (id: string) => {
-          const m = id.match(/\/content\/(es|zh)\/([^/]+)\//)
-          return m ? `content-${m[1]}-${m[2]}` : undefined
+          const m = id.match(/\/content\/(es|zh)\/([^/]+)\/[^?]+\?(core|detail)/)
+          if (!m) return undefined
+          // Phần nhẹ của mọi cấp gộp một gói tải ngay; phần nặng mỗi cấp một gói
+          return m[3] === 'core' ? `content-core-${m[1]}` : `content-${m[1]}-${m[2]}`
         },
       },
     },
   },
-  test: { environment: 'jsdom', include: ['src/**/*.test.{ts,tsx}', 'scripts/**/*.test.ts'] },
+  test: { environment: 'jsdom', setupFiles: ['src/test/loadContent.ts'], include: ['src/**/*.test.{ts,tsx}', 'scripts/**/*.test.ts'] },
 })

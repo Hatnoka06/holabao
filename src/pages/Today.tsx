@@ -5,6 +5,7 @@ import Couple from '../components/Couple'
 import { streakScene } from '../lib/coupleScript'
 import CoupleCorner from '../components/CoupleCorner'
 import WordOfDay, { pickWordOfDay } from '../components/WordOfDay'
+import ContentGate from '../components/ContentGate'
 import { rememberDays } from '../lib/wardrobe'
 import { primary } from '../components/button'
 import Loading from '../components/Loading'
@@ -145,7 +146,7 @@ export default function Today() {
 
       {(() => {
         const word = pickWordOfDay(wordsOf(unit.id), now)
-        return word && <WordOfDay entry={word} />
+        return word && <ContentGate fallback={null} start={false}><WordOfDay entry={word} /></ContentGate>
       })()}
       <CoupleCorner now={now} days={days} checkedIn={checkedIn} away={away} studyDays={checked.size} />
 

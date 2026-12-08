@@ -193,4 +193,6 @@
 - [x] Lộ trình: tên bài không bị bẻ dòng, nhãn "Đã đạt" nằm dưới tên, nút "Các mục của bài" nằm dưới thẻ.
 - [x] Trang Hôm nay: thẻ "Từ của ngày" (lấy từ Unit đang học, nghe được, có câu ví dụ).
 - [x] Test kiểm tra cuối Unit duyệt ~230 Unit, đôi khi quá 5 giây khi chạy song song: nới lên 30 giây (logic đã kiểm 60 lượt, không lỗi).
-- [ ] Còn lại: tải giáo trình theo cấp khi cần (hiện vẫn tải hết lúc mở app, ~1,7 MB nén).
+- [x] Tải giáo trình hai phần: phần nhẹ (từ, nghĩa, tên bài) tải ngay, ~0,46 MB nén thay vì ~1,7 MB; phần nặng (câu ví dụ, chia động từ, ngữ pháp, bài đọc) tải ngầm theo cấp sau khi màn đầu hiện (src/content/split.ts, ContentGate cho các trang cần).
+- [x] Ba phông chữ Hán (~300 KB CSS) không còn chặn màn đầu; CSS chặn màn đầu từ 183 KB xuống 27 KB nén.
+- [x] Từ của ngày: thêm loại từ, giống đực/cái, pinyin cho câu ví dụ.

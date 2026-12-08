@@ -1,9 +1,10 @@
 import type { Entry } from '../content'
+import type { Key } from '../i18n'
 import { useSettings } from '../settings'
 import { Mascot } from './Art'
 import Pinyin from './Pinyin'
 import Speak from './Speak'
-import { EsPron, htmlLang, useMeaning } from './WordCard'
+import { EsPron, GenderNote, htmlLang, useMeaning } from './WordCard'
 
 /** Mỗi ngày một từ (đổi lúc nửa đêm), lấy từ Unit đang học, nghe được và có câu ví dụ */
 export function pickWordOfDay(words: Entry[], now = new Date()): Entry | undefined {
@@ -20,7 +21,10 @@ export default function WordOfDay({ entry }: { entry: Entry }) {
     <section className="rise flex flex-col gap-3 rounded-card border border-line bg-card p-5" aria-labelledby="wod-title">
       <div className="flex items-center justify-between gap-3">
         <h2 id="wod-title" className="text-xl font-semibold">{t('wordOfDay')}</h2>
-        <span className={`rounded-full px-3 py-1 text-xs font-bold text-on-accent ${entry.lang === 'es' ? 'bg-spanish' : 'bg-chinese'}`}>{entry.levelLabel}</span>
+        <span className="flex items-center gap-1.5">
+          <span className="rounded-full border-2 border-line px-2.5 py-0.5 text-xs font-bold">{t(`pos_${entry.word.pos}` as Key)}</span>
+          <span className={`rounded-full px-3 py-1 text-xs font-bold text-on-accent ${entry.lang === 'es' ? 'bg-spanish' : 'bg-chinese'}`}>{entry.levelLabel}</span>
+        </span>
       </div>
       <div className="flex items-center gap-4">
         <Mascot lang={entry.lang} mood="wink" size={56} />
@@ -32,9 +36,11 @@ export default function WordOfDay({ entry }: { entry: Entry }) {
         </div>
         <Speak text={entry.display} lang={entry.lang} />
       </div>
+      {'word' in entry.word && entry.word.pos === 'noun' && <GenderNote word={entry.word} compact />}
       {ex && (
         <p className="rounded-2xl bg-accent/10 px-4 py-3 text-sm">
           <span lang={htmlLang(entry.lang)} className="font-bold">{ex.text}</span>
+          {'pinyin' in ex && ex.pinyin && show.pinyin && <span className="block"><Pinyin text={String(ex.pinyin)} /></span>}
           <span className="block text-text-muted">{show.en && !show.vi ? ex.en : ex.vi}</span>
         </p>
       )}

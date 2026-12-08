@@ -4,6 +4,7 @@ import Layout from './components/Layout'
 import UpdatePrompt from './components/UpdatePrompt'
 import Welcome from './components/Welcome'
 import Loading from './components/Loading'
+import ContentGate from './components/ContentGate'
 import { cloudReady, useCloud } from './lib/cloud'
 import Today from './pages/Today'
 // Hôm nay tải ngay; các màn khác tải khi mở để app mở nhanh hơn
@@ -29,15 +30,15 @@ export default function App() {
         <Route element={<Layout />}>
           <Route index element={<Today />} />
           <Route path="path" element={<Path />} />
-          <Route path="lesson/:unitId" element={<Lesson />} />
-          <Route path="unit/:unitId/:skill" element={<Skill />} />
-          <Route path="intro/:part" element={<Intro />} />
+          <Route path="lesson/:unitId" element={<ContentGate><Lesson /></ContentGate>} />
+          <Route path="unit/:unitId/:skill" element={<ContentGate><Skill /></ContentGate>} />
+          <Route path="intro/:part" element={<ContentGate><Intro /></ContentGate>} />
           <Route path="practice" element={<Practice />} />
-          <Route path="practice/quiz" element={<Quiz />} />
-          <Route path="exam/:lang/:level" element={<Exam />} />
-          <Route path="review" element={<Review />} />
-          <Route path="grammar" element={<Handbook />} />
-          <Route path="dictionary" element={<Dictionary />} />
+          <Route path="practice/quiz" element={<ContentGate><Quiz /></ContentGate>} />
+          <Route path="exam/:lang/:level" element={<ContentGate><Exam /></ContentGate>} />
+          <Route path="review" element={<ContentGate><Review /></ContentGate>} />
+          <Route path="grammar" element={<ContentGate><Handbook /></ContentGate>} />
+          <Route path="dictionary" element={<ContentGate><Dictionary /></ContentGate>} />
           <Route path="profile" element={<Profile />} />
           <Route path="settings" element={<Settings />} />
           <Route path="*" element={<Navigate to="/" replace />} />
