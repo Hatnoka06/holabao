@@ -8,6 +8,7 @@ import Couple from './Couple'
 import { LearnToolsButton, LearnToolsPanel, useLearnTools } from './LearnTools'
 import { useKeepTop } from '../lib/useKeepTop'
 import { doneScene } from '../lib/coupleScript'
+import { resultView } from '../lib/result'
 import { outline, primary } from './button'
 import { Card } from './Page'
 
@@ -73,12 +74,16 @@ export default function Series<T>({ unitId, lang, skill, make, save, exit = '/pa
   const tools = useLearnTools()
   const top = useKeepTop(index)
 
-  if (finished)
+  if (finished) {
+    const view = resultView(score.right, score.total, pass)
+    // Bài không có câu hỏi (chỉ đọc): chỉ báo xong bài
+    const plain = score.total === 0 && pass === undefined
+    const review = <Link to="/practice/quiz?mode=mistakes" className={view.tier === 'low' ? primary : outline}>{t('reviewMistakes')}</Link>
     return (
       <Card>
-        <div className="flex flex-col items-center gap-3 text-center">
-          <Couple size={92} scene={doneScene(score.total ? score.right / score.total : 1, passed)} {...(pass !== undefined && passed ? { stage: 'party', situation: 'pass' } : { stage: 'auto' })} />
-          <p className="text-2xl font-extrabold lg:text-3xl">{t(pass === undefined ? 'lessonDone' : passed ? 'testPassed' : 'testFailed')}</p>
+        <div data-tier={view.tier} className="flex flex-col items-center gap-3 text-center">
+          <Couple size={92} scene={doneScene(score.total ? score.right / score.total : 1, passed)} {...(view.stage === 'party' || (pass !== undefined && passed) ? { stage: 'party', situation: 'pass' } : { stage: 'auto' })} />
+          <p className="text-2xl font-extrabold lg:text-3xl">{t(plain ? 'lessonDone' : view.title)}</p>
           {score.total > 0 && <p className="num -mt-2 text-lg font-bold text-text-muted">{score.right}/{score.total}</p>}
           {score.total > 0 && (
             <div className="grid w-full max-w-xs grid-cols-2 gap-3">
@@ -92,13 +97,18 @@ export default function Series<T>({ unitId, lang, skill, make, save, exit = '/pa
               </p>
             </div>
           )}
+          {!plain && <p className="max-w-sm text-base text-text-muted">{t(view.note)}</p>}
           <div className="flex w-full max-w-xs flex-col gap-2">
-            <Link to="/" className={primary}>{t('backHome')}</Link>
+            {/* Dưới 50%: việc chính là ôn từ sai; còn lại: về Hôm nay */}
+            {view.tier === 'low' && view.mistakes && review}
+            <Link to="/" className={view.tier === 'low' && view.mistakes ? outline : primary}>{t('backHome')}</Link>
+            {view.tier === 'mid' && view.mistakes && review}
             <button type="button" className={outline} onClick={restart}>{t('redo')}</button>
           </div>
         </div>
       </Card>
     )
+  }
 
   return (
     <>

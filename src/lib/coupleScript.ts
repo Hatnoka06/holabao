@@ -430,7 +430,14 @@ export function doneScene(ratio: number, passed = true): Beat[] {
       { say: 'churro', line: l('Chưa qua thì làm lại. Lần này anh ngồi cạnh em.', 'Not yet? Again. I\u2019ll sit with you.') },
       { say: 'bao', mood: 'determined', line: l('Ừm! Em làm được mà~', 'Mm! I can do it~') },
     ]
-  if (ratio >= 0.9)
+  // Dưới 50%: an ủi, rủ ôn lại; không trách
+  if (ratio < 0.5)
+    return [
+      { both: [{ act: 'bao', do: 'hug' }, { act: 'churro', do: 'hug' }, { mood: 'bao', is: 'worried' }, { mood: 'churro', is: 'determined' }] },
+      { say: 'bao', line: l('Khó ha… Em cũng từng sai y chang vậy đó.', 'Tough one… I got those wrong too.') },
+      { say: 'churro', mood: 'proud', line: l('Ôn mấy từ sai với anh 3 phút nha. Lần sau dễ hơn liền.', 'Three minutes on the misses with me. It gets easier fast.') },
+    ]
+  if (ratio >= 0.8)
     return [
       { both: [{ act: 'bao', do: 'spin' }, { act: 'churro', do: 'spin' }, { mood: 'bao', is: 'celebrate' }, { mood: 'churro', is: 'celebrate' }] },
       { say: 'bao', line: l('Xong bài rồi! Giỏi nhất luôn~', 'All done! You\u2019re the best~') },
