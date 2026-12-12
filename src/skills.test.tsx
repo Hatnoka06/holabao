@@ -95,9 +95,10 @@ test('từ điển lọc theo thứ tiếng, yêu thích được lưu lại', a
   fireEvent.change(screen.getByRole('combobox', { name: 'Mọi thứ tiếng' }), { target: { value: 'es' } })
   expect(screen.queryByText('你好')).toBeNull()
   fireEvent.click(screen.getAllByRole('button', { name: 'Thêm yêu thích', hidden: true })[0])
-  expect(await screen.findByRole('button', { name: 'Bỏ yêu thích', hidden: true })).toBeTruthy()
+  // Lưu qua IndexedDB rồi mới vẽ lại: khi cả bộ test chạy song song có lúc quá 1 giây mặc định
+  expect(await screen.findByRole('button', { name: 'Bỏ yêu thích', hidden: true }, { timeout: 5000 })).toBeTruthy()
   fireEvent.change(screen.getByRole('combobox', { name: 'Mọi trạng thái' }), { target: { value: 'favorite' } })
-  expect(await screen.findByText('1 kết quả')).toBeTruthy()
+  expect(await screen.findByText('1 kết quả', {}, { timeout: 5000 })).toBeTruthy()
 })
 
 test('lộ trình: năm kỹ năng của Unit đều bấm được; Hôm nay có đủ mục luyện', async () => {

@@ -209,10 +209,18 @@ Kế hoạch: `docs/superpowers/plans/2026-12-13-holabao-redesign.md`. Ảnh: `r
 - [x] Bỏ `uppercase` và `tracking-wide` ở `GrammarDoc.tsx` và `WordCard.tsx` (db55edf); test `caps.test.ts`.
 - [x] Luyện tập (a307e96): Unit gom theo cấp, chỉ cấp đang học mở sẵn; test `Practice.test.tsx`. Chưa chụp lại 360px.
 - [ ] Ôn tập (`Review.tsx`), Từ điển (`Dictionary.tsx`), Hồ sơ (`Profile.tsx`), Cài đặt (`Settings.tsx`), thanh điều hướng (`Layout.tsx`).
-- [ ] Thang cỡ chữ: chữ thân 16px (SPEC mục 6), quyết định D1 trong kế hoạch.
+- [x] Thang cỡ chữ: chữ thân 16px (SPEC mục 6), quyết định D1 (ae63a0e); test `typography.test.ts`.
 - [ ] 21st: 2 component (thanh tiến độ vòng, thẻ streak/mục tiêu tuần) — chưa cài.
-- [ ] GSAP: chuyển động có tôn trọng prefers-reduced-motion — chưa làm.
-- [ ] Nhắc học và mục tiêu tuần (TDD, Dexie offline) — chưa làm.
+- [x] Chuyển động thanh mục tiêu ngày: thử GSAP rồi đổi sang CSS transition theo quyết định 13/12 (9915e91); tắt khi prefers-reduced-motion; đã gỡ gói gsap.
+- [x] Nhắc học và mục tiêu tuần (7552bd4), offline, có test.
 - [ ] hairline cho trạng thái trống, humanizer cho chuỗi tiếng Anh, marketing microcopy — chưa làm.
 - [ ] Chụp `redesign-shots/after`, audit Hallmark/Unslop lần cuối, cập nhật CONTENT_STATUS.md và OPEN_QUESTIONS.md — chưa làm.
 Ghi chú: BRAND.md giữ nguyên font, icon, linh vật; màu có thể đổi trong tokens.json theo chỉ dẫn mới nhất của chủ dự án.
+
+## Sửa sau review và bản tiếng Anh cho ngữ pháp (13/12/2026)
+- [x] Review nhánh redesign (4dd4a29); đề và nghĩa theo ngôn ngữ app (780c50f).
+- [x] Phiên âm TBN kiểu Việt chỉ hiện khi giao diện tiếng Việt (16005c9); test `EsPron.test.tsx`.
+- [x] Vùng bấm tối thiểu 44px: chip trò chuyện, mục lục ngữ pháp, link Sổ tay (c93830f); test `tapTargets.test.ts`. Còn lại: từ chạm được trong bài đọc hẹp hơn 44px vì là chữ nằm trong câu (cao 44px).
+- [x] Bỏ GSAP: file JS tải lần đầu 453,97 kB → 383,15 kB (gzip 151,38 → 122,99 kB).
+- [x] Schema `patternEn`, `table.headEn` (bd3a7eb); bổ sung cho A1–C2 và HSK1–6, mỗi cấp một commit; test `content/patternEn.test.ts` chặn công thức hoặc tiêu đề bảng còn tiếng Việt ở giao diện tiếng Anh.
+- [ ] Phần "Lỗi hay gặp" (mistakes) và ô trong bảng ngữ pháp vẫn chỉ có tiếng Việt (chưa nằm trong quyết định 13/12).

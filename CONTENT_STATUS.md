@@ -85,3 +85,9 @@
 - A1 thêm otherForm cho 35 danh từ chỉ người.
 - Cần xem: tháng trong A1 Unit 9 đang ghi kèm "el" (el enero); tiếng TBN thường nói "en enero" không mạo từ.
 - Còn lại chưa viết chi tiết: ES A2–C2 (285 bài), ZH HSK1–6 (369 bài).
+
+## Bản tiếng Anh cho công thức ngữ pháp (13/12/2026)
+- Thêm `patternEn` cho mọi công thức còn chữ tiếng Việt: A1 28, A2 19, B1 27, B2 24, C1 7, C2 2, HSK1 28, HSK2 7, HSK3 31, HSK4 45, HSK5 63, HSK6 57 (tổng 338). A1 thêm `headEn` cho 27 bảng. Các cấp còn lại không cần `headEn` vì tiêu đề bảng đã có dạng "vi / en".
+- Chỉ thêm trường mới: không đổi tiếng Việt, ví dụ, bài tập; không dùng `reference/`. Phần tiếng Trung, tiếng Tây Ban Nha trong công thức giữ nguyên, chỉ dịch phần chú thích tiếng Việt.
+- Không có chỗ nào phải đánh `needsReview` thêm. Chỗ mình tự chọn cách dịch: `es.a1.g.planes` "el próximo + tháng" dịch là "month" (chỗ điền tên tháng hoặc "mes"). Người bản ngữ tiếng Anh nên đọc lướt lại câu chữ (ví dụ "extreme example" cho 连…都, "side task" cho 顺便).
+- Validate: 230 file, 0 lỗi, 211 cảnh báo (cảnh báo pinyin có từ trước, không liên quan).
