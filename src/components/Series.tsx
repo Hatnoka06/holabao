@@ -1,3 +1,4 @@
+import StepBar from './StepBar'
 import { useEffect, useRef, type ReactNode } from 'react'
 import { Link } from 'react-router'
 import { addStudyTime, finishSkill } from '../lib/db'
@@ -102,10 +103,7 @@ export default function Series<T>({ unitId, lang, skill, make, save, exit = '/pa
   return (
     <>
       <div className="flex items-center gap-3">
-        <div role="progressbar" aria-valuenow={index} aria-valuemin={0} aria-valuemax={items.length} className="h-4 flex-1 overflow-hidden rounded-full bg-line">
-          {/* Luôn thấy một mẩu ở câu đầu; vệt sáng mảnh phía trên cho có khối */}
-          <div className="h-full min-w-4 rounded-full bg-accent shadow-[inset_0_3px_0_rgb(255_255_255/0.3)] transition-[width] duration-300 ease-out" style={{ width: `${(100 * index) / items.length}%` }} />
-        </div>
+        <StepBar now={index} max={items.length} />
         <LearnToolsButton open={tools.open} onToggle={tools.toggle} />
         <button type="button" className={outline} onClick={restart}>{t('reset')}</button>
         {onClose ? (

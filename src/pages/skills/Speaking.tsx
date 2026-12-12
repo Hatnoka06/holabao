@@ -1,3 +1,4 @@
+import StepBar from '../../components/StepBar'
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router'
 import { Icon, Scene } from '../../components/Art'
@@ -25,9 +26,7 @@ export default function Speaking({ unit }: { unit: Unit }) {
     <>
       <p className="text-base text-text-muted">{t('speakingHelp')}</p>
       <div className="flex items-center gap-3">
-        <div role="progressbar" aria-valuenow={index} aria-valuemin={0} aria-valuemax={lines.length} className="h-3 flex-1 overflow-hidden rounded-full bg-line">
-          <div className="h-full bg-accent transition-[width] duration-300" style={{ width: `${(100 * index) / lines.length}%` }} />
-        </div>
+        <StepBar now={index} max={lines.length} />
         <span className="num text-sm font-bold text-text-muted">{index + 1}/{lines.length}</span>
       </div>
       <Line key={index} unit={unit} line={lines[index]} />

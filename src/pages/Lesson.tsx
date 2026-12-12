@@ -1,3 +1,4 @@
+import StepBar from '../components/StepBar'
 import ReportIssue from '../components/ReportIssue'
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link, useParams } from 'react-router'
@@ -146,9 +147,7 @@ function Session({ unitId, words, practice }: { unitId: string; words: Entry[]; 
   return (
     <>
       <div className="flex items-center gap-3">
-        <div role="progressbar" aria-valuenow={index} aria-valuemin={0} aria-valuemax={steps.length} className="h-3 flex-1 overflow-hidden rounded-full bg-line">
-          <div className="h-full bg-accent transition-[width]" style={{ width: `${(100 * index) / steps.length}%` }} />
-        </div>
+        <StepBar now={index} max={steps.length} />
         <LearnToolsButton open={tools.open} onToggle={tools.toggle} />
         <button type="button" className={outline} onClick={restart}>{t('reset')}</button>
         <Link to="/path" className={outline}>{t('close')}</Link>

@@ -1,3 +1,4 @@
+import StepBar from '../components/StepBar'
 import { ClozeWhy, LineWhy, OrderWhy, Why } from '../components/Why'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useEffect, useRef, useState } from 'react'
@@ -124,9 +125,7 @@ function Body({ lang, label, make }: { lang: 'es' | 'zh'; label: string; make: (
         <Clock ends={run.ends} onUp={() => setRun((r) => (r && !r.done ? finish(r, true) : r))} />
         <button type="button" className={`${outline} ml-auto`} onClick={() => setRun(undefined)}>{t('close')}</button>
       </div>
-      <div role="progressbar" aria-valuenow={run.index} aria-valuemin={0} aria-valuemax={run.items.length} className="h-3 overflow-hidden rounded-full bg-line">
-        <div className="h-full bg-accent transition-[width] duration-300" style={{ width: `${(100 * run.index) / run.items.length}%` }} />
-      </div>
+      <StepBar now={run.index} max={run.items.length} className="w-full" />
       <Card key={run.index}>
         <Question lang={lang} item={item} next={next} answer={(ok) => {
           answer(ok)
