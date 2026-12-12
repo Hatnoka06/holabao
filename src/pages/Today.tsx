@@ -10,10 +10,9 @@ import CoupleCorner from '../components/CoupleCorner'
 import WordOfDay, { pickWordOfDay } from '../components/WordOfDay'
 import ContentGate from '../components/ContentGate'
 import { rememberDays } from '../lib/wardrobe'
-import { primary } from '../components/button'
+import { outline, primary } from '../components/button'
 import Loading from '../components/Loading'
 import { Card } from '../components/Page'
-import Roadmap from '../components/Roadmap'
 import StudySwitch from '../components/StudySwitch'
 import { byId, entries, units } from '../content'
 import { greeting } from '../greeting'
@@ -106,7 +105,7 @@ export default function Today() {
   ]
 
   return (
-    <div data-study={study} className="flex flex-col gap-6">
+    <div data-study={study} className="flex flex-col gap-6 lg:gap-5">
       <header className="rise relative flex flex-col gap-4 overflow-hidden rounded-card border border-line bg-card p-5 lg:flex-row lg:items-center lg:gap-6">
         <div className="flex min-w-0 flex-1 flex-col gap-3">
           <div className="flex items-start justify-between gap-3">
@@ -148,22 +147,33 @@ export default function Today() {
         <span className="idle hidden lg:block"><Mascot lang={study} mood={checkedIn ? mood : 'sleep'} size={96} /></span>
       </header>
 
-      {(() => {
-        const word = pickWordOfDay(wordsOf(unit.id), now)
-        return word && <ContentGate fallback={null} start={false}><WordOfDay entry={word} /></ContentGate>
-      })()}
-      <ReminderBanner checkedIn={checkedIn} />
-      <CoupleCorner now={now} days={days} checkedIn={checkedIn} away={away} studyDays={checked.size} />
+      {/* Màn rộng: cột phải gom Lộ trình tóm tắt, Từ của ngày, góc trò chuyện để trang gọn trong khoảng 1,5 màn hình.
+          Màn hẹp: giữ thứ tự Từ của ngày → trò chuyện → kế hoạch → Lộ trình. */}
+      <div className="flex flex-col gap-6 lg:grid lg:grid-cols-[minmax(0,1fr)_400px] lg:items-start lg:gap-5">
+        {/* Màn hẹp: khung này "tan" (contents) để Lộ trình tóm tắt xuống cuối; màn rộng: một cột liền */}
+        <div className="contents lg:col-start-2 lg:row-start-1 lg:flex lg:min-w-0 lg:flex-col lg:gap-6">
+          <PathSummary
+            className="order-last lg:order-none"
+            title={unit.title[lang]}
+            level={unit.lang === 'es' ? unit.level : `HSK ${unit.level}`}
+            unitPercent={wordsOf(unit.id).length ? Math.round((100 * wordsOf(unit.id).filter((e) => learned.has(e.id)).length) / wordsOf(unit.id).length) : 0}
+            pathPercent={percent}
+          />
+          {(() => {
+            const word = pickWordOfDay(wordsOf(unit.id), now)
+            return word && <ContentGate fallback={null} start={false}><WordOfDay entry={word} /></ContentGate>
+          })()}
+          <ReminderBanner checkedIn={checkedIn} />
+          <CoupleCorner now={now} days={days} checkedIn={checkedIn} away={away} studyDays={checked.size} />
+          {checkedIn && MILESTONES.includes(days) && (
+            <Card className="flex flex-col items-center gap-2 text-center">
+              <div className="w-full"><Couple size={84} scene={streakScene(days)} stage="party" situation="win" /></div>
+              <p className="font-extrabold">{t('milestone')}</p>
+            </Card>
+          )}
+        </div>
 
-      {checkedIn && MILESTONES.includes(days) && (
-        <Card className="flex flex-col items-center gap-2 text-center">
-          <div className="w-full"><Couple size={84} scene={streakScene(days)} stage="party" situation="win" /></div>
-          <p className="font-extrabold">{t('milestone')}</p>
-        </Card>
-      )}
-
-      <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_400px]">
-        <div className="flex min-w-0 flex-col gap-6">
+        <div className="flex min-w-0 flex-col gap-6 lg:col-start-1 lg:row-start-1 lg:gap-5">
         <Card>
           <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
             <h2 className="text-xl font-semibold">{t('todayPlan')}</h2>
@@ -220,7 +230,7 @@ export default function Today() {
                 </li>
               ))}
             </ul>
-            <ul aria-label={t('tools')} className="flex flex-col gap-2">
+            <ul aria-label={t('tools')} className="flex flex-col gap-2 lg:grid lg:grid-cols-3">
               {features.slice(6).map((f) => (
                 <li key={f.title}>
                   <ToolRow to={f.to} icon={f.icon} title={f.title} count={f.count} />
@@ -230,14 +240,6 @@ export default function Today() {
           </section>
         </div>
 
-        <Card>
-          <div className="mb-2 flex items-center justify-between gap-3">
-            <h2 className="text-xl font-semibold">{t('path')}</h2>
-            <Link to="/path" className="flex min-h-11 items-center px-2 text-sm font-bold text-text-muted">{t('open')} →</Link>
-          </div>
-          <p className="mb-1"><span className="num text-4xl font-bold">{percent}%</span> <span className="text-base text-text-muted">{t('ofPath')}</span></p>
-          <Roadmap />
-        </Card>
       </div>
     </div>
   )
@@ -258,7 +260,7 @@ const TINTS = {
 /** Thẻ tính năng nền pastel: tên, mô tả ngắn, số lượng, hình lớn ở góc */
 function FeatureCard({ to, icon, title, note, count, tint }: Feature) {
   return (
-    <Link to={to} className={`rise feature relative flex h-full min-h-36 flex-col sm:min-h-44 gap-1 overflow-hidden rounded-card border border-line p-4 text-[var(--c-text-light)] dark:text-text ${TINTS[tint]}`}>
+    <Link to={to} className={`rise feature relative flex h-full min-h-36 flex-col sm:min-h-44 lg:min-h-36 gap-1 overflow-hidden rounded-card border border-line p-4 text-[var(--c-text-light)] dark:text-text ${TINTS[tint]}`}>
       <span className={`num mb-1 min-h-5 w-fit rounded-full px-2 py-0.5 text-xs font-bold ${count ? 'bg-[var(--c-surface-light)]/80 dark:bg-card' : ''}`}>{count}</span>
       <span className="text-lg leading-tight font-extrabold">{title}</span>
       <span className="text-sm leading-snug opacity-80 sm:pr-10">{note}</span>
@@ -275,6 +277,29 @@ function ToolRow({ to, icon, title, count }: { to: string; icon: string; title: 
       <span className="min-w-0 flex-1 font-bold">{title}</span>
       {count && <span className="num text-sm text-text-muted">{count}</span>}
     </Link>
+  )
+}
+
+/** Lộ trình tóm tắt ở Hôm nay: Unit đang học, % của Unit, % cả lộ trình, nút mở trang Lộ trình */
+function PathSummary({ className, title, level, unitPercent, pathPercent }: { className: string; title: string; level: string; unitPercent: number; pathPercent: number }) {
+  const { t } = useSettings()
+  return (
+    <section aria-labelledby="path-summary" className={`rise flex flex-col gap-3 rounded-card border border-line bg-card p-5 shadow-card ${className}`}>
+      <h2 id="path-summary" className="text-xl font-semibold">{t('pathSummary')}</h2>
+      <div className="flex items-center gap-3 rounded-tile border-2 border-accent bg-accent/10 p-3">
+        <Icon name="path" size={48} />
+        <span className="min-w-0 flex-1">
+          <span className="block text-sm text-text-muted">{t('learningNow')} · {level}</span>
+          <span className="block font-extrabold">{title}</span>
+          <span className="mt-1 block h-2 overflow-hidden rounded-full bg-line">
+            <span className="block h-full min-w-2 rounded-full bg-accent" style={{ width: `${unitPercent}%` }} />
+          </span>
+          <span className="mt-1 block text-sm text-text-muted"><span className="num font-bold text-text">{unitPercent}%</span> {t('ofUnit')}</span>
+        </span>
+      </div>
+      <p><span className="num text-3xl font-bold">{pathPercent}%</span> <span className="text-base text-text-muted">{t('ofPath')}</span></p>
+      <Link to="/path" className={outline}>{t('openPath')}</Link>
+    </section>
   )
 }
 

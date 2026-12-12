@@ -15,6 +15,8 @@ export default function CoupleCorner({ now, days, checkedIn, away, studyDays }: 
   const [chats, setChats] = useState(savedChats)
   const [caption, setCaption] = useState('')
   const [chapter, setChapter] = useState(0)
+  // Chỉ 3 gợi ý đầu, bấm Thêm mới hiện hết (đỡ rối, trang ngắn hơn)
+  const [more, setMore] = useState(false)
   const name = savedName()
   const [holiday] = useState(() => holidayScene(now, name))
   const [intro] = useState<Beat[]>(() => {
@@ -43,12 +45,15 @@ export default function CoupleCorner({ now, days, checkedIn, away, studyDays }: 
       {caption && <p className="px-2 pt-1 text-base font-bold" role="status">{caption}</p>}
       <div className="flex flex-wrap items-center gap-2 px-2 pt-1 pb-2">
         <span className="text-sm font-bold text-text-muted">{t('chatWith')}</span>
-        {CHATS.map((c) => (
-          <button key={c.id} type="button" className={chip} onClick={() => play(chatScene(c.id, study))}>{c.label[lang]}</button>
-        ))}
-        <button type="button" className={chip} onClick={() => play(ASK.bao[Math.floor(Math.random() * ASK.bao.length)])}>{t('askBao')}</button>
-        <button type="button" className={chip} onClick={() => play(ASK.churro[Math.floor(Math.random() * ASK.churro.length)])}>{t('askChurro')}</button>
-        <button type="button" className={`${chip} border-accent`} onClick={story}>{t('tellStory')}</button>
+        {[
+          ...CHATS.map((c) => ({ id: c.id, label: c.label[lang], go: () => play(chatScene(c.id, study)), cls: chip })),
+          { id: 'story', label: t('tellStory'), go: story, cls: `${chip} border-accent` },
+          { id: 'bao', label: t('askBao'), go: () => play(ASK.bao[Math.floor(Math.random() * ASK.bao.length)]), cls: chip },
+          { id: 'churro', label: t('askChurro'), go: () => play(ASK.churro[Math.floor(Math.random() * ASK.churro.length)]), cls: chip },
+        ]
+          .filter((_, i) => more || i < 3)
+          .map((c) => <button key={c.id} type="button" className={c.cls} onClick={c.go}>{c.label}</button>)}
+        <button type="button" aria-expanded={more} className="min-h-11 rounded-button px-3 text-sm font-bold text-text-muted underline" onClick={() => setMore(!more)}>{t(more ? 'fewerChats' : 'moreChats')}</button>
       </div>
       <div className="flex flex-col gap-1 px-2 pb-3">
         <div className="flex flex-wrap items-baseline justify-between gap-x-3 text-sm">

@@ -41,3 +41,23 @@ test('không còn cỡ chữ tùy ý trong Hôm nay', async () => {
   const src = readFileSync('src/pages/Today.tsx', 'utf8')
   expect(src).not.toMatch(/text-\[[0-9.]+(rem|px)\]/)
 })
+
+test('cột Lộ trình là thẻ tóm tắt: Unit đang học, % tiến độ, nút mở Lộ trình; không liệt kê mọi Unit', async () => {
+  await open()
+  const card = screen.getByRole('region', { name: 'Lộ trình của bạn' })
+  expect(within(card).getByText('Chào hỏi và giới thiệu')).toBeTruthy()
+  expect(within(card).getAllByText(/\d+%/).length).toBeGreaterThan(0)
+  expect(within(card).getByRole('link', { name: 'Mở Lộ trình' }).getAttribute('href')).toBe('/path')
+  expect(within(card).queryByText('Gia đình')).toBeNull()
+})
+
+test('góc trò chuyện chỉ hiện 3 gợi ý, bấm Thêm thì hiện hết', async () => {
+  const { fireEvent } = await import('@testing-library/react')
+  await open()
+  const corner = screen.getByRole('region', { name: 'Góc của Bao và Churro' })
+  const chips = () => corner.querySelectorAll('button.chat-chip')
+  expect(chips()).toHaveLength(3)
+  fireEvent.click(within(corner).getByRole('button', { name: 'Thêm' }))
+  expect(chips().length).toBeGreaterThan(3)
+  expect(within(corner).getByRole('button', { name: 'Thu gọn' })).toBeTruthy()
+})
