@@ -1,6 +1,7 @@
+import { barFill } from '../lib/barFill'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router'
-import { outline, primary } from '../components/button'
+import { outline } from '../components/button'
 import { Icon, Mascot, Scene } from '../components/Art'
 import Loading from '../components/Loading'
 import ReportsList from '../components/ReportsList'
@@ -39,7 +40,10 @@ export default function Profile() {
   // Cột cuối kết thúc vào hôm nay, mỗi cột 7 ngày
   const heat = Array.from({ length: 364 }, (_, i) => addDays(today, i - 363))
 
-  const earned = badges(streak(checked, today), learned.size)
+  const days = streak(checked, today)
+  const earned = badges(days, learned.size)
+  // Huy hiệu gần đạt nhất (theo tỉ lệ) đứng đầu, có thanh tiến độ: biết còn bao xa thay vì chỉ thấy ô khoá
+  const next = earned.filter((b) => !b.earned).map((b) => ({ ...b, now: b.kind === 'streak' ? days : learned.size })).sort((a, b) => b.now / b.goal - a.now / a.goal)[0]
   const xp = data.logs.reduce((sum, l) => sum + l.xp, 0)
 
   const stats = [
@@ -76,6 +80,17 @@ export default function Profile() {
           <h2 className="text-xl font-extrabold">{t('badges')}</h2>
           {earned.some((b) => b.earned) && <Mascot lang={study} mood="proud" size={64} />}
         </div>
+        {next && (
+          <div data-next-badge className="mb-3 flex items-center gap-3 rounded-tile bg-accent/10 p-3">
+            <Icon name={next.kind === 'streak' ? 'streak' : 'vocabulary'} size={56} />
+            <div className="flex min-w-0 flex-1 flex-col gap-1">
+              <p className="text-base text-text-muted">{t('nextBadge')}</p>
+              <p className="font-display text-xl font-extrabold"><span className="num">{next.goal}</span> {t(next.kind === 'streak' ? 'days' : 'words')}</p>
+              <div className="h-2 overflow-hidden rounded-full bg-line"><div className="bar-fill h-full w-full rounded-full bg-accent" style={barFill((100 * next.now) / next.goal)} /></div>
+              <p className="text-base text-text-muted">{t('toGo').replace('{n}', String(next.goal - next.now)).replace('{unit}', t(next.kind === 'streak' ? 'days' : 'words'))}</p>
+            </div>
+          </div>
+        )}
         <ul className="grid grid-cols-3 gap-2 text-center text-sm font-bold">
           {earned.map((badge) => (
             <li key={`${badge.kind}${badge.goal}`} className={`flex flex-col items-center gap-1 rounded-tile border-2 p-2 ${badge.earned ? 'border-correct bg-correct/10' : 'border-dashed border-line text-text-muted'}`}>
@@ -94,6 +109,12 @@ export default function Profile() {
       </Card>
       <Card>
         <h2 className="mb-3 text-xl font-extrabold">{t('heatmap')}</h2>
+        {checked.size === 0 ? (
+          <div className="flex flex-col items-center gap-2 text-center">
+            <Scene name="sleep-together" size={180} />
+            <p className="max-w-sm text-text-muted">{t('heatmapEmpty')}</p>
+          </div>
+        ) : (
         <div className="overflow-x-auto" dir="rtl">
           <div className="grid w-max grid-flow-col grid-rows-7 gap-1" dir="ltr" role="img" aria-label={`${t('heatmap')}: ${checked.size}`}>
             {heat.map((day) => (
@@ -101,11 +122,12 @@ export default function Profile() {
             ))}
           </div>
         </div>
+        )}
       </Card>
       <ReportsList />
       <p>{t('localOnly')}</p>
       <button type="button" className={outline} onClick={() => void download()}>{t('exportData')}</button>
-      <Link to="/settings" className={primary}><Icon name="settings" size={36} className="mr-2" />{t('settings')}</Link>
+      <Link to="/settings" className={outline}><Icon name="settings" size={36} className="mr-2" />{t('settings')}</Link>
     </Page>
   )
 }
