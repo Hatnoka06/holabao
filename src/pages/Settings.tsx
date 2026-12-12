@@ -1,3 +1,4 @@
+import { Mascot } from '../components/Art'
 import Account from '../components/Account'
 import AppVersion from '../components/AppVersion'
 import Choice from '../components/Choice'
@@ -16,9 +17,9 @@ const TONES = [
 ]
 
 export default function Settings() {
-  const { t, lang, setLang, theme, setTheme, toneColors, setToneColors } = useSettings()
+  const { t, lang, setLang, theme, setTheme, toneColors, setToneColors, study } = useSettings()
   return (
-    <Page title={t('settings')}>
+    <Page title={t('settings')} aside={<Mascot lang={study} mood="wink" size={56} />}>
       <Card>
         <div className="flex flex-col gap-5">
           <Choice

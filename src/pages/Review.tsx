@@ -1,3 +1,4 @@
+import { Mascot } from '../components/Art'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useRef, useState } from 'react'
 import { Icon } from '../components/Art'
@@ -30,7 +31,7 @@ export default function Review() {
   const current = due.find((s) => byId.has(s.wordId))
 
   return (
-    <Page title={t('review')}>
+    <Page title={t('review')} aside={<Mascot lang={study} mood="proud" size={56} />}>
       {current ? (
         <>
           <p>{t('dueCards')}: {due.length}</p>
