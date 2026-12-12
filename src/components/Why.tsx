@@ -38,7 +38,7 @@ function Example({ entry }: { entry: Entry }) {
     <p className="text-base">
       <span lang={htmlLang(entry.lang)} className="font-bold">{ex.text}</span>
       {'pinyin' in ex && ex.pinyin && <> · <Pinyin text={String(ex.pinyin)} /></>}
-      {' · '}{lang === 'en' ? ex.en : ex.vi}
+      {' · '}{ex[lang]}
     </p>
   )
 }

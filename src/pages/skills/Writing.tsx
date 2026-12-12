@@ -19,6 +19,7 @@ import { dayKey } from '../../lib/progress'
 import { useResumable } from '../../lib/resume'
 import { checkTyped } from '../../lib/text'
 import { useSettings } from '../../settings'
+import { usePick } from '../../components/Sentence'
 
 export default function Writing({ unit }: { unit: Unit }) {
   return unit.lang === 'zh' ? <Hanzi unit={unit} /> : <Dictation unit={unit} />
@@ -32,6 +33,7 @@ const MODES = [
 
 function Hanzi({ unit }: { unit: Unit & { lang: 'zh' } }) {
   const { t, goal } = useSettings()
+  const pick = usePick()
   const chars = [...new Set(unit.words.flatMap((w) => [...w.hanzi]))]
   const [saved, setIndex] = useResumable(`write.${unit.id}`, () => 0)
   const index = saved < chars.length ? saved : 0
@@ -65,7 +67,7 @@ function Hanzi({ unit }: { unit: Unit & { lang: 'zh' } }) {
       <Card>
         <div className="flex flex-col items-center gap-3">
           <p className="text-center">
-            <span className="hanzi text-3xl font-bold" lang="zh-CN">{word.hanzi}</span> <Pinyin text={word.pinyin} />: {word.vi}
+            <span className="hanzi text-3xl font-bold" lang="zh-CN">{word.hanzi}</span> <Pinyin text={word.pinyin} />: {pick(word)}
           </p>
           <div role="group" aria-label={t('writing')} className="grid w-full grid-cols-3 gap-2">
             {MODES.map(([value, key]) => (
@@ -122,8 +124,9 @@ function Dictation({ unit }: { unit: Unit & { lang: 'es' } }) {
   )
 }
 
-function Dictate({ item, answer, next }: { item: { id: string; text: string; vi: string }; answer: (ok: boolean) => void; next: () => void }) {
+export function Dictate({ item, answer, next }: { item: { id: string; text: string; vi: string; en: string }; answer: (ok: boolean) => void; next: () => void }) {
   const { t, goal } = useSettings()
+  const pick = usePick()
   const [value, setValue] = useState('')
   const [result, setResult] = useState<boolean>()
   const [graded, setGraded] = useState<Graded>()
@@ -146,7 +149,7 @@ function Dictate({ item, answer, next }: { item: { id: string; text: string; vi:
       ) : (
         <Verdict lang="es" correct={result} almost={graded?.verdict === 'almost'} onNext={next}>
           <p lang="es" className="text-lg font-bold">{item.text}</p>
-          <p>{item.vi}</p>
+          <p>{pick(item)}</p>
           <NoteWhy note={graded?.verdict === 'right' ? { vi: 'Bạn nghe và viết chính xác từng chữ, kể cả dấu.', en: 'You heard and wrote every word exactly, accents included.' } : graded?.note} />
         </Verdict>
       )}

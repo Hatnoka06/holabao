@@ -72,3 +72,12 @@ test('chọc nhiều có lời riêng, chọc quá thì bạn kia bênh', () => 
   expect(JSON.stringify(TOO_MUCH.bao)).toContain('Đừng bắt nạt Bao')
   expect(JSON.stringify(TOO_MUCH.churro)).toContain('Basta')
 })
+
+test('câu thoại tiếng Anh dùng nghĩa tiếng Anh, không chèn nghĩa tiếng Việt', () => {
+  const lines = JSON.stringify(wordScene({ vi: 'xyzvi', en: 'thing', display: 'cosa', pos: 'other' }))
+  expect(lines).toContain('"en":"cosa: thing."')
+  expect(lines).toContain('"vi":"cosa: xyzvi."')
+  const adj = JSON.stringify(wordScene({ vi: 'qwvi', en: 'tall', display: 'alto', pos: 'adjective' }))
+  expect(adj).toContain('more tall')
+  expect(adj).not.toMatch(/"en":"[^"]*qwvi/)
+})

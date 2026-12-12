@@ -120,5 +120,5 @@ function OpenActs({ entry }: { entry: Entry }) {
     details.addEventListener('toggle', sync)
     return () => details.removeEventListener('toggle', sync)
   }, [])
-  return <div ref={ref}>{open && <WordActs word={{ vi: entry.word.vi, display: entry.display }} />}</div>
+  return <div ref={ref}>{open && <WordActs word={{ vi: entry.word.vi, en: entry.word.en, display: entry.display }} />}</div>
 }

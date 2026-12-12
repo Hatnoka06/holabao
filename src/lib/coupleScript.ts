@@ -114,7 +114,8 @@ export const SLEEP: Record<Who, Line> = {
 
 /* ===== Phản ứng theo bài học ===== */
 
-export type Word = { vi: string; display: string; pos?: string }
+/** `en`: nghĩa tiếng Anh cho câu thoại tiếng Anh (thiếu thì tạm dùng `vi`) */
+export type Word = { vi: string; en?: string; display: string; pos?: string }
 type Make = (w: Word) => Beat[]
 const face: Beat = { both: [{ face: 'bao', to: 'churro' }, { face: 'churro', to: 'bao' }] }
 
@@ -320,7 +321,7 @@ function posScene(w: Word): Beat[] {
       ]
     case 'adjective':
       return [
-        { say: 'churro', mood: 'thinking', line: l(`${w.display}… ai ${w.vi} hơn, em hay anh?`, `${w.display}… who\u2019s more ${w.vi}, you or me?`) },
+        { say: 'churro', mood: 'thinking', line: l(`${w.display}… ai ${w.vi} hơn, em hay anh?`, `${w.display}… who\u2019s more ${w.en || w.vi}, you or me?`) },
         { both: [{ act: 'bao', do: 'point' }, { say: 'bao', mood: 'wink', line: l('Anh chứ ai~', 'You, of course~') }] },
       ]
     case 'noun':
@@ -335,7 +336,7 @@ function posScene(w: Word): Beat[] {
       ]
     default:
       return [
-        { say: 'churro', line: l(`${w.display}: ${w.vi}.`, `${w.display}: ${w.vi}.`) },
+        { say: 'churro', line: l(`${w.display}: ${w.vi}.`, `${w.display}: ${w.en || w.vi}.`) },
         { both: [{ act: 'bao', do: 'hop' }, { say: 'bao', mood: 'happy', line: l('Nhớ rồi~', 'Got it~') }] },
       ]
   }

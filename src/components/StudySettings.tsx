@@ -4,12 +4,15 @@ import Choice from './Choice'
 import { Card } from './Page'
 import VoicePanel from './VoicePanel'
 
-const SHOW: [keyof Show, 'vietnamese' | 'english' | 'showPinyin' | 'hanViet' | 'twin' | 'bridge' | 'esPron'][] = [
-  ['vi', 'vietnamese'], ['en', 'english'], ['pinyin', 'showPinyin'], ['hanViet', 'hanViet'], ['twin', 'twin'], ['bridge', 'bridge'], ['esPron', 'esPron'],
+const SHOW: [keyof Show, 'showPinyin' | 'hanViet' | 'twin' | 'bridge' | 'esPron'][] = [
+  ['pinyin', 'showPinyin'], ['hanViet', 'hanViet'], ['twin', 'twin'], ['bridge', 'bridge'], ['esPron', 'esPron'],
 ]
 
 export default function StudySettings() {
-  const { t, goal, setGoal, show, setShow } = useSettings()
+  const { t, goal, setGoal, show, setShow, lang } = useSettings()
+  // Nghĩa luôn theo ngôn ngữ app; công tắc này chỉ bật/tắt nghĩa của ngôn ngữ còn lại
+  const other = lang === 'en' ? 'vi' : 'en'
+  const bothOn = show.vi && show.en
 
   return (
     <>
@@ -20,17 +23,14 @@ export default function StudySettings() {
       </Card>
       <Card>
         <h2 className="mb-2 text-xl font-extrabold">{t('display')}</h2>
+        <label className="flex min-h-11 items-center justify-between gap-3">
+          {t(other === 'vi' ? 'alsoVi' : 'alsoEn')}
+          <input type="checkbox" className="size-6 shrink-0 accent-accent" checked={bothOn} aria-describedby="meaning-note" onChange={(e) => setShow({ ...show, vi: true, en: e.target.checked })} />
+        </label>
         {SHOW.map(([key, label]) => (
           <label key={key} className="flex min-h-11 items-center justify-between gap-3">
             {t(label)}
-            <input type="checkbox" className="size-6 shrink-0 accent-accent disabled:opacity-50" checked={show[key]}
-              // Nghĩa còn lại duy nhất thì khóa, để không tắt hết nghĩa
-              disabled={(key === 'vi' && show.vi && !show.en) || (key === 'en' && show.en && !show.vi)}
-              aria-describedby={key === 'vi' || key === 'en' ? 'meaning-note' : undefined} onChange={(e) => {
-              const next = { ...show, [key]: e.target.checked }
-              // Phải bật ít nhất một ngôn ngữ nghĩa
-              if (next.vi || next.en) setShow(next)
-            }} />
+            <input type="checkbox" className="size-6 shrink-0 accent-accent" checked={show[key]} onChange={(e) => setShow({ ...show, [key]: e.target.checked })} />
           </label>
         ))}
         <p id="meaning-note" className="mt-1 text-base text-text-muted">{t('meaningNote')}</p>

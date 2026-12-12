@@ -1,0 +1,30 @@
+import { expect, test } from 'vitest'
+import { hasVietnamese, localizeFormula, pickSlash } from './labels'
+
+test('tiêu đề "vi / en" hiện theo ngôn ngữ app', () => {
+  expect(pickSlash('Ngôi / Person', 'en')).toBe('Person')
+  expect(pickSlash('Ngôi / Person', 'vi')).toBe('Ngôi')
+  expect(pickSlash('ser', 'en')).toBe('ser')
+})
+
+test('công thức tiếng Anh dịch thuật ngữ tiếng Việt, giữ chữ Hán', () => {
+  expect(localizeFormula('Chủ ngữ + 是 + Danh từ', 'en')).toBe('Subject + 是 + Noun')
+  expect(localizeFormula('Chủ ngữ + thời gian + 打算 / 要 + động từ', 'en')).toBe('Subject + time + 打算 / 要 + verb')
+})
+
+test('tiếng Việt giữ nguyên công thức', () => {
+  expect(localizeFormula('Chủ ngữ + 是 + Danh từ', 'vi')).toBe('Chủ ngữ + 是 + Danh từ')
+})
+
+test('không dịch được trọn câu thì giữ nguyên tiếng Việt, không trộn hai thứ tiếng', () => {
+  expect(localizeFormula('Danh từ kết thúc bằng -o', 'en')).toBe('Danh từ kết thúc bằng -o')
+  expect(localizeFormula('ser + quốc tịch: español', 'en')).toBe('ser + quốc tịch: español')
+  expect(pickSlash('Danh từ kết thúc bằng', 'en')).toBe('Danh từ kết thúc bằng')
+})
+
+test('nhận ra chữ tiếng Việt, không nhầm pinyin hay tiếng Tây Ban Nha', () => {
+  expect(hasVietnamese('quốc tịch')).toBe(true)
+  expect(hasVietnamese('đi')).toBe(true)
+  expect(hasVietnamese('nǐ hǎo, mà, lǜ')).toBe(false)
+  expect(hasVietnamese('español, mañana, ¿qué?')).toBe(false)
+})

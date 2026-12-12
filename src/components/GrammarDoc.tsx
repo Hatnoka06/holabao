@@ -1,3 +1,4 @@
+import { hasVietnamese, localizeFormula, pickSlash } from '../lib/labels'
 import type { GrammarPoint } from '../content/schema'
 import { useSettings } from '../settings'
 import Sentence from './Sentence'
@@ -18,7 +19,7 @@ export default function GrammarDoc({ point, lang, number }: { point: GrammarPoin
         </h2>
         <div className="rounded-2xl border-2 border-accent/60 bg-accent/10 px-4 py-3">
           <p className="text-base font-bold text-text-muted">{t('gFormula')}</p>
-          <p lang={htmlLang(lang)} className="font-bold">{point.pattern}</p>
+          <p lang={htmlLang(lang)} className="font-bold" {...untranslated(localizeFormula(point.pattern, ui), ui)}>{localizeFormula(point.pattern, ui)}</p>
         </div>
         <p>{point.explain[ui]}</p>
       </header>
@@ -30,22 +31,7 @@ export default function GrammarDoc({ point, lang, number }: { point: GrammarPoin
             {section.heading[ui]}
           </h3>
           <Body text={section.body[ui]} />
-          {section.table && (
-            <div className="-mx-1 overflow-x-auto px-1">
-              <table className="w-full border-collapse text-left text-sm [overflow-wrap:break-word]">
-                <thead>
-                  <tr>{section.table.head.map((h) => <th key={h} className="border-b-2 border-line px-2 py-1.5 font-bold">{h}</th>)}</tr>
-                </thead>
-                <tbody>
-                  {section.table.rows.map((row, r) => (
-                    <tr key={r} className="odd:bg-accent/5">
-                      {row.map((cell, c) => <td key={c} className="border-b border-line px-2 py-1.5">{cell}</td>)}
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          )}
+          {section.table && <GrammarTable table={section.table} ui={ui} />}
           {section.examples?.map((line) => <Sentence key={line.text} line={line} lang={lang} />)}
         </section>
       ))}
@@ -55,8 +41,8 @@ export default function GrammarDoc({ point, lang, number }: { point: GrammarPoin
           <h3 className="text-lg font-semibold">{t('gMistakes')}</h3>
           {point.mistakes.map((m) => (
             <div key={m.wrong} className="flex flex-col gap-1 rounded-2xl border-2 border-line p-3">
-              <p lang={htmlLang(lang)}><span aria-hidden="true" className="mr-2 font-bold text-wrong">✗</span><s className="decoration-wrong decoration-2">{m.wrong}</s></p>
-              <p lang={htmlLang(lang)}><span aria-hidden="true" className="mr-2 font-bold text-correct">✓</span><b>{m.right}</b></p>
+              <p lang={htmlLang(lang)}><span aria-hidden="true" className="mr-2 font-bold text-wrong">✗</span><s className="decoration-wrong decoration-2" {...untranslated(m.wrong, ui)}>{m.wrong}</s></p>
+              <p lang={htmlLang(lang)}><span aria-hidden="true" className="mr-2 font-bold text-correct">✓</span><b {...untranslated(m.right, ui)}>{m.right}</b></p>
               <p className="text-base text-text-muted">{m.why[ui]}</p>
             </div>
           ))}
@@ -125,3 +111,27 @@ function Body({ text }: { text: string }) {
     </>
   )
 }
+
+/** Bảng trong bài ngữ pháp. Cột "Nghĩa" (chỉ có tiếng Việt) ẩn khi app là tiếng Anh vì giáo trình chưa có nghĩa tiếng Anh cho cột này */
+function GrammarTable({ table, ui }: { table: { head: string[]; rows: string[][] }; ui: 'vi' | 'en' }) {
+  const shown = table.head.map((h, i) => ({ h, i })).filter(({ h }) => ui === 'vi' || !/Nghĩa/.test(h))
+  return (
+    <div className="-mx-1 overflow-x-auto px-1">
+      <table className="w-full border-collapse text-left text-sm [overflow-wrap:break-word]">
+        <thead>
+          <tr>{shown.map(({ h, i }) => <th key={i} className="border-b-2 border-line px-2 py-1.5 font-bold" {...untranslated(pickSlash(h, ui), ui)}>{pickSlash(h, ui)}</th>)}</tr>
+        </thead>
+        <tbody>
+          {table.rows.map((row, r) => (
+            <tr key={r} className="odd:bg-accent/5">
+              {shown.map(({ i }) => <td key={i} className="border-b border-line px-2 py-1.5" {...untranslated(row[i], ui)}>{row[i]}</td>)}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  )
+}
+
+/** Nội dung chỉ có tiếng Việt (chưa có bản tiếng Anh trong giáo trình): đánh dấu để dễ tìm và bổ sung sau, xem OPEN_QUESTIONS.md */
+const untranslated = (text: string, ui: 'vi' | 'en') => (ui === 'en' && hasVietnamese(text) ? { 'data-untranslated': '' } : {})

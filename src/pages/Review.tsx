@@ -74,7 +74,7 @@ function Flashcard({ state }: { state: ReviewState }) {
         {flipped ? (
           <>
             <WordCard entry={entry} />
-            <div className="w-full"><WordActs word={{ vi: entry.word.vi, display: entry.display }} /></div>
+            <div className="w-full"><WordActs word={{ vi: entry.word.vi, en: entry.word.en, display: entry.display }} /></div>
             <div className="grid w-full grid-cols-4 gap-2">
               {ANSWERS.map((answer, i) => (
                 <button key={answer} type="button" data-key={i + 1} className={`${primary} px-1`} onClick={() => {

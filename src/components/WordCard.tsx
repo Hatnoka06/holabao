@@ -2,13 +2,14 @@ import { twin, type Entry } from '../content'
 import { useSettings } from '../settings'
 import { Mascot } from './Art'
 import { esReading } from '../lib/esPron'
+import { bilingual } from '../lib/bilingual'
 import { genderInfo } from '../lib/gender'
 import Pinyin from './Pinyin'
 import Speak from './Speak'
 
 export function useMeaning() {
-  const { show } = useSettings()
-  return (entry: Entry) => [show.vi && entry.word.vi, show.en && entry.word.en].filter(Boolean).join(' · ') || entry.word.vi
+  const { show, lang } = useSettings()
+  return (entry: Entry) => bilingual(lang, show, entry.word)
 }
 
 export const htmlLang = (lang: 'es' | 'zh') => (lang === 'es' ? 'es' : 'zh-CN')
@@ -75,13 +76,13 @@ export default function WordCard({ entry }: { entry: Entry }) {
       <Speak text={entry.display} lang={entry.lang} />
       <p className="text-xl font-bold">{meaning(entry)}</p>
       {'word' in word && <GenderNote word={word} />}
-      {'hanViet' in word && show.hanViet && <p>Hán Việt: {word.hanViet}</p>}
+      {'hanViet' in word && show.hanViet && <p data-vi-data>{t('hanViet')}: {word.hanViet}</p>}
       {'conjugation' in word && word.conjugation && <Conjugation tenses={word.conjugation} />}
       {word.examples.slice(0, 1).map((example) => (
         <div key={example.text} className="flex w-full flex-col items-center gap-1 rounded-2xl border-2 border-line p-3">
           <p lang={htmlLang(entry.lang)} className="text-lg">{example.text}</p>
           {'pinyin' in example && show.pinyin && <p><Pinyin text={String(example.pinyin)} /></p>}
-          <p>{show.en && !show.vi ? example.en : example.vi}</p>
+          <p>{bilingual(lang, show, example)}</p>
           <Speak text={example.text} lang={entry.lang} />
         </div>
       ))}

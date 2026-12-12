@@ -1,3 +1,4 @@
+import { bilingual } from '../lib/bilingual'
 import type { Entry } from '../content'
 import type { Key } from '../i18n'
 import { useSettings } from '../settings'
@@ -14,7 +15,7 @@ export function pickWordOfDay(words: Entry[], now = new Date()): Entry | undefin
 }
 
 export default function WordOfDay({ entry }: { entry: Entry }) {
-  const { t, show } = useSettings()
+  const { t, show, lang } = useSettings()
   const meaning = useMeaning()
   const ex = entry.word.examples[0]
   return (
@@ -41,7 +42,7 @@ export default function WordOfDay({ entry }: { entry: Entry }) {
         <p className="rounded-2xl bg-accent/10 px-4 py-3 text-base">
           <span lang={htmlLang(entry.lang)} className="font-bold">{ex.text}</span>
           {'pinyin' in ex && ex.pinyin && show.pinyin && <span className="block"><Pinyin text={String(ex.pinyin)} /></span>}
-          <span className="block text-text-muted">{show.en && !show.vi ? ex.en : ex.vi}</span>
+          <span className="block text-text-muted">{bilingual(lang, show, ex)}</span>
         </p>
       )}
     </section>

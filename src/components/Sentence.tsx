@@ -3,11 +3,12 @@ import { useSettings } from '../settings'
 import Pinyin from './Pinyin'
 import Speak from './Speak'
 import { htmlLang } from './WordCard'
+import { bilingual } from '../lib/bilingual'
 
 /** Nghĩa theo "Ngôn ngữ hiển thị" */
 export function usePick() {
-  const { show } = useSettings()
-  return (item: { vi: string; en: string }) => (show.en && !show.vi ? item.en : item.vi)
+  const { show, lang } = useSettings()
+  return (item: { vi: string; en: string }) => bilingual(lang, show, item)
 }
 
 export default function Sentence({ line, lang }: { line: Line; lang: 'es' | 'zh' }) {
