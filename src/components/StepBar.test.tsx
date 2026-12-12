@@ -7,7 +7,7 @@ test('thanh tiến độ báo đúng vị trí và độ rộng', () => {
   const { getByRole } = render(<StepBar now={3} max={12} />)
   const bar = getByRole('progressbar')
   expect(bar.getAttribute('aria-valuenow')).toBe('3')
-  expect((bar.firstChild as HTMLElement).style.width).toBe('25%')
+  expect((bar.firstChild as HTMLElement).style.transform).toMatch(/^translateX\(max\(-75%, /)
 })
 
 test('mọi màn làm bài dùng chung StepBar (đồng nhất)', () => {

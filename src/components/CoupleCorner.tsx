@@ -1,3 +1,4 @@
+import { barFill } from '../lib/barFill'
 import { useState } from 'react'
 import { CHATS, chatScene, greetScene, type Beat } from '../lib/coupleScript'
 import { ASK, bondPoints, countChat, holidayScene, levelOf, savedChats, savedName, STORY, weekdayBeat } from '../lib/coupleLore'
@@ -64,7 +65,7 @@ export default function CoupleCorner({ now, days, checkedIn, away, studyDays }: 
           </span>
         </div>
         <div className="h-2 overflow-hidden rounded-full bg-line" role="progressbar" aria-label={t('bond')} aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(bond.progress * 100)}>
-          <div className="h-full rounded-full bg-chinese transition-[width] duration-500" style={{ width: `${Math.round(bond.progress * 100)}%` }} />
+          <div className="bar-fill h-full w-full rounded-full bg-chinese" style={barFill(bond.progress * 100)} />
         </div>
         <p className="text-xs text-text-muted">{t('bondHelp')}</p>
       </div>

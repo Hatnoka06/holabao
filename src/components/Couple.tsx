@@ -199,7 +199,7 @@ export default function Couple({ sleepy = false, size = 88, scene: given, intro,
 
   const looks: Record<Who, Look> = { bao: lookBao, churro: lookChurro }
   return (
-    <div ref={stage} className="couple relative w-full select-none" data-stage={bg} style={{ height: size * 1.3 + (size < 70 ? 86 : 112) }} aria-hidden="true">
+    <div ref={stage} className="couple relative w-full select-none [container-type:inline-size]" data-stage={bg} style={{ height: size * 1.3 + (size < 70 ? 86 : 112) }} aria-hidden="true">
       {bg && <Backdrop kind={bg} />}
       <div className="couple-ground" />
       {(['bao', 'churro'] as const).map((who) => {
@@ -207,7 +207,7 @@ export default function Couple({ sleepy = false, size = 88, scene: given, intro,
         const look = { ...(a.dress ?? looks[who]), prop: a.prop }
         return (
           <div key={who} className="walker absolute bottom-3" data-who={who} data-walking={a.walking || undefined}
-            style={{ left: `calc(${a.x} * (100% - ${size}px))`, width: size, transitionDuration: `${walkMs[who]}ms` }}>
+            style={{ transform: `translateX(calc(${a.x} * (100cqw - ${size}px)))`, width: size, transitionDuration: `${walkMs[who]}ms` }}>
             {a.say && (
               (() => {
                 const b = bubbleSide(who)
@@ -253,7 +253,7 @@ function Sparks() {
   return (
     <>
       {[0, 1, 2].map((i) => (
-        <svg key={i} viewBox="0 0 20 20" className="fx-spark" style={{ ['--i' as string]: i }}>
+        <svg aria-hidden="true" key={i} viewBox="0 0 20 20" className="fx-spark" style={{ ['--i' as string]: i }}>
           <path d="M10 1 L12 8 L19 10 L12 12 L10 19 L8 12 L1 10 L8 8 Z" fill="var(--c-churro)" stroke="var(--c-outline)" strokeWidth="1.6" strokeLinejoin="round" />
         </svg>
       ))}
@@ -274,7 +274,7 @@ function Marks({ text }: { text: string }) {
 
 function Bulb() {
   return (
-    <svg viewBox="0 0 24 30" className="fx-bulb">
+    <svg aria-hidden="true" viewBox="0 0 24 30" className="fx-bulb">
       <path d="M12 2a9 9 0 0 0-5 16.5V22h10v-3.5A9 9 0 0 0 12 2Z" fill="var(--c-churro)" stroke="var(--c-outline)" strokeWidth="2" strokeLinejoin="round" />
       <path d="M8 25h8M9 28h6" stroke="var(--c-outline)" strokeWidth="2" strokeLinecap="round" />
       <path d="M12 8v6M9.5 11h5" stroke="var(--c-bao)" strokeWidth="1.8" strokeLinecap="round" />
@@ -286,7 +286,7 @@ function Tears() {
   return (
     <>
       {[0, 1, 2, 3].map((i) => (
-        <svg key={i} viewBox="0 0 12 16" className="fx-tear" style={{ ['--i' as string]: i, ['--s' as string]: i % 2 ? 1 : -1 }}>
+        <svg aria-hidden="true" key={i} viewBox="0 0 12 16" className="fx-tear" style={{ ['--i' as string]: i, ['--s' as string]: i % 2 ? 1 : -1 }}>
           <path d="M6 1C4 6 1 8 1 11a5 5 0 0 0 10 0c0-3-3-5-5-10Z" fill="var(--c-tint-sky)" stroke="var(--c-outline)" strokeWidth="1.6" strokeLinejoin="round" />
         </svg>
       ))}
@@ -302,7 +302,7 @@ function Hearts({ n, big = false }: { n: number; big?: boolean }) {
   return (
     <>
       {Array.from({ length: n }, (_, i) => (
-        <svg key={i} viewBox="0 0 24 22" className={`fx-heart ${big ? 'fx-big' : ''}`} style={{ ['--i' as string]: i }}>
+        <svg aria-hidden="true" key={i} viewBox="0 0 24 22" className={`fx-heart ${big ? 'fx-big' : ''}`} style={{ ['--i' as string]: i }}>
           <path d="M12 6C10 1 2 2 3 9c1 5 9 10 9 10s8-5 9-10c1-7-7-8-9-3Z" fill="var(--c-blush)" stroke="var(--c-outline)" strokeWidth="2.2" strokeLinejoin="round" />
         </svg>
       ))}
@@ -314,7 +314,7 @@ function Steam() {
   return (
     <>
       {[0, 1, 2].map((i) => (
-        <svg key={i} viewBox="0 0 20 20" className="fx-steam" style={{ ['--i' as string]: i }}>
+        <svg aria-hidden="true" key={i} viewBox="0 0 20 20" className="fx-steam" style={{ ['--i' as string]: i }}>
           <circle cx="10" cy="10" r="7" fill="var(--c-surface)" stroke="var(--c-outline)" strokeWidth="2" />
         </svg>
       ))}
@@ -326,7 +326,7 @@ function Crumbs() {
   return (
     <>
       {[0, 1, 2, 3].map((i) => (
-        <svg key={i} viewBox="0 0 10 10" className="fx-crumb" style={{ ['--i' as string]: i }}>
+        <svg aria-hidden="true" key={i} viewBox="0 0 10 10" className="fx-crumb" style={{ ['--i' as string]: i }}>
           <circle cx="5" cy="5" r="4" fill="var(--c-churro)" stroke="var(--c-outline)" strokeWidth="1.5" />
         </svg>
       ))}
@@ -338,7 +338,7 @@ function Notes() {
   return (
     <>
       {[0, 1, 2].map((i) => (
-        <svg key={i} viewBox="0 0 20 24" className="fx-note" style={{ ['--i' as string]: i }}>
+        <svg aria-hidden="true" key={i} viewBox="0 0 20 24" className="fx-note" style={{ ['--i' as string]: i }}>
           <path d="M8 18V4l9-2v14" fill="none" stroke="var(--c-outline)" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
           <ellipse cx="5" cy="18" rx="4" ry="3.2" fill="var(--c-chinese)" stroke="var(--c-outline)" strokeWidth="2" />
           <ellipse cx="14" cy="16" rx="4" ry="3.2" fill="var(--c-spanish)" stroke="var(--c-outline)" strokeWidth="2" />
@@ -350,7 +350,7 @@ function Notes() {
 
 function Sweat() {
   return (
-    <svg viewBox="0 0 12 16" className="fx-sweat">
+    <svg aria-hidden="true" viewBox="0 0 12 16" className="fx-sweat">
       <path d="M6 1C4 6 1 8 1 11a5 5 0 0 0 10 0c0-3-3-5-5-10Z" fill="var(--c-tint-sky)" stroke="var(--c-outline)" strokeWidth="1.6" strokeLinejoin="round" />
     </svg>
   )
@@ -373,7 +373,7 @@ function Fall({ kind }: { kind: 'rain' | 'snow' | 'bloom' | 'coin' }) {
   return (
     <>
       {[0, 1, 2, 3, 4].map((i) => (
-        <svg key={i} viewBox="0 0 12 12" className={`fx-fall fx-${kind}`} style={{ ['--i' as string]: i }}>{shape}</svg>
+        <svg aria-hidden="true" key={i} viewBox="0 0 12 12" className={`fx-fall fx-${kind}`} style={{ ['--i' as string]: i }}>{shape}</svg>
       ))}
     </>
   )
@@ -381,7 +381,7 @@ function Fall({ kind }: { kind: 'rain' | 'snow' | 'bloom' | 'coin' }) {
 
 function Sun() {
   return (
-    <svg viewBox="0 0 40 40" className="fx-sun">
+    <svg aria-hidden="true" viewBox="0 0 40 40" className="fx-sun">
       <g stroke="var(--c-outline)" strokeWidth="2.4" strokeLinecap="round">
         {[0, 45, 90, 135, 180, 225, 270, 315].map((deg) => <path key={deg} d="M20 3v5" transform={`rotate(${deg} 20 20)`} />)}
       </g>
@@ -393,9 +393,9 @@ function Sun() {
 function Bubbles() {
   return (
     <>
-      <svg viewBox="0 0 100 20" className="fx-wave"><path d="M0 12 Q12 4 25 12 T50 12 T75 12 T100 12 V20 H0Z" fill="var(--c-tint-sky)" stroke="var(--c-outline)" strokeWidth="2" /></svg>
+      <svg aria-hidden="true" viewBox="0 0 100 20" className="fx-wave"><path d="M0 12 Q12 4 25 12 T50 12 T75 12 T100 12 V20 H0Z" fill="var(--c-tint-sky)" stroke="var(--c-outline)" strokeWidth="2" /></svg>
       {[0, 1, 2].map((i) => (
-        <svg key={i} viewBox="0 0 10 10" className="fx-bubble" style={{ ['--i' as string]: i }}><circle cx="5" cy="5" r="4" fill="none" stroke="var(--c-outline)" strokeWidth="1.4" /></svg>
+        <svg aria-hidden="true" key={i} viewBox="0 0 10 10" className="fx-bubble" style={{ ['--i' as string]: i }}><circle cx="5" cy="5" r="4" fill="none" stroke="var(--c-outline)" strokeWidth="1.4" /></svg>
       ))}
     </>
   )
@@ -403,7 +403,7 @@ function Bubbles() {
 
 function Ring() {
   return (
-    <svg viewBox="0 0 30 20" className="fx-ring">
+    <svg aria-hidden="true" viewBox="0 0 30 20" className="fx-ring">
       <path d="M4 4 Q1 10 4 16 M9 6 Q7 10 9 14 M26 4 Q29 10 26 16 M21 6 Q23 10 21 14" fill="none" stroke="var(--c-outline)" strokeWidth="2" strokeLinecap="round" />
     </svg>
   )

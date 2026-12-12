@@ -7,18 +7,20 @@ afterEach(cleanup)
 
 const fill = () => document.querySelector<HTMLElement>('[role="progressbar"] > span')!
 
-test('hiện đúng độ rộng và cập nhật khi tiến độ tăng', () => {
+test('phần màu trượt đúng vị trí và cập nhật khi tiến độ tăng', () => {
   const view = render(<GoalBar label="x" now={5} max={20} percent={25} />)
-  expect(fill().style.width).toBe('25%')
+  expect(fill().style.transform).toBe('translateX(-75%)')
   view.rerender(<GoalBar label="x" now={10} max={20} percent={50} />)
-  expect(fill().style.width).toBe('50%')
+  expect(fill().style.transform).toBe('translateX(-50%)')
 })
 
-test('chuyển động bằng CSS (dưới 300ms), tắt khi người dùng bật giảm chuyển động', () => {
+test('chuyển động bằng transform (không animate width), tắt khi người dùng bật giảm chuyển động', () => {
   render(<GoalBar label="x" now={5} max={20} percent={25} />)
-  expect(fill().className).toMatch(/\btransition-\[width\]/)
-  expect(fill().className).toMatch(/\bduration-(150|200|250)\b/)
-  expect(fill().className).toMatch(/\bmotion-reduce:transition-none\b/)
+  expect(fill().className).toMatch(/\bbar-fill\b/)
+  const css = readFileSync('src/index.css', 'utf8')
+  expect(css).toMatch(/\.bar-fill \{[^}]*transition: transform 0\.[0-6]s/)
+  expect(css).not.toMatch(/transition:[^;]*\bwidth\b/)
+  expect(css).toMatch(/prefers-reduced-motion: reduce/)
 })
 
 test('Hôm nay không còn tải GSAP', () => {

@@ -1,3 +1,4 @@
+import { barFill } from '../lib/barFill'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useState, type ReactNode } from 'react'
 import { Link } from 'react-router'
@@ -173,7 +174,7 @@ function Progress({ done, total }: { done: number; total: number }) {
   return (
     <div className="mt-1.5 flex items-center gap-2 text-xs">
       <div role="progressbar" aria-label={t('learned')} aria-valuemin={0} aria-valuemax={total} aria-valuenow={done} className="h-2 flex-1 overflow-hidden rounded-full bg-line">
-        <div className="h-full rounded-full bg-accent transition-[width] duration-300" style={{ width: `${(100 * done) / total}%` }} />
+        <div className="bar-fill h-full w-full rounded-full bg-accent" style={barFill((100 * done) / total)} />
       </div>
       <span className="num font-semibold">{done}/{total}</span>
     </div>

@@ -56,7 +56,7 @@ export default function Layout() {
   useEffect(() => write('holabao.navMini', mini ? '1' : '0'), [mini])
   return (
     <div className="min-h-dvh">
-      <main className={`min-w-0 px-4 pt-4 pb-32 transition-[margin] duration-500 ease-[var(--ease-out)] md:px-8 md:pt-6 lg:pb-10 ${mini ? 'lg:ml-20' : 'lg:ml-64'}`}>
+      <main className={`min-w-0 px-4 pt-4 pb-32 md:px-8 md:pt-6 lg:pb-10 ${mini ? 'lg:ml-20' : 'lg:ml-64'}`}>
         {/* Đổi màn thì hiện nhẹ vào */}
         <div key={pathname} className="page-in mx-auto max-w-[1600px]">
           <Suspense fallback={<Loading />}>
@@ -76,7 +76,7 @@ export default function Layout() {
           ))}
         </ul>
         {/* dvh: trên iPad thanh địa chỉ che bớt màn hình, lvh làm phần cuối bị khuất không cuộn tới được */}
-        <div className={`fixed top-0 left-0 z-10 hidden h-dvh flex-col gap-1 overflow-x-hidden overflow-y-auto overscroll-contain border-r border-line bg-card py-4 pb-[max(1rem,env(safe-area-inset-bottom))] transition-[width] duration-500 ease-[var(--ease-out)] lg:flex ${mini ? 'w-20 px-2' : 'w-64 px-3'}`}>
+        <div className={`fixed top-0 left-0 z-10 hidden h-dvh flex-col gap-1 overflow-x-hidden overflow-y-auto overscroll-contain border-r border-line bg-card py-4 pb-[max(1rem,env(safe-area-inset-bottom))] lg:flex ${mini ? 'w-20 px-2' : 'w-64 px-3'}`}>
           <div className={`mb-3 flex items-center ${mini ? 'flex-col gap-2' : 'justify-between gap-2 pl-2'}`}>
             <Link to="/" className="block pt-1" aria-label="Holabao">
               <Art name={mini ? 'logo/holabao-mark' : 'logo/holabao-lockup'} size={mini ? 52 : 150} />

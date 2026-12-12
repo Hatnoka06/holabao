@@ -40,8 +40,8 @@ export default function Handbook() {
           ))}
           <Link to={`/unit/${open.id}/grammar`} className="flex min-h-11 items-center self-center px-2 font-bold underline">{t('gPractiseUnit')}</Link>
           <div className="flex justify-between gap-2">
-            {prev ? <button type="button" className="min-h-11 rounded-full border-2 border-line px-4 font-bold" onClick={() => go(prev.id)}>← Unit {prev.unit}</button> : <span />}
-            {next && <button type="button" className="min-h-11 rounded-full border-2 border-line px-4 font-bold" onClick={() => go(next.id)}>Unit {next.unit} →</button>}
+            {prev ? <button type="button" className="flex min-h-11 items-center gap-1 rounded-full border-2 border-line pr-4 pl-3 font-bold" onClick={() => go(prev.id)}><svg aria-hidden="true" viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"><path d="M15 6l-6 6 6 6" /></svg>Unit {prev.unit}</button> : <span />}
+            {next && <button type="button" className="flex min-h-11 items-center gap-1 rounded-full border-2 border-line pr-3 pl-4 font-bold" onClick={() => go(next.id)}>Unit {next.unit}<svg aria-hidden="true" viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"><path d="M9 6l6 6-6 6" /></svg></button>}
           </div>
         </Page>
       </div>

@@ -1,3 +1,6 @@
+/* Hallmark · audit · existing app Holabao, brand locked by brand/BRAND.md and brand/tokens.json · genre: playful · shape: app screen · redesign: polish */
+/* Hallmark · critique · chrome stays cream and quiet; Bao and Churro scenes carry the colour; one orange action per screen */
+/* Hallmark · waive 37 · Grandstander, Mali, LXGW WenKai, Noto Sans SC · Chinese lessons need a CJK learning face and a CJK UI face; the brand fixes both Latin faces */
 @import 'tailwindcss';
 @import './tokens.css';
 
@@ -26,6 +29,7 @@
   /* Cả hai đủ dấu tiếng Việt, dấu Tây Ban Nha và dấu thanh pinyin (ǎ ǐ ǒ ǚ ǜ) */
   --font-sans: 'Mali', 'Noto Sans SC Variable', system-ui, sans-serif;
   --font-display: 'Grandstander Variable', 'Mali', sans-serif;
+  --font-zh-ui: 'Noto Sans SC Variable', sans-serif;
   --font-hanzi: 'LXGW WenKai Screen', 'Noto Sans SC Variable', serif;
   --color-card: var(--c-surface);
   --color-line: var(--line);
@@ -72,7 +76,7 @@ p {
 }
 
 :lang(zh-CN) {
-  font-family: 'Noto Sans SC Variable', sans-serif;
+  font-family: var(--font-zh-ui);
 }
 /* Pinyin nằm trong khối chữ Hán vẫn dùng font Latin để dấu thanh không lệch */
 :lang(zh-Latn) {
@@ -224,7 +228,7 @@ p {
   animation: m-shadow 3.2s ease-in-out infinite;
 }
 .dark .m-shadow {
-  fill: #000;
+  fill: var(--c-bg);
   opacity: 0.35;
 }
 /* Thân thở đều: phồng nhẹ, chân giữ trên mặt đất */
@@ -599,10 +603,10 @@ button:disabled {
 }
 
 /* Thanh tiến độ chạy mượt, có vệt sáng lướt qua */
-.h-full.transition-\[width\] {
+.bar-fill {
   position: relative;
   overflow: hidden;
-  transition: width 0.7s var(--ease-out) !important;
+  transition: transform 0.6s var(--ease-out);
 }
 @keyframes shine {
   from {
@@ -612,13 +616,13 @@ button:disabled {
     transform: translateX(250%);
   }
 }
-.h-full.transition-\[width\]::after {
+.bar-fill::after {
   content: '';
   position: absolute;
   inset: 0;
   width: 40%;
   background: linear-gradient(90deg, transparent, color-mix(in srgb, white 45%, transparent), transparent);
-  animation: shine 2.4s var(--ease-out) 0.4s infinite;
+  animation: shine 1.2s var(--ease-out) 0.6s 1 both;
 }
 
 /* Báo đúng: khung bật lên từ dưới; báo sai: lắc nhẹ */
@@ -730,7 +734,8 @@ button:disabled {
   background: repeating-linear-gradient(90deg, var(--line) 0 10px, transparent 10px 18px);
 }
 .walker {
-  transition-property: left;
+  left: 0;
+  transition-property: transform;
   transition-timing-function: linear;
   z-index: 1;
 }
@@ -972,7 +977,7 @@ button:disabled {
   bottom: calc(100% + 4px);
   width: max-content;
   max-width: min(210px, 62vw);
-  padding: 6px 12px;
+  padding: 4px 12px;
   border: 2px solid var(--c-outline);
   border-radius: 18px;
   background: var(--c-surface);
