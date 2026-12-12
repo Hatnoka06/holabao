@@ -38,7 +38,7 @@ export default function AppVersion() {
     <Card className="flex flex-col gap-2">
       <p><span className="text-text-muted">{t('appVersion')}: </span><b className="num">{built}</b></p>
       <button type="button" className={outline} disabled={state === 'checking' || state === 'downloading'} onClick={() => void check()}>{t('checkUpdate')}</button>
-      {note && <p role="status" className="text-sm">{note}</p>}
+      {note && <p role="status" className="text-base">{note}</p>}
     </Card>
   )
 }

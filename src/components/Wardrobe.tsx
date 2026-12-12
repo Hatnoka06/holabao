@@ -23,7 +23,7 @@ export default function Wardrobe({ days }: { days: number }) {
     <section className="flex flex-col gap-4" aria-labelledby="wardrobe-title">
       <div>
         <h2 id="wardrobe-title" className="text-xl font-extrabold">{t('wardrobe')}</h2>
-        <p className="text-sm text-text-muted">{t('wardrobeHelp')}</p>
+        <p className="text-base text-text-muted">{t('wardrobeHelp')}</p>
       </div>
       <label className="flex flex-col gap-1">
         <span className="font-bold">{t('yourName')}</span>

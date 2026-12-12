@@ -30,7 +30,7 @@ export default class Crash extends Component<{ children: ReactNode }, { error?: 
         <div role="alert" className="flex max-w-sm flex-col items-center gap-3 rounded-card border border-line bg-card p-6 text-center">
           <p className="display text-xl font-bold">Ối, có lỗi rồi</p>
           <p className="text-text-muted">Holabao vừa gặp trục trặc. Tiến độ của bạn vẫn được giữ nguyên. Bấm tải lại để tiếp tục.</p>
-          <p className="text-sm text-text-muted">Something went wrong. Your progress is safe. Reload to continue.</p>
+          <p className="text-base text-text-muted">Something went wrong. Your progress is safe. Reload to continue.</p>
           <button type="button" className="min-h-11 rounded-2xl bg-accent px-6 font-bold text-on-accent" onClick={() => location.reload()}>
             Tải lại · Reload
           </button>

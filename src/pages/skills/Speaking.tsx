@@ -23,7 +23,7 @@ export default function Speaking({ unit }: { unit: Unit }) {
   if (index >= lines.length) return <Done unit={unit} onRedo={() => setIndex(0)} />
   return (
     <>
-      <p className="text-sm text-text-muted">{t('speakingHelp')}</p>
+      <p className="text-base text-text-muted">{t('speakingHelp')}</p>
       <div className="flex items-center gap-3">
         <div role="progressbar" aria-valuenow={index} aria-valuemin={0} aria-valuemax={lines.length} className="h-3 flex-1 overflow-hidden rounded-full bg-line">
           <div className="h-full bg-accent transition-[width] duration-300" style={{ width: `${(100 * index) / lines.length}%` }} />
@@ -75,7 +75,7 @@ function Line({ unit, line }: { unit: Unit; line: LineData }) {
         </button>
         <button type="button" data-speak className={outline} onClick={() => say(0.6)}>{t('listenSlow')}</button>
       </div>
-      {missingVoice && <p role="alert" className="text-sm">{t('noVoice')}</p>}
+      {missingVoice && <p role="alert" className="text-base">{t('noVoice')}</p>}
 
       <button type="button" aria-pressed={recording} onClick={recording ? rec.stop : () => void rec.start()}
         className={`flex size-24 flex-col items-center justify-center rounded-full border-4 text-sm font-extrabold ${recording ? 'animate-pulse border-wrong bg-wrong text-white' : 'border-accent bg-accent text-on-accent'}`}>
@@ -96,7 +96,7 @@ function Line({ unit, line }: { unit: Unit; line: LineData }) {
           <p><span className="text-text-muted">{t('speechScore')}: </span><b className="num text-2xl">{check.score}%</b></p>
           <p className="max-w-sm">{t(check.score >= 85 ? 'speechGood' : check.score >= 50 ? 'speechOkay' : 'speechRetry')}</p>
         </div>
-      ) : !canRecognize() && <p className="max-w-sm text-sm text-text-muted">{t('speechNoCheck')}</p>)}
+      ) : !canRecognize() && <p className="max-w-sm text-base text-text-muted">{t('speechNoCheck')}</p>)}
     </Card>
   )
 }

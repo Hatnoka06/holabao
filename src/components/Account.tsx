@@ -19,7 +19,7 @@ export default function Account() {
           <>
             <p className="font-bold break-all">{email.endsWith('@users.holabao.app') ? email.split('@')[0] : email}</p>
             <p>{t('autoSaveHelp')}</p>
-            <p role="status" className="text-sm text-text-muted">
+            <p role="status" className="text-base text-text-muted">
               {status === 'syncing' ? t('syncing') : status === 'error' ? t('syncError') : status === 'otherUser' ? t('syncOtherUser') : syncedAt ? `${t('syncedAt')} ${new Date(syncedAt).toLocaleString(lang)}` : ''}
             </p>
             <NewPassword />

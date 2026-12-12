@@ -64,9 +64,9 @@ export default function Reading({ unit }: { unit: Unit }) {
               explain={(picked, ok) => (
                 <Why>
                   <p>{ok ? (ui === 'en' ? 'Right: the passage says so.' : 'Đúng: đoạn văn có nói điều này.') : ui === 'en' ? `You chose “${picked}”, but the passage says “${options[item.question.answer]}”.` : `Bạn chọn “${picked}”, nhưng đoạn văn nói “${options[item.question.answer]}”.`}</p>
-                  <p className="text-sm font-bold text-text-muted">{ui === 'en' ? 'The passage, line by line:' : 'Đoạn văn, dịch từng câu:'}</p>
+                  <p className="text-base font-bold text-text-muted">{ui === 'en' ? 'The passage, line by line:' : 'Đoạn văn, dịch từng câu:'}</p>
                   {reading.lines.map((l) => (
-                    <p key={l.text} className="text-sm"><span lang={htmlLang(unit.lang)} className="font-bold">{l.speaker && `${l.speaker}: `}{l.text}</span> · {pick(l)}</p>
+                    <p key={l.text} className="text-base"><span lang={htmlLang(unit.lang)} className="font-bold">{l.speaker && `${l.speaker}: `}{l.text}</span> · {pick(l)}</p>
                   ))}
                 </Why>
               )}
@@ -105,7 +105,7 @@ export default function Reading({ unit }: { unit: Unit }) {
             <h2 className="text-xl font-semibold">{reading.title[ui]}</h2>
             <Speak text={reading.lines.map((l) => l.text).join(' ')} lang={unit.lang} />
           </div>
-          <p className="text-sm text-text-muted">{t('tapWord')}</p>
+          <p className="text-base text-text-muted">{t('tapWord')}</p>
           {reading.lines.map((line) => (
             <div key={line.text}>
               <p lang={htmlLang(unit.lang)} className="flex flex-wrap items-center text-2xl leading-relaxed">

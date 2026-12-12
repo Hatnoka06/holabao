@@ -68,7 +68,7 @@ export default function PasswordForm() {
         <input required autoCapitalize="none" autoCorrect="off" spellCheck={false} autoComplete="username" className={input}
           value={name} onChange={(e) => setName(e.target.value)} />
       </label>
-      {mode === 'up' && <p className="-mt-2 text-sm text-text-muted">{t('nameRule')}</p>}
+      {mode === 'up' && <p className="-mt-2 text-base text-text-muted">{t('nameRule')}</p>}
       <label className="flex flex-col gap-1 font-bold">
         {t('password')}
         <input required type={show ? 'text' : 'password'} autoComplete={mode === 'in' ? 'current-password' : 'new-password'} className={input}

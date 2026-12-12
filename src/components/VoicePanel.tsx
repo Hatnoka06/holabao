@@ -77,7 +77,7 @@ export default function VoicePanel({ only }: { only?: 'es' | 'zh' }) {
         <div className="flex flex-col gap-1">
           <Choice wide legend={t('pinyinHelp')} name="pinyinHelp" value={pinyinHelp} onChange={(v) => setPinyinHelp(v as PinyinHelp)}
             options={(['auto', 'always', 'tap', 'off'] as const).map((m) => ({ value: m, label: t(`pinyin_${m}`) }))} />
-          <p className="text-sm text-text-muted">{t(`pinyin_${pinyinHelp}Help`)}</p>
+          <p className="text-base text-text-muted">{t(`pinyin_${pinyinHelp}Help`)}</p>
         </div>
       )}
     </div>

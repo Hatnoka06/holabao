@@ -54,7 +54,7 @@ export default function Profile() {
       <Card className="flex items-center gap-4 !bg-accent/10">
         <Scene name="greeting" size={140} />
         <div>
-          <p className="text-sm font-bold text-text-muted">XP</p>
+          <p className="text-base font-bold text-text-muted">XP</p>
           <p className="num text-5xl leading-none font-bold">{xp}</p>
         </div>
       </Card>

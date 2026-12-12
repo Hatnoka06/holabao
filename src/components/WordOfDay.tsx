@@ -38,7 +38,7 @@ export default function WordOfDay({ entry }: { entry: Entry }) {
       </div>
       {'word' in entry.word && entry.word.pos === 'noun' && <GenderNote word={entry.word} compact />}
       {ex && (
-        <p className="rounded-2xl bg-accent/10 px-4 py-3 text-sm">
+        <p className="rounded-2xl bg-accent/10 px-4 py-3 text-base">
           <span lang={htmlLang(entry.lang)} className="font-bold">{ex.text}</span>
           {'pinyin' in ex && ex.pinyin && show.pinyin && <span className="block"><Pinyin text={String(ex.pinyin)} /></span>}
           <span className="block text-text-muted">{show.en && !show.vi ? ex.en : ex.vi}</span>

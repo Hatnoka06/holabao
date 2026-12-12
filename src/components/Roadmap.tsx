@@ -44,7 +44,7 @@ export default function Roadmap({ detail }: { detail?: boolean }) {
   return (
     <>
     {detail && firstPass && (
-      <p className="mb-2 rounded-xl bg-accent/10 px-3 py-2 text-sm">
+      <p className="mb-2 rounded-xl bg-accent/10 px-3 py-2 text-base">
         {perDay ? t('etaPace').replace('{n}', String(Math.round(perDay * 7 * 10) / 10)) : t('etaHint')}
       </p>
     )}
@@ -80,7 +80,7 @@ export default function Roadmap({ detail }: { detail?: boolean }) {
       ))}
       {later.length > 0 && (
         <li className="pt-3">
-          <p className="mb-2 flex items-center gap-2 text-sm font-bold text-text-muted">{t('comingSoon')}</p>
+          <p className="mb-2 flex items-center gap-2 text-base font-bold text-text-muted">{t('comingSoon')}</p>
           <ul className="flex flex-wrap gap-2">
             {later.map((step) => (
               <li key={step.label} className="rounded-button border-2 border-dashed border-line px-3 py-1 text-sm font-bold text-text-muted">{step.label}</li>

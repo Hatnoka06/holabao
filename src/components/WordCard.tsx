@@ -97,7 +97,7 @@ export default function WordCard({ entry }: { entry: Entry }) {
         </p>
       )}
       {word.needsReview && (
-        <p className="flex items-center gap-2 text-sm">
+        <p className="flex items-center gap-2 text-base">
           <span className="size-2 rounded-full bg-accent" />
           {t('draft')}
         </p>
@@ -119,8 +119,8 @@ export function GenderNote({ word, compact }: { word: import('../content/schema'
         {info.exception && <span className="rounded-full border-2 border-wrong px-2 text-xs font-bold">{t('exception')}</span>}
         <span className="text-sm">{t('plural')}: <b lang="es">{info.plural}</b></span>
       </p>
-      {!compact && <p className="text-sm">{info.reason[lang]}</p>}
-      {!compact && info.extra && <p className="text-sm">{info.extra[lang]}</p>}
+      {!compact && <p className="text-base">{info.reason[lang]}</p>}
+      {!compact && info.extra && <p className="text-base">{info.extra[lang]}</p>}
     </div>
   )
 }

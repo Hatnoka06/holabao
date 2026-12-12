@@ -82,7 +82,7 @@ function Body({ lang, label, make }: { lang: 'es' | 'zh'; label: string; make: (
       <Card className="flex flex-col items-center gap-3 text-center">
         <Scene name="cheer" size={220} />
         <p className="max-w-md">{t('examIntro')}</p>
-        <p className="text-sm text-text-muted">{t('examTip')}</p>
+        <p className="text-base text-text-muted">{t('examTip')}</p>
         {results && (
           <p className="num flex gap-4 font-bold">
             <span>{t('examLast')}: {results.last.total}%</span>
@@ -176,7 +176,7 @@ function Question({ lang, item, answer, next }: { lang: 'es' | 'zh'; item: ExamI
       <ChoiceQuestion lang={lang} options={options} correct={options[item.question.answer]} answer={answer} next={next}
         explain={() => (
           <Why>
-            {item.lines.map((l) => <p key={l.text} className="text-sm"><span lang={hl} className="font-bold">{l.speaker && `${l.speaker}: `}{l.text}</span> · {pick(l)}</p>)}
+            {item.lines.map((l) => <p key={l.text} className="text-base"><span lang={hl} className="font-bold">{l.speaker && `${l.speaker}: `}{l.text}</span> · {pick(l)}</p>)}
           </Why>
         )}
         prompt={

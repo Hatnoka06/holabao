@@ -29,7 +29,7 @@ export default function ReportsList() {
   return (
     <Card>
       <h2 id="reports" className="mb-1 scroll-mt-20 text-xl font-extrabold">{t('reports')} <span className="num text-text-muted">({reports.length})</span></h2>
-      <p className="mb-3 text-sm text-text-muted">{t('reportsHelp')}</p>
+      <p className="mb-3 text-base text-text-muted">{t('reportsHelp')}</p>
       <ul className="flex flex-col gap-2">
         {reports.map((r) => (
           <li key={r.id} className="flex items-start gap-2 rounded-xl border border-line p-3">

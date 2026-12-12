@@ -15,8 +15,8 @@ export default function StudySettings() {
     <>
       <Card>
         <Choice legend={`${t('dailyGoal')} (${t('minutes')})`} name="goal" value={String(goal)} onChange={(v) => setGoal(Number(v))} options={GOALS.map((g) => ({ value: String(g), label: String(g) }))} />
-        <p className="mt-2 text-sm text-text-muted">{t('goalWords').replace('{es}', String(newWordLimits(goal).es)).replace('{zh}', String(newWordLimits(goal).zh))}</p>
-        {goal >= BOOST && <p role="note" className="mt-2 rounded-2xl bg-tint-peach p-3 text-sm text-[var(--c-text-light)] dark:bg-tint-peach/15 dark:text-text">{t('boostNote')}</p>}
+        <p className="mt-2 text-base text-text-muted">{t('goalWords').replace('{es}', String(newWordLimits(goal).es)).replace('{zh}', String(newWordLimits(goal).zh))}</p>
+        {goal >= BOOST && <p role="note" className="mt-2 rounded-2xl bg-tint-peach p-3 text-base text-[var(--c-text-light)] dark:bg-tint-peach/15 dark:text-text">{t('boostNote')}</p>}
       </Card>
       <Card>
         <h2 className="mb-2 text-xl font-extrabold">{t('display')}</h2>
@@ -33,13 +33,13 @@ export default function StudySettings() {
             }} />
           </label>
         ))}
-        <p id="meaning-note" className="mt-1 text-sm text-text-muted">{t('meaningNote')}</p>
+        <p id="meaning-note" className="mt-1 text-base text-text-muted">{t('meaningNote')}</p>
       </Card>
       <Card>
         <div className="flex flex-col gap-4">
           <h2 className="text-xl font-extrabold">{t('voiceAndPinyin')}</h2>
           <VoicePanel />
-          <p className="text-sm">{t('voiceHelp')}</p>
+          <p className="text-base">{t('voiceHelp')}</p>
         </div>
       </Card>
     </>

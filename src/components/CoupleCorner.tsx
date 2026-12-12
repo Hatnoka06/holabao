@@ -40,7 +40,7 @@ export default function CoupleCorner({ now, days, checkedIn, away, studyDays }: 
   return (
     <section className="rise overflow-hidden rounded-card border border-line bg-card px-2 pt-2" aria-label={t('coupleCorner')}>
       <Couple sleepy={!checkedIn && !cue && !holiday && (now.getHours() >= 22 || now.getHours() < 5)} stage={holiday?.bg ?? 'auto'} cue={cue} intro={intro} />
-      {caption && <p className="px-2 pt-1 text-sm font-bold" role="status">{caption}</p>}
+      {caption && <p className="px-2 pt-1 text-base font-bold" role="status">{caption}</p>}
       <div className="flex flex-wrap items-center gap-2 px-2 pt-1 pb-2">
         <span className="text-sm font-bold text-text-muted">{t('chatWith')}</span>
         {CHATS.map((c) => (

@@ -184,7 +184,7 @@ function Feedback({ entry, correct, almost, why, onNext }: { entry: Entry; corre
     <div role="status" className={`verdict flex flex-col gap-2 rounded-2xl border-4 p-3 ${almost ? 'border-churro' : correct ? 'border-correct' : 'border-wrong'}`}>
       <Couple size={60} scene={scene} />
       <p className={`display text-xl font-bold ${correct ? '' : 'shake'}`}>{t(almost ? 'almost' : correct ? 'correct' : 'wrong')}</p>
-      {!correct && <p className="text-sm font-bold text-text-muted">{t('rightAnswer')}:</p>}
+      {!correct && <p className="text-base font-bold text-text-muted">{t('rightAnswer')}:</p>}
       <p className={correct ? '' : 'rounded-xl bg-correct/20 px-3 py-2'}>
         <Term entry={entry} small /> {'pinyin' in entry.word && <Pinyin text={entry.word.pinyin} />}: {meaning(entry)}
       </p>

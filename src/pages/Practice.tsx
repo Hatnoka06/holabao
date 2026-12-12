@@ -35,7 +35,7 @@ export default function Practice() {
           <Tile to="/grammar" icon="grammar" title={t('gHandbook')} note={t('gHandbookNote')} />
         </div>
         <h2 className="mt-2 text-xl font-semibold">{t('exam')}</h2>
-        <p className="-mt-2 text-sm text-text-muted">{t('examHelp')}</p>
+        <p className="-mt-2 text-base text-text-muted">{t('examHelp')}</p>
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
           {levels.map((level) => {
             const result = exams?.get(`exam.${study}.${levelSlug(level)}`)

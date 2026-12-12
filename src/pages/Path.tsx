@@ -10,7 +10,7 @@ export default function Path() {
       <Page title={t('path')} aside={<StudySwitch />}>
         <Card>
           <h2 className="mb-1 text-xl font-semibold">{t(study === 'es' ? 'spanish' : 'chinese')}</h2>
-          <p className="mb-2 text-sm text-text-muted">{t('draft')}</p>
+          <p className="mb-2 text-base text-text-muted">{t('draft')}</p>
           <Roadmap detail />
         </Card>
       </Page>

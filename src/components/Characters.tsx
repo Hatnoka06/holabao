@@ -15,7 +15,7 @@ export default function Characters() {
               <Mascot lang={p.who === 'bao' ? 'zh' : 'es'} mood="hello" size={64} />
               <div>
                 <p className="display text-2xl font-bold">{p.name}</p>
-                <p className="text-sm" lang={p.who === 'bao' ? 'zh-CN' : 'es'}>{p.native}</p>
+                <p className="text-base" lang={p.who === 'bao' ? 'zh-CN' : 'es'}>{p.native}</p>
               </div>
             </div>
             <dl className="grid grid-cols-[5.5rem_1fr] gap-x-3 gap-y-1.5 text-sm">

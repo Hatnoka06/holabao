@@ -17,7 +17,7 @@ export default function GrammarDoc({ point, lang, number }: { point: GrammarPoin
           {point.title[ui]}
         </h2>
         <div className="rounded-2xl border-2 border-accent/60 bg-accent/10 px-4 py-3">
-          <p className="text-sm font-bold text-text-muted">{t('gFormula')}</p>
+          <p className="text-base font-bold text-text-muted">{t('gFormula')}</p>
           <p lang={htmlLang(lang)} className="font-bold">{point.pattern}</p>
         </div>
         <p>{point.explain[ui]}</p>
@@ -57,7 +57,7 @@ export default function GrammarDoc({ point, lang, number }: { point: GrammarPoin
             <div key={m.wrong} className="flex flex-col gap-1 rounded-2xl border-2 border-line p-3">
               <p lang={htmlLang(lang)}><span aria-hidden="true" className="mr-2 font-bold text-wrong">✗</span><s className="decoration-wrong decoration-2">{m.wrong}</s></p>
               <p lang={htmlLang(lang)}><span aria-hidden="true" className="mr-2 font-bold text-correct">✓</span><b>{m.right}</b></p>
-              <p className="text-sm text-text-muted">{m.why[ui]}</p>
+              <p className="text-base text-text-muted">{m.why[ui]}</p>
             </div>
           ))}
         </section>
@@ -73,7 +73,7 @@ export default function GrammarDoc({ point, lang, number }: { point: GrammarPoin
         <h3 className="text-lg font-semibold">{t('gExamples')}</h3>
         {point.examples.map((line) => <Sentence key={line.text} line={line} lang={lang} />)}
       </section>
-      {point.needsReview && <p className="text-sm text-text-muted">{t('draft')}</p>}
+      {point.needsReview && <p className="text-base text-text-muted">{t('draft')}</p>}
     </article>
   )
 }

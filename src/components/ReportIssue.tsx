@@ -14,7 +14,7 @@ export default function ReportIssue({ place }: { place: string }) {
 
   if (sent)
     return (
-      <p role="status" className="text-center text-sm">
+      <p role="status" className="text-center text-base">
         {t('reportSaved')} <Link to="/profile#reports" className="font-bold underline">{t('reportsSeeAll')}</Link>
       </p>
     )

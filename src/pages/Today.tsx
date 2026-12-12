@@ -208,7 +208,7 @@ export default function Today() {
           <section className="flex flex-col gap-3">
             <div className="flex flex-wrap items-baseline gap-x-3">
               <h2 className="text-xl font-semibold">{t('whatToday')}</h2>
-              <p className="text-sm text-text-muted">{t('whatTodayHelp')}</p>
+              <p className="text-base text-text-muted">{t('whatTodayHelp')}</p>
             </div>
             <ul aria-label={t('mainFeatures')} className="grid grid-cols-2 gap-3 md:grid-cols-3">
               {features.slice(0, 6).map((f) => (
@@ -232,7 +232,7 @@ export default function Today() {
             <h2 className="text-xl font-semibold">{t('path')}</h2>
             <Link to="/path" className="flex min-h-11 items-center px-2 text-sm font-bold text-text-muted">{t('open')} →</Link>
           </div>
-          <p className="mb-1"><span className="num text-4xl font-bold">{percent}%</span> <span className="text-sm text-text-muted">{t('ofPath')}</span></p>
+          <p className="mb-1"><span className="num text-4xl font-bold">{percent}%</span> <span className="text-base text-text-muted">{t('ofPath')}</span></p>
           <Roadmap />
         </Card>
       </div>

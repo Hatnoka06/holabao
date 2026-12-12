@@ -61,7 +61,7 @@ export default function Dictionary() {
           <option value="favorite">{t('filterFavorite')}</option>
         </select>
       </div>
-      <p className="text-sm text-text-muted" aria-live="polite">{matched.length} {t('results')}</p>
+      <p className="text-base text-text-muted" aria-live="polite">{matched.length} {t('results')}</p>
       {matched.length === 0 && <Empty art={<Scene name="read-together" size={240} />} text={t('noResult')} />}
       {matched.length > 0 && (
         <ul className="rise overflow-hidden rounded-card border border-line bg-card">

@@ -51,7 +51,7 @@ function Section({ title, help, children }: { title: string; help?: string; chil
   return (
     <Card>
       <h2 className="text-xl font-semibold">{title}</h2>
-      {help && <p className="mt-1 text-sm text-text-muted">{help}</p>}
+      {help && <p className="mt-1 text-base text-text-muted">{help}</p>}
       <div className="mt-4">{children}</div>
     </Card>
   )
