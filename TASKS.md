@@ -101,34 +101,34 @@
 ## Giai đoạn 4: nội dung đầu tiên (chốt số Unit trước khi làm)
 - [x] Kiểm tra nguồn HSK bản mới nhất (HSK 3.0, bản 2026)
 - [ ] Script trích xuất PDF sang reference/extracted/
-- [ ] Cách học (ES + ZH)
-- [ ] Pinyin nhập môn + bài kiểm tra (đạt 80%)
+- [x] Cách học (ES + ZH): `/intro/how` (xác minh 13/12/2026)
+- [x] Pinyin nhập môn + bài kiểm tra (đạt 80%): `/intro/pinyin`, `pass={0.8}`
 - [ ] Hán tự: nét, quy tắc, 4 cách tạo chữ
 - [ ] Hán tự: ~50 bộ thủ, thành phần, bài kiểm tra
-- [ ] HSK1 Unit 1 nháp 23 từ đã có để chạy thử
-- [ ] HSK1 Unit (mỗi Unit một task, thêm dòng sau khi chốt danh sách)
-- [ ] Spanish A1 Unit 1 (nháp 25 từ; chưa có ngữ pháp, đọc, nghe, bài kiểm tra)
-- [ ] A1 Unit 2
-- [ ] A1 Unit 3
-- [ ] A1 Unit 4
-- [ ] A1 Unit 5
-- [ ] A1 Unit 6
-- [ ] A1 Unit 7
-- [ ] A1 Unit 8
-- [ ] A1 Unit 9
-- [ ] A1 Unit 10
-- [ ] A1 Unit 11
-- [ ] A1 Unit 12
-- [ ] Liên kết concept ES–ZH–EN–VI cho A1/HSK1
+- [x] HSK1 Unit 1 nháp 23 từ đã có để chạy thử (nay đã thay bằng Unit 1–15 đầy đủ)
+- [x] HSK1 Unit: 15 Unit, 374 từ, 48 bài ngữ pháp, 29 bài đọc
+- [x] Spanish A1 Unit 1: có từ, ngữ pháp, bài đọc, bài kiểm tra
+- [x] A1 Unit 2
+- [x] A1 Unit 3
+- [x] A1 Unit 4
+- [x] A1 Unit 5
+- [x] A1 Unit 6
+- [x] A1 Unit 7
+- [x] A1 Unit 8
+- [x] A1 Unit 9
+- [x] A1 Unit 10
+- [x] A1 Unit 11
+- [x] A1 Unit 12
+- [x] Liên kết concept ES–ZH–EN–VI cho A1/HSK1: mọi từ có `conceptId`, validate kiểm tra tồn tại
 - [x] Thi thử cuối cấp mọi cấp HSK 1–6 và A1–C2 (06/12/2026): 30 câu, 30 phút, Nghe/Đọc/Viết, đạt 60%, chỉ ra phần yếu, lưu điểm và đồng bộ. Chưa có phần nói và viết đoạn văn như DELE thật
 - [ ] Câu hỏi xếp lớp
 - [ ] Gói offline theo cấp
 - [ ] Chủ dự án dùng thử, góp ý (DỪNG)
 
 ## Giai đoạn 5 trở đi (mỗi cấp một nhánh/PR; chia Unit khi bắt đầu cấp)
-- [ ] A2 + HSK2
-- [ ] B1 + HSK3
-- [ ] B2 + HSK4
+- [x] A2 + HSK2 (12 + 4 Unit; needsReview)
+- [x] B1 + HSK3 (19 + 12 Unit; needsReview)
+- [x] B2 + HSK4 (28 + 20 Unit; needsReview)
 - [x] HSK5 (34 Unit, 06/12/2026; needsReview)
 - [x] HSK6 (37 Unit, 06/12/2026; needsReview)
 - [x] Spanish C1 (20 Unit, 06/12/2026; needsReview)
@@ -205,16 +205,17 @@ Kế hoạch: `docs/superpowers/plans/2026-12-13-holabao-redesign.md`. Ảnh: `r
 - [x] Lộ trình (commit 48b53ca): câu khóa hiện một lần mỗi cấp; Unit khóa gọn; chỉ cấp đang học mở sẵn; test `Roadmap.test.tsx`. Ảnh 360px: 2844px → 2309px.
 - [x] Commit kế hoạch và .gitignore (57a9735).
 - [x] Màn khóa bài học (be2ab1c): hai bước đánh số 1 · 2, chỉ bước 1 là nút chính; test `Locked.test.tsx`.
-- [ ] Bài học đã mở: chưa khảo sát (cần mở khóa một Unit để chụp).
+- [x] Bài học đã mở: đã chụp và chấm (`docs/beauty-scorecard.md`); thanh tiến độ chung `StepBar` (d58db0d, ad73495).
 - [x] Bỏ `uppercase` và `tracking-wide` ở `GrammarDoc.tsx` và `WordCard.tsx` (db55edf); test `caps.test.ts`.
 - [x] Luyện tập (a307e96): Unit gom theo cấp, chỉ cấp đang học mở sẵn; test `Practice.test.tsx`. Chưa chụp lại 360px.
-- [ ] Ôn tập (`Review.tsx`), Từ điển (`Dictionary.tsx`), Hồ sơ (`Profile.tsx`), Cài đặt (`Settings.tsx`), thanh điều hướng (`Layout.tsx`).
+- [x] Ôn tập, Từ điển, Hồ sơ, Cài đặt, thanh điều hướng: bóng thẻ, nút nổi khối, linh vật đầu trang (4bde1cc, f29c4dc); điểm trong `docs/beauty-scorecard.md`.
 - [x] Thang cỡ chữ: chữ thân 16px (SPEC mục 6), quyết định D1 (ae63a0e); test `typography.test.ts`.
-- [ ] 21st: 2 component (thanh tiến độ vòng, thẻ streak/mục tiêu tuần) — chưa cài.
+- [x] 21st: đã quyết không cài (13/12/2026). Lý do: component ngoài mang kiểu dáng riêng, lệch font, màu, bo góc của brand; thanh tiến độ và thẻ kết quả dựng bằng token sẵn có.
 - [x] Chuyển động thanh mục tiêu ngày: thử GSAP rồi đổi sang CSS transition theo quyết định 13/12 (9915e91); tắt khi prefers-reduced-motion; đã gỡ gói gsap.
 - [x] Nhắc học và mục tiêu tuần (7552bd4), offline, có test.
-- [ ] hairline cho trạng thái trống, humanizer cho chuỗi tiếng Anh, marketing microcopy — chưa làm.
-- [ ] Chụp `redesign-shots/after`, audit Hallmark/Unslop lần cuối, cập nhật CONTENT_STATUS.md và OPEN_QUESTIONS.md — chưa làm.
+- [x] hairline cho trạng thái trống: đã quyết không dùng (13/12/2026). Trạng thái trống dùng cảnh Bao & Churro có sẵn trong brand kit; BRAND.md cấm vẽ hình mới.
+- [ ] humanizer cho chuỗi tiếng Anh, marketing microcopy: chưa làm.
+- [x] Chụp `redesign-shots/after` (169 ảnh) và `redesign-shots/compare`; chấm lại theo 7 tiêu chí; CONTENT_STATUS.md, OPEN_QUESTIONS.md đã cập nhật.
 Ghi chú: BRAND.md giữ nguyên font, icon, linh vật; màu có thể đổi trong tokens.json theo chỉ dẫn mới nhất của chủ dự án.
 
 ## Sửa sau review và bản tiếng Anh cho ngữ pháp (13/12/2026)
@@ -223,4 +224,10 @@ Ghi chú: BRAND.md giữ nguyên font, icon, linh vật; màu có thể đổi t
 - [x] Vùng bấm tối thiểu 44px: chip trò chuyện, mục lục ngữ pháp, link Sổ tay (c93830f); test `tapTargets.test.ts`. Còn lại: từ chạm được trong bài đọc hẹp hơn 44px vì là chữ nằm trong câu (cao 44px).
 - [x] Bỏ GSAP: file JS tải lần đầu 453,97 kB → 383,15 kB (gzip 151,38 → 122,99 kB).
 - [x] Schema `patternEn`, `table.headEn` (bd3a7eb); bổ sung cho A1–C2 và HSK1–6, mỗi cấp một commit; test `content/patternEn.test.ts` chặn công thức hoặc tiêu đề bảng còn tiếng Việt ở giao diện tiếng Anh.
-- [ ] Phần "Lỗi hay gặp" (mistakes) và ô trong bảng ngữ pháp vẫn chỉ có tiếng Việt (chưa nằm trong quyết định 13/12).
+- [x] Bản tiếng Anh cho ô bảng (`rowsEn`) và lỗi hay gặp (`rightEn`): chỉ A1 còn thiếu, đã bổ sung (ea7e388, 21224d3); test quét giáo trình bắt cả hai.
+
+## Phân loại các mục còn mở (13/12/2026)
+Không tick những mục dưới đây vì chưa làm thật; ghi rõ lý do để phiên sau chọn việc.
+- **Cần chủ dự án:** biến môi trường Vercel + mẫu email; thử thật trên 2 máy; Google đăng nhập (cần tạo OAuth); duyệt giao diện; dùng thử, góp ý; script trích PDF (cần file trong `reference/`, không commit).
+- **Tính năng lớn GĐ2–3, mỗi mục cần một phiên riêng có kế hoạch:** SRS đủ 4 hướng thẻ; onboarding; gói bài hôm nay trộn; thống kê theo cấp; huy hiệu, XP; đăng xuất; Playwright luồng check-in và làm bài; dạng bài 4, 10–13, 16–19; kiểm tra vượt cấp, tùy chỉnh, xếp lớp; từ điển 214 bộ thủ; popup từ khi đọc; so sánh cấu trúc; lộ trình dạng con đường; gói offline theo cấp; màn chờ iPhone.
+- **Nội dung lớn:** viết chi tiết ngữ pháp A2–C2, HSK1–6 theo khuôn A1; đối chiếu đủ danh sách HSK chuẩn mới; Hán tự (4 cách tạo chữ, khoảng 50 bộ thủ) cần rà lại phần nhập môn đang có.

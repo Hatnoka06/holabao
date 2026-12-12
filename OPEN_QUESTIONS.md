@@ -57,3 +57,19 @@
 25. **Đã quyết (13/12/2026): không xử lý, giữ nguyên.** (13/12/2026) Nghĩa trong bài tập giờ luôn theo ngôn ngữ giao diện; công tắc "Hiện thêm nghĩa tiếng …" bật thì hiện cả hai, ngôn ngữ giao diện đứng trước. Hệ quả: ai đang để giao diện tiếng Việt nhưng chỉ bật nghĩa tiếng Anh (cài đặt cũ) sẽ thấy nghĩa tiếng Việt; muốn xem tiếng Anh thì bật công tắc. Dữ liệu `holabao.show` cũ vẫn đọc được, không mất cài đặt.
 26. **Đã quyết (13/12/2026): bổ sung trường tiếng Anh cho công thức và tiêu đề bảng, mỗi cấp một lô, không đổi nội dung tiếng Việt.** (13/12/2026) Giáo trình chưa có bản tiếng Anh cho: công thức ngữ pháp (`pattern`, 325/692 điểm có chữ Việt), tiêu đề và ô bảng ngữ pháp (52/117 tiêu đề), dòng "lỗi hay gặp" (`wrong`/`right`). Khi giao diện là tiếng Anh, app dịch được trọn câu thì hiện tiếng Anh, không thì giữ nguyên tiếng Việt (không dịch dở để tránh câu trộn hai thứ tiếng) và gắn `data-untranslated`; cột "Nghĩa" (chỉ tiếng Việt) được ẩn. Đề xuất: thêm trường `en` cho các mục này trong `content/` (cần bạn duyệt vì đụng nội dung học).
 27. **Đã quyết (13/12/2026): ẩn khi giao diện tiếng Anh, giữ khi giao diện tiếng Việt.** (13/12/2026) Phiên âm tiếng Tây Ban Nha trong ngoặc vuông (ví dụ `[a-ĐYÔX]`) viết theo cách người Việt đọc, nên vẫn hiện như vậy khi giao diện là tiếng Anh. Có muốn ẩn phiên âm này khi giao diện là tiếng Anh không?
+
+## Phương án an toàn đang dùng cho các mục chưa quyết (13/12/2026)
+Không đổi phạm vi; app giữ cách đang chạy cho tới khi chủ dự án quyết.
+- 1: dùng danh sách HSK 3.0 bản 2026 (nguồn MIT đã ghi ở CONTENT_STATUS.md); không dùng `reference/`.
+- 2: chưa làm ngày nghỉ phép; khi làm sẽ theo đề xuất (tự dùng, không cộng dồn).
+- 3: XP giữ cách tính hiện tại, chưa thêm luật mới.
+- 4: chưa làm thi vượt cấp cho cả hai thứ tiếng; khi làm sẽ theo đề xuất (có, đạt 85%).
+- 5: giữ số Unit C1 (20), C2 (16) đang có.
+- 6: giữ khóa HSK1 sau Pinyin/Hán tự nhập môn như hiện tại.
+- 9, 10, 23: giữ hình và icon đang dùng tạm (BRAND.md không cho vẽ mới).
+- 11: giữ cảnh `greeting` ở đầu Hồ sơ cho tới khi có onboarding.
+- 12: giữ linh vật theo thứ tiếng đang học ở Hôm nay.
+- 13: dùng `determined` ở Kiểm tra nhanh, Thi thử; các hình còn lại chờ tính năng.
+- 14: cần thử Apple Pencil trên iPad thật (chủ dự án).
+- 16, 17, 19, 20, 21, 22: giữ lộ trình, mục tiêu và số từ đang có trong SPEC; không tự sửa SPEC.
+- 24: báo lỗi vẫn lưu trong máy; gửi lên Supabase cần chủ dự án tạo bảng `content_reports`.
