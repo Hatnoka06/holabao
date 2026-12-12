@@ -70,7 +70,7 @@ export default function Roadmap({ detail }: { detail?: boolean }) {
               </>
             }>
               {/* Câu giải thích khóa chỉ hiện một lần cho cả cấp, không lặp trên từng Unit */}
-              {step.own.some((u, i) => i > 0 && !unlocked.has(u.id)) && <p className="px-1 pt-2 text-xs text-text-muted">{t('lockedHelp')}</p>}
+              {step.own.some((u, i) => i > 0 && !unlocked.has(u.id)) && <p className="px-1 pt-2 text-base text-text-muted">{t('lockedHelp')}</p>}
               {step.own.map((unit) => (
                 <UnitRow key={unit.id} unit={unit} done={counts.get(unit.id) ?? 0} detail={detail} current={unit.id === current?.id} open={unlocked.has(unit.id)} passed={passed.has(unit.id)} />
               ))}

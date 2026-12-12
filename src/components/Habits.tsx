@@ -70,7 +70,7 @@ export function ReminderBanner({ checkedIn }: { checkedIn: boolean }) {
   const due = !dismissed && reminderDue({ now, time: readReminder(), checkedIn, shownOn: readReminderShown() })
   if (!due) return null
   return (
-    <div role="status" className="flex flex-wrap items-center justify-between gap-3 rounded-card border border-line bg-tint-butter p-4 text-text-light dark:bg-tint-butter/15 dark:text-text">
+    <div role="status" className="flex flex-wrap items-center justify-between gap-3 rounded-card border border-line bg-tint-butter p-4 text-[var(--c-text-light)] dark:bg-tint-butter/15 dark:text-text">
       <p className="text-base font-bold">{t('reminderBanner')}</p>
       <button
         type="button"

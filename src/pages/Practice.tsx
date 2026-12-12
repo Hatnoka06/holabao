@@ -61,10 +61,8 @@ export default function Practice() {
             <Fold open={unit.id === current?.id} summary={
               <>
                 <span className="num flex size-10 shrink-0 items-center justify-center rounded-2xl bg-accent text-lg font-bold text-on-accent">{unit.unit}</span>
-                <span className="min-w-0 flex-1">
-                  <span className="block font-extrabold">{unit.title[lang]}</span>
-                  <span className="text-xs text-text-muted">{unit.lang === 'es' ? unit.level : `HSK ${unit.level}`}</span>
-                </span>
+                {/* Cấp đã nằm ở tiêu đề khối, không ghi lại trên từng Unit */}
+                <span className="min-w-0 flex-1 font-extrabold">{unit.title[lang]}</span>
               </>
             }>
               <div className="pt-3"><Skills unitId={unit.id} /></div>
