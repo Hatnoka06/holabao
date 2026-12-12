@@ -22,8 +22,9 @@ export default function Locked({ unit }: { unit: Unit }) {
           {!before && unit.lang === 'zh' && (
             <>
               <p className="max-w-md font-bold">{t('introNeeded')}</p>
-              <Link to="/intro/pinyin" className={`${primary} w-full max-w-xs`}>{t('pinyinIntro')}</Link>
-              <Link to="/intro/hanzi" className={`${primary} w-full max-w-xs`}>{t('hanziIntro')}</Link>
+              {/* Hai bước theo thứ tự: bước 1 là nút chính, bước 2 là nút viền */}
+              <Link to="/intro/pinyin" className={`${primary} w-full max-w-xs`}>1 · {t('pinyinIntro')}</Link>
+              <Link to="/intro/hanzi" className={`${outline} w-full max-w-xs`}>2 · {t('hanziIntro')}</Link>
             </>
           )}
           <Link to="/path" className={`${outline} w-full max-w-xs`}>{t('path')}</Link>
