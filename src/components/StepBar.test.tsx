@@ -17,3 +17,7 @@ test('mọi màn làm bài dùng chung StepBar (đồng nhất)', () => {
     expect(s, f).not.toMatch(/role="progressbar"/)
   }
 })
+
+test('màn hẹp: thanh tiến độ của bài làm và Từ vựng xuống một hàng riêng', () => {
+  for (const f of ['src/components/Series.tsx', 'src/pages/Lesson.tsx']) expect(readFileSync(f, 'utf8'), f).toMatch(/<StepBar [^>]*basis-full/)
+})

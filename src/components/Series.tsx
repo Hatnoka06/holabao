@@ -102,8 +102,9 @@ export default function Series<T>({ unitId, lang, skill, make, save, exit = '/pa
 
   return (
     <>
-      <div className="flex items-center gap-3">
-        <StepBar now={index} max={items.length} />
+      {/* Màn hẹp: nút ở trên, thanh tiến độ một hàng riêng rộng hết cỡ */}
+      <div className="flex flex-wrap items-center justify-end gap-3">
+        <StepBar now={index} max={items.length} className="order-last basis-full sm:order-none sm:basis-0 sm:flex-1" />
         <LearnToolsButton open={tools.open} onToggle={tools.toggle} />
         <button type="button" className={outline} onClick={restart}>{t('reset')}</button>
         {onClose ? (
