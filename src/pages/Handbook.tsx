@@ -38,7 +38,7 @@ export default function Handbook() {
           {open.grammar.map((point, i) => (
             <Card key={point.id}><GrammarDoc point={point} lang={open.lang} number={i + 1} /></Card>
           ))}
-          <Link to={`/unit/${open.id}/grammar`} className="self-center font-bold underline">{t('gPractiseUnit')}</Link>
+          <Link to={`/unit/${open.id}/grammar`} className="flex min-h-11 items-center self-center px-2 font-bold underline">{t('gPractiseUnit')}</Link>
           <div className="flex justify-between gap-2">
             {prev ? <button type="button" className="min-h-11 rounded-full border-2 border-line px-4 font-bold" onClick={() => go(prev.id)}>← Unit {prev.unit}</button> : <span />}
             {next && <button type="button" className="min-h-11 rounded-full border-2 border-line px-4 font-bold" onClick={() => go(next.id)}>Unit {next.unit} →</button>}

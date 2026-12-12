@@ -74,7 +74,7 @@ export function GrammarToc({ points }: { points: GrammarPoint[] }) {
       <ol className="flex flex-col gap-1">
         {points.map((p, i) => (
           <li key={p.id}>
-            <a href={`#${p.id}`} className="flex min-h-10 items-center gap-2 rounded-xl px-2 hover:bg-accent/10" onClick={(e) => {
+            <a href={`#${p.id}`} className="flex min-h-11 items-center gap-2 rounded-xl px-2 hover:bg-accent/10" onClick={(e) => {
               e.preventDefault()
               document.getElementById(p.id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
             }}>

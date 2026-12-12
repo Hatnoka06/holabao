@@ -68,7 +68,7 @@ export default function Grammar({ unit }: { unit: Unit }) {
       {unit.grammar.map((point, i) => (
         <Card key={point.id}><GrammarDoc point={point} lang={unit.lang} number={i + 1} /></Card>
       ))}
-      <Link to="/grammar" className="self-center font-bold underline">{t('gHandbookAll')}</Link>
+      <Link to="/grammar" className="flex min-h-11 items-center self-center px-2 font-bold underline">{t('gHandbookAll')}</Link>
       <button type="button" className={primary} onClick={start}>{place ? `${t('resume')} ${place}` : t('practise')}</button>
     </>
   )

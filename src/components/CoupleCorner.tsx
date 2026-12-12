@@ -35,7 +35,7 @@ export default function CoupleCorner({ now, days, checkedIn, away, studyDays }: 
     setChapter((n) => n + 1)
     play([{ bg: c.bg }, ...c.beats], c.title[lang])
   }
-  const chip = 'chat-chip min-h-9 rounded-button border-2 border-line bg-bg px-3 text-sm font-bold'
+  const chip = 'chat-chip min-h-11 rounded-button border-2 border-line bg-bg px-3 text-sm font-bold'
 
   return (
     <section className="rise overflow-hidden rounded-card border border-line bg-card px-2 pt-2" aria-label={t('coupleCorner')}>
