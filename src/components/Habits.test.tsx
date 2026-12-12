@@ -32,9 +32,9 @@ test('Cài đặt có mục tiêu tuần; bật nhắc học thì lưu giờ 20:
 test('Hôm nay hiện dải nhắc khi đã đến giờ và chưa học; "Để lát nữa" tắt trong ngày', async () => {
   localStorage.setItem('holabao.reminder', '00:00')
   await open('/')
-  expect(screen.getByRole('status').textContent).toContain('Hôm nay bạn chưa học')
+  expect(screen.getByRole('status').textContent).toContain('Hôm nay chưa học')
   fireEvent.click(screen.getByRole('button', { name: 'Để lát nữa' }))
-  expect(screen.queryByText('Hôm nay bạn chưa học. Học 10 phút nhé!')).toBeNull()
+  expect(screen.queryByText('Hôm nay chưa học. 10 phút là đủ')).toBeNull()
   expect(localStorage.getItem('holabao.reminderShown')).toBe(dayKey(new Date()))
 })
 

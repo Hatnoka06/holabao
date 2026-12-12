@@ -1,9 +1,9 @@
 import StepBar from '../../components/StepBar'
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router'
-import { Icon, Scene } from '../../components/Art'
+import { Icon, Mascot, Scene } from '../../components/Art'
 import { outline, primary } from '../../components/button'
-import { Card } from '../../components/Page'
+import { Card, Empty } from '../../components/Page'
 import Pinyin from '../../components/Pinyin'
 import { usePick } from '../../components/Sentence'
 import { voiceLang } from '../../components/Speak'
@@ -20,7 +20,7 @@ export default function Speaking({ unit }: { unit: Unit }) {
   const { t } = useSettings()
   const [lines] = useState(() => speakingLines(unit.lang, [...unit.readings.flatMap((r) => r.lines), ...unit.grammar.flatMap((g) => g.examples)]))
   const [index, setIndex] = useState(0)
-  if (!lines.length) return <Card><p>{t('noSpeaking')}</p></Card>
+  if (!lines.length) return <Empty art={<Mascot lang={unit.lang} mood="thinking" size={112} />} text={t('noSpeaking')} />
   if (index >= lines.length) return <Done unit={unit} onRedo={() => setIndex(0)} />
   return (
     <>

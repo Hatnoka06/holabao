@@ -47,7 +47,7 @@ test('Luyện tập gom ôn thẻ, kiểm tra nhanh, lỗi sai và kỹ năng; m
 test('chưa sai câu nào thì luyện lỗi sai báo trống', async () => {
   await db.mistakes.clear()
   await open('/practice/quiz?mode=mistakes')
-  expect(await screen.findByText('Chưa có lỗi sai nào. Giỏi lắm!')).toBeTruthy()
+  expect(await screen.findByText('Sổ lỗi sai còn trống. Câu nào làm sai sẽ nằm ở đây để luyện lại')).toBeTruthy()
 })
 
 test('kiểm tra nhanh: trả lời đủ 10 câu thì ra màn kết quả', async () => {
