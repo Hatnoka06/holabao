@@ -1,31 +1,26 @@
+import { readFileSync } from 'node:fs'
 import { cleanup, render } from '@testing-library/react'
-import { afterEach, beforeEach, expect, test, vi } from 'vitest'
-
-// Ghi lại độ rộng của thanh ngay lúc GSAP được gọi: phải là độ rộng cũ thì mới có chuyển động
-const calls: { from: string; to: string }[] = []
-vi.mock('gsap', () => ({ gsap: { to: (el: HTMLElement, vars: { width: string }) => calls.push({ from: el.style.width, to: vars.width }) } }))
-
+import { afterEach, expect, test } from 'vitest'
 import GoalBar from './GoalBar'
 
-beforeEach(() => {
-  calls.length = 0
-  vi.stubGlobal('matchMedia', () => ({ matches: false, addEventListener() {}, removeEventListener() {} }))
-})
-afterEach(() => {
-  cleanup()
-  vi.unstubAllGlobals()
-})
+afterEach(cleanup)
 
 const fill = () => document.querySelector<HTMLElement>('[role="progressbar"] > span')!
 
-test('lần đầu hiện đúng độ rộng, không chạy hiệu ứng', () => {
-  render(<GoalBar label="x" now={5} max={20} percent={25} />)
+test('hiện đúng độ rộng và cập nhật khi tiến độ tăng', () => {
+  const view = render(<GoalBar label="x" now={5} max={20} percent={25} />)
   expect(fill().style.width).toBe('25%')
-  expect(calls).toEqual([])
+  view.rerender(<GoalBar label="x" now={10} max={20} percent={50} />)
+  expect(fill().style.width).toBe('50%')
 })
 
-test('tiến độ tăng thì thanh chạy từ độ rộng cũ tới độ rộng mới', () => {
-  const view = render(<GoalBar label="x" now={5} max={20} percent={25} />)
-  view.rerender(<GoalBar label="x" now={10} max={20} percent={50} />)
-  expect(calls).toEqual([{ from: '25%', to: '50%' }])
+test('chuyển động bằng CSS (dưới 300ms), tắt khi người dùng bật giảm chuyển động', () => {
+  render(<GoalBar label="x" now={5} max={20} percent={25} />)
+  expect(fill().className).toMatch(/\btransition-\[width\]/)
+  expect(fill().className).toMatch(/\bduration-(150|200|250)\b/)
+  expect(fill().className).toMatch(/\bmotion-reduce:transition-none\b/)
+})
+
+test('Hôm nay không còn tải GSAP', () => {
+  for (const file of ['src/components/GoalBar.tsx', 'src/pages/Today.tsx']) expect(readFileSync(file, 'utf8')).not.toMatch(/gsap|lib\/motion/)
 })
