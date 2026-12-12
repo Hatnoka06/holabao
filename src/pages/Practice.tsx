@@ -50,8 +50,14 @@ export default function Practice() {
           })}
         </div>
         <h2 className="mt-2 text-xl font-semibold">{t('byUnit')}</h2>
-        {own.map((unit) => (
-          <Card key={unit.id} className="!py-3">
+        {levels.map((level) => {
+          const inLevel = own.filter((u) => levelOf(u) === level)
+          return (
+          <Card key={level} className="!py-3">
+          <Fold open={inLevel.some((u) => u.id === current?.id)} summary={<span className="font-extrabold">{level}</span>}>
+          <div className="flex flex-col gap-2 pt-2">
+          {inLevel.map((unit) => (
+          <div key={unit.id} className="rounded-tile border border-line p-3">
             <Fold open={unit.id === current?.id} summary={
               <>
                 <span className="num flex size-10 shrink-0 items-center justify-center rounded-2xl bg-accent text-lg font-bold text-on-accent">{unit.unit}</span>
@@ -63,8 +69,13 @@ export default function Practice() {
             }>
               <div className="pt-3"><Skills unitId={unit.id} /></div>
             </Fold>
+          </div>
+          ))}
+          </div>
+          </Fold>
           </Card>
-        ))}
+          )
+        })}
       </Page>
     </div>
   )
