@@ -520,6 +520,7 @@
         "en": "Number + measure word + noun"
       },
       "pattern": "một + 个 + 姐姐 · 两 + 个 + 哥哥 · 几 + 口 + 人",
+      "patternEn": "one + 个 + 姐姐 · 两 + 个 + 哥哥 · 几 + 口 + 人",
       "explain": {
         "vi": "Giống tiếng Việt \"một CON mèo\", tiếng Trung luôn đặt lượng từ giữa số và danh từ. 个 dùng chung nhiều nhất. Đếm người trong nhà dùng 口. Số 2 khi đếm là 两, không phải 二.",
         "en": "A measure word always sits between number and noun. 个 is the default; 口 counts family members; 2 is 两 here."
@@ -599,6 +600,7 @@
         "en": "Asking who: 谁, joining with 和"
       },
       "pattern": "A 是谁？ → A 是 + người · 谁是 A？ · danh từ + 和 + danh từ",
+      "patternEn": "A 是谁？ → A 是 + person · 谁是 A？ · noun + 和 + noun",
       "explain": {
         "vi": "谁 (ai) đứng đúng chỗ của câu trả lời, giống tiếng Việt: \"Anh ấy là ai?\" → 他是谁？ 和 chỉ nối hai danh từ: 爸爸和妈妈.",
         "en": "谁 takes the place of the answer. 和 joins nouns only."

@@ -513,6 +513,7 @@
         "en": "Asking prices: 多少钱？"
       },
       "pattern": "A 多少钱？ → A + số + 块 · 一共多少钱？",
+      "patternEn": "A 多少钱？ → A + number + 块 · 一共多少钱？",
       "explain": {
         "vi": "Hỏi giá: đồ vật + 多少钱. Trả lời số + 块 (đồng). Hỏi tổng tiền: 一共多少钱. 多少 dùng cho số lớn, còn 几 cho số nhỏ.",
         "en": "Item + 多少钱; answer number + 块. Total: 一共多少钱."
@@ -580,6 +581,7 @@
         "en": "The ... one: adjective + 的"
       },
       "pattern": "tính từ / màu + 的 (thay cho danh từ đã nói) · 这件 / 那件 + 衣服",
+      "patternEn": "adjective / colour + 的 (replaces a noun already mentioned) · 这件 / 那件 + 衣服",
       "explain": {
         "vi": "Khi đã biết đang nói về cái áo, chỉ cần tính từ + 的: 红的 = cái màu đỏ, 便宜的 = cái rẻ. Giống tiếng Việt \"lấy cái đỏ\".",
         "en": "Adjective + 的 replaces a known noun: 红的 = the red one."

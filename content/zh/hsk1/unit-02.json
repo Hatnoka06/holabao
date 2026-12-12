@@ -649,6 +649,7 @@
         "en": "Asking nationality: 哪国人"
       },
       "pattern": "A 是 哪国人？ → A 是 + tên nước + 人。",
+      "patternEn": "A 是 哪国人？ → A 是 + country name + 人。",
       "explain": {
         "vi": "Tên nước + 人 = người nước đó: 中国人 người Trung Quốc, 越南人 người Việt. Hỏi thì thay tên nước bằng 哪国 (nước nào). Trật tự câu giữ nguyên như câu trả lời.",
         "en": "Country + 人 = a person from there. To ask, replace the country with 哪国. Word order stays the same."
@@ -757,6 +758,7 @@
         "en": "也 and 都 go before the verb"
       },
       "pattern": "Chủ ngữ + 也 / 都 + động từ · 也都 (cũng đều)",
+      "patternEn": "Subject + 也 / 都 + verb · 也都 (also all)",
       "explain": {
         "vi": "也 (cũng) và 都 (đều) luôn đứng ngay trước động từ, giống tiếng Việt. Không đặt 也 cuối câu như \"too\" tiếng Anh. Có cả hai thì nói 也都.",
         "en": "Both come right before the verb, never at the end. Together: 也都."
@@ -811,6 +813,7 @@
         "en": "Numbers and age"
       },
       "pattern": "二十 = 2 × 10 · 十五 = 10 + 5 · 我 + số + 岁",
+      "patternEn": "二十 = 2 × 10 · 十五 = 10 + 5 · 我 + number + 岁",
       "explain": {
         "vi": "Số ghép giống tiếng Việt: 二十 hai mươi, 三十八 ba mươi tám. Nói tuổi: 我二十岁, không cần 是. Hỏi trẻ em dùng 几岁 (mấy tuổi).",
         "en": "Numbers combine like Vietnamese. Age: 我二十岁, no 是. Ask children with 几岁."

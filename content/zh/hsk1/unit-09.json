@@ -433,6 +433,7 @@
         "en": "Telling the time: 点, 分, 半"
       },
       "pattern": "số + 点 (+ số + 分 / 半) · 现在几点？",
+      "patternEn": "number + 点 (+ number + 分 / 半) · 现在几点？",
       "explain": {
         "vi": "Giờ + 点, phút + 分: 九点二十分 = chín giờ hai mươi. Rưỡi là 半: 三点半. Hỏi giờ: 现在几点？ Nói 2 giờ là 两点, không nói 二点.",
         "en": "Hour 点, minute 分, half 半. 2 o'clock is 两点."
@@ -499,6 +500,7 @@
         "en": "Dates and days of the week"
       },
       "pattern": "năm + 年 + tháng + 月 + ngày + 号 + 星期 + số · 星期天",
+      "patternEn": "year + 年 + month + 月 + day + 号 + 星期 + number · 星期天",
       "explain": {
         "vi": "Nói ngày theo thứ tự từ lớn đến nhỏ: 五月十号 = ngày 10 tháng 5. Thứ: 星期 + số, 星期一 là thứ Hai (lệch tiếng Việt một số), Chủ nhật là 星期天. Không cần 是: 今天星期三.",
         "en": "Big to small. 星期一 = Monday; 星期天 = Sunday. 是 is optional."
@@ -566,6 +568,7 @@
         "en": "When: 什么时候 · how long: 小时"
       },
       "pattern": "Chủ ngữ + 什么时候 + động từ？ · động từ + số + 个小时",
+      "patternEn": "Subject + 什么时候 + verb？ · verb + number + 个小时",
       "explain": {
         "vi": "什么时候 (khi nào) đứng TRƯỚC động từ như mọi từ chỉ thời gian. Còn khoảng thời gian (bao lâu) đứng SAU động từ: 学习两个小时 = học hai tiếng.",
         "en": "When-words go before the verb; durations go after it."

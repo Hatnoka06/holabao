@@ -749,6 +749,7 @@
         "en": "These, those, which: 这些, 那些, 哪些"
       },
       "pattern": "这 / 那 / 哪 + 些 + danh từ (không cần lượng từ) · 这里 / 那里 / 哪里",
+      "patternEn": "这 / 那 / 哪 + 些 + noun (no measure word needed) · 这里 / 那里 / 哪里",
       "explain": {
         "vi": "些 làm số nhiều cho 这, 那, 哪: 这些书 = những quyển sách này. Có 些 rồi thì không cần thêm lượng từ. 这里, 那里, 哪里 giống 这儿, 那儿, 哪儿.",
         "en": "些 makes 这/那/哪 plural; no measure word needed."
@@ -816,6 +817,7 @@
         "en": "Measure words: 本, 只, 个, 杯"
       },
       "pattern": "số + 本 + sách · số + 只 + con vật · số + 个 + người, đồ vật · số + 杯 + đồ uống",
+      "patternEn": "number + 本 + book · number + 只 + animal · number + 个 + people, things · number + 杯 + drink",
       "explain": {
         "vi": "Mỗi loại đồ có lượng từ riêng, giống tiếng Việt \"quyển\", \"con\", \"cái\", \"cốc\". 本 cho sách, vở; 只 cho con vật nhỏ; 个 dùng chung khi không chắc.",
         "en": "Each noun has its measure word; 个 is the safe default."
@@ -883,6 +885,7 @@
         "en": "Some: 有的, 有些, 一些"
       },
       "pattern": "有的 / 有些 + danh từ + động từ · 一些 + danh từ",
+      "patternEn": "有的 / 有些 + noun + verb · 一些 + noun",
       "explain": {
         "vi": "有的 và 有些 đứng đầu câu: \"có người, có cái\": 有的同学喜欢唱歌 = có bạn thích hát. 一些 (một ít, một số) đứng trước danh từ ở vị trí tân ngữ: 买一些水果.",
         "en": "有的/有些 start the sentence; 一些 before an object."
