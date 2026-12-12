@@ -63,3 +63,26 @@ test('ngữ pháp: chữ ngoài cấp, thiếu pinyin, đáp án sai đều bị
   expect(errors(withGrammar(point(order, [{ text: '你好', vi: 'a', en: 'a' }])))).toContain('thiếu pinyin')
   expect(errors(withGrammar(point({ type: 'cloze', before: '', after: '', answer: '好', options: ['你', '你好'], vi: 'a', en: 'a' })))).toContain('đáp án')
 })
+
+// Bản tiếng Anh của công thức và tiêu đề bảng (OPEN_QUESTIONS 26)
+const point = (extra: object) => ({
+  id: 'es.a1.g.x', title: { vi: 'A', en: 'A' }, pattern: 'ser + quốc tịch', explain: { vi: 'a', en: 'a' },
+  examples: [{ text: 'Soy de Vietnam.', vi: 'Tôi đến từ Việt Nam.', en: 'I am from Vietnam.' }],
+  exercises: [{ type: 'order', text: 'Soy de Vietnam.', vi: 'Tôi đến từ Việt Nam.', en: 'I am from Vietnam.' }],
+  needsReview: true, ...extra,
+})
+const withGrammar = (g: object): SourceFile => {
+  const file = unit('es', [esWord])
+  return { ...file, data: { ...(file.data as object), grammar: [g] } }
+}
+test('patternEn và headEn hợp lệ thì không lỗi', () => {
+  const ok = point({ patternEn: 'ser + nationality', sections: [{ heading: { vi: 'a', en: 'a' }, body: { vi: 'a', en: 'a' }, table: { head: ['Ngôi', 'ser'], headEn: ['Person', 'ser'], rows: [['yo', 'soy']] } }] })
+  expect(errors(withGrammar(ok))).toBe('')
+})
+test('headEn phải có cùng số cột với head', () => {
+  const bad = point({ sections: [{ heading: { vi: 'a', en: 'a' }, body: { vi: 'a', en: 'a' }, table: { head: ['Ngôi', 'ser'], headEn: ['Person'], rows: [['yo', 'soy']] } }] })
+  expect(errors(withGrammar(bad))).toContain('headEn')
+})
+test('patternEn không được còn chữ tiếng Việt', () => {
+  expect(errors(withGrammar(point({ patternEn: 'ser + quốc tịch' })))).toContain('patternEn')
+})

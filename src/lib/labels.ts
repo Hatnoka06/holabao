@@ -34,6 +34,16 @@ const TERMS: [string, string][] = [
   ['Câu hỏi', 'Question'],
 ]
 
+/** Công thức hiển thị: giao diện tiếng Anh dùng patternEn của giáo trình nếu có, không thì tự dịch (dịch được trọn câu mới dùng) */
+export function formulaFor(point: { pattern: string; patternEn?: string }, lang: Lang): string {
+  return lang === 'en' && point.patternEn ? point.patternEn : localizeFormula(point.pattern, lang)
+}
+
+/** Tiêu đề cột: giao diện tiếng Anh dùng headEn của giáo trình nếu có */
+export function headLabel(table: { head: string[]; headEn?: string[] }, i: number, lang: Lang): string {
+  return lang === 'en' && table.headEn?.[i] ? table.headEn[i] : pickSlash(table.head[i], lang)
+}
+
 /**
  * Công thức theo ngôn ngữ app; tiếng Việt giữ nguyên.
  * Chỉ dùng bản dịch khi dịch được trọn câu: dịch dở sẽ trộn hai thứ tiếng, khó đọc hơn để nguyên.

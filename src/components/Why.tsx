@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 import type { Entry } from '../content'
 import type { GrammarPoint } from '../content/schema'
 import { useSettings } from '../settings'
+import { formulaFor } from '../lib/labels'
 import Pinyin from './Pinyin'
 import { GenderNote, htmlLang, useMeaning } from './WordCard'
 
@@ -160,7 +161,7 @@ function Rule({ point }: { point: GrammarPoint }) {
   return (
     <div className="flex flex-col gap-1 rounded-xl bg-accent/10 px-3 py-2 text-sm">
       <p><b>{point.title[lang]}</b></p>
-      <p className="font-bold">{point.pattern}</p>
+      <p className="font-bold">{formulaFor(point, lang)}</p>
       <p>{first.trim()}</p>
     </div>
   )

@@ -1,3 +1,4 @@
+import { hasVietnamese } from '../lib/labels'
 import { z } from 'zod'
 
 const text = z.string().trim().min(1)
@@ -62,15 +63,22 @@ const exercise = z.discriminatedUnion('type', [
     .refine((e) => e.options.includes(e.answer), { message: 'đáp án không nằm trong lựa chọn', path: ['options'] }),
   z.object({ type: z.literal('order'), text, vi: text, en: text }),
 ])
+// Bản tiếng Anh của công thức, tiêu đề bảng: không được còn chữ tiếng Việt
+const english = text.refine((s) => !hasVietnamese(s), { message: 'bản tiếng Anh còn chữ tiếng Việt' })
 // Một mục trong bài ngữ pháp: tiêu đề, lời giảng, bảng (nếu cần), ví dụ riêng của mục
 const grammarSection = z.object({
   heading: both,
   body: both,
-  table: z.object({ head: z.array(z.string()).min(2), rows: z.array(z.array(z.string())).min(1) }).optional(),
+  // headEn: tiêu đề cột tiếng Anh (cùng số cột với head), dùng khi giao diện là tiếng Anh
+  table: z.object({ head: z.array(z.string()).min(2), headEn: z.array(english).optional(), rows: z.array(z.array(z.string())).min(1) })
+    .refine((t) => !t.headEn || t.headEn.length === t.head.length, { message: 'headEn phải có cùng số cột với head', path: ['headEn'] })
+    .optional(),
   examples: z.array(sentence).optional(),
 })
 export const grammarPoint = z.object({
   id: z.string().regex(/^[a-z0-9.-]+$/), title: both, pattern: text, explain: both,
+  // Công thức tiếng Anh, dùng khi giao diện là tiếng Anh (pattern có chữ tiếng Việt)
+  patternEn: english.optional(),
   examples: z.array(sentence).min(1), exercises: z.array(exercise).min(1), needsReview: z.boolean(),
   sections: z.array(grammarSection).optional(),
   // Lỗi hay gặp: câu sai, câu đúng, vì sao

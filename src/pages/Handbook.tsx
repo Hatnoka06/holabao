@@ -64,7 +64,7 @@ export default function Handbook() {
           const list = own.filter((u) => levelOf(u) === level)
           const rows = list.flatMap((u) =>
             u.grammar
-              .filter((p) => !q || fold(`${p.title.vi} ${p.title.en} ${p.pattern}`).includes(q))
+              .filter((p) => !q || fold(`${p.title.vi} ${p.title.en} ${p.pattern} ${p.patternEn ?? ''}`).includes(q))
               .map((p) => ({ u, p })),
           )
           if (q && rows.length === 0) return null

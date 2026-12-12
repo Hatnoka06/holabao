@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { hasVietnamese, localizeFormula, pickSlash } from './labels'
+import { formulaFor, hasVietnamese, headLabel, localizeFormula, pickSlash } from './labels'
 
 test('tiêu đề "vi / en" hiện theo ngôn ngữ app', () => {
   expect(pickSlash('Ngôi / Person', 'en')).toBe('Person')
@@ -27,4 +27,17 @@ test('nhận ra chữ tiếng Việt, không nhầm pinyin hay tiếng Tây Ban 
   expect(hasVietnamese('đi')).toBe(true)
   expect(hasVietnamese('nǐ hǎo, mà, lǜ')).toBe(false)
   expect(hasVietnamese('español, mañana, ¿qué?')).toBe(false)
+})
+
+test('công thức: giao diện tiếng Anh dùng patternEn nếu có, không thì tự dịch', () => {
+  expect(formulaFor({ pattern: 'ser + quốc tịch', patternEn: 'ser + nationality' }, 'en')).toBe('ser + nationality')
+  expect(formulaFor({ pattern: 'ser + quốc tịch', patternEn: 'ser + nationality' }, 'vi')).toBe('ser + quốc tịch')
+  expect(formulaFor({ pattern: 'Chủ ngữ + 是 + Danh từ' }, 'en')).toBe('Subject + 是 + Noun')
+})
+
+test('tiêu đề bảng: giao diện tiếng Anh dùng headEn nếu có', () => {
+  const table = { head: ['Danh từ kết thúc bằng', 'Ví dụ'], headEn: ['Noun ending', 'Example'] }
+  expect(headLabel(table, 0, 'en')).toBe('Noun ending')
+  expect(headLabel(table, 1, 'vi')).toBe('Ví dụ')
+  expect(headLabel({ head: ['Ngôi / Person'] }, 0, 'en')).toBe('Person')
 })

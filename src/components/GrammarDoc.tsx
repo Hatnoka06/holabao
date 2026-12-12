@@ -1,4 +1,4 @@
-import { hasVietnamese, localizeFormula, pickSlash } from '../lib/labels'
+import { formulaFor, hasVietnamese, headLabel } from '../lib/labels'
 import type { GrammarPoint } from '../content/schema'
 import { useSettings } from '../settings'
 import Sentence from './Sentence'
@@ -19,7 +19,7 @@ export default function GrammarDoc({ point, lang, number }: { point: GrammarPoin
         </h2>
         <div className="rounded-2xl border-2 border-accent/60 bg-accent/10 px-4 py-3">
           <p className="text-base font-bold text-text-muted">{t('gFormula')}</p>
-          <p lang={htmlLang(lang)} className="font-bold" {...untranslated(localizeFormula(point.pattern, ui), ui)}>{localizeFormula(point.pattern, ui)}</p>
+          <p lang={htmlLang(lang)} className="font-bold" {...untranslated(formulaFor(point, ui), ui)}>{formulaFor(point, ui)}</p>
         </div>
         <p>{point.explain[ui]}</p>
       </header>
@@ -113,13 +113,13 @@ function Body({ text }: { text: string }) {
 }
 
 /** Bảng trong bài ngữ pháp. Cột "Nghĩa" (chỉ có tiếng Việt) ẩn khi app là tiếng Anh vì giáo trình chưa có nghĩa tiếng Anh cho cột này */
-function GrammarTable({ table, ui }: { table: { head: string[]; rows: string[][] }; ui: 'vi' | 'en' }) {
+function GrammarTable({ table, ui }: { table: { head: string[]; headEn?: string[]; rows: string[][] }; ui: 'vi' | 'en' }) {
   const shown = table.head.map((h, i) => ({ h, i })).filter(({ h }) => ui === 'vi' || !/Nghĩa/.test(h))
   return (
     <div className="-mx-1 overflow-x-auto px-1">
       <table className="w-full border-collapse text-left text-sm [overflow-wrap:break-word]">
         <thead>
-          <tr>{shown.map(({ h, i }) => <th key={i} className="border-b-2 border-line px-2 py-1.5 font-bold" {...untranslated(pickSlash(h, ui), ui)}>{pickSlash(h, ui)}</th>)}</tr>
+          <tr>{shown.map(({ i }) => <th key={i} className="border-b-2 border-line px-2 py-1.5 font-bold" {...untranslated(headLabel(table, i, ui), ui)}>{headLabel(table, i, ui)}</th>)}</tr>
         </thead>
         <tbody>
           {table.rows.map((row, r) => (

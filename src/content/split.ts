@@ -25,7 +25,7 @@ export function splitUnit(unit: Json): { core: Json; detail: Detail } {
       return { ...rest, examples: [] }
     }),
     // Giữ tên và công thức để đếm và hiện danh sách; nội dung về sau
-    grammar: grammar.map((g) => ({ id: g.id, title: g.title, pattern: g.pattern, explain: { vi: '', en: '' }, examples: [], exercises: [], needsReview: g.needsReview })),
+    grammar: grammar.map((g) => ({ id: g.id, title: g.title, pattern: g.pattern, ...(g.patternEn ? { patternEn: g.patternEn } : {}), explain: { vi: '', en: '' }, examples: [], exercises: [], needsReview: g.needsReview })),
     readings: readings.map((r) => ({ id: r.id, title: r.title, lines: [], questions: [], needsReview: r.needsReview })),
   }
   return { core, detail }
