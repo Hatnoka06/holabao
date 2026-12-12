@@ -69,6 +69,8 @@ export default function Roadmap({ detail }: { detail?: boolean }) {
                 </span>
               </>
             }>
+              {/* Câu giải thích khóa chỉ hiện một lần cho cả cấp, không lặp trên từng Unit */}
+              {step.own.some((u, i) => i > 0 && !unlocked.has(u.id)) && <p className="px-1 pt-2 text-xs text-text-muted">{t('lockedHelp')}</p>}
               {step.own.map((unit) => (
                 <UnitRow key={unit.id} unit={unit} done={counts.get(unit.id) ?? 0} detail={detail} current={unit.id === current?.id} open={unlocked.has(unit.id)} passed={passed.has(unit.id)} />
               ))}
@@ -117,7 +119,7 @@ function UnitRow({ unit, done, detail, current, open, passed }: { unit: Unit; do
       <span className="min-w-0 flex-1">
         <span className="block leading-tight font-extrabold">{unit.title[lang]}</span>
         {passed && <span className="mt-1 inline-block rounded-button bg-correct/25 px-2 py-0.5 text-xs font-bold">{t('testDone')}</span>}
-        {open ? <Progress done={done} total={unit.words.length} /> : <span className="text-xs">{t(first ? (unit.lang === 'zh' ? 'introNeeded' : 'introNeededEs') : 'lockedHelp')}</span>}
+        {open ? <Progress done={done} total={unit.words.length} /> : first && <span className="text-xs">{t(unit.lang === 'zh' ? 'introNeeded' : 'introNeededEs')}</span>}
       </span>
       {open ? <Chevron /> : <Lock />}
     </>
