@@ -1462,6 +1462,7 @@
         "en": "Gender and articles"
       },
       "pattern": "el / un + giống đực · la / una + giống cái",
+      "patternEn": "el / un + masculine · la / una + feminine",
       "explain": {
         "vi": "Mọi danh từ tiếng Tây Ban Nha đều có giống: giống đực (masculino) hoặc giống cái (femenino), kể cả đồ vật như cái bàn, quyển sách. Giống quyết định mạo từ (el/la, un/una) và đuôi của tính từ đi kèm. Bài này chỉ cách đoán giống qua đuôi từ, các ngoại lệ hay gặp, và cách nói về người nam, người nữ.",
         "en": "Every Spanish noun has a gender, masculine or feminine, even objects like a table or a book. Gender decides the article (el/la, un/una) and the ending of adjectives. This lesson shows how to guess gender from the ending, the common exceptions, and how to talk about men and women."
@@ -1680,6 +1681,11 @@
               "Nam / Male",
               "Nữ / Female",
               "Kiểu"
+            ],
+            "headEn": [
+              "Male",
+              "Female",
+              "Pattern"
             ],
             "rows": [
               [

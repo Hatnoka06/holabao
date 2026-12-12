@@ -1004,6 +1004,7 @@
         "en": "Nationalities: masculine and feminine"
       },
       "pattern": "ser + quốc tịch: español / española · chino / china · vietnamita (chung)",
+      "patternEn": "ser + nationality: español / española · chino / china · vietnamita (both genders)",
       "explain": {
         "vi": "Quốc tịch là tính từ nên đổi theo người: nam dùng đuôi -o hoặc phụ âm, nữ đổi -o thành -a hoặc thêm -a. Từ tận cùng -a, -e như vietnamita giữ nguyên. Viết thường, không viết hoa như tiếng Việt.",
         "en": "Nationalities agree with the person: -o or consonant for men, -a for women. Words ending in -a or -e stay the same. Not capitalised."
@@ -1074,6 +1075,12 @@
               "Nam",
               "Nữ",
               "Số nhiều"
+            ],
+            "headEn": [
+              "Pattern",
+              "Male",
+              "Female",
+              "Plural"
             ],
             "rows": [
               [
@@ -1330,6 +1337,7 @@
         "en": "Age with tener"
       },
       "pattern": "¿Cuántos años tienes? → Tengo + số + años.",
+      "patternEn": "¿Cuántos años tienes? → Tengo + number + años.",
       "explain": {
         "vi": "Tiếng Tây Ban Nha nói tuổi bằng \"có bao nhiêu năm\": tener + số + años. Không dùng ser như tiếng Việt \"tôi là 20 tuổi\".",
         "en": "Spanish says how many years you have: tener + number + años."
@@ -1401,6 +1409,11 @@
               "Ngôi",
               "tener",
               "Ví dụ"
+            ],
+            "headEn": [
+              "Person",
+              "tener",
+              "Example"
             ],
             "rows": [
               [
@@ -1535,6 +1548,11 @@
               "Từ",
               "Nghĩa",
               "Ví dụ"
+            ],
+            "headEn": [
+              "Word",
+              "Meaning",
+              "Example"
             ],
             "rows": [
               [

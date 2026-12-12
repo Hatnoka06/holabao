@@ -972,6 +972,7 @@
         "en": "hay or está?"
       },
       "pattern": "hay + un / una / số + danh từ (có cái gì) · el / la + danh từ + está (cái đó ở đâu)",
+      "patternEn": "hay + un / una / number + noun (there is) · el / la + noun + está (where it is)",
       "explain": {
         "vi": "Hỏi CÓ hay không có, dùng hay với un, una hoặc số: hay un banco. Hỏi một nơi CỤ THỂ đang ở đâu, dùng estar với el, la: el banco está cerca. Số nhiều: los bancos están...",
         "en": "hay + un/una for existence; el/la + estar for the location of something specific."
@@ -1066,6 +1067,11 @@
               "hay",
               "estar"
             ],
+            "headEn": [
+              "",
+              "hay",
+              "estar"
+            ],
             "rows": [
               [
                 "Đi với",
@@ -1116,6 +1122,7 @@
         "en": "ir a + place: al and del"
       },
       "pattern": "voy / vas / va + a + nơi · a + el = al · de + el = del",
+      "patternEn": "voy / vas / va + a + place · a + el = al · de + el = del",
       "explain": {
         "vi": "Đi đâu thì nói ir a + nơi chốn. Khi a hoặc de đứng trước el, bắt buộc viết gộp: a el thành al, de el thành del. Với la thì giữ nguyên: a la escuela.",
         "en": "a + el = al, de + el = del. a la / de la stay separate."
@@ -1200,6 +1207,11 @@
               "Ngôi",
               "ir",
               "Ví dụ"
+            ],
+            "headEn": [
+              "Person",
+              "ir",
+              "Example"
             ],
             "rows": [
               [
@@ -1355,6 +1367,11 @@
               "Cụm",
               "Nghĩa",
               "Ví dụ"
+            ],
+            "headEn": [
+              "Phrase",
+              "Meaning",
+              "Example"
             ],
             "rows": [
               [

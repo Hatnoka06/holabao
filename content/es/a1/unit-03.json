@@ -938,6 +938,7 @@
         "en": "Possessives: mi, tu, su"
       },
       "pattern": "mi / tu / su + danh từ · mis / tus / sus + danh từ số nhiều",
+      "patternEn": "mi / tu / su + noun · mis / tus / sus + plural noun",
       "explain": {
         "vi": "Tiếng Việt nói \"mẹ tôi\", tiếng Tây Ban Nha đặt \"của tôi\" lên TRƯỚC: mi madre. Danh từ số nhiều thì thêm -s: mis padres. su dùng cho anh ấy, cô ấy, họ và cả \"ngài\".",
         "en": "Possessives go before the noun and add -s for plurals. su covers his, her, their and formal your."
@@ -1009,6 +1010,12 @@
               "1 vật",
               "nhiều vật",
               "Ví dụ"
+            ],
+            "headEn": [
+              "Owner",
+              "1 thing",
+              "several things",
+              "Example"
             ],
             "rows": [
               [
@@ -1109,6 +1116,7 @@
         "en": "hay: there is / there are"
       },
       "pattern": "hay + số / un, una + danh từ · ¿Cuántos ... hay?",
+      "patternEn": "hay + number / un, una + noun · ¿Cuántos ... hay?",
       "explain": {
         "vi": "hay nghĩa là \"có\" theo kiểu tồn tại: ở đâu đó có cái gì. Không đổi dạng, số ít hay số nhiều đều là hay. Muốn nói \"tôi có\" (sở hữu) thì dùng tener.",
         "en": "hay means \"there is/are\" and never changes. For possession use tener."
@@ -1226,6 +1234,7 @@
         "en": "Plural nouns"
       },
       "pattern": "nguyên âm + s: hermano → hermanos · phụ âm + es: profesor → profesores",
+      "patternEn": "vowel + s: hermano → hermanos · consonant + es: profesor → profesores",
       "explain": {
         "vi": "Từ kết thúc bằng nguyên âm thêm -s, bằng phụ âm thêm -es. Mạo từ cũng đổi: el → los, la → las. Nhóm có cả nam và nữ dùng dạng giống đực: los padres là bố mẹ, los hermanos là anh chị em.",
         "en": "Add -s after a vowel, -es after a consonant. Mixed groups take the masculine form."
@@ -1295,6 +1304,11 @@
               "Danh từ kết thúc bằng",
               "Cách làm",
               "Ví dụ"
+            ],
+            "headEn": [
+              "Noun ends in",
+              "What to do",
+              "Example"
             ],
             "rows": [
               [

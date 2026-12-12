@@ -1155,6 +1155,7 @@
         "en": "llueve, nieva, está nublado"
       },
       "pattern": "llueve / nieva (thời tiết là động từ) · está + nublado · estamos a + số + grados",
+      "patternEn": "llueve / nieva (weather is a verb) · está + nublado · estamos a + number + grados",
       "explain": {
         "vi": "Mưa và tuyết là động từ riêng: llueve (trời mưa), nieva (có tuyết), không dùng hace. Trời nhiều mây dùng estar: está nublado. Nhiệt độ: estamos a 30 grados.",
         "en": "llueve / nieva are verbs; está nublado; estamos a ... grados."
@@ -1232,6 +1233,11 @@
               "Ví dụ",
               "Nghĩa"
             ],
+            "headEn": [
+              "Pattern",
+              "Example",
+              "Meaning"
+            ],
             "rows": [
               [
                 "está + tính từ",
@@ -1291,6 +1297,7 @@
         "en": "Seasons and reasons: en verano, porque"
       },
       "pattern": "en + mùa (không mạo từ) · ... porque ... · Creo que ...",
+      "patternEn": "en + season (no article) · ... porque ... · Creo que ...",
       "explain": {
         "vi": "Nói \"vào mùa ...\" dùng en + mùa: en verano. Giải thích lý do bằng porque (vì). Nêu ý kiến bằng creo que (tôi nghĩ rằng).",
         "en": "en + season; porque for reasons; creo que for opinions."

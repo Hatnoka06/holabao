@@ -86,3 +86,7 @@ test('headEn phải có cùng số cột với head', () => {
 test('patternEn không được còn chữ tiếng Việt', () => {
   expect(errors(withGrammar(point({ patternEn: 'ser + quốc tịch' })))).toContain('patternEn')
 })
+test('headEn cho phép ô tiêu đề góc để trống giống head', () => {
+  const ok = point({ sections: [{ heading: { vi: 'a', en: 'a' }, body: { vi: 'a', en: 'a' }, table: { head: ['', 'hay'], headEn: ['', 'hay'], rows: [['Đi với', 'un']] } }] })
+  expect(errors(withGrammar(ok))).toBe('')
+})

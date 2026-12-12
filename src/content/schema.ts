@@ -70,7 +70,7 @@ const grammarSection = z.object({
   heading: both,
   body: both,
   // headEn: tiêu đề cột tiếng Anh (cùng số cột với head), dùng khi giao diện là tiếng Anh
-  table: z.object({ head: z.array(z.string()).min(2), headEn: z.array(english).optional(), rows: z.array(z.array(z.string())).min(1) })
+  table: z.object({ head: z.array(z.string()).min(2), headEn: z.array(z.string().refine((s) => !hasVietnamese(s), { message: 'bản tiếng Anh còn chữ tiếng Việt' })).optional(), rows: z.array(z.array(z.string())).min(1) })
     .refine((t) => !t.headEn || t.headEn.length === t.head.length, { message: 'headEn phải có cùng số cột với head', path: ['headEn'] })
     .optional(),
   examples: z.array(sentence).optional(),

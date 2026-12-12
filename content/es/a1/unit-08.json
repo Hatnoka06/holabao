@@ -1027,6 +1027,7 @@
         "en": "Asking prices: ¿Cuánto cuesta?"
       },
       "pattern": "¿Cuánto cuesta + một món? · ¿Cuánto cuestan + nhiều món? → Cuesta(n) + số + euros",
+      "patternEn": "¿Cuánto cuesta + one item? · ¿Cuánto cuestan + several items? → Cuesta(n) + number + euros",
       "explain": {
         "vi": "Một món dùng cuesta, nhiều món (giày, quần) dùng cuestan. Trả lời cũng vậy. Khi tính tiền cả hóa đơn, hỏi ngắn: ¿Cuánto es?",
         "en": "cuesta for one item, cuestan for several. ¿Cuánto es? for the total."
@@ -1096,6 +1097,10 @@
               "Hỏi",
               "Đáp"
             ],
+            "headEn": [
+              "Question",
+              "Answer"
+            ],
             "rows": [
               [
                 "¿Cuánto cuesta esta camisa?",
@@ -1153,6 +1158,7 @@
         "en": "This: este, esta, estos, estas"
       },
       "pattern": "este + giống đực · esta + giống cái · estos / estas + số nhiều",
+      "patternEn": "este + masculine · esta + feminine · estos / estas + plural",
       "explain": {
         "vi": "este, esta (này) đứng trước danh từ và đổi theo giống, số giống tính từ: este pantalón, esta camisa, estos zapatos.",
         "en": "Demonstratives agree with the noun."
@@ -1226,6 +1232,13 @@
               "đực nhiều",
               "cái nhiều"
             ],
+            "headEn": [
+              "",
+              "masc. sing.",
+              "fem. sing.",
+              "masc. pl.",
+              "fem. pl."
+            ],
             "rows": [
               [
                 "này (gần tôi)",
@@ -1292,6 +1305,7 @@
         "en": "Colours and numbers to 100"
       },
       "pattern": "danh từ + màu (đổi giống, số) · 20 veinte · 30 treinta · 31 treinta y uno · 100 cien",
+      "patternEn": "noun + colour (agrees in gender, number) · 20 veinte · 30 treinta · 31 treinta y uno · 100 cien",
       "explain": {
         "vi": "Màu là tính từ, đứng sau danh từ và đổi theo: camisa roja, zapatos rojos. azul, verde không đổi giống. Số từ 31 trở đi nối hàng chục với hàng đơn vị bằng y.",
         "en": "Colours follow and agree. From 31, tens + y + units."
@@ -1362,6 +1376,12 @@
               "đực",
               "cái",
               "số nhiều"
+            ],
+            "headEn": [
+              "Pattern",
+              "masculine",
+              "feminine",
+              "plural"
             ],
             "rows": [
               [

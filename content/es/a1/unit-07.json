@@ -1031,6 +1031,7 @@
         "en": "querer + noun / + infinitive"
       },
       "pattern": "quiero / quieres / quiere + danh từ · + động từ nguyên mẫu",
+      "patternEn": "quiero / quieres / quiere + noun · + infinitive",
       "explain": {
         "vi": "querer đổi e thành ie (quiero, quieres...), trừ nosotros và vosotros. Sau querer có thể là món đồ (quiero un café) hoặc một động từ chưa chia (quiero comer).",
         "en": "querer: e → ie. Follow with a noun or an infinitive."
@@ -1243,6 +1244,11 @@
               "Nghĩa",
               "Mức lịch sự"
             ],
+            "headEn": [
+              "Sentence",
+              "Meaning",
+              "Politeness"
+            ],
             "rows": [
               [
                 "Quisiera un café.",
@@ -1317,6 +1323,7 @@
         "en": "Indefinite articles: un, una"
       },
       "pattern": "un + danh từ giống đực · una + danh từ giống cái · unos / unas (vài)",
+      "patternEn": "un + masculine noun · una + feminine noun · unos / unas (some)",
       "explain": {
         "vi": "un, una nghĩa là \"một\" khi nói lần đầu: un café, una manzana. Lần sau nói lại thì dùng el, la: el café está rico. Số nhiều unos, unas nghĩa là \"vài\".",
         "en": "un/una introduce something; el/la for something already known."
@@ -1386,6 +1393,11 @@
               "",
               "giống đực",
               "giống cái"
+            ],
+            "headEn": [
+              "",
+              "masculine",
+              "feminine"
             ],
             "rows": [
               [

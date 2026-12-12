@@ -1001,6 +1001,7 @@
         "en": "Telling the time"
       },
       "pattern": "Es la una · Son las + số · y cuarto / y media / menos cuarto",
+      "patternEn": "Es la una · Son las + number · y cuarto / y media / menos cuarto",
       "explain": {
         "vi": "1 giờ dùng es la una; từ 2 giờ trở đi dùng son las + số (vì là nhiều giờ). Phút sau giờ thêm y + phút, trước giờ thì menos: las tres menos diez = ba giờ kém mười.",
         "en": "Es la una; son las + number. y for past, menos for to."
@@ -1082,6 +1083,10 @@
               "Giờ",
               "Cách nói"
             ],
+            "headEn": [
+              "Time",
+              "How to say it"
+            ],
             "rows": [
               [
                 "1:00",
@@ -1155,6 +1160,7 @@
         "en": "At what time: a la una, a las ..."
       },
       "pattern": "¿A qué hora + động từ? → a la una / a las + số",
+      "patternEn": "¿A qué hora + verb? → a la una / a las + number",
       "explain": {
         "vi": "Nói việc xảy ra lúc mấy giờ thì thêm a: a las ocho = lúc tám giờ. Câu hỏi: ¿A qué hora ...? Phân biệt: Son las ocho (bây giờ là 8 giờ) và a las ocho (lúc 8 giờ).",
         "en": "a las + time for \"at\". Son las = it is."
@@ -1286,6 +1292,7 @@
         "en": "Days: el lunes / los lunes"
       },
       "pattern": "el + thứ (một lần, gần nhất) · los + thứ (mỗi tuần) · Hoy es + thứ",
+      "patternEn": "el + day (once, the next one) · los + day (every week) · Hoy es + day",
       "explain": {
         "vi": "Không dùng giới từ trước thứ: el lunes = vào thứ Hai (tới). los lunes = thứ Hai nào cũng vậy. Nói hôm nay là thứ mấy thì không cần mạo từ: hoy es martes.",
         "en": "No preposition: el lunes (this Monday), los lunes (every Monday)."
@@ -1355,6 +1362,10 @@
             "head": [
               "Thứ",
               "Tiếng Tây Ban Nha"
+            ],
+            "headEn": [
+              "Day",
+              "Spanish"
             ],
             "rows": [
               [

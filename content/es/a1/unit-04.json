@@ -944,6 +944,7 @@
         "en": "Adjective agreement"
       },
       "pattern": "danh từ + tính từ · -o / -a / -os / -as · -e và phụ âm: chỉ thêm -s / -es",
+      "patternEn": "noun + adjective · -o / -a / -os / -as · -e and consonants: just add -s / -es",
       "explain": {
         "vi": "Tính từ thường đứng SAU danh từ như tiếng Việt (pelo largo = tóc dài) và đổi theo giống, số: alto, alta, altos, altas. Tính từ tận cùng -e hoặc phụ âm (inteligente, joven) giống nhau cho nam nữ, chỉ đổi số nhiều.",
         "en": "Adjectives follow the noun and agree in gender and number. -e and consonant endings only change for plural."
@@ -1038,6 +1039,13 @@
               "đực nhiều",
               "cái nhiều"
             ],
+            "headEn": [
+              "Adjective type",
+              "masc. sing.",
+              "fem. sing.",
+              "masc. pl.",
+              "fem. pl."
+            ],
             "rows": [
               [
                 "-o",
@@ -1111,6 +1119,7 @@
         "en": "ser or estar?"
       },
       "pattern": "ser + đặc điểm lâu dài (alto, simpático) · estar + trạng thái lúc này (cansado, contento)",
+      "patternEn": "ser + lasting trait (alto, simpático) · estar + current state (cansado, contento)",
       "explain": {
         "vi": "Cả hai đều là \"là, thì\". ser cho thứ khó thay đổi: ngoại hình, tính cách, quốc tịch, nghề. estar cho cảm giác, trạng thái lúc này và vị trí. Mẹo: hôm nay thấy thế nào thì dùng estar.",
         "en": "ser for lasting traits, estar for current states and location."
@@ -1288,6 +1297,7 @@
         "en": "Describing people: ¿Cómo es?"
       },
       "pattern": "¿Cómo es + người? → Es + tính từ. / Tiene el pelo + tính từ.",
+      "patternEn": "¿Cómo es + person? → Es + adjective. / Tiene el pelo + adjective.",
       "explain": {
         "vi": "Muốn biết một người trông thế nào, tính ra sao thì hỏi ¿Cómo es...? Trả lời bằng ser + tính từ, hoặc tener + el pelo, los ojos + tính từ.",
         "en": "Ask ¿Cómo es...? Answer with ser + adjective or tener + hair/eyes."
@@ -1368,6 +1378,10 @@
             "head": [
               "Cấu trúc",
               "Ví dụ"
+            ],
+            "headEn": [
+              "Structure",
+              "Example"
             ],
             "rows": [
               [
