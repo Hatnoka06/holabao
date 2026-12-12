@@ -2,6 +2,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router'
 import { Icon, Mascot, Scene } from '../components/Art'
 import Couple from '../components/Couple'
+import GoalBar from '../components/GoalBar'
 import { ReminderBanner } from '../components/Habits'
 import { readWeekGoal, weekGoalProgress } from '../lib/goals'
 import { streakScene } from '../lib/coupleScript'
@@ -168,9 +169,7 @@ export default function Today() {
             <h2 className="text-xl font-semibold">{t('todayPlan')}</h2>
             <span className="flex items-center gap-2 text-sm font-bold">
               <Icon name="daily-goal" size={32} />
-              <span className="h-2 w-24 overflow-hidden rounded-full bg-line" role="progressbar" aria-label={t('dailyGoal')} aria-valuemin={0} aria-valuemax={goal} aria-valuenow={Math.min(goal, minutes)}>
-                <span className="block h-full rounded-full bg-accent" style={{ width: `${Math.min(100, (minutes / goal) * 100)}%` }} />
-              </span>
+              <GoalBar label={t('dailyGoal')} now={Math.min(goal, minutes)} max={goal} percent={Math.min(100, (minutes / goal) * 100)} />
               <span className="num">{minutes}/{goal} {t('minutes')}</span>
               <span className="text-text-muted">· <span className="num">{plan.filter((i) => i.done).length}/{plan.length}</span> {t('planProgress')}</span>
             </span>
