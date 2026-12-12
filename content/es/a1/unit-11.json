@@ -1082,6 +1082,10 @@
               "Câu",
               "Nghĩa"
             ],
+            "headEn": [
+              "Sentence",
+              "Meaning"
+            ],
             "rows": [
               [
                 "Hace calor.",
@@ -1110,6 +1114,36 @@
               [
                 "¿Qué tiempo hace?",
                 "Thời tiết thế nào?"
+              ]
+            ],
+            "rowsEn": [
+              [
+                "Hace calor.",
+                "It's hot."
+              ],
+              [
+                "Hace frío.",
+                "It's cold."
+              ],
+              [
+                "Hace sol.",
+                "It's sunny."
+              ],
+              [
+                "Hace viento.",
+                "It's windy."
+              ],
+              [
+                "Hace buen tiempo.",
+                "The weather is nice."
+              ],
+              [
+                "Hace mal tiempo.",
+                "The weather is bad."
+              ],
+              [
+                "¿Qué tiempo hace?",
+                "What's the weather like?"
               ]
             ]
           }
@@ -1258,6 +1292,28 @@
                 "la temperatura es de…",
                 "La temperatura es de 15 grados.",
                 "Nhiệt độ là 15 độ."
+              ]
+            ],
+            "rowsEn": [
+              [
+                "está + adjective",
+                "Está nublado.",
+                "It's cloudy."
+              ],
+              [
+                "hay + noun",
+                "Hay niebla. Hay tormenta.",
+                "It's foggy. There's a storm."
+              ],
+              [
+                "estamos a + number + grados",
+                "Estamos a 30 grados.",
+                "It's 30 degrees."
+              ],
+              [
+                "la temperatura es de…",
+                "La temperatura es de 15 grados.",
+                "The temperature is 15 degrees."
               ]
             ]
           },

@@ -1087,6 +1087,11 @@
               "ser",
               "Nghĩa / Meaning"
             ],
+            "headEn": [
+              "Person",
+              "ser",
+              "Meaning"
+            ],
             "rows": [
               [
                 "yo",
@@ -1117,6 +1122,38 @@
                 "ellos / ellas / ustedes",
                 "son",
                 "họ, các ngài là"
+              ]
+            ],
+            "rowsEn": [
+              [
+                "yo",
+                "soy",
+                "I am"
+              ],
+              [
+                "tú",
+                "eres",
+                "you are (informal)"
+              ],
+              [
+                "él / ella / usted",
+                "es",
+                "he, she, you (formal) are"
+              ],
+              [
+                "nosotros / nosotras",
+                "somos",
+                "we are"
+              ],
+              [
+                "vosotros / vosotras",
+                "sois",
+                "you all are (Spain)"
+              ],
+              [
+                "ellos / ellas / ustedes",
+                "son",
+                "they, you all (formal) are"
               ]
             ]
           }
@@ -1535,6 +1572,11 @@
               "Giống đực / Masc.",
               "Giống cái / Fem."
             ],
+            "headEn": [
+              "",
+              "Masc.",
+              "Fem."
+            ],
             "rows": [
               [
                 "xác định, số ít (the)",
@@ -1553,6 +1595,28 @@
               ],
               [
                 "không xác định, số nhiều (some)",
+                "unos libros",
+                "unas mesas"
+              ]
+            ],
+            "rowsEn": [
+              [
+                "definite, singular (the)",
+                "el libro",
+                "la mesa"
+              ],
+              [
+                "definite, plural",
+                "los libros",
+                "las mesas"
+              ],
+              [
+                "indefinite (a)",
+                "un libro",
+                "una mesa"
+              ],
+              [
+                "indefinite, plural (some)",
                 "unos libros",
                 "unas mesas"
               ]
@@ -1590,6 +1654,11 @@
               "Đuôi / Ending",
               "Giống / Gender",
               "Ví dụ / Examples"
+            ],
+            "headEn": [
+              "Ending",
+              "Gender",
+              "Examples"
             ],
             "rows": [
               [
@@ -1630,6 +1699,48 @@
               [
                 "-ma (gốc Hy Lạp)",
                 "đực / masc.",
+                "el problema, el idioma, el clima"
+              ]
+            ],
+            "rowsEn": [
+              [
+                "-ción, -sión",
+                "cái / fem.",
+                "la canción, la habitación, la televisión"
+              ],
+              [
+                "-dad, -tad, -tud",
+                "cái / fem.",
+                "la ciudad, la universidad, la libertad"
+              ],
+              [
+                "-umbre",
+                "cái / fem.",
+                "la costumbre"
+              ],
+              [
+                "-sis, -itis",
+                "cái / fem.",
+                "la crisis"
+              ],
+              [
+                "-aje",
+                "masc.",
+                "el viaje, el equipaje"
+              ],
+              [
+                "-or",
+                "masc.",
+                "el ordenador, el color"
+              ],
+              [
+                "-ón, -án, -ín (not -ción)",
+                "masc.",
+                "el salón, el jardín"
+              ],
+              [
+                "-ma (Greek origin)",
+                "masc.",
                 "el problema, el idioma, el clima"
               ]
             ]
@@ -1708,6 +1819,28 @@
                 "la madre",
                 "từ khác"
               ]
+            ],
+            "rowsEn": [
+              [
+                "el amigo",
+                "la amiga",
+                "-o → -a"
+              ],
+              [
+                "el profesor",
+                "la profesora",
+                "+ -a"
+              ],
+              [
+                "el estudiante",
+                "la estudiante",
+                "only the article changes"
+              ],
+              [
+                "el padre",
+                "la madre",
+                "different word"
+              ]
             ]
           }
         },
@@ -1762,6 +1895,7 @@
         {
           "wrong": "la agua",
           "right": "el agua (nhưng: las aguas, el agua fría)",
+          "rightEn": "el agua (but: las aguas, el agua fría)",
           "why": {
             "vi": "Âm a nhấn ở đầu nên số ít dùng el; từ vẫn là giống cái.",
             "en": "Stressed initial a takes el in the singular; it stays feminine."
