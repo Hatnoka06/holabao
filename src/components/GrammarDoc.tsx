@@ -17,7 +17,7 @@ export default function GrammarDoc({ point, lang, number }: { point: GrammarPoin
           {point.title[ui]}
         </h2>
         <div className="rounded-2xl border-2 border-accent/60 bg-accent/10 px-4 py-3">
-          <p className="text-xs font-bold tracking-wide text-text-muted uppercase">{t('gFormula')}</p>
+          <p className="text-sm font-bold text-text-muted">{t('gFormula')}</p>
           <p lang={htmlLang(lang)} className="font-bold">{point.pattern}</p>
         </div>
         <p>{point.explain[ui]}</p>

@@ -28,7 +28,7 @@ export function EsPron({ text, small }: { text: string; small?: boolean }) {
   return (
     <span className={small ? 'text-sm text-text-muted' : 'text-lg text-text-muted'}>
       {!small && <>{t('esPronLabel')}: </>}
-      <span className="font-bold tracking-wide">[{esReading(text)}]</span>
+      <span className="font-bold">[{esReading(text)}]</span>
     </span>
   )
 }
