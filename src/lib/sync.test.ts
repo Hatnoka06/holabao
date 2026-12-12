@@ -57,3 +57,20 @@ test('bỏ yêu thích ở máy này thì máy kia cũng bỏ', async () => {
   await syncAll(remote, 'u1')
   expect(await db.favorites.count()).toBe(0)
 })
+
+test('số giây học lẻ (máy cũ đã lưu 99.71) vẫn đẩy lên được: máy chủ chỉ nhận số nguyên', async () => {
+  const { remote, table } = fakeServer()
+  const strict: Remote = {
+    ...remote,
+    upsert: async (name, rows, conflict) => {
+      for (const row of rows)
+        for (const [k, v] of Object.entries(row)) if (typeof v === 'number' && !Number.isInteger(v)) throw new Error(`${name}.${k} không phải số nguyên`)
+      await remote.upsert(name, rows, conflict)
+    },
+  }
+  await db.dailyLog.put({ date: '2026-12-05', seconds: 99.71, xp: 0, newEs: 0, newZh: 0, checkedIn: false, updated_at: at(8).getTime() })
+  await toggleFavorite('es.a1.hola', at(9))
+  await syncAll(strict, 'u1')
+  expect([...table('daily_log').values()][0].seconds).toBe(100)
+  expect(table('favorites').size).toBe(1)
+})

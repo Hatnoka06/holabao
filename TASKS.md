@@ -242,3 +242,6 @@ Không tick những mục dưới đây vì chưa làm thật; ghi rõ lý do đ
 - [x] Cách học, Luyện tập có điểm nhấn thay lưới ô bằng nhau (d9986ce)
 - [x] Hồ sơ: huy hiệu kế tiếp, lịch trống có Bao & Churro (b6ccd42)
 - [x] docs/anti-slop.md, docs/beauty-scorecard.md cập nhật
+
+## Sửa đồng bộ giữa các thiết bị (13/12/2026)
+- [x] Tiến độ không sang máy khác từ 05/12: số giây học lưu dạng số lẻ (99.71), cột trên Supabase là số nguyên nên máy chủ từ chối (400) và cả lần đồng bộ dừng ở bước đó. Giờ làm tròn trước khi gửi và khi cộng giờ học; thêm test máy chủ chỉ nhận số nguyên.

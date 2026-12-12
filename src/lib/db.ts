@@ -51,7 +51,7 @@ async function updateDay(change: (log: DailyLog) => void, goalMinutes: number, n
 }
 
 export const addStudyTime = (seconds: number, goalMinutes: number, now = new Date()) =>
-  updateDay((log) => void (log.seconds += seconds), goalMinutes, now)
+  updateDay((log) => void (log.seconds = Math.round(log.seconds + seconds)), goalMinutes, now)
 
 export async function recordAttempt(wordId: string, kind: string, correct: boolean, goalMinutes: number, review = false, now = new Date()) {
   await db.attempts.add({ wordId, kind, correct, review, at: now.getTime() })

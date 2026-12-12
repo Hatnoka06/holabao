@@ -44,7 +44,8 @@ async function syncDays(remote: Remote, user_id: string) {
   const { toLocal, toRemote } = mergeDays(await db.dailyLog.toArray(), theirs)
   await db.dailyLog.bulkPut(toLocal)
   await push(remote, 'daily_log', toRemote.map((r) => ({
-    user_id, date: r.date, seconds: r.seconds, xp: r.xp, new_es: r.newEs, new_zh: r.newZh,
+    // Cột trên máy chủ là số nguyên: số lẻ (99.71 giây) làm cả lần đồng bộ bị từ chối
+    user_id, date: r.date, seconds: Math.round(r.seconds), xp: Math.round(r.xp), new_es: Math.round(r.newEs), new_zh: Math.round(r.newZh),
     checked_in: r.checkedIn, updated_at: r.updated_at,
   })), 'user_id,date')
 }
