@@ -28,20 +28,28 @@ export default function Practice() {
   return (
     <div data-study={study}>
       <Page title={t('practice')} aside={<StudySwitch />}>
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          <Tile to="/review" icon="review" title={t('review')} note={t('reviewHelp')} badge={data.due} highlight={data.due > 0} />
-          <Tile to="/practice/quiz" icon="quiz" title={t('quickQuiz')} note={t('quickQuizHelp')} highlight={data.due === 0} />
-          <Tile to="/practice/quiz?mode=mistakes" icon="mistakes" title={t('mistakesQuiz')} note={t('mistakeBook')} badge={data.mistakes} />
-          <Tile to="/grammar" icon="grammar" title={t('gHandbook')} note={t('gHandbookNote')} />
+        {/* Một việc nên làm ngay đứng to (ôn thẻ đến hạn, không thì kiểm tra nhanh); các cách khác gọn bên dưới */}
+        <div className="grid gap-3 sm:grid-cols-3">
+          {[
+            <Tile key="review" to="/review" icon="review" title={t('review')} note={t('reviewHelp')} badge={data.due} lead={data.due > 0} />,
+            <Tile key="quiz" to="/practice/quiz" icon="quiz" title={t('quickQuiz')} note={t('quickQuizHelp')} lead={data.due === 0} />,
+            <Tile key="mistakes" to="/practice/quiz?mode=mistakes" icon="mistakes" title={t('mistakesQuiz')} note={t('mistakeBook')} badge={data.mistakes} />,
+            <Tile key="grammar" to="/grammar" icon="grammar" title={t('gHandbook')} note={t('gHandbookNote')} />,
+          ].sort((a, b) => Number(!!b.props.lead) - Number(!!a.props.lead))}
         </div>
         <h2 className="mt-2 text-xl font-semibold">{t('exam')}</h2>
         <p className="-mt-2 text-base text-text-muted">{t('examHelp')}</p>
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
           {levels.map((level) => {
             const result = exams?.get(`exam.${study}.${levelSlug(level)}`)
+            // Cấp đang học nổi lên; cấp chưa thi khác nằm nhẹ, không lặp sáu ô y hệt nhau
+            const mine = !!current && levelOf(current) === level
             return (
-              <Link key={level} to={`/exam/${study}/${levelSlug(level)}`} className="flex min-h-16 items-center justify-between gap-2 rounded-tile border-2 border-line bg-card px-4 py-3 hover:border-accent">
-                <span className="font-extrabold">{level}</span>
+              <Link key={level} to={`/exam/${study}/${levelSlug(level)}`} className={`flex items-center justify-between gap-2 rounded-tile border-2 px-4 hover:border-accent ${mine ? 'col-span-2 min-h-20 border-accent bg-accent/10 py-3 sm:col-span-1' : result ? 'min-h-16 border-line bg-card py-3' : 'min-h-12 border-dashed border-line py-2'}`}>
+                <span className="flex flex-col">
+                  <span className={`font-display font-extrabold ${mine ? 'text-2xl' : ''}`}>{level}</span>
+                  {mine && <span className="text-sm text-text-muted">{t('examYourLevel')}</span>}
+                </span>
                 <span className={`num text-sm font-bold ${result ? '' : 'text-text-muted'}`}>
                   {result ? `${result.best.total >= 60 ? '✓ ' : ''}${result.best.total}%` : t('examNone')}
                 </span>
@@ -79,12 +87,12 @@ export default function Practice() {
   )
 }
 
-function Tile({ to, icon, title, note, badge, highlight }: { to: string; icon: string; title: string; note: ReactNode; badge?: number; highlight?: boolean }) {
+function Tile({ to, icon, title, note, badge, lead }: { to: string; icon: string; title: string; note: ReactNode; badge?: number; lead?: boolean }) {
   return (
-    <Link to={to} className={`rise relative flex items-center gap-3 rounded-tile border-2 bg-card p-4 sm:flex-col sm:items-start ${highlight ? 'border-accent' : 'border-line'}`}>
-      <Icon name={icon} size={52} />
+    <Link to={to} data-lead={lead || undefined} className={`rise relative flex items-center gap-3 rounded-tile border-2 p-4 ${lead ? 'border-accent bg-accent/10 sm:col-span-3 sm:gap-5 sm:p-5' : 'border-line bg-card sm:flex-col sm:items-start'}`}>
+      <Icon name={icon} size={lead ? 72 : 44} />
       <span className="min-w-0 flex-1">
-        <span className="block font-extrabold">{title}</span>
+        <span className={`block font-extrabold ${lead ? 'text-xl sm:text-2xl' : ''}`}>{title}</span>
         <span className="block text-sm text-text-muted">{note}</span>
       </span>
       {!!badge && (

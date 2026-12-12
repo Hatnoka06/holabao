@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from 'react'
 import { Link, Navigate, useParams } from 'react-router'
-import { Mascot } from '../components/Art'
+import { Mascot, Scene } from '../components/Art'
 import { outline, primary } from '../components/button'
 import HanziPad, { HanziDemo } from '../components/HanziPad'
 import Loading from '../components/Loading'
@@ -71,20 +71,32 @@ function Finish({ id, done, check }: { id: string; done: boolean; check?: () => 
 
 function How({ done }: { done: boolean }) {
   const { lang } = useSettings()
+  const [lead, ...rest] = HOW_TO
   return (
     <>
-      <ol className="grid gap-3 sm:grid-cols-2">
-        {HOW_TO.map((step, i) => (
-          <li key={i} className="rise flex gap-3 rounded-card border border-line bg-card p-4">
-            <span className="num flex size-9 shrink-0 items-center justify-center rounded-full bg-accent font-bold text-on-accent">{i + 1}</span>
-            <span>
-              <span className="block font-extrabold">{step.title[lang]}</span>
-              <span className="block text-sm leading-relaxed text-text-muted">{step.body[lang]}</span>
-            </span>
-          </li>
-        ))}
-      </ol>
-      <Finish id="how" done={done} />
+      {/* Bước 1 là nhịp hằng ngày nên đứng riêng, có tranh; các bước sau là danh sách dọc, không xếp lưới ô bằng nhau */}
+      <div className="flex flex-col gap-4 lg:grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-start lg:gap-8">
+        <section className="rise flex flex-col gap-3 rounded-card border border-line bg-accent/10 p-5 lg:sticky lg:top-6">
+          <Scene name="read-together" size={220} />
+          <p className="num font-display text-5xl leading-none text-accent">1</p>
+          <h2 className="text-2xl font-extrabold">{lead.title[lang]}</h2>
+          <p className="leading-relaxed">{lead.body[lang]}</p>
+        </section>
+        <ol start={2} className="flex flex-col divide-y divide-line rounded-card border border-line bg-card px-5">
+          {rest.map((step, i) => (
+            <li key={i} className="flex gap-4 py-4">
+              <span className="num w-7 shrink-0 font-display text-2xl leading-tight text-text-muted">{i + 2}</span>
+              <span>
+                <span className="block text-lg font-extrabold">{step.title[lang]}</span>
+                <span className="block text-base leading-relaxed text-text-muted">{step.body[lang]}</span>
+              </span>
+            </li>
+          ))}
+        </ol>
+      </div>
+      <div className="lg:ml-auto lg:w-80">
+        <Finish id="how" done={done} />
+      </div>
     </>
   )
 }
