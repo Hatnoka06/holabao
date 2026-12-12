@@ -197,3 +197,21 @@
 - [x] Ba phông chữ Hán (~300 KB CSS) không còn chặn màn đầu; CSS chặn màn đầu từ 183 KB xuống 27 KB nén.
 - [x] Từ của ngày: thêm loại từ, giống đực/cái, pinyin cho câu ví dụ.
 - [x] Sửa trang trắng sau khi có bản mới: bản cũ trong bộ nhớ ngoại tuyến gọi tệp đã bị xoá. Giờ tệp tải hỏng hoặc 8 giây chưa vẽ gì thì tự tải lại một lần (index.html); lỗi khi đang chạy thì hiện thông báo kèm nút Tải lại (src/components/Crash.tsx).
+
+## Redesign toàn app (2026-12-13) — tiến độ
+Kế hoạch: `docs/superpowers/plans/2026-12-13-holabao-redesign.md`. Ảnh: `redesign-shots/before` (mốc), `redesign-shots/wip` (đang làm). Bị gitignore.
+- [x] T0 Đường nền: 180 test pass trước khi sửa; 121 ảnh mốc.
+- [x] Hôm nay (commit 79def6c): kế hoạch lên trước; 6 ô học chính + 3 hàng công cụ; cỡ chữ theo thang; test `Today.test.tsx`.
+- [x] Lộ trình (commit 48b53ca): câu khóa hiện một lần mỗi cấp; Unit khóa gọn; chỉ cấp đang học mở sẵn; test `Roadmap.test.tsx`. Ảnh 360px: 2844px → 2309px.
+- [x] Commit kế hoạch và .gitignore (57a9735).
+- [ ] Bài học: màn khóa (`Locked.tsx`: thứ tự bước, một nút chính), màn bài học đã mở (chưa khảo sát).
+- [ ] Luyện tập: nhóm "Theo Unit" theo cấp, thu gọn (`Practice.tsx`); trang hiện 13.860px ở 360px.
+- [ ] Ôn tập (`Review.tsx`), Từ điển (`Dictionary.tsx`), Hồ sơ (`Profile.tsx`), Cài đặt (`Settings.tsx`), thanh điều hướng (`Layout.tsx`).
+- [ ] Bỏ `uppercase` và `tracking-wide` trong `GrammarDoc.tsx` và `WordCard.tsx`.
+- [ ] Thang cỡ chữ: chữ thân 16px (SPEC mục 6), quyết định D1 trong kế hoạch.
+- [ ] 21st: 2 component (thanh tiến độ vòng, thẻ streak/mục tiêu tuần) — chưa cài.
+- [ ] GSAP: chuyển động có tôn trọng prefers-reduced-motion — chưa làm.
+- [ ] Nhắc học và mục tiêu tuần (TDD, Dexie offline) — chưa làm.
+- [ ] hairline cho trạng thái trống, humanizer cho chuỗi tiếng Anh, marketing microcopy — chưa làm.
+- [ ] Chụp `redesign-shots/after`, audit Hallmark/Unslop lần cuối, cập nhật CONTENT_STATUS.md và OPEN_QUESTIONS.md — chưa làm.
+Ghi chú: BRAND.md giữ nguyên font, icon, linh vật; màu có thể đổi trong tokens.json theo chỉ dẫn chủ dự án (21/12 mới nhất).
