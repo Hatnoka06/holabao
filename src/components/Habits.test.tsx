@@ -43,3 +43,13 @@ test('Hôm nay ghi tiến độ tuần theo mục tiêu đã chọn', async () =
   await open('/')
   expect(document.querySelector('b.num')?.textContent).toBe('0/3')
 })
+
+test('đang mở Cài đặt mà tài khoản gửi cài đặt về thì mục tiêu tuần và giờ nhắc hiện giá trị mới', async () => {
+  const { act } = await import('@testing-library/react')
+  const { applyPrefs } = await import('../lib/prefs')
+  await open('/settings')
+  expect((screen.getByRole('radio', { name: '5' }) as HTMLInputElement).checked).toBe(true)
+  act(() => applyPrefs({ 'holabao.weekGoal': '3', 'holabao.reminder': '07:30' }))
+  expect((screen.getByRole('radio', { name: '3' }) as HTMLInputElement).checked).toBe(true)
+  expect((screen.getByLabelText('Nhắc lúc') as HTMLInputElement).value).toBe('07:30')
+})

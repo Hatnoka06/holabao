@@ -1,7 +1,8 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Card } from './Page'
 import Choice from './Choice'
 import { WEEK_GOAL_CHOICES, markReminderShown, readReminder, readReminderShown, readWeekGoal, reminderDue, saveReminder, saveWeekGoal } from '../lib/goals'
+import { PREFS_EVENT } from '../lib/prefs'
 import { useSettings } from '../settings'
 
 /** Mục tiêu tuần và giờ nhắc học: lưu trên máy, dùng được khi mất mạng */
@@ -9,6 +10,15 @@ export default function Habits() {
   const { t } = useSettings()
   const [goal, setGoal] = useState(readWeekGoal)
   const [time, setTime] = useState<string | null>(readReminder)
+  // Đăng nhập xong, cài đặt của tài khoản ghi vào máy: đọc lại để không hiện giá trị cũ
+  useEffect(() => {
+    const reload = () => {
+      setGoal(readWeekGoal())
+      setTime(readReminder())
+    }
+    window.addEventListener(PREFS_EVENT, reload)
+    return () => window.removeEventListener(PREFS_EVENT, reload)
+  }, [])
   return (
     <Card>
       <div className="flex flex-col gap-5">
