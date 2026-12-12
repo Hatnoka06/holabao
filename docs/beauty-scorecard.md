@@ -49,3 +49,19 @@ Luyện tập, Sổ tay ngữ pháp: chấm C = 4 vì linh vật có ở trạng
 - Hallmark, Unslop: đã chạy chẩn đoán ở đầu đợt redesign; lần này áp phần hợp BRAND.md (bóng, thứ bậc, chuyển động ngắn).
 - GSAP: không dùng. Theo quyết định 13/12, thanh mục tiêu dùng CSS transition và đã gỡ gói `gsap`; các chuyển động ở đây đều là CSS dưới 400ms nên không cần tải thêm thư viện.
 - 21st: không cài component. Các phần cần có (thanh tiến độ, thẻ kết quả) dựng bằng token sẵn có để giữ đúng màu, font, bo góc của brand; thêm component ngoài sẽ mang theo kiểu dáng khác.
+
+## Đợt chống "AI làm" (13/12/2026)
+Chi tiết từng dấu hiệu, trang và cách sửa ở `docs/anti-slop.md`. Điểm thay đổi so với bảng trên (A bố cục, C linh vật / trạng thái trống, E chữ):
+
+| Màn | Trước → sau | Vì sao |
+|---|---|---|
+| Hôm nay | A 4 → 5 | Thẻ Lộ trình tóm tắt, 3 gợi ý trò chuyện; 1347px ở 1440px (≤ 1,5 màn hình) |
+| Màn làm bài, kết quả, thẻ từ | A 4 → 5 | Thẻ 640px ở 1440px, trống ngang 38%; chữ chính lớn hơn một bậc |
+| Phản hồi sai | A 4 → 5 | Câu hỏi luôn trong khung (đo 4/4 bố cục); "Vì sao?" thu gọn; 1440×900 thấy cả nút Tiếp tục |
+| Kết quả cuối bài | C 4 → 5 | Ba mức theo điểm: an ủi + Ôn từ sai, khen vừa, cảnh tiệc |
+| Cách học | A 4 → 5 | Bước 1 là thẻ chính có tranh, các bước sau là danh sách, hết lưới 6 ô |
+| Luyện tập | A 4 → 5 | Một thẻ dẫn đầu; thi thử nổi cấp đang học |
+| Hồ sơ | C 4 → 5 | Huy hiệu kế tiếp có tiến độ; lịch trống có Bao & Churro |
+| Mọi trang | E 4 → 5 | h1 36px ở màn rộng (gấp 1,8 lần h2); câu khung app bỏ chấm than thừa |
+
+Hallmark sloplint: 0 FAIL (trước 25). Unslop: không còn dấu hiệu mức cao.

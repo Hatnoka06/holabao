@@ -231,3 +231,14 @@ Không tick những mục dưới đây vì chưa làm thật; ghi rõ lý do đ
 - **Cần chủ dự án:** biến môi trường Vercel + mẫu email; thử thật trên 2 máy; Google đăng nhập (cần tạo OAuth); duyệt giao diện; dùng thử, góp ý; script trích PDF (cần file trong `reference/`, không commit).
 - **Tính năng lớn GĐ2–3, mỗi mục cần một phiên riêng có kế hoạch:** SRS đủ 4 hướng thẻ; onboarding; gói bài hôm nay trộn; thống kê theo cấp; huy hiệu, XP; đăng xuất; Playwright luồng check-in và làm bài; dạng bài 4, 10–13, 16–19; kiểm tra vượt cấp, tùy chỉnh, xếp lớp; từ điển 214 bộ thủ; popup từ khi đọc; so sánh cấu trúc; lộ trình dạng con đường; gói offline theo cấp; màn chờ iPhone.
 - **Nội dung lớn:** viết chi tiết ngữ pháp A2–C2, HSK1–6 theo khuôn A1; đối chiếu đủ danh sách HSK chuẩn mới; Hán tự (4 cách tạo chữ, khoảng 50 bộ thủ) cần rà lại phần nhập môn đang có.
+
+## Chống cảm giác "AI làm" (13/12/2026)
+- [x] Hôm nay 1440px: thẻ Lộ trình tóm tắt, 3 gợi ý + Thêm; 1347px (0e9e9b4)
+- [x] Màn làm bài, kết quả, thẻ từ 1440px: thẻ 640px, chữ lớn hơn (9d68b7e)
+- [x] Màn sai đáp án: câu hỏi luôn trong khung, "Vì sao?" thu gọn (3675837)
+- [x] Màn kết quả theo điểm: <50% động viên + Ôn từ sai, 50–79% khen vừa, ≥80% ăn mừng; vi + en (92e9b98)
+- [x] Hallmark sloplint 0 FAIL: transform thay width/left, token hoá màu/font, aria-hidden (d4b5563)
+- [x] Câu chữ khung app bỏ chấm than thừa, trạng thái trống cụ thể (e8553f0)
+- [x] Cách học, Luyện tập có điểm nhấn thay lưới ô bằng nhau (d9986ce)
+- [x] Hồ sơ: huy hiệu kế tiếp, lịch trống có Bao & Churro (b6ccd42)
+- [x] docs/anti-slop.md, docs/beauty-scorecard.md cập nhật

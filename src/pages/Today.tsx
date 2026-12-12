@@ -109,7 +109,7 @@ export default function Today() {
       <header className="rise relative flex flex-col gap-4 overflow-hidden rounded-card border border-line bg-card p-5 lg:flex-row lg:items-center lg:gap-6">
         <div className="flex min-w-0 flex-1 flex-col gap-3">
           <div className="flex items-start justify-between gap-3">
-            <h1 className="text-2xl font-semibold md:text-3xl">{t(greeting(now.getHours()))}</h1>
+            <h1 className="text-2xl font-semibold md:text-3xl lg:text-4xl">{t(greeting(now.getHours()))}</h1>
             <span className="idle lg:hidden"><Mascot lang={study} mood={checkedIn ? mood : 'sleep'} size={72} /></span>
           </div>
           {mood === 'worried' && <p role="status" className="font-bold">{t('keepStreak')}</p>}

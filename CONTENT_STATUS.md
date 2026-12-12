@@ -92,3 +92,18 @@
 - Không có chỗ nào phải đánh `needsReview` thêm. Chỗ mình tự chọn cách dịch: `es.a1.g.planes` "el próximo + tháng" dịch là "month" (chỗ điền tên tháng hoặc "mes"). Người bản ngữ tiếng Anh nên đọc lướt lại câu chữ (ví dụ "extreme example" cho 连…都, "side task" cho 顺便).
 - Validate: 230 file, 0 lỗi, 211 cảnh báo (cảnh báo pinyin có từ trước, không liên quan).
 - (13/12/2026, đợt 2) Ô bảng và "Lỗi hay gặp": chỉ A1 còn chữ tiếng Việt. Thêm `rowsEn` cho 27 bảng (ô tiếng Tây Ban Nha giữ nguyên), `headEn` thêm cho 5 bảng, `rightEn` cho 1 câu (`el agua (but: las aguas, el agua fría)`). Các cấp A2–C2, HSK1–6 không có ô hay câu lỗi nào chỉ có tiếng Việt. Test `src/content/patternEn.test.ts` quét cả công thức, tiêu đề, ô bảng, lỗi hay gặp ở mọi cấp.
+
+## Soát nội dung trong đợt chống "AI làm" (13/12/2026)
+- Không sửa file nào trong `content/` (từ vựng, câu ví dụ, ngữ pháp, bài đọc giữ nguyên).
+- Chỉ đổi chuỗi giao diện trong `src/i18n.ts` và lời thoại Bao & Churro trong `src/lib/coupleScript.ts`:
+
+| Loại | Thay đổi |
+|---|---|
+| Lời chào, nhắc học, mốc chuỗi, thi đạt (vi + en) | Bỏ "!" thừa, câu ngắn theo giọng hai bạn |
+| Sổ lỗi sai trống (vi + en) | "Chưa có lỗi sai nào. Giỏi lắm!" → nói rõ câu sai sẽ vào đây |
+| Màn kết quả (mới, vi + en) | resultLow/Mid/High + ghi chú, "Ôn từ sai" |
+| Cảnh kết thúc Bao & Churro | Thêm cảnh an ủi khi dưới 50%; ăn mừng từ 80% (trước 90%) |
+| Hồ sơ (mới) | "Huy hiệu kế tiếp", "Còn N ngày/từ", câu lịch trống |
+| Luyện tập (mới) | "Cấp đang học" |
+
+- Validate: 230 file, 0 lỗi, 211 cảnh báo (cảnh báo pinyin có từ trước, không đổi).

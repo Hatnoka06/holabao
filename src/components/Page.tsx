@@ -5,7 +5,7 @@ export function Page({ title, aside, wide, task, children }: { title: string; as
   return (
     <div className={`mx-auto flex w-full flex-col gap-4 ${wide ? 'max-w-5xl' : task ? 'max-w-2xl lg:max-w-[640px]' : 'max-w-2xl'}`}>
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <h1 className="text-3xl font-semibold">{title}</h1>
+        <h1 className="text-3xl font-semibold lg:text-4xl">{title}</h1>
         {aside}
       </div>
       {children}
