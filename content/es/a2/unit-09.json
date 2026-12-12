@@ -1560,6 +1560,7 @@
         "en": "Direct object pronouns"
       },
       "pattern": "lo/la/los/las + động từ chia · động từ nguyên mẫu + lo/la",
+      "patternEn": "lo/la/los/las + conjugated verb · infinitive + lo/la",
       "explain": {
         "vi": "Thay cho vật/người đã nhắc: \"¿El libro? Lo tengo\". Đứng trước động từ chia, hoặc dính sau nguyên mẫu và mệnh lệnh khẳng định.",
         "en": "lo, la, los, las replace the object."
@@ -1619,6 +1620,7 @@
         "en": "Indirect object pronouns"
       },
       "pattern": "le/les = cho ai · thường lặp lại với \"a + người\"",
+      "patternEn": "le/les = to whom · often repeated with \"a + person\"",
       "explain": {
         "vi": "\"Le regalo un libro a Ana\": le và a Ana cùng chỉ một người.",
         "en": "le/les mark the recipient."
@@ -1660,6 +1662,7 @@
         "en": "Two pronouns together"
       },
       "pattern": "gián tiếp + trực tiếp · le/les + lo/la → se lo / se la",
+      "patternEn": "indirect + direct · le/les + lo/la → se lo / se la",
       "explain": {
         "vi": "Thứ tự: người trước, vật sau. \"le lo\" đổi thành \"se lo\".",
         "en": "Indirect before direct; le becomes se."
