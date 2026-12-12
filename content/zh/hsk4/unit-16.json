@@ -977,6 +977,7 @@
         "en": "As: 作为"
       },
       "pattern": "作为 + vai trò，chủ ngữ + nhận xét",
+      "patternEn": "作为 + role，subject + comment",
       "explain": {
         "vi": "Nêu thân phận rồi nói điều nên làm hay cảm nghĩ. Đặt đầu câu.",
         "en": "States the role first."
@@ -1019,6 +1020,7 @@
         "en": "On top of that: 加上"
       },
       "pattern": "Nguyên nhân A，加上 nguyên nhân B，(所以) kết quả",
+      "patternEn": "Reason A，加上 reason B，(所以) result",
       "explain": {
         "vi": "Cộng dồn hai nguyên nhân dẫn đến một kết quả.",
         "en": "Stacks reasons."
@@ -1061,6 +1063,7 @@
         "en": "Used for: 用来 / 用于"
       },
       "pattern": "Vật + 用来 + động từ · Vật + 用于 + lĩnh vực",
+      "patternEn": "Thing + 用来 + verb · Thing + 用于 + field",
       "explain": {
         "vi": "用来 theo sau là việc làm; 用于 theo sau là lĩnh vực, mục đích, văn viết hơn.",
         "en": "用来 + verb; 用于 + field."

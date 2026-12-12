@@ -1097,6 +1097,7 @@
         "en": "Fractions: 分之"
       },
       "pattern": "mẫu số + 分之 + tử số · 百分之 + số",
+      "patternEn": "denominator + 分之 + numerator · 百分之 + number",
       "explain": {
         "vi": "Đọc mẫu số trước: 三分之二 là hai phần ba; 百分之八十 là tám mươi phần trăm. Ngược thứ tự tiếng Việt.",
         "en": "Denominator first."
@@ -1139,6 +1140,7 @@
         "en": "Any: 任何 … 都"
       },
       "pattern": "任何 + danh từ + 都 + (不) + động từ",
+      "patternEn": "任何 + noun + 都 + (不) + verb",
       "explain": {
         "vi": "任何 đứng trước danh từ, vế sau có 都. Không thêm 的 sau 任何.",
         "en": "Any … at all."
@@ -1181,6 +1183,7 @@
         "en": "之 phrases"
       },
       "pattern": "sự việc + 之前/之后 · A 和 B 之间 · … 之中",
+      "patternEn": "event + 之前/之后 · A 和 B 之间 · … 之中",
       "explain": {
         "vi": "Dạng trang trọng của 以前, 以后, giữa, trong. 之间 cần hai bên hoặc một nhóm.",
         "en": "Formal position and time words."
