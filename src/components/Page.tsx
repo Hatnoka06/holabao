@@ -1,8 +1,9 @@
 import type { ReactNode } from 'react'
 
-export function Page({ title, aside, wide, children }: { title: string; aside?: ReactNode; wide?: boolean; children: ReactNode }) {
+/** `task`: màn làm bài, thẻ từ: khổ 640px ở màn rộng để một câu hỏi chiếm đúng tầm mắt */
+export function Page({ title, aside, wide, task, children }: { title: string; aside?: ReactNode; wide?: boolean; task?: boolean; children: ReactNode }) {
   return (
-    <div className={`mx-auto flex flex-col gap-4 ${wide ? 'max-w-5xl' : 'max-w-2xl'}`}>
+    <div className={`mx-auto flex w-full flex-col gap-4 ${wide ? 'max-w-5xl' : task ? 'max-w-2xl lg:max-w-[640px]' : 'max-w-2xl'}`}>
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h1 className="text-3xl font-semibold">{title}</h1>
         {aside}

@@ -30,7 +30,7 @@ export default function Skill() {
   if (!unlocked.has(unit.id)) return <Locked unit={unit} />
   return (
     <div data-study={unit.lang}>
-      <Page title={t(skill === 'test' ? 'unitTest' : (skill as keyof typeof SKILLS))} aside={<Mascot lang={unit.lang} mood="hello" size={56} />}>
+      <Page task title={t(skill === 'test' ? 'unitTest' : (skill as keyof typeof SKILLS))} aside={<Mascot lang={unit.lang} mood="hello" size={56} />}>
         <p className="-mt-2 text-text-muted">{unit.title[lang]}</p>
         <UnitNav unitId={unit.id} />
         <View key={`${unit.id}-${skill}`} unit={unit} />

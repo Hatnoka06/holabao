@@ -70,7 +70,7 @@ export default function Lesson() {
   if (!unlocked.has(unit.id)) return <Locked unit={unit} />
   return (
     <div data-study={unit.lang}>
-      <Page title={t('vocabulary')} aside={<Mascot lang={unit.lang} mood="hello" size={64} />}>
+      <Page task title={t('vocabulary')} aside={<Mascot lang={unit.lang} mood="hello" size={64} />}>
         <p className="-mt-2 text-text-muted">{unit.title[ui]}</p>
         <UnitNav unitId={unit.id} />
         {words.practice && <p>{t('limitReached')}</p>}

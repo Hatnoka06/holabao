@@ -41,7 +41,7 @@ export default function Dictionary() {
         (status === 'favorite' ? favorites?.has(entry.id) : status === 'learned' ? learned?.has(entry.id) : !learned?.has(entry.id))),
   )
   return (
-    <Page title={t('dictionary')} aside={<Mascot lang={study} mood="thinking" size={56} />}>
+    <Page task title={t('dictionary')} aside={<Mascot lang={study} mood="thinking" size={56} />}>
       <input type="search" aria-label={t('search')} placeholder={t('search')} value={query} onChange={(e) => setQuery(e.target.value)} className="min-h-12 rounded-2xl border-2 border-line bg-card px-4" />
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 [&>*:last-child]:col-span-2 sm:[&>*:last-child]:col-span-1">
         <select aria-label={t('allLanguages')} value={lang} onChange={(e) => setLang(e.target.value)} className={select}>

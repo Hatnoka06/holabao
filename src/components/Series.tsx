@@ -78,16 +78,16 @@ export default function Series<T>({ unitId, lang, skill, make, save, exit = '/pa
       <Card>
         <div className="flex flex-col items-center gap-3 text-center">
           <Couple size={92} scene={doneScene(score.total ? score.right / score.total : 1, passed)} {...(pass !== undefined && passed ? { stage: 'party', situation: 'pass' } : { stage: 'auto' })} />
-          <p className="text-2xl font-extrabold">{t(pass === undefined ? 'lessonDone' : passed ? 'testPassed' : 'testFailed')}</p>
+          <p className="text-2xl font-extrabold lg:text-3xl">{t(pass === undefined ? 'lessonDone' : passed ? 'testPassed' : 'testFailed')}</p>
           {score.total > 0 && <p className="num -mt-2 text-lg font-bold text-text-muted">{score.right}/{score.total}</p>}
           {score.total > 0 && (
             <div className="grid w-full max-w-xs grid-cols-2 gap-3">
               <p className="pop flex flex-col rounded-tile bg-correct/15 px-3 py-3">
-                <b className="num font-display text-4xl text-correct">{score.right}</b>
+                <b className="num font-display text-4xl lg:text-5xl text-correct">{score.right}</b>
                 <span className="text-base text-text-muted">{t('rightCount')}</span>
               </p>
               <p className="pop flex flex-col rounded-tile bg-wrong/10 px-3 py-3 [animation-delay:60ms]">
-                <b className="num font-display text-4xl">{score.total - score.right}</b>
+                <b className="num font-display text-4xl lg:text-5xl">{score.total - score.right}</b>
                 <span className="text-base text-text-muted">{t('wrongCount')}</span>
               </p>
             </div>

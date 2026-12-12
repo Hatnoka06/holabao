@@ -19,9 +19,9 @@ export default function WordQuestion({ item, answer, next }: { item: QuizItem; a
       explain={(picked) => <WordWhy entry={entry} picked={item.options.find((o) => (showTerm ? o.display : meaning(o)) === picked)} mode={kind === 'term' ? 'term' : kind === 'listen' ? 'listen' : 'meaning'} />} hanzi={kind === 'meaning' ? entry.display : undefined} word={{ vi: entry.word.vi, en: entry.word.en, display: entry.display }}
       prompt={
         <>
-          <h2 className="text-lg font-bold">{t(kind === 'meaning' ? 'whatMeans' : kind === 'term' ? 'whichWord' : 'hearWord')}</h2>
+          <h2 className="text-lg font-bold lg:text-xl">{t(kind === 'meaning' ? 'whatMeans' : kind === 'term' ? 'whichWord' : 'hearWord')}</h2>
           {kind === 'meaning' && <p><Term entry={entry} /><PinyinUnder text={entry.display} /></p>}
-          {kind === 'term' && <p className="text-3xl font-extrabold">{meaning(entry)}</p>}
+          {kind === 'term' && <p className="text-3xl font-extrabold lg:text-4xl">{meaning(entry)}</p>}
           {kind === 'listen' && <Speak text={entry.display} lang={entry.lang} big autoPlay />}
         </>
       }>

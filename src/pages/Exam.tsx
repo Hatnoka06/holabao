@@ -46,7 +46,7 @@ export default function Exam() {
   const label = levelOf(own[0])
   return (
     <div data-study={own[0].lang}>
-      <Page title={`${t('exam')} ${label}`} aside={<Mascot lang={own[0].lang} mood="determined" size={56} situation="exam" />}>
+      <Page task title={`${t('exam')} ${label}`} aside={<Mascot lang={own[0].lang} mood="determined" size={56} situation="exam" />}>
         <Body key={`${lang}.${level}`} lang={own[0].lang} label={label} make={() => examItems(own, entries, zhWords)} />
       </Page>
     </div>

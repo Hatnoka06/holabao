@@ -27,7 +27,7 @@ export default function Quiz() {
   const words = quizWords(entries, study, { mode, ...data, unitId: unit?.id })
   return (
     <div data-study={study}>
-      <Page title={t(mode === 'mistakes' ? 'mistakesQuiz' : 'quickQuiz')} aside={<Mascot lang={study} mood="determined" size={56} situation="exam" />}>
+      <Page task title={t(mode === 'mistakes' ? 'mistakesQuiz' : 'quickQuiz')} aside={<Mascot lang={study} mood="determined" size={56} situation="exam" />}>
         {words.length === 0 ? (
           <Empty art={<Mascot lang={study} mood="proud" size={112} />} text={t('noMistakes')} />
         ) : (

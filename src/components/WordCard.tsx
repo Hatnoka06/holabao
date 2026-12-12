@@ -15,7 +15,7 @@ export function useMeaning() {
 export const htmlLang = (lang: 'es' | 'zh') => (lang === 'es' ? 'es' : 'zh-CN')
 
 export function Term({ entry, small }: { entry: Entry; small?: boolean }) {
-  const size = small ? 'text-2xl' : entry.lang === 'zh' ? 'text-6xl' : 'text-4xl'
+  const size = small ? 'text-2xl' : entry.lang === 'zh' ? 'text-6xl lg:text-7xl' : 'text-4xl lg:text-5xl'
   return (
     <span lang={htmlLang(entry.lang)} className={`font-extrabold ${size} ${entry.lang === 'zh' && !small ? 'hanzi' : ''}`}>
       {entry.display}
