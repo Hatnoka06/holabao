@@ -893,6 +893,7 @@
         "en": "If … then: 如果 … 就"
       },
       "pattern": "如果 + điều kiện (+ 的话)，(chủ ngữ) + 就 + kết quả",
+      "patternEn": "如果 + condition (+ 的话)，(subject) + 就 + result",
       "explain": {
         "vi": "Mệnh đề \"nếu\" đứng trước, \"thì\" dùng 就 đặt SAU chủ ngữ vế sau: 如果你累，你就休息. Có thể bỏ 如果 và chỉ giữ 的话 ở cuối vế đầu: 你累的话就休息.",
         "en": "Condition first; 就 after the subject of the result clause."
@@ -941,6 +942,7 @@
         "en": "只要…就 vs 只有…才"
       },
       "pattern": "只要 + điều kiện đủ，就 + kết quả · 只有 + điều kiện bắt buộc，才 + kết quả",
+      "patternEn": "只要 + sufficient condition，就 + result · 只有 + required condition，才 + result",
       "explain": {
         "vi": "只要…就: điều kiện đủ, dễ đạt (chỉ cần … là được). 只有…才: điều kiện duy nhất, bắt buộc (phải … mới được). Đừng trộn 只要 với 才.",
         "en": "只要…就 = sufficient; 只有…才 = the only way."
@@ -996,6 +998,7 @@
         "en": "不但…而且; 除了…还/都"
       },
       "pattern": "不但 A，而且 B · 除了 A，(chủ ngữ) 还 B (thêm vào) · 除了 A，都 B (loại trừ)",
+      "patternEn": "不但 A，而且 B · 除了 A，(subject) 还 B (in addition) · 除了 A，都 B (except)",
       "explain": {
         "vi": "不但…而且 nối hai điểm cùng chiều. 除了…还 = ngoài A còn có B; 除了…都 = trừ A ra thì tất cả đều B. 或者 = hoặc trong câu kể; câu hỏi dùng 还是.",
         "en": "Adding and excluding."

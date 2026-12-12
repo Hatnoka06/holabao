@@ -849,6 +849,7 @@
         "en": "Compass directions"
       },
       "pattern": "nơi A + 在 + nơi B + 的 + 东边 / 西边 / 南边 / 北边 · hướng ghép: 东北, 东南, 西北, 西南",
+      "patternEn": "place A + 在 + place B + 的 + 东边 / 西边 / 南边 / 北边 · compound directions: 东北, 东南, 西北, 西南",
       "explain": {
         "vi": "Hướng ghép đọc cùng thứ tự với tiếng Việt và luôn bắt đầu bằng 东 hoặc 西: 东北 = đông bắc, 东南 = đông nam, 西北 = tây bắc, 西南 = tây nam. Nói vị trí: A 在 B 的 + hướng + 边.",
         "en": "Compound directions start with 东/西."
@@ -897,6 +898,7 @@
         "en": "Transport verbs: 坐 / 骑 / 开"
       },
       "pattern": "坐 + 车 / 飞机 / 船 / 地铁 (ngồi, đi) · 骑 + 自行车 (cưỡi) · 开 + 车 (lái)",
+      "patternEn": "坐 + 车 / 飞机 / 船 / 地铁 (ride, take) · 骑 + 自行车 (ride) · 开 + 车 (drive)",
       "explain": {
         "vi": "Đi bằng gì dùng 坐 (là hành khách); xe đạp dùng 骑; tự lái ô tô dùng 开. Lượng từ cho xe là 辆: 一辆汽车.",
         "en": "坐 as passenger, 骑 bikes, 开 to drive."
@@ -958,6 +960,7 @@
         "en": "Routes: 从 … 出发, 经过 …, 到 …"
       },
       "pattern": "从 + điểm đi + 出发 · 经过 + nơi đi qua · 到 + điểm đến",
+      "patternEn": "从 + starting point + 出发 · 经过 + place passed · 到 + destination",
       "explain": {
         "vi": "Mô tả hành trình theo thứ tự: 从北京出发，经过上海，到广州. 离开 = rời khỏi (có tân ngữ nơi chốn).",
         "en": "Describing a route in order."
