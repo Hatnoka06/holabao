@@ -39,6 +39,17 @@ export function formulaFor(point: { pattern: string; patternEn?: string }, lang:
   return lang === 'en' && point.patternEn ? point.patternEn : localizeFormula(point.pattern, lang)
 }
 
+/** Ô trong bảng: giao diện tiếng Anh dùng rowsEn của giáo trình nếu có */
+export function tableRows<T extends { rows: string[][]; rowsEn?: string[][] }>(table: T, lang: Lang): string[][] {
+  return lang === 'en' && table.rowsEn ? table.rowsEn : table.rows
+}
+
+/** Câu sai, câu đúng trong "Lỗi hay gặp": giao diện tiếng Anh dùng wrongEn, rightEn nếu có */
+export function mistakeLine(m: { wrong: string; right: string; wrongEn?: string; rightEn?: string }, key: 'wrong' | 'right', lang: Lang): string {
+  const en = key === 'wrong' ? m.wrongEn : m.rightEn
+  return lang === 'en' && en ? en : m[key]
+}
+
 /** Tiêu đề cột: giao diện tiếng Anh dùng headEn của giáo trình nếu có */
 export function headLabel(table: { head: string[]; headEn?: string[] }, i: number, lang: Lang): string {
   return lang === 'en' && table.headEn?.[i] ? table.headEn[i] : pickSlash(table.head[i], lang)

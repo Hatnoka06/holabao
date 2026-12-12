@@ -90,3 +90,14 @@ test('headEn cho phép ô tiêu đề góc để trống giống head', () => {
   const ok = point({ sections: [{ heading: { vi: 'a', en: 'a' }, body: { vi: 'a', en: 'a' }, table: { head: ['', 'hay'], headEn: ['', 'hay'], rows: [['Đi với', 'un']] } }] })
   expect(errors(withGrammar(ok))).toBe('')
 })
+test('rowsEn phải cùng số hàng, số cột với rows và không còn tiếng Việt', () => {
+  const sec = (table: object) => point({ sections: [{ heading: { vi: 'a', en: 'a' }, body: { vi: 'a', en: 'a' }, table }] })
+  expect(errors(withGrammar(sec({ head: ['Từ', 'Nghĩa'], rows: [['siempre', 'luôn']], rowsEn: [['siempre', 'always']] })))).toBe('')
+  expect(errors(withGrammar(sec({ head: ['Từ', 'Nghĩa'], rows: [['siempre', 'luôn']], rowsEn: [['siempre']] })))).toContain('rowsEn')
+  expect(errors(withGrammar(sec({ head: ['Từ', 'Nghĩa'], rows: [['siempre', 'luôn']], rowsEn: [['siempre', 'mỗi ngày']] })))).toContain('tiếng Việt')
+})
+test('rightEn, wrongEn của lỗi hay gặp không còn tiếng Việt', () => {
+  const m = (extra: object) => point({ mistakes: [{ wrong: 'la agua', right: 'el agua', why: { vi: 'a', en: 'a' }, ...extra }] })
+  expect(errors(withGrammar(m({ rightEn: 'el agua (but: las aguas)' })))).toBe('')
+  expect(errors(withGrammar(m({ rightEn: 'el agua (nhưng)' })))).toContain('rightEn')
+})

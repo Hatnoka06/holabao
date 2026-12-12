@@ -70,8 +70,10 @@ const grammarSection = z.object({
   heading: both,
   body: both,
   // headEn: tiêu đề cột tiếng Anh (cùng số cột với head), dùng khi giao diện là tiếng Anh
-  table: z.object({ head: z.array(z.string()).min(2), headEn: z.array(z.string().refine((s) => !hasVietnamese(s), { message: 'bản tiếng Anh còn chữ tiếng Việt' })).optional(), rows: z.array(z.array(z.string())).min(1) })
+  // rowsEn: toàn bộ hàng bản tiếng Anh (cùng số hàng, số cột với rows), dùng khi giao diện là tiếng Anh
+  table: z.object({ head: z.array(z.string()).min(2), rowsEn: z.array(z.array(z.string().refine((s) => !hasVietnamese(s), { message: 'bản tiếng Anh còn chữ tiếng Việt' }))).optional(), headEn: z.array(z.string().refine((s) => !hasVietnamese(s), { message: 'bản tiếng Anh còn chữ tiếng Việt' })).optional(), rows: z.array(z.array(z.string())).min(1) })
     .refine((t) => !t.headEn || t.headEn.length === t.head.length, { message: 'headEn phải có cùng số cột với head', path: ['headEn'] })
+    .refine((t) => !t.rowsEn || (t.rowsEn.length === t.rows.length && t.rowsEn.every((r, i) => r.length === t.rows[i].length)), { message: 'rowsEn phải cùng số hàng, số cột với rows', path: ['rowsEn'] })
     .optional(),
   examples: z.array(sentence).optional(),
 })
@@ -82,7 +84,8 @@ export const grammarPoint = z.object({
   examples: z.array(sentence).min(1), exercises: z.array(exercise).min(1), needsReview: z.boolean(),
   sections: z.array(grammarSection).optional(),
   // Lỗi hay gặp: câu sai, câu đúng, vì sao
-  mistakes: z.array(z.object({ wrong: text, right: text, why: both })).optional(),
+  // wrongEn, rightEn: bản tiếng Anh khi câu có chú thích tiếng Việt
+  mistakes: z.array(z.object({ wrong: text, right: text, wrongEn: english.optional(), rightEn: english.optional(), why: both })).optional(),
   tip: both.optional(),
 })
 export const reading = z.object({

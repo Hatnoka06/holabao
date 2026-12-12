@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { formulaFor, hasVietnamese, headLabel, localizeFormula, pickSlash } from './labels'
+import { formulaFor, hasVietnamese, headLabel, localizeFormula, mistakeLine, pickSlash, tableRows } from './labels'
 
 test('tiêu đề "vi / en" hiện theo ngôn ngữ app', () => {
   expect(pickSlash('Ngôi / Person', 'en')).toBe('Person')
@@ -40,4 +40,15 @@ test('tiêu đề bảng: giao diện tiếng Anh dùng headEn nếu có', () =>
   expect(headLabel(table, 0, 'en')).toBe('Noun ending')
   expect(headLabel(table, 1, 'vi')).toBe('Ví dụ')
   expect(headLabel({ head: ['Ngôi / Person'] }, 0, 'en')).toBe('Person')
+})
+
+test('ô bảng và câu lỗi hay gặp: giao diện tiếng Anh dùng rowsEn, rightEn nếu có', () => {
+  const table = { head: ['Từ', 'Nghĩa'], rows: [['siempre', 'luôn luôn']], rowsEn: [['siempre', 'always']] }
+  expect(tableRows(table, 'en')).toEqual([['siempre', 'always']])
+  expect(tableRows(table, 'vi')).toEqual([['siempre', 'luôn luôn']])
+  expect(tableRows({ head: ['a', 'b'], rows: [['x', 'y']] }, 'en')).toEqual([['x', 'y']])
+  const m = { wrong: 'la agua', right: 'el agua (nhưng: las aguas)', rightEn: 'el agua (but: las aguas)' }
+  expect(mistakeLine(m, 'right', 'en')).toBe('el agua (but: las aguas)')
+  expect(mistakeLine(m, 'right', 'vi')).toBe('el agua (nhưng: las aguas)')
+  expect(mistakeLine(m, 'wrong', 'en')).toBe('la agua')
 })

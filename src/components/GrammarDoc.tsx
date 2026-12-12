@@ -1,4 +1,4 @@
-import { formulaFor, hasVietnamese, headLabel } from '../lib/labels'
+import { formulaFor, hasVietnamese, headLabel, mistakeLine, tableRows } from '../lib/labels'
 import type { GrammarPoint } from '../content/schema'
 import { useSettings } from '../settings'
 import Sentence from './Sentence'
@@ -41,8 +41,8 @@ export default function GrammarDoc({ point, lang, number }: { point: GrammarPoin
           <h3 className="text-lg font-semibold">{t('gMistakes')}</h3>
           {point.mistakes.map((m) => (
             <div key={m.wrong} className="flex flex-col gap-1 rounded-2xl border-2 border-line p-3">
-              <p lang={htmlLang(lang)}><span aria-hidden="true" className="mr-2 font-bold text-wrong">✗</span><s className="decoration-wrong decoration-2" {...untranslated(m.wrong, ui)}>{m.wrong}</s></p>
-              <p lang={htmlLang(lang)}><span aria-hidden="true" className="mr-2 font-bold text-correct">✓</span><b {...untranslated(m.right, ui)}>{m.right}</b></p>
+              <p lang={htmlLang(lang)}><span aria-hidden="true" className="mr-2 font-bold text-wrong">✗</span><s className="decoration-wrong decoration-2" {...untranslated(mistakeLine(m, 'wrong', ui), ui)}>{mistakeLine(m, 'wrong', ui)}</s></p>
+              <p lang={htmlLang(lang)}><span aria-hidden="true" className="mr-2 font-bold text-correct">✓</span><b {...untranslated(mistakeLine(m, 'right', ui), ui)}>{mistakeLine(m, 'right', ui)}</b></p>
               <p className="text-base text-text-muted">{m.why[ui]}</p>
             </div>
           ))}
@@ -113,8 +113,9 @@ function Body({ text }: { text: string }) {
 }
 
 /** Bảng trong bài ngữ pháp. Cột "Nghĩa" (chỉ có tiếng Việt) ẩn khi app là tiếng Anh vì giáo trình chưa có nghĩa tiếng Anh cho cột này */
-function GrammarTable({ table, ui }: { table: { head: string[]; headEn?: string[]; rows: string[][] }; ui: 'vi' | 'en' }) {
-  const shown = table.head.map((h, i) => ({ h, i })).filter(({ h }) => ui === 'vi' || !/Nghĩa/.test(h))
+function GrammarTable({ table, ui }: { table: { head: string[]; headEn?: string[]; rows: string[][]; rowsEn?: string[][] }; ui: 'vi' | 'en' }) {
+  // Chưa có bản tiếng Anh của các ô thì ẩn cột Nghĩa (toàn tiếng Việt) ở giao diện tiếng Anh
+  const shown = table.head.map((h, i) => ({ h, i })).filter(({ h }) => ui === 'vi' || table.rowsEn || !/Nghĩa/.test(h))
   return (
     <div className="-mx-1 overflow-x-auto px-1">
       <table className="w-full border-collapse text-left text-sm [overflow-wrap:break-word]">
@@ -122,7 +123,7 @@ function GrammarTable({ table, ui }: { table: { head: string[]; headEn?: string[
           <tr>{shown.map(({ i }) => <th key={i} className="border-b-2 border-line px-2 py-1.5 font-bold" {...untranslated(headLabel(table, i, ui), ui)}>{headLabel(table, i, ui)}</th>)}</tr>
         </thead>
         <tbody>
-          {table.rows.map((row, r) => (
+          {tableRows(table, ui).map((row, r) => (
             <tr key={r} className="odd:bg-accent/5">
               {shown.map(({ i }) => <td key={i} className="border-b border-line px-2 py-1.5" {...untranslated(row[i], ui)}>{row[i]}</td>)}
             </tr>

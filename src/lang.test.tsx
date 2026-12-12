@@ -76,8 +76,8 @@ test.each(ROUTES)('lang en: %s không có chữ tiếng Việt trong nội dung'
   const main = document.querySelector('main') ?? document.body
   // Dữ liệu Hán Việt (data-vi-data) là cách đọc Hán Việt, SPEC mục 4.4 yêu cầu hiện: không tính là nội dung dịch
   const clone = main.cloneNode(true) as HTMLElement
-  // data-untranslated: công thức và bảng ngữ pháp mà giáo trình chưa có bản tiếng Anh (đã ghi trong OPEN_QUESTIONS.md)
-  clone.querySelectorAll('[data-vi-data], [data-untranslated]').forEach((el) => el.remove())
+  // Giáo trình đã có bản tiếng Anh cho công thức, bảng, lỗi hay gặp: không còn bỏ qua data-untranslated
+  clone.querySelectorAll('[data-vi-data]').forEach((el) => el.remove())
   const text = clone.textContent ?? ''
   const hit = text.match(VI_LETTERS)
   const at = hit ? text.indexOf(hit[0]) : -1
