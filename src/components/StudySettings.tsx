@@ -27,7 +27,8 @@ export default function StudySettings() {
           {t(other === 'vi' ? 'alsoVi' : 'alsoEn')}
           <input type="checkbox" className="size-6 shrink-0 accent-accent" checked={bothOn} aria-describedby="meaning-note" onChange={(e) => setShow({ ...show, vi: true, en: e.target.checked })} />
         </label>
-        {SHOW.map(([key, label]) => (
+        {/* Phiên âm kiểu Việt chỉ hiện khi giao diện tiếng Việt, nên công tắc cũng chỉ hiện khi đó */}
+        {SHOW.filter(([key]) => key !== 'esPron' || lang === 'vi').map(([key, label]) => (
           <label key={key} className="flex min-h-11 items-center justify-between gap-3">
             {t(label)}
             <input type="checkbox" className="size-6 shrink-0 accent-accent" checked={show[key]} onChange={(e) => setShow({ ...show, [key]: e.target.checked })} />

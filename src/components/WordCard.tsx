@@ -23,9 +23,10 @@ export function Term({ entry, small }: { entry: Entry; small?: boolean }) {
   )
 }
 
-/** Phiên âm cách đọc tiếng TBN, âm tiết nhấn viết hoa */
+/** Phiên âm cách đọc tiếng TBN, âm tiết nhấn viết hoa. Viết theo cách người Việt đọc, nên chỉ hiện khi giao diện là tiếng Việt */
 export function EsPron({ text, small }: { text: string; small?: boolean }) {
-  const { t } = useSettings()
+  const { t, lang } = useSettings()
+  if (lang !== 'vi') return null
   return (
     <span className={small ? 'text-sm text-text-muted' : 'text-lg text-text-muted'}>
       {!small && <>{t('esPronLabel')}: </>}

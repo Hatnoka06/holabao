@@ -74,12 +74,11 @@ test.each(ROUTES)('lang en: %s không có chữ tiếng Việt trong nội dung'
   expect(title.textContent).not.toBe('Locked')
   await act(() => new Promise((r) => setTimeout(r, 50)))
   const main = document.querySelector('main') ?? document.body
-  // Phiên âm tiếng Tây Ban Nha viết trong ngoặc vuông dùng chữ Latin theo cách người Việt đọc (xem OPEN_QUESTIONS): không tính là nội dung dịch
   // Dữ liệu Hán Việt (data-vi-data) là cách đọc Hán Việt, SPEC mục 4.4 yêu cầu hiện: không tính là nội dung dịch
   const clone = main.cloneNode(true) as HTMLElement
   // data-untranslated: công thức và bảng ngữ pháp mà giáo trình chưa có bản tiếng Anh (đã ghi trong OPEN_QUESTIONS.md)
   clone.querySelectorAll('[data-vi-data], [data-untranslated]').forEach((el) => el.remove())
-  const text = (clone.textContent ?? '').replace(/\[[^\]]*\]/g, '')
+  const text = clone.textContent ?? ''
   const hit = text.match(VI_LETTERS)
   const at = hit ? text.indexOf(hit[0]) : -1
   expect(at < 0 ? null : JSON.stringify({ route, char: hit![0], ctx: text.slice(Math.max(0, at - 40), at + 40) })).toBeNull()
