@@ -91,3 +91,4 @@
 - Chỉ thêm trường mới: không đổi tiếng Việt, ví dụ, bài tập; không dùng `reference/`. Phần tiếng Trung, tiếng Tây Ban Nha trong công thức giữ nguyên, chỉ dịch phần chú thích tiếng Việt.
 - Không có chỗ nào phải đánh `needsReview` thêm. Chỗ mình tự chọn cách dịch: `es.a1.g.planes` "el próximo + tháng" dịch là "month" (chỗ điền tên tháng hoặc "mes"). Người bản ngữ tiếng Anh nên đọc lướt lại câu chữ (ví dụ "extreme example" cho 连…都, "side task" cho 顺便).
 - Validate: 230 file, 0 lỗi, 211 cảnh báo (cảnh báo pinyin có từ trước, không liên quan).
+- (13/12/2026, đợt 2) Ô bảng và "Lỗi hay gặp": chỉ A1 còn chữ tiếng Việt. Thêm `rowsEn` cho 27 bảng (ô tiếng Tây Ban Nha giữ nguyên), `headEn` thêm cho 5 bảng, `rightEn` cho 1 câu (`el agua (but: las aguas, el agua fría)`). Các cấp A2–C2, HSK1–6 không có ô hay câu lỗi nào chỉ có tiếng Việt. Test `src/content/patternEn.test.ts` quét cả công thức, tiêu đề, ô bảng, lỗi hay gặp ở mọi cấp.
