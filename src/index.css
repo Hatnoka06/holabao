@@ -629,7 +629,7 @@ button:disabled {
   }
 }
 .verdict {
-  animation: verdict-in 0.55s var(--ease-spring) both;
+  animation: verdict-in 0.36s var(--ease-spring) both;
 }
 @keyframes shake {
   20% {

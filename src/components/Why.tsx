@@ -12,10 +12,14 @@ type Both = { vi: string; en: string }
 export function Why({ children }: { children: ReactNode }) {
   const { t } = useSettings()
   return (
-    <div className="flex flex-col gap-2 rounded-2xl border-2 border-line p-3 text-left">
-      <p className="text-base font-bold text-text-muted">{t('why')}</p>
-      {children}
-    </div>
+    // Thu gọn sẵn để phản hồi ngắn, câu hỏi vẫn ở trong khung nhìn; bấm để đọc giải thích
+    <details className="group rounded-2xl border-2 border-line text-left">
+      <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-2 px-3 text-base font-bold text-text-muted [&::-webkit-details-marker]:hidden">
+        {t('why')}
+        <span aria-hidden="true" className="transition-transform duration-150 group-open:rotate-180">▾</span>
+      </summary>
+      <div className="flex flex-col gap-2 px-3 pb-3">{children}</div>
+    </details>
   )
 }
 

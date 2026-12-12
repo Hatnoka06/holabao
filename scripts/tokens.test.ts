@@ -33,8 +33,8 @@ test('bóng thẻ và bóng nhấn có bản sáng, tối và dùng được tro
 
 test('chuyển động giao diện dưới 400ms (rise, pop, page-in)', () => {
   const css = file('src/index.css')
-  for (const name of ['rise', 'pop', 'page-in']) {
-    const m = css.match(new RegExp(`\\.${name} \\{\\s*animation: ${name} ([\\d.]+)s`))
+  for (const [name, kf] of [['rise', 'rise'], ['pop', 'pop'], ['page-in', 'page-in'], ['verdict', 'verdict-in']]) {
+    const m = css.match(new RegExp(`\\.${name} \\{\\s*animation: ${kf} ([\\d.]+)s`))
     expect(m, name).not.toBeNull()
     expect(Number(m![1]), name).toBeLessThan(0.4)
   }
