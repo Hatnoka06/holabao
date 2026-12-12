@@ -2,6 +2,8 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router'
 import { Icon, Mascot, Scene } from '../components/Art'
 import Couple from '../components/Couple'
+import { ReminderBanner } from '../components/Habits'
+import { readWeekGoal, weekGoalProgress } from '../lib/goals'
 import { streakScene } from '../lib/coupleScript'
 import CoupleCorner from '../components/CoupleCorner'
 import WordOfDay, { pickWordOfDay } from '../components/WordOfDay'
@@ -85,6 +87,7 @@ export default function Today() {
 
   const minutes = Math.floor((log?.seconds ?? 0) / 60)
   const week = weekOf(today)
+  const weekGoal = readWeekGoal()
   const ownWords = entries.filter((e) => e.lang === study)
   const percent = ownWords.length ? Math.round((100 * ownWords.filter((e) => learned.has(e.id)).length) / ownWords.length) : 0
   const ownUnits = units.filter((u) => u.lang === study)
@@ -133,7 +136,7 @@ export default function Today() {
               ))}
             </ol>
             <span className="text-sm text-text-muted">
-              {t('thisWeek')} <b className="num text-text">{week.filter((d) => checked.has(d)).length}/7</b>
+              {t('thisWeek')} <b className="num text-text">{weekGoalProgress(checked, week, weekGoal).done}/{weekGoal}</b>
             </span>
           </div>
         </div>
@@ -148,6 +151,7 @@ export default function Today() {
         const word = pickWordOfDay(wordsOf(unit.id), now)
         return word && <ContentGate fallback={null} start={false}><WordOfDay entry={word} /></ContentGate>
       })()}
+      <ReminderBanner checkedIn={checkedIn} />
       <CoupleCorner now={now} days={days} checkedIn={checkedIn} away={away} studyDays={checked.size} />
 
       {checkedIn && MILESTONES.includes(days) && (

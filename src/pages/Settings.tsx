@@ -1,6 +1,7 @@
 import Account from '../components/Account'
 import AppVersion from '../components/AppVersion'
 import Choice from '../components/Choice'
+import Habits from '../components/Habits'
 import InstallGuide from '../components/InstallGuide'
 import { Card, Page } from '../components/Page'
 import StudySettings from '../components/StudySettings'
@@ -56,6 +57,7 @@ export default function Settings() {
           </div>
         </div>
       </Card>
+      <Habits />
       <Account />
       <StudySettings />
       <InstallGuide />
