@@ -1391,6 +1391,7 @@
         "en": "Relative que and donde"
       },
       "pattern": "danh từ + que + mệnh đề · lugar + donde · quien (sau dấu phẩy hoặc giới từ)",
+      "patternEn": "noun + que + clause · lugar + donde · quien (after a comma or preposition)",
       "explain": {
         "vi": "\"que\" dùng cho cả người và vật; \"donde\" cho nơi chốn.",
         "en": "Que for people and things, donde for places."
@@ -1450,6 +1451,7 @@
         "en": "Lo que"
       },
       "pattern": "lo que + mệnh đề · lo + tính từ",
+      "patternEn": "lo que + clause · lo + adjective",
       "explain": {
         "vi": "\"lo que\" chỉ một ý chung chung, không phải danh từ cụ thể. \"Lo mejor\" = điều hay nhất.",
         "en": "What, the thing that."
@@ -1496,6 +1498,7 @@
         "en": "Unknown antecedents"
       },
       "pattern": "busco / quiero / necesito + danh từ + que + subjuntivo · conozco / tengo + que + indicativo",
+      "patternEn": "busco / quiero / necesito + noun + que + subjuntivo · conozco / tengo + que + indicativo",
       "explain": {
         "vi": "Chưa biết có tồn tại không thì dùng subjuntivo.",
         "en": "Subjunctive when the thing may not exist."
