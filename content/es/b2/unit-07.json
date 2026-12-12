@@ -1827,6 +1827,7 @@
         "en": "Passive with ser"
       },
       "pattern": "ser + participio (hợp giống số) + por + tác nhân",
+      "patternEn": "ser + participio (agrees in gender, number) + por + agent",
       "explain": {
         "vi": "Văn trang trọng, báo chí. Phân từ phải hợp với chủ ngữ.",
         "en": "Formal and journalistic; the participle agrees with the subject."
@@ -1904,6 +1905,7 @@
         "en": "Passive and impersonal se"
       },
       "pattern": "se + V (hợp với chủ ngữ) / se + V ngôi 3 số ít + a + người",
+      "patternEn": "se + V (agrees with the subject) / se + V third-person singular + a + person",
       "explain": {
         "vi": "Bị động với se: động từ hợp số với vật. Vô nhân xưng với người có \"a\": luôn số ít.",
         "en": "Passive se agrees with the thing; impersonal se with a + person stays singular."
@@ -1981,6 +1983,7 @@
         "en": "Resultant state"
       },
       "pattern": "ser (hành động) / estar (kết quả) + participio",
+      "patternEn": "ser (action) / estar (result) + participio",
       "explain": {
         "vi": "ser + participio nói hành động; estar + participio nói trạng thái còn lại.",
         "en": "ser describes the action; estar the resulting state."
