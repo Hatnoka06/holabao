@@ -121,7 +121,7 @@ export default function Today() {
             <ol className="flex gap-1.5 text-center" aria-label={t('thisWeek')}>
               {week.map((day, i) => (
                 <li key={day} aria-current={day === today ? 'date' : undefined} className="flex w-10 flex-col items-center gap-0.5">
-                  <span className={`text-[0.7rem] whitespace-nowrap ${day === today ? 'font-extrabold' : 'text-text-muted'}`}>
+                  <span className={`text-xs whitespace-nowrap ${day === today ? 'font-extrabold' : 'text-text-muted'}`}>
                     {day === today ? t('todayLabel') : WEEKDAYS[lang][i]}
                   </span>
                   <span className={`num flex size-8 items-center justify-center rounded-full border-2 text-sm font-semibold ${
@@ -157,21 +157,8 @@ export default function Today() {
         </Card>
       )}
 
-      <section>
-        <div className="mb-3 flex flex-wrap items-baseline gap-x-3">
-          <h2 className="text-xl font-semibold">{t('whatToday')}</h2>
-          <p className="text-sm text-text-muted">{t('whatTodayHelp')}</p>
-        </div>
-        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-4 2xl:grid-cols-8">
-          {features.map((f) => (
-            <li key={f.title}>
-              <FeatureCard {...f} />
-            </li>
-          ))}
-        </ul>
-      </section>
-
       <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_400px]">
+        <div className="flex min-w-0 flex-col gap-6">
         <Card>
           <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
             <h2 className="text-xl font-semibold">{t('todayPlan')}</h2>
@@ -218,6 +205,28 @@ export default function Today() {
             </ul>
           </Card>
 
+          <section className="flex flex-col gap-3">
+            <div className="flex flex-wrap items-baseline gap-x-3">
+              <h2 className="text-xl font-semibold">{t('whatToday')}</h2>
+              <p className="text-sm text-text-muted">{t('whatTodayHelp')}</p>
+            </div>
+            <ul aria-label={t('mainFeatures')} className="grid grid-cols-2 gap-3 md:grid-cols-3">
+              {features.slice(0, 6).map((f) => (
+                <li key={f.title}>
+                  <FeatureCard {...f} />
+                </li>
+              ))}
+            </ul>
+            <ul aria-label={t('tools')} className="flex flex-col gap-2">
+              {features.slice(6).map((f) => (
+                <li key={f.title}>
+                  <ToolRow to={f.to} icon={f.icon} title={f.title} count={f.count} />
+                </li>
+              ))}
+            </ul>
+          </section>
+        </div>
+
         <Card>
           <div className="mb-2 flex items-center justify-between gap-3">
             <h2 className="text-xl font-semibold">{t('path')}</h2>
@@ -251,6 +260,17 @@ function FeatureCard({ to, icon, title, note, count, tint }: Feature) {
       <span className="text-lg leading-tight font-extrabold">{title}</span>
       <span className="text-sm leading-snug opacity-80 sm:pr-10">{note}</span>
       <span className="mt-auto self-end"><Icon name={icon} size={64} /></span>
+    </Link>
+  )
+}
+
+/** Công cụ dạng hàng gọn: không icon lớn, không mô tả, để thứ bậc nhường cho các mục học chính */
+function ToolRow({ to, icon, title, count }: { to: string; icon: string; title: string; count?: string }) {
+  return (
+    <Link to={to} className="flex min-h-11 items-center gap-3 rounded-tile border border-line bg-card px-4 py-2 hover:border-accent">
+      <Icon name={icon} size={32} />
+      <span className="min-w-0 flex-1 font-bold">{title}</span>
+      {count && <span className="num text-sm text-text-muted">{count}</span>}
     </Link>
   )
 }
