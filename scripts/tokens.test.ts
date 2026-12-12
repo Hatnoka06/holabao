@@ -21,3 +21,21 @@ test('không viết mã màu ngoài tokens', () => {
     expect(file(`src/${name}`), name).not.toMatch(/#[0-9a-fA-F]{6}\b/)
   }
 })
+
+test('bóng thẻ và bóng nhấn có bản sáng, tối và dùng được trong Tailwind (shadow-card, shadow-press)', () => {
+  const css = tokensCss()
+  for (const name of ['card', 'press']) {
+    expect(css).toMatch(new RegExp(`:root \\{[^}]*--sh-${name}:`))
+    expect(css).toMatch(new RegExp(`:root\\.dark \\{[^}]*--sh-${name}:`))
+    expect(css).toContain(`--shadow-${name}: var(--sh-${name});`)
+  }
+})
+
+test('chuyển động giao diện dưới 400ms (rise, pop, page-in)', () => {
+  const css = file('src/index.css')
+  for (const name of ['rise', 'pop', 'page-in']) {
+    const m = css.match(new RegExp(`\\.${name} \\{\\s*animation: ${name} ([\\d.]+)s`))
+    expect(m, name).not.toBeNull()
+    expect(Number(m![1]), name).toBeLessThan(0.4)
+  }
+})

@@ -5,7 +5,7 @@ const read = (path: string) => readFileSync(new URL(path, import.meta.url), 'utf
 type Tree = { [key: string]: string | Tree }
 
 export function tokensCss(): string {
-  const { color, radius } = JSON.parse(read('../brand/tokens.json'))
+  const { color, radius, shadow = {} } = JSON.parse(read('../brand/tokens.json')) as { color: Tree; radius: Record<string, number>; shadow?: Record<string, { light: string; dark: string }> }
   const light: string[] = []
   const dark: string[] = []
   const names: string[] = []
@@ -33,6 +33,11 @@ export function tokensCss(): string {
     }
   }
   walk(color, [])
+  // Bóng: bản sáng, tối riêng (nền tối cần bóng đậm hơn và viền sáng mảnh phía trên)
+  for (const [name, v] of Object.entries(shadow)) {
+    light.push(`  --sh-${name}: ${v.light};`)
+    dark.push(`  --sh-${name}: ${v.dark};`)
+  }
   return [
     '/* TỰ SINH từ brand/tokens.json bằng `npm run tokens`. Không sửa tay. */',
     ':root {', ...light, '}',
@@ -42,6 +47,7 @@ export function tokensCss(): string {
     `  --radius-card: ${radius.card}px;`,
     `  --radius-tile: ${radius.tile}px;`,
     `  --radius-button: ${radius.button}px;`,
+    ...Object.keys(shadow).map((n) => `  --shadow-${n}: var(--sh-${n});`),
     '}', '',
   ].join('\n')
 }

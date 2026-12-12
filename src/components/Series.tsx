@@ -77,10 +77,24 @@ export default function Series<T>({ unitId, lang, skill, make, save, exit = '/pa
       <Card>
         <div className="flex flex-col items-center gap-3 text-center">
           <Couple size={92} scene={doneScene(score.total ? score.right / score.total : 1, passed)} {...(pass !== undefined && passed ? { stage: 'party', situation: 'pass' } : { stage: 'auto' })} />
-          <p className="text-xl font-extrabold">{t(pass === undefined ? 'lessonDone' : passed ? 'testPassed' : 'testFailed')}</p>
-          {score.total > 0 && <p className="num text-2xl font-bold">{score.right}/{score.total}</p>}
-          <button type="button" className={outline} onClick={restart}>{t('redo')}</button>
-          <Link to="/" className={primary}>{t('backHome')}</Link>
+          <p className="text-2xl font-extrabold">{t(pass === undefined ? 'lessonDone' : passed ? 'testPassed' : 'testFailed')}</p>
+          {score.total > 0 && <p className="num -mt-2 text-lg font-bold text-text-muted">{score.right}/{score.total}</p>}
+          {score.total > 0 && (
+            <div className="grid w-full max-w-xs grid-cols-2 gap-3">
+              <p className="pop flex flex-col rounded-tile bg-correct/15 px-3 py-3">
+                <b className="num font-display text-4xl text-correct">{score.right}</b>
+                <span className="text-base text-text-muted">{t('rightCount')}</span>
+              </p>
+              <p className="pop flex flex-col rounded-tile bg-wrong/10 px-3 py-3 [animation-delay:60ms]">
+                <b className="num font-display text-4xl">{score.total - score.right}</b>
+                <span className="text-base text-text-muted">{t('wrongCount')}</span>
+              </p>
+            </div>
+          )}
+          <div className="flex w-full max-w-xs flex-col gap-2">
+            <Link to="/" className={primary}>{t('backHome')}</Link>
+            <button type="button" className={outline} onClick={restart}>{t('redo')}</button>
+          </div>
         </div>
       </Card>
     )
@@ -88,8 +102,9 @@ export default function Series<T>({ unitId, lang, skill, make, save, exit = '/pa
   return (
     <>
       <div className="flex items-center gap-3">
-        <div role="progressbar" aria-valuenow={index} aria-valuemin={0} aria-valuemax={items.length} className="h-3 flex-1 overflow-hidden rounded-full bg-line">
-          <div className="h-full bg-accent transition-[width] duration-300" style={{ width: `${(100 * index) / items.length}%` }} />
+        <div role="progressbar" aria-valuenow={index} aria-valuemin={0} aria-valuemax={items.length} className="h-4 flex-1 overflow-hidden rounded-full bg-line">
+          {/* Luôn thấy một mẩu ở câu đầu; vệt sáng mảnh phía trên cho có khối */}
+          <div className="h-full min-w-4 rounded-full bg-accent shadow-[inset_0_3px_0_rgb(255_255_255/0.3)] transition-[width] duration-300 ease-out" style={{ width: `${(100 * index) / items.length}%` }} />
         </div>
         <LearnToolsButton open={tools.open} onToggle={tools.toggle} />
         <button type="button" className={outline} onClick={restart}>{t('reset')}</button>

@@ -1,3 +1,4 @@
+import { press } from './button'
 import { useState } from 'react'
 import { PinyinUnder } from './PinyinHint'
 
@@ -18,7 +19,7 @@ export default function Options({ options, answer, onPick, lang }: { options: st
             onPick(i === answer, i)
           }}
           className={`min-h-14 rounded-2xl border-2 px-3 py-2 text-lg font-bold ${
-            picked !== undefined && i === answer ? 'pop border-correct bg-correct/20' : picked === i ? 'shake border-wrong bg-wrong/20' : 'border-line'
+            picked !== undefined && i === answer ? 'pop border-correct bg-correct/20' : picked === i ? 'shake border-wrong bg-wrong/20' : `border-line bg-card enabled:hover:border-accent ${press}`
           }`}
         >
           {option}

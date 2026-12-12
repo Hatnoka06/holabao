@@ -11,7 +11,7 @@ export default function Verdict({ lang, correct, almost, onNext, word, children,
   const [scene] = useState(() => answerScene(correct, word, { almost, lang }))
   useAnswerSound(correct)
   return (
-    <div role="status" className={`verdict flex flex-col gap-2 rounded-2xl border-4 p-3 ${almost ? 'border-churro' : correct ? 'border-correct' : 'border-wrong'}`}>
+    <div role="status" className={`verdict rise flex flex-col gap-2 rounded-2xl border-4 p-3 ${almost ? 'border-churro bg-churro/10' : correct ? 'border-correct bg-correct/10' : 'border-wrong bg-wrong/10'}`}>
       <Couple size={60} scene={scene} />
       <p className={`display text-xl font-bold ${correct ? '' : 'shake'}`}>{t(almost ? 'almost' : correct ? 'correct' : 'wrong')}</p>
       {!correct && !noAnswerLabel && children && <p className="text-base font-bold text-text-muted">{t('rightAnswer')}:</p>}
