@@ -41,3 +41,9 @@ export function weekOf(today: string): string[] {
   const monday = addDays(today, -((new Date(y, m - 1, d).getDay() + 6) % 7))
   return Array.from({ length: 7 }, (_, i) => addDays(monday, i))
 }
+
+/** Kỹ năng không trùng mục nào trong Kế hoạch hôm nay (so theo đường dẫn) */
+export function notInPlan<T extends { to: string }>(skills: T[], plan: { to: string }[]): T[] {
+  const inPlan = new Set(plan.map((p) => p.to))
+  return skills.filter((s) => !inPlan.has(s.to))
+}

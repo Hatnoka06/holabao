@@ -28,12 +28,23 @@ test('kế hoạch hôm nay nằm trước lưới tính năng', async () => {
   expect(plan.compareDocumentPosition(features) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
 })
 
-test('lưới chính có 6 mục; 3 công cụ nằm trong danh sách riêng', async () => {
+test('Hôm nay học gì? không lặp mục của kế hoạch; 3 công cụ nằm trong danh sách riêng', async () => {
   await open()
+  // Người mới: kế hoạch là phần nhập môn, nên cả 6 kỹ năng đều nằm ngoài kế hoạch
+  const plan = screen.getByRole('heading', { name: 'Kế hoạch hôm nay' }).closest('section, div')!.parentElement!
+  const planLinks = new Set(within(plan).getAllByRole('link').map((a) => a.getAttribute('href')))
   const main = screen.getByRole('list', { name: 'Học chính' })
-  expect(within(main).getAllByRole('link')).toHaveLength(6)
+  for (const a of within(main).getAllByRole('link')) expect(planLinks.has(a.getAttribute('href'))).toBe(false)
   const tools = screen.getByRole('list', { name: 'Công cụ' })
   for (const name of [/Kiểm tra nhanh/, /Từ điển/, /Lộ trình/]) expect(within(tools).getByRole('link', { name })).toBeTruthy()
+})
+
+test('notInPlan bỏ kỹ năng đã có trong kế hoạch (so theo đường dẫn)', async () => {
+  const { notInPlan } = await import('../lib/plan')
+  const skills = ['/lesson/u1', '/unit/u1/grammar', '/unit/u1/speaking'].map((to) => ({ to }))
+  const plan = [{ to: '/review' }, { to: '/lesson/u1' }, { to: '/unit/u1/grammar' }]
+  expect(notInPlan(skills, plan)).toEqual([{ to: '/unit/u1/speaking' }])
+  expect(notInPlan(skills, [])).toHaveLength(3)
 })
 
 test('không còn cỡ chữ tùy ý trong Hôm nay', async () => {

@@ -254,3 +254,6 @@ Không tick những mục dưới đây vì chưa làm thật; ghi rõ lý do đ
 - [x] `npm run test:responsive`: 22 trang × 12 độ rộng (360–1920) × sáng (vi) / tối (en): không cuộn ngang, không chữ đè, không chữ bị cắt — 24/24 pass
 - [x] Vùng bấm ≥ 44px ở 390px cảm ứng (đã đạt từ trước), không nội dung chỉ hiện khi rê chuột
 - [x] CLAUDE.md: định nghĩa xong kiểm tra ở 360, 768, 1180, 1440px
+- [x] Hôm nay bỏ lặp: "Hôm nay học gì?" chỉ còn kỹ năng ngoài Kế hoạch (`notInPlan`) + 3 công cụ, đều là hàng gọn; kế hoạch 2 cột khi cột chính ≥ 640px
+- [x] Khung 720–1039px (iPad ngang): kế hoạch trên cùng, Từ của ngày + Lộ trình bên trái, trò chuyện bên phải; trang 1180×820 ≤ 1,8 màn hình (`e2e/today-length.spec.ts`)
+- [x] Bong bóng thoại chạm bảng "你好！/¡Hola!" (lớp học, 1366px): chữ trên bảng mờ đi khi bị bong bóng chạm; `e2e/bubble.spec.ts` ép câu dài nhất ở 360/1180/1366/1440, vi/en

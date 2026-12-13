@@ -75,6 +75,28 @@ export default function Couple({ sleepy = false, size = 88, scene: given, intro,
     const room = (opensRight ? roomRight : roomLeft) - 6
     return { className: `${opensRight ? 'bubble-l' : 'bubble-r'}${raise ? ' bubble-up' : ''}`, maxWidth: Math.max(110, Math.min(BUBBLE, room)) }
   }
+  // Phông có chữ (bảng "你好！/¡Hola!" ở lớp học): sân khấu hẹp thì bong bóng câu dài không né được bảng,
+  // nên khi bong bóng chạm chữ thì chữ trên bảng mờ đi (data-covered), bong bóng tắt thì hiện lại
+  const speaking = !!cast.bao.say || !!cast.churro.say
+  useEffect(() => {
+    const el = stage.current
+    if (!el || !speaking || typeof requestAnimationFrame === 'undefined' || !el.querySelector('svg.backdrop text')) return
+    let frame = 0
+    const check = () => {
+      const marks = [...el.querySelectorAll('svg.backdrop text')].map((t) => t.getBoundingClientRect())
+      const hit = [...el.querySelectorAll('.bubble')].some((node) => {
+        const r = node.getBoundingClientRect()
+        return marks.some((m) => r.left < m.right + 4 && r.right > m.left - 4 && r.top < m.bottom + 4 && r.bottom > m.top - 4)
+      })
+      el.toggleAttribute('data-covered', hit)
+      frame = requestAnimationFrame(check)
+    }
+    frame = requestAnimationFrame(check)
+    return () => {
+      cancelAnimationFrame(frame)
+      el.removeAttribute('data-covered')
+    }
+  }, [speaking, bg])
   const live = useRef(true)
   const castRef = useRef(cast)
   castRef.current = cast

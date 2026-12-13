@@ -1006,6 +1006,13 @@ button:disabled {
   right: 20%;
   transform-origin: 90% 100%;
 }
+/* Bong bóng chạm chữ trên phông (bảng lớp học) thì chữ nhường chỗ, không ló ra sau bong bóng */
+.backdrop text {
+  transition: opacity 0.2s;
+}
+.couple[data-covered] .backdrop text {
+  opacity: 0;
+}
 /* Hai bạn cùng nói mà phải mở cùng phía: bong bóng này nâng cao hơn */
 .bubble-up {
   bottom: calc(100% + 58px);
