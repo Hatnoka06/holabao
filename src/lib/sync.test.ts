@@ -74,3 +74,19 @@ test('số giây học lẻ (máy cũ đã lưu 99.71) vẫn đẩy lên đượ
   expect([...table('daily_log').values()][0].seconds).toBe(100)
   expect(table('favorites').size).toBe(1)
 })
+
+test('một bảng bị máy chủ từ chối thì các bảng khác vẫn đồng bộ, lỗi nói rõ bảng nào', async () => {
+  const { remote, table } = fakeServer()
+  const flaky: Remote = {
+    ...remote,
+    upsert: async (name, rows, conflict) => {
+      if (name === 'daily_log') throw { message: 'bị từ chối' }
+      await remote.upsert(name, rows, conflict)
+    },
+  }
+  await learnWord('es.a1.hola', 'es', 10, at(8))
+  await toggleFavorite('es.a1.hola', at(9))
+  await expect(syncAll(flaky, 'u1')).rejects.toThrow('daily_log: bị từ chối')
+  expect(table('review_states').size).toBe(2)
+  expect(table('favorites').size).toBe(1)
+})

@@ -13,11 +13,32 @@ const push = (remote: Remote, table: string, rows: Row[], conflict: string) =>
 
 // ponytail: tải và so toàn bộ bảng mỗi lần; khi dữ liệu lớn thì lọc theo updated_at từ lần đồng bộ trước
 export async function syncAll(remote: Remote, userId: string) {
-  await syncReviews(remote, userId)
-  await syncDays(remote, userId)
-  await syncDeletable(remote, userId, 'favorites')
-  await syncDeletable(remote, userId, 'mistakes')
-  await syncAttempts(remote, userId)
+  // Mỗi bảng đồng bộ riêng: một bảng lỗi không được chặn các bảng còn lại (từng mất cả tiến độ vì một cột số lẻ)
+  const steps: [string, () => Promise<void>][] = [
+    ['review_states', () => syncReviews(remote, userId)],
+    ['daily_log', () => syncDays(remote, userId)],
+    ['favorites', () => syncDeletable(remote, userId, 'favorites')],
+    ['mistakes', () => syncDeletable(remote, userId, 'mistakes')],
+    ['attempts', () => syncAttempts(remote, userId)],
+  ]
+  const failed: string[] = []
+  let first: unknown
+  for (const [name, step] of steps) {
+    try {
+      await step()
+    } catch (error) {
+      failed.push(name)
+      first ??= error
+    }
+  }
+  if (failed.length) throw new SyncError(failed, first)
+}
+
+export class SyncError extends Error {
+  constructor(readonly tables: string[], readonly cause: unknown) {
+    const detail = cause && typeof cause === 'object' && 'message' in cause ? String(cause.message) : String(cause)
+    super(`${tables.join(', ')}: ${detail}`)
+  }
 }
 
 async function syncReviews(remote: Remote, user_id: string) {
@@ -32,7 +53,7 @@ async function syncReviews(remote: Remote, user_id: string) {
   const { toLocal, toRemote } = mergeRows(await db.reviewStates.toArray(), theirs, (r) => r.id)
   await db.reviewStates.bulkPut(toLocal)
   await push(remote, 'review_states', toRemote.map((r) => ({
-    user_id, id: r.id, word_id: r.wordId, direction: r.direction, card: r.card, due: r.due, updated_at: r.updated_at,
+    user_id, id: r.id, word_id: r.wordId, direction: r.direction, card: r.card, due: Math.round(r.due), updated_at: Math.round(r.updated_at),
   })), 'user_id,id')
 }
 
@@ -46,7 +67,7 @@ async function syncDays(remote: Remote, user_id: string) {
   await push(remote, 'daily_log', toRemote.map((r) => ({
     // Cột trên máy chủ là số nguyên: số lẻ (99.71 giây) làm cả lần đồng bộ bị từ chối
     user_id, date: r.date, seconds: Math.round(r.seconds), xp: Math.round(r.xp), new_es: Math.round(r.newEs), new_zh: Math.round(r.newZh),
-    checked_in: r.checkedIn, updated_at: r.updated_at,
+    checked_in: r.checkedIn, updated_at: Math.round(r.updated_at),
   })), 'user_id,date')
 }
 
@@ -77,8 +98,8 @@ async function syncDeletable(remote: Remote, user_id: string, table: 'favorites'
     }
   }
   await push(remote, table, toRemote.map((r) => ({
-    user_id, word_id: r.wordId, updated_at: r.updated_at, deleted: r.deleted,
-    ...(table === 'mistakes' ? { count: r.count ?? 0, due_at: r.dueAt ?? 0 } : {}),
+    user_id, word_id: r.wordId, updated_at: Math.round(r.updated_at), deleted: r.deleted,
+    ...(table === 'mistakes' ? { count: Math.round(r.count ?? 0), due_at: Math.round(r.dueAt ?? 0) } : {}),
   })), 'user_id,word_id')
 }
 
@@ -94,6 +115,6 @@ async function syncAttempts(remote: Remote, user_id: string) {
     review: Boolean(r.review), at: Number(r.at),
   })))
   await push(remote, 'attempts', mine.filter((a) => !sent.has(a.key)).map((a) => ({
-    user_id, client_key: a.key, word_id: a.wordId, kind: a.kind, correct: a.correct, review: a.review, at: a.at,
+    user_id, client_key: a.key, word_id: a.wordId, kind: a.kind, correct: a.correct, review: a.review, at: Math.round(a.at),
   })), 'user_id,client_key')
 }

@@ -245,3 +245,4 @@ Không tick những mục dưới đây vì chưa làm thật; ghi rõ lý do đ
 
 ## Sửa đồng bộ giữa các thiết bị (13/12/2026)
 - [x] Tiến độ không sang máy khác từ 05/12: số giây học lưu dạng số lẻ (99.71), cột trên Supabase là số nguyên nên máy chủ từ chối (400) và cả lần đồng bộ dừng ở bước đó. Giờ làm tròn trước khi gửi và khi cộng giờ học; thêm test máy chủ chỉ nhận số nguyên.
+- [x] Đồng bộ chắc hơn: mỗi bảng đồng bộ riêng (một bảng lỗi không chặn các bảng khác), làm tròn mọi cột số; Hồ sơ > Tài khoản có nút "Đồng bộ ngay" và hiện lỗi cụ thể; app cài trên máy tự lên bản mới khi rời app rồi quay lại.

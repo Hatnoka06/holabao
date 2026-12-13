@@ -28,6 +28,17 @@ export default function UpdatePrompt() {
     sw.addEventListener('controllerchange', on)
     return () => sw.removeEventListener('controllerchange', on)
   }, [])
+  // Ứng dụng cài trên máy có thể để mở cả tuần: rời app rồi quay lại thì tự lên bản mới, không cần bấm
+  useEffect(() => {
+    if (!replaced) return
+    let left = false
+    const on = () => {
+      if (document.visibilityState === 'hidden') left = true
+      else if (left) location.reload()
+    }
+    document.addEventListener('visibilitychange', on)
+    return () => document.removeEventListener('visibilitychange', on)
+  }, [replaced])
   if (!needRefresh && !replaced) return null
   return (
     <div role="status" className="rise fixed inset-x-0 bottom-20 z-20 flex justify-center px-4 lg:bottom-6">

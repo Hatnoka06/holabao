@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react'
-import { cloudReady, setPassword, signOut, useCloud } from '../lib/cloud'
+import { cloudReady, setPassword, signOut, syncNow, useCloud } from '../lib/cloud'
 import { useSettings } from '../settings'
 import { outline } from './button'
 import { Card } from './Page'
@@ -8,7 +8,7 @@ import { EmailCode } from './Welcome'
 
 export default function Account() {
   const { t, lang } = useSettings()
-  const { email, status, syncedAt } = useCloud()
+  const { email, status, syncedAt, detail } = useCloud()
   if (!cloudReady) return null
 
   return (
@@ -22,6 +22,8 @@ export default function Account() {
             <p role="status" className="text-base text-text-muted">
               {status === 'syncing' ? t('syncing') : status === 'error' ? t('syncError') : status === 'otherUser' ? t('syncOtherUser') : syncedAt ? `${t('syncedAt')} ${new Date(syncedAt).toLocaleString(lang)}` : ''}
             </p>
+            {status === 'error' && detail && <p className="text-base break-all text-text-muted">{detail}</p>}
+            <button type="button" className={outline} disabled={status === 'syncing'} onClick={() => void syncNow()}>{t('syncNow')}</button>
             <NewPassword />
             <button type="button" className={outline} onClick={() => window.confirm(t('signOutAsk')) && void signOut()}>{t('signOut')}</button>
           </>

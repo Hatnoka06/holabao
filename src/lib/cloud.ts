@@ -18,6 +18,8 @@ export type CloudState = {
   ready: boolean
   /** Người dùng chọn học không cần tài khoản */
   guest: boolean
+  /** Lỗi đồng bộ gần nhất (bảng nào, máy chủ nói gì) để người dùng gửi lại khi cần */
+  detail?: string
 }
 let state: CloudState = { email: null, status: 'idle', syncedAt: Number(read('holabao.syncedAt')) || 0, ready: false, guest: read('holabao.guest') === '1' }
 const listeners = new Set<() => void>()
@@ -86,10 +88,11 @@ export async function syncNow() {
     rememberPrefs(apply ?? local)
     const syncedAt = Date.now()
     write('holabao.syncedAt', String(syncedAt))
-    set({ status: 'done', syncedAt })
+    set({ status: 'done', syncedAt, detail: undefined })
   } catch (error) {
-    console.warn('Đồng bộ lỗi', error)
-    set({ status: 'error' })
+    const detail = error instanceof Error ? error.message : JSON.stringify(error)
+    console.warn('Đồng bộ lỗi:', detail)
+    set({ status: 'error', detail })
   } finally {
     running = false
   }
