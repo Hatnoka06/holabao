@@ -98,19 +98,19 @@ export default function Today() {
     { to: unitPath('reading'), icon: 'reading', title: t('readTranslate'), note: t('noteReading'), count: `${ownUnits.reduce((n, u) => n + u.readings.length, 0)} ${t('lessons')}`, tint: 'mint' },
     { to: unitPath('writing'), icon: study === 'zh' ? 'hanzi' : 'writing', title: t('writing'), note: t(study === 'zh' ? 'noteWritingZh' : 'noteWritingEs'), tint: 'pink' },
     { to: unitPath('listening'), icon: 'listening', title: t('listening'), note: t('noteListening'), tint: 'lilac' },
-    { to: unitPath('speaking'), icon: 'listening', title: t('speaking'), note: t('noteSpeaking'), tint: 'mint' },
+    { to: unitPath('speaking'), icon: 'pinyin', title: t('speaking'), note: t('noteSpeaking'), tint: 'mint' },
     { to: '/practice/quiz', icon: 'quiz', title: t('quickQuiz'), note: t('noteQuiz'), tint: 'butter' },
     { to: '/dictionary', icon: 'dictionary', title: t('dictionary'), note: t('noteDictionary'), count: `${entries.length} ${t('words')}`, tint: 'peach' },
     { to: '/path', icon: 'path', title: t('path'), note: t('notePath'), count: study === 'zh' ? 'HSK 1–6' : 'A1–C2', tint: 'sky' },
   ]
 
   return (
-    <div data-study={study} className="flex flex-col gap-6 lg:gap-5">
-      <header className="rise relative flex flex-col gap-4 overflow-hidden rounded-card border border-line bg-card p-5 lg:flex-row lg:items-center lg:gap-6">
+    <div data-study={study} className="@container/today flex flex-col gap-6 @min-[1040px]/today:gap-5">
+      <header className="rise relative flex flex-col gap-4 overflow-hidden rounded-card border border-line bg-card p-5 @min-[720px]/today:flex-row @min-[720px]/today:items-center @min-[720px]/today:gap-6">
         <div className="flex min-w-0 flex-1 flex-col gap-3">
           <div className="flex items-start justify-between gap-3">
             <h1 className="text-2xl font-semibold md:text-3xl lg:text-4xl">{t(greeting(now.getHours()))}</h1>
-            <span className="idle lg:hidden"><Mascot lang={study} mood={checkedIn ? mood : 'sleep'} size={72} /></span>
+            <span className="idle @min-[720px]/today:hidden"><Mascot lang={study} mood={checkedIn ? mood : 'sleep'} size={72} /></span>
           </div>
           {mood === 'worried' && <p role="status" className="font-bold">{t('keepStreak')}</p>}
           <div className="flex flex-wrap items-center gap-3">
@@ -121,11 +121,12 @@ export default function Today() {
                 <span className="block text-xs">{t(checkedIn ? 'checkedIn' : 'notCheckedIn')} · <span className="num">{log?.xp ?? 0}</span> XP</span>
               </span>
             </span>
-            <ol className="flex gap-1.5 text-center" aria-label={t('thisWeek')}>
+            {/* 7 ô chia đều bề ngang (không tràn ở 360px); hôm nay là thứ in đậm có gạch dưới, nhãn "Hôm nay" chỉ cho trình đọc màn hình */}
+            <ol className="grid w-full max-w-80 grid-cols-7 gap-1 text-center" aria-label={t('thisWeek')}>
               {week.map((day, i) => (
-                <li key={day} aria-current={day === today ? 'date' : undefined} className="flex w-10 flex-col items-center gap-0.5">
-                  <span className={`text-xs whitespace-nowrap ${day === today ? 'font-extrabold' : 'text-text-muted'}`}>
-                    {day === today ? t('todayLabel') : WEEKDAYS[lang][i]}
+                <li key={day} aria-current={day === today ? 'date' : undefined} className="flex min-w-0 flex-col items-center gap-0.5">
+                  <span className={`text-xs whitespace-nowrap ${day === today ? 'font-extrabold underline decoration-accent decoration-2 underline-offset-2' : 'text-text-muted'}`}>
+                    {WEEKDAYS[lang][i]}{day === today && <span className="sr-only"> ({t('todayLabel')})</span>}
                   </span>
                   <span className={`num flex size-8 items-center justify-center rounded-full border-2 text-sm font-semibold ${
                     checked.has(day) ? 'border-accent bg-accent text-on-accent' : day === today ? 'border-accent' : 'border-line'
@@ -140,20 +141,20 @@ export default function Today() {
             </span>
           </div>
         </div>
-        <div className="flex flex-wrap items-center gap-3 lg:flex-col lg:items-end">
+        <div className="flex flex-wrap items-center gap-3 @min-[720px]/today:flex-col @min-[720px]/today:items-end">
           <StudySwitch />
-          <Link to={next.to} className={`${primary} w-full lg:w-auto`}>{t('continueLearning')}</Link>
+          <Link to={next.to} className={`${primary} w-full @min-[720px]/today:w-auto`}>{t('continueLearning')}</Link>
         </div>
-        <span className="idle hidden lg:block"><Mascot lang={study} mood={checkedIn ? mood : 'sleep'} size={96} /></span>
+        <span className="idle hidden @min-[720px]/today:block"><Mascot lang={study} mood={checkedIn ? mood : 'sleep'} size={96} /></span>
       </header>
 
-      {/* Màn rộng: cột phải gom Lộ trình tóm tắt, Từ của ngày, góc trò chuyện để trang gọn trong khoảng 1,5 màn hình.
+      {/* Khung Hôm nay từ 1040px (cột chính ≥ 640px + cột phải 380px): cột phải gom Lộ trình tóm tắt, Từ của ngày, góc trò chuyện để trang gọn trong khoảng 1,5 màn hình.
           Màn hẹp: giữ thứ tự Từ của ngày → trò chuyện → kế hoạch → Lộ trình. */}
-      <div className="flex flex-col gap-6 lg:grid lg:grid-cols-[minmax(0,1fr)_400px] lg:items-start lg:gap-5">
+      <div className="flex flex-col gap-6 @min-[1040px]/today:grid @min-[1040px]/today:grid-cols-[minmax(0,1fr)_380px] @min-[1040px]/today:items-start @min-[1040px]/today:gap-5">
         {/* Màn hẹp: khung này "tan" (contents) để Lộ trình tóm tắt xuống cuối; màn rộng: một cột liền */}
-        <div className="contents lg:col-start-2 lg:row-start-1 lg:flex lg:min-w-0 lg:flex-col lg:gap-6">
+        <div className="contents @min-[1040px]/today:col-start-2 @min-[1040px]/today:row-start-1 @min-[1040px]/today:flex @min-[1040px]/today:min-w-0 @min-[1040px]/today:flex-col @min-[1040px]/today:gap-6">
           <PathSummary
-            className="order-last lg:order-none"
+            className="order-last @min-[1040px]/today:order-none"
             title={unit.title[lang]}
             level={unit.lang === 'es' ? unit.level : `HSK ${unit.level}`}
             unitPercent={wordsOf(unit.id).length ? Math.round((100 * wordsOf(unit.id).filter((e) => learned.has(e.id)).length) / wordsOf(unit.id).length) : 0}
@@ -173,7 +174,7 @@ export default function Today() {
           )}
         </div>
 
-        <div className="flex min-w-0 flex-col gap-6 lg:col-start-1 lg:row-start-1 lg:gap-5">
+        <div className="@container/main flex min-w-0 flex-col gap-6 @min-[1040px]/today:col-start-1 @min-[1040px]/today:row-start-1 @min-[1040px]/today:gap-5">
         <Card>
           <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
             <h2 className="text-xl font-semibold">{t('todayPlan')}</h2>
@@ -223,14 +224,14 @@ export default function Today() {
               <h2 className="text-xl font-semibold">{t('whatToday')}</h2>
               <p className="text-base text-text-muted">{t('whatTodayHelp')}</p>
             </div>
-            <ul aria-label={t('mainFeatures')} className="grid grid-cols-2 gap-3 md:grid-cols-3">
+            <ul aria-label={t('mainFeatures')} className="grid grid-cols-1 gap-3 @min-[19rem]/main:grid-cols-2 @min-[40rem]/main:grid-cols-3">
               {features.slice(0, 6).map((f) => (
                 <li key={f.title}>
                   <FeatureCard {...f} />
                 </li>
               ))}
             </ul>
-            <ul aria-label={t('tools')} className="flex flex-col gap-2 lg:grid lg:grid-cols-3">
+            <ul aria-label={t('tools')} className="flex flex-col gap-2 @min-[40rem]/main:grid @min-[40rem]/main:grid-cols-3">
               {features.slice(6).map((f) => (
                 <li key={f.title}>
                   <ToolRow to={f.to} icon={f.icon} title={f.title} count={f.count} />
@@ -259,23 +260,30 @@ const TINTS = {
 
 /** Thẻ tính năng nền pastel: tên, mô tả ngắn, số lượng, hình lớn ở góc */
 function FeatureCard({ to, icon, title, note, count, tint }: Feature) {
+  // Bố cục theo bề rộng của chính thẻ: hẹp thì icon nằm trên chữ, rộng thì icon sang phải; mô tả luôn có đủ chỗ (≥ 16 ký tự một dòng)
   return (
-    <Link to={to} className={`rise feature relative flex h-full min-h-36 flex-col sm:min-h-44 lg:min-h-36 gap-1 overflow-hidden rounded-card border border-line p-4 text-[var(--c-text-light)] dark:text-text ${TINTS[tint]}`}>
-      <span className={`num mb-1 min-h-5 w-fit rounded-full px-2 py-0.5 text-xs font-bold ${count ? 'bg-[var(--c-surface-light)]/80 dark:bg-card' : ''}`}>{count}</span>
-      <span className="text-lg leading-tight font-extrabold">{title}</span>
-      <span className="text-sm leading-snug opacity-80 sm:pr-10">{note}</span>
-      <span className="mt-auto self-end"><Icon name={icon} size={64} /></span>
+    <Link to={to} className={`rise feature @container/card flex h-full min-h-36 overflow-hidden rounded-card border border-line p-4 text-[var(--c-text-light)] dark:text-text ${TINTS[tint]}`}>
+      <span className="flex w-full flex-col gap-2 @min-[17rem]/card:flex-row-reverse @min-[17rem]/card:items-start @min-[17rem]/card:gap-3">
+        <span className="shrink-0"><Icon name={icon} size={56} /></span>
+        <span className="flex min-w-0 flex-1 flex-col gap-1">
+          {count && <span className="num w-fit rounded-full bg-[var(--c-surface-light)]/80 px-2 py-0.5 text-xs font-bold dark:bg-card">{count}</span>}
+          <span className="text-lg leading-tight font-extrabold text-balance">{title}</span>
+          <span className="text-sm leading-snug opacity-80">{note}</span>
+        </span>
+      </span>
     </Link>
   )
 }
 
-/** Công cụ dạng hàng gọn: không icon lớn, không mô tả, để thứ bậc nhường cho các mục học chính */
+/** Công cụ dạng hàng gọn: tên và số đếm xếp dọc (không chen ngang nhau), không mô tả, để thứ bậc nhường cho các mục học chính */
 function ToolRow({ to, icon, title, count }: { to: string; icon: string; title: string; count?: string }) {
   return (
-    <Link to={to} className="flex min-h-11 items-center gap-3 rounded-tile border border-line bg-card px-4 py-2 hover:border-accent">
+    <Link to={to} className="flex min-h-14 items-center gap-3 rounded-tile border border-line bg-card px-4 py-2 hover:border-accent">
       <Icon name={icon} size={32} />
-      <span className="min-w-0 flex-1 font-bold">{title}</span>
-      {count && <span className="num text-sm text-text-muted">{count}</span>}
+      <span className="flex min-w-0 flex-1 flex-col">
+        <span className="font-bold leading-tight">{title}</span>
+        {count && <span className="num text-sm leading-tight text-text-muted">{count}</span>}
+      </span>
     </Link>
   )
 }

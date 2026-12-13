@@ -196,7 +196,7 @@ export function Skills({ unitId }: { unitId: string }) {
       {skills.map((skill) => (
         <li key={skill}>
           <Link to={skill === 'vocabulary' ? `/lesson/${unitId}` : `/unit/${unitId}/${skill}`} className={`flex min-h-16 flex-col items-center gap-1 rounded-2xl border-2 py-1 ${finished(skill) ? 'border-correct' : 'border-transparent'}`}>
-            <Icon name={skill === 'test' ? 'mock-exam' : skill === 'speaking' ? 'listening' : skill} size={48} />
+            <Icon name={skill === 'test' ? 'mock-exam' : skill === 'speaking' ? 'pinyin' : skill} size={48} />
             {t(skill)}
             {finished(skill) && <span className="sr-only">{t('statusDone')}</span>}
           </Link>
