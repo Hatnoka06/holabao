@@ -246,3 +246,11 @@ Không tick những mục dưới đây vì chưa làm thật; ghi rõ lý do đ
 ## Sửa đồng bộ giữa các thiết bị (13/12/2026)
 - [x] Tiến độ không sang máy khác từ 05/12: số giây học lưu dạng số lẻ (99.71), cột trên Supabase là số nguyên nên máy chủ từ chối (400) và cả lần đồng bộ dừng ở bước đó. Giờ làm tròn trước khi gửi và khi cộng giờ học; thêm test máy chủ chỉ nhận số nguyên.
 - [x] Đồng bộ chắc hơn: mỗi bảng đồng bộ riêng (một bảng lỗi không chặn các bảng khác), làm tròn mọi cột số; Hồ sơ > Tài khoản có nút "Đồng bộ ngay" và hiện lỗi cụ thể; app cài trên máy tự lên bản mới khi rời app rồi quay lại.
+
+## Tối ưu mọi cỡ màn hình (13/12/2026)
+- [x] Hôm nay: container query, hai cột chỉ khi khung ≥ 1040px (cột chính ≥ 640px); iPad ngang một cột
+- [x] Thẻ kỹ năng: icon trên chữ khi hẹp; công cụ: số đếm dưới tên; hàng 7 ngày không tràn ở 360px
+- [x] Nói dùng icon phát âm của brand kit (khác Nghe)
+- [x] `npm run test:responsive`: 22 trang × 12 độ rộng (360–1920) × sáng (vi) / tối (en): không cuộn ngang, không chữ đè, không chữ bị cắt — 24/24 pass
+- [x] Vùng bấm ≥ 44px ở 390px cảm ứng (đã đạt từ trước), không nội dung chỉ hiện khi rê chuột
+- [x] CLAUDE.md: định nghĩa xong kiểm tra ở 360, 768, 1180, 1440px

@@ -13,7 +13,8 @@ Vite, React, TypeScript, Tailwind, React Router, vite-plugin-pwa, Supabase, Dexi
 ts-fsrs, hanzi-writer, pinyin-pro, Zod, Vitest, Playwright. Chi phí 0 đồng.
 
 ## Lệnh
-`npm run dev` (chạy), `npm test`, `npm run build`, `npm run validate:content` (từ GĐ1).
+`npm run dev` (chạy), `npm test`, `npm run build`, `npm run validate:content` (từ GĐ1),
+`npm run test:responsive` (Playwright: 12 độ rộng từ 360 đến 1920px, mọi trang; `SHOTS=1` để chụp ảnh vào `redesign-shots/responsive/`).
 
 ## Đặt tên
 - Component: `PascalCase.tsx`; hàm/biến: `camelCase`; hook: `useXxx`; test: `*.test.ts(x)` cạnh file.
@@ -21,8 +22,8 @@ ts-fsrs, hanzi-writer, pinyin-pro, Zod, Vitest, Playwright. Chi phí 0 đồng.
 - Bảng database: `snake_case`.
 
 ## Định nghĩa "xong"
-Chạy được trên Chrome điện thoại (360px) và máy tính, cả sáng và tối, không lỗi console,
-test liên quan pass, đã cập nhật TASKS.md.
+Chạy được ở 360, 768, 1180 và 1440px (điện thoại, iPad dọc, iPad ngang, máy tính), cả sáng và tối,
+không lỗi console, test liên quan pass, `npm run test:responsive` pass, đã cập nhật TASKS.md.
 
 ## Bản quyền (SPEC 4.1 + 10.1)
 - Sách trong `reference/` chỉ dùng lấy thứ tự Unit, chủ đề, từ vựng, điểm ngữ pháp.
