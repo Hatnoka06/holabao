@@ -74,7 +74,7 @@ export async function syncNow() {
     const user = data.session?.user
     if (!user) return
     // Không trộn tiến độ của hai tài khoản trên cùng một máy
-    const owner = read('holabao.uid')
+    const owner = read('holabao.uid') || null
     if (owner && owner !== user.id) return set({ status: 'otherUser' })
     write('holabao.uid', user.id)
     set({ status: 'syncing' })
@@ -118,6 +118,12 @@ export async function startCloud() {
   }
   // Mở app lâu trên máy khác vẫn thấy tiến độ mới
   setInterval(() => document.visibilityState === 'visible' && void syncNow(), 3 * 60_000)
+}
+
+/** Máy đang giữ tiến độ của tài khoản khác (thường là tài khoản cũ của chính người dùng): người dùng đồng ý thì gộp vào tài khoản đang đăng nhập */
+export async function adoptDevice() {
+  write('holabao.uid', '')
+  await syncNow()
 }
 
 /** Gửi email chứa link đăng nhập (và mã số, nếu mẫu email có {{ .Token }}) */

@@ -257,3 +257,4 @@ Không tick những mục dưới đây vì chưa làm thật; ghi rõ lý do đ
 - [x] Hôm nay bỏ lặp: "Hôm nay học gì?" chỉ còn kỹ năng ngoài Kế hoạch (`notInPlan`) + 3 công cụ, đều là hàng gọn; kế hoạch 2 cột khi cột chính ≥ 640px
 - [x] Khung 720–1039px (iPad ngang): kế hoạch trên cùng, Từ của ngày + Lộ trình bên trái, trò chuyện bên phải; trang 1180×820 ≤ 1,8 màn hình (`e2e/today-length.spec.ts`)
 - [x] Bong bóng thoại chạm bảng "你好！/¡Hola!" (lớp học, 1366px): chữ trên bảng mờ đi khi bị bong bóng chạm; `e2e/bubble.spec.ts` ép câu dài nhất ở 360/1180/1366/1440, vi/en
+- [x] iPad không đồng bộ vì máy đang gắn với tài khoản khác (holabao.uid khác): thêm nút "Đưa tiến độ máy này vào tài khoản này" (hỏi trước, gộp bản mới hơn thắng).
